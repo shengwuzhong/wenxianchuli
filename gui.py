@@ -137,18 +137,29 @@ def webapp_alive():
     except (OSError, ValueError):
         pass
     order = ([hint] if hint else []) + [p for p in range(8765, 8775) if p != hint]
-    port = None
-    for p in order:
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    def _probe(p):
         s = socket.socket()
         s.settimeout(0.15)
         try:
             s.connect(("127.0.0.1", p))
-            port = p
-            break
+            return p
         except OSError:
-            pass
+            return None
         finally:
             s.close()
+
+    port = None
+    # 并联探测: 串行 10 个端口 * 0.15s = 1.5s, 切换工作区时会短暂无响应.
+    # 整个探测上限仍是 0.15s, 结果和串行版一致, 不改变 8765–8774 的检查范围.
+    with ThreadPoolExecutor(max_workers=len(order)) as ex:
+        futures = [ex.submit(_probe, p) for p in order]
+        for f in as_completed(futures):
+            got = f.result()
+            if got is not None:
+                port = got
+                break
     _WEBAPP_CACHE[:] = [now, port]
     return port
 
