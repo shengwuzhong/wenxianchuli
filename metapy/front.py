@@ -16,6 +16,18 @@ _SKIP_CH = set(u" \t\ue000\ue001$^{}*\\†‡,，")
 # '*4 ふじのくに地球環境史ミュージアム' 因此被整体丢弃(第 4 作者 affiliation 空)。仅本地扩展, 不改 common。
 _JP_AFFIL_EXTRA = re.compile(u"ミュージアム|美術館|図書館|博物館|資料館|研究所|事務所|機構|大学共同利用機関")
 
+# (2026-11-24) 日文作者行的学会/期刊角色前缀（上級会員・学生員・正員・○正・学 等）。
+# 这些不是姓名的一部分；REPAIR/repair_authors 会因整串带角色而拒绝，导致 authors=[]。
+_JP_ROLE_WORDS = (u"上級会員|学生員|正員|非会員|シニア会員|ジュニア会員|"
+                  u"フェロー|名誉会員|会\\s*員|正|学")
+# 角色词后可能是空格，也可能紧贴姓名（如「正員野田 琢」「会 員 木部 晴 仁」）。
+_JP_ROLE_PREFIX_RE = re.compile(
+    u"^(?:○\\s*)?(?:%s)(?:\\s+|(?=[一-鿿々〆ぁ-ヶ]))" % _JP_ROLE_WORDS)
+# 同一行多个作者：')'/'）' 后紧跟角色词时切开（00008 实证：
+# '○正 鈴木桂輔 (大同工大) 学 保田将史 (大同工大)'）。
+_JP_ROLE_SPLIT_RE = re.compile(
+    u"(?<=[)）])\\s+(?=(?:○\\s*)?(?:%s)\\s+[一-鿿々〆ぁ-ヶ])" % _JP_ROLE_WORDS)
+
 
 def _marker_key(mk):
     """上标标记 → 归一编号键: '*1' / '1)' / '1' 都归成 '1'; 裸 '*' 归成 ''。
@@ -155,6 +167,9 @@ def _parse_author_line(line, u, foot_affil):
     # (2026-11-13 T-20261113-WB-FRONT-QUALITY) 日文中黒 '・' 归一分隔点(外来名中缀保留)
     if not en_line:
         line = _jp_middot_to_sep(line)
+        # (2026-11-24) 日文作者行常以「○正/学/上級会員」等角色词分隔多人；
+        # 先把 ') 角色词' 切成独立作者段，角色词本身在下面统一剥离。
+        line = _JP_ROLE_SPLIT_RE.sub(u"，", line)
     # 英文行逗号分层; 韩/日文行 ·•․、全角逗号'，' 与'逗号+名'分层(英文逗号多为机构内分隔)
     if en_line:
         toks = re.split(r"\s*,\s*|\s+and\s+", line)
@@ -194,6 +209,10 @@ def _parse_author_line(line, u, foot_affil):
         mk += re.findall(r"[\^]?\{([\*\d,，]+)\}", tk)
         tk = re.sub(r"[\^]?\{[\*\d,，]+\}", "", tk)
         tk = re.sub(r"(\*{1,4}|†|‡|§)+(?=$|[\s·•,.])", "", tk).strip(_MID_SEP)
+        # (2026-11-24) 日文角色前缀不是姓名：'上級会員 川崎 章司' / '○正 鈴木桂輔'
+        # 先剥离，否则 repair_authors 的 is_person_name 会整条拒绝，authors 变空。
+        if not en_line:
+            tk = _JP_ROLE_PREFIX_RE.sub("", tk).strip()
         role = None
         mrole = ROLE_WORDS.search(tk)
         if mrole:
@@ -233,6 +252,14 @@ def _parse_author_line(line, u, foot_affil):
         # 清洗须就地改 mk(后续占位符 token 追加到同一列表, 重建会丢掉后置 marker)
         mk[:] = [m for m in (_clean_marker(x) for x in mk) if m]
         if not nm or len(_fold(nm)) < 2:
+            continue
+        # (2026-11-24) 日文作者区常被扩到摘要/正文；不要把节标题和句子当作者。
+        # 00008: '1. 緒論' / 'バの疲労感…予想される。' 曾被 repair_authors 误收。
+        if re.match(u"^\\d+(?:\\.\\d+)*[.\\s]", nm):
+            continue
+        if re.search(u"[。！？!?]", nm):
+            continue
+        if len(_fold(nm)) > 40 and not mk:
             continue
         if ROLE_WORDS.fullmatch(nm):
             continue

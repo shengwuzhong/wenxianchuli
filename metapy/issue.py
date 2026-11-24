@@ -620,6 +620,38 @@ def issue_doc(doc, out_root):
                     if kws:
                         continue
                     kws, kw_raw, kw_loc = items, raw, {"page": p + 1, "uid": u["uid"]}
+    # (2026-11-24) 日文期刊页眉有时只有英/拉丁刊名（如 IEEJ Trans. PE）：
+    # journal 为空而 journal_en 有高置信值，不能把 journal 留空；回填空字段并标注 provenance。
+    # 但页眉也常是学会/机构名（Japanese Educational Research Association 等），
+    # 不能把学会名当刊名回填；无 Journal/Trans/Report/Review 等强刊名标记时拒绝。
+    def _journal_like(s):
+        s = (s or "").strip()
+        if not s:
+            return False
+        if re.search(r"(Association|Society|Institute|University|College|Center|Centre|"
+                     r"Committee|Foundation|Academy|Research Unit|Pioneering|Department)",
+                     s, re.I) and not re.search(
+                         r"(Journal|J\.|Trans|Report|Review|Bulletin|Annals|Proceedings|Letters)",
+                         s, re.I):
+            return False
+        if s.upper().startswith("COVER STORY"):
+            return False
+        return True
+
+    if (not (res.get("journal") or {}).get("value")
+            and (res.get("journal_en") or {}).get("value")
+            and _journal_like(res["journal_en"]["value"])):
+        _je = res["journal_en"]
+        res["journal"] = {
+            "value": _je.get("value"),
+            "confidence": {
+                "level": (_je.get("confidence") or {}).get("level", "mid"),
+                "source": "journal_en_fallback",
+            },
+        }
+        audit["journal_fallback_from_en"] = True
+        audit["journal_fallback_value"] = _je.get("value")
+
     # —— 落盘 ——
     meta.update({
         "doc": doc,
