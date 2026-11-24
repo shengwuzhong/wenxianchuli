@@ -182,5 +182,6 @@
 
 - GUI 当前已停止；未启动 OCR。
 - 主 `out/` 已更新 metadata/viewer/index。
-- 代码修改尚未提交。
-- 建议下一步：先提交本次代码与测试，再按“高置信自动 + 低置信人工”的方式继续处理剩余 267 篇作者、874 篇期刊。
+- 代码修复已提交：`5b94a34 fix(meta): recover Japanese authors and journal headers`。
+- 定向测试 `test_front_roles.py` + `test_pipeline.py`：103 tests OK（skipped=30）。
+- 建议下一步：按“高置信自动 + 低置信人工”的方式继续处理剩余 267 篇作者、874 篇期刊，不重跑 OCR。
