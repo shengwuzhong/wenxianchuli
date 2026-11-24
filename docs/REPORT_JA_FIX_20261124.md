@@ -180,7 +180,7 @@
 
 ## 8. 运行状态
 
-- GUI 当前已停止；未启动 OCR。
+- GUI 已用修复后的代码重启（PID 1432，监听 8790）；未启动 OCR。
 - 主 `out/` 已更新 metadata/viewer/index。
 - 代码修复已提交：`5b94a34 fix(meta): recover Japanese authors and journal headers`。
 - 定向测试 `test_front_roles.py` + `test_pipeline.py`：103 tests OK（skipped=30）。
