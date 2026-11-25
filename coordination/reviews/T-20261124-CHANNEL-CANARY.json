@@ -3,7 +3,11 @@
  "reviewer": "workbuddy",
  "reviewed_at": "2026-11-25T14:45:00+08:00",
  "branch": "agent/deepseek/T-20261124-CHANNEL-CANARY",
- "commits": ["f3a6925", "1a0b9ef", "f16544d"],
+ "commits": [
+  "f3a6925",
+  "1a0b9ef",
+  "f16544d"
+ ],
  "base_commit": "a2bd985",
  "diffstat": "12 files, +1358/-24",
  "verdict": "approve_with_fixes",
@@ -16,7 +20,10 @@
   "claim_reproducible": false
  },
  "summary": "方向对、实现基本扎实: 三渠道判据收敛到一个函数、缺渠道从静默变可见、dots 两条真实故障路径(预览判据假阴性/大件上传断链)都有实测复现与兜底, 单测 124 条 OK(30 skip, 用项目解释器 Python311)。但\"口径统一\"有一处断链: gui/workbench/backfill 调用 channel_status 时不给 cfg, 而 pipeline.CFG 默认 None, 于是\"禁用渠道不算缺\"在这些入口全部失效 —— 恰好是代码注释里承诺的那件事。建议合入前补 3 行, 并顺手应用 webapp 补丁; 其余 9 条登记为后续。",
- "blocking": ["F1", "F5"],
+ "blocking": [
+  "F1",
+  "F5"
+ ],
  "post_fix_verdict": "approve",
  "fixes_applied": {
   "when": "2026-11-25T15:05:00+08:00",
@@ -33,7 +40,9 @@
    "F1 端到端: 用临时 channels.json 把 mineru_api.enabled 置 false, pipeline.CFG=None 状态下 channel_status('out/00838…')(不传 cfg) 由 missing=['mineru'] 变为 missing=[] / disabled=['mineru']; run_outcome(True) 随之 True",
    "F2: pipeline.ensure_cfg()['acquire_retry']['rounds'] 读到 1; channels.json 通过 json.load 校验",
    "backfill --scan 在改动后仍列 10 篇(与改前一致), canary --help 正常; compileall 九个改动文件通过"
-  ]
+  ],
+  "commit": "e130823 (branch agent/workbuddy/T-20261124-CANARY-FIX)",
+  "rollback": "coordination/backups/T-20261124-CANARY-FIX-20261125-150121(RESTORE.md, sha256 11/11 MATCH) 或 git revert e130823"
  },
  "findings": [
   {
@@ -76,7 +85,7 @@
    "id": "F5",
    "level": "P2",
    "title": "webapp 渠道判据补丁仍未应用",
-   "where": "webapp.py:641 rescue_scan(原待应用补丁 coordination/patches/…-webapp-rescue.patch 已作废删除)",
+   "where": "webapp.py:622 rescue_scan(原待应用补丁 coordination/patches/…-webapp-rescue.patch 已作废删除)",
    "detail": "git apply --check 通过(已验证), _effective_cfg 返回的正是 API_SECTIONS 段, 补丁语义对得上。未应用意味着 webapp._rescue_scan 仍按\"raw/<ch> 或 raw/<ch>_api 目录存在\"判、且完全不看 enabled。",
    "impact": "与 F1 同源: 停用一路后 webapp 会持续把每篇判成缺渠道并反复补跑, 白烧 RESCUE_MAX_TRIES 熔断额度。属 WorkBuddy owner 文件, 我可以直接应用。",
    "fix": "应用补丁(顺手把 _effective_cfg() 提到 for 循环外, 免得逐篇读盘); 再把判据换成 pipeline.channel_status 彻底同源。"
