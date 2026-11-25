@@ -1,7 +1,10 @@
 {
- "version": 1,
+ "version": 2,
  "baseline": "c5e8fcc",
  "integrator": "deepseek",
+ "retired_tools": {
+  "trae": "2026-11-25 弃用；worktree .worktrees/trae、agent/trae/* 分支与全部文件由 deepseek 接管，历史分支只读"
+ },
  "owners": {
   "workbuddy": [
    "metapy/entity.py",
@@ -35,9 +38,10 @@
    "docs/",
    "README.md",
    "README.zh-CN.md",
-   "PROJECT_ONBOARDING.md"
-  ],
-  "trae": [
+   "PROJECT_ONBOARDING.md",
+   "gui.py",
+   "qc.py",
+   "tools/",
    "viewer.py",
    "start.bat",
    "start.sh",

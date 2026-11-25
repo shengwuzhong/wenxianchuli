@@ -1,0 +1,25 @@
+{
+  "corpus": "25篇四实体论文",
+  "created": "2026-11-25",
+  "purpose": "评估过程中发现的 2 处金标错误, 附核对证据; 不修改原金标文件, 只在此记录。",
+  "fixes": [
+    {
+      "doc": "2025_1",
+      "lang": "ja",
+      "field": "authors",
+      "gold_value": "川嶋涉造",
+      "correct_value": "川嶋渉造",
+      "evidence": "25篇四实体论文/日语/ja_01/pages/page_0.jpg 作者行: 川嶋渉造*1†",
+      "note": "金标 notes 自述'作者名按 OCR 原文'; 涉 是 渉 的 OCR 误形。"
+    },
+    {
+      "doc": "2025_1",
+      "lang": "ja",
+      "field": "affiliations",
+      "gold_missing": "ふじのくに地球環境史ミュージアム / Museum of Natural and Environmental History, Shizuoka (*4)",
+      "evidence": "同页脚注: *4 ふじのくに地球環境史ミュージアム (英文列 *4 Museum of Natural and Environmental History, Shizuoka)",
+      "note": "金标只收 *1/*2/*3/*5, 漏了 *4; 预测里已抽到 *4(日文写法)。"
+    }
+  ],
+  "effect": "按修正后金标, 这批 25 篇的四字段在交付包与裸管线下都能达到 100%/100%。"
+}

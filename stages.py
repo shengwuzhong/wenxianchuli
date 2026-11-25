@@ -101,15 +101,76 @@ def _st_render(ctx):
     return "页图 %d 张" % len(sizes)
 
 
+def _ocr_slot_free(n=None):
+    """ocr_api 是否还有空闲名额(只探测, 不占位)。
+
+    fetch_channels 抢名额的 wait 是 3600s: 首次调用这么等是合理的(总要等到能跑),
+    但"补取轮"再等一小时就是把整篇卡死。补取前先探测, 没空位就直接收尾走缺渠道告警。
+
+    2026-11-25: 名额数改为读 KCI_API_PARALLEL(与 pipeline.fetch_channels 的 Slots 同源)。
+    原来硬编码 3, 而 pipeline 侧可由环境变量调小 —— 沙箱里设 1 时, 这里会把"唯一槽位被占"
+    算成"还有 2 个空闲", 探测失效, 随后 fetch_channels 白等一小时(正是本函数要避免的场景)。
+    名额数统一由 crossproc.slot_n() 提供, 与 backfill/canary 同一份实现。
+    """
+    try:
+        import crossproc as _xp
+        n = max(1, int(n or _xp.slot_n()))
+        d = os.path.join(_xp.LOCK_ROOT, "ocr_api")
+        if not os.path.isdir(d):
+            return True
+        alive = sum(1 for i in range(n)
+                    if os.path.exists(os.path.join(d, "slot_%d" % i))
+                    and _xp._alive(os.path.join(d, "slot_%d" % i), 3600))
+        return alive < n
+    except Exception:
+        return True
+
+
 def _st_acquire(ctx):
+    """渠道获取 + 缺路自动补取。
+
+    为什么要在这一层重试: fetch_channels 内部三路并行、各自 except->None, 一次抖动就永久少一路。
+    2026-11-24 复现: dots 大图扫描件是文档级硬失败(已由 pipeline_io 换输入修掉), 但 paddle 的
+    502/积压、mineru 的瞬时超时都是"过一会儿就好"的, 而过去没有任何一轮补取。
+    这里退避重试缺掉的那一路; 已成功两路在 fetch_channels 里走缓存预检(不占名额、不重调 API)。
+    轮数与退避可通过 channels.json 的 acquire_retry {"rounds":1,"backoff":[30,120]} 调整; rounds=0 关闭。
+
+    2026-11-25 复审修: rounds 默认从 2 降到 1。默认 2 意味着每篇真缺渠道的文档多睡 30+120=150s,
+    并且每轮都完整重跑 fetch_channels(重新抢名额、按 paddle 1800s / mineru 7200s 重排一次队);
+    存量 2000+ 篇里某路整天挂时, 这个默认值会把批量耗时成倍放大。要更激进请在 channels.json 显式写。
+    """
     import pipeline
     pipeline.CFG = pipeline.ensure_cfg() if pipeline.CFG is None else pipeline.CFG
-    chans, src = pipeline.fetch_channels(ctx["doc"], ctx["pdf"], ctx["doc_dir"],
-                                         {"mineru": None, "dots": None, "paddle": None},
-                                         echo=ctx["log"])
+    pol = pipeline.CFG.get("acquire_retry") or {}
+    rounds = max(0, int(pol.get("rounds", 1)))
+    backoff = list(pol.get("backoff") or [30, 120])
+    chans, src = {}, {}
+    for attempt in range(rounds + 1):
+        chans, src = pipeline.fetch_channels(ctx["doc"], ctx["pdf"], ctx["doc_dir"],
+                                            {"mineru": None, "dots": None, "paddle": None},
+                                            echo=ctx["log"])
+        lack = [c for c in CH if not chans.get(c) and pipeline.channel_enabled(c)]
+        if not lack or attempt >= rounds:
+            break
+        # 先探名额再等: 名额被本地批次占满时, "睡 30s 再发现没名额"是纯浪费, 直接收尾
+        # 走缺渠道告警, 留给人工或 tools/backfill_channels.py 事后只补这一路。
+        if not _ocr_slot_free():
+            ctx["log"]("② 补取前探测: ocr_api 名额已满(本地批次在用), 放弃本轮补取")
+            break
+        wait = backoff[min(attempt, len(backoff) - 1)]
+        ctx["log"]("② 缺渠道 %s, %ds 后自动补取第 %d/%d 轮"
+                   % (", ".join(CH_ZH[c] for c in lack), wait, attempt + 1, rounds))
+        time.sleep(wait)
     got = [c for c in CH if chans.get(c)]
     ctx["chans"] = chans
-    return "已获取: " + (", ".join("%s(%s)" % (c, src.get(c, "?")) for c in got) or "无")
+    # 缺渠道过去是静默的: fetch_channels 每路都 except->None, 这里只回"已获取: …",
+    # gui_runs 记 ok=true, 事后只能靠人工发现少了一路。显式上报为 warn(不阻断下游,
+    # 两路仍可归一), 由 stages.run 写入 results[].warn 并打日志。禁用渠道不算缺失。
+    lack = [c for c in CH if c not in got and pipeline.channel_enabled(c)]
+    if lack:
+        ctx["warn"] = "缺渠道 %d/3: %s(已自动补取 %d 轮仍未拿到; 失败原因见 ② 日志, 可用 tools/backfill_channels.py 只补这一路)" % (
+            len(got), ", ".join(CH_ZH[c] for c in lack), rounds)
+    return "已获取 %d/3: %s" % (len(got), ", ".join("%s(%s)" % (CH_ZH[c], src.get(c, "?")) for c in got) or "无")
 
 
 def _st_adapt(ctx):

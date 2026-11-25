@@ -1,0 +1,1906 @@
+{
+ "corpus": "25篇四实体论文",
+ "gold": {
+  "ja": "eval/ja_gold.json",
+  "pt": "俄葡法/PT_FIELDS10.json",
+  "fr": "俄葡法/A.fr10/gold_fields.json"
+ },
+ "rules": "25 篇四实体论文: 标题/期刊/作者/机构 准确率评估(只读, 不改产物)。\n\n数据源\n  预测: 25篇四实体论文/{日语,法语,葡语}/<doc>/metadata.json\n  金标:\n    日语 eval/ja_gold.json                       (11 篇人工 GT, docs 列表)\n    葡语 俄葡法/PT_FIELDS10.json                 (10 篇, Crossref DOI + PDF 首页核对)\n    法语 俄葡法/A.fr10/gold_fields.json          (5 篇, 逐篇核对)\n\n文档配对不靠文件名, 靠 metadata.json 的 doc 字段(ja_01 -> 2025_1, pt_01 -> pt_2019-0004 ...)。\n\n判定口径(评分前固定, 未按结果放宽)\n  归一化 fold2 = NFKC + 小写 + 去重音 + 去空白/标点。\n  - 标题: fold2 完全相等。\n  - 期刊: fold2 完全相等; 否则 ratio >= 0.95(容许缩写/异体拼写)也算对。\n  - 作者: 姓名集合 fold2 后逐项比对; 集合完全相等才算对。\n  - 机构: 按各金标自身约定, 不强行统一:\n      pt 金标只记机构根名(如 \"Universidade Federal da Bahia\"), 预测是带院系地址的全串\n         -> 判据为\"根名 fold2 被某个预测串包含\";\n      ja 金标同时列日文原写与英文译写、用 \"1)\" / \"1 \" 编号标同一机构\n         -> 同编号分为一组, 组内任一变体命中即算该机构命中;\n      fr 金标是完整串 -> fold2 相等或 ratio >= 0.9。\n    集合口径: 金标每个机构都命中, 且预测没有多出来的(未匹配)机构, 该篇机构才算对。\n  一个字段的\"准确率\" = 该字段判对的篇数 / 有金标的篇数;\n  另给实体级 micro P/R/F1(条目粒度) 以反映\"部分对\"。\n\n用法:\n  py tools/eval_corpus25_accuracy.py\n  py tools/eval_corpus25_accuracy.py --json coordination/eval/corpus25_accuracy.json \\\n      --md coordination/eval/corpus25_accuracy.md\n",
+ "overall": {
+  "docs": 26,
+  "title": {
+   "ok": 20,
+   "n": 26,
+   "acc": 0.769
+  },
+  "journal": {
+   "ok": 6,
+   "n": 23,
+   "acc": 0.261
+  },
+  "authors": {
+   "ok": 8,
+   "n": 26,
+   "acc": 0.308
+  },
+  "affiliations": {
+   "ok": 4,
+   "n": 24,
+   "acc": 0.167
+  }
+ },
+ "strict_overall": {
+  "docs": 26,
+  "title": {
+   "ok": 16,
+   "n": 26,
+   "acc": 0.615
+  },
+  "journal": {
+   "ok": 4,
+   "n": 23,
+   "acc": 0.174
+  },
+  "authors": {
+   "ok": 8,
+   "n": 26,
+   "acc": 0.308
+  },
+  "affiliations": {
+   "ok": 1,
+   "n": 24,
+   "acc": 0.042
+  }
+ },
+ "by_language": {
+  "ja": {
+   "docs": 26,
+   "title": {
+    "ok": 20,
+    "n": 26,
+    "acc": 0.769
+   },
+   "journal": {
+    "ok": 6,
+    "n": 23,
+    "acc": 0.261
+   },
+   "authors": {
+    "ok": 8,
+    "n": 26,
+    "acc": 0.308
+   },
+   "affiliations": {
+    "ok": 4,
+    "n": 24,
+    "acc": 0.167
+   }
+  }
+ },
+ "docs": [
+  {
+   "lang": "ja",
+   "doc": "00022_jietaikaiyoushi_33_0_33_38",
+   "folder": "00022_jietaikaiyoushi_33_0_33_38",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "有機液体中のガスハイドレートの分解挙動評価",
+    "pred": "有機液体中のガスハイドレートの分解挙動評価",
+    "strict": true
+   },
+   "journal": {
+    "ok": null,
+    "detail": {
+     "skipped": true
+    },
+    "gold": null,
+    "pred": null,
+    "strict": null
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 4,
+     "pred": 3,
+     "matched": 2,
+     "missing": [
+      "神裕介",
+      "竹谷敏"
+     ],
+     "extra": [
+      "実験"
+     ],
+     "recall": 0.5,
+     "precision": 0.667
+    },
+    "gold": [
+     "大島基",
+     "竹谷敏",
+     "神裕介",
+     "鈴木清史"
+    ],
+    "pred": [
+     "実験",
+     "大島基",
+     "鈴木清史"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "産業技術総合研究所"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "産業技術総合研究所"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "00058_vsj_2010_0_2010_19",
+   "folder": "00058_vsj_2010_0_2010_19",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "gold-substring",
+     "ratio": 0.938
+    },
+    "gold": "浅海における爆発的噴火機構：島根半島佐波湾，中期中新世火砕岩の例",
+    "pred": "2-A01 浅海における爆発的噴火機構：島根半島佐波湾，中期中新世火砕岩の例",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "日本火山学会",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "鹿野和彦"
+    ],
+    "pred": [
+     "鹿野和彦"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "産業技術総合研究所"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "産業技術総合研究所"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "00098_jpssuppl_96_0_96_1-B-P-038",
+   "folder": "00098_jpssuppl_96_0_96_1-B-P-038",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "ratio>=0.98",
+     "ratio": 0.995
+    },
+    "gold": "3',4',7-Trihydroxyflavone inhibits NO production in LPS-activated MG6 microglial cells by suppressing the JNK-STAT1 pathway",
+    "pred": "3 ,4 -Trihydroxyflavone inhibits NO production in LPS-activated MG6 microglial cells by suppressing the JNK–STAT1 pathway",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "Proceedings for The 96th Annual Meeting of the Japanese Pharmacological Society",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 3,
+     "pred": 4,
+     "matched": 3,
+     "missing": [],
+     "extra": [
+      "labpharmacol"
+     ],
+     "recall": 1.0,
+     "precision": 0.75
+    },
+    "gold": [
+     "Tatsuhiro Akaishi",
+     "Shohei Yamamoto",
+     "Kazuho Abe"
+    ],
+    "pred": [
+     "Tatsuhiro Akaishi",
+     "Shohei Yamamoto",
+     "Kazuho Abe",
+     "Lab. Pharmacol"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "Lab. Pharmacol., Fac. Pharm., Musashino Univ."
+    ],
+    "pred": [
+     "Lab. Pharmacol., Fac. Pharm., Musashino Univ."
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "00122_pde_92_1_92_146",
+   "folder": "00122_pde_92_1_92_146",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "直腸癌・肝転移に対し内視鏡的大腸ステントおよび胆管ステントを留置した1例",
+    "pred": "直腸癌・肝転移に対し 内視鏡的大腸ステントおよび 胆管ステントを留置した1例",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Progress of Digestive Endoscopy",
+    "pred": "Progress of Digestive Endoscopy",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 2,
+     "pred": 3,
+     "matched": 0,
+     "missing": [
+      "山本龍一",
+      "橋本真典"
+     ],
+     "extra": [
+      "内視鏡的",
+      "大腸ステント",
+      "橋本真典山本龍一"
+     ],
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "gold": [
+     "橋本真典",
+     "山本龍一"
+    ],
+    "pred": [
+     "橋本真典 山本龍一",
+     "内視鏡的",
+     "大腸ステント"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "東京西徳洲会病院"
+    ],
+    "pred": [
+     "東京西徳洲会病院／消化器内科"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "00184_jalps_49_1_49_59",
+   "folder": "00184_jalps_49_1_49_59",
+   "title": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.55
+    },
+    "gold": "原発事故の被害者救済 —企業法の観点から—",
+    "pred": "原発事故の被害者救済システムについての一考察",
+    "strict": false
+   },
+   "journal": {
+    "ok": null,
+    "detail": {
+     "skipped": true
+    },
+    "gold": null,
+    "pred": null,
+    "strict": null
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 0,
+     "missing": [
+      "嶋隆弘"
+     ],
+     "extra": [
+      "松嶋隆弘"
+     ],
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "gold": [
+     "嶋隆弘"
+    ],
+    "pred": [
+     "松嶋 隆弘"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": null,
+    "detail": {
+     "skipped": true
+    },
+    "gold": [],
+    "pred": [],
+    "strict": null
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "00498_jasmin_2010s_0_2010s_0_49",
+   "folder": "00498_jasmin_2010s_0_2010s_0_49",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "戦略の形成と実行に対する一考察 - 楽しさを主題として -",
+    "pred": "戦略の形成と実行に対する一考察 - 楽しさを主題として -",
+    "strict": true
+   },
+   "journal": {
+    "ok": null,
+    "detail": {
+     "skipped": true
+    },
+    "gold": null,
+    "pred": null,
+    "strict": null
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "小森谷浩志"
+    ],
+    "pred": [
+     "小森谷 浩志"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": [
+      "† FULLHOUSE Inc."
+     ]
+    },
+    "gold": [
+     "株式会社フルハウス"
+    ],
+    "pred": [
+     "† 株式会社フルハウス",
+     "† FULLHOUSE Inc."
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "00619_jjsidre_87_12_87_1103",
+   "folder": "00619_jjsidre_87_12_87_1103",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "(独)水資源機構の最近20年間の事業展開と今後の方向",
+    "pred": "(独)水資源機構の最近 20 年間の事業展開と今後の方向",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "水土の知",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "三木秀",
+      "栗田徹"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "三木秀",
+     "栗田徹"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "水資源機構"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "水資源機構"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "00790_networkpolymer_33_1_33_34",
+   "folder": "00790_networkpolymer_33_1_33_34",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "自動車用電子材料に使われる耐熱性高分子材料",
+    "pred": "自動車用電子材料に使われる耐熱性高分子材料",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "ネットワークポリマー",
+    "pred": "「ネットワークポリマー」",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "高橋昭雄"
+    ],
+    "pred": [
+     "高橋 昭雄"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "横浜国立大学大学院工学研究院"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "横浜国立大学大学院工学研究院"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01194_jpsgaiyo_73.1_0_73.1_3206",
+   "folder": "01194_jpsgaiyo_73.1_0_73.1_3206",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "日本学術会議の物理関係資料 1",
+    "pred": "日本学術会議の物理関係資料 1",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "日本物理学会第73回年次大会概要集",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 4,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "小沼通二",
+     "菊谷英司",
+     "高岩義信",
+     "久保田明子"
+    ],
+    "pred": [
+     "小沼通二",
+     "久保田明子",
+     "菊谷英司",
+     "高岩義信"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [
+      "広島大学原爆放射線医科学研究所"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "東京都市大学",
+     "KEK",
+     "広島大学原爆放射線医科学研究所"
+    ],
+    "pred": [
+     "東京都市大，KEK A, 広島大原爆放射線医科学研究所 B",
+     "Tokyo City Univ.,  $ ^{A} $KEK,  $ ^{B} $Research Inst. for Radiation Biology and Medicine, Hiroshima Univ."
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01202_aija_75_657_75_657_2537",
+   "folder": "01202_aija_75_657_75_657_2537",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "中国地方における市町村合併に伴う公民館の再編状況とまちづくり拠点化に関する考察",
+    "pred": "中国地方における市町村合併に伴う公民館の再編状況と まちづくり拠点化に関する考察",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "日本建築学会計画系論文集",
+    "pred": "J. Archit. Plann., AIJ",
+    "strict": false
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "西野達也",
+     "神門香菜",
+     "平野吉信"
+    ],
+    "pred": [
+     "西野達也",
+     "神門香菜",
+     "平野吉信"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 3,
+     "missing": [
+      "広島市安佐南区役所農林建設部"
+     ],
+     "extra": [
+      "The reorganization of the Kominkan, Japanese social educational facilities, was started with the merger of municipalities at the Heisei era. The purpose of this paper is to clarify actual conditions and plans of the reorganization of them, and to discuss on the vision and the issues of changing them into the centers for activities to improve community environments. Documents on the web sites and the hearing investigation were held to all municipalities in the Chugoku region. Conclusions are as follows; 1. The municipalities of 53.6% in the Chugoku region will finish the reorganization of the Kominkan until 2011. 2. Five types are seen as the roles of the centers after the reorganization, including the centers for activities to improve community environments. 3. As a background of the change, there is a policy to promote the activities for community. Therefore, there is a strong possibility that the Kominkan will become the receptacle of base of the activities for community. 4. The basic form of the center is thought to consist of a place as local information hub, a place for local governing and a place for social education. 5. As issues of architectural planning the center, taking the locality into account to make form of them and effective uses of existing facilities were pointed out."
+     ]
+    },
+    "gold": [
+     "金沢大学理工研究域環境デザイン学系",
+     "広島市安佐南区役所農林建設部",
+     "広島大学大学院工学研究科"
+    ],
+    "pred": [
+     "金沢大学理工研究域環境デザイン学系 助教・博士(工学)",
+     "The reorganization of the Kominkan, Japanese social educational facilities, was started with the merger of municipalities at the Heisei era. The purpose of this paper is to clarify actual conditions and plans of the reorganization of them, and to discuss on the vision and the issues of changing them into the centers for activities to improve community environments. Documents on the web sites and the hearing investigation were held to all municipalities in the Chugoku region. Conclusions are as follows; 1. The municipalities of 53.6% in the Chugoku region will finish the reorganization of the Kominkan until 2011. 2. Five types are seen as the roles of the centers after the reorganization, including the centers for activities to improve community environments. 3. As a background of the change, there is a policy to promote the activities for community. Therefore, there is a strong possibility that the Kominkan will become the receptacle of base of the activities for community. 4. The basic form of the center is thought to consist of a place as local information hub, a place for local governing and a place for social education. 5. As issues of architectural planning the center, taking the locality into account to make form of them and effective uses of existing facilities were pointed out.",
+     "広島大学大学院工学研究科 教授・博士(工学)"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01253_kotsushi_53_0_53_KJ00010037151",
+   "folder": "01253_kotsushi_53_0_53_KJ00010037151",
+   "title": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.839
+    },
+    "gold": "国立歴史民俗博物館蔵「一番船御用留」",
+    "pred": "国立歷史民俗博物館藏 「番船御用留」",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "交通史研究",
+    "pred": "房総三州漫録",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 0,
+     "missing": [
+      "山本光正"
+     ],
+     "extra": [
+      "北関東"
+     ],
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "gold": [
+     "山本光正"
+    ],
+    "pred": [
+     "北関東"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": null,
+    "detail": {
+     "skipped": true
+    },
+    "gold": [],
+    "pred": [],
+    "strict": null
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01273_geosoc_115_8_115_8_423",
+   "folder": "01273_geosoc_115_8_115_8_423",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "gold-substring",
+     "ratio": 0.442
+    },
+    "gold": "新潟県青海地域小滝川における石灰岩転石から産出したデボン紀床板サンゴ類",
+    "pred": "新潟県青海地域小滝川における石灰岩転石から産出したデボン紀床板サンゴ類Devonian tabulate corals from limestone float in the Kotakigawa River, Omi area, Niigata Prefecture,central Japan",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "地質学雑誌",
+    "pred": "Jour. Geol. Soc. Japan",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 4,
+     "pred": 4,
+     "matched": 3,
+     "missing": [
+      "兒玉修司"
+     ],
+     "extra": [
+      "児子修司"
+     ],
+     "recall": 0.75,
+     "precision": 0.75
+    },
+    "gold": [
+     "茨木洋介",
+     "兒玉修司",
+     "保坂龍次",
+     "田沢純一"
+    ],
+    "pred": [
+     "茨木洋介",
+     "児子修司",
+     "保坂龍次",
+     "田沢純一"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 4,
+     "missing": [
+      "フォッサマグナミュージアム",
+      "長野県安曇野市"
+     ],
+     "extra": [
+      "Department of Environmental Studies, Faculty of Integrated Arts and Sciences, Hiroshima University, Higashihiroshima 739-8521, Japan",
+      "Department of Geology, Faculty of Science, Niigata University, Niigata 950-2181, Japan"
+     ]
+    },
+    "gold": [
+     "フォッサマグナミュージアム",
+     "広島大学総合科学部",
+     "長野県安曇野市",
+     "新潟大学"
+    ],
+    "pred": [
+     "$ ^{**} $ 広島大学総合科学部環境科学部門",
+     "Department of Environmental Studies, Faculty of Integrated Arts and Sciences, Hiroshima University, Higashihiroshima 739-8521, Japan",
+     "**** 新潟大学理学部地質科学科",
+     "Department of Geology, Faculty of Science, Niigata University, Niigata 950-2181, Japan"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01290_jssst_27_1_27_1_1_37",
+   "folder": "01290_jssst_27_1_27_1_1_37",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "LCDと透明弾性体の光弾性を用いたユーザインタフェース",
+    "pred": "LCDと透明弾性体の光弾性を用いた ユーザインタフェース",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "日本写真学会誌",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 4,
+     "pred": 3,
+     "matched": 0,
+     "missing": [
+      "harukomamiya",
+      "hidekikoike",
+      "kentarofukuchi",
+      "toshikisato"
+     ],
+     "extra": [
+      "可能性",
+      "摘む",
+      "福地健太郎"
+     ],
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "gold": [
+     "Toshiki Sato",
+     "Haruko Mamiya",
+     "Hideki Koike",
+     "Kentaro Fukuchi"
+    ],
+    "pred": [
+     "福地 健太郎",
+     "摘む",
+     "可能性"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [
+      "University of Electro-Communications",
+      "Japan Science and Technology Agency"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "University of Electro-Communications",
+     "Japan Science and Technology Agency"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01316_koron_70_12_70_2013-0057",
+   "folder": "01316_koron_70_12_70_2013-0057",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "プレコンシューマリサイクルポリプロピレンの高度再生技術",
+    "pred": "プレコンシューマリサイクルポリプロピレンの高度再生技術",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "gold-substring",
+     "ratio": 0.414
+    },
+    "gold": "高分子論文集",
+    "pred": "高分子論文集 (Kobunshi Ronbunshu)",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 4,
+     "missing": [
+      "開口博史"
+     ],
+     "extra": [
+      "関口博史"
+     ],
+     "recall": 0.8,
+     "precision": 0.8
+    },
+    "gold": [
+     "冨永亜矢",
+     "開口博史",
+     "中野涼子",
+     "八尾滋",
+     "高取永一"
+    ],
+    "pred": [
+     "冨永 亜矢",
+     "関口 博史",
+     "中野 涼子",
+     "八尾 滋",
+     "高取 永一"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "福岡大学工学部",
+     "東ソー分析センター"
+    ],
+    "pred": [
+     "(株) 東ソー分析センター (〠 510–8540 四日市市霞 1–8)",
+     "<sup>1</sup> 福岡大学工学部 (〠 814–0180 福岡市城南区七隈 8–19–1)"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01507_jpssuppl_WCP2018_0_WCP2018_OS-4",
+   "folder": "01507_jpssuppl_WCP2018_0_WCP2018_OS-4",
+   "title": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.341
+    },
+    "gold": "Open Innovation Strategies through Industry-Academia Alliance Partnerships",
+    "pred": "In my presentation, by introducing our recent examples of open innovation, I would like to refer to expectations toward academia research, and the role which academia and industry should play respectively from the viewpoint of industry",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "WCP2018",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "isaoteshigori"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Isao Teshigori"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "Federation of Pharmaceutical Manufacturer Associations of Japan"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "Federation of Pharmaceutical Manufacturer Associations of Japan"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01515_shinzo_42_SUPPL.2_42_S2_12",
+   "folder": "01515_shinzo_42_SUPPL.2_42_S2_12",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "心房細動に対するカテーテルアブレーション後に心室細動を生じた低心機能の1例",
+    "pred": "心房細動に対するカテーテル アブレーション後に心室細動を 生じた低心機能の1例",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "心臓",
+    "pred": "心臓",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 9,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "上西正洋",
+      "加藤律史",
+      "原幹",
+      "堀田ゆりか",
+      "小宮山伸之",
+      "松本万夫",
+      "石田仁志",
+      "西村重敬",
+      "飛梅威"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "飛梅威",
+     "松本万夫",
+     "上西正洋",
+     "石田仁志",
+     "堀田ゆりか",
+     "原幹",
+     "加藤律史",
+     "西村重敬",
+     "小宮山伸之"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "埼玉医科大学国際医療センター"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "埼玉医科大学国際医療センター"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01541_gee_55_Supplement2_55_2551",
+   "folder": "01541_gee_55_Supplement2_55_2551",
+   "title": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "胆道癌の診断と治療",
+    "pred": "東北大大学院・消化器外科学 海野 倫明",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "日本消化器内視鏡学会総会",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "海野倫明"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "海野倫明"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "東北大学大学院消化器外科学"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "東北大学大学院消化器外科学"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01641_bunsekikagaku_56_9_56_9_705",
+   "folder": "01641_bunsekikagaku_56_9_56_9_705",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "メチルパラチオン計測のための表面プラズモン共鳴イムノセンサーの開発",
+    "pred": "メチルパラチオン計測のための表面プラズモン共鳴 イムノセンサーの開発",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "分析化学",
+    "pred": "BUNSEKI KAGAKU",
+    "strict": false
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 7,
+     "pred": 7,
+     "matched": 7,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "田中真由美",
+     "阪本一平",
+     "中嶋秀",
+     "宗伸明",
+     "中野幸二",
+     "Duck-Hwa CHUNG",
+     "今任稔彦"
+    ],
+    "pred": [
+     "田中真由美",
+     "阪本 一平",
+     "中 嶋 秀",
+     "宗 伸 明",
+     "中野 幸二",
+     "Duck-Hwa CHUNG",
+     "今任 稔彦"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 3,
+     "missing": [
+      "慶尚大学校"
+     ],
+     "extra": [
+      "Graduate School of Gyeongsang National University: Chinju, Gyeongnam 660-701, Korea られる²¹²⁸）。すなわち，間接競合法では，測定対象物質のコンジュゲートをセンサーチップ上に固定化し，そこに一定濃度の抗体を含む測定対象物質（抗原）の溶液を導入する。抗体がセンサーチップ上のコンジュゲートと同一溶液内にある抗原との間で競合的に免疫反応を起こし，結果的にセンサーチップ上のコンジュゲートに分子量の大きな抗体が結合することによって変化する SPR 信号を測定するものである。"
+     ]
+    },
+    "gold": [
+     "矢部川電気工業",
+     "九州大学大学院工学研究院",
+     "慶尚大学校"
+    ],
+    "pred": [
+     "矢部川電気工業株式会社：836-0844 福岡県大牟田市浄真町11",
+     "九州大学大学院工学研究院応用化学部門：819-0395 福岡県福岡市西区元岡744",
+     "Graduate School of Gyeongsang National University: Chinju, Gyeongnam 660-701, Korea られる²¹²⁸）。すなわち，間接競合法では，測定対象物質のコンジュゲートをセンサーチップ上に固定化し，そこに一定濃度の抗体を含む測定対象物質（抗原）の溶液を導入する。抗体がセンサーチップ上のコンジュゲートと同一溶液内にある抗原との間で競合的に免疫反応を起こし，結果的にセンサーチップ上のコンジュゲートに分子量の大きな抗体が結合することによって変化する SPR 信号を測定するものである。"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01642_jsmeyamanashi_2003_0_2003_9",
+   "folder": "01642_jsmeyamanashi_2003_0_2003_9",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "超音波振動を利用したホイール溶接時の残留応力低減法の開発 (第1報, 振動伝達装置の開発)",
+    "pred": "超音波振動を利用したホイール溶接時の残留応力低減法の開発 (第1報, 振動伝達装置の開発)",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "山梨講演会講演論文集",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 5,
+     "pred": 4,
+     "matched": 0,
+     "missing": [
+      "嶺木邦彦",
+      "平井聖児",
+      "廣井徹麿",
+      "西村惟之",
+      "青木繁"
+     ],
+     "extra": [
+      "正嶺木邦彦",
+      "正廣井徹磨",
+      "正西村惟之",
+      "正青木繁"
+     ],
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "gold": [
+     "青木繁",
+     "西村惟之",
+     "廣井徹麿",
+     "平井聖児",
+     "嶺木邦彦"
+    ],
+    "pred": [
+     "正 青木 繁",
+     "正 廣井 徹磨",
+     "正 嶺木 邦彦",
+     "正 西 村 惟 之"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [
+      "都立高専",
+      "中央精機"
+     ],
+     "extra": [
+      "正 平 井 聖 児（ものつくり大学）",
+      "Shigeru Aoki, Tokyo Metropolitan College of Technology, 1-10-40 Higashi-Ohi Shinagawa-ku, Tokyo",
+      "Tadshi Nishimura, Tokyo Metropolitan College of Technology",
+      "Tetsumaro Hiroi, Tokyo Metropolitan College of Technology",
+      "Seiji Hirai, Institute of Technology",
+      "Kunihiko Mineki, Central Motor Wheel Co., Ltd."
+     ]
+    },
+    "gold": [
+     "都立高専",
+     "中央精機"
+    ],
+    "pred": [
+     "正 平 井 聖 児（ものつくり大学）",
+     "Shigeru Aoki, Tokyo Metropolitan College of Technology, 1-10-40 Higashi-Ohi Shinagawa-ku, Tokyo",
+     "Tadshi Nishimura, Tokyo Metropolitan College of Technology",
+     "Tetsumaro Hiroi, Tokyo Metropolitan College of Technology",
+     "Seiji Hirai, Institute of Technology",
+     "Kunihiko Mineki, Central Motor Wheel Co., Ltd."
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01700_jsapmeeting_2021.1_0_2021.1_2200",
+   "folder": "01700_jsapmeeting_2021.1_0_2021.1_2200",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "DNAアプタマー修飾グラフェンを用いたインフルエンザウイルスの電気的検出",
+    "pred": "DNA アプタマー修飾グラフェンを用いた インフルエンザウイルスの電気的検出",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "第68回応用物理学会春季学術講演会 講演予稿集",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 5,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "佐々木一慧",
+      "前橋兼三",
+      "武末泰菜",
+      "池袋一典",
+      "生田昂"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "武末泰菜",
+     "生田昂",
+     "佐々木一慧",
+     "池袋一典",
+     "前橋兼三"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [
+      "東京農工大学"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "東京農工大学"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01821_jvss_2021_0_2021_2Ea10S",
+   "folder": "01821_jvss_2021_0_2021_2Ea10S",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Ag(111)上の高密度O2単分子層の原子間力顕微鏡観察",
+    "pred": "Ag(111)上の高密度 o 2 単分子層の原子間力顕微鏡観察",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "2021年日本表面真空学会学術講演会",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "木村光男",
+     "杉本宜昭"
+    ],
+    "pred": [
+     "木村 光男",
+     "杉本 宜昭"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": [
+      "<sup>1</sup>The University of Tokyo"
+     ]
+    },
+    "gold": [
+     "東京大学大学院新領域創成科学研究科"
+    ],
+    "pred": [
+     "$ ^{1} $東京大学大学院新領域創成科学研究科",
+     "<sup>1</sup>The University of Tokyo"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "01822_jajls_22_1_22_267",
+   "folder": "01822_jajls_22_1_22_267",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "gold-substring",
+     "ratio": 0.714
+    },
+    "gold": "『発話冒頭における言語要素の語順と相互行為』",
+    "pred": "伊藤翼斗（著） 『発話冒頭における言語要素の語順と相互行為』 大阪大学出版会，2018",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.154
+    },
+    "gold": "社会言語科学",
+    "pred": "発話冒頭における言語要素の語順と相互行為",
+    "strict": false
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "林誠"
+    ],
+    "pred": [
+     "林誠"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": [
+      "Makoto HAYASHI (Nagoya University"
+     ]
+    },
+    "gold": [
+     "名古屋大学"
+    ],
+    "pred": [
+     "林 誠（名古屋大学）",
+     "Makoto HAYASHI (Nagoya University"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "2020.3_0_2020.3_181",
+   "folder": "2020.3_0_2020.3_181",
+   "title": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.355
+    },
+    "gold": "個別分散型空調機の近似特性式の提案と実運用データを用いたパラメータ同定",
+    "pred": "個別分散型空調機の近似特性式の提案と実運用データを用いたパラメタ同定Proposing approximate characteristic formula of the VRF multi-split air-conditioning systemand parameter identification using actual operation data",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "空気調和・衛生工学会大会学術講演論文集",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 7,
+     "pred": 5,
+     "matched": 2,
+     "missing": [
+      "中曽康寿",
+      "亀谷茂樹",
+      "千賀匡悟",
+      "西岡真稔",
+      "鍋島美奈子"
+     ],
+     "extra": [
+      "中曽康壽",
+      "員鍋島",
+      "美奈子"
+     ],
+     "recall": 0.286,
+     "precision": 0.4
+    },
+    "gold": [
+     "鍋島美奈子",
+     "桐山哲也",
+     "中尾正喜",
+     "西岡真稔",
+     "中曽康寿",
+     "亀谷茂樹",
+     "千賀匡悟"
+    ],
+    "pred": [
+     "員鍋島",
+     "美奈子",
+     "中尾 正喜",
+     "桐山 哲也",
+     "中曽 康壽"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 3,
+     "missing": [
+      "三菱重工エアコンディショニング"
+     ],
+     "extra": [
+      "$ ^{1} $Osaka City University  $ ^{2} $ Mitsubishi Heavy Industries Thermal Systems, Ltd",
+      "$ ^{3} $Tokyo University of Marine Science and Technology"
+     ]
+    },
+    "gold": [
+     "大阪市立大学",
+     "三菱重工エアコンディショニング",
+     "東京海洋大学"
+    ],
+    "pred": [
+     "非会員 桐山 哲也 (当時 大阪市立大学",
+     "正会員 西岡 真稔 (大阪市立大学",
+     "正会員○鍋島 美奈子 (大阪市立大学",
+     "技術フェロー 中尾 正喜 (大阪市立大学",
+     "正会員 中曽 康壽 (大阪市立大学",
+     "正会員 亀谷 茂樹 (東京海洋大学",
+     "$ ^{1} $Osaka City University  $ ^{2} $ Mitsubishi Heavy Industries Thermal Systems, Ltd",
+     "$ ^{3} $Tokyo University of Marine Science and Technology"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "49_10_49_KJ00003522507",
+   "folder": "49_10_49_KJ00003522507",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "屋久島の河川の水質調査から分かる世界遺産登録区域（西部林道）の特徴",
+    "pred": "屋久島の河川の水質調査から分かる世界遺産登録 区域（西部林道）の特徴",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "gold-substring",
+     "ratio": 0.769
+    },
+    "gold": "化学と教育",
+    "pred": "化学と教育 49巻",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 2,
+     "pred": 5,
+     "matched": 2,
+     "missing": [],
+     "extra": [
+      "亜熱帯",
+      "屋久島は",
+      "照葉樹林帯"
+     ],
+     "recall": 1.0,
+     "precision": 0.4
+    },
+    "gold": [
+     "山本勝博",
+     "中井精一"
+    ],
+    "pred": [
+     "山本 勝博",
+     "中井 精一",
+     "屋久島は",
+     "亜熱帯",
+     "照葉樹林帯"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [
+      "大阪府教育センター",
+      "美原町立さつき野小学校"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "大阪府教育センター",
+     "美原町立さつき野小学校"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "51_3+4_51_3+4_21",
+   "folder": "51_3+4_51_3+4_21",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Proteomic identification of oxidative-stress-reporting biomarkers differentially secreted from human neuroblastoma SH-SY5Y cells",
+    "pred": "Proteomic identification of oxidative-stress-reporting biomarkers differentially secreted from human neuroblastoma SH-SY5Y cells",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.0
+    },
+    "gold": "J Electrophoresis",
+    "pred": null,
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 4,
+     "pred": 5,
+     "matched": 4,
+     "missing": [],
+     "extra": [
+      "summary"
+     ],
+     "recall": 1.0,
+     "precision": 0.8
+    },
+    "gold": [
+     "Tosifusa Toda",
+     "Megumi Nakamura",
+     "Hiraku Morisawa",
+     "Mikako Hirota"
+    ],
+    "pred": [
+     "Tosifusa Toda",
+     "Megumi Nakamura",
+     "Hiraku Morisawa",
+     "Mikako Hirota",
+     "SUMMARY"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "Tokyo Metropolitan Institute of Gerontology",
+     "Teikyo Heisei University"
+    ],
+    "pred": [
+     "Research Team for Molecular Biomarkers, Tokyo Metropolitan Institute of Gerontology.",
+     "Faculty of Pharmaceutical Sciences, Teikyo Heisei University."
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "74_0_74_1PM042",
+   "folder": "74_0_74_1PM042",
+   "title": {
+    "ok": false,
+    "detail": {
+     "rule": "mismatch",
+     "ratio": 0.571
+    },
+    "gold": "健常高齢者の認知機能 (2) 想起課題における3年間の変化",
+    "pred": "健常高齢者の認知機能",
+    "strict": false
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "日心第74回大会",
+    "pred": "日心第 74 回大会",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 5,
+     "pred": 7,
+     "matched": 4,
+     "missing": [
+      "大神仙子"
+     ],
+     "extra": [
+      "変化",
+      "大神優子",
+      "認知加齢"
+     ],
+     "recall": 0.8,
+     "precision": 0.571
+    },
+    "gold": [
+     "鈴木宏幸",
+     "佐久間尚子",
+     "安永正史",
+     "呉田陽一",
+     "大神仙子"
+    ],
+    "pred": [
+     "変化",
+     "鈴木宏幸",
+     "佐久間尚子",
+     "安永正史",
+     "呉田陽一",
+     "大神優子",
+     "認知加齢"
+    ],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 4,
+     "missing": [
+      "中央大学大学院",
+      "東京都健康長寿医療センター研究所",
+      "昭和大学",
+      "和洋女子大学"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "中央大学大学院",
+     "東京都健康長寿医療センター研究所",
+     "昭和大学",
+     "和洋女子大学"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  }
+ ],
+ "unmatched_pred_dirs": [],
+ "no_gold": []
+}

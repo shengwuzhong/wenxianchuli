@@ -1,0 +1,13 @@
+{
+  "task": "T-20261125-JP-LANG",
+  "reviewer": "deepseek",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true
+  },
+  "notes": "Integrator 自审。判据为'看到仮名才判日文'(>=8 个且占脚本字符 >=2%), 纯汉字日文仍落中文的边界已写进注释; 韩/中/英/混合原用例行为不变, test_pipeline 新增日文用例后 124 通过(30 skip)。"
+}

@@ -1,0 +1,1119 @@
+{
+ "docs": [
+  {
+   "doc": "2025_1",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
+     "pred": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Shallow subsurface structure of the Obitoke fault in the eastern marginal faults of the Nara basin based on ultra-rapid stacking ground penetrating radar survey and arrayed boring analysis",
+     "pred": "Shallow subsurface structure of the Obitoke fault in the eastern marginal faults of the Nara basin based on ultra-rapid stacking ground penetrating radar survey and arrayed boring analysis",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "活断層研究",
+     "pred": "活断層研究",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2025,
+     "pred": 2025,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": "63",
+     "pred": 63,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": null,
+     "pred": null,
+     "ok": true,
+     "evaluable": false
+    },
+    "pages": {
+     "gold": "1-17",
+     "pred": "1-17",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 5,
+     "pred_n": 5,
+     "recall": 0.8,
+     "hit": 4
+    },
+    "affiliations": {
+     "gold_n": 7,
+     "pred_n": 5,
+     "recall": 0.5714,
+     "hit": 4
+    },
+    "keywords": {
+     "gold_n": 4,
+     "pred_n": 4,
+     "recall": 1.0,
+     "hit": 4
+    },
+    "abstract": {
+     "gold_len": 0,
+     "pred_len": 0,
+     "evaluable": false
+    },
+    "abstract_en": {
+     "gold_len": 1396,
+     "pred_len": 1396,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 34,
+     "pred_n": 35,
+     "recall": 1.0,
+     "title_ok": 0.9118,
+     "author_ok": 1.0,
+     "matched": 34
+    }
+   },
+   "scale": {
+    "body_chars": 22938,
+    "citation_spans": 43,
+    "datasets": 0,
+    "funding": 1,
+    "software": 1
+   }
+  },
+  {
+   "doc": "40_10569",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "脳卒中の病型ごとの急性期から回復期までの実態調査 —熊本脳卒中地域連携パスの9年間のデータを用いて—",
+     "pred": "脳卒中の病型ごとの急性期から回復期までの実態調査 —熊本脳卒中地域連携パスの9年間のデータを用いて—",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Survey of stroke types in acute hospitals and Kaifukuki rehabilitation wards: nine years of Kumamoto Stroke Liaison Critical Pathway data",
+     "pred": "Survey of stroke types in acute hospitals and Kaifukuki rehabilitation wards: nine years of Kumamoto Stroke Liaison Critical Pathway data",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "脳卒中",
+     "pred": "脳卒中",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2018,
+     "pred": 2018,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 40,
+     "pred": 40,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": null,
+     "pred": null,
+     "ok": true,
+     "evaluable": false
+    },
+    "pages": {
+     "gold": "343-349",
+     "pred": "343-349",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 12,
+     "pred_n": 12,
+     "recall": 1.0,
+     "hit": 12
+    },
+    "affiliations": {
+     "gold_n": 2,
+     "pred_n": 2,
+     "recall": 1.0,
+     "hit": 2
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 0,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 366,
+     "pred_len": 365,
+     "ratio": 0.9939,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 995,
+     "pred_len": 995,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 19,
+     "pred_n": 19,
+     "recall": 1.0,
+     "title_ok": 0.8947,
+     "author_ok": 1.0,
+     "matched": 19
+    }
+   },
+   "scale": {
+    "body_chars": 4992,
+    "citation_spans": 44,
+    "datasets": 0,
+    "funding": 0,
+    "software": 0
+   }
+  },
+  {
+   "doc": "40_10588",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "経過中に脳梗塞とたこつぼ型心筋症を併発した3症例",
+     "pred": "経過中に脳梗塞とたこつぼ型心筋症を併発した3症例",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Takotsubo cardiomyopathy around the onset of acute ischemic stroke",
+     "pred": "Takotsubo cardiomyopathy around the onset of acute ischemic stroke",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "脳卒中",
+     "pred": "脳卒中",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2018,
+     "pred": 2018,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 40,
+     "pred": 40,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": null,
+     "pred": null,
+     "ok": true,
+     "evaluable": false
+    },
+    "pages": {
+     "gold": "382-387",
+     "pred": "382-387",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 10,
+     "pred_n": 10,
+     "recall": 1.0,
+     "hit": 10
+    },
+    "affiliations": {
+     "gold_n": 3,
+     "pred_n": 0,
+     "recall": 0.0,
+     "hit": 0
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 0,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 397,
+     "pred_len": 0,
+     "ratio": 0.0,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 1339,
+     "pred_len": 1339,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 20,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 3970,
+    "citation_spans": 42,
+    "datasets": 0,
+    "funding": 0,
+    "software": 0
+   }
+  },
+  {
+   "doc": "42_103",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "デジタル遠隔病理診断の現在と将来 — 地域病院での取り組みから見えるもの",
+     "pred": "デジタル遠隔病理診断の現在と将来 — 地域病院での取り組みから見えるもの",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Present and future of digital telepathology – what can be seen from the initiatives of a community hospital",
+     "pred": "Present and future of digital telepathology – what can be seen from the initiatives of a community hospital",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "診断病理",
+     "pred": "診断病理",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2025,
+     "pred": 2025,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 42,
+     "pred": 42,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": 2,
+     "pred": 2,
+     "ok": true,
+     "evaluable": true
+    },
+    "pages": {
+     "gold": "103-115",
+     "pred": "103-115",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 1,
+     "pred_n": 1,
+     "recall": 1.0,
+     "hit": 1
+    },
+    "affiliations": {
+     "gold_n": 2,
+     "pred_n": 1,
+     "recall": 0.5,
+     "hit": 1
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 0,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 251,
+     "pred_len": 0,
+     "ratio": 0.0,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 1062,
+     "pred_len": 50,
+     "ratio": 0.0817,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 19,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 9456,
+    "citation_spans": 13,
+    "datasets": 0,
+    "funding": 0,
+    "software": 0
+   }
+  },
+  {
+   "doc": "42_185",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "唾液腺細胞の可塑性解析 ーマウスモデルを用いた実験的考察ー",
+     "pred": "唾液腺細胞の可塑性解析 ーマウスモデルを用いた実験的考察ー",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Analysis of cellular plasticity in salivary glands using mouse models",
+     "pred": "Analysis of cellular plasticity in salivary glands using mouse models",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "診断病理",
+     "pred": "診断病理",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2025,
+     "pred": 2025,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 42,
+     "pred": 42,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": 3,
+     "pred": 3,
+     "ok": true,
+     "evaluable": true
+    },
+    "pages": {
+     "gold": "185-191",
+     "pred": "185-191",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 1,
+     "pred_n": 1,
+     "recall": 1.0,
+     "hit": 1
+    },
+    "affiliations": {
+     "gold_n": 2,
+     "pred_n": 1,
+     "recall": 0.5,
+     "hit": 1
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 8,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 232,
+     "pred_len": 232,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 1083,
+     "pred_len": 1083,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 18,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 6627,
+    "citation_spans": 25,
+    "datasets": 0,
+    "funding": 0,
+    "software": 0
+   }
+  },
+  {
+   "doc": "42_93",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "膜性腎症の発症メカニズム —原因抗原と IgG4 関連自己免疫疾患としての考察—",
+     "pred": "膜性腎症の発症メカニズム —原因抗原と IgG4 関連自己免疫疾患としての考察—",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Pathogenesis of membranous nephropathy : implications of causative podocyte-associated antigens and IgG4-mediated autoimmune disease",
+     "pred": "Pathogenesis of membranous nephropathy : implications of causative podocyte-associated antigens and IgG4-mediated autoimmune disease",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "診断病理",
+     "pred": "診断病理",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2025,
+     "pred": 2025,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 42,
+     "pred": 42,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": 2,
+     "pred": 2,
+     "ok": true,
+     "evaluable": true
+    },
+    "pages": {
+     "gold": "93-102",
+     "pred": "93-102",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 3,
+     "pred_n": 3,
+     "recall": 1.0,
+     "hit": 3
+    },
+    "affiliations": {
+     "gold_n": 2,
+     "pred_n": 1,
+     "recall": 0.5,
+     "hit": 1
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 8,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 469,
+     "pred_len": 469,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 1257,
+     "pred_len": 1257,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 49,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 9531,
+    "citation_spans": 53,
+    "datasets": 0,
+    "funding": 0,
+    "software": 1
+   }
+  },
+  {
+   "doc": "43_10814",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "くも膜下出血急性期患者における stress index の検討",
+     "pred": "くも膜下出血急性期患者における stress index の検討",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Assessment of stress index in patients with subarachnoid hemorrhage of acute phase",
+     "pred": "Assessment of stress index in patients with subarachnoid hemorrhage of acute phase",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "脳卒中",
+     "pred": "脳卒中",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2021,
+     "pred": 2021,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 43,
+     "pred": 43,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": null,
+     "pred": null,
+     "ok": true,
+     "evaluable": false
+    },
+    "pages": {
+     "gold": "201-205",
+     "pred": "201-205",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 7,
+     "pred_n": 7,
+     "recall": 1.0,
+     "hit": 7
+    },
+    "affiliations": {
+     "gold_n": 2,
+     "pred_n": 2,
+     "recall": 1.0,
+     "hit": 2
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 0,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 399,
+     "pred_len": 399,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 1140,
+     "pred_len": 1140,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 8,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 5171,
+    "citation_spans": 31,
+    "datasets": 0,
+    "funding": 0,
+    "software": 2
+   }
+  },
+  {
+   "doc": "52_230302",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
+     "pred": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "High-pressure and high-temperature neutron diffraction experiments of Si-bearing iron deuteride with hcp structure",
+     "pred": "High-pressure and high-temperature neutron diffraction experiments of Si-bearing iron deuteride with hcp structure",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "岩石鉱物科学",
+     "pred": "岩石鉱物科学",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2023,
+     "pred": 2023,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 52,
+     "pred": 52,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": null,
+     "pred": null,
+     "ok": true,
+     "evaluable": false
+    },
+    "pages": {
+     "gold": "1-7",
+     "pred": "1-7",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 2,
+     "pred_n": 2,
+     "recall": 1.0,
+     "hit": 2
+    },
+    "affiliations": {
+     "gold_n": 2,
+     "pred_n": 1,
+     "recall": 0.5,
+     "hit": 1
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 8,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 0,
+     "pred_len": 0,
+     "evaluable": false
+    },
+    "abstract_en": {
+     "gold_len": 1216,
+     "pred_len": 1216,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 43,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 8215,
+    "citation_spans": 38,
+    "datasets": 0,
+    "funding": 0,
+    "software": 0
+   }
+  },
+  {
+   "doc": "52_230725",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "表面形状観察のための高分解能走査電子顕微鏡法",
+     "pred": "表面形状観察のための高分解能走査電子顕微鏡法",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "High-resolution scanning electron microscopy to observe surface morphology",
+     "pred": "High-resolution scanning electron microscopy to observe surface morphology",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "岩石鉱物科学",
+     "pred": "岩石鉱物科学",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2023,
+     "pred": 2023,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": 52,
+     "pred": 52,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": null,
+     "pred": null,
+     "ok": true,
+     "evaluable": false
+    },
+    "pages": {
+     "gold": "1-7",
+     "pred": "1-7",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 1,
+     "pred_n": 1,
+     "recall": 1.0,
+     "hit": 1
+    },
+    "affiliations": {
+     "gold_n": 2,
+     "pred_n": 1,
+     "recall": 0.5,
+     "hit": 1
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 8,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 0,
+     "pred_len": 0,
+     "evaluable": false
+    },
+    "abstract_en": {
+     "gold_len": 721,
+     "pred_len": 721,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 7,
+     "pred_n": 7,
+     "recall": 1.0,
+     "title_ok": 0.7143,
+     "author_ok": 1.0,
+     "matched": 7
+    }
+   },
+   "scale": {
+    "body_chars": 11440,
+    "citation_spans": 8,
+    "datasets": 0,
+    "funding": 0,
+    "software": 0
+   }
+  },
+  {
+   "doc": "5_55",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "アプタマー技術による大規模疾患プロテオミクス",
+     "pred": "アプタマー技術による大規模疾患プロテオミクス",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Large-scale Disease Proteomics by Aptamer Technology",
+     "pred": "Large-scale Disease Proteomics by Aptamer Technology",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "Proteome Letters",
+     "pred": "Proteome Letters",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2020,
+     "pred": 2020,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": "5",
+     "pred": 5,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": "2",
+     "pred": 2,
+     "ok": true,
+     "evaluable": true
+    },
+    "pages": {
+     "gold": "55-63",
+     "pred": "55-63",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 3,
+     "pred_n": 3,
+     "recall": 1.0,
+     "hit": 3
+    },
+    "affiliations": {
+     "gold_n": 4,
+     "pred_n": 4,
+     "recall": 1.0,
+     "hit": 4
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 8,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 386,
+     "pred_len": 386,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 783,
+     "pred_len": 783,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 33,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 6060,
+    "citation_spans": 32,
+    "datasets": 2,
+    "funding": 0,
+    "software": 0
+   }
+  },
+  {
+   "doc": "9_1",
+   "exists": true,
+   "fields": {
+    "title": {
+     "gold": "LC-MS/MS によるがん主要メタボローム絶対定量系の構築と 代謝解析への応用",
+     "pred": "LC-MS/MS によるがん主要メタボローム絶対定量系の構築と 代謝解析への応用",
+     "ok": true,
+     "evaluable": true
+    },
+    "title_en": {
+     "gold": "Development and Application of LC-MS/MS Method for Determination of Major Metabolites Intra/Extra Cultured Cell Lines",
+     "pred": "Development and Application of LC-MS/MS Method for Determination of Major Metabolites Intra/Extra Cultured Cell Lines",
+     "ok": true,
+     "evaluable": true
+    },
+    "journal": {
+     "gold": "Proteome Letters",
+     "pred": "Proteome Letters",
+     "ok": true,
+     "evaluable": true
+    },
+    "year": {
+     "gold": 2024,
+     "pred": 2024,
+     "ok": true,
+     "evaluable": true
+    },
+    "volume": {
+     "gold": "9",
+     "pred": 9,
+     "ok": true,
+     "evaluable": true
+    },
+    "issue": {
+     "gold": "1",
+     "pred": 1,
+     "ok": true,
+     "evaluable": true
+    },
+    "pages": {
+     "gold": "1-11",
+     "pred": "1-11",
+     "ok": true,
+     "evaluable": true
+    },
+    "authors": {
+     "gold_n": 6,
+     "pred_n": 6,
+     "recall": 1.0,
+     "hit": 6
+    },
+    "affiliations": {
+     "gold_n": 3,
+     "pred_n": 3,
+     "recall": 1.0,
+     "hit": 3
+    },
+    "keywords": {
+     "gold_n": 0,
+     "pred_n": 0,
+     "recall": null,
+     "hit": 0
+    },
+    "abstract": {
+     "gold_len": 434,
+     "pred_len": 434,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "abstract_en": {
+     "gold_len": 1279,
+     "pred_len": 1279,
+     "ratio": 1.0,
+     "evaluable": true
+    },
+    "references": {
+     "gold_n": 0,
+     "pred_n": 22,
+     "recall": null,
+     "title_ok": null,
+     "author_ok": null,
+     "matched": 0
+    }
+   },
+   "scale": {
+    "body_chars": 12955,
+    "citation_spans": 42,
+    "datasets": 0,
+    "funding": 1,
+    "software": 0
+   }
+  }
+ ],
+ "agg": {
+  "title": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 11,
+   "mean": 1.0
+  },
+  "title_en": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 11,
+   "mean": 1.0
+  },
+  "journal": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 11,
+   "mean": 1.0
+  },
+  "year": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 11,
+   "mean": 1.0
+  },
+  "volume": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 11,
+   "mean": 1.0
+  },
+  "issue": {
+   "evaluable_docs": 5,
+   "full_hit_docs": 5,
+   "mean": 1.0
+  },
+  "pages": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 11,
+   "mean": 1.0
+  },
+  "authors": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 10,
+   "mean": 0.9818
+  },
+  "affiliations": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 4,
+   "mean": 0.6429
+  },
+  "keywords": {
+   "evaluable_docs": 1,
+   "full_hit_docs": 1,
+   "mean": 1.0
+  },
+  "abstract": {
+   "evaluable_docs": 8,
+   "full_hit_docs": 6,
+   "mean": 0.7492
+  },
+  "abstract_en": {
+   "evaluable_docs": 11,
+   "full_hit_docs": 10,
+   "mean": 0.9165
+  },
+  "references": {
+   "evaluable_docs": 3,
+   "full_hit_docs": 3,
+   "mean": 1.0
+  }
+ },
+ "scale": {
+  "body_chars": {
+   "total": 101355,
+   "docs_nonzero": 11,
+   "docs": 11
+  },
+  "citation_spans": {
+   "total": 371,
+   "docs_nonzero": 11,
+   "docs": 11
+  },
+  "datasets": {
+   "total": 2,
+   "docs_nonzero": 1,
+   "docs": 11
+  },
+  "funding": {
+   "total": 2,
+   "docs_nonzero": 2,
+   "docs": 11
+  },
+  "software": {
+   "total": 4,
+   "docs_nonzero": 3,
+   "docs": 11
+  }
+ },
+ "n_docs": 11
+}

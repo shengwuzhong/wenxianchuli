@@ -52,7 +52,8 @@ $git = 'D:\workbuddy\resources\vendor\PortableGit\cmd\git.exe'
 | --- | --- | --- |
 | DeepSeek | `.worktrees/deepseek` | `agent/deepseek/main` |
 | WorkBuddy | `.worktrees/workbuddy` | `agent/workbuddy/main` |
-| Trae CN | `.worktrees/trae` | `agent/trae/main` |
+
+> Trae CN 已于 2026-11-25 弃用，`.worktrees/trae` 与 `agent/trae/*` 分支由 DeepSeek 接管。
 
 PowerShell 示例：
 
@@ -72,7 +73,7 @@ $env:REPO_ROOT  = Join-Path $main '.worktrees\deepseek'
 | `<worktree>/uploads` | Junction | `<main>/uploads` |
 | `<worktree>/channels.local.json` | HardLink | `<main>/channels.local.json` |
 
-- 三个工具看到同一份 `out/`、`uploads/`；
+- 两个工具看到同一份 `out/`、`uploads/`；
 - **同一时刻只允许一个** `pipeline.py` / `webapp.py` 写 `out/`；
 - 不要删除/移动 worktree 里的 `out`、`uploads` 链接；不要 `git clean -fdx`；
 - `channels.local.json` 原地编辑会同步三处；如果编辑器“替换文件”，链接会断，改完检查 `LinkType`；

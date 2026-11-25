@@ -1,0 +1,78 @@
+{
+ "task": "T-20261124-CHANNEL-CANARY",
+ "kind": "pre-change backup (工作区改动前的内容, 取自 git)",
+ "base_commit": "2fff0b08ef2e5e58f71f76a277d8ce044b39b82b",
+ "when": "2026-11-25T15:01:21+08:00",
+ "note": "备份取的是改动前的版本(git show HEAD:<path>), 不是当时已带改动的工作区",
+ "files": {
+  "channels.json": {
+   "copy": "channels.json",
+   "bytes": 3291,
+   "sha256": "3cb99d1849dc03fa8caa747b59d5706af7939e820ad99663ca7727e2e1174648",
+   "from": "git show 2fff0b0:channels.json"
+  },
+  "coordination/tasks/T-20261124-CHANNEL-CANARY.json": {
+   "copy": "coordination__tasks__T-20261124-CHANNEL-CANARY.json",
+   "bytes": 3276,
+   "sha256": "82c9129aaa5f1bff32726f5bca886f3021fb231789af5c7b3349a9c8846e2288",
+   "from": "git show 2fff0b0:coordination/tasks/T-20261124-CHANNEL-CANARY.json"
+  },
+  "crossproc.py": {
+   "copy": "crossproc.py",
+   "bytes": 6723,
+   "sha256": "2d5469fedeba90cc72aca434c1f98e188e167d5240b7d5cdc8816964aa3a474c",
+   "from": "git show 2fff0b0:crossproc.py"
+  },
+  "gui.py": {
+   "copy": "gui.py",
+   "bytes": 84405,
+   "sha256": "80ea0419980f73256142f7aed2c2676b95f510e983ea5c33c0218b745a1b8514",
+   "from": "git show 2fff0b0:gui.py"
+  },
+  "pipeline.py": {
+   "copy": "pipeline.py",
+   "bytes": 27304,
+   "sha256": "ff8e8a23fe6cf53fbf4644b023e8e3840eab146ea7a13132a0253afae14f8b42",
+   "from": "git show 2fff0b0:pipeline.py"
+  },
+  "stages.py": {
+   "copy": "stages.py",
+   "bytes": 36158,
+   "sha256": "15d6d00d934538b360180ab01ae30afe2ac03b5f3d75a664e2dc42ced6f076d3",
+   "from": "git show 2fff0b0:stages.py"
+  },
+  "test_pipeline.py": {
+   "copy": "test_pipeline.py",
+   "bytes": 108674,
+   "sha256": "415abc9a1ed48bdb8f5b50046d0a8c6db5628bac9fee15c5b9657fb6a0ea782d",
+   "from": "git show 2fff0b0:test_pipeline.py"
+  },
+  "tools/backfill_channels.py": {
+   "copy": "tools__backfill_channels.py",
+   "bytes": 25417,
+   "sha256": "ac06a7f018fcb221f3360799beecbd97c3e166b0c20a3c651f85fa351d080de9",
+   "from": "git show 2fff0b0:tools/backfill_channels.py"
+  },
+  "tools/canary.py": {
+   "copy": "tools__canary.py",
+   "bytes": 13568,
+   "sha256": "46cc1da5bb10302028a315cca4ab16d67ff0730c7c60de577097b3b9854a6c8e",
+   "from": "git show 2fff0b0:tools/canary.py"
+  },
+  "webapp.py": {
+   "copy": "webapp.py",
+   "bytes": 41840,
+   "sha256": "b471eed71d49dd7904aba5017460e3b2dd7bbf6cf009f1fb74de55c57b1034c5",
+   "from": "git show 2fff0b0:webapp.py"
+  },
+  "workbench_runner.py": {
+   "copy": "workbench_runner.py",
+   "bytes": 13398,
+   "sha256": "5f0612b5d5e83aab8aaf52572e7702606aa74b2992fb030f7ccf1d40d63647ee",
+   "from": "git show 2fff0b0:workbench_runner.py"
+  },
+  "coordination/patches/T-20261124-CHANNEL-CANARY-webapp-rescue.patch": {
+   "state": "deleted_in_worktree"
+  }
+ }
+}

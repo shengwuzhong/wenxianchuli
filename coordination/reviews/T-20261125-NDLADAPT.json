@@ -1,0 +1,13 @@
+{
+  "task": "T-20261125-NDLADAPT",
+  "reviewer": "deepseek",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true
+  },
+  "notes": "Integrator 自审 + 执行方 handoff 复核。核心不变量已确认: merged 数组仍只含 CH 三家且独立排序, ndl 只进 channels 字段, 冻结的 unify.py 未改, 已有 unified/ 不重算(52_230725 A/B 7 页 sha256 逐字节相同)。unittest 124 通过(30 skip), compileall 通过。跨 owner: pipeline_io.py 属 WorkBuddy, 需其复审确认(handoff 亦标注); viewer.py 原属 trae, 已随 2026-11-25 接管转 deepseek。若 WorkBuddy 否决 pipeline_io.py 的 __ndl/同路径短路两处, 回退该文件不影响其余渠道。"
+}

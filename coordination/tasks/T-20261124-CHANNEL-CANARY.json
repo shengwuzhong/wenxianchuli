@@ -1,0 +1,72 @@
+{
+ "id": "T-20261124-CHANNEL-CANARY",
+ "title": "渠道稳定化: 开工前体检(canary) + 缺渠道不算完成 + 大件上传兜底",
+ "priority": "P0",
+ "owner": "deepseek",
+ "status": "review",
+ "depends_on": [],
+ "allowed_files": [
+  "tools/canary.py",
+  "tools/backfill_channels.py",
+  "gui.py",
+  "workbench_runner.py",
+  "pipeline_io.py",
+  "merge_out.py",
+  "stages.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "viewer.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/deepseek/T-20261124-CHANNEL-CANARY",
+ "base_commit": "a2bd985",
+ "note": "pipeline_io.py / gui.py / workbench_runner.py 的 owner 是 WorkBuddy(见 AGENTS.md §2), 本次为救火与 P0 稳定化由 Integrator 直接改动, 需 WorkBuddy 复审; viewer.py 的未提交改动属 T-20261123-VIEWER-TRUNC(owner trae), 与本 task 无关。2026-11-25 review 后又补了一轮口径统一与四处缺陷修复(commit 2), 新增 5 条单测。",
+ "changes": [
+  "tools/canary.py: 新增三渠道开工前体检(固定样本真调用, 输出红绿灯/失败环节/报告 json, 有红灯退出码 1)",
+  "pipeline_io.py: dots 可预览判据改为'拿到预览图即继续'(服务端 state 改回 null 造成的假阴性, 60 篇曾被误判)",
+  "pipeline_io.py: fetch_dots_api 增加'超大文件上传断链'兜底(>20MB 换重渲染输入重试一次)",
+  "merge_out.py: merged/ 由 rmtree 重建改为原地覆写(批量补跑累计删除触发宿主批量删除保护, 进程被 kill)",
+  "stages.py: acquire 缺渠道告警 + 自动补取(退避重试, 名额忙不空等)",
+  "gui.py / workbench_runner.py: ok 收紧为'阶段成功且三渠道齐', 新增 missing_channels 字段",
+  "tools/backfill_channels.py: 新增(只补缺的一路, 复用缓存, --redraw-only / --max-upload-mb)",
+  "[11-25 review 后] pipeline.py: channel_enabled / channel_present / channel_status / run_outcome 收敛为单一判据源, gui/workbench/backfill/stages 全部改为调用(禁用渠道不再算缺)",
+  "[11-25] gui.py: 文件系统真值'缺渠道'优先于'失败'; 状态筛选新增'缺渠道'档位",
+  "[11-25] stages.py: _ocr_slot_free 读 KCI_API_PARALLEL; 补取改为先探名额再退避(不再睡完才发现没名额)",
+  "[11-25] pipeline_io.py: dots 预览判据抽成纯函数 _dots_preview_usable, 便于单测钉住",
+  "[11-25] canary: 产物路径用 os.walk 的 dirpath(避免假红灯); 样本缺失降级黄灯并写明; 表头对齐",
+  "[11-25] backfill: 更正 pdf_from_pages 里已作废的'页面 pt 尺寸'说法",
+  "[11-25 复审后 WorkBuddy 修] pipeline.py: channel_status/channel_enabled 在 cfg 省略时主动 ensure_cfg —— 原来读模块级 CFG, 而 GUI/工作台/backfill 都没先初始化, '禁用渠道不算缺'在三个入口同时失效",
+  "[11-25 复审后 WorkBuddy 修] pipeline.run_outcome 加 ran_acquire: 本次没跑 acquire 时缺渠道不计入 ok, 免得单独重跑 m3/index 被记成缺渠道失败",
+  "[11-25 复审后 WorkBuddy 修] crossproc.slot_n() 收敛名额数, pipeline/stages/backfill/canary 四处同源(后两处原来写死 3)",
+  "[11-25 复审后 WorkBuddy 修] acquire_retry 默认 rounds 2->1 并写进 channels.json: 默认 2 时每篇真缺渠道多睡 150s 且重排一次队",
+  "[11-25 复审后 WorkBuddy 修] webapp.py rescue_scan 改走 pipeline.channel_status(原来的待应用补丁作废删除), 与其余入口同一判据"
+ ],
+ "acceptance": [
+  "tools/canary.py --full 三样本 × 三渠道跑通并产出 reports/canary/<ts>.json(实测 417s, 瓶颈 mineru 排队; 渠道并行)",
+  "渠道缺一路时 gui_runs.jsonl 记 ok=false 且 missing_channels 非空",
+  "unittest test_pipeline/test_webapp_rescue/test_workbench_runner/test_workbench_state/test_stages_optional/test_front_roles -> 124 通过(30 skip)",
+  "存量 1900/1903 篇三渠道(仅 00838/00722/01534 因 mineru 服务端拒收超长文件缺一路)"
+ ],
+ "review": {
+  "file": "coordination/reviews/T-20261124-CHANNEL-CANARY.json",
+  "reviewer": "workbuddy",
+  "verdict": "approve_with_fixes",
+  "fixes_applied": ["F1", "F2", "F3", "F4", "F5"],
+  "post_fix_tests": "128 通过(30 skip), 含新增 4 条: channel_status 省略 cfg 必须装载配置 / run_outcome 不因未跑 acquire 判失败 / slot_n 单一来源 / webapp rescue 必须问 channel_status",
+  "measured_20261125_1420": "完成态 2293 篇(out 1249 + zones/zone_b 1044), 缺一路 18 篇(paddle 15, mineru 3; 00722 在 zones/zone_b); 逐篇比对 pages 与 raw 页数, 0 篇页数不足",
+  "note": "acceptance 第 4 条的 1900/1903 是 11-24 的快照, 与 11-25 实测不符, 保留原文并在此注明"
+ },
+ "handoff_to": "workbuddy",
+ "created_at": "2026-11-24T06:50:00+00:00",
+ "updated_at": "2026-11-25T15:05:00+00:00"
+}

@@ -620,8 +620,10 @@ def _rescue_mark(doc, now):
 
 
 def rescue_scan():
-    r"""失败渠道兜底补跑: out\<doc> 已有 index.html 但某渠道既无 raw\<ch> 也无 raw\<ch>_api
-    (渠道从未成功获取), 且 uploads 里 PDF 还在 -> 自动重跑该文档。
+    r"""失败渠道兜底补跑: out\<doc> 已有 index.html 但仍有渠道没拿到(启用的那几路)
+    -> 自动重跑该文档。判据走 pipeline.channel_status, 与 GUI/工作台/backfill 同一份实现:
+    既认 raw\<ch> 与 raw\<ch>_api 两种布局, 也尊重 xxx_api.enabled(false 不算缺 —— 停用某路
+    是正常运维, 不能因此对每篇反复补跑, 白烧 RESCUE_MAX_TRIES 熔断额度)。
     重跑走缓存: 成功渠道秒回, 只重取缺失渠道; 产物快照同步刷新。一次只补一个, 防并发重跑。
     熔断: 同一文档 10 分钟内不重复补跑, 累计 3 次后停止并提示人工处理。"""
     global _LAST_RESCUE_SCAN
@@ -633,15 +635,14 @@ def rescue_scan():
         docs = os.listdir(OUT)
     except OSError:
         return
+    import pipeline   # 局部导入: 免得 webapp 启动即拉起整条 OCR 链路
     for d in sorted(docs):
         dd = os.path.join(OUT, d)
         if not os.path.isdir(dd) or d.startswith("_"):
             continue
         if not os.path.exists(os.path.join(dd, "index.html")):
             continue  # 还没跑过的文档由 watch_uploads 的正常路径处理
-        miss = [ch for ch in ("mineru", "dots", "paddle")
-                if not os.path.exists(os.path.join(dd, "raw", ch))
-                and not os.path.exists(os.path.join(dd, "raw", ch + "_api"))]
+        miss = pipeline.channel_status(dd)["missing"]
         if not miss:
             with RESCUE_LOCK:
                 RESCUE_GUARD.pop(d, None)  # 已补齐, 清掉熔断计数
