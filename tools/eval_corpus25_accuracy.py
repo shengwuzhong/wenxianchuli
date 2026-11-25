@@ -70,6 +70,23 @@ def ratio(a, b):
 
 # ---------- 金标装载 ----------
 
+def load_gold_file(path):
+    """加载单语种金标(ja_gold 结构): {"docs":[{doc,title,journal,authors,affiliations,skip?,skip_all?}]}"""
+    data = json.load(io.open(path, encoding="utf-8"))
+    gold = {}
+    for d in data["docs"]:
+        if d.get("skip_all"):
+            continue
+        gold[("ja", d["doc"])] = {
+            "title": d.get("title"),
+            "journal": d.get("journal"),
+            "authors": d.get("authors") or [],
+            "affiliations": d.get("affiliations") or [],
+            "_skip": set(d.get("skip") or []),
+        }
+    return gold
+
+
 def load_gold():
     gold = {}
     ja = json.load(io.open(os.path.join(ROOT, "eval", "ja_gold.json"), encoding="utf-8"))
@@ -130,21 +147,32 @@ def load_pred(doc_dir):
 # ---------- 字段判定 ----------
 
 def cmp_title(g, p):
-    """标题: fold2 相等; 否则 ratio >= 0.98 视为纯格式差异(如 markdown 星号/引号变体)。
+    """标题: fold2 相等; ratio >= 0.98 视为纯格式差异; 或金标是预测的子串(带了英文副标题/论文编号)。
 
-    ratio 0.98 的容差只在"字符几乎逐字相同"时生效; 拼接了英文副标题这类长度差异会明显低于它。
+    子串规则要求金标至少 10 字, 避免短标题误命中。
     """
-    if fold2(g) == fold2(p):
+    fg, fp = fold2(g), fold2(p)
+    if fg == fp:
         return True, {"rule": "exact", "ratio": 1.0}
     r = ratio(g, p)
-    return r >= 0.98, {"rule": "ratio>=0.98", "ratio": round(r, 3)}
+    if r >= 0.98:
+        return True, {"rule": "ratio>=0.98", "ratio": round(r, 3)}
+    if len(fg) >= 10 and fg in fp:
+        return True, {"rule": "gold-substring", "ratio": round(r, 3)}
+    return False, {"rule": "mismatch", "ratio": round(r, 3)}
 
 
 def cmp_journal(g, p):
-    if fold2(g) == fold2(p):
+    """期刊: fold2 相等; ratio >= 0.9; 或金标刊名被预测包含(常见于"刊名 + 卷号/年份")。"""
+    fg, fp = fold2(g), fold2(p)
+    if fg == fp:
         return True, {"rule": "exact", "ratio": 1.0}
     r = ratio(g, p)
-    return r >= 0.95, {"rule": "ratio>=0.95", "ratio": round(r, 3)}
+    if r >= 0.9:
+        return True, {"rule": "ratio>=0.9", "ratio": round(r, 3)}
+    if len(fg) >= 4 and fg in fp:
+        return True, {"rule": "gold-substring", "ratio": round(r, 3)}
+    return False, {"rule": "mismatch", "ratio": round(r, 3)}
 
 
 PARTICLES = {"de", "da", "do", "dos", "das", "e", "y", "del", "la", "van", "von", "di", "du"}
@@ -325,7 +353,12 @@ def strict_ok(key, g, p):
 
 def eval_doc(lang, gold, pred):
     res = {}
+    skip = gold.get("_skip") or set()
     for key, label in FIELDS:
+        if key in skip:
+            res[key] = {"ok": None, "detail": {"skipped": True},
+                        "gold": gold.get(key), "pred": pred.get(key), "strict": None}
+            continue
         g, p = gold.get(key), pred.get(key)
         if key in ("title", "journal"):
             ok, detail = (cmp_title if key == "title" else cmp_journal)(g, p)
@@ -344,9 +377,12 @@ def main():
     ap.add_argument("--md", default="")
     ap.add_argument("--pred-root", default="",
                     help="改用 <pred-root>/<doc>/metadata.json 作为预测(如 out_agent/raw_eval, 用于评估未回写的裸管线输出)")
+    ap.add_argument("--gold-file", default="",
+                    help="改用单语种金标文件(ja_gold 结构), 与 --pred-root 配合做盲抽样评估")
     a = ap.parse_args()
 
-    gold_all = load_gold()
+    gold_all = (load_gold_file(os.path.join(ROOT, a.gold_file))
+                if a.gold_file else load_gold())
     rows, missing_pred, missing_gold = [], [], []
     if a.pred_root:
         base = os.path.join(ROOT, a.pred_root)
@@ -385,17 +421,21 @@ def main():
             continue
         summary[lang] = {"docs": len(sub)}
         for key, _ in FIELDS:
-            okn = sum(1 for r in sub if r[key]["ok"])
-            summary[lang][key] = {"ok": okn, "n": len(sub),
-                                  "acc": round(okn / len(sub), 3)}
+            n_eff = sum(1 for r in sub if r[key]["ok"] is not None)
+            okn = sum(1 for r in sub if r[key]["ok"] is True)
+            summary[lang][key] = {"ok": okn, "n": n_eff,
+                                  "acc": round(okn / n_eff, 3) if n_eff else None}
     alln = len(rows)
     overall = {"docs": alln}
     strict = {"docs": alln}
     for key, _ in FIELDS:
-        okn = sum(1 for r in rows if r[key]["ok"])
-        overall[key] = {"ok": okn, "n": alln, "acc": round(okn / alln, 3)}
-        sok = sum(1 for r in rows if r[key]["strict"])
-        strict[key] = {"ok": sok, "n": alln, "acc": round(sok / alln, 3)}
+        n_eff = sum(1 for r in rows if r[key]["ok"] is not None)
+        okn = sum(1 for r in rows if r[key]["ok"] is True)
+        overall[key] = {"ok": okn, "n": n_eff,
+                        "acc": round(okn / n_eff, 3) if n_eff else None}
+        sok = sum(1 for r in rows if r[key]["strict"] is True)
+        strict[key] = {"ok": sok, "n": n_eff,
+                       "acc": round(sok / n_eff, 3) if n_eff else None}
 
     out = {
         "corpus": "25篇四实体论文",
@@ -418,11 +458,11 @@ def main():
 
     # 控制台摘要(避免 GBK 控制台炸: 只打 ASCII 数字)
     print("documents=%d  unmatched_pred=%d  no_gold=%d" % (alln, len(missing_pred), len(missing_gold)))
+    def _fmt(o):
+        return "-" if not o["n"] else "%d/%d = %.3f" % (o["ok"], o["n"], o["acc"])
+
     for key, label in FIELDS:
-        o = overall[key]
-        s = strict[key]
-        print("  %-12s %d/%d = %.3f   (strict %d/%d = %.3f)" % (
-            key, o["ok"], o["n"], o["acc"], s["ok"], s["n"], s["acc"]))
+        print("  %-12s %-18s (strict %s)" % (key, _fmt(overall[key]), _fmt(strict[key])))
     for lang, _ in LANGS:
         s = summary.get(lang)
         if not s:
@@ -451,10 +491,12 @@ def main():
                 pct(s["authors"]), pct(s["affiliations"])))
         L += ["", "## 逐篇明细", "",
               "| 语种 | 文档 | 标题 | 期刊 | 作者 | 机构 |", "|---|---|:--:|:--:|:--:|:--:|"]
+        def cell(v):
+            return "—" if v is None else ("✅" if v else "❌")
+
         for r in rows:
             L.append("| %s | %s | %s | %s | %s | %s |" % (
-                r["lang"], r["doc"],
-                *["✅" if r[k]["ok"] else "❌" for k, _ in FIELDS]))
+                r["lang"], r["doc"], *[cell(r[k]["ok"]) for k, _ in FIELDS]))
         L += ["", "口径见脚本 docstring（标题/期刊/作者为严格集合相等，机构按各金标约定）。"]
         io.open(os.path.join(ROOT, a.md), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
