@@ -1,6 +1,7 @@
-# 三工具协作规则（AGENTS.md）
+# 协作规则（DeepSeek + WorkBuddy）
 
-> 适用工具：**DeepSeek（本会话，Integrator）**、**WorkBuddy**、**Trae CN**。
+> 适用工具：**DeepSeek（本会话，Integrator）**、**WorkBuddy**。**Trae CN 已于 2026-11-25 弃用**，
+> 其文件与 worktree 由 DeepSeek 接管（见 §2 末）。
 > 每个工具在新会话开始时必须先读本文件，再读 `coordination/README.md`。
 > 基线：`c5e8fcc` / tag `baseline-2026-11-12`。不要改写基线历史。
 
@@ -10,8 +11,8 @@
 
 ## 1. 运行模式
 
-- **推荐：同一 Git 仓库 + 三个 worktree**
-  - `.worktrees/deepseek`、`.worktrees/workbuddy`、`.worktrees/trae`；
+- **推荐：同一 Git 仓库 + 两个 worktree**
+  - `.worktrees/deepseek`、`.worktrees/workbuddy`（`.worktrees/trae` 已停用）；
   - 每个工具只在自己的 worktree 里编辑；
   - 通过 `agent/<tool>/...` 分支合并，Integrator 合并到 `main`。
 - **兜底：字面同一目录**
@@ -30,7 +31,9 @@
 | --- | --- | --- |
 | DeepSeek | `.worktrees/deepseek` | `agent/deepseek/main` |
 | WorkBuddy | `.worktrees/workbuddy` | `agent/workbuddy/main` |
-| Trae CN | `.worktrees/trae` | `agent/trae/main` |
+
+> **2026-11-25 起 Trae CN 弃用**：`.worktrees/trae` 与其 `agent/trae/*` 分支、文件所有权
+> 全部由 Integrator（DeepSeek）接管，见 §2 末。协作方只剩 DeepSeek 与 WorkBuddy 两个。
 
 每个工具只打开自己的工作树。PowerShell 示例：
 
@@ -53,7 +56,7 @@ $env:REPO_ROOT  = Join-Path $main '.worktrees\deepseek'
 
 因此：
 
-- 三个工具看到的是**同一份** `out/` 与 `uploads/`；
+- 两个工具看到的是**同一份** `out/` 与 `uploads/`（trae 已弃用）；
 - **同一时刻只允许一个** `pipeline.py` / `webapp.py` 写 `out/`（用 `RUN.lock` 或人工协调）；
 - 不要删除/移动 worktree 里的 `out`、`uploads` 链接；不要 `git clean -fdx`；
 - `channels.local.json` 是硬链接：原地编辑三处同步；如果编辑器“替换文件”，链接会断，改完检查 `LinkType`；
@@ -95,11 +98,14 @@ $env:REPO_ROOT  = Join-Path $main '.worktrees\deepseek'
 | `requirements.txt`、`.gitignore`、`.gitattributes`、`.github/**` | 工程配置 |
 | `docs/**`、`README*.md`、`PROJECT_ONBOARDING.md` | 文档（如需改，先与 WorkBuddy 协调） |
 
-### Trae CN
+### Trae CN（2026-11-25 弃用，已由 DeepSeek 接管）
+
+Trae 停止参与协作；其 worktree `.worktrees/trae`、`agent/trae/*` 分支与下列文件现由
+Integrator（DeepSeek）维护。接管时 trae 工作树是干净的（无未提交改动），历史分支保留只读。
 
 | 文件 | 说明 |
 | --- | --- |
-| `viewer.py` | 单渠道/1:3 查看器 |
+| `viewer.py` | 单渠道/1:3 查看器（含长文本不截断、ndl 第 4 列；见 T-20261125-NDLADAPT） |
 | `start.bat`、`start.sh` | 启动包装 |
 | 新增静态资源（如 `static/**`、`templates/**`） | 前端资源 |
 

@@ -1,0 +1,170 @@
+diff --git a/gui.py b/gui.py
+index 13bbbc2..36c9334 100644
+--- a/gui.py
++++ b/gui.py
+@@ -684,7 +684,7 @@ class App(tk.Tk):
+         ttk.Label(viewbar, text="语言").pack(side="left", padx=(8, 0))
+         self.lang_filter_var = tk.StringVar(value="全部")
+         lang_box = ttk.Combobox(viewbar, textvariable=self.lang_filter_var, width=7, state="readonly",
+-                                values=("全部", "韩文", "中文", "英文", "混合", "未知"))
++                                values=("全部", "韩文", "中文", "日文", "英文", "混合", "未知"))
+         lang_box.pack(side="left", padx=4)
+         lang_box.bind("<<ComboboxSelected>>", lambda _ev: self._apply_view())
+         self.entity_view = tk.BooleanVar(value=False)
+diff --git a/qc.py b/qc.py
+index ec3bd76..cd9cc4c 100644
+--- a/qc.py
++++ b/qc.py
+@@ -27,6 +27,10 @@ QC_ONE_OF = (("citation_spans", "引文句"), ("footnote_refs", "脚注"))   # 
+ 
+ _BODY_CACHE = {}     # doc -> (summary_mtime, 正文是否达标, 正文主导语种)
+ 
++# 日文仮名（平假名/片假名/长音/半角片假名）。汉字由中日共用，不能单独区分日文，
++# 因此必须有仮名证据才把正文判为日文；纯汉字日文仍会落在“中文”，这是已知边界。
++_JP_KANA_RE = re.compile(u"[\u3041-\u3096\u309d-\u309f\u30a1-\u30fa\u30fc\uff66-\uff9f]")
++
+ 
+ def clear_cache(doc=None):
+     if doc is None:
+@@ -61,7 +65,7 @@ def _body_stats(doc, dd):
+     hit = _BODY_CACHE.get(doc)
+     if hit and hit[0] == mt:
+         return hit[1], hit[2]
+-    counts = {"韩文": 0, "中文": 0, "英文": 0}
++    counts = {"韩文": 0, "日文": 0, "中文": 0, "英文": 0}
+     total, udir = 0, os.path.join(dd, "unified")
+     if os.path.isdir(udir):
+         for f in os.listdir(udir):
+@@ -79,6 +83,8 @@ def _body_stats(doc, dd):
+                 for ch in u.get("main_text") or "":
+                     if u"\uac00" <= ch <= u"\ud7a3":
+                         counts["韩文"] += 1
++                    elif _JP_KANA_RE.match(ch):
++                        counts["日文"] += 1
+                     elif ("\u3400" <= ch <= "\u4dbf" or "\u4e00" <= ch <= "\u9fff"
+                           or "\uf900" <= ch <= "\ufaff"):
+                         counts["中文"] += 1
+@@ -88,14 +94,19 @@ def _body_stats(doc, dd):
+     n_chars = sum(counts.values())
+     if n_chars >= 20:
+         top = max(counts, key=counts.get)
+-        lang = top if counts[top] / float(n_chars) >= 0.60 else "混合"
++        # 日文正文常是“汉字多、仮名少”；只看 top 会误成中文/混合。
++        # 8 个仮名且占全部脚本字符 >=2% 即判日文；纯汉字/中文不受影响。
++        if counts["日文"] >= 8 and counts["日文"] / float(n_chars) >= 0.02:
++            lang = "日文"
++        else:
++            lang = top if counts[top] / float(n_chars) >= 0.60 else "混合"
+     ok = total >= 500
+     _BODY_CACHE[doc] = (mt, ok, lang)
+     return ok, lang
+ 
+ 
+ def language_of(doc, dd):
+-    """非参考文献页 Text 块的主导文字: 韩文/中文/英文/混合/未知。"""
++    """非参考文献页 Text 块的主导文字: 韩文/日文/中文/英文/混合/未知。"""
+     return _body_stats(doc, dd)[1]
+ 
+ 
+diff --git a/test_pipeline.py b/test_pipeline.py
+index 7a31384..e4e10a5 100644
+--- a/test_pipeline.py
++++ b/test_pipeline.py
+@@ -871,6 +871,7 @@ class QcLanguageTest(unittest.TestCase):
+         cases = [
+             ("韩文", "이것은 한국어로 작성된 본문입니다. " * 20),
+             ("中文", "这是一段用于研究中国历史的中文正文。" * 20),
++            ("日文", "これは日本語の研究本文です。目的と方法を説明します。" * 20),
+             ("英文", "This is an English body for historical research. " * 20),
+             ("混合", "한국어 본문 中文正文 English body"),
+         ]
+diff --git a/viewer.py b/viewer.py
+index 73957a4..24155ec 100644
+--- a/viewer.py
++++ b/viewer.py
+@@ -1486,6 +1486,20 @@ def _wbadge(msgs):
+             % (html.escape(u"；".join(msgs), quote=True), html.escape(u"；".join(msgs))))
+ 
+ 
++def _meta_longtext(text, limit, esc):
++    """长字段不再硬截断(2026-11-23, T-20261123-VIEWER-TRUNC)。
++
++    旧实现 title[:90]/[:120]、affiliations[:110]/[:160] 会把长题名/长机构串直接
++    切没, 看起来像"没抽全"。现在: limit 以内全显; 超过则给可展开全文,
++    摘要里明确标注"全文 N 字", 不再无声丢字。
++    """
++    text = str(text or "")
++    if len(text) <= limit:
++        return esc(text)
++    return ('<details class="mfd"><summary>%s…(全文 %d 字, 点击展开)</summary>'
++            '<div class="mft">%s</div></details>' % (esc(text[:limit]), len(text), esc(text)))
++
++
+ def _meta_cell(meta, pno, audit=None, choices=None):
+     """metadata 面板(方案A): 只列落在本页(pno, 1 基)的字段——原图×本页字段对照。
+     每行 lv 色条=置信, data-u=unified uid(点击钉住该块的证据遮罩/闪共识框)。
+@@ -1520,12 +1534,12 @@ def _meta_cell(meta, pno, audit=None, choices=None):
+     t = meta.get("title") or {}
+     if t.get("value") and (t.get("page") or 1) == pno:
+         grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"), t.get("uid"),
+-                                 dot(0) + "<b>%s</b> " % L["title"] + esc(t["value"][:90]))))
++                                 dot(0) + "<b>%s</b> " % L["title"] + esc(t["value"]))))
+     te = meta.get("title_en") or {}
+     if te.get("value") and (te.get("page") or 1) == pno:
+         grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"), te.get("uid"),
+                                  dot(0) + "<b>%s</b> " % L["title_en"] + _wbadge(W.get("title_en"))
+-                                 + esc(te["value"][:90]))))
++                                 + esc(te["value"]))))
+     aus = [a for a in (meta.get("authors") or []) if (a.get("page") or 1) == pno]
+     if aus:
+         rows = []
+@@ -1536,14 +1550,14 @@ def _meta_cell(meta, pno, audit=None, choices=None):
+             if a.get("role"):
+                 nm += " [%s]" % a["role"]
+             af = a.get("affiliation") or ""
+-            rows.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(af[:40])))
++            rows.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(af)))
+         grp.append(("题录", row("mid", aus[0].get("uid"),
+                                  dot(0) + "<b>%s</b>" % L["authors"] + _wbadge(W.get("authors"))
+                                  + "<table>%s</table>" % "".join(rows))))
+     affs = meta.get("affiliations") or []
+     if pno == 1 and affs:
+         grp.append(("题录", row("mid", None, dot(0) + "<b>%s</b> " % L["affiliations"]
+-                                 + esc(" / ".join(affs)[:110]))))
++                                 + _meta_longtext(" / ".join(affs), 110, esc))))
+     # 字段有值也不代表抽对: 作者 0 人(本页无行可挂)单独出一行“待复核”
+     if pno == 1 and W.get("authors") and not (meta.get("authors") or []):
+         grp.append(("题录", row("warn", None, dot(0) + "<b>%s</b> " % L["authors"]
+@@ -1765,12 +1779,12 @@ def _meta_overview(meta, audit=None):
+     t = meta.get("title") or {}
+     if t.get("value"):
+         grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"), _p1_uid(t),
+-                                 dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"][:120]))))
++                                 dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
+     te = meta.get("title_en") or {}
+     if te.get("value"):
+         grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"), _p1_uid(te),
+                                  dot() + "<b>%s</b>" % L["title_en"] + _wbadge(W.get("title_en")) + " "
+-                                 + _pg_hint(te) + esc(te["value"][:120]))))
++                                 + _pg_hint(te) + esc(te["value"]))))
+     aus = meta.get("authors") or []
+     if aus:
+         trs = []
+@@ -1780,7 +1794,7 @@ def _meta_overview(meta, audit=None):
+                 nm += " (%s)" % a["roman"]
+             if a.get("role"):
+                 nm += " [%s]" % a["role"]
+-            trs.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc((a.get("affiliation") or "")[:48])))
++            trs.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(a.get("affiliation") or "")))
+         grp.append(("题录", row("mid", aus[0].get("uid"),
+                                  dot() + "<b>%s %d 人</b>" % (L["authors"], len(aus)) + _wbadge(W.get("authors"))
+                                  + "<table>%s</table>" % "".join(trs))))
+@@ -1789,7 +1803,7 @@ def _meta_overview(meta, audit=None):
+     affs = meta.get("affiliations") or []
+     if affs:
+         grp.append(("题录", row("mid", None, dot() + "<b>%s %d 个</b> " % (L["affiliations"], len(affs))
+-                                 + esc(" / ".join(affs)[:160]))))
++                                 + _meta_longtext(" / ".join(affs), 160, esc))))
+     # —— 来源(--stage issue: 本篇期刊/年/卷/期/页) ——
+     for k in ("journal", "journal_en", "year", "volume", "issue", "pages"):
+         f = meta.get(k) or {}

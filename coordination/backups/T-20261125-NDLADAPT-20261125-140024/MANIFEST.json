@@ -1,0 +1,66 @@
+{
+ "backup_id": "T-20261125-NDLADAPT-20261125-140024",
+ "created": "2026-11-25 14:00:25",
+ "purpose": "接入 NDLOCR-Lite 作为第 4 渠道(不改冻结文件 unify.py)前的可回退存档",
+ "git": {
+  "head": "f16544da2e0b52363cce6b9dd509de0f85e70cd3",
+  "branch": "agent/deepseek/T-20261124-CHANNEL-CANARY"
+ },
+ "pre_existing_dirty": [
+  "gui.py",
+  "qc.py",
+  "test_pipeline.py",
+  "viewer.py"
+ ],
+ "note": "viewer.py 存档的是工作区当前内容(含他人未提交改动), 回退必须用本备份副本, 不得用 git checkout",
+ "items": [
+  {
+   "path": "pipeline_io.py",
+   "exists": true,
+   "backup": "pipeline_io.py",
+   "bytes": 55394,
+   "sha256": "9217a646324a32c93e0564a4d231d95a4deda6b6bdd84f189523536b034b57ec",
+   "mtime": "2026-11-25 09:08:53"
+  },
+  {
+   "path": "merge_out.py",
+   "exists": true,
+   "backup": "merge_out.py",
+   "bytes": 13209,
+   "sha256": "a384d6885b5c7a8b6de9fbadbc363e9ecf2404aa11de15eac5f67594910094c5",
+   "mtime": "2026-11-24 10:10:58"
+  },
+  {
+   "path": "pipeline.py",
+   "exists": true,
+   "backup": "pipeline.py",
+   "bytes": 27304,
+   "sha256": "ff8e8a23fe6cf53fbf4644b023e8e3840eab146ea7a13132a0253afae14f8b42",
+   "mtime": "2026-11-25 09:11:11"
+  },
+  {
+   "path": "viewer.py",
+   "exists": true,
+   "backup": "viewer.py",
+   "bytes": 127039,
+   "sha256": "43e4ace3a3114007b69e5e9db8f779000b955d246b2be52867ad2f14c8bcbb68",
+   "mtime": "2026-11-23 15:49:38"
+  },
+  {
+   "path": "unify.py",
+   "exists": true,
+   "backup": "unify.py",
+   "bytes": 29460,
+   "sha256": "4cb891be1e560a5cc83217e32d5a7a3d7e14eec06bc14c445c6b513657ea31ea",
+   "mtime": "2026-11-13 15:50:14"
+  },
+  {
+   "path": "channels.json",
+   "exists": true,
+   "backup": "channels.json",
+   "bytes": 3380,
+   "sha256": "222a7741f7d030b0ef0943fce3490e9b1fa77146091ec1e76dd0dae27074b7e8",
+   "mtime": "2026-11-17 09:29:48"
+  }
+ ]
+}
