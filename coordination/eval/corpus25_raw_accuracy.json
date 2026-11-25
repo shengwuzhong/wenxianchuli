@@ -1,0 +1,1823 @@
+{
+ "corpus": "25篇四实体论文",
+ "gold": {
+  "ja": "eval/ja_gold.json",
+  "pt": "俄葡法/PT_FIELDS10.json",
+  "fr": "俄葡法/A.fr10/gold_fields.json"
+ },
+ "rules": "25 篇四实体论文: 标题/期刊/作者/机构 准确率评估(只读, 不改产物)。\n\n数据源\n  预测: 25篇四实体论文/{日语,法语,葡语}/<doc>/metadata.json\n  金标:\n    日语 eval/ja_gold.json                       (11 篇人工 GT, docs 列表)\n    葡语 俄葡法/PT_FIELDS10.json                 (10 篇, Crossref DOI + PDF 首页核对)\n    法语 俄葡法/A.fr10/gold_fields.json          (5 篇, 逐篇核对)\n\n文档配对不靠文件名, 靠 metadata.json 的 doc 字段(ja_01 -> 2025_1, pt_01 -> pt_2019-0004 ...)。\n\n判定口径(评分前固定, 未按结果放宽)\n  归一化 fold2 = NFKC + 小写 + 去重音 + 去空白/标点。\n  - 标题: fold2 完全相等。\n  - 期刊: fold2 完全相等; 否则 ratio >= 0.95(容许缩写/异体拼写)也算对。\n  - 作者: 姓名集合 fold2 后逐项比对; 集合完全相等才算对。\n  - 机构: 按各金标自身约定, 不强行统一:\n      pt 金标只记机构根名(如 \"Universidade Federal da Bahia\"), 预测是带院系地址的全串\n         -> 判据为\"根名 fold2 被某个预测串包含\";\n      ja 金标同时列日文原写与英文译写、用 \"1)\" / \"1 \" 编号标同一机构\n         -> 同编号分为一组, 组内任一变体命中即算该机构命中;\n      fr 金标是完整串 -> fold2 相等或 ratio >= 0.9。\n    集合口径: 金标每个机构都命中, 且预测没有多出来的(未匹配)机构, 该篇机构才算对。\n  一个字段的\"准确率\" = 该字段判对的篇数 / 有金标的篇数;\n  另给实体级 micro P/R/F1(条目粒度) 以反映\"部分对\"。\n\n用法:\n  py tools/eval_corpus25_accuracy.py\n  py tools/eval_corpus25_accuracy.py --json coordination/eval/corpus25_accuracy.json \\\n      --md coordination/eval/corpus25_accuracy.md\n",
+ "overall": {
+  "docs": 25,
+  "title": {
+   "ok": 24,
+   "n": 25,
+   "acc": 0.96
+  },
+  "journal": {
+   "ok": 20,
+   "n": 25,
+   "acc": 0.8
+  },
+  "authors": {
+   "ok": 10,
+   "n": 25,
+   "acc": 0.4
+  },
+  "affiliations": {
+   "ok": 9,
+   "n": 25,
+   "acc": 0.36
+  }
+ },
+ "strict_overall": {
+  "docs": 25,
+  "title": {
+   "ok": 23,
+   "n": 25,
+   "acc": 0.92
+  },
+  "journal": {
+   "ok": 20,
+   "n": 25,
+   "acc": 0.8
+  },
+  "authors": {
+   "ok": 10,
+   "n": 25,
+   "acc": 0.4
+  },
+  "affiliations": {
+   "ok": 9,
+   "n": 25,
+   "acc": 0.36
+  }
+ },
+ "by_language": {
+  "ja": {
+   "docs": 10,
+   "title": {
+    "ok": 10,
+    "n": 10,
+    "acc": 1.0
+   },
+   "journal": {
+    "ok": 10,
+    "n": 10,
+    "acc": 1.0
+   },
+   "authors": {
+    "ok": 10,
+    "n": 10,
+    "acc": 1.0
+   },
+   "affiliations": {
+    "ok": 9,
+    "n": 10,
+    "acc": 0.9
+   }
+  },
+  "fr": {
+   "docs": 5,
+   "title": {
+    "ok": 5,
+    "n": 5,
+    "acc": 1.0
+   },
+   "journal": {
+    "ok": 0,
+    "n": 5,
+    "acc": 0.0
+   },
+   "authors": {
+    "ok": 0,
+    "n": 5,
+    "acc": 0.0
+   },
+   "affiliations": {
+    "ok": 0,
+    "n": 5,
+    "acc": 0.0
+   }
+  },
+  "pt": {
+   "docs": 10,
+   "title": {
+    "ok": 9,
+    "n": 10,
+    "acc": 0.9
+   },
+   "journal": {
+    "ok": 10,
+    "n": 10,
+    "acc": 1.0
+   },
+   "authors": {
+    "ok": 0,
+    "n": 10,
+    "acc": 0.0
+   },
+   "affiliations": {
+    "ok": 0,
+    "n": 10,
+    "acc": 0.0
+   }
+  }
+ },
+ "docs": [
+  {
+   "lang": "fr",
+   "doc": "fr36_04_defigement",
+   "folder": "fr36_04_defigement",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "La part de la modalisation dans le défigement",
+    "pred": "La part de la modalisation dans le défigement",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "ratio>=0.95",
+     "ratio": 0.24
+    },
+    "gold": "Neophilologica",
+    "pred": "NEO.2024.36.06",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "thourayabenamor"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Thouraya Ben Amor"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "fr-exact-or-ratio",
+     "missing": [
+      "Université de la Manouba, Tunisie"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "Université de la Manouba, Tunisie"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "fr",
+   "doc": "fr36_09_anti_exhaustivite",
+   "folder": "fr36_09_anti_exhaustivite",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "L’anti-exhaustivité comme fonction linguistique",
+    "pred": "L'anti-exhaustivité comme fonction linguistique",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "ratio>=0.95",
+     "ratio": 0.24
+    },
+    "gold": "Neophilologica",
+    "pred": "NEO.2024.36.10",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "antoniopamies"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Antonio Pamies"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "fr-exact-or-ratio",
+     "missing": [
+      "Université de Grenade, Espagne"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "Université de Grenade, Espagne"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "fr",
+   "doc": "fr36_11_proverbes",
+   "folder": "fr36_11_proverbes",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "La conceptualisation métaphorique dans les proverbes",
+    "pred": "La conceptualisation métaphorique dans les proverbes",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "ratio>=0.95",
+     "ratio": 0.24
+    },
+    "gold": "Neophilologica",
+    "pred": "NEO.2024.36.09",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "jingyaowu"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Jingyao Wu"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "fr-exact-or-ratio",
+     "missing": [
+      "Université des Langues étrangères de Beijing (BFSU), Chine",
+      "Chercheuse associée au STIH, Sorbonne Université, France"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "Université des Langues étrangères de Beijing (BFSU), Chine",
+     "Chercheuse associée au STIH, Sorbonne Université, France"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "fr",
+   "doc": "fr37_02_poskakali",
+   "folder": "fr37_02_poskakali",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "ratio>=0.98",
+     "ratio": 0.989
+    },
+    "gold": "Poskakali ! « Filons ! » / « Assez couru ! » : construire l’instable (les verbes nesti, nosit′, skakat′ et le préfixe po-)",
+    "pred": "Poskakali ! « Filons ! » / « Assez couru ! » : construire l'instable (les verbes *nesti*, *nosit', skakat' et le préfixe *po*-)",
+    "strict": false
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "ratio>=0.95",
+     "ratio": 0.24
+    },
+    "gold": "Neophilologica",
+    "pred": "NEO.2025.37.02",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "remicamus"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Rémi Camus"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "fr-exact-or-ratio",
+     "missing": [
+      "SeDyL, INaLCO, France"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "SeDyL, INaLCO, France"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "fr",
+   "doc": "fr37_05_tesknic",
+   "folder": "fr37_05_tesknic",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Le verbe polonais tęsknić : portraits lexicographiques d’une polysémie",
+    "pred": "Le verbe polonais *tęsknić*: portraits lexicographiques d'une polysémie",
+    "strict": true
+   },
+   "journal": {
+    "ok": false,
+    "detail": {
+     "rule": "ratio>=0.95",
+     "ratio": 0.24
+    },
+    "gold": "Neophilologica",
+    "pred": "NEO.2025.37.05",
+    "strict": false
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 1,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "dorotasikora"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Dorota Sikora"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "fr-exact-or-ratio",
+     "missing": [
+      "Université du Littoral-Côte d’Opale, France"
+     ],
+     "extra": []
+    },
+    "gold": [
+     "Université du Littoral-Côte d’Opale, France"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "2025_1",
+   "folder": "2025_1",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
+    "pred": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "活断層研究",
+    "pred": "活断層研究",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 5,
+     "pred": 5,
+     "matched": 5,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "川嶋涉造",
+     "木村治夫",
+     "谷口 薫",
+     "中西利典",
+     "堤 浩之"
+    ],
+    "pred": [
+     "川嶋涉造",
+     "木村治夫",
+     "谷口 薫",
+     "中西利典",
+     "堤 浩之"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 4,
+     "missing": [],
+     "extra": [
+      "ふじのくに地球環境史ミュージアム"
+     ]
+    },
+    "gold": [
+     "1) 同志社大学大学院理工学研究科",
+     "2) 一般財団法人電力中央研究所",
+     "3) 株式会社パスコ",
+     "5) 同志社大学理工学部",
+     "1 Graduate School of Science and Engineering, Doshisha University",
+     "2 Central Research Institute of Electric Power Industry",
+     "5 Faculty of Science and Engineering, Doshisha University"
+    ],
+    "pred": [
+     "Graduate School of Science and Engineering, Doshisha University",
+     "Central Research Institute of Electric Power Industry",
+     "株式会社パスコ",
+     "ふじのくに地球環境史ミュージアム",
+     "Faculty of Science and Engineering, Doshisha University",
+     "同志社大学大学院理工学研究科",
+     "一般財団法人電力中央研究所",
+     "同志社大学理工学部"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "40_10569",
+   "folder": "40_10569",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "脳卒中の病型ごとの急性期から回復期までの実態調査 —熊本脳卒中地域連携パスの9年間のデータを用いて—",
+    "pred": "脳卒中の病型ごとの急性期から回復期までの実態調査 —熊本脳卒中地域連携パスの9年間のデータを用いて—",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "脳卒中",
+    "pred": "脳卒中",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 12,
+     "pred": 12,
+     "matched": 12,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "本田 省二",
+     "徳永 誠",
+     "渡邊 進",
+     "田北 智裕",
+     "大塚 忠弘",
+     "米原 敏郎",
+     "西徹",
+     "寺崎 修司",
+     "三浦 正毅",
+     "平田 好文",
+     "山鹿真紀夫",
+     "橋本洋一郎"
+    ],
+    "pred": [
+     "本田 省二",
+     "徳永 誠",
+     "渡邊 進",
+     "田北 智裕",
+     "大塚 忠弘",
+     "米原 敏郎",
+     "西徹",
+     "寺崎 修司",
+     "三浦 正毅",
+     "平田 好文",
+     "山鹿真紀夫",
+     "橋本洋一郎"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "熊本機能病院リハビリテーション科",
+     "熊本脳卒中地域連携ネットワーク研究会"
+    ],
+    "pred": [
+     "熊本機能病院リハビリテーション科",
+     "熊本脳卒中地域連携ネットワーク研究会"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "42_103",
+   "folder": "42_103",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "デジタル遠隔病理診断の現在と将来 — 地域病院での取り組みから見えるもの",
+    "pred": "デジタル遠隔病理診断の現在と将来 — 地域病院での取り組みから見えるもの",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "診断病理",
+    "pred": "診断病理",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "深山 正久"
+    ],
+    "pred": [
+     "深山 正久"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "国保旭中央病院遠隔病理診断センター",
+     "Asahi TelePathology Center, Asahi General Hospital"
+    ],
+    "pred": [
+     "国保旭中央病院遠隔病理診断センター",
+     "Asahi TelePathology Center, Asahi General Hospital"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "42_185",
+   "folder": "42_185",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "唾液腺細胞の可塑性解析 ーマウスモデルを用いた実験的考察ー",
+    "pred": "唾液腺細胞の可塑性解析 ーマウスモデルを用いた実験的考察ー",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "診断病理",
+    "pred": "診断病理",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "美島 健二"
+    ],
+    "pred": [
+     "美島 健二"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
+     "Division of Pathology, Department of Oral Diagnostic Sciences, Showa Medical University School of Dentistry"
+    ],
+    "pred": [
+     "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
+     "Division of Pathology, Department of Oral Diagnostic Sciences, Showa Medical University School of Dentistry"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "42_93",
+   "folder": "42_93",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "膜性腎症の発症メカニズム —原因抗原と IgG4 関連自己免疫疾患としての考察—",
+    "pred": "膜性腎症の発症メカニズム —原因抗原と IgG4 関連自己免疫疾患としての考察—",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "診断病理",
+    "pred": "診断病理",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "本田 一穂",
+     "康 徳東",
+     "川西 邦夫"
+    ],
+    "pred": [
+     "本田 一穂",
+     "康 徳東",
+     "川西 邦夫"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "昭和医科大学医学部解剖学講座顕微解剖学部門",
+     "Department of Anatomy, Showa Medical University School of Medicine"
+    ],
+    "pred": [
+     "昭和医科大学医学部解剖学講座顕微解剖学部門",
+     "Department of Anatomy, Showa Medical University School of Medicine"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "43_10814",
+   "folder": "43_10814",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "くも膜下出血急性期患者における stress index の検討",
+    "pred": "くも膜下出血急性期患者における stress index の検討",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "脳卒中",
+    "pred": "脳卒中",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 7,
+     "pred": 7,
+     "matched": 7,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "伊藤 清佳",
+     "深尾 繁治",
+     "野々山 裕",
+     "藤田 智昭",
+     "辻 篤司",
+     "野崎 和彦",
+     "木戸岡 実"
+    ],
+    "pred": [
+     "伊藤 清佳",
+     "深尾 繁治",
+     "野々山 裕",
+     "藤田 智昭",
+     "辻 篤司",
+     "野崎 和彦",
+     "木戸岡 実"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 2,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "京都岡本記念病院脳神経外科",
+     "滋賀医科大学脳神経外科"
+    ],
+    "pred": [
+     "京都岡本記念病院脳神経外科",
+     "滋賀医科大学脳神経外科"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "52_230302",
+   "folder": "52_230302",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
+    "pred": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "岩石鉱物科学",
+    "pred": "岩石鉱物科学",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 2,
+     "pred": 2,
+     "matched": 2,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "森 悠一郎",
+     "鍵 裕之"
+    ],
+    "pred": [
+     "森 悠一郎",
+     "鍵 裕之"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "Graduate School of Science, The University of Tokyo, Tokyo 113-0033, Japan",
+     "東京大学大学院理学系研究科, 〒113-0033 東京都文京区本郷7-3-1"
+    ],
+    "pred": [
+     "東京大学大学院理学系研究科, 〒113-0033 東京都文京区本郷7-3-1",
+     "Graduate School of Science, The University of Tokyo, Tokyo 113-0033, Japan"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "52_230725",
+   "folder": "52_230725",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "表面形状観察のための高分解能走査電子顕微鏡法",
+    "pred": "表面形状観察のための高分解能走査電子顕微鏡法",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "岩石鉱物科学",
+    "pred": "岩石鉱物科学",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 1,
+     "pred": 1,
+     "matched": 1,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "小暮 敏博"
+    ],
+    "pred": [
+     "小暮 敏博"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 1,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
+     "東京大学大学院理学系研究科地球惑星科学専攻, 〒113-0033 東京都文京区本郷 7-3-1"
+    ],
+    "pred": [
+     "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
+     "東京大学大学院理学系研究科地球惑星科学専攻, 〒113-0033 東京都文京区本郷 7-3-1"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "5_55",
+   "folder": "5_55",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "アプタマー技術による大規模疾患プロテオミクス",
+    "pred": "アプタマー技術による大規模疾患プロテオミクス",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Proteome Letters",
+    "pred": "Proteome Letters",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 3,
+     "pred": 3,
+     "matched": 3,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "古市真木雄",
+     "和賀巌",
+     "小田吉哉"
+    ],
+    "pred": [
+     "古市真木雄",
+     "和賀巌",
+     "小田吉哉"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 4,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3",
+     "東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F",
+     "NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7",
+     "東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1"
+    ],
+    "pred": [
+     "フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3",
+     "東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F",
+     "NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7",
+     "東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "ja",
+   "doc": "9_1",
+   "folder": "9_1",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "LC-MS/MS によるがん主要メタボローム絶対定量系の構築と 代謝解析への応用",
+    "pred": "LC-MS/MS によるがん主要メタボローム絶対定量系の構築と 代謝解析への応用",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Proteome Letters",
+    "pred": "Proteome Letters",
+    "strict": true
+   },
+   "authors": {
+    "ok": true,
+    "detail": {
+     "gold": 6,
+     "pred": 6,
+     "matched": 6,
+     "missing": [],
+     "extra": [],
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "金光祥臣",
+     "小林大樹",
+     "中谷航太",
+     "和泉自泰",
+     "馬場健史",
+     "松本雅記"
+    ],
+    "pred": [
+     "金光祥臣",
+     "小林大樹",
+     "中谷航太",
+     "和泉自泰",
+     "馬場健史",
+     "松本雅記"
+    ],
+    "strict": true
+   },
+   "affiliations": {
+    "ok": true,
+    "detail": {
+     "rule": "ja-number-group",
+     "groups": 3,
+     "missing": [],
+     "extra": []
+    },
+    "gold": [
+     "新潟大学医学部医学科：951-8510 新潟市中央区旭町通 1 番町 757",
+     "九州大学生体防御医学研究所：812-8582 福岡市東区馬出 3-1-1",
+     "新潟大学医歯学総合病院薬剤部：951-8520 新潟市中央区旭町通 1 番町 754"
+    ],
+    "pred": [
+     "新潟大学医学部医学科：951-8510 新潟市中央区旭町通 1 番町 757",
+     "九州大学生体防御医学研究所：812-8582 福岡市東区馬出 3-1-1",
+     "新潟大学医歯学総合病院薬剤部：951-8520 新潟市中央区旭町通 1 番町 754"
+    ],
+    "strict": true
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2019-0004",
+   "folder": "pt_2019-0004",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Contributos ao ensino de mecânica quântica a partir da análise da complexidade de questões presentes no ENADE à luz da Taxonomia de Bloom revisada",
+    "pred": "Contributos ao ensino de mecânica quântica a partir da análise da complexidade de questões presentes no ENADE à luz da Taxonomia de Bloom revisada",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 4,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "eldersalesteixeira",
+      "ileanamgreca",
+      "indianaralimasilva",
+      "rafaelledasilvasouza"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Rafaelle da Silva Souza",
+     "Ileana M. Greca",
+     "Indianara Lima Silva",
+     "Elder Sales Teixeira"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadfederaldabahia",
+      "universidaddeburgos",
+      "universidadestadualdefeiradesantana"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "universidadfederaldabahia",
+      "universidaddeburgos",
+      "universidadestadualdefeiradesantana"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Universidade Federal da Bahia",
+     "Universidad de Burgos",
+     "Universidade Federal da Bahia; Universidade Estadual de Feira de Santana"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2019-0114",
+   "folder": "pt_2019-0114",
+   "title": {
+    "ok": false,
+    "detail": {
+     "rule": "ratio>=0.98",
+     "ratio": 0.648
+    },
+    "gold": "Uma abordagem histórica da reflexão e da refração da luz",
+    "pred": "Uma abordagem histórica da reflexão e da refração da luz A historical approach to reflection and refraction of light",
+    "strict": false
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "brenoarsiolimoura",
+      "danielortega"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Daniel Ortega",
+     "Breno Arsioli Moura"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadfederaldoabc"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "universidadfederaldoabc"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Universidade Federal do ABC"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2019-0130",
+   "folder": "pt_2019-0130",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Utilização de um sensor de umidade para o Arduino na determinação da curva característica de retenção de água por um sistema poroso",
+    "pred": "Utilização de um sensor de umidade para o Arduino na determinação da curva característica de retenção de água por um sistema poroso",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 4,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "fabioaugustomeiracassaro",
+      "hernanicruz",
+      "joceneiatdeoliveira",
+      "luizfernandopires"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Fabio Augusto Meira Cássaro",
+     "Jocenei A. T. de Oliveira",
+     "Hernani Cruz",
+     "Luiz Fernando Pires"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadestadualdepontagrossa"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "universidadestadualdepontagrossa"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Universidade Estadual de Ponta Grossa"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2019-0350",
+   "folder": "pt_2019-0350",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Uma proposta didático-matemática para o uso da escala de Planck: dos fótons aos buracos negros",
+    "pred": "Uma proposta didático-matemática para o uso da escala de Planck: dos fótons aos buracos negros",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 4,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "caiomatheusfontineledossantos",
+      "ericacupertinogomes",
+      "joaomarcoscostadasilva",
+      "matheuspereiralobo"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Caio Matheus Fontinele dos Santos",
+     "João Marcos Costa da Silva",
+     "Érica Cupertino Gomes",
+     "Matheus Pereira Lobo"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadfederaldotocantins"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "universidadfederaldotocantins"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Universidade Federal do Tocantins"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2020-0019",
+   "folder": "pt_2020-0019",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "As visões sobre a ciência e sobre a realidade nos enunciados de Richard P. Feynman: Uma análise metalinguística de alguns de seus textos didáticos e de divulgação científica",
+    "pred": "As visões sobre a ciência e sobre a realidade nos enunciados de Richard P. Feynman: Uma análise metalinguística de alguns de seus textos didáticos e de divulgação científica",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 3,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "andrefelipehoernig",
+      "nathanwilliglima",
+      "neusateresinhamassoni"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "André Felipe Hoernig",
+     "Neusa Teresinha Massoni",
+     "Nathan Willig Lima"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadfederaldoriograndedosul"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "universidadfederaldoriograndedosul"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Universidade Federal do Rio Grande do Sul"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2020-0031",
+   "folder": "pt_2020-0031",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Atividades didáticas de Física mediadas por hipermídia: potencialidades para o desenvolvimento da flexibilidade cognitiva",
+    "pred": "Atividades didáticas de Física mediadas por hipermídia: potencialidades para o desenvolvimento da flexibilidade cognitiva",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "inesprietoschmidtsauerwein",
+      "muryelpyetrovidmar"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Muryel Pyetro Vidmar",
+     "Inés Prieto Schmidt Sauerwein"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadfederaldesantamaria"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "universidadfederaldesantamaria"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Universidade Federal de Santa Maria"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2020-0043",
+   "folder": "pt_2020-0043",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Resolução de problemas abertos como um processo de modelagem didático-científica no Ensino de Física",
+    "pred": "Resolução de problemas abertos como um processo de modelagem didático-científica no Ensino de Física",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 3,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "elianeangelaveit",
+      "ivessolanoaraujo",
+      "vagneroliveira"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Vagner Oliveira",
+     "Ives Solano Araújo",
+     "Eliane Ângela Veit"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "institutofederaldeeducacao",
+      "universidadfederaldoriograndedosul"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "institutofederaldeeducacao",
+      "universidadfederaldoriograndedosul"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense, Pelotas, RS, Brasil",
+     "Universidade Federal do Rio Grande do Sul, Instituto de Física, Porto Alegre, RS, Brasil"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2020-0096",
+   "folder": "pt_2020-0096",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Objetivos das aulas experimentais no ensino superior na visão de professores e estudantes da engenharia",
+    "pred": "Objetivos das aulas experimentais no ensino superior na visão de professores e estudantes da engenharia",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "adrianagomesdickman",
+      "juliaestevesparreira"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Júlia Esteves Parreira",
+     "Adriana Gomes Dickman"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "pontificiauniversidadecatolicademinasgerais"
+     ],
+     "extra": [
+      "professorsandengineeringstudentsperceptionsoftheaimsoflaboratoryclasses"
+     ],
+     "gold_roots": [
+      "pontificiauniversidadecatolicademinasgerais"
+     ],
+     "pred_roots": [
+      "professorsandengineeringstudentsperceptionsoftheaimsoflaboratoryclasses"
+     ]
+    },
+    "gold": [
+     "Pontifícia Universidade Católica de Minas Gerais, Instituto de Ciências Exatas e Informática, Belo Horizonte, MG, Brasil",
+     "Pontifícia Universidade Católica de Minas Gerais, Programa de Pós-graduação em Ensino, Belo Horizonte, MG, Brasil"
+    ],
+    "pred": [
+     "Professors and engineering students’ perceptions of the aims of laboratory classes"
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2020-0164",
+   "folder": "pt_2020-0164",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Velocidade do som em metais pelo método do tempo de voo",
+    "pred": "Velocidade do som em metais pelo método do tempo de VOO",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 3,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "denilsonbdesouzajr",
+      "edsonmkakuno",
+      "johnwbdearaujo"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Denilson B. de Souza Jr.",
+     "John W. B. de Araújo",
+     "Edson M. Kakuno"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadfederaldopampa",
+      "universidadfederaldoriogrande"
+     ],
+     "extra": [
+      "thisworkproposesasimpleinstrumentation"
+     ],
+     "gold_roots": [
+      "universidadfederaldopampa",
+      "universidadfederaldoriogrande"
+     ],
+     "pred_roots": [
+      "thisworkproposesasimpleinstrumentation"
+     ]
+    },
+    "gold": [
+     "Universidade Federal do Pampa, Campus Bagé, Bagé, RS, Brasil",
+     "Universidade Federal do Rio Grande, Instituto de Matemática, Estatística e Física, Rio Grande, RS, Brasil"
+    ],
+    "pred": [
+     "This work proposes a simple instrumentation, intended for experimental high school or undergraduate levels, capable of determining the speed of sound in metal bars through the flight time, i.e., the propagation time of a longitudinal pulse through the bar. The pulse is produced from a disturbance (mechanical shock) at one end of a bar, its speed is obtained by the ratio of the space traveled by the pulse and its propagation time. For steel, the value of 4.7 km/s was found, with 5.3% of total uncertainty in relation to the theoretical value. Keywords: Speed of sound, Arduino platform, Physics teaching, Mechanical waves."
+    ],
+    "strict": false
+   }
+  },
+  {
+   "lang": "pt",
+   "doc": "pt_2020-0202",
+   "folder": "pt_2020-0202",
+   "title": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Aceleração da gravidade: Análise de experimentos didáticos",
+    "pred": "Aceleração da gravidade: Análise de experimentos didáticos",
+    "strict": true
+   },
+   "journal": {
+    "ok": true,
+    "detail": {
+     "rule": "exact",
+     "ratio": 1.0
+    },
+    "gold": "Revista Brasileira de Ensino de Física",
+    "pred": "Revista Brasileira de Ensino de Física",
+    "strict": true
+   },
+   "authors": {
+    "ok": false,
+    "detail": {
+     "gold": 2,
+     "pred": 0,
+     "matched": 0,
+     "missing": [
+      "felipemldesouza",
+      "simonecoutinhocardoso"
+     ],
+     "extra": [],
+     "recall": 0.0,
+     "precision": 1.0
+    },
+    "gold": [
+     "Felipe M.L. de Souza",
+     "Simone Coutinho Cardoso"
+    ],
+    "pred": [],
+    "strict": false
+   },
+   "affiliations": {
+    "ok": false,
+    "detail": {
+     "rule": "pt-root-set",
+     "missing": [
+      "universidadfederaldoriodejaneiro"
+     ],
+     "extra": [],
+     "gold_roots": [
+      "universidadfederaldoriodejaneiro"
+     ],
+     "pred_roots": []
+    },
+    "gold": [
+     "Universidade Federal do Rio de Janeiro"
+    ],
+    "pred": [],
+    "strict": false
+   }
+  }
+ ],
+ "unmatched_pred_dirs": [
+  "D:\\处理工具\\2\\multidoc-ocr-compare-main\\out_agent\\raw_eval\\40_10588"
+ ],
+ "no_gold": []
+}

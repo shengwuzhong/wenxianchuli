@@ -1,0 +1,132 @@
+{
+ "rows": [
+  {
+   "doc": "2025_1",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "2/2",
+   "verdict": "规则未选中",
+   "item": "1) 同志社大学大学院理工学研究科"
+  },
+  {
+   "doc": "2025_1",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "2/2",
+   "verdict": "规则未选中",
+   "item": "2) 一般財団法人電力中央研究所"
+  },
+  {
+   "doc": "2025_1",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "1/1",
+   "verdict": "规则未选中",
+   "item": "5) 同志社大学理工学部"
+  },
+  {
+   "doc": "40_10588",
+   "field": "abstract",
+   "pred_ratio": 0.0,
+   "existence": 1.0,
+   "windows": "46/46",
+   "verdict": "规则未选中"
+  },
+  {
+   "doc": "40_10588",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "2/2",
+   "verdict": "规则未选中",
+   "item": "大阪医科大学内科学 IV・神経内科"
+  },
+  {
+   "doc": "40_10588",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "1/1",
+   "verdict": "规则未选中",
+   "item": "清恵会病院脳神経外科"
+  },
+  {
+   "doc": "40_10588",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "1/1",
+   "verdict": "规则未选中",
+   "item": "清恵会病院内科"
+  },
+  {
+   "doc": "42_103",
+   "field": "abstract",
+   "pred_ratio": 0.0,
+   "existence": 1.0,
+   "windows": "27/27",
+   "verdict": "规则未选中"
+  },
+  {
+   "doc": "42_103",
+   "field": "abstract_en",
+   "pred_ratio": 0.0817,
+   "existence": 1.0,
+   "windows": "109/109",
+   "verdict": "规则未选中"
+  },
+  {
+   "doc": "42_103",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "10/10",
+   "verdict": "规则未选中",
+   "item": "Asahi TelePathology Center, Asahi General Hospital"
+  },
+  {
+   "doc": "42_185",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "22/22",
+   "verdict": "规则未选中",
+   "item": "Division of Pathology, Department of Oral Diagnostic Science"
+  },
+  {
+   "doc": "42_93",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "13/13",
+   "verdict": "规则未选中",
+   "item": "Department of Anatomy, Showa Medical University School of Me"
+  },
+  {
+   "doc": "52_230302",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "14/14",
+   "verdict": "规则未选中",
+   "item": "Graduate School of Science, The University of Tokyo, Tokyo 1"
+  },
+  {
+   "doc": "52_230725",
+   "field": "affiliation",
+   "pred_ratio": null,
+   "existence": 1.0,
+   "windows": "9/9",
+   "verdict": "规则未选中",
+   "item": "東京大学大学院理学系研究科地球惑星科学専攻, 〒113-0033 東京都文京区本郷 7-3-1"
+  }
+ ],
+ "summary": {
+  "affiliation|规则未选中": 11,
+  "abstract|规则未选中": 2,
+  "abstract_en|规则未选中": 1
+ }
+}
