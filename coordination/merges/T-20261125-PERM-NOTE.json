@@ -1,0 +1,21 @@
+{
+ "task": "T-20261125-PERM-NOTE",
+ "tool": "workbuddy",
+ "branch": "agent/workbuddy/T-20261125-PERM-NOTE",
+ "base": "5c36eb9",
+ "merge_commit": "191e586",
+ "feature_commits": [
+  "191e586"
+ ],
+ "merge_kind": "fast-forward",
+ "tag": null,
+ "merged_at": "2026-11-25T16:51:30+08:00",
+ "authorized_by": "人类口头授权(2026-11-25 16:51 '授权'): 允许 WorkBuddy 直接 ff 合入 main",
+ "review": "无独立 review —— 纯文档 16 行, 人类直接指示插入并授权合入",
+ "verification": "AGENTS.md/coordination/README.md 各含 1 处「权限位阶」; git status 干净; 无代码变更, 未跑测试(不适用)",
+ "files": [
+  "AGENTS.md",
+  "coordination/README.md"
+ ],
+ "note": "AGENTS.md §0 新增权限位阶 5 条; 未改动 5c36eb9 原有 3 行措辞。coordination/README.md 顶部加 3 行指针。"
+}
