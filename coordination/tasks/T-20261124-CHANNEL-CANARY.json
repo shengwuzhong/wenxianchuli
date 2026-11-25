@@ -1,0 +1,52 @@
+{
+ "id": "T-20261124-CHANNEL-CANARY",
+ "title": "渠道稳定化: 开工前体检(canary) + 缺渠道不算完成 + 大件上传兜底",
+ "priority": "P0",
+ "owner": "deepseek",
+ "status": "review",
+ "depends_on": [],
+ "allowed_files": [
+  "tools/canary.py",
+  "tools/backfill_channels.py",
+  "gui.py",
+  "workbench_runner.py",
+  "pipeline_io.py",
+  "merge_out.py",
+  "stages.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "viewer.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "main",
+ "base_commit": "0c4b8f9",
+ "note": "pipeline_io.py / gui.py / workbench_runner.py owner 为 WorkBuddy(见 AGENTS.md §2), 本次为救火与 P0 稳定化由 Integrator 直接改动, 需 WorkBuddy 复审; viewer.py 的未提交改动属 T-20261123-VIEWER-TRUNC(owner trae), 与本 task 无关。",
+ "changes": [
+  "tools/canary.py: 新增三渠道开工前体检(固定样本真调用, 输出红绿灯/失败环节/报告 json, 有红灯退出码 1)",
+  "pipeline_io.py: dots 可预览判据改为'拿到预览图即继续'(服务端 state 改回 null 造成的假阴性, 60 篇曾被误判)",
+  "pipeline_io.py: fetch_dots_api 增加'超大文件上传断链'兜底(>20MB 换重渲染输入重试一次)",
+  "merge_out.py: merged/ 由 rmtree 重建改为原地覆写(批量补跑累计删除触发宿主批量删除保护, 进程被 kill)",
+  "stages.py: acquire 缺渠道告警 + 自动补取(退避重试, 名额忙不空等)",
+  "gui.py / workbench_runner.py: ok 收紧为'阶段成功且三渠道齐', 新增 missing_channels 字段",
+  "tools/backfill_channels.py: 新增(只补缺的一路, 复用缓存, --redraw-only / --max-upload-mb)"
+ ],
+ "acceptance": [
+  "tools/canary.py --full 三样本 × 三渠道跑通并产出 reports/canary/<ts>.json(实测 417s, 瓶颈 mineru 排队; 渠道并行)",
+  "渠道缺一路时 gui_runs.jsonl 记 ok=false 且 missing_channels 非空",
+  "unittest test_pipeline/test_webapp_rescue/test_workbench_runner/test_workbench_state 全通过(114 通过/30 skip)",
+  "存量 1593/1595 篇三渠道齐备(仅 00838/00722 因 mineru 服务端拒收超长文件缺一路)"
+ ],
+ "handoff_to": "workbuddy",
+ "created_at": "2026-11-24T06:50:00+00:00",
+ "updated_at": "2026-11-24T06:50:00+00:00"
+}

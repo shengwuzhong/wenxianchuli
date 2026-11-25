@@ -255,16 +255,21 @@ class Runner(object):
                 ner_root=os.path.join(self.zone.ner, "fds_extract", "ner_lite"))
         except Exception as exc:
             res = {"ok": False, "results": {}, "error": str(exc)[:200]}
-        ok = bool(res.get("ok"))
+        chs = {c: _ch_done(doc, c, self.zone.out) for c in CH}
+        miss_ch = [c for c in CH if not chs[c]]
+        # 2026-11-24: 与 gui.py 同一口径 —— 缺一路渠道不算"完成"。工作台历史里
+        # ok=true 与 channels 缺失并存会让缺渠道的运行看起来正常(存量积压的成因)。
+        ok = bool(res.get("ok")) and not miss_ch
+        err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if miss_ch else None)
         rec = {
             "doc": doc, "trigger": trigger,
             "started": time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(t0)),
             "elapsed_s": int(time.time() - t0), "ok": ok,
-            "err": res.get("error") or None, "selected": list(ids),
+            "err": err, "selected": list(ids),
             "parallel": self.parallel, "account": account,
             "stages": {k: ("ok" if v.get("ok") else ("skip" if v.get("skipped") else "fail"))
                        for k, v in (res.get("results") or {}).items()},
-            "channels": {c: _ch_done(doc, c, self.zone.out) for c in CH},
+            "channels": chs, "missing_channels": miss_ch,
         }
         with self._hist_lock:
             append_history(rec, self.zone.hist)

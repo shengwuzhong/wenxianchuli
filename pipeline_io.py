@@ -116,9 +116,13 @@ def write_calib_marker(dirpath, key):
 
 _XTERM = set(u".”」』)）》…")
 
-def _net_retry(desc, fn, tries=3, pause=4.0):
+def _net_retry(desc, fn, tries=5, pause=4.0):
     """网络瞬断容错(三家 API 共用): 提交/下载等"单次调用"环节最多试 tries 次;
-    轮询循环不用它, 用各自的 try/continue(稀疏日志, 错误不杀渠道, 总时长仍受 timeout 约束)。"""
+    轮询循环不用它, 用各自的 try/continue(稀疏日志, 错误不杀渠道, 总时长仍受 timeout 约束)。
+
+    tries 3->5 且改指数退避(4/8/16/32s, 上限 60): 2026-11-24 复现显示服务端 502/连接重置
+    常连发两三次, 固定 3 次 4s 间隔会在一个短抖动窗口里全部打空, 该路直接变 None。
+    """
     import time as _t
     last = None
     for i in range(tries):
@@ -128,7 +132,7 @@ def _net_retry(desc, fn, tries=3, pause=4.0):
             last = e
             log("   %s 网络错误(%d/%d): %s" % (desc, i + 1, tries, e))
             if i + 1 < tries:
-                _t.sleep(pause)
+                _t.sleep(min(pause * (2 ** i), 60))
     raise last
 
 def _tail_block(blocks):
@@ -603,7 +607,110 @@ def fetch_paddle_api(pdf_path, out_dir):
     log("   paddle API 完成: %d 页" % n)
     return out_dir
 
+class _DotsNoPreview(RuntimeError):
+    """dots 预览端拒收该 PDF(整页大图扫描件)。与网络错误区分: 原样重试恒定失败, 必须换输入。"""
+
+
+def _dots_downsample_pdf(pdf_path, dpi=150):
+    """把 PDF 逐页重渲染并归一到 A4@150dpi(1240x1754px, 页面 595x842pt), 供 dots 预览端使用。
+
+    为什么需要(2026-11-24 实测, 01175 / 00510 两篇 100% 稳定复现):
+      整页单图扫描件在 load_file_for_preview 里返回
+      "No previewable PDF pages. Try an unencrypted PDF or reduce the scan resolution.",
+      state=None, 随后推理必然 "Error during processing".
+      排除过像素阈值与编码两个解释: 成功的 499 篇最大 29.6M px / 宽 5102, 失败的从
+      8.7M px / 宽 2480 起, 两侧完全交叉; JBIG2/JPX 只在成功侧、CCITT 两侧都有。
+
+    关键不确定项(如实记录): 到底触发预览端拒收的是**页面 pt 尺寸**还是别的属性, 未能分离。
+    第一版按 150dpi 直接重渲染(页面仍是原件的 2480x3508pt)时, 预览依旧拿不到 state;
+    改成页面归一到 A4(595x842pt) 后的两次验证都撞上服务端 09:50 起的普遍故障
+    (同一时刻连 09:41 成功过的件也返回无可预览页), 因此无法判定是否是 pt 尺寸所致。
+    归一到 A4 的依据是"已渲染过的 pages/*.jpg 合成件"在 09:20 / 09:41 两次成功,
+    而 PIL 以 resolution=150 写盘算出的页面正是 595x842pt —— 这里与它对齐同一口径。
+    产物页序与原 PDF 一致; dots 自己按输出 jpg 尺寸归一化 bbox, 不影响对齐。
+    返回 (临时PDF路径|None, 说明)。调用方负责删除临时文件。
+    """
+    import tempfile
+    try:
+        import pypdfium2 as pdfium
+        from PIL import Image
+        A4 = (1240, 1754)   # A4 @150dpi
+        doc = pdfium.PdfDocument(pdf_path)
+        imgs = []
+        for i in range(len(doc)):
+            img = doc[i].render(scale=dpi / 72.0).to_pil().convert("RGB")
+            if img.size != A4:
+                ratio = min(A4[0] / float(img.width), A4[1] / float(img.height))
+                img = img.resize((max(1, int(img.width * ratio)), max(1, int(img.height * ratio))),
+                                 Image.LANCZOS)
+            imgs.append(img)
+        if not imgs:
+            return None, "PDF 无页"
+        fd, out = tempfile.mkstemp(prefix="dots_a4_", suffix=".pdf")
+        os.close(fd)
+        imgs[0].save(out, "PDF", save_all=True, append_images=imgs[1:], resolution=dpi)
+        n = len(imgs)
+        sizes = sorted({im.size for im in imgs})
+        for im in imgs:
+            im.close()
+        doc.close()
+        return out, "%d 页, %s, 页面 %.0fx%.0fpt" % (
+            n, sizes[0] if len(sizes) == 1 else "多种尺寸", sizes[0][0] / dpi * 72, sizes[0][1] / dpi * 72)
+    except Exception as e:
+        return None, "重渲染失败: %s" % str(e)[:80]
+
+
+DOTS_BIG_MB = 20   # 超过该体积直传大概率被服务端断链(01150 37MB 实测), 换重渲染输入才过
+
+
 def fetch_dots_api(pdf_path, out_dir):
+    """dots.ocr 入口: 输入不合用时自动换 150dpi 重渲染件重试一次。
+
+    两种"输入不合用"都要换, 但触发点不同:
+      1) 预览端拒收(整页大图扫描件) -> _DotsNoPreview;
+      2) 超大文件上传被服务端中途断链 -> URLError/EOF(01150 37MB, 重试 5 次同错)。
+    其余失败(服务端 5xx/zip 缺失)仍按原样抛给上层 fetch_channels 记日志 —— 那些是瞬时
+    问题, 换输入没有意义, 由 _net_retry 与下一轮补跑处理。
+    """
+    try:
+        return _fetch_dots_api_once(pdf_path, out_dir)
+    except _DotsNoPreview as e:
+        log("   dots 预览失败(整页大图扫描件): %s" % e)
+        alt, note = _dots_downsample_pdf(pdf_path)
+        if not alt:
+            log("   dots 输入归一失败(%s), 该路留空" % note)
+            raise
+        log("   dots 输入归一: 改用重渲染输入(%s)重试一次" % note)
+        try:
+            return _fetch_dots_api_once(alt, out_dir)
+        finally:
+            try:
+                os.remove(alt)
+            except OSError:
+                pass
+    except Exception as e:
+        try:
+            mb = os.path.getsize(pdf_path) / 1048576.0
+        except OSError:
+            mb = 0
+        if mb < DOTS_BIG_MB:
+            raise          # 小文件还断链就是真网络问题, 不掩盖
+        log("   dots 上传中断(PDF %.0fMB, 疑似体积超限): %s" % (mb, str(e)[:70]))
+        alt, note = _dots_downsample_pdf(pdf_path)
+        if not alt:
+            log("   dots 输入归一失败(%s), 该路留空" % note)
+            raise
+        log("   dots 输入归一: 改用重渲染输入(%s)重试一次" % note)
+        try:
+            return _fetch_dots_api_once(alt, out_dir)
+        finally:
+            try:
+                os.remove(alt)
+            except OSError:
+                pass
+
+
+def _fetch_dots_api_once(pdf_path, out_dir):
     """dots.ocr 云端实例(小红书 Gradio5): /config 拉组件态 -> /upload -> fn1 预热 -> fn0 解析prompt -> fn6 推理 -> 同会话下载结果 zip。
     产物: page_N.json(按 zip 内该页 jpg 尺寸归一化, 免标定) + page_N.md/jpg(api_result.zip 仅 keep_api_zip=true 时保留)。
     需 channels.json 配置 "dots_api": {"base","model","prompt",...}。返回产物目录或 None。"""
@@ -695,6 +802,19 @@ def fetch_dots_api(pdf_path, out_dir):
     # 2) fn1 预热(装载 pdf 到会话) 3) fn0 按所选 prompt 取模型提示词文本
     st1 = call("load_file_for_preview", [fv, state0])
     state_mid = st1[2] if len(st1) > 2 else None
+    if state_mid is None or state_mid == "":
+        # 2026-11-24 实测: 服务端行为已变 —— 预览图(st1[0] 有 path)照常生成、state 却回 null,
+        # 此时推理仍能正常完成(01159 单页 8s 出 zip)。旧版服务在这种情况下 0.6s 即 Error,
+        # 所以历史实现用 state 当"可预览"判据; 现在该判据是假阴性, 会把整批文档误判成
+        # "整页大图扫描件"并白白走一遍降采样。改为: 只要拿到预览图就当可预览, state 交给下游
+        # (None 实测可用); 两者都空才是真的预览端拒收。
+        prev = st1[0] if st1 else None
+        has_prev = isinstance(prev, dict) and (prev.get("path") or prev.get("url"))
+        if not has_prev:
+            # 预览端回的是 "No previewable PDF pages" 这类 HTML, state 为空; 此时推理必失败,
+            # 原样重试不会好 —— 交给外层换重渲染输入。
+            raise _DotsNoPreview("load_file_for_preview 未返回 state(预览端无可预览页)")
+        log("   dots 预览已生成但 state 为空(服务端行为变更), 继续推理")
     d0 = call("update_prompt_and_interactive", [prompt_key, state_mid if state_mid is not None else state0])
     prompt_text = (d0[0] if d0 and isinstance(d0[0], str) else None) or prompt_text0
     log("   dots 预热完成, 推理中(model=%s, prompt=%s)..." % (model, prompt_key))

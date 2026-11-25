@@ -156,9 +156,23 @@ def merge_doc(doc, doc_dir, sizes=None, in_memory=None):
             if md_text is not None:
                 ch_md[ch] = md_text
     merged_dir = os.path.join(doc_dir, "merged")
-    if os.path.isdir(merged_dir):
-        shutil.rmtree(merged_dir)
+    # 原地覆写, 不 rmtree 重建(2026-11-24): 批量补跑时每篇都要整目录删除, 24 篇累计
+    # 就上千次删除动作, 会被宿主的批量删除保护(默认 50 文件/turn)判为批量删除而中断
+    # 整轮进程(退出码 1, 无 traceback)。这里只清理本次不会再生成的残留(page_*.json 之外),
+    # 页数不变时删除数为 0, 页数变少时只删多出来的那几页。
     os.makedirs(merged_dir, exist_ok=True)
+    keep = {"page_%d.json" % p for p in range(n)}
+    for old in os.listdir(merged_dir):
+        if old in keep:
+            continue
+        stale = os.path.join(merged_dir, old)
+        try:
+            if os.path.isdir(stale):
+                shutil.rmtree(stale)
+            else:
+                os.remove(stale)
+        except OSError:
+            pass
     pipeline.mark_crosspage_merge(ch_data, sizes)  # 跨页并入标记(跨渠道证据版, 需全渠道在场)
     pipeline.backfill_empty_blocks(ch_data, CH)  # 空块借其他渠道同区域文本回填, 记 text_from
     page_index = []

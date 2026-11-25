@@ -53,3 +53,6 @@ reviewed_docs.json
 
 # 实体视图正文字数增量缓存
 out/.view_body_chars.json
+
+# 运行报告/渠道体检产物(生成物: backfill_*.log/json、canary/<ts>.json)
+reports/

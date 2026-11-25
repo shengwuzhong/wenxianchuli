@@ -440,7 +440,13 @@ class Runner(object):
                                        log=_hook, out_root=out_root)
         except Exception as e:   # stages.run_one_child 内部已兜异常; 这里兜它自己(如进程起不来)
             res = {"ok": False, "results": {}, "error": str(e)[:200]}
-        ok = bool(res.get("ok"))
+        chs = {c: _ch_done(doc, c, out_root) for c in CH}
+        miss_ch = [c for c in CH if not chs[c]]
+        # 2026-11-24: 三渠道缺一路不能算"完成"。此前 ok 只看阶段有没有跑完, 于是
+        # ok=true 与 channels 缺失并存 —— 缺渠道的运行和正常完成在历史/工作台上长得一模一样,
+        # 存量 72 篇积压就是这么攒出来的。改后 ok 收紧, 并把缺口单独落盘便于筛"缺渠道"。
+        ok = bool(res.get("ok")) and not miss_ch
+        err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if miss_ch else None)
         stage_elapsed = {k: int(v.get("elapsed") or 0)
                          for k, v in (res.get("results") or {}).items()}
         ocr_s = stage_elapsed.get("acquire", 0)
@@ -449,12 +455,12 @@ class Runner(object):
             self._timing_ocr += ocr_s
             self._timing_llm += llm_s
         rec = {"doc": doc, "trigger": trigger, "started": time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(t0)),
-               "elapsed_s": int(time.time() - t0), "ok": ok, "err": res.get("error") or None,
+               "elapsed_s": int(time.time() - t0), "ok": ok, "err": err,
                "selected": list(ids), "parallel": self.parallel,
                "ocr_s": ocr_s, "llm_s": llm_s, "stage_elapsed": stage_elapsed,
                "stages": {k: ("ok" if v.get("ok") else ("skip" if v.get("skipped") else "fail"))
                           for k, v in (res.get("results") or {}).items()},
-               "channels": {c: _ch_done(doc, c, out_root) for c in CH}}
+               "channels": chs, "missing_channels": miss_ch}
         with self._hist_lock:
             append_history(rec, history_fp)
         # 不替用户补跑未勾选的阶段(2026-11-12 用户定: 耦合的地方不要一起重跑)。
