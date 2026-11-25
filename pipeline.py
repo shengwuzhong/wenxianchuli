@@ -214,7 +214,6 @@ def fetch_channels(doc, pdf, out, chans_in, echo=None):
     """
     log_ = echo or log
     chans = dict(chans_in)
-    chans.setdefault("ndl", None)  # NDLOCR-Lite: 本地产物, 不走 API; 无输入时该路直接跳过
     SRC_KIND = {k: "命令行参数" for k, v in chans.items() if v}  # 渠道来源标注, 末尾汇总一目了然
     found = scan_inbox(doc)
     for k, v in chans.items():
@@ -234,13 +233,6 @@ def fetch_channels(doc, pdf, out, chans_in, echo=None):
             chans[ch] = hit
             SRC_KIND[ch] = "API缓存"
             log_("② 渠道[%s] 复用缓存(预检, 不占名额): %s" % (ch, hit))
-    # NDLOCR-Lite 只认 out/raw/ndl(或 inbox 投放); 纯本地, 不占名额、不联网。
-    if not chans.get("ndl"):
-        _ndl = os.path.join(out, "raw", "ndl")
-        if os.path.isdir(_ndl) and any(re.match(r".*page_\d+\.json$", f) for f in os.listdir(_ndl)):
-            chans["ndl"] = _ndl
-            SRC_KIND["ndl"] = "本地产物"
-            log_("② 渠道[ndl] 使用本地产物: %s" % _ndl)
     if all(chans.get(c) for c in ("mineru", "dots", "paddle")):
         log_("② 三路缓存齐全, 跳过 ocr_api 名额(无需调 API)")
         return chans, SRC_KIND
@@ -324,7 +316,7 @@ def fetch_channels(doc, pdf, out, chans_in, echo=None):
                 if v:
                     chans[k] = v
     log_("② 三路并行获取结束, 共 %.1fs (墙钟)" % (time.time() - _t_fetch))
-    log_("② 渠道来源汇总: " + " ｜ ".join("%s=%s" % (k, SRC_KIND.get(k, "无")) for k in ("mineru", "dots", "paddle", "ndl")))
+    log_("② 渠道来源汇总: " + " ｜ ".join("%s=%s" % (k, SRC_KIND.get(k, "无")) for k in ("mineru", "dots", "paddle")))
     return chans, SRC_KIND
 
 
@@ -396,9 +388,6 @@ def main(argv=None):
                                                   (_out_rel(s, out),))),
         ("dots",   "dots.ocr（小红书）",    lambda s: adapt_dots(s, sizes)),
         ("paddle", "PaddleOCR-VL-1.6（在线）", lambda s: adapt_paddle(s, sizes)),
-        # NDLOCR-Lite(本地, 无 key): raw/ndl/page_N.json 是归一化坐标, 走免标定分支。
-        # 只进 merged/ 与查看器, 不进 unify 的取块范围 -> 已有 unified/ 不重算。
-        ("ndl",    "NDLOCR-Lite（本地）",   lambda s: adapt_page_jsons(s, sizes, "ndl")),
     ]
     report = []
     per_ch = {}
@@ -494,7 +483,7 @@ def main(argv=None):
                 meta4 = json.load(io.open(mfp4, encoding="utf-8"))
             except Exception:
                 meta4 = None
-        _nch = sum(1 for c in ("mineru", "dots", "paddle", "ndl") if per_ch.get(c) is not None)
+        _nch = sum(1 for c in ("mineru", "dots", "paddle") if per_ch.get(c) is not None)
         nc = build_compare_viewer(cmp_fp, "%s ｜ 1:%d 渠道对照" % (doc, _nch), sizes, per_ch,
                                   {k: (os.path.basename(os.path.normpath(v))
                                        if os.path.abspath(v).startswith(os.path.abspath(out) + os.sep) else k)

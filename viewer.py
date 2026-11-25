@@ -172,9 +172,9 @@ def _blk_html(t):
     return e.replace("\n", "<br/>").replace("\ufffd", '<span class="bad">\ufffd</span>')
 
 
-_CMP_DOT = {"mineru": "m", "dots": "d", "paddle": "p", "ndl": "n", "pdf_text": "t"}
+_CMP_DOT = {"mineru": "m", "dots": "d", "paddle": "p", "pdf_text": "t"}
 _CMP_CN = {"mineru": "MinerU", "dots": "dots.ocr", "paddle": "PaddleOCR",
-           "ndl": "NDLOCR-Lite", "pdf_text": "PDF 文本层"}
+           "pdf_text": "PDF 文本层"}
 
 def _cmp_preview(t, limit=240):
     """遮罩内的块文本预览: 表格块渲染清洗后的真表格(深色遮罩样式), 纯文本走 _blk_html(公式/sub/sup)。"""
@@ -2067,7 +2067,7 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
         ' decoding="async" alt="第 %d 页"><span class="tn">%d</span></a>'
         % (i, i, i + 1, i, i + 1, i + 1) for i in range(n))
     secs, data, groups_json = [], {}, {}
-    chs = tuple(k for k in ("mineru", "dots", "paddle", "ndl", "pdf_text")
+    chs = tuple(k for k in ("mineru", "dots", "paddle", "pdf_text")
                 if per_ch.get(k) is not None)
     lay_any = False
     for p in range(n):
@@ -2203,7 +2203,7 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
         gcls = "grid onech" if len(chs) == 1 else "grid"
         secs.append('<section id="p%d"><h2>第 %d 页%s <span class="stat" id="st_p%d"></span></h2>%s<div class="%s">%s%s%s</div></section>' % (p, p + 1, flag, p, lay_strip, gcls, ov_cell, img_cell, ch_cells))
     v = COMPARE_TMPL.replace("@@TITLE@@", title).replace("@@NAV@@", nav)
-    # 列数自适应: 左原图 + 每渠道 1 栏。原来写死 4 列(1 图 + 3 渠道), 接 ndl 后会错位。
+    # 列数自适应: 左原图 + 每渠道 1 栏。原来写死 4 列(1 图 + 3 渠道), 渠道数一变就错位。
     v = v.replace("grid-template-columns:1.15fr 1fr 1fr 1fr",
                   "grid-template-columns:1.15fr " + " ".join(["1fr"] * max(1, len(chs))))
     v = v.replace("@@CITEDATA@@", _cite_index_json(meta))

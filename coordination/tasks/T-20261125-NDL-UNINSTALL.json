@@ -1,0 +1,55 @@
+{
+ "id": "T-20261125-NDL-UNINSTALL",
+ "title": "卸载 NDLOCR-Lite: 清除第4渠道接入与程序本体(实体准确率无收益)",
+ "priority": "P2",
+ "owner": "workbuddy",
+ "status": "review",
+ "depends_on": [
+  "T-20261125-NDLADAPT",
+  "T-20261125-CORPUS25-EVAL"
+ ],
+ "allowed_files": [
+  "merge_out.py",
+  "pipeline.py",
+  "pipeline_io.py",
+  "viewer.py",
+  "tools/ndl_shadow.py",
+  "coordination/backups/T-20261125-NDL-UNINSTALL-20261125-170135",
+  "coordination/tasks/T-20261125-NDL-UNINSTALL.json"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "main",
+ "base_commit": "af8686d",
+ "note": "人类指示: NDL 对 16 类实体准确率无帮助则卸载, 要求卸载干净且不影响原工具。依据 coordination/eval/ndl_entity_accuracy_report.md: 抽取器只读 unified/, ndl 只进 merged/channels, delta 严格为 0; 14 个失败案例 GT 存在度全 1.00 = 规则层未选中而非 OCR 漏读。",
+ "changes": [
+  "merge_out.py: 删 NDL 常量 / render_channels() / adapt_channel 的 ndl 分支; render_chs 固定 CH 三家。'merged 只放三家'的结构与注释保留(中性表述), 作为将来任何行级渠道的约束",
+  "pipeline.py: 删 chans.setdefault('ndl') / raw/ndl 本地产物探测 / jobs 里的 ndl 适配项 / 渠道来源汇总与 _nch 中的 ndl",
+  "pipeline_io.py: scan_inbox 删 '__ndl' 分支",
+  "viewer.py: _CMP_DOT / _CMP_CN / chs 元组去掉 ndl; 列数自适应注释改中性",
+  "tools/ndl_shadow.py: 整文件删除(597 行)",
+  "磁盘: D:/处理工具/2/_thirdparty 647MB(4956 文件) + out_agent/deepseek/ndl_verify 19MB + pip 缓存 302MB(仅 11-25 09:00 后写入部分)"
+ ],
+ "acceptance": [
+  "A/B: 3 篇真实文档(1/2/10 页)改动前后 16 个产物 sha256 全同, 块数 107/533/1 一致",
+  "unittest test_pipeline/test_webapp_rescue/test_workbench_runner/test_workbench_state/test_stages_optional/test_front_roles -> 128 通过(30 skip)",
+  "端到端 pipeline.py 跑通 EXIT=0, 三渠道 OK, 产物齐全, viewer_compare.html 中 ndl 出现 0 次",
+  "全库扫描 out/ zones/ archive/ out_agent/ inbox/ examples/: raw/ndl 与 ndl 命名文件 0 处",
+  "out/ 877 篇 + zones/zone_b/out/ 750 篇保持不变"
+ ],
+ "rollback": "coordination/backups/T-20261125-NDL-UNINSTALL-20261125-170135/ 内含 5 个文件删除前副本 + MANIFEST sha256 + RESTORE.md; 程序本体需重新下载安装(见 RESTORE.md 第五节)",
+ "handoff_to": "",
+ "created_at": "2026-11-25T17:02:00+08:00",
+ "updated_at": "2026-11-25T17:16:00+08:00"
+}

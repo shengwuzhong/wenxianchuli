@@ -1,0 +1,34 @@
+{
+ "task": "T-20261125-NDL-UNINSTALL",
+ "kind": "pre-uninstall backup (删除 ndl 代码前)",
+ "base_commit": "af8686d30b2f196c543daa827b1298f442cc689b",
+ "when": "2026-11-25T16:58:00+08:00",
+ "note": "含 ndl 第4渠道接入的 4 个生产文件 + tools/ndl_shadow.py 原文; 想恢复 ndl 接入时按 MANIFEST 覆盖回来即可",
+ "files": {
+  "merge_out.py": {
+   "copy": "merge_out.py",
+   "bytes": 15642,
+   "sha256": "4b64a3efa0e78df9f711c608a93fcb2fb6d0ab4af8b13c33cb6881d9a9428145"
+  },
+  "pipeline.py": {
+   "copy": "pipeline.py",
+   "bytes": 29162,
+   "sha256": "d1864113398c46d943ceb9f05012def1e58be477a45478e1834b58906c2f1fa2"
+  },
+  "pipeline_io.py": {
+   "copy": "pipeline_io.py",
+   "bytes": 55733,
+   "sha256": "1e81193a30cf0aefc9697e3ba9c842bcb1348f09082075b6cb71055569f0e862"
+  },
+  "viewer.py": {
+   "copy": "viewer.py",
+   "bytes": 127384,
+   "sha256": "ceee68e0339ce19ba2decaa07261486c3d09671e879e62015754859915bf62ec"
+  },
+  "tools/ndl_shadow.py": {
+   "copy": "tools__ndl_shadow.py",
+   "bytes": 24170,
+   "sha256": "0bfb453b2b2335bb25b72b0ded03195347a2d691d1614257af073f0765d8b5a4"
+  }
+ }
+}
