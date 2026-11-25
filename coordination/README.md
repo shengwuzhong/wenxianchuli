@@ -2,6 +2,10 @@
 
 本目录只做协作，不参与文档处理逻辑。生产代码在仓库根目录与 `metapy/`。
 
+> **谁执行、谁裁决**：具体任务交 WorkBuddy 执行；DeepSeek（Integrator）对 WorkBuddy 的产物拥有全部
+> 权限，但**仅在人类要求发起 review / 合并时行使**，平时不主动修改 WorkBuddy 工作区内容。裁决权在
+> 人类。完整条款见 `AGENTS.md` §0「权限位阶」。
+
 ## 目录
 
 ```

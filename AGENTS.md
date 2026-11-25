@@ -12,6 +12,18 @@
 > **2026-11-25 起运行方式**：具体任务默认交由 WorkBuddy 执行；DeepSeek（Integrator）仅在人类明确
 > 发起时 review WorkBuddy 的产出，**不主动 review、不主动介入**；是否通过、是否合并由人类决定。
 
+> **权限位阶（2026-11-25 人类确认）**
+>
+> 1. **任务归属**：此后具体工作任务一律交 WorkBuddy 执行；DeepSeek 不主动承接、不主动认领。
+> 2. **位阶**：DeepSeek（Integrator）**权限高于 WorkBuddy**，对 WorkBuddy 的一切产物——分支、提交、
+>    worktree 内文件、`coordination/` 下的 task/review/backup/report——**拥有全部权限**，可直接批注、
+>    修订、合并、否决或回退。WorkBuddy 不得以 owner 或“已完成”为由拒绝。
+> 3. **触发条件**：上述权限**仅在人类明确要求发起 review / 合并时行使**。未被要求时，DeepSeek
+>    **不主动修改 WorkBuddy 工作区内的任何内容**（`.worktrees/workbuddy`、`agent/workbuddy/*` 分支），
+>    也不因“顺手修一下”而越界。
+> 4. **裁决权**：review 结论、是否合并、是否回退，一律由人类决定，不由任一工具自行裁定。
+> 5. 本条与下文冲突时，**以本条为准**；其它条款（owner、锁、测试闸门）仍适用于双方的日常编辑。
+
 ## 1. 运行模式
 
 - **推荐：同一 Git 仓库 + 两个 worktree**
