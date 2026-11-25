@@ -129,6 +129,69 @@ def _cached_channel_dir(out, ch):
     return None
 
 
+CH_ORDER = ("mineru", "dots", "paddle")
+
+
+def channel_enabled(ch, cfg=None):
+    """该路是否启用(读 xxx_api.enabled, 缺省 True), 与 fetch_channels 的分支判定同口径。
+
+    禁用不等于缺失: 渠道站点失效时按 channels.json 的注释把 enabled 置 false 是**正常运维**,
+    这种状态不该被算进"缺渠道", 更不该让每次运行都判不完成。
+    """
+    cfg = CFG if cfg is None else cfg
+    return bool(((cfg or {}).get(ch + "_api") or {}).get("enabled", True))
+
+
+def _dir_has_files(d):
+    try:
+        with os.scandir(d) as it:
+            return any(True for _ in it)
+    except (FileNotFoundError, NotADirectoryError):
+        return False
+
+
+def channel_present(doc_dir, ch):
+    """该路是否有产物: raw/<ch>_api(pipeline 复用口径) 或 raw/<ch>(桌面时代布局)。
+
+    2026-11-25 统一: 此前 GUI / 工作台 / tools/backfill_channels.py 各写一套,
+    同一篇在不同入口可能显示不同渠道数。两种布局都认 —— 这是 GUI/工作台既有的
+    契约(测试也按它写), 收敛口径时不能顺手把老布局判成"缺渠道"。
+    注意: pipeline 复用本身更严格(只认 _api), 老布局存在时这里算"有", 但下次运行
+    仍会重取 —— 那是效率问题, 不是"缺渠道", 两者不能混为一谈。
+    """
+    if _cached_channel_dir(doc_dir, ch) is not None:
+        return True
+    return _dir_has_files(os.path.join(doc_dir, "raw", ch))
+
+
+def channel_status(doc_dir, cfg=None):
+    """返回 {"present": [...], "missing": [...], "disabled": [...]}。
+
+    missing 只算"启用但没拿到"的渠道 —— 这是"这篇算不算完成"的唯一判据来源,
+    gui.py / workbench_runner.py / tools/backfill_channels.py / stages.py 共用。
+    """
+    cfg = CFG if cfg is None else cfg
+    present, missing, disabled = [], [], []
+    for ch in CH_ORDER:
+        if channel_present(doc_dir, ch):
+            present.append(ch)
+        elif channel_enabled(ch, cfg):
+            missing.append(ch)
+        else:
+            disabled.append(ch)
+    return {"present": present, "missing": missing, "disabled": disabled}
+
+
+def run_outcome(stage_ok, doc_dir, cfg=None):
+    """一次运行的结账口径: 阶段成功 **且** 启用渠道齐全 -> (ok, missing, status)。
+
+    2026-11-24 的教训: ok 只看阶段有没有跑完, 于是 ok=true 与 channels 缺失并存,
+    缺渠道的运行和正常完成在 gui_runs.jsonl 里长得一模一样, 存量 72 篇积压无人发现。
+    """
+    st = channel_status(doc_dir, cfg)
+    return (bool(stage_ok) and not st["missing"]), st["missing"], st
+
+
 def fetch_channels(doc, pdf, out, chans_in, echo=None):
     """② 渠道获取(独立可跑, stages.py 与 main 共用一份实现)。
 

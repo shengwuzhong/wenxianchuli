@@ -49,14 +49,16 @@ META_STAGES = ["m3", "refs", "frefs", "front", "abs", "issue", "cspan", "vertica
 
 
 def _present(doc_dir, ch):
-    """该路是否有可用产物。判定与 pipeline._cached_channel_dir 一致, 免得补完仍被判缺。"""
-    raw = os.path.join(doc_dir, "raw", ch + "_api")
-    if ch == "mineru":
-        for _, _, fs in os.walk(raw):
-            if any(x.endswith("_content_list_v2.json") for x in fs):
-                return True
-        return False
-    return os.path.exists(os.path.join(raw, "page_0.json"))
+    """该路是否有可用产物。判据统一到 pipeline.channel_present(2026-11-25),
+    与 pipeline._cached_channel_dir 同源, 免得"补完仍被判缺"或"界面说齐但实际没齐"。"""
+    import pipeline
+    return pipeline.channel_present(doc_dir, ch)
+
+
+def _ch_status(doc_dir):
+    """{'present','missing','disabled'}; missing 不含被禁用的渠道。"""
+    import pipeline
+    return pipeline.channel_status(doc_dir)
 
 
 def _pages(doc_dir):
@@ -121,7 +123,7 @@ def scan(root, only_docs=None, only_ch=None):
             continue
         if only_docs and doc not in only_docs:
             continue
-        miss = [c for c in CH_ALL if not _present(dd, c)]
+        miss = _ch_status(dd)["missing"]
         miss_all = list(miss)  # --channel 会过滤 miss, 汇总行必须用未过滤的真实缺口
         if only_ch:
             miss = [c for c in miss if c in only_ch]
@@ -173,8 +175,10 @@ def _page_no(fp):
 def pdf_from_pages(doc_dir, out_pdf, dpi=150):
     """用已渲染的 pages/*.jpg 合成普通 PDF。页序与 pages 一致, bbox 归一化不受影响。
 
-    页面尺寸同样归一到 A4@150dpi: dots 预览端拒收的是"超大页面"(pt), 不是像素
-    (2026-11-24 验证, 详见 pipeline_io._dots_downsample_pdf)。
+    页面归一到 A4@150dpi(595x842pt) 是为了和"已实测能过 dots 预览"的那类输入同口径;
+    注意这**不代表**"dots 拒收超大页面(pt)"成立 —— 2026-11-24 的复核证明当时那批失败是
+    state 判据假阴性(见 pipeline_io._fetch_dots_api_once), pt 尺寸只是未分离验证的假设。
+    本函数真正的作用: 把整页单图 PDF 换成普通 JPEG 页图组成的 PDF, 并压小体积。
     """
     files = sorted(glob.glob(os.path.join(doc_dir, "pages", "page_*.jpg")), key=_page_no)
     if not files:
@@ -312,8 +316,10 @@ def process(row, args, tmpdir, log=print):
         if not ok:
             res.setdefault("reasons", []).append("%s: %s" % (ch, msg))
 
-    after = [c for c in CH_ALL if _present(dd, c)]
+    ch_st = _ch_status(dd)
+    after = ch_st["present"]
     res["present_after"] = after
+    res["missing_after"] = ch_st["missing"]
     if not any(v.get("ok") for v in res["channels"].values()):
         res["error"] = res.get("error") or "本次未补到任何渠道"
         write_status(dd, res)
@@ -332,7 +338,7 @@ def process(row, args, tmpdir, log=print):
         except Exception as e:
             res["redraw"] = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:120])}
             log("  下游重跑异常: %s" % res["redraw"]["error"])
-    res["ok"] = len(after) == 3
+    res["ok"] = not ch_st["missing"]   # 禁用渠道不算缺, 与 pipeline.run_outcome 同口径
     write_status(dd, res)
     return res
 
@@ -397,7 +403,7 @@ def redraw_only(roots, args):
             dd = os.path.join(root, doc)
             if not os.path.isdir(dd):
                 continue
-            present = [c for c in CH_ALL if _present(dd, c)]
+            present = _ch_status(dd)["present"]
             pdf = pdf_of(root, doc)
             print("=" * 20, doc, "| 现有渠道:", ",".join(present) or "无")
             t0 = time.time()
@@ -411,7 +417,7 @@ def redraw_only(roots, args):
             print("  下游重跑 %s 用时 %.1fs %s"
                   % ("成功" if ok else "失败", time.time() - t0, r.get("error") or ""))
             write_status(dd, {"doc": doc, "missing_before": [], "present_after": present,
-                              "channels": {}, "ok": len(present) == 3,
+                              "channels": {}, "ok": not _ch_status(dd)["missing"],
                               "redraw": {"ok": ok, "error": r.get("error")}})
             if not ok:
                 rc = 1
@@ -466,8 +472,10 @@ def main(argv=None):
 
     tmpdir = tempfile.mkdtemp(prefix="backfill_ch_")
     fp, cfg = make_cfg(tmpdir, a.paddle_q, a.mineru_q, a.dots_timeout)
+    import pipeline
     import pipeline_io as _io
     _io.CFG_FP, _io.CFG = fp, cfg
+    pipeline.CFG = cfg        # 渠道启用开关/缺渠道判定与本次调参同源(channel_enabled 读它)
     print("临时配置: %s (paddle queue=%s, mineru queue=%s)\n"
           % (fp, cfg["paddle_api"]["queue_timeout"], cfg["mineru_api"]["queue_timeout"]))
 

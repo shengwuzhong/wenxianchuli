@@ -11,6 +11,7 @@ from unittest import mock
 
 import merge_out
 import pipeline
+import pipeline_io
 import qc
 import stages
 import unify
@@ -1955,6 +1956,96 @@ class CrossprocSlotTest(unittest.TestCase):
                 self.assertFalse(crossproc.Slots("ocr_api", n=1, ttl=3600, wait=0.2)._try())
             finally:
                 crossproc.LOCK_ROOT = old
+
+
+class ChannelGateTest(unittest.TestCase):
+    """渠道判定 / dots 预览判据 / 名额探测(2026-11-25 补: 这三处此前零覆盖)。
+
+    前两处是 11-24 那批"缺渠道却不自知"事故的直接成因, 只靠 canary 真调服务端兜底
+    成本太高, 判据本身必须能被单测钉住。
+    """
+
+    @staticmethod
+    def _mkdoc(tmp, chans):
+        dd = os.path.join(tmp, "doc1")
+        for ch in chans:
+            raw = os.path.join(dd, "raw", ch + "_api")
+            os.makedirs(raw, exist_ok=True)
+            name = "x_content_list_v2.json" if ch == "mineru" else "page_0.json"
+            with io.open(os.path.join(raw, name), "w", encoding="utf-8") as fh:
+                fh.write("[[{}]]" if ch == "mineru" else "{}")
+        return dd
+
+    def test_channel_status_excludes_disabled(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mkdoc(tmp, ["dots", "paddle"])
+            st = pipeline.channel_status(dd, {})
+            self.assertEqual(st["present"], ["dots", "paddle"])
+            self.assertEqual(st["missing"], ["mineru"])
+            # 禁用一路是运维动作, 不是"缺渠道": 否则停用当天全部文档会永久 ok=false
+            st2 = pipeline.channel_status(dd, {"mineru_api": {"enabled": False}})
+            self.assertEqual(st2["missing"], [])
+            self.assertEqual(st2["disabled"], ["mineru"])
+
+    def test_channel_present_accepts_legacy_layout(self):
+        """raw/<ch>/ 是桌面时代布局, 仍算"有", 不能因为收敛口径被判成缺渠道。"""
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = os.path.join(tmp, "doc1")
+            raw = os.path.join(dd, "raw", "dots")
+            os.makedirs(raw)
+            with io.open(os.path.join(raw, "page_1.json"), "w", encoding="utf-8") as fh:
+                fh.write("{}")
+            self.assertTrue(pipeline.channel_present(dd, "dots"))
+
+    def test_run_outcome_needs_channels_and_stages(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mkdoc(tmp, ["dots", "paddle"])
+            ok, miss, _ = pipeline.run_outcome(True, dd, {})
+            self.assertFalse(ok, "阶段成功但缺一路, 不能算完成")
+            self.assertEqual(miss, ["mineru"])
+            ok2, _, _ = pipeline.run_outcome(False, dd, {})
+            self.assertFalse(ok2)
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mkdoc(tmp, ["mineru", "dots", "paddle"])
+            ok3, miss3, _ = pipeline.run_outcome(True, dd, {})
+            self.assertTrue(ok3)
+            self.assertEqual(miss3, [])
+
+    def test_dots_preview_gate(self):
+        # 服务端把 state 改成 null、预览图照常 -> 必须继续推理(11-24 的 60 篇就栽在这里)
+        usable, state, note = pipeline_io._dots_preview_usable(
+            [{"path": "/tmp/a.jpg", "url": "/tmp/a.jpg"}, "1 / 1", None])
+        self.assertTrue(usable)
+        self.assertIsNone(state)
+        self.assertIn("state 为空", note)
+        # 预览图与 state 都没有 -> 真拒收(交给外层换重渲染输入)
+        usable2, _, _ = pipeline_io._dots_preview_usable([None, "No previewable PDF pages", None])
+        self.assertFalse(usable2)
+        # 旧服务端: 有 state 无预览图 -> 保持原行为, 不因改判据而回退
+        usable3, _, _ = pipeline_io._dots_preview_usable([None, "", "tok"])
+        self.assertTrue(usable3)
+
+    def test_ocr_slot_free_respects_parallel_env(self):
+        """KCI_API_PARALLEL 调小后探测必须跟着变小, 否则会假装有空位再白等 3600s。"""
+        old_root = crossproc.LOCK_ROOT
+        old_env = os.environ.get("KCI_API_PARALLEL")
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                crossproc.LOCK_ROOT = tmp
+                d = os.path.join(tmp, "ocr_api")
+                os.makedirs(d)
+                with io.open(os.path.join(d, "slot_0"), "w", encoding="utf-8") as fh:
+                    fh.write("%d deadbeef %d" % (os.getpid(), int(time.time())))
+                os.environ["KCI_API_PARALLEL"] = "1"
+                self.assertFalse(stages._ocr_slot_free(), "唯一名额被占时应报满")
+                os.environ["KCI_API_PARALLEL"] = "3"
+                self.assertTrue(stages._ocr_slot_free(), "3 个名额只占 1 个应报有空位")
+        finally:
+            crossproc.LOCK_ROOT = old_root
+            if old_env is None:
+                os.environ.pop("KCI_API_PARALLEL", None)
+            else:
+                os.environ["KCI_API_PARALLEL"] = old_env
 
 
 if __name__ == "__main__":

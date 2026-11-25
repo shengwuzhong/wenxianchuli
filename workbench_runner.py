@@ -14,6 +14,7 @@ import threading
 import time
 
 import archive
+import pipeline
 import stages
 import workbench_state as wb
 from docid import doc_of
@@ -49,9 +50,9 @@ def _dir_has_files(path):
 
 
 def _ch_done(doc, ch, out_root=None):
+    """该路是否有产物。判据统一到 pipeline.channel_present(2026-11-25)。"""
     root = out_root or os.path.join(ROOT, "out")
-    return (_dir_has_files(os.path.join(root, doc, "raw", ch))
-            or _dir_has_files(os.path.join(root, doc, "raw", ch + "_api")))
+    return pipeline.channel_present(os.path.join(root, doc), ch)
 
 
 def load_history(fp):
@@ -95,7 +96,8 @@ def scan_docs(zone):
         dd = os.path.join(zone.out, doc)
         idx = os.path.join(dd, "index.html")
         ch = {c: _ch_done(doc, c, zone.out) for c in CH}
-        miss = [c for c in CH if not ch[c]]
+        # 缺渠道只算"启用但没拿到"的(禁用的那路不算), 与 pipeline 同口径
+        miss = pipeline.channel_status(dd)["missing"]
         if not os.path.exists(idx):
             state = "未完成" if _dir_has_files(dd) else "未跑"
         elif miss:
@@ -256,10 +258,10 @@ class Runner(object):
         except Exception as exc:
             res = {"ok": False, "results": {}, "error": str(exc)[:200]}
         chs = {c: _ch_done(doc, c, self.zone.out) for c in CH}
-        miss_ch = [c for c in CH if not chs[c]]
         # 2026-11-24: 与 gui.py 同一口径 —— 缺一路渠道不算"完成"。工作台历史里
         # ok=true 与 channels 缺失并存会让缺渠道的运行看起来正常(存量积压的成因)。
-        ok = bool(res.get("ok")) and not miss_ch
+        # 口径统一在 pipeline.run_outcome, 禁用渠道不算缺。
+        ok, miss_ch, _st = pipeline.run_outcome(res.get("ok"), os.path.join(self.zone.out, doc))
         err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if miss_ch else None)
         rec = {
             "doc": doc, "trigger": trigger,

@@ -710,6 +710,26 @@ def fetch_dots_api(pdf_path, out_dir):
                 pass
 
 
+def _dots_preview_usable(st1):
+    """load_file_for_preview 的输出能否继续推理 -> (usable, state, note)。
+
+    2026-11-24 服务端行为变更: 预览图(st1[0] 有 path)照常生成、state 却回 null, 推理仍能
+    正常出 zip(01159 单页 8s)。旧实现只拿 state 当"可预览"判据, 于是成假阴性, 整批文档
+    被误判成"整页大图扫描件"并白走一遍降采样。现在: 有预览图或 state 非空即继续,
+    两者都空才是真的预览端拒收。抽成纯函数是为了能被单测覆盖(不再依赖真调服务端)。
+    """
+    out = st1 if isinstance(st1, (list, tuple)) else []
+    state = out[2] if len(out) > 2 else None
+    prev = out[0] if out else None
+    has_prev = isinstance(prev, dict) and bool(prev.get("path") or prev.get("url"))
+    if has_prev or state not in (None, ""):
+        note = ""
+        if state in (None, "") and has_prev:
+            note = "dots 预览已生成但 state 为空(服务端行为变更), 继续推理"
+        return True, state, note
+    return False, state, "预览端未返回预览图, state 也为空"
+
+
 def _fetch_dots_api_once(pdf_path, out_dir):
     """dots.ocr 云端实例(小红书 Gradio5): /config 拉组件态 -> /upload -> fn1 预热 -> fn0 解析prompt -> fn6 推理 -> 同会话下载结果 zip。
     产物: page_N.json(按 zip 内该页 jpg 尺寸归一化, 免标定) + page_N.md/jpg(api_result.zip 仅 keep_api_zip=true 时保留)。
@@ -801,20 +821,13 @@ def _fetch_dots_api_once(pdf_path, out_dir):
 
     # 2) fn1 预热(装载 pdf 到会话) 3) fn0 按所选 prompt 取模型提示词文本
     st1 = call("load_file_for_preview", [fv, state0])
-    state_mid = st1[2] if len(st1) > 2 else None
-    if state_mid is None or state_mid == "":
-        # 2026-11-24 实测: 服务端行为已变 —— 预览图(st1[0] 有 path)照常生成、state 却回 null,
-        # 此时推理仍能正常完成(01159 单页 8s 出 zip)。旧版服务在这种情况下 0.6s 即 Error,
-        # 所以历史实现用 state 当"可预览"判据; 现在该判据是假阴性, 会把整批文档误判成
-        # "整页大图扫描件"并白白走一遍降采样。改为: 只要拿到预览图就当可预览, state 交给下游
-        # (None 实测可用); 两者都空才是真的预览端拒收。
-        prev = st1[0] if st1 else None
-        has_prev = isinstance(prev, dict) and (prev.get("path") or prev.get("url"))
-        if not has_prev:
-            # 预览端回的是 "No previewable PDF pages" 这类 HTML, state 为空; 此时推理必失败,
-            # 原样重试不会好 —— 交给外层换重渲染输入。
-            raise _DotsNoPreview("load_file_for_preview 未返回 state(预览端无可预览页)")
-        log("   dots 预览已生成但 state 为空(服务端行为变更), 继续推理")
+    usable, state_mid, note = _dots_preview_usable(st1)
+    if note:
+        log("   " + note)
+    if not usable:
+        # 预览端回的是 "No previewable PDF pages" 这类 HTML, 且没有预览图; 此时推理必失败,
+        # 原样重试不会好 —— 交给外层换重渲染输入。
+        raise _DotsNoPreview("load_file_for_preview 未返回预览图/state(预览端无可预览页)")
     d0 = call("update_prompt_and_interactive", [prompt_key, state_mid if state_mid is not None else state0])
     prompt_text = (d0[0] if d0 and isinstance(d0[0], str) else None) or prompt_text0
     log("   dots 预热完成, 推理中(model=%s, prompt=%s)..." % (model, prompt_key))

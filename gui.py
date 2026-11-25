@@ -20,6 +20,7 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, scrolledtext, ttk
 
 import archive
+import pipeline
 import qc
 import stages
 import workspaces
@@ -175,9 +176,13 @@ def _dir_has_files(d):
 
 
 def _ch_done(doc, ch, out_dir=None):
+    """该路是否有产物。判据统一到 pipeline.channel_present(2026-11-25)。
+
+    旧实现多认一个桌面时代的 raw/<ch>/(无 _api 后缀), 与 pipeline 只认 raw/<ch>_api
+    不一致: 那种目录存在时界面显示"渠道齐", 而 pipeline 复用时仍会重取, 两边说法打架。
+    """
     out_dir = out_dir or OUT
-    return (_dir_has_files(os.path.join(out_dir, doc, "raw", ch + "_api"))
-            or _dir_has_files(os.path.join(out_dir, doc, "raw", ch)))
+    return pipeline.channel_present(os.path.join(out_dir, doc), ch)
 
 
 def _ner_done(dd, ner_root=None):
@@ -208,7 +213,9 @@ def scan_docs(up=None, out_dir=None, ner_root=None, include_archived=True, arch_
         idx = os.path.join(dd, "index.html")
         ch = {c: _ch_done(doc, c, out_dir) for c in CH}
         done_at = os.path.getmtime(idx) if os.path.exists(idx) else None
-        miss = [c for c in CH if not ch[c]]
+        # 缺渠道按 pipeline 口径算: 只算"启用但没拿到"的, 禁用渠道(channels.json 里
+        # enabled:false)不在此列 —— 否则一旦停用某一路, 全部文档会永久显示"缺渠道"。
+        miss = pipeline.channel_status(dd)["missing"]
         if done_at is None:
             state = "未完成" if _dir_has_files(dd) else "未跑"
         elif miss:
@@ -441,11 +448,10 @@ class Runner(object):
         except Exception as e:   # stages.run_one_child 内部已兜异常; 这里兜它自己(如进程起不来)
             res = {"ok": False, "results": {}, "error": str(e)[:200]}
         chs = {c: _ch_done(doc, c, out_root) for c in CH}
-        miss_ch = [c for c in CH if not chs[c]]
         # 2026-11-24: 三渠道缺一路不能算"完成"。此前 ok 只看阶段有没有跑完, 于是
         # ok=true 与 channels 缺失并存 —— 缺渠道的运行和正常完成在历史/工作台上长得一模一样,
-        # 存量 72 篇积压就是这么攒出来的。改后 ok 收紧, 并把缺口单独落盘便于筛"缺渠道"。
-        ok = bool(res.get("ok")) and not miss_ch
+        # 存量 72 篇积压就是这么攒出来的。口径统一在 pipeline.run_outcome(禁用渠道不算缺)。
+        ok, miss_ch, ch_st = pipeline.run_outcome(res.get("ok"), os.path.join(out_root, doc))
         err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if miss_ch else None)
         stage_elapsed = {k: int(v.get("elapsed") or 0)
                          for k, v in (res.get("results") or {}).items()}
@@ -672,7 +678,7 @@ class App(tk.Tk):
         ttk.Label(viewbar, text="状态").pack(side="left")
         self.filter_var = tk.StringVar(value="全部")
         filter_box = ttk.Combobox(viewbar, textvariable=self.filter_var, width=8, state="readonly",
-                                  values=("全部", "运行中", "异常", "未通过", "非正规", "特殊", "未跑", "未跑NER", "完成"))
+                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "非正规", "特殊", "未跑", "未跑NER", "完成"))
         filter_box.pack(side="left", padx=4)
         filter_box.bind("<<ComboboxSelected>>", lambda _ev: self._apply_view())
         ttk.Label(viewbar, text="语言").pack(side="left", padx=(8, 0))
@@ -934,10 +940,16 @@ class App(tk.Tk):
             return "运行中"
         if doc in self.runner.queued:
             return "排队"
+        st = self.docs[doc]["state"]
+        # 文件系统真值优先(2026-11-25): 还缺一路就显示"缺渠道"。收紧 ok 之后, 缺渠道的运行
+        # 末次记录也是 ok=false, 若照旧一律返回"失败", 就会和真正的阶段失败混在一起 ——
+        # 反而看不出"该补哪一路"; 补齐后文件系统齐全, 这里自动回到"完成", 不必等新记录。
+        if st == "缺渠道":
+            return "缺渠道"
         h = self.hist.get(doc) or []
         if h and not h[-1].get("ok"):
             return "失败"
-        return self.docs[doc]["state"]
+        return st
 
     def _row_tag(self, doc, qr=None):
         if qr and qr.get("level") == "bad":
@@ -999,6 +1011,8 @@ class App(tk.Tk):
             if lang_mode != "全部" and (qr or {}).get("language", "未知") != lang_mode:
                 continue
             if mode == "运行中" and state not in ("运行中", "排队"):
+                continue
+            if mode == "缺渠道" and state != "缺渠道":
                 continue
             if mode == "异常" and not (state in ("失败", "缺渠道", "未完成", "无PDF")
                                        or (qr and qr.get("level") == "bad")):

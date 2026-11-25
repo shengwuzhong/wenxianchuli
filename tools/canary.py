@@ -21,6 +21,7 @@
 产物
   reports/canary/<ts>.json   逐格结果(ok/秒数/失败环节/产物页数)
   退出码: 有红灯 1, 全绿/仅黄 0 —— 可直接串进批处理前面
+  (样本 PDF 缺失时降级为黄灯并写明缺哪个: 体检不完整, 但不该因此卡住整批任务)
 """
 import argparse
 import datetime
@@ -89,11 +90,13 @@ def out_pages(out_dir, ch):
     if not os.path.isdir(out_dir):
         return 0
     if ch == "mineru":
-        for _, _, fs in os.walk(out_dir):
+        # 用 walk 的 dirpath 拼路径: mineru 的 zip 现在解出来是扁平的, 但带子目录时
+        # join(out_dir, f) 会指向不存在的文件 -> 被当成"没有产物"误报红灯。
+        for dp, _, fs in os.walk(out_dir):
             for f in fs:
                 if f.endswith("_content_list_v2.json"):
                     try:
-                        with io.open(os.path.join(out_dir, f), encoding="utf-8") as fh:
+                        with io.open(os.path.join(dp, f), encoding="utf-8") as fh:
                             data = json.load(fh)
                         return len(data) if isinstance(data, list) and data else 1
                     except Exception:
@@ -146,12 +149,13 @@ def run_one(ch, pdf, work_dir, timeout, strict_timeout=False):
 def render(matrix, fixtures, warn_s):
     """终端灯牌。列=样本, 行=渠道; 慢但成功标 WARN。"""
     w = max(10, max(len(f["name"]) for f in fixtures) + 2)
-    line = "%-9s" % "渠道" + "".join("%-*s" % (w, f["name"]) for f in fixtures)
+    wch = max(10, max(len(c) for c in CH_ZH.values()) + 2)   # "PaddleOCR" 正好 9 字, 9 会挤掉空格
+    line = "%-*s" % (wch, "渠道") + "".join("%-*s" % (w, f["name"]) for f in fixtures)
     print(line)
     print("-" * len(line))
     reds, warns = [], []
     for ch in CH_ALL:
-        row = "%-9s" % CH_ZH[ch]
+        row = "%-*s" % (wch, CH_ZH[ch])
         for f in fixtures:
             r = matrix.get(ch, {}).get(f["name"])
             if not r:
@@ -199,13 +203,14 @@ def main(argv=None):
         return 2
 
     roots = default_roots()
-    fixtures = []
+    fixtures, skipped = [], []
     for f in FIXTURES:
         if f.get("full_only") and not a.full:
             continue
         fp = find_pdf(f["doc"], roots)
         if not fp:
             print("[跳过] 样本 %s 的 PDF 找不到: %s.pdf" % (f["name"], f["doc"]))
+            skipped.append(f["name"])
             continue
         fixtures.append(dict(f, pdf=fp))
     for i, fp in enumerate(a.pdf or []):
@@ -258,9 +263,13 @@ def main(argv=None):
 
     print("")
     reds, warns = render(matrix, fixtures, a.warn_s)
-    verdict = "red" if reds else ("yellow" if warns else "green")
+    # 样本缺失 = 体检不完整, 不能算全綠(2026-11-25): 大件样本被清掉后照样"全绿",
+    # 等于把最容易坏的那一格静默跳过。降级为黄灯并在结论行写明缺了哪个。
+    verdict = "red" if reds else ("yellow" if (warns or skipped) else "green")
     print("\n体检结论: %s (用时 %.0fs)" % (
-        {"red": "有红灯, 今天这条渠道不可用", "yellow": "全绿但偏慢", "green": "全绿"}[verdict],
+        {"red": "有红灯, 今天这条渠道不可用",
+         "yellow": ("体检不完整: 样本 %s 缺失, 未覆盖" % ",".join(skipped)) if skipped else "全绿但偏慢",
+         "green": "全绿"}[verdict],
         time.time() - t_all))
 
     rep = a.report or os.path.join(HERE, "reports", "canary",
@@ -271,6 +280,7 @@ def main(argv=None):
                    "verdict": verdict, "elapsed_s": round(time.time() - t_all, 1),
                    "fixtures": [{"name": f["name"], "doc": f.get("doc"), "pdf": f["pdf"],
                                  "why": f.get("why")} for f in fixtures],
+                   "skipped_fixtures": skipped,
                    "matrix": matrix,
                    "reds": [{"channel": c, "fixture": n, **r} for c, n, r in reds]},
                   fh, ensure_ascii=False, indent=1)
