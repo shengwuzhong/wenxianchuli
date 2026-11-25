@@ -1,0 +1,46 @@
+{
+ "id": "T-20261125-NDLADAPT",
+ "title": "接入 NDLOCR-Lite 为第4渠道(不改 unify.py): 查看器渲染 + 影子对照工具",
+ "priority": "P1",
+ "owner": "deepseek",
+ "status": "review",
+ "depends_on": [
+  "T-20261124-CHANNEL-CANARY"
+ ],
+ "allowed_files": [
+  "merge_out.py",
+  "pipeline_io.py",
+  "pipeline.py",
+  "viewer.py",
+  "tools/ndl_shadow.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/deepseek/T-20261125-NDLADAPT",
+ "base_commit": "f16544d",
+ "note": "后端 ndl 已在 merge_out.py 落地(只进 channels 字段, 不进 unified/ 排序), 本次补查看器渲染与影子对照工具。viewer.py 同时带 T-20261123-VIEWER-TRUNC 的长文本不截断修复(同一文件, 合并为一个 commit)。",
+ "changes": [
+  "viewer.py: _CMP_DOT/_CMP_CN 增加 ndl(NDLOCR-Lite), 渠道列与图例配色(紫); chs 元组增加 ndl; 比较页列数改为按实际渠道数自适应(原来写死 1 图 + 3 渠道)",
+  "viewer.py: 题录长字段不再硬截断——标题 90/120、机构 40/48/110/160 的切片改为全显 + <details> 可展开全文并标注字数(_meta_longtext), 归属 T-20261123-VIEWER-TRUNC",
+  "tools/ndl_shadow.py: NDLOCR-Lite 影子渠道工具(inspect/convert/compare/run), 产物写 coordination/shadow/<doc>/, 与 out/ 隔离"
+ ],
+ "acceptance": [
+  "python -m unittest -v test_pipeline -> 124 通过(含新增日文用例), 无回归",
+  "viewer.py py_compile 通过",
+  "无 ndl 产物的老文档: 渠道列仍为 3, 渲染与改动前一致(ndl 仅在 raw/ndl 存在时出现)"
+ ],
+ "handoff_to": "workbuddy",
+ "created_at": "2026-11-25T06:00:52+00:00",
+ "updated_at": "2026-11-25T06:06:52+00:00"
+}
