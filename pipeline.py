@@ -214,6 +214,7 @@ def fetch_channels(doc, pdf, out, chans_in, echo=None):
     """
     log_ = echo or log
     chans = dict(chans_in)
+    chans.setdefault("ndl", None)  # NDLOCR-Lite: 本地产物, 不走 API; 无输入时该路直接跳过
     SRC_KIND = {k: "命令行参数" for k, v in chans.items() if v}  # 渠道来源标注, 末尾汇总一目了然
     found = scan_inbox(doc)
     for k, v in chans.items():
@@ -233,6 +234,13 @@ def fetch_channels(doc, pdf, out, chans_in, echo=None):
             chans[ch] = hit
             SRC_KIND[ch] = "API缓存"
             log_("② 渠道[%s] 复用缓存(预检, 不占名额): %s" % (ch, hit))
+    # NDLOCR-Lite 只认 out/raw/ndl(或 inbox 投放); 纯本地, 不占名额、不联网。
+    if not chans.get("ndl"):
+        _ndl = os.path.join(out, "raw", "ndl")
+        if os.path.isdir(_ndl) and any(re.match(r".*page_\d+\.json$", f) for f in os.listdir(_ndl)):
+            chans["ndl"] = _ndl
+            SRC_KIND["ndl"] = "本地产物"
+            log_("② 渠道[ndl] 使用本地产物: %s" % _ndl)
     if all(chans.get(c) for c in ("mineru", "dots", "paddle")):
         log_("② 三路缓存齐全, 跳过 ocr_api 名额(无需调 API)")
         return chans, SRC_KIND
@@ -316,7 +324,7 @@ def fetch_channels(doc, pdf, out, chans_in, echo=None):
                 if v:
                     chans[k] = v
     log_("② 三路并行获取结束, 共 %.1fs (墙钟)" % (time.time() - _t_fetch))
-    log_("② 渠道来源汇总: " + " ｜ ".join("%s=%s" % (k, SRC_KIND.get(k, "无")) for k in ("mineru", "dots", "paddle")))
+    log_("② 渠道来源汇总: " + " ｜ ".join("%s=%s" % (k, SRC_KIND.get(k, "无")) for k in ("mineru", "dots", "paddle", "ndl")))
     return chans, SRC_KIND
 
 
@@ -338,17 +346,17 @@ def write_index(doc, out, report, cmp_fp, sizes, pdf_name):
     rows = "\n".join(
         "<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % r
         for r in report)
-    cmp_cell = '<td><a href="viewer_compare.html">1:3 对照</a></td>' if os.path.exists(cmp_fp) else "<td>-</td>"
+    cmp_cell = '<td><a href="viewer_compare.html">渠道对照</a></td>' if os.path.exists(cmp_fp) else "<td>-</td>"
     rows = rows.replace("</tr>", cmp_cell + "</tr>")
-    idx = """<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>%s 三渠道对比</title>
+    idx = """<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>%s 多渠道对比</title>
 <style>body{font-family:"Microsoft YaHei";max-width:1080px;margin:40px auto;background:#f4f5f7;padding:0 16px}
 h1{font-size:20px}table{border-collapse:collapse;background:#fff;width:100%%}td,th{border:1px solid #e5e7eb;padding:8px 12px;font-size:14px}
 th{background:#eef2ff}a{color:#2563eb}</style></head><body>
-<h1>%s — 三渠道解析对比</h1><p>生成时间: %s ｜ 页数: %d ｜ 原文件: %s ｜ 各渠道源文件(md/json)保留在 raw\\ 子目录</p>
+<h1>%s — 多渠道解析对比</h1><p>生成时间: %s ｜ 页数: %d ｜ 原文件: %s ｜ 各渠道源文件(md/json)保留在 raw\\ 子目录</p>
 <table><tr><th>渠道</th><th>状态</th><th>块数</th><th>韩文字符</th><th>U+FFFD</th><th>查看器</th><th>保留源文件数</th>%s</tr>%s</table>
-<p>查看器内悬停/点击区块，左右两栏同步高亮；md 模式渠道无块级联动。<a href="viewer_compare.html">→ 打开 1:3 对照查看器</a></p>
+<p>查看器内悬停/点击区块，左右两栏同步高亮；md 模式渠道无块级联动。<a href="viewer_compare.html">→ 打开渠道对照查看器</a></p>
 </body></html>""" % (doc, doc, datetime.datetime.now().strftime("%Y-%m-%d %H:%M"), len(sizes), pdf_name,
-                     "<th>三合一</th>" if os.path.exists(cmp_fp) else "", rows)
+                     "<th>渠道对照</th>" if os.path.exists(cmp_fp) else "", rows)
     with io.open(os.path.join(out, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(idx)
     return os.path.join(out, "index.html")
@@ -388,6 +396,9 @@ def main(argv=None):
                                                   (_out_rel(s, out),))),
         ("dots",   "dots.ocr（小红书）",    lambda s: adapt_dots(s, sizes)),
         ("paddle", "PaddleOCR-VL-1.6（在线）", lambda s: adapt_paddle(s, sizes)),
+        # NDLOCR-Lite(本地, 无 key): raw/ndl/page_N.json 是归一化坐标, 走免标定分支。
+        # 只进 merged/ 与查看器, 不进 unify 的取块范围 -> 已有 unified/ 不重算。
+        ("ndl",    "NDLOCR-Lite（本地）",   lambda s: adapt_page_jsons(s, sizes, "ndl")),
     ]
     report = []
     per_ch = {}
@@ -483,13 +494,14 @@ def main(argv=None):
                 meta4 = json.load(io.open(mfp4, encoding="utf-8"))
             except Exception:
                 meta4 = None
-        nc = build_compare_viewer(cmp_fp, "%s ｜ 1:3 渠道对照" % doc, sizes, per_ch,
+        _nch = sum(1 for c in ("mineru", "dots", "paddle", "ndl") if per_ch.get(c) is not None)
+        nc = build_compare_viewer(cmp_fp, "%s ｜ 1:%d 渠道对照" % (doc, _nch), sizes, per_ch,
                                   {k: (os.path.basename(os.path.normpath(v))
                                        if os.path.abspath(v).startswith(os.path.abspath(out) + os.sep) else k)
                                      for k, v in chans.items() if v},
                                   unified_pages=upages, unified_driven=unified_driven,
                                   meta=meta4)
-        log("④ 1:3 对照查看器: %d 块 -> %s" % (nc, cmp_fp))
+        log("④ 渠道对照查看器: %d 块 -> %s" % (nc, cmp_fp))
     elif os.path.exists(cmp_fp):
         os.remove(cmp_fp)  # 本轮全失败则清掉旧对照, 防残留
 

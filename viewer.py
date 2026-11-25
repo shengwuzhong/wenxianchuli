@@ -172,8 +172,9 @@ def _blk_html(t):
     return e.replace("\n", "<br/>").replace("\ufffd", '<span class="bad">\ufffd</span>')
 
 
-_CMP_DOT = {"mineru": "m", "dots": "d", "paddle": "p", "pdf_text": "t"}
-_CMP_CN = {"mineru": "MinerU", "dots": "dots.ocr", "paddle": "PaddleOCR", "pdf_text": "PDF 文本层"}
+_CMP_DOT = {"mineru": "m", "dots": "d", "paddle": "p", "ndl": "n", "pdf_text": "t"}
+_CMP_CN = {"mineru": "MinerU", "dots": "dots.ocr", "paddle": "PaddleOCR",
+           "ndl": "NDLOCR-Lite", "pdf_text": "PDF 文本层"}
 
 def _cmp_preview(t, limit=240):
     """遮罩内的块文本预览: 表格块渲染清洗后的真表格(深色遮罩样式), 纯文本走 _blk_html(公式/sub/sup)。"""
@@ -562,7 +563,7 @@ svg.picr{width:100%;height:auto;display:block;border:1px solid #e5e7eb;border-ra
 .pmask .fl{color:#fbbf24;font-weight:bold;margin:6px 0 0}
 .pmask .miss{color:#f87171}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
-.dot.m{background:#60a5fa}.dot.d{background:#fbbf24}.dot.p{background:#34d399}
+.dot.m{background:#60a5fa}.dot.d{background:#fbbf24}.dot.p{background:#34d399}.dot.n{background:#a78bfa}
 .lg{display:inline-block;margin-left:14px;font-size:12px}.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 3px;vertical-align:-1px}
 </style></head><body>
 <header><a class="back" href="index.html">‹ 对照总览</a><b>@@TITLE@@</b><nav>跳页：@@NAV@@</nav>
@@ -1486,6 +1487,20 @@ def _wbadge(msgs):
             % (html.escape(u"；".join(msgs), quote=True), html.escape(u"；".join(msgs))))
 
 
+def _meta_longtext(text, limit, esc):
+    """长字段不再硬截断(2026-11-23, T-20261123-VIEWER-TRUNC)。
+
+    旧实现 title[:90]/[:120]、affiliations[:110]/[:160] 会把长题名/长机构串直接
+    切没, 看起来像"没抽全"。现在: limit 以内全显; 超过则给可展开全文,
+    摘要里明确标注"全文 N 字", 不再无声丢字。
+    """
+    text = str(text or "")
+    if len(text) <= limit:
+        return esc(text)
+    return ('<details class="mfd"><summary>%s…(全文 %d 字, 点击展开)</summary>'
+            '<div class="mft">%s</div></details>' % (esc(text[:limit]), len(text), esc(text)))
+
+
 def _meta_cell(meta, pno, audit=None, choices=None):
     """metadata 面板(方案A): 只列落在本页(pno, 1 基)的字段——原图×本页字段对照。
     每行 lv 色条=置信, data-u=unified uid(点击钉住该块的证据遮罩/闪共识框)。
@@ -1520,12 +1535,12 @@ def _meta_cell(meta, pno, audit=None, choices=None):
     t = meta.get("title") or {}
     if t.get("value") and (t.get("page") or 1) == pno:
         grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"), t.get("uid"),
-                                 dot(0) + "<b>%s</b> " % L["title"] + esc(t["value"][:90]))))
+                                 dot(0) + "<b>%s</b> " % L["title"] + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value") and (te.get("page") or 1) == pno:
         grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"), te.get("uid"),
                                  dot(0) + "<b>%s</b> " % L["title_en"] + _wbadge(W.get("title_en"))
-                                 + esc(te["value"][:90]))))
+                                 + esc(te["value"]))))
     aus = [a for a in (meta.get("authors") or []) if (a.get("page") or 1) == pno]
     if aus:
         rows = []
@@ -1536,14 +1551,14 @@ def _meta_cell(meta, pno, audit=None, choices=None):
             if a.get("role"):
                 nm += " [%s]" % a["role"]
             af = a.get("affiliation") or ""
-            rows.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(af[:40])))
+            rows.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(af)))
         grp.append(("题录", row("mid", aus[0].get("uid"),
                                  dot(0) + "<b>%s</b>" % L["authors"] + _wbadge(W.get("authors"))
                                  + "<table>%s</table>" % "".join(rows))))
     affs = meta.get("affiliations") or []
     if pno == 1 and affs:
         grp.append(("题录", row("mid", None, dot(0) + "<b>%s</b> " % L["affiliations"]
-                                 + esc(" / ".join(affs)[:110]))))
+                                 + _meta_longtext(" / ".join(affs), 110, esc))))
     # 字段有值也不代表抽对: 作者 0 人(本页无行可挂)单独出一行“待复核”
     if pno == 1 and W.get("authors") and not (meta.get("authors") or []):
         grp.append(("题录", row("warn", None, dot(0) + "<b>%s</b> " % L["authors"]
@@ -1765,12 +1780,12 @@ def _meta_overview(meta, audit=None):
     t = meta.get("title") or {}
     if t.get("value"):
         grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"), _p1_uid(t),
-                                 dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"][:120]))))
+                                 dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value"):
         grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"), _p1_uid(te),
                                  dot() + "<b>%s</b>" % L["title_en"] + _wbadge(W.get("title_en")) + " "
-                                 + _pg_hint(te) + esc(te["value"][:120]))))
+                                 + _pg_hint(te) + esc(te["value"]))))
     aus = meta.get("authors") or []
     if aus:
         trs = []
@@ -1780,7 +1795,7 @@ def _meta_overview(meta, audit=None):
                 nm += " (%s)" % a["roman"]
             if a.get("role"):
                 nm += " [%s]" % a["role"]
-            trs.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc((a.get("affiliation") or "")[:48])))
+            trs.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(a.get("affiliation") or "")))
         grp.append(("题录", row("mid", aus[0].get("uid"),
                                  dot() + "<b>%s %d 人</b>" % (L["authors"], len(aus)) + _wbadge(W.get("authors"))
                                  + "<table>%s</table>" % "".join(trs))))
@@ -1789,7 +1804,7 @@ def _meta_overview(meta, audit=None):
     affs = meta.get("affiliations") or []
     if affs:
         grp.append(("题录", row("mid", None, dot() + "<b>%s %d 个</b> " % (L["affiliations"], len(affs))
-                                 + esc(" / ".join(affs)[:160]))))
+                                 + _meta_longtext(" / ".join(affs), 160, esc))))
     # —— 来源(--stage issue: 本篇期刊/年/卷/期/页) ——
     for k in ("journal", "journal_en", "year", "volume", "issue", "pages"):
         f = meta.get(k) or {}
@@ -2052,7 +2067,7 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
         ' decoding="async" alt="第 %d 页"><span class="tn">%d</span></a>'
         % (i, i, i + 1, i, i + 1, i + 1) for i in range(n))
     secs, data, groups_json = [], {}, {}
-    chs = tuple(k for k in ("mineru", "dots", "paddle", "pdf_text")
+    chs = tuple(k for k in ("mineru", "dots", "paddle", "ndl", "pdf_text")
                 if per_ch.get(k) is not None)
     lay_any = False
     for p in range(n):
@@ -2188,6 +2203,9 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
         gcls = "grid onech" if len(chs) == 1 else "grid"
         secs.append('<section id="p%d"><h2>第 %d 页%s <span class="stat" id="st_p%d"></span></h2>%s<div class="%s">%s%s%s</div></section>' % (p, p + 1, flag, p, lay_strip, gcls, ov_cell, img_cell, ch_cells))
     v = COMPARE_TMPL.replace("@@TITLE@@", title).replace("@@NAV@@", nav)
+    # 列数自适应: 左原图 + 每渠道 1 栏。原来写死 4 列(1 图 + 3 渠道), 接 ndl 后会错位。
+    v = v.replace("grid-template-columns:1.15fr 1fr 1fr 1fr",
+                  "grid-template-columns:1.15fr " + " ".join(["1fr"] * max(1, len(chs))))
     v = v.replace("@@CITEDATA@@", _cite_index_json(meta))
     v = v.replace("@@REVIEWDATA@@", _review_index_json(meta))
     v = v.replace("@@BODY@@", '<div class="wrap">%s</div>' % "\n".join(secs))

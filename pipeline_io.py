@@ -467,6 +467,7 @@ def scan_inbox(doc=None):
         if "__mineru" in nl: ch = "mineru"
         elif "__dots" in nl: ch = "dots"
         elif "__paddle" in nl: ch = "paddle"
+        elif "__ndl" in nl: ch = "ndl"  # NDLOCR-Lite(本地): page_N.json 归一化坐标, 免标定
         elif os.path.isdir(p):
             fs = os.listdir(p)
             if any(f.endswith("_content_list_v2.json") for f in fs): ch = "mineru"
@@ -505,6 +506,9 @@ def preserve_raw(src, rawd):
     """把渠道源目录/文件原样复制到 out/<doc>/raw/<渠道>/(不解析, 仅归档)。
     src 本身已是 raw/<渠道>_api(API 缓存目录)时跳过孪生复制——全读者(merge_out 等, 含 _attic 归档的
     analyze/caption_audit)均有 _api 兜底, 不再产生双份; 只有 out 之外的真实外部来源(inbox 导出等)才归档复制。"""
+    if os.path.abspath(src) == os.path.abspath(rawd):
+        # 源本身就在归档位(本地引擎产物直接落 out/raw/<ch>): 不自我复制, copytree(same->same) 会抛错
+        return sum(len(fs) for _, _, fs in os.walk(src))
     if os.path.abspath(src) == os.path.abspath(rawd + "_api"):
         return sum(len(fs) for _, _, fs in os.walk(src))
     os.makedirs(rawd, exist_ok=True)
