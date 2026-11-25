@@ -1,0 +1,48 @@
+{
+ "sample": "ja_blind30 evaluable 26 docs, page_0",
+ "tool": "YomiToku 0.16.3 CPU --lite",
+ "presence": {
+  "unified": {
+   "title": 0.843,
+   "journal": 0.813,
+   "authors": 0.928,
+   "affiliations": 0.882
+  },
+  "yomitoku": {
+   "title": 0.878,
+   "journal": 0.813,
+   "authors": 0.931,
+   "affiliations": 0.882
+  }
+ },
+ "zone": {
+  "unified": {
+   "title": 0.843,
+   "authors": 0.813,
+   "journal": 0.77,
+   "affiliations": 0.364
+  },
+  "yomitoku": {
+   "title": 0.878,
+   "authors": 0.815,
+   "journal": 0.813,
+   "affiliations": 0.364
+  }
+ },
+ "role_coverage": {
+  "title_in_heading": {
+   "unified": "21/26",
+   "yomitoku": "23/26"
+  },
+  "journal_in_header_footer": {
+   "unified": "15/23",
+   "yomitoku": "17/23"
+  }
+ },
+ "current_accuracy": {
+  "title": "20/26",
+  "journal": "6/23",
+  "authors": "8/26",
+  "affiliations": "4/24"
+ }
+}
