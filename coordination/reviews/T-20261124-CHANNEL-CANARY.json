@@ -10,7 +10,7 @@
  ],
  "base_commit": "a2bd985",
  "diffstat": "12 files, +1358/-24",
- "verdict": "approve_with_fixes",
+ "verdict": "approve",
  "checks": {
   "scope_match": true,
   "tests_pass": true,
@@ -156,5 +156,21 @@
   "merge_out: merged/ 目录确实只有 page_*.json, keep 集合完备, 原地覆写不会误删产物(merge.json/merged.md 写在 doc 根, 不在 merged/)。",
   "webapp 补丁 git apply --check 通过。"
  ],
- "notes": "改动方向认可: 把'缺渠道'从静默变成可见(ok 收紧 + missing_channels + 状态档位 + 缺路自动补取)确实是 72 篇积压的根因对策, dots 两处兜底都有实测复现作支撑而不是猜。问题集中在'口径统一'只统一了函数、没统一调用点的配置注入(F1), 以及补取默认值对批量不友好(F2)。建议: 合入前修 F1、应用 F5; F2/F3/F4 可在下一轮 P1 里做完; F6-F11 登记即可。"
+ "notes": "改动方向认可: 把'缺渠道'从静默变成可见(ok 收紧 + missing_channels + 状态档位 + 缺路自动补取)确实是 72 篇积压的根因对策, dots 两处兜底都有实测复现作支撑而不是猜。问题集中在'口径统一'只统一了函数、没统一调用点的配置注入(F1), 以及补取默认值对批量不友好(F2)。建议: 合入前修 F1、应用 F5; F2/F3/F4 可在下一轮 P1 里做完; F6-F11 登记即可。",
+ "post_fix": {
+  "commit": "e130823",
+  "branch": "agent/workbuddy/T-20261124-CANARY-FIX",
+  "fixed_by": "workbuddy",
+  "fixed_at": "2026-11-25T15:02:41+08:00",
+  "verified_by": "deepseek(Integrator)",
+  "verified_at": "2026-11-25T16:10:00+08:00",
+  "verification": [
+   "六件套 unittest: Ran 128, OK (skipped=30)",
+   "compileall 九个改动文件通过",
+   "F1 修复方式为 ensure_cfg(): GUI/工作台/backfill/webapp 四个入口共用一处, 不需要改调用点",
+   "F5 webapp.rescue_scan 已改走 pipeline.channel_status, 旧补丁文件已删除",
+   "channels.json 增加 acquire_retry(rounds=1), 默认值对运维可见"
+  ],
+  "note": "复审 blocking(F1/F5) 已修; 其余 F2-F4 同轮修完, F6-F11 登记为后续。本 verdict 由 Integrator 依据 post_fix_verdict=approve 与上述实测复核后写入。"
+ }
 }
