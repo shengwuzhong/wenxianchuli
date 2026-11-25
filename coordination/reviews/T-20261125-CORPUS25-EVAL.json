@@ -1,0 +1,13 @@
+{
+  "task": "T-20261125-CORPUS25-EVAL",
+  "reviewer": "deepseek",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true
+  },
+  "notes": "Integrator 自审。评估脚本只读产物(不写 out/、不改交付包), 复现命令已实测两遍数字一致。关键结论有代码级证据: 葡语作者/机构由 俄葡法/pt_affil_apply.py 回写, 法语四字段由 俄葡法/A.fr10/tools/build_delivery.py 回写, 故交付包对金标的 100% 属循环; 裸管线重跑(只读 unified/)得到 96/80/40/36 才是抽取能力。2025_1 两处不一致附 PDF 首页证据(作者 涉→渉、漏 *4 机构), 判定为金标错误。归档的 entity 评估脚本为另一会话未入库产出, 内容未改。"
+}
