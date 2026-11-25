@@ -1,0 +1,17 @@
+{
+ "task": "T-20261124-CHANNEL-CANARY",
+ "tool": "deepseek",
+ "branch": "agent/deepseek/T-20261124-CHANNEL-CANARY",
+ "base": "a2bd985",
+ "merge_commit": "4b06d96",
+ "feature_commits": [
+  "f3a6925",
+  "1a0b9ef",
+  "f16544d"
+ ],
+ "tag": "integration-2026-11-25",
+ "merged_at": "2026-11-25T16:15:00+08:00",
+ "review": "workbuddy: approve_with_fixes -> e130823 修完 -> approve",
+ "verification": "六件套 128 passed / 30 skipped; canary 实跑 dots/paddle 全绿; backfill 端到端通过",
+ "fix_commit": "e130823"
+}

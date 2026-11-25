@@ -1,0 +1,14 @@
+{
+ "task": "T-20261125-NDLADAPT",
+ "tool": "deepseek",
+ "branch": "agent/deepseek/T-20261125-NDLADAPT",
+ "base": "5c9277b",
+ "merge_commit": "2241d10",
+ "feature_commits": [
+  "6dffe09"
+ ],
+ "tag": "integration-2026-11-25",
+ "merged_at": "2026-11-25T16:15:00+08:00",
+ "review": "deepseek Integrator 自审 + handoff; pipeline_io.py 待 WorkBuddy 抽查",
+ "verification": "unified 零影响 A/B(52_230725 逐字节); 128 tests OK"
+}

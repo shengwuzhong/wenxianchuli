@@ -35,6 +35,24 @@
 > **2026-11-25 起 Trae CN 弃用**：`.worktrees/trae` 与其 `agent/trae/*` 分支、文件所有权
 > 全部由 Integrator（DeepSeek）接管，见 §2 末。协作方只剩 DeepSeek 与 WorkBuddy 两个。
 
+### 工作树与分支绑定（2026-11-25 起强制）
+
+| 角色 | 唯一工作树 | 常驻分支 | 主要可写范围 |
+| --- | --- | --- | --- |
+| DeepSeek（Integrator） | 主工作区 `D:\处理工具\2\multidoc-ocr-compare-main` | `agent/deepseek/main`，任务分支从它切 | `coordination/**`、`AGENTS.md`、`pipeline.py`/`merge_out.py`/`metadata.py`/`ner_lite.py`/`test_pipeline.py`、`qc.py`/`gui.py`/`viewer.py`、`tools/**` |
+| WorkBuddy | `.worktrees/workbuddy` | `agent/workbuddy/main`，任务分支从它切 | `metapy/**`、`webapp.py`、`app.js`、`pipeline_io.py`、`stages.py`、`unify.py`（冻结例外）等 §2 所列 |
+| main | 不常驻签出 | 只由 Integrator 合并 | — |
+
+1. 一个工作树同一时刻只绑一个分支；**禁止在别人的工作树里 `git switch` / `git commit` / `git checkout`**。
+2. 开工前在自己的工作树里 `git fetch` + `git merge main`（或 rebase）；收工只提交自己的 `agent/<tool>/*`。
+3. `coordination/` 只在主工作区维护；worktree 里用 `COORD_ROOT` 指过去。
+4. `out/`、`uploads/` 是 junction；同一时刻只允许一个 `pipeline.py` / `webapp.py` 写。
+5. 提交落错分支 → 在 board 标 `blocked` 并通知 Integrator，**不要自行 reset/rebase 别人的分支**。
+
+> **事故记录（2026-11-25）**：两个工具当时共用主工作区，主工作区被切到
+> `agent/workbuddy/T-20261124-CANARY-FIX` 后，Integrator 的后续提交落到了该分支上。
+> 已通过合并提交 `4b06d96` 收口，无代码丢失。此后按上表执行，不再共用工作区。
+
 每个工具只打开自己的工作树。PowerShell 示例：
 
 ```powershell

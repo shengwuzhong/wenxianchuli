@@ -1,47 +1,49 @@
 {
-  "id": "T-20261125-WORKSPACE-TAKEOVER",
-  "title": "Trae CN 弃用: 接管其 worktree/分支/文件, 收口工作区未跟踪项与本机分析脚本",
-  "priority": "P1",
-  "owner": "deepseek",
-  "status": "review",
-  "depends_on": [],
-  "allowed_files": [
-    "AGENTS.md",
-    "README.md",
-    "coordination/",
-    ".gitignore",
-    "tools/"
-  ],
-  "forbidden": [
-    "metapy/m3.py",
-    "unify.py",
-    "out/",
-    "uploads/",
-    "inbox/",
-    "out_llm_trial/",
-    "channels.local.json",
-    "_server.lock",
-    ".workbuddy/",
-    "__pycache__/"
-  ],
-  "allow_frozen": [],
-  "branch": "agent/deepseek/T-20261125-WORKSPACE-TAKEOVER",
-  "base_commit": "f16544d",
-  "note": "用户 2026-11-25 指令: 只剩 DeepSeek 与 WorkBuddy 协作, Trae 弃用, 其工作区由 Integrator 接管。接管时 .worktrees/trae 工作树干净(无未提交改动), 仅保留历史分支只读。",
-  "changes": [
-    "AGENTS.md: 标题/适用工具/运行模式改为两个工具; worktree 表去掉 trae; §2 Trae 小节改为'弃用, 由 DeepSeek 接管'",
-    "coordination/README.md: 同步 worktree 表与'两个工具'措辞",
-    "coordination/owners.json: version=2, 移除 trae, 其 viewer.py/start.*/static/templates 并入 deepseek; 补记 gui.py/qc.py/tools/ 归属; 新增 retired_tools 记录",
-    "coordination/board/trae.json: state=retired",
-    ".gitignore: 收口本机语料与实验数据(25篇四实体论文/、俄葡法/、_lang_collect/、_lang_downloads/、audit_ja/)与 coordination/shadow/ 生成物",
-    "tools/review_checks.py / review_today.py / rufr_extract.py: 本机只读分析脚本入库(此前一直未跟踪), 便于复现评审与俄/法文语料提取"
-  ],
-  "acceptance": [
-    "AGENTS.md 中不再把 trae 当作在场协作方",
-    "owners.json 可被 python -m json.tool 解析, 且无 trae 键",
-    "git status 中不再出现语料/影子报告等未跟踪项"
-  ],
-  "handoff_to": "workbuddy",
-  "created_at": "2026-11-25T06:15:00+00:00",
-  "updated_at": "2026-11-25T06:15:00+00:00"
+ "id": "T-20261125-WORKSPACE-TAKEOVER",
+ "title": "Trae CN 弃用: 接管其 worktree/分支/文件, 收口工作区未跟踪项与本机分析脚本",
+ "priority": "P1",
+ "owner": "deepseek",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "AGENTS.md",
+  "README.md",
+  "coordination/",
+  ".gitignore",
+  "tools/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/deepseek/T-20261125-WORKSPACE-TAKEOVER",
+ "base_commit": "f16544d",
+ "note": "用户 2026-11-25 指令: 只剩 DeepSeek 与 WorkBuddy 协作, Trae 弃用, 其工作区由 Integrator 接管。接管时 .worktrees/trae 工作树干净(无未提交改动), 仅保留历史分支只读。",
+ "changes": [
+  "AGENTS.md: 标题/适用工具/运行模式改为两个工具; worktree 表去掉 trae; §2 Trae 小节改为'弃用, 由 DeepSeek 接管'",
+  "coordination/README.md: 同步 worktree 表与'两个工具'措辞",
+  "coordination/owners.json: version=2, 移除 trae, 其 viewer.py/start.*/static/templates 并入 deepseek; 补记 gui.py/qc.py/tools/ 归属; 新增 retired_tools 记录",
+  "coordination/board/trae.json: state=retired",
+  ".gitignore: 收口本机语料与实验数据(25篇四实体论文/、俄葡法/、_lang_collect/、_lang_downloads/、audit_ja/)与 coordination/shadow/ 生成物",
+  "tools/review_checks.py / review_today.py / rufr_extract.py: 本机只读分析脚本入库(此前一直未跟踪), 便于复现评审与俄/法文语料提取"
+ ],
+ "acceptance": [
+  "AGENTS.md 中不再把 trae 当作在场协作方",
+  "owners.json 可被 python -m json.tool 解析, 且无 trae 键",
+  "git status 中不再出现语料/影子报告等未跟踪项"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-25T06:15:00+00:00",
+ "updated_at": "2026-11-25T16:15:00+08:00",
+ "merged_in": "4b06d96",
+ "merged_at": "2026-11-25T16:15:00+08:00"
 }

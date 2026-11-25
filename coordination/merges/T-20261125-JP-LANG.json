@@ -1,0 +1,14 @@
+{
+ "task": "T-20261125-JP-LANG",
+ "tool": "deepseek",
+ "branch": "agent/deepseek/T-20261125-JP-LANG",
+ "base": "5c9277b",
+ "merge_commit": "422c932",
+ "feature_commits": [
+  "d10cc18"
+ ],
+ "tag": "integration-2026-11-25",
+ "merged_at": "2026-11-25T16:15:00+08:00",
+ "review": "deepseek Integrator 自审",
+ "verification": "128 tests OK (含新增日文用例); 原韩/中/英/混合用例不变"
+}

@@ -3,7 +3,7 @@
  "title": "渠道稳定化: 开工前体检(canary) + 缺渠道不算完成 + 大件上传兜底",
  "priority": "P0",
  "owner": "deepseek",
- "status": "review",
+ "status": "done",
  "depends_on": [],
  "allowed_files": [
   "tools/canary.py",
@@ -61,12 +61,20 @@
   "file": "coordination/reviews/T-20261124-CHANNEL-CANARY.json",
   "reviewer": "workbuddy",
   "verdict": "approve_with_fixes",
-  "fixes_applied": ["F1", "F2", "F3", "F4", "F5"],
+  "fixes_applied": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5"
+  ],
   "post_fix_tests": "128 通过(30 skip), 含新增 4 条: channel_status 省略 cfg 必须装载配置 / run_outcome 不因未跑 acquire 判失败 / slot_n 单一来源 / webapp rescue 必须问 channel_status",
   "measured_20261125_1420": "完成态 2293 篇(out 1249 + zones/zone_b 1044), 缺一路 18 篇(paddle 15, mineru 3; 00722 在 zones/zone_b); 逐篇比对 pages 与 raw 页数, 0 篇页数不足",
   "note": "acceptance 第 4 条的 1900/1903 是 11-24 的快照, 与 11-25 实测不符, 保留原文并在此注明"
  },
- "handoff_to": "workbuddy",
+ "handoff_to": "",
  "created_at": "2026-11-24T06:50:00+00:00",
- "updated_at": "2026-11-25T15:05:00+00:00"
+ "updated_at": "2026-11-25T16:15:00+08:00",
+ "merged_in": "4b06d96",
+ "merged_at": "2026-11-25T16:15:00+08:00"
 }

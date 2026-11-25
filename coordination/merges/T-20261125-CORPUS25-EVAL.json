@@ -1,0 +1,17 @@
+{
+ "task": "T-20261125-CORPUS25-EVAL",
+ "tool": "deepseek",
+ "branch": "agent/deepseek/T-20261125-CORPUS25-EVAL",
+ "base": "b0c3ba1",
+ "merge_commit": "4b06d96",
+ "feature_commits": [
+  "e38aa59",
+  "78fd303",
+  "2fff0b0",
+  "435043d"
+ ],
+ "tag": "integration-2026-11-25",
+ "merged_at": "2026-11-25T16:15:00+08:00",
+ "review": "deepseek Integrator 自审",
+ "verification": "评估脚本可复现; 25 篇包 100/100/96/96, 裸管线 96/80/40/36, 盲样 81/39/31/38"
+}

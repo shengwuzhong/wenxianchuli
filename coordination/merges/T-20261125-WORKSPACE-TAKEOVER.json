@@ -1,0 +1,15 @@
+{
+ "task": "T-20261125-WORKSPACE-TAKEOVER",
+ "tool": "deepseek",
+ "branch": "agent/deepseek/T-20261125-WORKSPACE-TAKEOVER",
+ "base": "f16544d",
+ "merge_commit": "4b06d96",
+ "feature_commits": [
+  "5c9277b",
+  "b0c3ba1"
+ ],
+ "tag": "integration-2026-11-25",
+ "merged_at": "2026-11-25T16:15:00+08:00",
+ "review": "deepseek Integrator 自审",
+ "verification": "文档/配置/脚本, 无生产代码变更; 128 tests OK"
+}

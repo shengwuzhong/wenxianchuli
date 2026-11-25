@@ -1,49 +1,51 @@
 {
-  "id": "T-20261125-CORPUS25-EVAL",
-  "title": "25 篇四实体论文: 标题/期刊/作者/机构 准确率评估(交付态 vs 裸管线)",
-  "priority": "P1",
-  "owner": "deepseek",
-  "status": "review",
-  "depends_on": [],
-  "allowed_files": [
-    "tools/eval_corpus25_accuracy.py",
-    "tools/eval_corpus25_raw_regen.py",
-    "tools/eval_entity_accuracy.py",
-    "tools/eval_entity_diagnosis.py",
-    "coordination/eval/"
-  ],
-  "forbidden": [
-    "metapy/m3.py",
-    "unify.py",
-    "out/",
-    "uploads/",
-    "inbox/",
-    "out_llm_trial/",
-    "channels.local.json",
-    "_server.lock",
-    ".workbuddy/",
-    "__pycache__/"
-  ],
-  "allow_frozen": [],
-  "branch": "agent/deepseek/T-20261125-CORPUS25-EVAL",
-  "base_commit": "agent/deepseek/T-20261125-WORKSPACE-TAKEOVER",
-  "note": "用户 2026-11-25 要求对 25 篇四实体论文做准确率评估。关键发现: 交付包内葡语作者/机构、法语四字段在打包前已被核对值回写(俄葡法/pt_affil_apply.py、俄葡法/A.fr10/tools/build_delivery.py), 直接对金标算是循环论证; 故补一套'裸管线'重跑(只读 unified/)作为真实抽取基线。",
-  "changes": [
-    "tools/eval_corpus25_accuracy.py: 新增四字段评估器; 金标三源(ja_gold/PT_FIELDS10/gold_fields); 支持 --pred-root 评估任意输出目录; 逐篇输出 gold/pred/ok/strict/detail; 同时给规范化与保守两套数字",
-    "tools/eval_corpus25_raw_regen.py: 新增裸管线重跑器(复制 unified/pages 到 out_agent/raw_eval, 跑 front+issue, 不碰交付包)",
-    "coordination/eval/corpus25_accuracy.{json,md}: 交付包 vs 金标的结果",
-    "coordination/eval/corpus25_raw_accuracy.{json,md}: 裸管线 vs 金标的结果",
-    "coordination/eval/corpus25_gold_fixes.json: 2025_1 两处金标错误(作者 涉→渉、漏 *4 机构)及 PDF 首页证据",
-    "coordination/eval/corpus25_accuracy_report.md: 结论/口径/分语种/失败明细/复现/局限",
-    "[归档] tools/eval_entity_accuracy.py、tools/eval_entity_diagnosis.py 及 coordination/eval/{entity_acc,diagnosis,ndl_entity_accuracy_report}: 另一会话 14:19-14:21 产出但未建 task、未入库, 报告里互相引用; 由 Integrator 一并归档, 内容未改"
-  ],
-  "acceptance": [
-    "交付包: 标题 25/25, 期刊 25/25, 作者 24/25, 机构 24/25; 两处不一致经 PDF 核实为金标错误",
-    "裸管线: 标题 24/25, 期刊 20/25, 作者 10/25, 机构 9/25(其中 ja 9/10 的金标缺口修正后 10/10)",
-    "report 写明回写证据(脚本与字段)与两套口径的差异原因",
-    "复现命令可在本机跑通, 输出 JSON/MD 与报告一致"
-  ],
-  "handoff_to": "workbuddy",
-  "created_at": "2026-11-25T06:45:00+00:00",
-  "updated_at": "2026-11-25T06:45:00+00:00"
+ "id": "T-20261125-CORPUS25-EVAL",
+ "title": "25 篇四实体论文: 标题/期刊/作者/机构 准确率评估(交付态 vs 裸管线)",
+ "priority": "P1",
+ "owner": "deepseek",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "tools/eval_corpus25_accuracy.py",
+  "tools/eval_corpus25_raw_regen.py",
+  "tools/eval_entity_accuracy.py",
+  "tools/eval_entity_diagnosis.py",
+  "coordination/eval/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/deepseek/T-20261125-CORPUS25-EVAL",
+ "base_commit": "agent/deepseek/T-20261125-WORKSPACE-TAKEOVER",
+ "note": "用户 2026-11-25 要求对 25 篇四实体论文做准确率评估。关键发现: 交付包内葡语作者/机构、法语四字段在打包前已被核对值回写(俄葡法/pt_affil_apply.py、俄葡法/A.fr10/tools/build_delivery.py), 直接对金标算是循环论证; 故补一套'裸管线'重跑(只读 unified/)作为真实抽取基线。",
+ "changes": [
+  "tools/eval_corpus25_accuracy.py: 新增四字段评估器; 金标三源(ja_gold/PT_FIELDS10/gold_fields); 支持 --pred-root 评估任意输出目录; 逐篇输出 gold/pred/ok/strict/detail; 同时给规范化与保守两套数字",
+  "tools/eval_corpus25_raw_regen.py: 新增裸管线重跑器(复制 unified/pages 到 out_agent/raw_eval, 跑 front+issue, 不碰交付包)",
+  "coordination/eval/corpus25_accuracy.{json,md}: 交付包 vs 金标的结果",
+  "coordination/eval/corpus25_raw_accuracy.{json,md}: 裸管线 vs 金标的结果",
+  "coordination/eval/corpus25_gold_fixes.json: 2025_1 两处金标错误(作者 涉→渉、漏 *4 机构)及 PDF 首页证据",
+  "coordination/eval/corpus25_accuracy_report.md: 结论/口径/分语种/失败明细/复现/局限",
+  "[归档] tools/eval_entity_accuracy.py、tools/eval_entity_diagnosis.py 及 coordination/eval/{entity_acc,diagnosis,ndl_entity_accuracy_report}: 另一会话 14:19-14:21 产出但未建 task、未入库, 报告里互相引用; 由 Integrator 一并归档, 内容未改"
+ ],
+ "acceptance": [
+  "交付包: 标题 25/25, 期刊 25/25, 作者 24/25, 机构 24/25; 两处不一致经 PDF 核实为金标错误",
+  "裸管线: 标题 24/25, 期刊 20/25, 作者 10/25, 机构 9/25(其中 ja 9/10 的金标缺口修正后 10/10)",
+  "report 写明回写证据(脚本与字段)与两套口径的差异原因",
+  "复现命令可在本机跑通, 输出 JSON/MD 与报告一致"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-25T06:45:00+00:00",
+ "updated_at": "2026-11-25T16:15:00+08:00",
+ "merged_in": "4b06d96",
+ "merged_at": "2026-11-25T16:15:00+08:00"
 }

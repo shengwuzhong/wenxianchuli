@@ -3,7 +3,7 @@
  "title": "接入 NDLOCR-Lite 为第4渠道(不改 unify.py): 查看器渲染 + 影子对照工具",
  "priority": "P1",
  "owner": "deepseek",
- "status": "review",
+ "status": "done",
  "depends_on": [
   "T-20261124-CHANNEL-CANARY"
  ],
@@ -40,7 +40,9 @@
   "viewer.py py_compile 通过",
   "无 ndl 产物的老文档: 渠道列仍为 3, 渲染与改动前一致(ndl 仅在 raw/ndl 存在时出现)"
  ],
- "handoff_to": "workbuddy",
+ "handoff_to": "",
  "created_at": "2026-11-25T06:00:52+00:00",
- "updated_at": "2026-11-25T06:06:52+00:00"
+ "updated_at": "2026-11-25T16:15:00+08:00",
+ "merged_in": "2241d10",
+ "merged_at": "2026-11-25T16:15:00+08:00"
 }
