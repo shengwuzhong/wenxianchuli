@@ -53,7 +53,7 @@ $git = 'D:\workbuddy\resources\vendor\PortableGit\cmd\git.exe'
 | DeepSeek | `.worktrees/deepseek` | `agent/deepseek/main` |
 | WorkBuddy | `.worktrees/workbuddy` | `agent/workbuddy/main` |
 
-> Trae CN 已于 2026-11-25 弃用，`.worktrees/trae` 与 `agent/trae/*` 分支由 DeepSeek 接管。
+> Trae CN 已于 2026-11-25 弃用，其工作树已删除；`agent/trae/*` 分支保留只读，由 DeepSeek 接管。
 
 PowerShell 示例：
 

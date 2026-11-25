@@ -12,7 +12,7 @@
 ## 1. 运行模式
 
 - **推荐：同一 Git 仓库 + 两个 worktree**
-  - `.worktrees/deepseek`、`.worktrees/workbuddy`（`.worktrees/trae` 已停用）；
+  - `.worktrees/deepseek`、`.worktrees/workbuddy`（trae 工作树已于 2026-11-25 删除）；
   - 每个工具只在自己的 worktree 里编辑；
   - 通过 `agent/<tool>/...` 分支合并，Integrator 合并到 `main`。
 - **兜底：字面同一目录**
@@ -32,7 +32,7 @@
 | DeepSeek | `.worktrees/deepseek` | `agent/deepseek/main` |
 | WorkBuddy | `.worktrees/workbuddy` | `agent/workbuddy/main` |
 
-> **2026-11-25 起 Trae CN 弃用**：`.worktrees/trae` 与其 `agent/trae/*` 分支、文件所有权
+> **2026-11-25 起 Trae CN 弃用**：其工作树已删除，`agent/trae/*` 分支与文件所有权
 > 全部由 Integrator（DeepSeek）接管，见 §2 末。协作方只剩 DeepSeek 与 WorkBuddy 两个。
 
 ### 工作树与分支绑定（2026-11-25 起强制）
@@ -118,8 +118,9 @@ $env:REPO_ROOT  = Join-Path $main '.worktrees\deepseek'
 
 ### Trae CN（2026-11-25 弃用，已由 DeepSeek 接管）
 
-Trae 停止参与协作；其 worktree `.worktrees/trae`、`agent/trae/*` 分支与下列文件现由
-Integrator（DeepSeek）维护。接管时 trae 工作树是干净的（无未提交改动），历史分支保留只读。
+Trae 停止参与协作；其工作树已于 2026-11-25 删除（删除前确认干净；`out`/`uploads` junction
+与 `channels.local.json` 硬链接均按链接本身移除，主库产物未受影响）。`agent/trae/*` 分支保留只读，
+下列文件由 Integrator（DeepSeek）维护。
 
 | 文件 | 说明 |
 | --- | --- |
