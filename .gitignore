@@ -57,6 +57,9 @@ out/.view_body_chars.json
 # 运行报告/渠道体检产物(生成物: backfill_*.log/json、canary/<ts>.json)
 reports/
 
+# 非正规论文归档区(数据: 335 篇 PDF + out 副本, 由 archive.py 维护; 记录见 archive/index.json)
+archive/
+
 # 本机语料与实验数据(体积大、含文献原文, 不入库; 2026-11-25 清理未跟踪项)
 25篇四实体论文/
 25篇四实体论文.zip
