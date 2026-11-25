@@ -9,6 +9,9 @@
 
 **一文件一 owner；同一文件同一时刻只有一个 writer；Git 是唯一事实源；`out/` 是生成物，不是协作对象。**
 
+> **2026-11-25 起运行方式**：具体任务默认交由 WorkBuddy 执行；DeepSeek（Integrator）仅在人类明确
+> 发起时 review WorkBuddy 的产出，**不主动 review、不主动介入**；是否通过、是否合并由人类决定。
+
 ## 1. 运行模式
 
 - **推荐：同一 Git 仓库 + 两个 worktree**
