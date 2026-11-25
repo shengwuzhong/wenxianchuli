@@ -235,7 +235,7 @@ def main(argv=None):
             slot = None
             if a.slot:
                 import crossproc as _xp
-                slot = _xp.Slots("ocr_api", n=3, ttl=3600, wait=20)
+                slot = _xp.Slots("ocr_api", n=_xp.slot_n(), ttl=3600, wait=20)
                 slot.__enter__()
             try:
                 r = run_one(ch, f["pdf"], os.path.join(work_dir, f["name"]), a.timeout,

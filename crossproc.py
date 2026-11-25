@@ -34,6 +34,20 @@ def _slot_dir(name):
     return d
 
 
+def slot_n(default=3):
+    """ocr_api 名额数: KCI_API_PARALLEL 优先, 否则 default。
+
+    2026-11-25 复审修: 这个数字原来在 pipeline.fetch_channels(读环境变量)、stages._ocr_slot_free、
+    tools/backfill_channels.py、tools/canary.py(后两处写死 3)各算一遍。写死的两处在环境变量
+    调成 1 时会去占 slot_1/slot_2 —— pipeline 只探测 0..n-1, 等于绕过本地限流; 调大时又误判满员。
+    定义收在这里, 谁要名额谁调用, 免得再分叉。
+    """
+    try:
+        return max(1, int(os.environ.get("KCI_API_PARALLEL") or default))
+    except (TypeError, ValueError):
+        return default
+
+
 def _pid_alive(pid):
     """PID 是否仍存在。Windows 不能用 os.kill(pid, 0)，会误发终止信号。"""
     try:

@@ -451,8 +451,12 @@ class Runner(object):
         # 2026-11-24: 三渠道缺一路不能算"完成"。此前 ok 只看阶段有没有跑完, 于是
         # ok=true 与 channels 缺失并存 —— 缺渠道的运行和正常完成在历史/工作台上长得一模一样,
         # 存量 72 篇积压就是这么攒出来的。口径统一在 pipeline.run_outcome(禁用渠道不算缺)。
-        ok, miss_ch, ch_st = pipeline.run_outcome(res.get("ok"), os.path.join(out_root, doc))
-        err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if miss_ch else None)
+        # 2026-11-25 复审修: 只有本次真的跑了 acquire 才拿缺渠道结账 —— 用户单独重跑 m3/index
+        # 时渠道是上一轮留下的状态, 否则一次成功的元数据重跑会被记成"缺渠道"失败。
+        ran_acq = "acquire" in ids
+        ok, miss_ch, ch_st = pipeline.run_outcome(res.get("ok"), os.path.join(out_root, doc),
+                                                  ran_acquire=ran_acq)
+        err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if (miss_ch and ran_acq) else None)
         stage_elapsed = {k: int(v.get("elapsed") or 0)
                          for k, v in (res.get("results") or {}).items()}
         ocr_s = stage_elapsed.get("acquire", 0)

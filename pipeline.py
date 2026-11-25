@@ -137,8 +137,9 @@ def channel_enabled(ch, cfg=None):
 
     禁用不等于缺失: 渠道站点失效时按 channels.json 的注释把 enabled 置 false 是**正常运维**,
     这种状态不该被算进"缺渠道", 更不该让每次运行都判不完成。
+    cfg 省略时同 channel_status: 主动装载配置, 不读可能还没初始化的模块级 CFG。
     """
-    cfg = CFG if cfg is None else cfg
+    cfg = ensure_cfg() if cfg is None else cfg
     return bool(((cfg or {}).get(ch + "_api") or {}).get("enabled", True))
 
 
@@ -168,9 +169,14 @@ def channel_status(doc_dir, cfg=None):
     """返回 {"present": [...], "missing": [...], "disabled": [...]}。
 
     missing 只算"启用但没拿到"的渠道 —— 这是"这篇算不算完成"的唯一判据来源,
-    gui.py / workbench_runner.py / tools/backfill_channels.py / stages.py 共用。
+    gui.py / workbench_runner.py / tools/backfill_channels.py / webapp.py 共用。
+
+    cfg 省略时**主动装载配置**(2026-11-25 复审修): 原来读的是模块级 CFG, 而 GUI/工作台/
+    backfill 都在这条路径上、谁也没先调 ensure_cfg, 于是 CFG=None -> channel_enabled 恒真,
+    "禁用渠道不算缺"在三个入口同时失效(停用某路后 2293 篇全显示缺渠道, backfill 还会去补
+    一个已关闭的渠道)。想显式覆盖(单测)就传 {} 或自己的 dict, 语义不变。
     """
-    cfg = CFG if cfg is None else cfg
+    cfg = ensure_cfg() if cfg is None else cfg
     present, missing, disabled = [], [], []
     for ch in CH_ORDER:
         if channel_present(doc_dir, ch):
@@ -182,14 +188,19 @@ def channel_status(doc_dir, cfg=None):
     return {"present": present, "missing": missing, "disabled": disabled}
 
 
-def run_outcome(stage_ok, doc_dir, cfg=None):
+def run_outcome(stage_ok, doc_dir, cfg=None, ran_acquire=True):
     """一次运行的结账口径: 阶段成功 **且** 启用渠道齐全 -> (ok, missing, status)。
 
     2026-11-24 的教训: ok 只看阶段有没有跑完, 于是 ok=true 与 channels 缺失并存,
     缺渠道的运行和正常完成在 gui_runs.jsonl 里长得一模一样, 存量 72 篇积压无人发现。
+
+    ran_acquire=False 时缺渠道**不计入 ok**(2026-11-25 复审修): 用户只重跑 m3/index 时,
+    渠道是上一轮留下的状态, 本次根本没去取, 记成 ok=false 会把一次成功的元数据重跑写成
+    "缺渠道"失败, 污染 gui_runs.jsonl 的归因。missing 仍照实返回, 只是不参与结账。
     """
     st = channel_status(doc_dir, cfg)
-    return (bool(stage_ok) and not st["missing"]), st["missing"], st
+    ok = bool(stage_ok) and (not st["missing"] if ran_acquire else True)
+    return ok, st["missing"], st
 
 
 def fetch_channels(doc, pdf, out, chans_in, echo=None):
@@ -232,7 +243,7 @@ def fetch_channels(doc, pdf, out, chans_in, echo=None):
     # 服务端限流时 dots/paddle 会静默变 None —— 产物里看不出少了渠道。
     # 缓存命中时这一段秒过, 名额等于没有成本。KCI_API_PARALLEL 可调。
     import crossproc as _xp
-    _api_n = int(os.environ.get("KCI_API_PARALLEL") or 3)
+    _api_n = _xp.slot_n()
 
     def _resolve_mineru():
         if not (CFG.get("mineru_api") or {}).get("enabled", True):

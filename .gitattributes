@@ -4,3 +4,5 @@
 *.jpg binary
 *.pdf binary
 *.zip binary
+# 回退备份必须逐字节可复验(MANIFEST 里存了 sha256): 不做换行归一, 检出即原件
+coordination/backups/** -text

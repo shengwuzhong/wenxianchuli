@@ -1,6 +1,11 @@
 {
  "keep_api_zip": false,
  "_keep_api_zip_note": "true=API 抓取时保留 api_result.zip 归档(每篇 4-12MB); 默认 false 不落盘——适配器只读解压产物, zip 无任何读取方(2026-10-30 清理验证)",
+ "acquire_retry": {
+  "rounds": 1,
+  "backoff": [30, 120],
+  "_note": "② 渠道获取缺一路时自动补取的轮数与退避秒数(stages._st_acquire)。默认 1 轮: 每轮 = 重新抢名额 + 按 paddle/mineru 的 queue_timeout 重排一次队, 默认太大时某路整天挂会让批量耗时成倍放大。rounds=0 关闭。"
+ },
  "mineru": {
   "src_w": 1034,
   "src_h": 1012,

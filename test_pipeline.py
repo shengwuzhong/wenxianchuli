@@ -2047,6 +2047,81 @@ class ChannelGateTest(unittest.TestCase):
             else:
                 os.environ["KCI_API_PARALLEL"] = old_env
 
+    def test_channel_status_loads_cfg_when_omitted(self):
+        """不传 cfg 时必须自己去装载配置(2026-11-25 复审修的 F1)。
+
+        原实现读模块级 pipeline.CFG, 而 GUI/工作台/backfill 都没先调 ensure_cfg, CFG 一直是
+        None -> channel_enabled 恒真 -> "禁用渠道不算缺"在三个入口同时失效。这里钉住"省略 cfg
+        就等于读磁盘上的有效配置"这一契约。
+        """
+        saved = (pipeline.CFG, pipeline_io.CFG)
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                dd = self._mkdoc(tmp, ["dots", "paddle"])
+                pipeline.CFG = None
+                pipeline_io.CFG = None
+                with mock.patch.object(pipeline_io, "ensure_cfg",
+                                       return_value={"mineru_api": {"enabled": False}}):
+                    st = pipeline.channel_status(dd)      # 故意不传 cfg
+                self.assertEqual(st["missing"], [], "禁用渠道不能算缺")
+                self.assertEqual(st["disabled"], ["mineru"])
+                # 显式传 {} 仍是"全启用"的老语义(单测靠它隔离真实配置)
+                self.assertEqual(pipeline.channel_status(dd, {})["missing"], ["mineru"])
+        finally:
+            pipeline.CFG, pipeline_io.CFG = saved
+
+    def test_run_outcome_ignores_missing_without_acquire(self):
+        """没跑 acquire 的那次运行, 不该拿旧的缺渠道状态判自己失败(F3)。"""
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mkdoc(tmp, ["dots", "paddle"])
+            ok, miss, _ = pipeline.run_outcome(True, dd, {}, ran_acquire=False)
+            self.assertTrue(ok, "本次没去取渠道, 渠道缺不缺与本次成败无关")
+            self.assertEqual(miss, ["mineru"], "缺渠道仍要如实报出来, 只是不参与结账")
+            ok2, _, _ = pipeline.run_outcome(False, dd, {}, ran_acquire=False)
+            self.assertFalse(ok2, "阶段自己失败仍要判失败")
+            ok3, _, _ = pipeline.run_outcome(True, dd, {}, ran_acquire=True)
+            self.assertFalse(ok3, "跑了 acquire 又缺一路 -> 不算完成")
+
+    def test_slot_n_single_source(self):
+        """名额数只该有一个来源: 环境变量优先, 非法值回落默认(F4)。"""
+        old_env = os.environ.get("KCI_API_PARALLEL")
+        try:
+            os.environ["KCI_API_PARALLEL"] = "1"
+            self.assertEqual(crossproc.slot_n(), 1)
+            os.environ["KCI_API_PARALLEL"] = "5"
+            self.assertEqual(crossproc.slot_n(), 5)
+            os.environ.pop("KCI_API_PARALLEL", None)
+            self.assertEqual(crossproc.slot_n(), 3)
+            os.environ["KCI_API_PARALLEL"] = "not-a-number"
+            self.assertEqual(crossproc.slot_n(), 3, "脏值不能把并发闸判成 0")
+        finally:
+            if old_env is None:
+                os.environ.pop("KCI_API_PARALLEL", None)
+            else:
+                os.environ["KCI_API_PARALLEL"] = old_env
+
+    def test_webapp_rescue_uses_channel_status(self):
+        """webapp 的 rescue 必须走 pipeline.channel_status(F5), 不再自己按目录存在判缺。"""
+        import webapp
+        seen = []
+        old_out, old_last = webapp.OUT, webapp._LAST_RESCUE_SCAN
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                doc = "doc1"
+                dd = os.path.join(tmp, doc)
+                os.makedirs(dd)
+                with io.open(os.path.join(dd, "index.html"), "w", encoding="utf-8") as fh:
+                    fh.write("x")
+                webapp.OUT, webapp._LAST_RESCUE_SCAN = tmp, 0
+                with mock.patch.object(pipeline, "channel_status",
+                                       side_effect=lambda d, cfg=None: seen.append(d) or
+                                       {"present": ["dots", "paddle"], "missing": ["mineru"],
+                                        "disabled": []}):
+                    webapp.rescue_scan()
+                self.assertEqual(seen, [dd], "rescue 必须问 channel_status 要缺口, 而不是自己查目录")
+        finally:
+            webapp.OUT, webapp._LAST_RESCUE_SCAN = old_out, old_last
+
 
 if __name__ == "__main__":
     unittest.main()

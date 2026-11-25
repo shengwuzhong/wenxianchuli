@@ -1,0 +1,151 @@
+{
+ "task": "T-20261124-CHANNEL-CANARY",
+ "reviewer": "workbuddy",
+ "reviewed_at": "2026-11-25T14:45:00+08:00",
+ "branch": "agent/deepseek/T-20261124-CHANNEL-CANARY",
+ "commits": ["f3a6925", "1a0b9ef", "f16544d"],
+ "base_commit": "a2bd985",
+ "diffstat": "12 files, +1358/-24",
+ "verdict": "approve_with_fixes",
+ "checks": {
+  "scope_match": true,
+  "tests_pass": true,
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "claim_reproducible": false
+ },
+ "summary": "方向对、实现基本扎实: 三渠道判据收敛到一个函数、缺渠道从静默变可见、dots 两条真实故障路径(预览判据假阴性/大件上传断链)都有实测复现与兜底, 单测 124 条 OK(30 skip, 用项目解释器 Python311)。但\"口径统一\"有一处断链: gui/workbench/backfill 调用 channel_status 时不给 cfg, 而 pipeline.CFG 默认 None, 于是\"禁用渠道不算缺\"在这些入口全部失效 —— 恰好是代码注释里承诺的那件事。建议合入前补 3 行, 并顺手应用 webapp 补丁; 其余 9 条登记为后续。",
+ "blocking": ["F1", "F5"],
+ "post_fix_verdict": "approve",
+ "fixes_applied": {
+  "when": "2026-11-25T15:05:00+08:00",
+  "by": "workbuddy",
+  "items": [
+   "F1 pipeline.py: channel_status / channel_enabled 在 cfg 省略时调 ensure_cfg() —— 一处修, 四个入口(GUI/工作台/backfill/webapp)同时生效, 调用点无需改动; 显式传 {} 的旧语义(全启用)保留, 单测不受影响",
+   "F2 stages.py: acquire_retry 默认 rounds 2->1; channels.json 新增 acquire_retry {rounds:1, backoff:[30,120]} 并带 _note, 默认值对运维可见",
+   "F3 pipeline.run_outcome(..., ran_acquire=True): 本次没跑 acquire 时缺渠道不参与结账, missing 仍照实返回; gui.py / workbench_runner.py 传 ran_acquire=('acquire' in ids), err 也只在跑了 acquire 时才写'缺渠道'",
+   "F4 crossproc.slot_n(): pipeline._api_n / stages._ocr_slot_free / backfill / canary 四处同源, 后两处原来写死 n=3",
+   "F5 webapp.py rescue_scan: 判据换成 pipeline.channel_status(dd)['missing'](局部 import pipeline), 待应用补丁作废并已删除 —— 比原补丁更彻底(连 page_0.json 缺失也算缺), 今日全库 0 篇因此变化(实测: 有目录无产物的渠道目录 0 个)"
+  ],
+  "verification": [
+   "unittest 六件套: Ran 128, OK (skipped=30), 含新增 4 条单测(channel_status 省略 cfg 必须装载配置 / run_outcome 不因未跑 acquire 判失败 / slot_n 单一来源 / webapp rescue 必须问 channel_status)",
+   "F1 端到端: 用临时 channels.json 把 mineru_api.enabled 置 false, pipeline.CFG=None 状态下 channel_status('out/00838…')(不传 cfg) 由 missing=['mineru'] 变为 missing=[] / disabled=['mineru']; run_outcome(True) 随之 True",
+   "F2: pipeline.ensure_cfg()['acquire_retry']['rounds'] 读到 1; channels.json 通过 json.load 校验",
+   "backfill --scan 在改动后仍列 10 篇(与改前一致), canary --help 正常; compileall 九个改动文件通过"
+  ]
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "level": "P1",
+   "title": "禁用的渠道仍被算成缺渠道: channel_status 调用点没有配置",
+   "where": "gui.py:218, workbench_runner.py:100, tools/backfill_channels.py:61",
+   "detail": "三处都写 pipeline.channel_status(dd)(不传 cfg), channel_enabled 于是读全局 pipeline.CFG; 而 gui.py / workbench_runner.py 全文没有一次 ensure_cfg(grep 计数 0), 进程启动时 pipeline.CFG 就是 None, 退化成\"全部启用\"。实测: import pipeline 后 CFG=None; 同一份只有 dots+paddle 的 doc, channel_status(dd) -> missing=['mineru']; 把 CFG 设成 {'mineru_api':{'enabled':False}} 后同一份数据 -> missing=[]。",
+   "impact": "今天全启用, 影响为 0。但只要按 channels.json 注释里写的方式把某路 enabled 置 false(GUI 配置面板就会这么写), GUI/工作台启动扫描时全部 2293 篇会立刻显示\"缺渠道\"; backfill 更糟 —— scan() 在第 462 行执行, 早于第 478 行 pipeline.CFG 赋值, 行内 missing 已把停用渠道算进去, --apply 会真的去补一个已主动关闭的渠道, 正是这份补丁给 webapp 写的那条理由。",
+   "fix": "三处改为 pipeline.channel_status(dd, pipeline.ensure_cfg()); 或在 scan 函数入口调用一次 ensure_cfg() 把全局填上(更省, 与 stages._st_acquire 的做法一致)。"
+  },
+  {
+   "id": "F2",
+   "level": "P2",
+   "title": "acquire 自动补取的默认值偏激进, 且对运维不可见",
+   "where": "stages.py:139-160",
+   "detail": "rounds 默认 2、backoff 默认 [30,120], channels.json 里没有 acquire_retry 键, 所以默认值默默生效: 一篇真缺渠道的文档会多睡 30+120=150s, 并且每轮都完整重跑一次 fetch_channels(重新抢 ocr_api 名额、按 paddle queue_timeout=1800 / mineru 7200 重试)。",
+   "impact": "单篇 +150s 是小事; 存量 2293 篇里一旦某路整天不可用(正是这轮要防的场景), 批量耗时会成倍放大, 而且用户没有开关可关(只能去改 channels.json)。",
+   "fix": "rounds 默认改 1; 把 acquire_retry 写进 channels.json 让默认值可见; 更稳的做法是由 canary 的 verdict 决定本批是否开补取。"
+  },
+  {
+   "id": "F3",
+   "level": "P2",
+   "title": "收口不看本次跑了哪些阶段, 会把旧缺渠道算成这次失败",
+   "where": "gui.py:454, workbench_runner.py:264",
+   "detail": "两处无条件调 pipeline.run_outcome(res.ok, doc_dir), 与本次 selected 无关。用户只勾 m3 或 index 重跑一篇历史缺渠道的文档时, 记录仍写 ok=false 且 err=\"缺渠道: paddle\"。",
+   "impact": "gui_runs.jsonl 的失败归因被污染: 一次成功的元数据重跑看起来像渠道失败, 与\"不替用户补跑未勾选的阶段\"的既有约定也不一致。",
+   "fix": "把 ids 传进来: 只有 'acquire' in ids 时才把缺渠道计入 ok, 否则只写 missing_channels 字段。"
+  },
+  {
+   "id": "F4",
+   "level": "P2",
+   "title": "ocr_api 名额数三处不同源(本轮只修了 stages)",
+   "where": "tools/backfill_channels.py:304, tools/canary.py:238",
+   "detail": "stages._ocr_slot_free 已改成读 KCI_API_PARALLEL(本轮修的就是这个), 但 backfill 与 canary 仍写死 Slots(\"ocr_api\", n=3)。",
+   "impact": "沙箱里把 KCI_API_PARALLEL 调成 1 时, 这两处仍会去占 slot_1/slot_2, 而 pipeline 只探测 0..n-1 —— 等于绕过本地限流; 调大时又会让它们误判满员。",
+   "fix": "抽一个 slot_n() helper 放 crossproc, 三处共用。"
+  },
+  {
+   "id": "F5",
+   "level": "P2",
+   "title": "webapp 渠道判据补丁仍未应用",
+   "where": "webapp.py:641 rescue_scan(原待应用补丁 coordination/patches/…-webapp-rescue.patch 已作废删除)",
+   "detail": "git apply --check 通过(已验证), _effective_cfg 返回的正是 API_SECTIONS 段, 补丁语义对得上。未应用意味着 webapp._rescue_scan 仍按\"raw/<ch> 或 raw/<ch>_api 目录存在\"判、且完全不看 enabled。",
+   "impact": "与 F1 同源: 停用一路后 webapp 会持续把每篇判成缺渠道并反复补跑, 白烧 RESCUE_MAX_TRIES 熔断额度。属 WorkBuddy owner 文件, 我可以直接应用。",
+   "fix": "应用补丁(顺手把 _effective_cfg() 提到 for 循环外, 免得逐篇读盘); 再把判据换成 pipeline.channel_status 彻底同源。"
+  },
+  {
+   "id": "F6",
+   "level": "P3",
+   "title": "样本全缺时退出码 2 且不落报告, 与文档承诺不符",
+   "where": "tools/canary.py:222-224",
+   "detail": "文档写\"样本缺失时降级为黄灯并写明缺哪个\", 但那是部分缺失。实测: 1 真实 + 1 缺失 -> verdict=yellow/rc=0(正确); 全部缺失 -> 直接 return 2, 不写 reports/canary/<ts>.json。",
+   "impact": "uploads 被清空或样本改名后, 体检变成\"无法体检\"而不是\"体检不完整\", 无报告可追。",
+   "fix": "全缺时也落一份 verdict=incomplete 的报告再返回 2。"
+  },
+  {
+   "id": "F7",
+   "level": "P3",
+   "title": "_dots_downsample_pdf 没有页数上限",
+   "where": "pipeline_io.py:610 起",
+   "detail": "整篇按 150dpi 渲染后全部 PIL 图像留在内存里再 save(PDF), 16 页约 100MB, 787 页约 5GB。语料里有 787 页的 00838(2.4MB), 它若走 NoPreview 分支就会撞上。",
+   "impact": "MemoryError 会被 except 兜住并降级为\"该路留空\", 不会崩进程, 但白花时间且注定失败。当前无触发案例(≥20MB 的 5 篇与 >100 页的 3 篇无交集)。",
+   "fix": "超过 N 页(如 80)直接返回失败说明, 不要硬渲染。"
+  },
+  {
+   "id": "F8",
+   "level": "P3",
+   "title": "大文件一律降采样重试, 与 docstring 描述不一致",
+   "where": "pipeline_io.py:334-353",
+   "detail": "docstring 说\"其余失败(服务端 5xx/zip 缺失)仍按原样抛给上层\", 但第二个 except Exception 分支只看体积: mb >= DOTS_BIG_MB 就重渲染重试一次, 不区分异常类型。",
+   "impact": "≥20MB 的文件遇到服务端 500 也会白做一次全页渲染。",
+   "fix": "按异常类型/关键字区分(URLError+EOF => 换输入; HTTP 5xx => 原样抛), 或至少把 docstring 改成实际行为。"
+  },
+  {
+   "id": "F9",
+   "level": "P3",
+   "title": "canary 的失败环节分类认不出中文/系统级错误",
+   "where": "tools/canary.py:52-67",
+   "detail": "STAGES 关键词全是英文; 实测 \"<urlopen error [Errno 10054] 远程主机强迫关闭了一个现有的连接>\" 归成 stage=other, 而它其实是上传环节。",
+   "impact": "红绿灯能亮, 但\"坏在哪一环\"这一栏在中文 Windows 环境会退化成 other, 诊断价值打折。",
+   "fix": "关键词补 10054 / 强迫关闭 / 连接被重置 / 超时 等。"
+  },
+  {
+   "id": "F10",
+   "level": "P3",
+   "title": "merge_out 原地覆写的中断语义变弱",
+   "where": "merge_out.py:156-172",
+   "detail": "rmtree 版本保证 merged/ 只能是本次产物; 现在若进程死在写页文件中途, 上一轮的旧 page_N.json 会与新产物混存(keep 只按本次 n 判断, 不会清掉同名旧页)。",
+   "impact": "merged/ 里只有 page_*.json, unify 会读全部页, 混合状态可能导致页数错配; 属低概率场景。",
+   "fix": "写前落一个 merged/.writing 标记, 完成后删除; 或保留 rmtree 但改成按需(仅当页数变化时)。"
+  },
+  {
+   "id": "F11",
+   "level": "P3",
+   "title": "验收数字与实测不符",
+   "where": "coordination/tasks/T-20261124-CHANNEL-CANARY.json:53",
+   "detail": "写的是\"存量 1900/1903 篇三渠道, 仅 00838/00722/01534 缺一路\"; 实测 out 1252 目录/1249 完成态 + zones/zone_b/out 1046/1044 = 2293 完成态, 缺一路 18 篇(paddle 15, mineru 3), 其中 00722 在 zones/zone_b。",
+   "impact": "复审无法用 acceptance 核对; 数字是快照, 过时属正常, 但会误导下一轮。",
+   "fix": "改成带时间戳的实测口径(2026-11-25 14:20: 2293 完成态 / 18 缺一路)。"
+  }
+ ],
+ "verified": [
+  "单测: 用项目解释器 Python311 跑 test_pipeline/test_webapp_rescue/test_workbench_runner/test_workbench_state/test_stages_optional/test_front_roles -> Ran 124, OK (skipped=30), 与 acceptance 完全一致。沙箱自带 python3.13 缺 tkinter/pypdfium2 会出 9 errors, 属环境差异, 非回归。",
+  "canary 实跑 paddle: 2 样本 24s, 全绿, reports/canary 结构与退出码正常。",
+  "canary 实跑 dots: 47s 全绿。两条新路径都真实生效: (a) state=null 但预览图在 -> 'dots 预览已生成但 state 为空, 继续推理' 并出 1 页; (b) 35MB/16 页上传 EOF -> 重渲染为 16 页 A4 595x841pt -> 上传成功 -> 预览 -> 推理 16 页, 37s。",
+  "退出码契约: 红灯 -> 1, 部分样本缺失 -> yellow 且 0, 全样本缺失 -> 2(见 F6)。",
+  "backfill 端到端: 在系统 temp 的隔离副本上补 01662 的 paddle, 47.2s 成功, 下游 adapt/merge/unify/viewer/index 全部重建(3 渠道), .channel_status.json 内容正确, metadata.json 未被改动(mtime 保持 09:00)。",
+  "channel_present 扫描开销 400 篇 0.11s(0.3ms/篇), 旧 _dir_has_files 0.28s(0.7ms/篇) —— 判据收敛没有拖慢 GUI 刷新。",
+  "页数完整性: 2293 篇逐一比对 pages 与 raw/{mineru,dots,paddle}, 0 篇页数不足 —— '渠道齐全'的口径当前可信(理论上 1/N 页也算齐全, 实测未发生)。",
+  "merge_out: merged/ 目录确实只有 page_*.json, keep 集合完备, 原地覆写不会误删产物(merge.json/merged.md 写在 doc 根, 不在 merged/)。",
+  "webapp 补丁 git apply --check 通过。"
+ ],
+ "notes": "改动方向认可: 把'缺渠道'从静默变成可见(ok 收紧 + missing_channels + 状态档位 + 缺路自动补取)确实是 72 篇积压的根因对策, dots 两处兜底都有实测复现作支撑而不是猜。问题集中在'口径统一'只统一了函数、没统一调用点的配置注入(F1), 以及补取默认值对批量不友好(F2)。建议: 合入前修 F1、应用 F5; F2/F3/F4 可在下一轮 P1 里做完; F6-F11 登记即可。"
+}

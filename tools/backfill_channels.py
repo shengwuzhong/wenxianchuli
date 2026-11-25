@@ -301,7 +301,8 @@ def process(row, args, tmpdir, log=print):
 
     for ch in row["missing"]:
         # 与本地批次共用名额: 抢不到就走人, 不超额、不插队
-        slot = _xp.Slots("ocr_api", n=3, ttl=3600, wait=args.wait_slot)
+        # 名额数与 pipeline 同源(crossproc.slot_n, 读 KCI_API_PARALLEL) —— 写死 3 会绕过限流
+        slot = _xp.Slots("ocr_api", n=_xp.slot_n(), ttl=3600, wait=args.wait_slot)
         with slot:
             if slot.degraded or slot.fp is None:
                 res["channels"][ch] = {"ok": False, "reason": "slot_busy",

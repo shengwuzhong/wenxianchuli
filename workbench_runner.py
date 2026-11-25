@@ -261,8 +261,11 @@ class Runner(object):
         # 2026-11-24: 与 gui.py 同一口径 —— 缺一路渠道不算"完成"。工作台历史里
         # ok=true 与 channels 缺失并存会让缺渠道的运行看起来正常(存量积压的成因)。
         # 口径统一在 pipeline.run_outcome, 禁用渠道不算缺。
-        ok, miss_ch, _st = pipeline.run_outcome(res.get("ok"), os.path.join(self.zone.out, doc))
-        err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if miss_ch else None)
+        # 2026-11-25 复审修: 只有本次跑了 acquire 才拿缺渠道结账(同 gui.py)。
+        ran_acq = "acquire" in ids
+        ok, miss_ch, _st = pipeline.run_outcome(res.get("ok"), os.path.join(self.zone.out, doc),
+                                                ran_acquire=ran_acq)
+        err = res.get("error") or (("缺渠道: " + ",".join(miss_ch)) if (miss_ch and ran_acq) else None)
         rec = {
             "doc": doc, "trigger": trigger,
             "started": time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(t0)),
