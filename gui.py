@@ -684,7 +684,7 @@ class App(tk.Tk):
         ttk.Label(viewbar, text="语言").pack(side="left", padx=(8, 0))
         self.lang_filter_var = tk.StringVar(value="全部")
         lang_box = ttk.Combobox(viewbar, textvariable=self.lang_filter_var, width=7, state="readonly",
-                                values=("全部", "韩文", "中文", "英文", "混合", "未知"))
+                                values=("全部", "韩文", "中文", "日文", "英文", "混合", "未知"))
         lang_box.pack(side="left", padx=4)
         lang_box.bind("<<ComboboxSelected>>", lambda _ev: self._apply_view())
         self.entity_view = tk.BooleanVar(value=False)

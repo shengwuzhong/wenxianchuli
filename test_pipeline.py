@@ -871,6 +871,7 @@ class QcLanguageTest(unittest.TestCase):
         cases = [
             ("韩文", "이것은 한국어로 작성된 본문입니다. " * 20),
             ("中文", "这是一段用于研究中国历史的中文正文。" * 20),
+            ("日文", "これは日本語の研究本文です。目的と方法を説明します。" * 20),
             ("英文", "This is an English body for historical research. " * 20),
             ("混合", "한국어 본문 中文正文 English body"),
         ]

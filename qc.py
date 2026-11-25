@@ -27,6 +27,10 @@ QC_ONE_OF = (("citation_spans", "引文句"), ("footnote_refs", "脚注"))   # �
 
 _BODY_CACHE = {}     # doc -> (summary_mtime, 正文是否达标, 正文主导语种)
 
+# 日文仮名（平假名/片假名/长音/半角片假名）。汉字由中日共用，不能单独区分日文，
+# 因此必须有仮名证据才把正文判为日文；纯汉字日文仍会落在“中文”，这是已知边界。
+_JP_KANA_RE = re.compile(u"[\u3041-\u3096\u309d-\u309f\u30a1-\u30fa\u30fc\uff66-\uff9f]")
+
 
 def clear_cache(doc=None):
     if doc is None:
@@ -61,7 +65,7 @@ def _body_stats(doc, dd):
     hit = _BODY_CACHE.get(doc)
     if hit and hit[0] == mt:
         return hit[1], hit[2]
-    counts = {"韩文": 0, "中文": 0, "英文": 0}
+    counts = {"韩文": 0, "日文": 0, "中文": 0, "英文": 0}
     total, udir = 0, os.path.join(dd, "unified")
     if os.path.isdir(udir):
         for f in os.listdir(udir):
@@ -79,6 +83,8 @@ def _body_stats(doc, dd):
                 for ch in u.get("main_text") or "":
                     if u"\uac00" <= ch <= u"\ud7a3":
                         counts["韩文"] += 1
+                    elif _JP_KANA_RE.match(ch):
+                        counts["日文"] += 1
                     elif ("\u3400" <= ch <= "\u4dbf" or "\u4e00" <= ch <= "\u9fff"
                           or "\uf900" <= ch <= "\ufaff"):
                         counts["中文"] += 1
@@ -88,14 +94,19 @@ def _body_stats(doc, dd):
     n_chars = sum(counts.values())
     if n_chars >= 20:
         top = max(counts, key=counts.get)
-        lang = top if counts[top] / float(n_chars) >= 0.60 else "混合"
+        # 日文正文常是“汉字多、仮名少”；只看 top 会误成中文/混合。
+        # 8 个仮名且占全部脚本字符 >=2% 即判日文；纯汉字/中文不受影响。
+        if counts["日文"] >= 8 and counts["日文"] / float(n_chars) >= 0.02:
+            lang = "日文"
+        else:
+            lang = top if counts[top] / float(n_chars) >= 0.60 else "混合"
     ok = total >= 500
     _BODY_CACHE[doc] = (mt, ok, lang)
     return ok, lang
 
 
 def language_of(doc, dd):
-    """非参考文献页 Text 块的主导文字: 韩文/中文/英文/混合/未知。"""
+    """非参考文献页 Text 块的主导文字: 韩文/日文/中文/英文/混合/未知。"""
     return _body_stats(doc, dd)[1]
 
 
