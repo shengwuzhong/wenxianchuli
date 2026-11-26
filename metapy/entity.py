@@ -323,7 +323,10 @@ def _extract_funding(blocks):
             matches = list(_FUNDING_NO_STRICT.finditer(sent)) or list(_FUNDING_NO.finditer(sent))
             grants = []
             for m in matches:
-                value = (m.group(1) or m.group(0)).strip()
+                # _FUNDING_NO_STRICT 带捕获组, _FUNDING_NO 没有 —— 一律取 group(1) 会
+                # IndexError: no such group(00009_use 实证, 全库重跑首篇即炸)。
+                # 有捕获组也可能没匹配(可选组), 取到 None 要能回落到 group(0)
+                value = ((m.group(1) if m.re.groups else None) or m.group(0) or "").strip()
                 if value and value not in grants:
                     grants.append(value)
             agency = agencies[0] if agencies else None
