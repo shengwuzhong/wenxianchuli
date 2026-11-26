@@ -4,6 +4,7 @@
 不读取或改写 OCR 数据；pipeline.py 保留同名 re-export。
 """
 import os, re, io, json, html, hashlib
+import qc   # 公共判据(正文/机构三源)唯一实现处, 2026-11-17 收敛; 实体清单直接复用
 from pipeline_io import _cin, _fold_sym, _gdice, _iou
 
 NS = {"Section-header":"sec","Text":"txt","Footnote":"ftn","Picture":"pic","Caption":"cap",
@@ -374,6 +375,10 @@ section{margin:20px 0}h2{font-size:15px;color:#374151;border-left:4px solid #256
 .mfh{font-size:11px;color:#6b7280;font-weight:bold;margin:6px 0 3px;border-top:1px solid #e5e7eb;padding-top:5px}
 .mfg:first-child .mfh{border-top:none;margin-top:0;padding-top:0}
 .mf{padding:3px 6px;margin:2px 0;border-radius:5px;cursor:pointer;background:#fafafa;border-left:3px solid #e5e7eb}
+.mf .esl{color:#6b7280;font-size:11px}
+.ck{display:inline-block;border-radius:5px;padding:1px 7px;margin:2px 3px 2px 0;font-size:11px;font-weight:600}
+.ck.ok{background:#e4f6ef;color:#087b5c}.ck.no{background:#fdebec;color:#bd353d}
+.ckg{font-size:10px;color:#9aa6b8;margin:0 2px 0 10px;font-weight:700}
 .mfdrawer{background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;padding:6px 8px;font-size:11px;line-height:1.55;max-height:300px;overflow:auto}
 .mfdrawer .mfpane{border-bottom:1px dashed #e2e8f0;padding:3px 0}
 .mfdrawer .mfpane:last-child{border-bottom:0}
@@ -1620,6 +1625,125 @@ def _meta_longtext(text, limit, esc):
             '<div class="mft">%s</div></details>' % (esc(text[:limit]), len(text), esc(text)))
 
 
+# ==================== ner_lite 实体(2026-11-26 从上游移植) ====================
+
+_NER_KIND_ZH = {"funding": u"基金", "software": u"软件", "dataset": u"数据集", "org": u"机构"}
+_ANN_ZH = {"multi_block": u"多块", "multi_occurrence": u"块内多次", "extended": u"已外延",
+           "cross_block": u"跨块", "mention_in_biblio_footnote": u"著录脚注提及"}
+
+
+def ner_lite_path(doc_dir, out_root=None):
+    """ner_lite 产物的唯一路径解析(2026-11-26)。
+
+    库里存在两套布局, 历史产物并存, 必须先嵌套后扁平:
+      ① <root>/fds_extract/ner_lite/<doc>/ner_lite.json   (ner_lite.write_outputs 默认)
+      ② <root>/<doc>/ner_lite.json                        (早期/单篇直跑)
+    只读①会让②那批文档在查看器/质检/GUI 里一律显示"未跑/无实体"——B 区 133 篇踩过
+    (00256: ner_lite.json 里有 MALT / Mac Science YPRESS 两个 software, 页面却报 ✗)。
+    out_root 缺省 = doc_dir 的上上级(out/ 的父目录) 下的 out_llm_trial。
+    """
+    doc_dir = os.path.abspath(doc_dir)
+    doc = os.path.basename(doc_dir)
+    if out_root is None:
+        # doc_dir = <zone>/out/<doc> → <zone>/out_llm_trial (与 pipeline.ner_root_for_out 同构)
+        out_root = os.path.join(os.path.dirname(os.path.dirname(doc_dir)), "out_llm_trial")
+    cands = [os.path.join(out_root, "fds_extract", "ner_lite", doc, "ner_lite.json"),
+             os.path.join(out_root, doc, "ner_lite.json")]
+    for fp in cands:
+        if os.path.isfile(fp):
+            return fp
+    return None
+
+
+def _load_ner_lite(out_fp):
+    """读 ner_lite 实体, 索引 {页1基: {uid: [条目]}}。文件缺失/损坏 = 无实体(None)。"""
+    doc_dir = os.path.dirname(os.path.abspath(out_fp))
+    fp = ner_lite_path(doc_dir)
+    if not fp:
+        return None
+    try:
+        recs = json.load(io.open(fp, encoding="utf-8")).get("records") or []
+    except Exception:
+        return None
+    idx = {}
+    for r in recs:
+        for loc in r.get("locations") or []:
+            for s in loc.get("segments") or []:
+                if not s.get("uid"):
+                    continue
+                idx.setdefault(s.get("page"), {}).setdefault(s["uid"], []).append({
+                    "kind": r.get("kind"), "name": r.get("name_model"),
+                    "slice": s.get("slice"), "ann": r.get("annotations") or []})
+    return idx or None
+
+
+def _entity_cell(by_uid):
+    """ner_lite 实体面板: kind 徽标 + 名称 + 原文切片 + 批注; 行点击沿用 .mf[data-u] 定位闪块。"""
+    if not by_uid:
+        return ""
+    esc = lambda s: html.escape(str(s if s is not None else ""), quote=False)
+    rows = []
+    for uid, items in sorted(by_uid.items(), key=lambda kv: str(kv[0])):
+        for it in items:
+            ann = u"".join('<span class="mftag">%s</span>' % esc(_ANN_ZH.get(a, a))
+                           for a in it["ann"])
+            inner = ("<b>%s</b> %s <span class=\"esl\">%s</span>%s"
+                     % (esc(_NER_KIND_ZH.get(it["kind"], it["kind"])),
+                        esc(it["name"]), esc((it["slice"] or u"")[:80]), ann))
+            rows.append('<div class="mf mid" data-u="%s">%s%s</div>'
+                        % (html.escape(str(uid), quote=True), '<i class="md"></i>', inner))
+    if not rows:
+        return ""
+    return (u'<div class="pane meta ent"><div class="ptitle src">ner_lite 实体'
+            u'（本页 · 点击行=定位源块）</div>%s</div>' % u"".join(rows))
+
+
+def _entity_counts(ents):
+    """实体清单用: {kind: 条数}。"""
+    c = {}
+    for _pg in (ents or {}).values():
+        for _items in _pg.values():
+            for _it in _items:
+                c[_it.get("kind")] = c.get(_it.get("kind"), 0) + 1
+    return c
+
+
+def _meta_checklist(meta, ents, body_chars):
+    """16 类实体清单(2026-11-26 从上游移植): 分组一眼看全抽出/未抽。
+
+    口径与 qc.py 保持一致(机构三源/正文 >=500 字), 不做第二套判断——
+    本函数只负责"看得见", 判定真假由 qc 的 presence 三态接管(下一步)。
+    """
+    has = lambda v: bool(v and str(v).strip())
+    kinds = _entity_counts(ents)
+    groups = [
+        ("题录", [("标题", has((meta.get("title") or {}).get("value"))),
+                  ("作者", bool(meta.get("authors"))),
+                  ("机构", qc.affiliation_present(meta, kinds.get("org", 0)))]),
+        ("来源", [("期刊", has((meta.get("journal") or {}).get("value"))),
+                  ("出版年", has((meta.get("year") or {}).get("value"))),
+                  ("卷", has((meta.get("volume") or {}).get("value"))),
+                  ("期", has((meta.get("issue") or {}).get("value"))),
+                  ("页码", has((meta.get("pages") or {}).get("value")))]),
+        ("内容", [("关键词", bool(meta.get("keywords") or meta.get("keywords_lines"))),
+                  ("摘要", has((meta.get("abstract") or {}).get("value"))),
+                  ("正文", body_chars >= 500)]),
+        ("引证", [("脚注", bool(meta.get("footnote_refs"))),
+                  ("引文句", bool(meta.get("citation_spans")))]),
+        ("文献", [("参考文献", bool(meta.get("references")))]),
+        ("实体", [("基金", kinds.get("funding", 0) > 0),
+                  ("研究软件", kinds.get("software", 0) > 0),
+                  ("科学数据集", kinds.get("dataset", 0) > 0)]),
+    ]
+    cells = ""
+    for gname, items in groups:
+        cells += '<span class="ckg">%s</span>' % gname
+        cells += "".join('<span class="ck %s">%s %s</span>'
+                         % ("ok" if ok else "no", u"✓" if ok else u"✗", name)
+                         for name, ok in items)
+    return cells
+
+
 def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
     """metadata 面板(方案A): 只列落在本页(pno, 1 基)的字段——原图×本页字段对照。
     每行 lv 色条=置信, data-u=unified uid(点击钉住该块的证据遮罩/闪共识框)。
@@ -1875,9 +1999,13 @@ def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
            '<div class="mfw">%s</div><div class="pmask"></div></div>' % "".join(out)
 
 
-def _meta_overview(meta, audit=None, evidence=None):
-    """metadata 总览横带(只挂第 1 页 section): 全部抽取字段一览——题录/来源(期刊年卷期页)/关键词/
-    摘要(折叠全文)/三类大列表计数(refs/frefs/cspan 全库分布+徽标, 不展开, 明细在每页横带)。
+def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0):
+    """metadata 总览横带(只挂第 1 页 section): 16 类实体清单 + 全部抽取字段一览——题录/来源
+    (期刊年卷期页)/关键词/摘要(折叠全文)/三类大列表计数(refs/frefs/cspan 全库分布+徽标,
+    不展开, 明细在每页横带)。
+
+    2026-11-26 移植上游: 首行加「实体清单」(16 类 ✓/✗), ents=ner_lite 索引、body_chars=正文
+    总字符(qc.body_text_chars 同口径)。清单只回答"有没有", 不回答"对不对"——后者归 qc 三态。
     有 uid 的字段行保留 data-u, 点击=钉第 1 页该块证据(与每页横带同一机制);
     evidence 在字段没 uid 时按文本回找(卷/期/页这类常由合并块或规范化产出, 原先点了没反应)。"""
     import collections
@@ -1910,6 +2038,9 @@ def _meta_overview(meta, audit=None, evidence=None):
         return "第 %d-%d 页" % (ps[0], ps[-1]) if ps else ""
 
     grp = []
+    # —— 16 类实体清单(2026-11-26 移植上游): 一眼看全 抽出/未抽, 口径与 qc 一致 ——
+    grp.append(("实体清单", row("mid", None,
+                                dot() + "<b>实体清单</b> " + _meta_checklist(meta, ents, body_chars))))
     # —— 题录 ——
     def _p1_uid(f):
         """字段 evidence 在第 1 页才给锚(点击钉证据); 跨页字段维持原口径不给——
@@ -2228,6 +2359,10 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
     nav = "".join('<a href="#p%d">%d</a>' % (i, i + 1) for i in range(n))
     # 字段级证据回找: 题录值在 unified 文本里反查块 uid(抽取器没给 uid 时用它兜底)
     meta_evidence = _meta_evidence_finder(unified_pages)
+    # 实体(ner_lite)与正文总字符: 只取一次, 供总览「实体清单」与每页实体面板复用
+    ents = _load_ner_lite(out_fp)
+    body_chars = qc.body_text_chars(u for _us in (unified_pages or {}).values()
+                                    for u in _us)
     # 缩略图导航(复用 pages/page_N.jpg, 不新增静态资源; lazy load)
     thumbs = "".join(
         '<a href="#p%d" data-p="%d" title="第 %d 页"><img src="pages/page_%d.jpg" loading="lazy"'
@@ -2360,8 +2495,12 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
         ov_cell = ""
         if meta is not None:
             if p == 0:
-                ov_cell = _meta_overview(meta, audit, meta_evidence) or ""   # 页面开头: 第 1 页网格首行, 先于原图/渠道栏
+                # 实体清单(16 类)并入总览首行, 不另起横带; 正文项判据 = qc.body_text_chars
+                ov_cell = _meta_overview(meta, audit, meta_evidence,
+                                         ents=ents, body_chars=body_chars) or ""
             ch_cells += _meta_cell(meta, p + 1, audit, choices, meta_evidence) or ""
+        # 本页实体面板(ner_lite): 无产物/本页无实体时返回空串, 页面行为不变
+        ch_cells += _entity_cell((ents or {}).get(p + 1)) or ""
         flag = ""
         if nffd:
             flag += ' <a class="bad jump" data-t="ffd_%s" title="跳到本页首个含错误字符的块">FFFD×%d</a>' % (first_ffd, nffd)
