@@ -1,0 +1,670 @@
+{
+ "model": "DeepSeek-V4.1-Flash",
+ "docs": [
+  {
+   "doc": "2025_1",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 3,
+      "blocks_succeeded": 51,
+      "input_coverage": 1.0,
+      "nominations": 12,
+      "admitted": 12,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 11
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "NIM-02測線"
+      },
+      {
+       "kind": "dataset",
+       "name": "NIM-03測線"
+      },
+      {
+       "kind": "dataset",
+       "name": "NIM-04測線"
+      },
+      {
+       "kind": "dataset",
+       "name": "ボーリング地質断面"
+      },
+      {
+       "kind": "dataset",
+       "name": "地中レーダ探査断面"
+      },
+      {
+       "kind": "dataset",
+       "name": "群列ボーリングコア"
+      },
+      {
+       "kind": "funding",
+       "name": "サブテーマ1"
+      },
+      {
+       "kind": "funding",
+       "name": "国立大学法人京都大学防災研究所"
+      },
+      {
+       "kind": "funding",
+       "name": "奈良盆地東縁断層帯における重点的な調査観測"
+      },
+      {
+       "kind": "funding",
+       "name": "文部科学省研究開発局"
+      },
+      {
+       "kind": "software",
+       "name": "SPW Ver. 2"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 3,
+      "blocks_succeeded": 51,
+      "input_coverage": 1.0,
+      "nominations": 2,
+      "admitted": 2,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 2
+     },
+     "records": [
+      {
+       "kind": "funding",
+       "name": "奈良盆地東縁断層帯における重点的な調査観測"
+      },
+      {
+       "kind": "software",
+       "name": "SPW Ver. 2"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "43_10814",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 20,
+      "input_coverage": 1.0,
+      "nominations": 1,
+      "admitted": 1,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 1
+     },
+     "records": [
+      {
+       "kind": "software",
+       "name": "SPSS"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 20,
+      "input_coverage": 1.0,
+      "nominations": 1,
+      "admitted": 1,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 1
+     },
+     "records": [
+      {
+       "kind": "software",
+       "name": "SPSS"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "9_1",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 2,
+      "blocks_succeeded": 62,
+      "input_coverage": 1.0,
+      "nominations": 1,
+      "admitted": 1,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 1
+     },
+     "records": [
+      {
+       "kind": "software",
+       "name": "LabSolutions"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 2,
+      "blocks_succeeded": 62,
+      "input_coverage": 1.0,
+      "nominations": 1,
+      "admitted": 1,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 1
+     },
+     "records": [
+      {
+       "kind": "software",
+       "name": "LabSolutions"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "5_55",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 16,
+      "input_coverage": 1.0,
+      "nominations": 2,
+      "admitted": 2,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 2
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "NCBI database"
+      },
+      {
+       "kind": "dataset",
+       "name": "タンパク質立体構造データベース (PDB)"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 16,
+      "input_coverage": 1.0,
+      "nominations": 1,
+      "admitted": 1,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 1
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "NCBI database"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00461_jssst_35_4_35_44",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 2,
+      "blocks_succeeded": 26,
+      "input_coverage": 1.0,
+      "nominations": 7,
+      "admitted": 7,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 7
+     },
+     "records": [
+      {
+       "kind": "software",
+       "name": "Ant"
+      },
+      {
+       "kind": "software",
+       "name": "Apache Maven"
+      },
+      {
+       "kind": "software",
+       "name": "GitHub"
+      },
+      {
+       "kind": "software",
+       "name": "Java"
+      },
+      {
+       "kind": "software",
+       "name": "Jena"
+      },
+      {
+       "kind": "software",
+       "name": "Maven"
+      },
+      {
+       "kind": "software",
+       "name": "QAKE"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 2,
+      "blocks_succeeded": 26,
+      "input_coverage": 1.0,
+      "nominations": 0,
+      "admitted": 0,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 0
+     },
+     "records": []
+    }
+   }
+  },
+  {
+   "doc": "00506_jssep_31_0_31_183",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 42,
+      "input_coverage": 1.0,
+      "nominations": 12,
+      "admitted": 12,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 1,
+      "records": 12
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "国勢調査 (2005)"
+      },
+      {
+       "kind": "dataset",
+       "name": "日本.csv"
+      },
+      {
+       "kind": "dataset",
+       "name": "統計表・第1表"
+      },
+      {
+       "kind": "software",
+       "name": "Excel"
+      },
+      {
+       "kind": "software",
+       "name": "GoogleEarth"
+      },
+      {
+       "kind": "software",
+       "name": "MANDARA"
+      },
+      {
+       "kind": "software",
+       "name": "Paint"
+      },
+      {
+       "kind": "software",
+       "name": "PowerPoint"
+      },
+      {
+       "kind": "software",
+       "name": "Word"
+      },
+      {
+       "kind": "software",
+       "name": "カシミール 3D"
+      },
+      {
+       "kind": "software",
+       "name": "ホームページ・ビルダー"
+      },
+      {
+       "kind": "software",
+       "name": "住所 2 KML for Excel"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 42,
+      "input_coverage": 1.0,
+      "nominations": 11,
+      "admitted": 11,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 11
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "国勢調査 (2005)"
+      },
+      {
+       "kind": "software",
+       "name": "Excel"
+      },
+      {
+       "kind": "software",
+       "name": "GoogleEarth"
+      },
+      {
+       "kind": "software",
+       "name": "MANDARA"
+      },
+      {
+       "kind": "software",
+       "name": "Paint"
+      },
+      {
+       "kind": "software",
+       "name": "PowerPoint"
+      },
+      {
+       "kind": "software",
+       "name": "Word"
+      },
+      {
+       "kind": "software",
+       "name": "カシミール 3D"
+      },
+      {
+       "kind": "software",
+       "name": "ホームページ・ビルダー"
+      },
+      {
+       "kind": "software",
+       "name": "住所 2 KML for Excel"
+      },
+      {
+       "kind": "software",
+       "name": "地図を描く！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01681_jsmemsd_2011_0_2011_35",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 15,
+      "input_coverage": 1.0,
+      "nominations": 0,
+      "admitted": 0,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 0
+     },
+     "records": []
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 15,
+      "input_coverage": 1.0,
+      "nominations": 0,
+      "admitted": 0,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 0
+     },
+     "records": []
+    }
+   }
+  },
+  {
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 37,
+      "input_coverage": 1.0,
+      "nominations": 0,
+      "admitted": 0,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 0
+     },
+     "records": []
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 37,
+      "input_coverage": 1.0,
+      "nominations": 0,
+      "admitted": 0,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 0
+     },
+     "records": []
+    }
+   }
+  },
+  {
+   "doc": "01208_jkg_75_11_75_553",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 2,
+      "blocks_succeeded": 10,
+      "input_coverage": 0.1887,
+      "nominations": 1,
+      "admitted": 1,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 1,
+      "batch_retries": 1,
+      "records": 1
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "みんなで古写真"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 2,
+      "blocks_succeeded": 53,
+      "input_coverage": 1.0,
+      "nominations": 8,
+      "admitted": 8,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 8
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "渋沢栄ーダイアリー"
+      },
+      {
+       "kind": "funding",
+       "name": "令和3（2021）年度国立歴史民俗博物館総合資料学奨励研究「市民参加型プラットフォームによる写真資料のデータ構築と活用」"
+      },
+      {
+       "kind": "software",
+       "name": "AutoML Vision"
+      },
+      {
+       "kind": "software",
+       "name": "Cantaloupe Image Server"
+      },
+      {
+       "kind": "software",
+       "name": "Firebase"
+      },
+      {
+       "kind": "software",
+       "name": "GeoLOD"
+      },
+      {
+       "kind": "software",
+       "name": "Vue.js"
+      },
+      {
+       "kind": "software",
+       "name": "みんなで古写真"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00546_ciqs_2015_0_2015_124",
+   "arms": {
+    "old_ko": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 10,
+      "input_coverage": 1.0,
+      "nominations": 9,
+      "admitted": 9,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 9
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "EPAPesticide Reregistration Status"
+      },
+      {
+       "kind": "dataset",
+       "name": "PRTR 排出量等算出マニュアル"
+      },
+      {
+       "kind": "dataset",
+       "name": "国際化学物質安全性カード"
+      },
+      {
+       "kind": "dataset",
+       "name": "文献情報"
+      },
+      {
+       "kind": "dataset",
+       "name": "既存化学物質安全性評価シート"
+      },
+      {
+       "kind": "dataset",
+       "name": "評価書"
+      },
+      {
+       "kind": "dataset",
+       "name": "農薬抄録"
+      },
+      {
+       "kind": "software",
+       "name": "Cinfony 1.2"
+      },
+      {
+       "kind": "software",
+       "name": "MOPAC7"
+      }
+     ]
+    },
+    "new_ja": {
+     "counts": {
+      "batches": 1,
+      "blocks_succeeded": 10,
+      "input_coverage": 1.0,
+      "nominations": 7,
+      "admitted": 7,
+      "dropped_anchor_miss": 0,
+      "dropped_parse_fail": 0,
+      "errors_network": 0,
+      "batch_retries": 0,
+      "records": 7
+     },
+     "records": [
+      {
+       "kind": "dataset",
+       "name": "EPAPesticide Reregistration Status"
+      },
+      {
+       "kind": "dataset",
+       "name": "PRTR 排出量等算出マニュアル"
+      },
+      {
+       "kind": "dataset",
+       "name": "内閣府食品安全委員会等における評価済み農薬抄録および評価書"
+      },
+      {
+       "kind": "dataset",
+       "name": "国際化学物質安全性カード"
+      },
+      {
+       "kind": "dataset",
+       "name": "既存化学物質安全性評価シート"
+      },
+      {
+       "kind": "software",
+       "name": "Cinfony"
+      },
+      {
+       "kind": "software",
+       "name": "MOPAC7"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

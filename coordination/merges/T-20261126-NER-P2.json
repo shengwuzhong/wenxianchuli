@@ -9,5 +9,19 @@
  ],
  "review": "Integrator 应用补丁并复核; 补丁 apply --check 通过",
  "verification": "15 模块 unittest: Ran 208, OK (skipped=30), 0 失败 0 错误; ner_lite selfcheck OK; 新增审计字段 blocks_succeeded/batches_failed/batch_retries/input_coverage 已生效",
- "open_item": "真实 LLM A/B 未执行: 本机无 KCI_LLM_KEY / KCI_ZJLAB_KEY"
+ "real_model_ab": {
+  "model": "DeepSeek-V4.1-Flash",
+  "docs": 10,
+  "result": "新提示词精度提升(剔除勘察测线/转述他人软件等误报), 无明确召回倒退; 5_55 PDB 为边界",
+  "total_records": {
+   "old": 44,
+   "new": 31
+  },
+  "coverage": {
+   "old": 0.919,
+   "new": 1.0
+  },
+  "report": "coordination/eval/ner_p2_ab_report.md",
+  "data": "coordination/eval/ner_p2_ab.json"
+ }
 }

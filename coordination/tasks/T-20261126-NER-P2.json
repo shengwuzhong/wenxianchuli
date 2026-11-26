@@ -35,5 +35,5 @@
  "updated_at": "2026-11-26T13:40:00+08:00",
  "merged_in": "0e8985c",
  "merged_at": "2026-11-26T13:40:00+08:00",
- "note": " 2026-11-26 经 Integrator 合并(0e8985c); 真实 LLM A/B 未执行(无 key)。"
+ "note": " 2026-11-26 经 Integrator 合并(0e8985c); 真实 LLM A/B 未执行(无 key)。 真实模型 A/B 已完成(10 篇, DeepSeek-V4.1-Flash): 精度提升、无明确召回倒退; 报告 coordination/eval/ner_p2_ab_report.md。"
 }
