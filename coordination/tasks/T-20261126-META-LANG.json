@@ -3,7 +3,7 @@
  "title": "抽取层主项/补充分离: 英文不顶替 abstract/title_en, 推定词不占 keywords, 摘要起点排除地址",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "review",
+ "status": "done",
  "depends_on": [],
  "allowed_files": [
   "metapy/common.py",
@@ -37,7 +37,10 @@
   "abstract_en 起点不收地址/通讯行",
   "单测全绿"
  ],
- "handoff_to": "deepseek",
+ "handoff_to": "",
  "created_at": "2026-11-26T04:53:16+00:00",
- "updated_at": "2026-11-26T04:53:46+00:00"
+ "updated_at": "2026-11-26T13:40:00+08:00",
+ "merged_in": "0e8985c",
+ "merged_at": "2026-11-26T13:40:00+08:00",
+ "note": " 2026-11-26 经 Integrator 合并(0e8985c); 真实 LLM A/B 未执行(无 key)。"
 }

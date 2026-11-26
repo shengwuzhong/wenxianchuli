@@ -1,0 +1,13 @@
+{
+ "task": "T-20261126-NER-P2",
+ "tool": "workbuddy",
+ "merge_commit": "0e8985c",
+ "tag": "ner-p2-2026-11-26",
+ "merged_at": "2026-11-26T13:40:00+08:00",
+ "feature_commits": [
+  "7cb70a4"
+ ],
+ "review": "Integrator 应用补丁并复核; 补丁 apply --check 通过",
+ "verification": "15 模块 unittest: Ran 208, OK (skipped=30), 0 失败 0 错误; ner_lite selfcheck OK; 新增审计字段 blocks_succeeded/batches_failed/batch_retries/input_coverage 已生效",
+ "open_item": "真实 LLM A/B 未执行: 本机无 KCI_LLM_KEY / KCI_ZJLAB_KEY"
+}

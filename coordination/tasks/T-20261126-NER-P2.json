@@ -3,7 +3,7 @@
  "title": "P2 日文 NER 提示、校验、重试与覆盖审计补丁",
  "priority": "P2",
  "owner": "workbuddy",
- "status": "review",
+ "status": "done",
  "depends_on": [],
  "allowed_files": [
   "coordination/patches/"
@@ -30,7 +30,10 @@
   "隔离selfcheck及契约测试通过",
   "不做全库OCR"
  ],
- "handoff_to": "deepseek",
+ "handoff_to": "",
  "created_at": "2026-11-26T04:38:48+00:00",
- "updated_at": "2026-11-26T04:42:20+00:00"
+ "updated_at": "2026-11-26T13:40:00+08:00",
+ "merged_in": "0e8985c",
+ "merged_at": "2026-11-26T13:40:00+08:00",
+ "note": " 2026-11-26 经 Integrator 合并(0e8985c); 真实 LLM A/B 未执行(无 key)。"
 }
