@@ -1606,16 +1606,7 @@
     }
    ]
   },
-  "keywords": [
-   "図書館",
-   "所蔵",
-   "流通",
-   "調査対象",
-   "書店",
-   "状況",
-   "レーベル",
-   "在庫"
-  ],
+  "keywords": null,
   "keywords_en": [],
   "citation_spans": [],
   "keywords_auto": [
@@ -1635,16 +1626,7 @@
    "ambiguous": 0
   },
   "affiliations_normalized": [],
-  "keywords_normalized": [
-   "図書館",
-   "所蔵",
-   "流通",
-   "調査対象",
-   "書店",
-   "状況",
-   "レーベル",
-   "在庫"
-  ],
+  "keywords_normalized": [],
   "document_type": "article",
   "is_single_article": true,
   "quality_flags": [
@@ -1666,5 +1648,7 @@
    "checked": true
   },
   "title_source": "mineru_h1"
- }
+ },
+ "rebased_at": "2026-11-26",
+ "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,keywords_normalized"
 }
