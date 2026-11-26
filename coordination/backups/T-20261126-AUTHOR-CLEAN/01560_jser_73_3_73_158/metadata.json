@@ -1,0 +1,1502 @@
+{
+ "doc": "01560_jser_73_3_73_158",
+ "generated": "2026-11-24 16:22",
+ "references": [
+  {
+   "num": 1,
+   "style": "numbered",
+   "raw": "1) Murphy TP: Mal de debarquement syndrome: a forgotten entity? Otolaryngol Head Neck Surg 109: 10-13, 1993",
+   "page": 8,
+   "box": [
+    566.6,
+    680.4,
+    985.8,
+    867.0
+   ],
+   "uid": "u7_11",
+   "authors": [
+    "Murphy",
+    "TP:",
+    "Mal",
+    "de",
+    "debarquement",
+    "syndrome:",
+    "a",
+    "forgotten",
+    "entity?",
+    "Otolaryngol",
+    "Head",
+    "Neck",
+    "Surg",
+    "109:",
+    "10-13"
+   ],
+   "authors_raw": "Murphy TP: Mal de debarquement syndrome: a forgotten entity? Otolaryngol Head Neck Surg 109: 10-13",
+   "et_al": false,
+   "year": "1993",
+   "title": null,
+   "source": null,
+   "volume": null,
+   "issue": null,
+   "pages": "10-13",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "unknown",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "authors_raw": "Murphy TP: Mal de debarquement syndrome: a forgotten entity? Otolaryngol Head Neck Surg 109: 10-13",
+    "year": "1993"
+   }
+  },
+  {
+   "num": 2,
+   "style": "numbered",
+   "raw": "2) Gordon CR, Spitzer O, Doweck I, et al: Clinical features of mal de debarquement: adaptation and habituation to sea conditions. J Vestib Res 5: 363-369, 1995",
+   "page": 8,
+   "box": [
+    566.6,
+    680.4,
+    985.8,
+    867.0
+   ],
+   "uid": "u7_11",
+   "authors": [
+    "Gordon CR",
+    "Spitzer O",
+    "Doweck I"
+   ],
+   "authors_raw": "Gordon CR, Spitzer O, Doweck I, et al",
+   "et_al": true,
+   "year": "1995",
+   "title": "Clinical features of mal de debarquement: adaptation and habituation to sea conditions",
+   "source": "J Vestib Res 5: 363-369",
+   "volume": null,
+   "issue": null,
+   "pages": "363-369",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "Clinical features of mal de debarquement: adaptation and habituation to sea conditions",
+    "authors_raw": "Gordon CR, Spitzer O, Doweck I, et al",
+    "year": "1995",
+    "source": "J Vestib Res 5: 363-369"
+   }
+  },
+  {
+   "num": 3,
+   "style": "numbered",
+   "raw": "3) Cha YH: Mal de debarquement. Semin Neurol 29: 520-527, 2009",
+   "page": 8,
+   "box": [
+    566.6,
+    875.1,
+    987.6,
+    1034.2
+   ],
+   "uid": "u7_13",
+   "authors": [
+    "Cha",
+    "YH:",
+    "Mal",
+    "de",
+    "debarquement",
+    "Semin",
+    "Neurol",
+    "29:",
+    "520-527"
+   ],
+   "authors_raw": "Cha YH",
+   "et_al": false,
+   "year": "2009",
+   "title": "Mal de debarquement",
+   "source": null,
+   "volume": "29",
+   "issue": null,
+   "pages": "520-527",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "unknown",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "ref_split": true,
+   "ref_split_raw": "3) Cha YH: Mal de debarquement. Semin Neurol 29: 520-527, 2009",
+   "normalized": {
+    "title": "Mal de debarquement",
+    "authors_raw": "Cha YH",
+    "year": "2009"
+   }
+  },
+  {
+   "num": 4,
+   "style": "numbered",
+   "raw": "4) Gibbs CR, Commons KH, Brown LH, et al: 'Sea legs': sharpened Romberg test after three days on a live-aboard dive boat. Diving Hyperb Med 40: 189-194, 2010",
+   "page": 8,
+   "box": [
+    566.6,
+    875.1,
+    987.6,
+    1034.2
+   ],
+   "uid": "u7_13",
+   "authors": [
+    "Gibbs CR",
+    "Commons KH",
+    "Brown LH"
+   ],
+   "authors_raw": "Gibbs CR, Commons KH, Brown LH, et al",
+   "et_al": true,
+   "year": "2010",
+   "title": "'Sea legs': sharpened Romberg test after three days on a live-aboard dive boat",
+   "source": "Diving Hyperb Med 40: 189-194",
+   "volume": null,
+   "issue": null,
+   "pages": "189-194",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "'Sea legs': sharpened Romberg test after three days on a live-aboard dive boat",
+    "authors_raw": "Gibbs CR, Commons KH, Brown LH, et al",
+    "year": "2010",
+    "source": "Diving Hyperb Med 40: 189-194"
+   }
+  },
+  {
+   "num": 5,
+   "style": "numbered",
+   "raw": "5) Brown JJ, Baloh RW: Persistent mal de debarquement syndrome: a motion-induced subjective disorder of balance. Am J Otolaryngol 8: 219-222, 1987",
+   "page": 8,
+   "box": [
+    566.6,
+    1043.9,
+    985.8,
+    1228.6
+   ],
+   "uid": "u7_17",
+   "authors": [
+    "Brown JJ",
+    "Baloh RW: Persistent mal de debarquement syndrome: a motion-induced subjective disorder of balance"
+   ],
+   "authors_raw": "Brown JJ, Baloh RW",
+   "et_al": false,
+   "year": "1987",
+   "title": "Persistent mal de debarquement syndrome: a motion-induced subjective disorder of balance",
+   "source": null,
+   "volume": "8",
+   "issue": null,
+   "pages": "219-222",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "ref_split": true,
+   "ref_split_raw": "5) Brown JJ, Baloh RW: Persistent mal de debarquement syndrome: a motion-induced subjective disorder of balance. Am J Otolaryngol 8: 219-222, 1987",
+   "normalized": {
+    "title": "Persistent mal de debarquement syndrome: a motion-induced subjective disorder of balance",
+    "authors_raw": "Brown JJ, Baloh RW",
+    "year": "1987"
+   }
+  },
+  {
+   "num": 6,
+   "style": "numbered",
+   "raw": "6) Hain TC, Hanna PA, Rheinberger MA: Mal de debarquement. Arch Otolaryngol Head Neck Surg 125: 615-620, 1999",
+   "page": 8,
+   "box": [
+    566.6,
+    1043.9,
+    985.8,
+    1228.6
+   ],
+   "uid": "u7_17",
+   "authors": [
+    "Hain TC",
+    "Hanna PA",
+    "Rheinberger MA: Mal de debarquement"
+   ],
+   "authors_raw": "Hain TC, Hanna PA, Rheinberger MA",
+   "et_al": false,
+   "year": "1999",
+   "title": "Mal de debarquement",
+   "source": null,
+   "volume": "125",
+   "issue": null,
+   "pages": "615-620",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "ref_split": true,
+   "ref_split_raw": "6) Hain TC, Hanna PA, Rheinberger MA: Mal de debarquement. Arch Otolaryngol Head Neck Surg 125: 615-620, 1999",
+   "normalized": {
+    "title": "Mal de debarquement",
+    "authors_raw": "Hain TC, Hanna PA, Rheinberger MA",
+    "year": "1999"
+   }
+  },
+  {
+   "num": 7,
+   "style": "numbered",
+   "raw": "7) Cha YH, Brodsky J, Ishiyama G, et al.: Clinical features and associated syndromes of mal de debarquement. J Neurol 255: 1038-1044, 2008",
+   "page": 8,
+   "box": [
+    94.4,
+    313.5,
+    985.8,
+    1371.8
+   ],
+   "uid": "u7_19",
+   "authors": [
+    "Cha YH",
+    "Brodsky J",
+    "Ishiyama G"
+   ],
+   "authors_raw": "Cha YH, Brodsky J, Ishiyama G, et al",
+   "et_al": true,
+   "year": "2008",
+   "title": "Clinical features and associated syndromes of mal de debarquement",
+   "source": "J Neurol 255: 1038-1044",
+   "volume": null,
+   "issue": null,
+   "pages": "1038-1044",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "Clinical features and associated syndromes of mal de debarquement",
+    "authors_raw": "Cha YH, Brodsky J, Ishiyama G, et al",
+    "year": "2008",
+    "source": "J Neurol 255: 1038-1044"
+   }
+  },
+  {
+   "num": 8,
+   "style": "numbered",
+   "raw": "8) Cherchi M: Infrequent causes of disequilib- rium in the adult. Otolaryngol Clin North Am 44: 405-414, 2011",
+   "page": 8,
+   "box": [
+    94.4,
+    313.5,
+    985.8,
+    1371.8
+   ],
+   "uid": "u7_19",
+   "authors": [
+    "Cherchi",
+    "M:",
+    "Infrequent",
+    "causes",
+    "of",
+    "disequilib-",
+    "rium",
+    "in",
+    "the",
+    "adult",
+    "Otolaryngol",
+    "Clin",
+    "North",
+    "Am",
+    "44:",
+    "405-414"
+   ],
+   "authors_raw": "Cherchi M",
+   "et_al": false,
+   "year": "2011",
+   "title": "Infrequent causes of disequilib- rium in the adult",
+   "source": null,
+   "volume": "44",
+   "issue": null,
+   "pages": "405-414",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "unknown",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "ref_split": true,
+   "ref_split_raw": "8) Cherchi M: Infrequent causes of disequilib- rium in the adult. Otolaryngol Clin North Am 44: 405-414, 2011",
+   "normalized": {
+    "title": "Infrequent causes of disequilib- rium in the adult",
+    "authors_raw": "Cherchi M",
+    "year": "2011"
+   }
+  },
+  {
+   "num": 9,
+   "style": "numbered",
+   "raw": "9) Macke A, LePorte A, Clark BC: Social, societal, and economic burden of mal de debarquement syndrome. J Neurol 259: 1326-1330, 2012",
+   "page": 9,
+   "box": [
+    94.4,
+    313.5,
+    512.0,
+    560.5
+   ],
+   "uid": "u8_1",
+   "authors": [
+    "Macke A"
+   ],
+   "authors_raw": "Macke A, LePorte A, Clark BC",
+   "et_al": false,
+   "year": "2012",
+   "title": "Social, societal, and economic burden of mal de debarquement syndrome",
+   "source": "Clark BC: Social",
+   "volume": "259",
+   "issue": null,
+   "pages": "1326-1330",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_manual",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "ref_split": true,
+   "ref_split_raw": "9) Macke A, LePorte A, Clark BC: Social, societal, and economic burden of mal de debarquement syndrome. J Neurol 259: 1326-1330, 2012",
+   "normalized": {
+    "title": "Social, societal, and economic burden of mal de debarquement syndrome",
+    "authors_raw": "Macke A, LePorte A, Clark BC",
+    "year": "2012",
+    "source": "Clark BC: Social"
+   }
+  },
+  {
+   "num": 10,
+   "style": "numbered",
+   "raw": "10) Cha YH, Cui Y, Baloh RW: Repetitive transcranial magnetic stimulation for mal de debarquement syndrome. Otol Neurotol 34: 175-179, 2013",
+   "page": 9,
+   "box": [
+    94.4,
+    313.5,
+    512.0,
+    560.5
+   ],
+   "uid": "u8_1",
+   "authors": [
+    "Cha YH",
+    "Cui Y",
+    "Baloh RW: Repetitive transcranial magnetic stimulation for mal de debarquement syndrome"
+   ],
+   "authors_raw": "Cha YH, Cui Y, Baloh RW",
+   "et_al": false,
+   "year": "2013",
+   "title": "Repetitive transcranial magnetic stimulation for mal de debarquement syndrome",
+   "source": null,
+   "volume": "34",
+   "issue": null,
+   "pages": "175-179",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "ref_split": true,
+   "ref_split_raw": "10) Cha YH, Cui Y, Baloh RW: Repetitive transcranial magnetic stimulation for mal de debarquement syndrome. Otol Neurotol 34: 175-179, 2013",
+   "normalized": {
+    "title": "Repetitive transcranial magnetic stimulation for mal de debarquement syndrome",
+    "authors_raw": "Cha YH, Cui Y, Baloh RW",
+    "year": "2013"
+   }
+  },
+  {
+   "num": 11,
+   "style": "numbered",
+   "raw": "11) 高橋正紘：下船病を再考する．第12回姿勢と歩行研究会抄録 pp.25-26, 2014",
+   "page": 9,
+   "box": [
+    94.4,
+    313.5,
+    512.0,
+    560.5
+   ],
+   "uid": "u8_1",
+   "authors": [
+    "高橋正紘"
+   ],
+   "authors_raw": "高橋正紘",
+   "et_al": false,
+   "year": "2014",
+   "title": "下船病を再考する．第12回姿勢と歩行研究会抄録 pp.25-26",
+   "source": "2014",
+   "volume": null,
+   "issue": null,
+   "pages": "25-26",
+   "doi": null,
+   "lang": "ja",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "下船病を再考する.第12回姿勢と歩行研究会抄録 pp.25-26",
+    "authors_raw": "高橋正紘",
+    "year": "2014",
+    "source": "2014"
+   }
+  },
+  {
+   "num": 12,
+   "style": "numbered",
+   "raw": "12) 高橋正紘, 関根基樹：Mal de debarquement（下船病）―症例と発症機構の考察―．第7回姿勢と歩行研究会抄録．pp.12-13, 2008",
+   "page": 9,
+   "box": [
+    94.4,
+    313.5,
+    512.0,
+    560.5
+   ],
+   "uid": "u8_1",
+   "authors": [
+    "高橋正紘",
+    "関根基樹"
+   ],
+   "authors_raw": "高橋正紘, 関根基樹",
+   "et_al": false,
+   "year": "2008",
+   "title": "Mal de debarquement（下船病）―症例と発症機構の考察―．第7回姿勢と歩行研究会抄録．pp.12-13",
+   "source": "2008",
+   "volume": null,
+   "issue": null,
+   "pages": "12-13",
+   "doi": null,
+   "lang": "ja",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "ko_manual",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "Mal de debarquement(下船病)―症例と発症機構の考察―.第7回姿勢と歩行研究会抄録.pp.12-13",
+    "authors_raw": "高橋正紘, 関根基樹",
+    "year": "2008",
+    "source": "2008"
+   }
+  },
+  {
+   "num": 13,
+   "style": "numbered",
+   "raw": "13) 高橋正紘：移動空間暴露症―新しい疾患概念．第8回姿勢と歩行研究会抄録．pp.28, 2009",
+   "page": 9,
+   "box": [
+    94.4,
+    313.5,
+    512.0,
+    560.5
+   ],
+   "uid": "u8_1",
+   "authors": [
+    "高橋正紘"
+   ],
+   "authors_raw": "高橋正紘",
+   "et_al": false,
+   "year": "2009",
+   "title": "移動空間暴露症―新しい疾患概念．第8回姿勢と歩行研究会抄録．pp.28",
+   "source": "2009",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null,
+   "lang": "ja",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "移動空間暴露症―新しい疾患概念.第8回姿勢と歩行研究会抄録.pp.28",
+    "authors_raw": "高橋正紘",
+    "year": "2009",
+    "source": "2009"
+   }
+  },
+  {
+   "num": 14,
+   "style": "numbered",
+   "raw": "14) 高橋正紘：空間不適応現象を考察する．第9回姿勢と歩行研究会抄録．pp.10-11, 2010",
+   "page": 9,
+   "box": [
+    565.7,
+    288.3,
+    988.6,
+    505.3
+   ],
+   "uid": "u8_2",
+   "authors": [
+    "高橋正紘"
+   ],
+   "authors_raw": "高橋正紘",
+   "et_al": false,
+   "year": "2010",
+   "title": "空間不適応現象を考察する．第9回姿勢と歩行研究会抄録．pp.10-11",
+   "source": "2010",
+   "volume": null,
+   "issue": null,
+   "pages": "10-11",
+   "doi": null,
+   "lang": "ja",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "空間不適応現象を考察する.第9回姿勢と歩行研究会抄録.pp.10-11",
+    "authors_raw": "高橋正紘",
+    "year": "2010",
+    "source": "2010"
+   }
+  },
+  {
+   "num": 15,
+   "style": "numbered",
+   "raw": "15) 高橋正紘：姿勢制御の実験モデルとしての下船病．第10回姿勢と歩行研究会抄録．pp.14-15, 2011",
+   "page": 9,
+   "box": [
+    565.7,
+    288.3,
+    988.6,
+    505.3
+   ],
+   "uid": "u8_2",
+   "authors": [
+    "高橋正紘"
+   ],
+   "authors_raw": "高橋正紘",
+   "et_al": false,
+   "year": "2011",
+   "title": "姿勢制御の実験モデルとしての下船病．第10回姿勢と歩行研究会抄録．pp.14-15",
+   "source": "2011",
+   "volume": null,
+   "issue": null,
+   "pages": "14-15",
+   "doi": null,
+   "lang": "ja",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "姿勢制御の実験モデルとしての下船病.第10回姿勢と歩行研究会抄録.pp.14-15",
+    "authors_raw": "高橋正紘",
+    "year": "2011",
+    "source": "2011"
+   }
+  },
+  {
+   "num": 16,
+   "style": "numbered",
+   "raw": "16) 高橋正紘：下船病（移動空間曝露症）―最近判明した事実―．第10回姿勢と歩行研究会抄録．pp.38-39, 2011",
+   "page": 9,
+   "box": [
+    565.7,
+    288.3,
+    988.6,
+    505.3
+   ],
+   "uid": "u8_2",
+   "authors": [
+    "高橋正紘"
+   ],
+   "authors_raw": "高橋正紘",
+   "et_al": false,
+   "year": "2011",
+   "title": "下船病（移動空間曝露症）―最近判明した事実―．第10回姿勢と歩行研究会抄録．pp.38-39",
+   "source": "2011",
+   "volume": null,
+   "issue": null,
+   "pages": "38-39",
+   "doi": null,
+   "lang": "ja",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": null,
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "下船病(移動空間曝露症)―最近判明した事実―.第10回姿勢と歩行研究会抄録.pp.38-39",
+    "authors_raw": "高橋正紘",
+    "year": "2011",
+    "source": "2011"
+   }
+  },
+  {
+   "num": 17,
+   "style": "numbered",
+   "raw": "17) Jeong SH, Jung KY, Kim JS: Medial temporal activation in mal de debarquement syndrome revealed by standardized low-resolution brain electromagnetic tomography. J Clin Neurol 8: 238-240, 2012",
+   "page": 9,
+   "box": [
+    565.7,
+    288.3,
+    988.6,
+    505.3
+   ],
+   "uid": "u8_2",
+   "authors": [
+    "Jeong SH",
+    "Jung KY",
+    "Kim JS: Medial temporal activation in mal de debarquement syndrome revealed by standardized low-resolution brain electromagnetic tomography"
+   ],
+   "authors_raw": "Jeong SH, Jung KY, Kim JS",
+   "et_al": false,
+   "year": "2012",
+   "title": "Medial temporal activation in mal de debarquement syndrome revealed by standardized low-resolution brain electromagnetic tomography",
+   "source": null,
+   "volume": "8",
+   "issue": null,
+   "pages": "238-240",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "ref_split": true,
+   "ref_split_raw": "17) Jeong SH, Jung KY, Kim JS: Medial temporal activation in mal de debarquement syndrome revealed by standardized low-resolution brain electromagnetic tomography. J Clin Neurol 8: 238-240, 2012",
+   "normalized": {
+    "title": "Medial temporal activation in mal de debarquement syndrome revealed by standardized low-resolution brain electromagnetic tomography",
+    "authors_raw": "Jeong SH, Jung KY, Kim JS",
+    "year": "2012"
+   }
+  },
+  {
+   "num": 18,
+   "style": "numbered",
+   "raw": "18) Nachum Z, Shupak A, Letichevsky V, et al.: Mal de debarquement and posture: reduced reliance on vestibular and visual cues. Laryngoscope 114: 581-586, 2004",
+   "page": 9,
+   "box": [
+    565.7,
+    288.3,
+    988.6,
+    505.3
+   ],
+   "uid": "u8_2",
+   "authors": [
+    "Nachum Z",
+    "Shupak A",
+    "Letichevsky V"
+   ],
+   "authors_raw": "Nachum Z, Shupak A, Letichevsky V, et al",
+   "et_al": true,
+   "year": "2004",
+   "title": "Mal de debarquement and posture: reduced reliance on vestibular and visual cues",
+   "source": "Laryngoscope 114: 581-586",
+   "volume": null,
+   "issue": null,
+   "pages": "581-586",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "Mal de debarquement and posture: reduced reliance on vestibular and visual cues",
+    "authors_raw": "Nachum Z, Shupak A, Letichevsky V, et al",
+    "year": "2004",
+    "source": "Laryngoscope 114: 581-586"
+   }
+  }
+ ],
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "シンポジウム「下船病とその周辺疾患",
+  "page": 1,
+  "box": [
+   139.4,
+   142.8,
+   556.2,
+   172.0
+  ],
+  "uid": "u0_1",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "シンポジウム「下船病とその周辺疾患",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     17
+    ],
+    "norm_span": [
+     0,
+     17
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": "Masahiro Takahashi",
+  "page": 1,
+  "box": [
+   338.1,
+   402.1,
+   736.0,
+   473.0
+  ],
+  "uid": "u0_4",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "Masahiro Takahashi",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     18
+    ],
+    "norm_span": [
+     0,
+     18
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "authors": [
+  {
+   "name": "分析",
+   "markers": [],
+   "affiliation": "Center of vertigo and Meniere’s Disease",
+   "role": null,
+   "roman": null,
+   "uid": "u0_2",
+   "page": 1,
+   "box": [
+    388.5,
+    202.2,
+    686.3,
+    235.4
+   ],
+   "normalized": "分析",
+   "name_key": "分析",
+   "affiliation_normalized": "Center of vertigo and Meniere’s Disease",
+   "affiliation_key": "centerofvertigoandmeniere’sdisease"
+  },
+  {
+   "name": "高橋 正紘",
+   "markers": [],
+   "affiliation": "Center of vertigo and Meniere’s Disease",
+   "role": null,
+   "roman": null,
+   "uid": "u0_3",
+   "page": 1,
+   "box": [
+    253.4,
+    278.3,
+    817.4,
+    372.0
+   ],
+   "normalized": "高橋 正紘",
+   "name_key": "高橋正紘",
+   "affiliation_normalized": "Center of vertigo and Meniere’s Disease",
+   "affiliation_key": "centerofvertigoandmeniere’sdisease"
+  }
+ ],
+ "affiliations": [
+  "Center of vertigo and Meniere’s Disease"
+ ],
+ "abstract": {
+  "value": "I analyzed 33 patients with mal de debarquement who visited my clinic in the past 7 years and 8 months. The ratio of female to male patients was 3: 1; 78.8％ of the patients who became sick were in their 20 s to 40 s; 45.4％ of the patients had suffered longer than a year. Symptoms were first provoked following travelling on ships in 10 patients, boarding airplanes in 5, taking trains in 3, getting on vehicles in an amusement park in 2, getting in high-speed elevators in 1 (all the above comprised 63.6％ of the patients), huge earthquakes in 3, shaking in the building in 1, and giving shows with a grampus dolphin in an amusement aqua-park in 1. Excepting sensuous or visible continuous body sways, patients often complained of brain fatigue, photophobia, having sleepiness in the daytime, headache, and discomfort related with changes in the atmospheric pressure and temperature. Past histories such as dropping, falling down or heavy brows on the neck were found in 48.5％ of the patients. Since 4 patients were finally diagnosed to have suffered from cerebrospinal fluid hypovolemia, patients who are suspected as having mal de debarquement should be examined to rule out this disease. The peculiar phenomena associated with the syndrome may be explained by supposing that the brain maintains the illusion of existing in a moving space even after the body has returned to a standstill, or to terra firma, because the brain had been in anomalous or exhausted states.",
+  "page": 1,
+  "box": [
+   338.1,
+   402.1,
+   736.0,
+   473.0
+  ],
+  "confidence": {
+   "level": "mid",
+   "source": "abstract_en"
+  },
+  "lang": "en",
+  "fallback": true,
+  "normalized": "I analyzed 33 patients with mal de debarquement who visited my clinic in the past 7 years and 8 months. The ratio of female to male patients was 3: 1; 78.8% of the patients who became sick were in their 20 s to 40 s; 45.4% of the patients had suffered longer than a year. Symptoms were first provoked following travelling on ships in 10 patients, boarding airplanes in 5, taking trains in 3, getting on vehicles in an amusement park in 2, getting in high-speed elevators in 1 (all the above comprised 63.6% of the patients), huge earthquakes in 3, shaking in the building in 1, and giving shows with a grampus dolphin in an amusement aqua-park in 1. Excepting sensuous or visible continuous body sways, patients often complained of brain fatigue, photophobia, having sleepiness in the daytime, headache, and discomfort related with changes in the atmospheric pressure and temperature. Past histories such as dropping, falling down or heavy brows on the neck were found in 48.5% of the patients. Since 4 patients were finally diagnosed to have suffered from cerebrospinal fluid hypovolemia, patients who are suspected as having mal de debarquement should be examined to rule out this disease. The peculiar phenomena associated with the syndrome may be explained by supposing that the brain maintains the illusion of existing in a moving space even after the body has returned to a standstill, or to terra firma, because the brain had been in anomalous or exhausted states.",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     1471
+    ],
+    "norm_span": [
+     0,
+     1471
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "abstract_en": {
+  "value": "I analyzed 33 patients with mal de debarquement who visited my clinic in the past 7 years and 8 months. The ratio of female to male patients was 3: 1; 78.8％ of the patients who became sick were in their 20 s to 40 s; 45.4％ of the patients had suffered longer than a year. Symptoms were first provoked following travelling on ships in 10 patients, boarding airplanes in 5, taking trains in 3, getting on vehicles in an amusement park in 2, getting in high-speed elevators in 1 (all the above comprised 63.6％ of the patients), huge earthquakes in 3, shaking in the building in 1, and giving shows with a grampus dolphin in an amusement aqua-park in 1. Excepting sensuous or visible continuous body sways, patients often complained of brain fatigue, photophobia, having sleepiness in the daytime, headache, and discomfort related with changes in the atmospheric pressure and temperature. Past histories such as dropping, falling down or heavy brows on the neck were found in 48.5％ of the patients. Since 4 patients were finally diagnosed to have suffered from cerebrospinal fluid hypovolemia, patients who are suspected as having mal de debarquement should be examined to rule out this disease. The peculiar phenomena associated with the syndrome may be explained by supposing that the brain maintains the illusion of existing in a moving space even after the body has returned to a standstill, or to terra firma, because the brain had been in anomalous or exhausted states.",
+  "page": 1,
+  "box": [
+   338.1,
+   402.1,
+   736.0,
+   473.0
+  ],
+  "from_tail": false,
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_4"
+  },
+  "normalized": "I analyzed 33 patients with mal de debarquement who visited my clinic in the past 7 years and 8 months. The ratio of female to male patients was 3: 1; 78.8% of the patients who became sick were in their 20 s to 40 s; 45.4% of the patients had suffered longer than a year. Symptoms were first provoked following travelling on ships in 10 patients, boarding airplanes in 5, taking trains in 3, getting on vehicles in an amusement park in 2, getting in high-speed elevators in 1 (all the above comprised 63.6% of the patients), huge earthquakes in 3, shaking in the building in 1, and giving shows with a grampus dolphin in an amusement aqua-park in 1. Excepting sensuous or visible continuous body sways, patients often complained of brain fatigue, photophobia, having sleepiness in the daytime, headache, and discomfort related with changes in the atmospheric pressure and temperature. Past histories such as dropping, falling down or heavy brows on the neck were found in 48.5% of the patients. Since 4 patients were finally diagnosed to have suffered from cerebrospinal fluid hypovolemia, patients who are suspected as having mal de debarquement should be examined to rule out this disease. The peculiar phenomena associated with the syndrome may be explained by supposing that the brain maintains the illusion of existing in a moving space even after the body has returned to a standstill, or to terra firma, because the brain had been in anomalous or exhausted states.",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     1471
+    ],
+    "norm_span": [
+     0,
+     1471
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords_lines": [
+  "Key words: body sways, photophobia, sleepiness, cerebrospinal fluid hypovolemia, analysis of 33 patients."
+ ],
+ "journal": {
+  "value": "Equilibrium Res",
+  "confidence": {
+   "level": "mid",
+   "source": "journal_en_fallback"
+  },
+  "normalized": "Equilibrium Res",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     15
+    ],
+    "norm_span": [
+     0,
+     15
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "journal_en": {
+  "value": "Equilibrium Res",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "Equilibrium Res",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     15
+    ],
+    "norm_span": [
+     0,
+     15
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "year": {
+  "value": 2014,
+  "confidence": {
+   "level": "mid",
+   "source": "header"
+  },
+  "normalized": "2014",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     4
+    ],
+    "norm_span": [
+     0,
+     4
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "volume": {
+  "value": 73,
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "73",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     2
+    ],
+    "norm_span": [
+     0,
+     2
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "issue": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "pages": {
+  "value": "158-166",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "158-166",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     7
+    ],
+    "norm_span": [
+     0,
+     7
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "オブ",
+  "アンド",
+  "ウィズ",
+  "ワー",
+  "ブレーン",
+  "アミューズメント",
+  "シンポジウム",
+  "パーク"
+ ],
+ "keywords_en": [
+  "body sways",
+  "photophobia",
+  "sleepiness",
+  "cerebrospinal fluid hypovolemia",
+  "analysis of 33 patients"
+ ],
+ "citation_spans": [
+  {
+   "page": 2,
+   "uid": "u1_1",
+   "kind": "superscript",
+   "sentence": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "raw": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "citation_text": "$ ^{11} $",
+   "offset": [
+    13,
+    22
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 10,
+     "num": 11,
+     "uid": "u8_1"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 2,
+   "uid": "u1_1",
+   "kind": "superscript",
+   "sentence": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "raw": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "citation_text": "$ ^{11} $",
+   "offset": [
+    106,
+    115
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 10,
+     "num": 11,
+     "uid": "u8_1"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 2,
+   "uid": "u1_1",
+   "kind": "superscript",
+   "sentence": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "raw": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "citation_text": "$ ^{16} $",
+   "offset": [
+    117,
+    126
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 15,
+     "num": 16,
+     "uid": "u8_2"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 2,
+   "uid": "u1_1",
+   "kind": "superscript",
+   "sentence": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "raw": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "citation_text": "$ ^{11} $",
+   "offset": [
+    193,
+    202
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 10,
+     "num": 11,
+     "uid": "u8_1"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 2,
+   "uid": "u1_1",
+   "kind": "superscript",
+   "sentence": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "raw": "(0.57%) であった $ ^{11} $。他施設で診断がつかず，当施設 HP の下船病の解説を見て，受診する例も少なくない。2006年6月第一例を経験し，これまでに「姿勢と歩行研究会」で6演題を報告してきた $ ^{11} $～ $ ^{16} $。当初，病因はまったく不明であったが，多数例の観察から，揺らぎの性質，共通した不定愁訴的な身体症状，既往歴，病因可能性が判明してきた $ ^{11} $～ $ ^{16} $。",
+   "citation_text": "$ ^{16} $",
+   "offset": [
+    204,
+    213
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 15,
+     "num": 16,
+     "uid": "u8_2"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_15",
+   "kind": "superscript",
+   "sentence": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "raw": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "citation_text": "1",
+   "offset": [
+    45,
+    46
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 0,
+     "num": 1,
+     "uid": "u7_11"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_15",
+   "kind": "superscript",
+   "sentence": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "raw": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "citation_text": "4",
+   "offset": [
+    47,
+    48
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 3,
+     "num": 4,
+     "uid": "u7_13"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_15",
+   "kind": "superscript",
+   "sentence": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "raw": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "citation_text": "$ ^{18} $",
+   "offset": [
+    74,
+    83
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 17,
+     "num": 18,
+     "uid": "u8_2"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_15",
+   "kind": "superscript",
+   "sentence": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "raw": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "citation_text": "1",
+   "offset": [
+    117,
+    118
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 0,
+     "num": 1,
+     "uid": "u7_11"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_15",
+   "kind": "superscript",
+   "sentence": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "raw": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "citation_text": "10",
+   "offset": [
+    119,
+    121
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 9,
+     "num": 10,
+     "uid": "u8_1"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_15",
+   "kind": "superscript",
+   "sentence": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "raw": "本現象は大航海時代から知られていたに違いないが，生理反応と病的反応の境界が曖昧で $ ^{1-4} $，生理的反応を下船病と呼称した研究も見られる $ ^{18} $。揺らぎ以外の身体症状，既往歴の特徴は報告されてこなかった $ ^{1-10} $。Baloh et alは揺らぎが病的に長い群をpersistent mal de debarquement syndromeと呼び，生理反応から区別した $ ^{5} $。過去の報告で不明瞭であった特徴が，今回33例の集計，分析から以下のように鮮明になった。",
+   "citation_text": "$ ^{5} $",
+   "offset": [
+    202,
+    210
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 4,
+     "num": 5,
+     "uid": "u7_17"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_17",
+   "kind": "superscript",
+   "sentence": "下船病症候は別名 sea legs と呼ばれ $ ^{4} $，正常者の生理反応が長期や頻回の乗り物体験で遷延した現象，と見られてきた $ ^{1} $～ $ ^{5} $。しかし，今回の集計・分析から，乗り物体験は発症の契機に過ぎず，それ以前に病的反応の準備状態が存在することが強く示唆された。",
+   "raw": "下船病症候は別名 sea legs と呼ばれ $ ^{4} $，正常者の生理反応が長期や頻回の乗り物体験で遷延した現象，と見られてきた $ ^{1} $～ $ ^{5} $。しかし，今回の集計・分析から，乗り物体験は発症の契機に過ぎず，それ以前に病的反応の準備状態が存在することが強く示唆された。",
+   "citation_text": "$ ^{4} $",
+   "offset": [
+    23,
+    31
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 3,
+     "num": 4,
+     "uid": "u7_13"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_17",
+   "kind": "superscript",
+   "sentence": "下船病症候は別名 sea legs と呼ばれ $ ^{4} $，正常者の生理反応が長期や頻回の乗り物体験で遷延した現象，と見られてきた $ ^{1} $～ $ ^{5} $。しかし，今回の集計・分析から，乗り物体験は発症の契機に過ぎず，それ以前に病的反応の準備状態が存在することが強く示唆された。",
+   "raw": "下船病症候は別名 sea legs と呼ばれ $ ^{4} $，正常者の生理反応が長期や頻回の乗り物体験で遷延した現象，と見られてきた $ ^{1} $～ $ ^{5} $。しかし，今回の集計・分析から，乗り物体験は発症の契機に過ぎず，それ以前に病的反応の準備状態が存在することが強く示唆された。",
+   "citation_text": "$ ^{1} $",
+   "offset": [
+    68,
+    76
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 0,
+     "num": 1,
+     "uid": "u7_11"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  },
+  {
+   "page": 6,
+   "uid": "u5_17",
+   "kind": "superscript",
+   "sentence": "下船病症候は別名 sea legs と呼ばれ $ ^{4} $，正常者の生理反応が長期や頻回の乗り物体験で遷延した現象，と見られてきた $ ^{1} $～ $ ^{5} $。しかし，今回の集計・分析から，乗り物体験は発症の契機に過ぎず，それ以前に病的反応の準備状態が存在することが強く示唆された。",
+   "raw": "下船病症候は別名 sea legs と呼ばれ $ ^{4} $，正常者の生理反応が長期や頻回の乗り物体験で遷延した現象，と見られてきた $ ^{1} $～ $ ^{5} $。しかし，今回の集計・分析から，乗り物体験は発症の契機に過ぎず，それ以前に病的反応の準備状態が存在することが強く示唆された。",
+   "citation_text": "$ ^{5} $",
+   "offset": [
+    78,
+    86
+   ],
+   "authors": null,
+   "year": null,
+   "linked_refs": [
+    {
+     "index": 4,
+     "num": 5,
+     "uid": "u7_17"
+    }
+   ],
+   "n_candidates": 1,
+   "confidence": "exact"
+  }
+ ],
+ "keywords_auto": [
+  "オブ",
+  "アンド",
+  "ウィズ",
+  "ワー",
+  "ブレーン",
+  "アミューズメント",
+  "シンポジウム",
+  "パーク"
+ ],
+ "keywords_source": "auto",
+ "citation_resolve": {
+  "total": 14,
+  "unresolved": 0,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [
+  "Center of vertigo and Meniere’s Disease"
+ ],
+ "keywords_normalized": [
+  "オブ",
+  "アンド",
+  "ウィズ",
+  "ワー",
+  "ブレーン",
+  "アミューズメント",
+  "シンポジウム",
+  "パーク"
+ ],
+ "document_type": "article",
+ "is_single_article": true,
+ "quality_flags": [
+  "abstract_from_en",
+  "references_incomplete"
+ ],
+ "quality": {
+  "version": 1,
+  "document_type": "article",
+  "is_single_article": true,
+  "flags": [
+   "abstract_from_en",
+   "references_incomplete"
+  ],
+  "checked": true
+ }
+}

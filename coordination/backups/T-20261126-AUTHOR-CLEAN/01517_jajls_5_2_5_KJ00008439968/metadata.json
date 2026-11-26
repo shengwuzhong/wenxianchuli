@@ -1,0 +1,321 @@
+{
+ "doc": "01517_jajls_5_2_5_KJ00008439968",
+ "generated": "2026-11-24 16:22",
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "学会誌『社会言語科学』の訂正",
+  "page": 1,
+  "box": [
+   384.0,
+   258.7,
+   856.7,
+   296.9
+  ],
+  "uid": "u0_3",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "学会誌『社会言語科学』の訂正",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     14
+    ],
+    "norm_span": [
+     0,
+     14
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": "The Japanese Journal of Language in Society, Vol. 5 No. 2 March 2003, p. 99",
+  "page": 1,
+  "box": [
+   686.0,
+   124.6,
+   1137.9,
+   170.9
+  ],
+  "uid": "u0_2",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "The Japanese Journal of Language in Society, Vol. 5 No. 2 March 2003, p. 99",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     75
+    ],
+    "norm_span": [
+     0,
+     75
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "authors": [
+  {
+   "name": "以上",
+   "markers": [],
+   "affiliation": "社会言語科学会学会誌編集委員会",
+   "role": null,
+   "roman": null,
+   "uid": "u0_8",
+   "page": 1,
+   "box": [
+    1045.2,
+    768.8,
+    1115.5,
+    795.0
+   ],
+   "normalized": "以上",
+   "name_key": "以上",
+   "affiliation_normalized": "社会言語科学会学会誌編集委員会",
+   "affiliation_key": "社会言語科学会学会誌編集委員会"
+  }
+ ],
+ "affiliations": [
+  "社会言語科学会学会誌編集委員会"
+ ],
+ "abstract": {
+  "value": "『社会言語科学』第5巻第1号に掲載した研究論文「京都市方言・女性話者の談話における「ハル敬語」の通時的考察」の受付，修正版受付，掲載決定の日付を下記のように追加し，関係者にお詫びいたします。",
+  "page": 1,
+  "box": [
+   99.8,
+   417.9,
+   1123.7,
+   482.4
+  ],
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_4"
+  },
+  "normalized": "『社会言語科学』第5巻第1号に掲載した研究論文「京都市方言・女性話者の談話における「ハル敬語」の通時的考察」の受付,修正版受付,掲載決定の日付を下記のように追加し,関係者にお詫びいたします。",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     95
+    ],
+    "norm_span": [
+     0,
+     95
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "abstract_en": {
+  "value": null,
+  "from_tail": false,
+  "confidence": {
+   "level": "empty",
+   "source": "regex",
+   "uid_head": null
+  }
+ },
+ "keywords_lines": [],
+ "journal": {
+  "value": "The Japanese Journal of Language in Society",
+  "confidence": {
+   "level": "mid",
+   "source": "journal_en_fallback"
+  },
+  "normalized": "The Japanese Journal of Language in Society",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     43
+    ],
+    "norm_span": [
+     0,
+     43
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "journal_en": {
+  "value": "The Japanese Journal of Language in Society",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "The Japanese Journal of Language in Society",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     43
+    ],
+    "norm_span": [
+     0,
+     43
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "year": {
+  "value": 2003,
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "2003",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     4
+    ],
+    "norm_span": [
+     0,
+     4
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "volume": {
+  "value": 5,
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "5",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     1
+    ],
+    "norm_span": [
+     0,
+     1
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "issue": {
+  "value": 2,
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "2",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     1
+    ],
+    "norm_span": [
+     0,
+     1
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "pages": {
+  "value": "99-99",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "99-99",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     5
+    ],
+    "norm_span": [
+     0,
+     5
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "社会",
+  "科学",
+  "言語",
+  "受け付け",
+  "学会誌",
+  "掲載",
+  "訂正",
+  "京都市"
+ ],
+ "keywords_en": [],
+ "keywords_auto": [
+  "社会",
+  "科学",
+  "言語",
+  "受け付け",
+  "学会誌",
+  "掲載",
+  "訂正",
+  "京都市"
+ ],
+ "keywords_source": "auto",
+ "citation_spans": [],
+ "citation_resolve": {
+  "total": 0,
+  "unresolved": 0,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [
+  "社会言語科学会学会誌編集委員会"
+ ],
+ "keywords_normalized": [
+  "社会",
+  "科学",
+  "言語",
+  "受け付け",
+  "学会誌",
+  "掲載",
+  "訂正",
+  "京都市"
+ ],
+ "document_type": "article",
+ "is_single_article": true,
+ "quality_flags": [],
+ "quality": {
+  "version": 1,
+  "document_type": "article",
+  "is_single_article": true,
+  "flags": [],
+  "checked": true
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+ "generated": "2026-11-20 13:35",
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "ソフトコミッティマシンを用いた勾配法の簡易な高速化法 日大生産工, 名大 環境 A",
+  "page": 1,
+  "box": [
+   187.5,
+   125.3,
+   556.4,
+   164.7
+  ],
+  "uid": "u0_3",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "ソフトコミッティマシンを用いた勾配法の簡易な高速化法 日大生産工, 名大 環境  ^{A}",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     45
+    ],
+    "norm_span": [
+     0,
+     45
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": "$$ J_{m}^{(t+1)}=J_{m}^{(t)}+\\frac{\\eta}{N}\\left(\\sum_{k=1}^{K}g(d_{k})-\\sum_{m=1}^{M}g(y_{m})\\right)g^{\\prime}(y_{m})\\pmb{x} $$",
+  "page": 1,
+  "box": [
+   89.8,
+   391.0,
+   568.9,
+   495.3
+  ],
+  "uid": "u0_9",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "$$ J_{m}^{(t+1)}=J_{m}^{(t)}+\\frac{\\eta}{N}\\left(\\sum_{k=1}^{K}g(d_{k})-\\sum_{m=1}^{M}g(y_{m})\\right)g^{\\prime}(y_{m})\\pmb{x} $$",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     128
+    ],
+    "norm_span": [
+     0,
+     128
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "authors": [
+  {
+   "name": "日大生産工",
+   "markers": [],
+   "affiliation": "Nihon Univ., Nagoya Univ.  ^{A}",
+   "role": null,
+   "roman": null,
+   "uid": "u0_4",
+   "page": 1,
+   "box": [
+    270.3,
+    164.7,
+    391.0,
+    180.4
+   ],
+   "normalized": "日大生産工",
+   "name_key": "日大生産工",
+   "affiliation_normalized": "Nihon Univ., Nagoya Univ. ^{A}",
+   "affiliation_key": "nihonunivnagoyauniv^{a}"
+  },
+  {
+   "name": "原一之",
+   "markers": [],
+   "affiliation": "Nihon Univ., Nagoya Univ.  ^{A}",
+   "role": null,
+   "roman": null,
+   "uid": "u0_4",
+   "page": 1,
+   "box": [
+    270.3,
+    164.7,
+    391.0,
+    180.4
+   ],
+   "normalized": "原一之",
+   "name_key": "原一之",
+   "affiliation_normalized": "Nihon Univ., Nagoya Univ. ^{A}",
+   "affiliation_key": "nihonunivnagoyauniv^{a}"
+  },
+  {
+   "name": "片平健太郎",
+   "markers": [],
+   "affiliation": "Nihon Univ., Nagoya Univ.  ^{A}",
+   "role": null,
+   "roman": null,
+   "uid": "u0_4",
+   "page": 1,
+   "box": [
+    270.3,
+    164.7,
+    391.0,
+    180.4
+   ],
+   "normalized": "片平健太郎",
+   "name_key": "片平健太郎",
+   "affiliation_normalized": "Nihon Univ., Nagoya Univ. ^{A}",
+   "affiliation_key": "nihonunivnagoyauniv^{a}"
+  },
+  {
+   "name": "近年",
+   "markers": [],
+   "affiliation": "Nihon Univ., Nagoya Univ.  ^{A}",
+   "role": null,
+   "roman": null,
+   "uid": "u0_5",
+   "page": 1,
+   "box": [
+    634.8,
+    248.3,
+    1121.5,
+    360.7
+   ],
+   "normalized": "近年",
+   "name_key": "近年",
+   "affiliation_normalized": "Nihon Univ., Nagoya Univ. ^{A}",
+   "affiliation_key": "nihonunivnagoyauniv^{a}"
+  }
+ ],
+ "affiliations": [
+  "Nihon Univ., Nagoya Univ.  ^{A}",
+  "Univ. of Tokyo$^A$, JSPS$^B$, UEC$^C$, RIKEN$^D$",
+  "山形大学大学院理工学研究科 安田宗樹",
+  "Monte Carlo integration using spatial structure of Markov random field Muneki Yasuda Graduate School of Science and Engineering, Yamagata University"
+ ],
+ "abstract": {
+  "value": "マルコフ確率場 (MRF) を用いて、画像データからの情報抽出について議論する。MRF とは画像データの連続性や、観測ノイズの性質を確率で配述するモデルである。したがって、ベイズ推定の枠組みを用いて逆問題を解くことができる。我我は特にハイパーパラメータ推定に着目する。MRF のハイパーパラメータは連続性の程度やノイズ強度を表すパラメータであるが、観測する系によりさまざまな物理量に対応することができる。たとえば、拡散方程式により記述される系を考えたとき、ハイパーパラメータは拡散定数に対応する。また、スピン系を観測する場合は、スピン間の相互作用の強度に対応する。",
+  "page": 1,
+  "box": [
+   633.6,
+   363.6,
+   1121.5,
+   533.5
+  ],
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_8"
+  },
+  "normalized": "マルコフ確率場 (MRF) を用いて、画像データからの情報抽出について議論する。MRF とは画像データの連続性や、観測ノイズの性質を確率で配述するモデルである。したがって、ベイズ推定の枠組みを用いて逆問題を解くことができる。我我は特にハイパーパラメータ推定に着目する。MRF のハイパーパラメータは連続性の程度やノイズ強度を表すパラメータであるが、観測する系によりさまざまな物理量に対応することができる。たとえば、拡散方程式により記述される系を考えたとき、ハイパーパラメータは拡散定数に対応する。また、スピン系を観測する場合は、スピン間の相互作用の強度に対応する。",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     282
+    ],
+    "norm_span": [
+     0,
+     282
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "abstract_en": {
+  "value": "[1] M. Inoue, H. Park and M. Okada, JPSJ 72, 4, 2003.\n28pAR-12",
+  "page": 1,
+  "box": [
+   89.8,
+   391.0,
+   568.9,
+   495.3
+  ],
+  "from_tail": false,
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_9"
+  },
+  "normalized": "[1] M. Inoue, H. Park and M. Okada, JPSJ 72, 4, 2003.\n28pAR-12",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     62
+    ],
+    "norm_span": [
+     0,
+     62
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords_lines": [],
+ "journal": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "journal_en": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "year": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "volume": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "issue": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "pages": {
+  "value": "336-336",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "336-336",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     7
+    ],
+    "norm_span": [
+     0,
+     7
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "パラメーター",
+  "ハイパー",
+  "対応",
+  "観測",
+  "ソフトコミッティマシン",
+  "画像データ",
+  "スピン",
+  "ノイズ"
+ ],
+ "keywords_en": [],
+ "keywords_auto": [
+  "パラメーター",
+  "ハイパー",
+  "対応",
+  "観測",
+  "ソフトコミッティマシン",
+  "画像データ",
+  "スピン",
+  "ノイズ"
+ ],
+ "keywords_source": "auto",
+ "citation_spans": [],
+ "citation_resolve": {
+  "total": 0,
+  "unresolved": 0,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [
+  "Nihon Univ., Nagoya Univ. ^{A}",
+  "Univ. of Tokyo$^A$, JSPS$^B$, UEC$^C$, RIKEN$^D$",
+  "山形大学大学院理工学研究科 安田宗樹",
+  "Monte Carlo integration using spatial structure of Markov random field Muneki Yasuda Graduate School of Science and Engineering, Yamagata University"
+ ],
+ "keywords_normalized": [
+  "パラメーター",
+  "ハイパー",
+  "対応",
+  "観測",
+  "ソフトコミッティマシン",
+  "画像データ",
+  "スピン",
+  "ノイズ"
+ ],
+ "document_type": "multi_abstract",
+ "is_single_article": false,
+ "title_source": "regex",
+ "quality_flags": [
+  "authors_filtered",
+  "composite_document",
+  "journal_missing",
+  "needs_manual_review",
+  "title_repaired",
+  "year_missing"
+ ],
+ "quality": {
+  "version": 1,
+  "document_type": "multi_abstract",
+  "is_single_article": false,
+  "flags": [
+   "authors_filtered",
+   "composite_document",
+   "journal_missing",
+   "needs_manual_review",
+   "title_repaired",
+   "year_missing"
+  ],
+  "checked": true
+ }
+}

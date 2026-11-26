@@ -1,0 +1,335 @@
+{
+ "doc": "00096_pacjpa_87_0_87_2A-089-PO",
+ "generated": "2026-11-19 16:00",
+ "references": [
+  {
+   "num": null,
+   "style": "authoryear",
+   "raw": "阿部 彩 (2012). 「豊かさ」と「貧しさ」：相対的貧困と子ども 発達心理学研究，23(4)，362-374.",
+   "page": 1,
+   "box": [
+    548.0,
+    1329.8,
+    970.8,
+    1370.1
+   ],
+   "uid": "u0_19",
+   "authors": [
+    "阿部彩(2012).「豊かさ」と「貧しさ」"
+   ],
+   "authors_raw": "阿部 彩 (2012). 「豊かさ」と「貧しさ」",
+   "et_al": false,
+   "year": "2012",
+   "title": "相対的貧困と子ども 発達心理学研究",
+   "source": "23(4), 362-374",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null,
+   "lang": "ja",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "ko_book",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "相対的貧困と子ども 発達心理学研究",
+    "authors_raw": "阿部 彩 (2012). 「豊かさ」と「貧しさ」",
+    "year": "2012",
+    "source": "23(4), 362-374"
+   }
+  }
+ ],
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "オンライン伴走支援が生活困窮世帯の 子どもと保護者の心理的変化に及ぼす影響",
+  "page": 1,
+  "box": [
+   234.7,
+   113.5,
+   836.6,
+   198.9
+  ],
+  "uid": "u0_2",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "オンライン伴走支援が生活困窮世帯の 子どもと保護者の心理的変化に及ぼす影響",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     37
+    ],
+    "norm_span": [
+     0,
+     37
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": null,
+  "page": null,
+  "box": null,
+  "uid": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "authors": [
+  {
+   "name": "池田利基",
+   "markers": [
+    "1"
+   ],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "uid": "u0_3",
+   "page": 1,
+   "box": [
+    410.1,
+    209.3,
+    663.1,
+    256.1
+   ],
+   "normalized": "池田利基",
+   "name_key": "池田利基"
+  },
+  {
+   "name": "金子楓",
+   "markers": [
+    "1"
+   ],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "uid": "u0_3",
+   "page": 1,
+   "box": [
+    410.1,
+    209.3,
+    663.1,
+    256.1
+   ],
+   "normalized": "金子楓",
+   "name_key": "金子楓"
+  },
+  {
+   "name": "三宅善子",
+   "markers": [
+    "1"
+   ],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "uid": "u0_3",
+   "page": 1,
+   "box": [
+    410.1,
+    209.3,
+    663.1,
+    256.1
+   ],
+   "normalized": "三宅善子",
+   "name_key": "三宅善子"
+  },
+  {
+   "name": "検討",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "検討",
+   "name_key": "検討"
+  },
+  {
+   "name": "生活困窮世帯",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "生活困窮世帯",
+   "name_key": "生活困窮世帯"
+  },
+  {
+   "name": "化比較試験",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "化比較試験",
+   "name_key": "化比較試験"
+  }
+ ],
+ "affiliations": [],
+ "abstract": {
+  "value": null,
+  "confidence": {
+   "level": "empty",
+   "source": "regex",
+   "uid_head": null
+  }
+ },
+ "abstract_en": {
+  "value": null,
+  "from_tail": false,
+  "confidence": {
+   "level": "empty",
+   "source": "regex",
+   "uid_head": null
+  }
+ },
+ "keywords_lines": [
+  "キーワード：オンライン支援，生活困窮世帯，ランダム化比較試験",
+  "Key Words: online support, needy families, randomized controlled trial"
+ ],
+ "journal": {
+  "value": "日心第87回大会",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "日心第87回大会",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     8
+    ],
+    "norm_span": [
+     0,
+     8
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "journal_en": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "year": {
+  "value": 2023,
+  "confidence": {
+   "level": "mid",
+   "source": "header"
+  },
+  "normalized": "2023",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     4
+    ],
+    "norm_span": [
+     0,
+     4
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "volume": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "issue": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "pages": {
+  "value": "743-743",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "743-743",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     7
+    ],
+    "norm_span": [
+     0,
+     7
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "オンライン支援",
+  "生活困窮世帯",
+  "ランダム化比較試験"
+ ],
+ "keywords_en": [
+  "online support",
+  "needy families",
+  "randomized controlled trial"
+ ],
+ "citation_spans": [],
+ "citation_resolve": {
+  "total": 0,
+  "unresolved": 0,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [],
+ "keywords_normalized": [
+  "オンライン支援",
+  "生活困窮世帯",
+  "ランダム化比較試験"
+ ],
+ "document_type": "article",
+ "is_single_article": true,
+ "quality_flags": [
+  "abstract_missing",
+  "authors_from_raw",
+  "citations_missing",
+  "references_incomplete"
+ ],
+ "quality": {
+  "version": 1,
+  "document_type": "article",
+  "is_single_article": true,
+  "flags": [
+   "abstract_missing",
+   "authors_from_raw",
+   "citations_missing",
+   "references_incomplete"
+  ],
+  "checked": true
+ }
+}

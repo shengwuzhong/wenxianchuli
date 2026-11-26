@@ -1,0 +1,476 @@
+{
+ "doc": "01237_shinzo1969_38_9_38_950",
+ "generated": "2026-11-24 09:26",
+ "references": [
+  {
+   "num": 1,
+   "style": "numbered",
+   "raw": "1) Kontny F, Dale J, Abildgaard U, et al: Randomized trial of low molecular weight heparin (Dalteparin) in prevention of left ventricular thrombus formation and arterial embolism after acute anterior myocardial infarction: The Fragmin in acute myocardial infarction (FRAMI) study. J Am Coll Cardiol 1997; 30: 962-969",
+   "page": 1,
+   "box": [
+    669.6,
+    1144.3,
+    1098.0,
+    1297.5
+   ],
+   "uid": "u0_9",
+   "authors": [
+    "Kontny F",
+    "Dale J",
+    "Abildgaard U"
+   ],
+   "authors_raw": "Kontny F, Dale J, Abildgaard U, et al",
+   "et_al": true,
+   "year": "1997",
+   "title": "Randomized trial of low molecular weight heparin (Dalteparin) in prevention of left ventricular thrombus formation and arterial embolism after acute anterior myocardial infarction: The Fragmin in acute myocardial infarction (FRAMI) study",
+   "source": "J Am Coll Cardiol",
+   "volume": null,
+   "issue": null,
+   "pages": "962-969",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "Randomized trial of low molecular weight heparin (Dalteparin) in prevention of left ventricular thrombus formation and arterial embolism after acute anterior myocardial infarction: The Fragmin in acute myocardial infarction (FRAMI) study",
+    "authors_raw": "Kontny F, Dale J, Abildgaard U, et al",
+    "year": "1997",
+    "source": "J Am Coll Cardiol"
+   }
+  },
+  {
+   "num": 2,
+   "style": "numbered",
+   "raw": "2) Sasaki N, Kinugawa T, Yamawaki M, et al: Transient left ventricular apical ballooning in a patient with bicuspid aortic valve created a left ventricular thrombus leading to acute renal infarction. Cir J 2004; 68: 1081-1083",
+   "page": 1,
+   "box": [
+    668.4,
+    1301.7,
+    1096.9,
+    1409.1
+   ],
+   "uid": "u0_10",
+   "authors": [
+    "Sasaki N",
+    "Kinugawa T",
+    "Yamawaki M"
+   ],
+   "authors_raw": "Sasaki N, Kinugawa T, Yamawaki M, et al",
+   "et_al": true,
+   "year": "2004",
+   "title": "Transient left ventricular apical ballooning in a patient with bicuspid aortic valve created a left ventricular thrombus leading to acute renal infarction",
+   "source": "Cir J",
+   "volume": null,
+   "issue": null,
+   "pages": "1081-1083",
+   "doi": null,
+   "lang": "en",
+   "notice_no": null,
+   "grammar": "noquote",
+   "layout": "en_journal",
+   "container_title": null,
+   "publisher": null,
+   "editor": null,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": {
+    "title": "Transient left ventricular apical ballooning in a patient with bicuspid aortic valve created a left ventricular thrombus leading to acute renal infarction",
+    "authors_raw": "Sasaki N, Kinugawa T, Yamawaki M, et al",
+    "year": "2004",
+    "source": "Cir J"
+   }
+  }
+ ],
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "土至田論文に対するEditorial Comment",
+  "page": 1,
+  "box": [
+   174.1,
+   194.0,
+   713.6,
+   247.3
+  ],
+  "uid": "u0_1",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "土至田論文に対するEditorial Comment",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     26
+    ],
+    "norm_span": [
+     0,
+     26
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": null,
+  "page": null,
+  "box": null,
+  "uid": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "authors": [
+  {
+   "name": "宮島栄治",
+   "markers": [],
+   "affiliation": "横浜市立大学附属市民総合医療センター",
+   "role": null,
+   "roman": null,
+   "uid": "u0_2",
+   "page": 1,
+   "box": [
+    174.1,
+    287.8,
+    520.5,
+    350.8
+   ],
+   "normalized": "宮島栄治",
+   "name_key": "宮島栄治",
+   "affiliation_normalized": "横浜市立大学附属市民総合医療センター",
+   "affiliation_key": "横浜市立大学附属市民総合医療センター"
+  },
+  {
+   "name": "本症例では",
+   "markers": [],
+   "affiliation": "横浜市立大学附属市民総合医療センター",
+   "role": null,
+   "roman": null,
+   "uid": "u0_6",
+   "page": 1,
+   "box": [
+    656.3,
+    549.7,
+    1099.0,
+    1048.4
+   ],
+   "normalized": "本症例では",
+   "name_key": "本症例では",
+   "affiliation_normalized": "横浜市立大学附属市民総合医療センター",
+   "affiliation_key": "横浜市立大学附属市民総合医療センター"
+  },
+  {
+   "name": "仮に",
+   "markers": [],
+   "affiliation": "横浜市立大学附属市民総合医療センター",
+   "role": null,
+   "roman": null,
+   "uid": "u0_6",
+   "page": 1,
+   "box": [
+    656.3,
+    549.7,
+    1099.0,
+    1048.4
+   ],
+   "normalized": "仮に",
+   "name_key": "仮に",
+   "affiliation_normalized": "横浜市立大学附属市民総合医療センター",
+   "affiliation_key": "横浜市立大学附属市民総合医療センター"
+  },
+  {
+   "name": "対応",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "対応",
+   "name_key": "対応"
+  },
+  {
+   "name": "動悸",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "動悸",
+   "name_key": "動悸"
+  },
+  {
+   "name": "発汗",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "発汗",
+   "name_key": "発汗"
+  },
+  {
+   "name": "本症例のように",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "本症例のように",
+   "name_key": "本症例のように"
+  },
+  {
+   "name": "場合",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "場合",
+   "name_key": "場合"
+  },
+  {
+   "name": "通常",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "normalized": "通常",
+   "name_key": "通常"
+  }
+ ],
+ "affiliations": [
+  "横浜市立大学附属市民総合医療センター"
+ ],
+ "abstract": {
+  "value": "本症例報告は，褐色細胞腫の治療や合併症への対応，心尖部のバルーン様拡張を伴う不全心への対応などの経過が詳細に記録されており，貴重である。",
+  "page": 1,
+  "box": [
+   171.7,
+   413.9,
+   608.3,
+   544.9
+  ],
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_3"
+  },
+  "normalized": "本症例報告は,褐色細胞腫の治療や合併症への対応,心尖部のバルーン様拡張を伴う不全心への対応などの経過が詳細に記録されており,貴重である。",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     68
+    ],
+    "norm_span": [
+     0,
+     68
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "abstract_en": {
+  "value": null,
+  "from_tail": false,
+  "confidence": {
+   "level": "empty",
+   "source": "regex",
+   "uid_head": null
+  }
+ },
+ "keywords_lines": [],
+ "journal": {
+  "value": "心臓",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "心臓",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     2
+    ],
+    "norm_span": [
+     0,
+     2
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "journal_en": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "year": {
+  "value": 2006,
+  "confidence": {
+   "level": "mid",
+   "source": "header"
+  },
+  "normalized": "2006",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     4
+    ],
+    "norm_span": [
+     0,
+     4
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "volume": {
+  "value": 38,
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "38",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     2
+    ],
+    "norm_span": [
+     0,
+     2
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "issue": {
+  "value": 9,
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "9",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     1
+    ],
+    "norm_span": [
+     0,
+     1
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "pages": {
+  "value": "950-950",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "950-950",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     7
+    ],
+    "norm_span": [
+     0,
+     7
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "エディトリアル",
+  "コメント",
+  "対応",
+  "至田",
+  "バルーン",
+  "合併症",
+  "細胞腫",
+  "全心"
+ ],
+ "keywords_en": [],
+ "citation_spans": [],
+ "keywords_auto": [
+  "エディトリアル",
+  "コメント",
+  "対応",
+  "至田",
+  "バルーン",
+  "合併症",
+  "細胞腫",
+  "全心"
+ ],
+ "keywords_source": "auto",
+ "citation_resolve": {
+  "total": 0,
+  "unresolved": 0,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [
+  "横浜市立大学附属市民総合医療センター"
+ ],
+ "keywords_normalized": [
+  "エディトリアル",
+  "コメント",
+  "対応",
+  "至田",
+  "バルーン",
+  "合併症",
+  "細胞腫",
+  "全心"
+ ],
+ "document_type": "article",
+ "is_single_article": true,
+ "quality_flags": [
+  "authors_filtered",
+  "authors_from_raw",
+  "citations_missing"
+ ],
+ "quality": {
+  "version": 1,
+  "document_type": "article",
+  "is_single_article": true,
+  "flags": [
+   "authors_filtered",
+   "authors_from_raw",
+   "citations_missing"
+  ],
+  "checked": true
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "doc": "00619_jjsidre_87_12_87_1103",
+ "generated": "2026-11-24 16:22",
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "(独)水資源機構の最近 20 年間の事業展開と今後の方向",
+  "page": 1,
+  "box": [
+   213.8,
+   188.7,
+   1027.9,
+   228.2
+  ],
+  "uid": "u0_3",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "(独)水資源機構の最近 20 年間の事業展開と今後の方向",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     28
+    ],
+    "norm_span": [
+     0,
+     28
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": "Japan Water Agency<sup>ʼ</sup>s Last 20-year Business Development and Future Direction",
+  "page": 1,
+  "box": [
+   180.8,
+   242.9,
+   1056.3,
+   272.0
+  ],
+  "uid": "u0_4",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "Japan Water Agency<sup>ʼ</sup>s Last 20-year Business Development and Future Direction",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     86
+    ],
+    "norm_span": [
+     0,
+     86
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "authors": [],
+ "affiliations": [],
+ "abstract": {
+  "value": "独立行政法人水資源機構（以下，「機構」という）は，水資源開発公団を母体として設立された独立行政法人であり，水資源開発水系として指定されている7水系（利根川，荒川，豊川，木曽川，淀川，吉野川，筑後川）において，「安全で良質な水の安定供給」を図るため，建設業務および管理業務を行っている。機構は，農業用水だけでなく水道用水，工業用水等の供給や，複数県にまたがる事業を担っていることが特徴である。本報では，機構の直近20年の歩みを紹介する。",
+  "page": 1,
+  "box": [
+   117.8,
+   491.9,
+   604.4,
+   768.8
+  ],
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_8"
+  },
+  "normalized": "独立行政法人水資源機構(以下,「機構」という)は,水資源開発公団を母体として設立された独立行政法人であり,水資源開発水系として指定されている7水系(利根川,荒川,豊川,木曽川,淀川,吉野川,筑後川)において,「安全で良質な水の安定供給」を図るため,建設業務および管理業務を行っている。機構は,農業用水だけでなく水道用水,工業用水等の供給や,複数県にまたがる事業を担っていることが特徴である。本報では,機構の直近20年の歩みを紹介する。",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     217
+    ],
+    "norm_span": [
+     0,
+     217
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "abstract_en": {
+  "value": null,
+  "from_tail": false,
+  "confidence": {
+   "level": "empty",
+   "source": "regex",
+   "uid_head": null
+  }
+ },
+ "keywords_lines": [],
+ "journal": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "journal_en": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "year": {
+  "value": 2019,
+  "confidence": {
+   "level": "mid",
+   "source": "header"
+  },
+  "normalized": "2019",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     4
+    ],
+    "norm_span": [
+     0,
+     4
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "volume": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "issue": {
+  "value": 12,
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "12",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     2
+    ],
+    "norm_span": [
+     0,
+     2
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "pages": {
+  "value": "1103-1104",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "1103-1104",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     9
+    ],
+    "norm_span": [
+     0,
+     9
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "機構",
+  "水資源",
+  "事業",
+  "独立行政法人",
+  "今後",
+  "供給",
+  "展開",
+  "年間"
+ ],
+ "keywords_en": [],
+ "keywords_auto": [
+  "機構",
+  "水資源",
+  "事業",
+  "独立行政法人",
+  "今後",
+  "供給",
+  "展開",
+  "年間"
+ ],
+ "keywords_source": "auto",
+ "citation_spans": [],
+ "citation_resolve": {
+  "total": 0,
+  "unresolved": 0,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [],
+ "keywords_normalized": [
+  "機構",
+  "水資源",
+  "事業",
+  "独立行政法人",
+  "今後",
+  "供給",
+  "展開",
+  "年間"
+ ],
+ "document_type": "article",
+ "is_single_article": true,
+ "quality_flags": [
+  "authors_missing",
+  "journal_missing",
+  "needs_manual_review"
+ ],
+ "quality": {
+  "version": 1,
+  "document_type": "article",
+  "is_single_article": true,
+  "flags": [
+   "authors_missing",
+   "journal_missing",
+   "needs_manual_review"
+  ],
+  "checked": true
+ }
+}

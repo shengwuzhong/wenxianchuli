@@ -1,0 +1,634 @@
+{
+ "doc": "64.1.2_0_64.1.2_188_4",
+ "generated": "2026-11-19 12:42",
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "冷却 Yb 原子ボーズ・フェルミ混合気体の光会合",
+  "page": 1,
+  "box": [
+   665.9,
+   138.6,
+   1092.9,
+   160.4
+  ],
+  "uid": "u0_4",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "冷却 Yb 原子ボーズ・フェルミ混合気体の光会合",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     24
+    ],
+    "norm_span": [
+     0,
+     24
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": "[1] M. Taglieber, A.-C. Voigt, T. Aoki, T. W. Hänsch, and K. Dieckmann, Phys. Rev. Lett. 100, 010401 (2008)",
+  "page": 1,
+  "box": [
+   66.0,
+   753.2,
+   564.8,
+   796.8
+  ],
+  "uid": "u0_23",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "[1] M. Taglieber, A.-C. Voigt, T. Aoki, T. W. Hänsch, and K. Dieckmann, Phys. Rev. Lett. 100, 010401 (2008)",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     107
+    ],
+    "norm_span": [
+     0,
+     107
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "authors": [
+  {
+   "name": "和山弘",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_5",
+   "page": 1,
+   "box": [
+    634.6,
+    173.4,
+    1128.3,
+    548.4
+   ],
+   "normalized": "和山弘",
+   "name_key": "和山弘",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "畠藤悠",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_5",
+   "page": 1,
+   "box": [
+    634.6,
+    173.4,
+    1128.3,
+    548.4
+   ],
+   "normalized": "畠藤悠",
+   "name_key": "畠藤悠",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "高須洋介",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_5",
+   "page": 1,
+   "box": [
+    634.6,
+    173.4,
+    1128.3,
+    548.4
+   ],
+   "normalized": "高須洋介",
+   "name_key": "高須洋介",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "高橋義朗",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_5",
+   "page": 1,
+   "box": [
+    634.6,
+    173.4,
+    1128.3,
+    548.4
+   ],
+   "normalized": "高橋義朗",
+   "name_key": "高橋義朗",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "辻本拓也",
+   "markers": [
+    "A"
+   ],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_1",
+   "page": 1,
+   "box": [
+    71.5,
+    211.5,
+    540.9,
+    274.4
+   ],
+   "normalized": "辻本拓也",
+   "name_key": "辻本拓也",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "村上亮",
+   "markers": [
+    "A"
+   ],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_1",
+   "page": 1,
+   "box": [
+    71.5,
+    211.5,
+    540.9,
+    274.4
+   ],
+   "normalized": "村上亮",
+   "name_key": "村上亮",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "今回",
+   "markers": [
+    "171"
+   ],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_1",
+   "page": 1,
+   "box": [
+    71.5,
+    211.5,
+    540.9,
+    274.4
+   ],
+   "normalized": "今回",
+   "name_key": "今回",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "Yb",
+   "markers": [
+    "173"
+   ],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_1",
+   "page": 1,
+   "box": [
+    71.5,
+    211.5,
+    540.9,
+    274.4
+   ],
+   "normalized": "Yb",
+   "name_key": "yb",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "ERATO",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_9",
+   "page": 1,
+   "box": [
+    638.4,
+    928.9,
+    1124.3,
+    1028.3
+   ],
+   "normalized": "ERATO",
+   "name_key": "erato",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "堀越宗一",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_9",
+   "page": 1,
+   "box": [
+    638.4,
+    928.9,
+    1124.3,
+    1028.3
+   ],
+   "normalized": "堀越宗一",
+   "name_key": "堀越宗一",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "中島秀太",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_9",
+   "page": 1,
+   "box": [
+    638.4,
+    928.9,
+    1124.3,
+    1028.3
+   ],
+   "normalized": "中島秀太",
+   "name_key": "中島秀太",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "稲田安寿",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_9",
+   "page": 1,
+   "box": [
+    638.4,
+    928.9,
+    1124.3,
+    1028.3
+   ],
+   "normalized": "稲田安寿",
+   "name_key": "稲田安寿",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "S. Pradhan",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_9",
+   "page": 1,
+   "box": [
+    638.4,
+    928.9,
+    1124.3,
+    1028.3
+   ],
+   "normalized": "S. Pradhan",
+   "name_key": "spradhan",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "上田正仁",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_9",
+   "page": 1,
+   "box": [
+    638.4,
+    928.9,
+    1124.3,
+    1028.3
+   ],
+   "normalized": "上田正仁",
+   "name_key": "上田正仁",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "向山敬",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_9",
+   "page": 1,
+   "box": [
+    638.4,
+    928.9,
+    1124.3,
+    1028.3
+   ],
+   "normalized": "向山敬",
+   "name_key": "向山敬",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "高野哲至",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_12",
+   "page": 1,
+   "box": [
+    84.1,
+    1023.3,
+    566.3,
+    1171.0
+   ],
+   "normalized": "高野哲至",
+   "name_key": "高野哲至",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "村松真臣",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_12",
+   "page": 1,
+   "box": [
+    84.1,
+    1023.3,
+    566.3,
+    1171.0
+   ],
+   "normalized": "村松真臣",
+   "name_key": "村松真臣",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "田中慎一郎",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_12",
+   "page": 1,
+   "box": [
+    84.1,
+    1023.3,
+    566.3,
+    1171.0
+   ],
+   "normalized": "田中慎一郎",
+   "name_key": "田中慎一郎",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  },
+  {
+   "name": "並木亮",
+   "markers": [],
+   "affiliation": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "role": null,
+   "roman": null,
+   "uid": "u0_12",
+   "page": 1,
+   "box": [
+    84.1,
+    1023.3,
+    566.3,
+    1171.0
+   ],
+   "normalized": "並木亮",
+   "name_key": "並木亮",
+   "affiliation_normalized": "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+   "affiliation_key": "graduateschoolofsciencekyotounivajst-crestb"
+  }
+ ],
+ "affiliations": [
+  "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+  "Quantum degenerate heteronuclear Fermi-Fermi mixture of Yb atoms Kyoto Univ.  ^{A} , JST-CREST  ^{B}",
+  "JST, ERATO A, Univ. of Tokyo B, Univ. of Tokyo C",
+  "Graduate School of Science, Kyoto Univ., JST-CREST  ^{B}"
+ ],
+ "abstract": {
+  "value": "際に実験を行ったところ束縛エネルギーが5MHz程度に共鳴を発見し（図1）、ライトシフトや温度シフトを補正した結果4.983±0.027MHzと決定し理論値と極めて近い値を得ることができた。また光会による原子ロスを記述するS行列2を基に解析を行ったところ理論と近いふるまいをすることがわかったのでこれについても詳細を報告する。\nReference\n[1]Masaaki Kitagawa, et al Phys. Rev. A. 77,012719 (2008)\n[2]J.L Bohn and P.S. Julienne, Phys.A. 60, 414 (1999)",
+  "page": 1,
+  "box": [
+   636.1,
+   566.5,
+   1000.7,
+   742.7
+  ],
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_6"
+  },
+  "normalized": "際に実験を行ったところ束縛エネルギーが5MHz程度に共鳴を発見し(図1)、ライトシフトや温度シフトを補正した結果4.983±0.027MHzと決定し理論値と極めて近い値を得ることができた。また光会による原子ロスを記述するS行列2を基に解析を行ったところ理論と近いふるまいをすることがわかったのでこれについても詳細を報告する。\nReference\n[1]Masaaki Kitagawa, et al Phys. Rev. A. 77,012719 (2008)\n[2]J.L Bohn and P.S. Julienne, Phys.A. 60, 414 (1999)",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     284
+    ],
+    "norm_span": [
+     0,
+     284
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "abstract_en": {
+  "value": "[2] D. B. M. Dickerscheid, Y. Kawaguchi, and M. Ueda, Phys. Rev. A 77, 053605 (2008)\n30pSD-11\n30pSD-12\nJST, ERATO A, 東大理 B, 東大工 C\n堀越宗一 A, 中島秀太 B, 稲田安寿 A, C, S. Pradhan A, 上田正仁 A, B, 向山敬 A\nSound propagation in an elongated unitary gas\nM. Horikoshi A, S. Nakajima B, Y. Inada A, C, S. Pradhan A, M. Ueda A, B, T. Mukaiyama A",
+  "page": 1,
+  "box": [
+   66.0,
+   753.2,
+   564.8,
+   796.8
+  ],
+  "from_tail": false,
+  "confidence": {
+   "level": "mid",
+   "source": "regex",
+   "uid_head": "u0_23"
+  },
+  "normalized": "[2] D. B. M. Dickerscheid, Y. Kawaguchi, and M. Ueda, Phys. Rev. A 77, 053605 (2008)\n30pSD-11\n30pSD-12\nJST, ERATO A, 東大理 B, 東大工 C\n堀越宗一 A, 中島秀太 B, 稲田安寿 A, C, S. Pradhan A, 上田正仁 A, B, 向山敬 A\nSound propagation in an elongated unitary gas\nM. Horikoshi A, S. Nakajima B, Y. Inada A, C, S. Pradhan A, M. Ueda A, B, T. Mukaiyama A",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     322
+    ],
+    "norm_span": [
+     0,
+     322
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords_lines": [],
+ "journal": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "journal_en": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "year": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "volume": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "issue": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "pages": {
+  "value": "188-188",
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  },
+  "normalized": "188-188",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     7
+    ],
+    "norm_span": [
+     0,
+     7
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "原子",
+  "フェルミ",
+  "シフト",
+  "会合",
+  "冷却",
+  "坊主",
+  "気体",
+  "混合"
+ ],
+ "keywords_en": [],
+ "keywords_auto": [
+  "原子",
+  "フェルミ",
+  "シフト",
+  "会合",
+  "冷却",
+  "坊主",
+  "気体",
+  "混合"
+ ],
+ "keywords_source": "auto",
+ "citation_spans": [],
+ "citation_resolve": {
+  "total": 0,
+  "unresolved": 0,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [
+  "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+  "Quantum degenerate heteronuclear Fermi-Fermi mixture of Yb atoms Kyoto Univ. ^{A} , JST-CREST ^{B}",
+  "JST, ERATO A, Univ. of Tokyo B, Univ. of Tokyo C",
+  "Graduate School of Science, Kyoto Univ., JST-CREST ^{B}"
+ ],
+ "keywords_normalized": [
+  "原子",
+  "フェルミ",
+  "シフト",
+  "会合",
+  "冷却",
+  "坊主",
+  "気体",
+  "混合"
+ ],
+ "document_type": "multi_abstract",
+ "is_single_article": false,
+ "quality_flags": [
+  "composite_document",
+  "journal_missing",
+  "needs_manual_review",
+  "year_missing"
+ ],
+ "quality": {
+  "version": 1,
+  "document_type": "multi_abstract",
+  "is_single_article": false,
+  "flags": [
+   "composite_document",
+   "journal_missing",
+   "needs_manual_review",
+   "year_missing"
+  ],
+  "checked": true
+ }
+}

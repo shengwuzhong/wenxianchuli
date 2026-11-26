@@ -1,0 +1,364 @@
+{
+ "doc": "00580_mgkk_10_0_10_KJ00008993757",
+ "generated": "2026-11-20 12:11",
+ "footnote_refs": [],
+ "footnote_ref_validation": {
+  "entry_count": 0,
+  "per_page": {},
+  "applicability": {
+   "status": "none",
+   "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+  },
+  "per_page_detail": {}
+ },
+ "title": {
+  "value": "花園天皇日記にみる学問のはたらき —鎌倉末期の「古典知」を考えるために—",
+  "page": 1,
+  "box": [
+   953.4,
+   295.3,
+   1049.4,
+   1047.4
+  ],
+  "uid": "u0_4",
+  "confidence": {
+   "level": "high",
+   "source": "regex"
+  },
+  "normalized": "花園天皇日記にみる学問のはたらき —鎌倉末期の「古典知」を考えるために—",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     36
+    ],
+    "norm_span": [
+     0,
+     36
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "title_en": {
+  "value": null,
+  "page": null,
+  "box": null,
+  "uid": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "authors": [
+  {
+   "name": "市沢 哲",
+   "markers": [],
+   "affiliation": null,
+   "role": null,
+   "roman": null,
+   "uid": "u0_7",
+   "page": 1,
+   "box": [
+    849.2,
+    1230.6,
+    893.3,
+    1521.6
+   ],
+   "normalized": "市沢 哲",
+   "name_key": "市沢哲"
+  }
+ ],
+ "affiliations": [],
+ "abstract": {
+  "value": null,
+  "confidence": {
+   "level": "empty",
+   "source": "regex",
+   "uid_head": null
+  }
+ },
+ "abstract_en": {
+  "value": null,
+  "from_tail": false,
+  "confidence": {
+   "level": "empty",
+   "source": "regex",
+   "uid_head": null
+  }
+ },
+ "keywords_lines": [],
+ "journal": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "journal_en": {
+  "value": "The Association for Narrative Studies",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "The Association for Narrative Studies",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     37
+    ],
+    "norm_span": [
+     0,
+     37
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "year": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "volume": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "issue": {
+  "value": null,
+  "confidence": {
+   "level": "low",
+   "source": "regex"
+  }
+ },
+ "pages": {
+  "value": "84-95",
+  "confidence": {
+   "level": "mid",
+   "source": "regex"
+  },
+  "normalized": "84-95",
+  "normalized_map": [
+   {
+    "raw_span": [
+     0,
+     5
+    ],
+    "norm_span": [
+     0,
+     5
+    ],
+    "protected": false,
+    "kind": "text"
+   }
+  ]
+ },
+ "keywords": [
+  "働き",
+  "古典",
+  "天皇",
+  "学問",
+  "日記",
+  "末期",
+  "花園",
+  "鎌倉"
+ ],
+ "keywords_en": [],
+ "vertical_layout": {
+  "page": 1,
+  "vertical": true,
+  "confidence": 0.96,
+  "title_candidates": [
+   {
+    "uid": "u0_4",
+    "type": "Section-header",
+    "text": "花園天皇日記にみる学問のはたらき ——鎌倉末期の「古典知」を考えるために",
+    "score": 9.89,
+    "box": [
+     953.4,
+     295.3,
+     1049.4,
+     1047.4
+    ]
+   },
+   {
+    "uid": "u0_0",
+    "type": "Page-header",
+    "text": "The Association for Narrative Studies",
+    "score": 5.77,
+    "box": [
+     18.0,
+     6.0,
+     393.8,
+     26.0
+    ]
+   },
+   {
+    "uid": "u0_5",
+    "type": "Text",
+    "text": "さらにもう一点。よく知られているように、花園はしばしば後醍醐天皇周辺の学問の状況について言及している。この記述",
+    "score": 4.12,
+    "box": [
+     120.0,
+     883.8,
+     191.7,
+     1586.2
+    ]
+   },
+   {
+    "uid": "u0_7",
+    "type": "Text",
+    "text": "市沢 哲",
+    "score": 0.38,
+    "box": [
+     849.2,
+     1230.6,
+     893.3,
+     1521.6
+    ]
+   }
+  ],
+  "author_candidates": [
+   {
+    "uid": "u0_7",
+    "type": "Text",
+    "name": "市沢 哲",
+    "score": 1.44,
+    "box": [
+     849.2,
+     1230.6,
+     893.3,
+     1521.6
+    ]
+   }
+  ]
+ },
+ "citation_spans": [
+  {
+   "page": 11,
+   "uid": "u10_11",
+   "sentence": "同書については、本郷和人氏よりご教示を得た。",
+   "citation_text": "同書",
+   "kind": "vertical_inline",
+   "authors": [],
+   "year": null,
+   "linked_refs": [],
+   "confidence": "partial",
+   "source": "vertical_cspan",
+   "resolve_note": "no_matching_ref"
+  },
+  {
+   "page": 11,
+   "uid": "u10_2",
+   "sentence": "(6) 岩佐氏は花園天皇日記に「一遍持ち上げて、それから落っことす」レトリックが使われることを指摘している(岩佐氏前掲書五六頁)。",
+   "citation_text": "前掲",
+   "kind": "vertical_inline",
+   "authors": [],
+   "year": null,
+   "linked_refs": [],
+   "confidence": "partial",
+   "source": "vertical_cspan",
+   "resolve_note": "no_matching_ref"
+  },
+  {
+   "page": 11,
+   "uid": "u10_16",
+   "sentence": "(20) 村井氏前掲論文二三頁。",
+   "citation_text": "前掲",
+   "kind": "vertical_inline",
+   "authors": [],
+   "year": null,
+   "linked_refs": [],
+   "confidence": "partial",
+   "source": "vertical_cspan",
+   "resolve_note": "no_matching_ref"
+  },
+  {
+   "page": 11,
+   "uid": "u10_17",
+   "sentence": "(19) 村井氏前掲論文二三頁。",
+   "citation_text": "前掲",
+   "kind": "vertical_inline",
+   "authors": [],
+   "year": null,
+   "linked_refs": [],
+   "confidence": "partial",
+   "source": "vertical_cspan",
+   "resolve_note": "no_matching_ref"
+  },
+  {
+   "page": 11,
+   "uid": "u10_18",
+   "sentence": "(17) 村井氏前掲論文十八頁。",
+   "citation_text": "前掲",
+   "kind": "vertical_inline",
+   "authors": [],
+   "year": null,
+   "linked_refs": [],
+   "confidence": "partial",
+   "source": "vertical_cspan",
+   "resolve_note": "no_matching_ref"
+  }
+ ],
+ "citation_source": "vertical_cspan",
+ "citation_link": {
+  "total": 5,
+  "linked": 0,
+  "by_note": 0
+ },
+ "keywords_auto": [
+  "働き",
+  "古典",
+  "天皇",
+  "学問",
+  "日記",
+  "末期",
+  "花園",
+  "鎌倉"
+ ],
+ "keywords_source": "auto",
+ "citation_resolve": {
+  "total": 5,
+  "unresolved": 5,
+  "ambiguous": 0
+ },
+ "affiliations_normalized": [],
+ "keywords_normalized": [
+  "働き",
+  "古典",
+  "天皇",
+  "学問",
+  "日記",
+  "末期",
+  "花園",
+  "鎌倉"
+ ],
+ "document_type": "article",
+ "is_single_article": true,
+ "quality_flags": [
+  "abstract_missing",
+  "citations_unresolved",
+  "journal_missing",
+  "year_missing"
+ ],
+ "quality": {
+  "version": 1,
+  "document_type": "article",
+  "is_single_article": true,
+  "flags": [
+   "abstract_missing",
+   "citations_unresolved",
+   "journal_missing",
+   "year_missing"
+  ],
+  "checked": true
+ }
+}
