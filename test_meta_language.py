@@ -196,5 +196,53 @@ class TitlePickContactLineTest(unittest.TestCase):
                          "Experimental Study of Sodium/Carbon Dioxide Reaction")
 
 
+class SourceLanguageAbstractTest(unittest.TestCase):
+    """原文语种为主线(2026-11-26): 英文文献的主摘要就该是英文, 不能被"英文顶替"规则清空.
+
+    00170_arfe(農林業問題研究 的英文论文) 实证: 一律清空会把对的改成错的。
+    """
+
+    def setUp(self):
+        self.dd = tempfile.mkdtemp(prefix="meta_srclang_")
+        os.makedirs(os.path.join(self.dd, "unified"))
+        self._page("en_article", "The use of geographical indication has been applied to many "
+                                 "coffee producing countries. This study estimates the economic "
+                                 "impact of participation in the scheme among Japanese farmers.")
+
+    def tearDown(self):
+        shutil.rmtree(self.dd, ignore_errors=True)
+
+    def _page(self, doc, text):
+        j = {"h": 1800, "w": 1200, "unified": [
+            {"uid": "u0_0", "type": "Text", "main_text": text * 6,
+             "box": [80, 300, 1100, 900]}]}
+        io.open(os.path.join(self.dd, "unified", "page_0.json"), "w", encoding="utf-8").write(
+            json.dumps(j, ensure_ascii=False))
+
+    def _meta(self, title, abs_en):
+        return {"title": {"value": title},
+                "abstract": {"value": None, "page": None, "box": None,
+                             "confidence": {"level": "empty", "source": "abstract_en"},
+                             "lang": None, "fallback": True},
+                "abstract_en": {"value": abs_en, "page": 1, "box": [80, 600, 1100, 900],
+                                "confidence": {"level": "mid", "source": "regex"}}}
+
+    def test_english_article_keeps_english_abstract_as_main(self):
+        en = "The use of geographical indication has been applied to many coffee producing countries."
+        out, _ = repair_metadata(self._meta("The Economic Impact of Arabica Coffee Farmers", en), self.dd)
+        self.assertEqual((out.get("abstract") or {}).get("value"), en)
+        self.assertEqual(((out.get("abstract") or {}).get("confidence") or {}).get("source"),
+                         "source_lang_en")
+        self.assertNotIn("abstract_from_en", out.get("quality_flags") or [])
+
+    def test_japanese_article_still_refuses_english_abstract(self):
+        jp = u"奈良盆地は近畿地方中央部に位置する内陸盆地であり、東西を大和高原と生駒山地に限られる。" * 8
+        self._page("jp_article", jp)
+        en = "The eastern marginal fault of the Nara basin consists of east-dipping faults."
+        out, _ = repair_metadata(self._meta(u"奈良盆地 東縁断層帯の極浅部変形構造", en), self.dd)
+        self.assertFalse(str((out.get("abstract") or {}).get("value") or "").strip())
+        self.assertIn("abstract_from_en", out.get("quality_flags") or [])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
