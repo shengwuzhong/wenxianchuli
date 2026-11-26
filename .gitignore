@@ -54,6 +54,15 @@ reviewed_docs.json
 # 实体视图正文字数增量缓存
 out/.view_body_chars.json
 
+# 回归闸门工作产物(meta_diff.py / failures.py / golden.py): 快照与 diff 是本地基线,
+# 随时重建, 不入库(2026-11-26 随上游工具移植)
+_meta_snapshot_*.zip
+_meta_diff_*.json
+_failures.json
+_failures_*.json
+_rounds.jsonl
+_rounds_report.html
+
 # 运行报告/渠道体检产物(生成物: backfill_*.log/json、canary/<ts>.json)
 reports/
 
