@@ -189,8 +189,9 @@ def _ch_done(doc, ch, out_dir=None):
 
 
 def _ner_done(dd, ner_root=None):
-    return os.path.isfile(os.path.join(ner_root or NER_ROOT, "fds_extract", "ner_lite",
-                                      os.path.basename(dd), "ner_lite.json"))
+    # 2026-11-26: 走 qc.ner_lite_file 统一解析, 嵌套(fds_extract/ner_lite/)与历史扁平
+    # (<zone>/<doc>/)两套布局都算"已跑"——此前只认嵌套, 133 篇跑成功却显示"未跑"。
+    return qc.ner_lite_file(os.path.basename(dd), ner_root or NER_ROOT) is not None
 
 
 def scan_docs(up=None, out_dir=None, ner_root=None, include_archived=True, arch_root=None):

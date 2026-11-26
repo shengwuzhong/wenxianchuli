@@ -13,6 +13,8 @@ import json
 import os
 import re
 
+import qc   # ner_lite 产物路径唯一实现(qc.ner_lite_records), 不再各自拼 fds_extract/ner_lite
+
 # (key, 表头, 基准宽) —— 字段列在前, 实体列在后; "机构"字段与 org 实体并存,
 # 实体列表头加 "·实体" 后缀区分。
 FIELDS = (("title", u"标题", 260), ("authors", u"作者", 130), ("affiliations", u"机构", 180),
@@ -80,22 +82,17 @@ def cells_for(doc, out_root, ner_root):
     out["cspan"] = str(len(cs)) if cs else ""
     fr = m.get("footnote_refs") or []
     out["frefs"] = str(len(fr)) if fr else ""
-    # 实体 kind
-    fp = os.path.join(ner_root, "fds_extract", "ner_lite", doc, "ner_lite.json")
-    if os.path.isfile(fp):
-        try:
-            recs = (json.load(io.open(fp, encoding="utf-8")).get("records")) or []
-        except Exception:
-            recs = []
-        seen = {k: [] for k, _h, _w in KINDS}
-        for r in recs:
-            k = r.get("kind")
-            name = (r.get("name_model") or "").strip()
-            if k in seen and name and name not in seen[k]:
-                seen[k].append(name)
-        for k, _h, _w in KINDS:
-            if seen[k]:
-                out[k] = u"；".join(seen[k][:MAX_PER_CELL])
+    # 实体 kind(2026-11-26: 走 qc.ner_lite_records, 嵌套/扁平两套布局都读)
+    recs = qc.ner_lite_records(doc, ner_root)
+    seen = {k: [] for k, _h, _w in KINDS}
+    for r in recs:
+        k = r.get("kind")
+        name = (r.get("name_model") or "").strip()
+        if k in seen and name and name not in seen[k]:
+            seen[k].append(name)
+    for k, _h, _w in KINDS:
+        if seen[k]:
+            out[k] = u"；".join(seen[k][:MAX_PER_CELL])
     return out
 
 

@@ -132,5 +132,47 @@ class PageIntegrationTest(unittest.TestCase):
             shutil.rmtree(root, ignore_errors=True)
 
 
+class QcNerPathTest(unittest.TestCase):
+    """qc.ner_lite_* 是唯一实现: 三个调用方(qc 机构第三源 / gui 已跑列 / entview 实体列)共用。"""
+
+    def setUp(self):
+        self.root = tempfile.mkdtemp()
+        self.zone = os.path.join(self.root, "zone")
+        self.doc = "00002_demo_2_2"
+        self.out = os.path.join(self.zone, "out")
+        self.ner = os.path.join(self.zone, "out_llm_trial")
+        os.makedirs(os.path.join(self.out, self.doc))
+        self.flat = os.path.join(self.ner, self.doc, "ner_lite.json")
+        os.makedirs(os.path.dirname(self.flat))
+        io.open(self.flat, "w", encoding="utf-8").write(json.dumps(
+            {"doc": self.doc, "records": [
+                _rec("org", "東京工業大学", 1, "u0_1"),
+                _rec("software", "MALT for Windows", 2, "u1_1")]},
+            ensure_ascii=False))
+        io.open(os.path.join(self.out, self.doc, "metadata.json"), "w",
+                encoding="utf-8").write(json.dumps(
+                    {"title": {"value": "題名"}, "authors": [{"name": "著者"}],
+                     "affiliations": []}, ensure_ascii=False))
+
+    def tearDown(self):
+        shutil.rmtree(self.root, ignore_errors=True)
+
+    def test_file_and_records(self):
+        import qc
+        self.assertEqual(qc.ner_lite_file(self.doc, self.ner), self.flat)
+        self.assertEqual(len(qc.ner_lite_records(self.doc, self.ner)), 2)
+
+    def test_qc_of_counts_flat_org_as_affiliation(self):
+        import qc
+        r = qc.qc_of(self.doc, out_dir=self.out, ner_root=self.ner)
+        self.assertNotIn(u"机构", r["issues"])
+
+    def test_entview_reads_flat_layout(self):
+        import entview
+        cells = entview.cells_for(self.doc, self.out, self.ner)
+        self.assertIn("MALT", cells["software"])
+        self.assertIn(u"東京工業大学", cells["org"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

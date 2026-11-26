@@ -1633,38 +1633,15 @@ _ANN_ZH = {"multi_block": u"多块", "multi_occurrence": u"块内多次", "exten
 
 
 def ner_lite_path(doc_dir, out_root=None):
-    """ner_lite 产物的唯一路径解析(2026-11-26)。
-
-    库里存在两套布局, 历史产物并存, 必须先嵌套后扁平:
-      ① <root>/fds_extract/ner_lite/<doc>/ner_lite.json   (ner_lite.write_outputs 默认)
-      ② <root>/<doc>/ner_lite.json                        (早期/单篇直跑)
-    只读①会让②那批文档在查看器/质检/GUI 里一律显示"未跑/无实体"——B 区 133 篇踩过
-    (00256: ner_lite.json 里有 MALT / Mac Science YPRESS 两个 software, 页面却报 ✗)。
-    out_root 缺省 = doc_dir 的上上级(out/ 的父目录) 下的 out_llm_trial。
-    """
-    doc_dir = os.path.abspath(doc_dir)
-    doc = os.path.basename(doc_dir)
-    if out_root is None:
-        # doc_dir = <zone>/out/<doc> → <zone>/out_llm_trial (与 pipeline.ner_root_for_out 同构)
-        out_root = os.path.join(os.path.dirname(os.path.dirname(doc_dir)), "out_llm_trial")
-    cands = [os.path.join(out_root, "fds_extract", "ner_lite", doc, "ner_lite.json"),
-             os.path.join(out_root, doc, "ner_lite.json")]
-    for fp in cands:
-        if os.path.isfile(fp):
-            return fp
-    return None
+    """ner_lite 产物路径(唯一实现在 qc.ner_lite_file: 嵌套优先、扁平兜底)。
+    保留本别名以免调用方到处 import qc; 解析规则只有一份。"""
+    return qc.ner_lite_path(doc_dir, out_root)
 
 
 def _load_ner_lite(out_fp):
     """读 ner_lite 实体, 索引 {页1基: {uid: [条目]}}。文件缺失/损坏 = 无实体(None)。"""
     doc_dir = os.path.dirname(os.path.abspath(out_fp))
-    fp = ner_lite_path(doc_dir)
-    if not fp:
-        return None
-    try:
-        recs = json.load(io.open(fp, encoding="utf-8")).get("records") or []
-    except Exception:
-        return None
+    recs = qc.ner_lite_records_at(doc_dir)
     idx = {}
     for r in recs:
         for loc in r.get("locations") or []:

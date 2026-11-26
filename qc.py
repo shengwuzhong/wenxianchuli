@@ -13,7 +13,9 @@ import json
 import os
 import re
 
-__all__ = ["QC_REQUIRED", "QC_ONE_OF", "qc_of", "body_ok", "language_of", "clear_cache"]
+__all__ = ["QC_REQUIRED", "QC_ONE_OF", "qc_of", "body_ok", "language_of", "clear_cache",
+           "affiliation_present", "ner_lite_file", "ner_lite_records", "ner_lite_records_at",
+           "ner_lite_path"]
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "out")
@@ -56,6 +58,54 @@ def affiliation_present(meta, org_entity_count=0):
            for a in (meta.get("authors") or [])):
         return True
     return bool(org_entity_count)
+
+
+def ner_lite_file(doc, ner_root=None):
+    """[公共判据·唯一实现] ner_lite 产物路径: 嵌套优先, 扁平兜底。找不到返回 None。
+
+    2026-11-26: 库里两套布局长期并存(2026-11-20 的 stages 传错 dst 造成, 已由
+    ner_lite._leaf 修好写入侧, 历史产物用 tools/ner_migrate.py 归位):
+      ① <ner_root>/fds_extract/ner_lite/<doc>/ner_lite.json   写入侧标准位置
+      ② <ner_root>/<doc>/ner_lite.json                        历史错位产物
+    此前 qc(机构第三源)/gui(已跑未跑列)/entview(实体矩阵) 三处各自硬编码①, 于是②那批
+    文档"跑成功却永远显示未跑、实体列空白"(B 区 133 篇; 00256 有 MALT/Mac Science YPRESS
+    两个 software, 页面仍报 ✗)。统一走本函数, 别再各写一份 os.path.join。
+    """
+    doc = os.path.basename(str(doc).replace("\\", "/").rstrip("/"))
+    root = ner_root or NER_ROOT
+    for fp in (os.path.join(root, "fds_extract", "ner_lite", doc, "ner_lite.json"),
+               os.path.join(root, doc, "ner_lite.json")):
+        if os.path.isfile(fp):
+            return fp
+    return None
+
+
+def ner_lite_path(doc_dir, out_root=None):
+    """按产物目录(<zone>/out/<doc>)推 ner_lite 路径; out_root 缺省 = <zone>/out_llm_trial。
+    与 pipeline.ner_root_for_out 同构, 供查看器/工作台从 doc_dir 直接取。"""
+    doc_dir = os.path.abspath(doc_dir)
+    if out_root is None:
+        out_root = os.path.join(os.path.dirname(os.path.dirname(doc_dir)), "out_llm_trial")
+    return ner_lite_file(os.path.basename(doc_dir), out_root)
+
+
+def _read_ner_records(fp):
+    if not fp:
+        return []
+    try:
+        return json.load(io.open(fp, encoding="utf-8")).get("records") or []
+    except Exception:
+        return []
+
+
+def ner_lite_records(doc, ner_root=None):
+    """ner_lite 的 records 列表; 产物缺失/损坏一律返回 [](调用方不必判空)。"""
+    return _read_ner_records(ner_lite_file(doc, ner_root))
+
+
+def ner_lite_records_at(doc_dir, out_root=None):
+    """按产物目录(<zone>/out/<doc>)读 records; 查看器/工作台这类只有 doc_dir 的调用方用。"""
+    return _read_ner_records(ner_lite_path(doc_dir, out_root))
 
 
 def _body_stats(doc, dd):
@@ -252,14 +302,9 @@ def qc_of(doc, out_dir=None, ner_root=None):
     # 13563526 实证: 前两处都空, 但实体面板显示 "机构 Gyeongkuk National University",
     # 质检却报"机构"缺失——就是漏了第③条。
     if "机构" in miss:
-        in_ner = False
-        nfp = os.path.join(ner_root, "fds_extract", "ner_lite", doc, "ner_lite.json")
-        if os.path.isfile(nfp):
-            try:
-                recs = json.load(io.open(nfp, encoding="utf-8")).get("records") or []
-                in_ner = any(r.get("kind") == "org" for r in recs if isinstance(r, dict))
-            except Exception:
-                in_ner = False
+        # 路径走 ner_lite_file: 嵌套/扁平两套布局都算(2026-11-26 统一, 此前只认嵌套)
+        in_ner = any(r.get("kind") == "org" for r in ner_lite_records(doc, ner_root)
+                     if isinstance(r, dict))
         if affiliation_present(m, 1 if in_ner else 0):
             miss.remove("机构")
     # 正文: 与查看器同口径(见 body_ok)
