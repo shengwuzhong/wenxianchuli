@@ -449,10 +449,14 @@ def list_items(arch_root=None, q=""):
 
 
 def export_markdown(items):
-    """已确认文献清单: 可直接贴进交付文档/参考文献附录。"""
+    """已确认文献清单: 可直接贴进交付文档/参考文献附录。
+
+    新增列一律追加在末尾(归档原因放在备注之后), 不插在中间——外部脚本按列序号
+    解析时, 前 9 列的含义与顺序保持不变, 不因加字段而错位。
+    """
     L = ["# 已归档文献清单", "",
          "共 %d 篇 · 导出 %s" % (len(items), datetime.datetime.now().strftime("%Y-%m-%d %H:%M")), "",
-         "| # | 标题 | 作者 | 刊名 | 年 | 卷(期) | 页码 | 归档时间 | 归档原因 | 备注 |",
+         "| # | 标题 | 作者 | 刊名 | 年 | 卷(期) | 页码 | 归档时间 | 备注 | 归档原因 |",
          "|---|---|---|---|---|---|---|---|---|---|"]
     for i, it in enumerate(items, 1):
         def c(v):
@@ -464,15 +468,16 @@ def export_markdown(items):
             i, c(it.get("title")), c(", ".join(it.get("authors") or [])),
             c(it.get("journal")), c(it.get("year")), vol, c(it.get("pages")),
             c((it.get("archived_at") or "").replace("T", " ")[:16]),
-            c(it.get("reason")), c(it.get("note"))))
+            c(it.get("note")), c(it.get("reason"))))
     return "\n".join(L) + "\n"
 
 
 def export_csv(items):
+    """同上: 新列追加在末尾(sha256 之后), 前 13 列顺序与加字段之前完全一致。"""
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["doc", "标题", "作者", "刊名", "年", "卷", "期", "页码",
-                "质检", "缺项", "归档时间", "归档原因", "备注", "sha256"])
+                "质检", "缺项", "归档时间", "备注", "sha256", "归档原因"])
     for it in items:
         w.writerow([it.get("doc"), it.get("title"), ", ".join(it.get("authors") or []),
                     it.get("journal"), it.get("year"), it.get("volume"), it.get("issue"),
@@ -480,7 +485,7 @@ def export_csv(items):
                     "通过" if not it.get("qc_issues") else "缺 " + "/".join(it.get("qc_issues") or []),
                     "/".join(it.get("qc_issues") or []),
                     (it.get("archived_at") or "").replace("T", " "),
-                    it.get("reason"), it.get("note"), it.get("sha256")])
+                    it.get("note"), it.get("sha256"), it.get("reason")])
     return buf.getvalue()
 
 
@@ -601,6 +606,20 @@ def _selftest():
         md = export_markdown(list_items(arch))
         chk("导出表头", "已归档文献清单" in md and "共 0 篇" in md)
         chk("导出 csv 表头", export_csv([]).startswith("doc,标题"))
+
+        # 列序契约: 新增列必须追加在末尾, 前 13 列/前 9 列语义不因加字段而漂移(外部按列序解析)
+        fake = [{"doc": "d1", "title": "T", "note": "批注", "reason": "原因",
+                 "archived_at": "2026-11-26T09:00:00"}]
+        lines = export_csv(fake).splitlines()
+        cols = lines[0].split(",")
+        chk("csv 前 13 列不变",
+            cols[:13] == ["doc", "标题", "作者", "刊名", "年", "卷", "期", "页码",
+                          "质检", "缺项", "归档时间", "备注", "sha256"], cols)
+        chk("csv 归档原因在末列", cols[-1] == "归档原因", cols[-1])
+        row = lines[1].split(",")
+        chk("csv 备注/原因不错位", row[11] == "批注" and row[13] == "原因", row[11:14])
+        mdh = [l for l in export_markdown(fake).splitlines() if l.startswith("| #")][0]
+        chk("md 归档原因在末列", mdh.split("|")[-2].strip() == "归档原因", mdh)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

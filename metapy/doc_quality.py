@@ -46,7 +46,9 @@ _NON_NAME = re.compile(
     r"現状|編集|出版|応募|募集|公募|プログラム|抄録|発表会|講演|会場|日時|主催|"
     r"連絡先|氏名|年齢|所属|締め切り|期間|対象|応募方法|電話|番号|機関名|審査|"
     r"抗ウイルス|抗腫瘍|細胞増殖|増殖|など|等|我々|近未来|医学系|人間環境|"
-    r"食形態|患者|形態)")
+    r"食形態|患者|形態|場合|以上|以下|今回|近年|検討|解析|分析|評価|調査|"
+    r"増加|減少|傾向|特徴|必要|可能|重要|実際|一部|多数|少数|短縮|入力|"
+    r"各群|重症|軽症|症例|入院|退院|既往|主訴)")
 _ELEMENTS = {"鉄", "アルミニウム", "亜鉛", "マンガン", "カドミウム", "銅",
              "鉛", "水銀", "カルシウム", "ナトリウム", "カリウム"}
 _DEGREES = {"MD", "PhD", "M.D.", "Ph.D.", "Dr", "Prof", "Dr.", "Prof."}
@@ -146,7 +148,8 @@ def raw_author_names(doc_dir):
         if re.match(r"^(?:\d+\s*[.．]|はじめに|序|背景|目的|方法|結果|考察|参考文献)", line):
             break   # section heading, not author line (29_0 实证)
         if line.startswith("<sup>") or re.match(
-                r"^(?:Abstract|Received|Key\s*words?|Keywords?|DOI|Vol\.|No\.|CONTENTS)",
+                r"^(?:Abstract|Received|Key\s*words?|Keywords?|DOI|Vol\.|No\.|CONTENTS|"
+                r"要旨|概要|抄録|摘要|要約|キーワード|J-?STAGE|JOI\b)",
                 line, re.I):
             break
         picked.append(line)

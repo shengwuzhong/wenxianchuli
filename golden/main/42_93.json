@@ -1,0 +1,3974 @@
+{
+ "doc": "42_93",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-B 人工核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "42_93",
+  "generated": "2026-11-26 09:52",
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "页脚仅页码/刊名 running footer(1 块, 行首数字=本页页码), 无编号脚注"
+   },
+   "per_page_detail": {}
+  },
+  "title": {
+   "value": "膜性腎症の発症メカニズム —原因抗原と IgG4 関連自己免疫疾患としての考察—",
+   "page": 1,
+   "box": [
+    267.1,
+    763.6,
+    969.3,
+    839.6
+   ],
+   "uid": "u0_4",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "膜性腎症の発症メカニズム —原因抗原と IgG4 関連自己免疫疾患としての考察—",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      40
+     ],
+     "norm_span": [
+      0,
+      40
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "Pathogenesis of membranous nephropathy : implications of causative podocyte-associated antigens and IgG4-mediated autoimmune disease",
+   "page": 1,
+   "box": [
+    101.3,
+    146.9,
+    1133.7,
+    211.6
+   ],
+   "uid": "u0_0",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "Pathogenesis of membranous nephropathy : implications of causative podocyte-associated antigens and IgG4-mediated autoimmune disease",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      132
+     ],
+     "norm_span": [
+      0,
+      132
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "本田 一穂",
+    "markers": [],
+    "affiliation": "昭和医科大学医学部解剖学講座顕微解剖学部門",
+    "role": null,
+    "roman": "Kazuho Honda",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     390.9,
+     854.1,
+     847.7,
+     910.8
+    ],
+    "normalized": "本田 一穂",
+    "name_key": "本田一穂",
+    "roman_normalized": "Kazuho Honda",
+    "roman_key": "kazuhohonda",
+    "affiliation_normalized": "昭和医科大学医学部解剖学講座顕微解剖学部門",
+    "affiliation_key": "昭和医科大学医学部解剖学講座顕微解剖学部門"
+   },
+   {
+    "name": "康 徳東",
+    "markers": [],
+    "affiliation": "昭和医科大学医学部解剖学講座顕微解剖学部門",
+    "role": null,
+    "roman": "Dedong Kang",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     390.9,
+     854.1,
+     847.7,
+     910.8
+    ],
+    "normalized": "康 徳東",
+    "name_key": "康徳東",
+    "roman_normalized": "Dedong Kang",
+    "roman_key": "dedongkang",
+    "affiliation_normalized": "昭和医科大学医学部解剖学講座顕微解剖学部門",
+    "affiliation_key": "昭和医科大学医学部解剖学講座顕微解剖学部門"
+   },
+   {
+    "name": "川西 邦夫",
+    "markers": [],
+    "affiliation": "昭和医科大学医学部解剖学講座顕微解剖学部門",
+    "role": null,
+    "roman": "Kunio Kawanishi",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     390.9,
+     854.1,
+     847.7,
+     910.8
+    ],
+    "normalized": "川西 邦夫",
+    "name_key": "川西邦夫",
+    "roman_normalized": "Kunio Kawanishi",
+    "roman_key": "kuniokawanishi",
+    "affiliation_normalized": "昭和医科大学医学部解剖学講座顕微解剖学部門",
+    "affiliation_key": "昭和医科大学医学部解剖学講座顕微解剖学部門"
+   }
+  ],
+  "affiliations": [
+   "昭和医科大学医学部解剖学講座顕微解剖学部門",
+   "Department of Anatomy, Showa Medical University School of Medicine"
+  ],
+  "abstract": {
+   "value": "膜性腎症は糸球体係蹄壁の上皮下に沈着する免疫複合物が，補体活性化などを介して濾過バリアを傷害し，高度蛋白尿をきたす免疫疾患である。最近，病理組織切片にレーザーマイクロダイセクション・液体クロマトグラフィー・質量分析法 (LMD-LCMS/MS 法) の技術が応用され，この疾患の原因抗原が次々と解明されている。その結果，膜性腎症のおよそ 70% の原因抗原である phospholipase A2 receptor (PLA2R) をはじめ，多くの原因抗原が糸球体足細胞 (ポドサイト) に発現している蛋白であることが明らかとなった。また，血中に対応する自己抗体が検出されることから，膜性腎症はポドサイトに対する自己免疫疾患と理解されている。一方，自己抗体のサブクラスが主として IgG4 であることから，本疾患を IgG4 関連自己免疫疾患の一つととらえることもできる。従来，特発性と続発性に分類されていた膜性腎症は，原因抗原を特定することが診断の要となり，原因抗原と IgG4 免疫応答に基づいた病態の解明と治療の選択が始まっている。",
+   "page": 1,
+   "box": [
+    276.9,
+    955.8,
+    959.7,
+    1289.6
+   ],
+   "confidence": {
+    "level": "high",
+    "source": "regex",
+    "uid_head": "u0_6"
+   },
+   "normalized": "膜性腎症は糸球体係蹄壁の上皮下に沈着する免疫複合物が,補体活性化などを介して濾過バリアを傷害し,高度蛋白尿をきたす免疫疾患である。最近,病理組織切片にレーザーマイクロダイセクション・液体クロマトグラフィー・質量分析法 (LMD-LCMS/MS 法) の技術が応用され,この疾患の原因抗原が次々と解明されている。その結果,膜性腎症のおよそ 70% の原因抗原である phospholipase A2 receptor (PLA2R) をはじめ,多くの原因抗原が糸球体足細胞 (ポドサイト) に発現している蛋白であることが明らかとなった。また,血中に対応する自己抗体が検出されることから,膜性腎症はポドサイトに対する自己免疫疾患と理解されている。一方,自己抗体のサブクラスが主として IgG4 であることから,本疾患を IgG4 関連自己免疫疾患の一つととらえることもできる。従来,特発性と続発性に分類されていた膜性腎症は,原因抗原を特定することが診断の要となり,原因抗原と IgG4 免疫応答に基づいた病態の解明と治療の選択が始まっている。",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      469
+     ],
+     "norm_span": [
+      0,
+      469
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "abstract_en": {
+   "value": "Membranous nephropathy is an immune disease in which immune complexes are deposited under the glomerular epithelium, damaging the filtration barrier and resulting in severe proteinuria. Recently, a new technology called laser microdissection-liquid chromatography mass spectrometry (LMD-LCMS/MS) has been applied to pathological tissue sections, revealing the causative antigens of this disease. As a result, many causative antigens, including phospholipase A2 receptor (PLA2R), which is found in 70% of membranous nephropathy cases, have been identified as proteins expressed in glomerular podocytes. Corresponding autoantibodies are detected in the blood, leading to the understanding that membranous nephropathy is an autoimmune disease targeting podocytes. In addition, since the autoantibody subclass is IgG4, this disease can be considered an IgG4-related autoimmune disease. Membranous nephropathy was previously classified as idiopathic or secondary, but with the identification of causative antigens, it is now classified based on the specific antigen involved. The elucidation of the pathogenesis and selection of treatment strategies have begun based on the causative antigen and the characteristic IgG4 immune response in membranous nephropathy.",
+   "page": 1,
+   "box": [
+    101.3,
+    146.9,
+    1133.7,
+    211.6
+   ],
+   "from_tail": false,
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_0"
+   },
+   "normalized": "Membranous nephropathy is an immune disease in which immune complexes are deposited under the glomerular epithelium, damaging the filtration barrier and resulting in severe proteinuria. Recently, a new technology called laser microdissection-liquid chromatography mass spectrometry (LMD-LCMS/MS) has been applied to pathological tissue sections, revealing the causative antigens of this disease. As a result, many causative antigens, including phospholipase A2 receptor (PLA2R), which is found in 70% of membranous nephropathy cases, have been identified as proteins expressed in glomerular podocytes. Corresponding autoantibodies are detected in the blood, leading to the understanding that membranous nephropathy is an autoimmune disease targeting podocytes. In addition, since the autoantibody subclass is IgG4, this disease can be considered an IgG4-related autoimmune disease. Membranous nephropathy was previously classified as idiopathic or secondary, but with the identification of causative antigens, it is now classified based on the specific antigen involved. The elucidation of the pathogenesis and selection of treatment strategies have begun based on the causative antigen and the characteristic IgG4 immune response in membranous nephropathy.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1257
+     ],
+     "norm_span": [
+      0,
+      1257
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Key words: podocyte antigen, in situ IC formation, LMD-LCMS/MS, IgG subclass, IgG4 related autoimmune disease <Abstract>"
+  ],
+  "journal": {
+   "value": "診断病理",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "診断病理",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2025,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2025",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 42,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "42",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": 2,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "2",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1
+     ],
+     "norm_span": [
+      0,
+      1
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "pages": {
+   "value": "93-102",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "93-102",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      6
+     ],
+     "norm_span": [
+      0,
+      6
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "抗原",
+   "膜性",
+   "腎症",
+   "抗体",
+   "原因",
+   "自己",
+   "疾患",
+   "免疫"
+  ],
+  "keywords_en": [
+   "podocyte antigen",
+   "in situ IC formation",
+   "LMD-LCMS/MS",
+   "IgG subclass",
+   "IgG4 related autoimmune disease <Abstract>"
+  ],
+  "body": "Kazuho Honda, Dedong Kang, and Kunio Kawanishi\nDepartment of Anatomy, Showa Medical University School of Medicine\n\nKey words: podocyte antigen, in situ IC formation, LMD-LCMS/MS, IgG subclass, IgG4 related autoimmune disease <Abstract>\nMembranous nephropathy is an immune disease in which immune complexes are deposited under the glomerular epithelium, damaging the filtration barrier and resulting in severe proteinuria. Recently, a new technology called laser microdissection-liquid chromatography mass spectrometry (LMD-LCMS/MS) has been applied to pathological tissue sections, revealing the causative antigens of this disease. As a result, many causative antigens, including phospholipase A2 receptor (PLA2R), which is found in 70% of membranous nephropathy cases, have been identified as proteins expressed in glomerular podocytes. Corresponding autoantibodies are detected in the blood, leading to the understanding that membranous nephropathy is an autoimmune disease targeting podocytes. In addition, since the autoantibody subclass is IgG4, this disease can be considered an IgG4-related autoimmune disease. Membranous nephropathy was previously classified as idiopathic or secondary, but with the identification of causative antigens, it is now classified based on the specific antigen involved. The elucidation of the pathogenesis and selection of treatment strategies have begun based on the causative antigen and the characteristic IgG4 immune response in membranous nephropathy.\n\n本田 一穂 康 徳東 川西 邦夫\n(昭和医科大学医学部解剖学講座顕微解剖学部門)\n\n要旨：膜性腎症は糸球体係蹄壁の上皮下に沈着する免疫複合物が，補体活性化などを介して濾過バリアを傷害し，高度蛋白尿をきたす免疫疾患である。最近，病理組織切片にレーザーマイクロダイセクション・液体クロマトグラフィー・質量分析法 (LMD-LCMS/MS 法) の技術が応用され，この疾患の原因抗原が次々と解明されている。その結果，膜性腎症のおよそ 70% の原因抗原である phospholipase A2 receptor (PLA2R) をはじめ，多くの原因抗原が糸球体足細胞 (ポドサイト) に発現している蛋白であることが明らかとなった。また，血中に対応する自己抗体が検出されることから，膜性腎症はポドサイトに対する自己免疫疾患と理解されている。一方，自己抗体のサブクラスが主として IgG4 であることから，本疾患を IgG4 関連自己免疫疾患の一つととらえることもできる。従来，特発性と続発性に分類されていた膜性腎症は，原因抗原を特定することが診断の要となり，原因抗原と IgG4 免疫応答に基づいた病態の解明と治療の選択が始まっている。\n\n膜性腎症 membranous nephropathy (膜性腎炎 membranous nephritis) は，成人のネフローゼ症候群では，微小変化型ネフローゼ症候群 (minimal change disease) と並び頻度の高い疾患である。糸球体係蹄壁の上皮細胞であるポドサイト (podocyte) 直下に沈着した免疫\n\n2009年に phospholipase A2 receptor (PLA2R) が原因抗原として同定された1)。以来、レーザーマイクロダイセクション・液体クロマトグラフィー・質量分析法 (LMD-LCMS/MS 法) を利用して新規抗原が次々に同定され、現在その数は20種を超えている2,3)。報告された原因抗原の多くは、ポドサイトに発現している蛋白（自己抗原）であり、さらにその抗原に対応する自己抗体が患者の血液中に検出されることから、この疾患はポドサイトに対する自己免疫疾患と理解されるようになった。さらに、この自己抗体は IgG4 サブクラスが主体であることから、膜性腎症は IgG4 関連自己免疫疾患の一つとして注目されている4)。本総説では、これまでに明らかとなった膜性腎症の原因抗原と IgG4 の免疫学的特性についての最近の知見について紹介し、IgG4 関連自己免疫疾患としての膜性腎症の発症メカニズムについて考察する。\n\nSLE, systemic lupus erythematosus; ANCA, anti-neutrophil cytoplasmic antibody; MN, membranous nephropathy; PLA2R, phospholipase A2 receptor; NELL1, neural epidermal growth factor-like 1 protein; THSD7A, thrombospondin type-1 domain-containing 7A; SEMA3B, semaphorin 3B; EXT1/EXT2, exostosin-1/exostosin-2; MPO, myeloperoxidase; NDNF, neuron-derived neurotrophic factor.\n\n膜性腎症の病理診断の要となる所見は，糸球体係蹄壁の上皮側に沈着する IC である。組織学的には, periodic acid methenamine silver (PAM) 染色標本で, 係蹄壁のスパイク形成が観察される (図 1a)。発症早期で, IC が微細であると光顕では確認しづらいが, Masson trichrome (MT) 染色や PAM 染色で, 油浸レンズを用いて ×1,000 の倍率で子細に観察すると, 係蹄壁の上皮側に微細顆粒状の沈着物が同定される (図 1b, c)。また, PAM 染色では, 沈着物による基底膜の欠損孔を点刻像として確認できる (図 1d)。\n\n光顕で検出できない微細な IC の存在は、凍結切片を用いた蛍光抗体法 (immunofluorescence: IF) による IgG や補体成分 (C3, C1q など) の検出で証明できる。さらに、膜性腎症と診断されると、IF で IgG サブクラスや原因抗原を解析する（図2）。そのためには、サブクラスや原因抗原に対する抗体を準備する\n\n必要があるが，一般的な病理検査施設では対応が困難である。免疫染色は，ホルマリン固定パラフィン包埋 (FFPE) 切片を用いた酵素抗体法でも代用できるが，感度や特異性の点で凍結切片の IF に劣る。\n\n1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）\n\n電顕では高電子密度沈着物 (electron dense deposit : EDD) として IC を同定する。EDD はポドサイトの細胞膜に接しており，大きさを増すと GBM 基質内に陥入する (図3)。EDD と GBM の所見から膜性腎症の病期 (stage I-IV) が分類される。膜性腎症の診断自体は光顕と IF で可能であるが，電顕により，病期分類の他，沈着物の量や特殊な微細構造，ポドサイト傷害の程度などを評価することは病態の理解に有用である。また，電顕的 stage 分類は基本的に罹病期間を反映するものであり，最近分かってきた原因抗原の種類との関連性はあまりないと思われるが，原因抗原の違いが IC の炎症惹起性や GBM 基質の変化に違いをもたらす可能性があり，今後の検討が必要である。\n\nヒトの特発性膜性腎症の原因抗原の最初の発見は,前述したように2002年にDebiecらが報告した新生児膜性腎症のNEPである  ^{11)} 。しかし,この腎炎は特殊例であり,その他の大部分の特発性膜性腎症の原因は依然として不明であった。\n\n2009年にBeckらは膜性腎症患者37名の血清と反応する185kDの糸球体由来の抗原蛋白を同定した  ^{1)} 。彼らの手法は，腎移植グラフトから抽出した糸球体蛋白成分をウエスタンブロットで膜性腎症患者の血清と反応させ，185kDのバンドを確認し，その部分のゲルを切り出して質量分析法で蛋白解析を行うものであった。いくつかのペプチドリストからPLA2Rを候補に絞り，PLA2R抗体や遺伝子情報から複製したPLA2R（rPLA2R）を用いて，原因抗原がPLA2Rであることを突き止めた。さらに彼らは，共焦点レーザー顕微鏡でポドサイト上のPLA2Rの局在や沈着したIgG4との共局在を確認している。特発性膜性腎症のおよそ70%の患者でこの抗PLA2R抗体が存在し，そのサブクラスが主にIgG4であることも明らかにした。この歴史的な発見の背景には，質量分析法によるプロテオミクス技術の進歩が大きい。2014年には，同グループが同じ手法を用いて，特発性膜性腎症の第2の抗原としてthrombospondin type-1 domain-containing 7A（THSD7A）を報告した  ^{19)} 。\n\nその後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。\n\nこれに対して，ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は，例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は，分子量がそれぞれ86kDと82kDのheterodimer型蛋白で，小胞体やゴルジ装置の膜に存在する膜貫通型の他，分泌型も存在する。腎臓ではポドサイトに局在し，GBMの基質成分であるヘパラン硫酸（HS）分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として，①抗体検出キットに用いられている抗原が複製蛋白であるため，患者の自己抗体が結合するエピトープが欠如している（検出手法上の問題），②血中の自己抗体の濃度が低い，もしくは，すみやかに抗原に吸着されている（sink effect），③原因抗原ではない可能性などを考察している  ^{26)} 。③については，その続報の論文で，EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し，EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて，上皮下のICを包み込む（coating）ことで，ICが惹起する炎症反応（細胞浸潤，補体活性化，サイトカイン産生）を抑制し，腎炎の進展を抑制していると推察している  ^{28)} 。すなわち，EXT1/EXT2はICの原因抗原ではなく，二次的にICに結合する分子であるとの考えであるが，今後さらなる検討が必要である。\n\nない26)。EXT1/EXT2 は、分子量がそれぞれ 86kD と 82kD の heterodimer 型蛋白で、小胞体やゴルジ装置の膜に存在する膜貫通型の他、分泌型も存在する。腎臓ではポドサイトに局在し、GBM の基質成分であるヘパラン硫酸 (HS) 分子の糖鎖修飾に関与していると考えられている。この EXT1/EXT2 に結合する IgG サブクラスは IgG4 ではなく IgG1 である。Sethi らは血中に抗 EXT1/EXT2 抗体が検出されない理由として、① 抗体検出キットに用いられている抗原が複製蛋白であるため、患者の自己抗体が結合するエピトープが欠如している (検出手法上の問題)、② 血中の自己抗体の濃度が低い、もしくは、すみやかに抗原に吸着されている (sink effect)、③ 原因抗原ではない可能性などを考察している26)。③ については、その続報の論文で、EXT1/EXT2 陽性のループス腎炎の方が臨床的に予後がよいことを報告し、EXT1/EXT2 はポドサイトからヘパラン硫酸とともに分泌されて、上皮下の IC を包み込む (coating) ことで、IC が惹起する炎症反応 (細胞浸潤、補体活性化、サイトカイン産生) を抑制し、腎炎の進展を抑制していると推察している28)。すなわち、EXT1/EXT2 は IC の原因抗原ではなく、二次的に IC に結合する分子であるとの考えであるが、今後さらなる検討が必要である。\n\nこのように原因抗原が判明したことから，膜性腎症の分類は，従来の特発性と続発性に分けるものから，原因抗原によるものへと進化している。診断名は同定された原因抗原名を冠して，「PLA2R 関連（-associated）膜性腎症」のように表記される。これまで述べた通り，特発性膜性腎症の抗原は，PLA2R と THSD7A の他，NELL-1，SEMA3A，PCDH7 などの多数が同定されているが，この中には，後述するように THSD7A や NELL-1 のように悪性腫瘍や薬剤に関連するものがあったり，PLA2R が陽性でも SLE などが背景にあったりするので，原因抗原によって特発性と続発性を区別することも難しい。\n\n原に基づいて疾患を分類し，それぞれの臨床病理学的特徴を明らかにすることによって，各抗原をめぐる自己免疫現象の発症機序を考えていくことが重要であろう。\n\nPLA2R, phospholipase A2 receptor; THSD7A, thrombospondin type-1 domain-containing 7A; NELL1, neural epidermal growth factor-like 1 protein; SEMA3B, semaphorin 3B; PCDH7, protocadherin 7; EXT1/EXT2, exostosin 1/exostosin 2; NCAM1, neural cell adhesion molecule; CNTN1, contactin-1; FAT1, protocadherin FAT1; NDNF, neuron-derived neurotrophic factor; PCSK6, proprotein convertase subtilisin/kexin type 6; SLE, systemic lupus erythematodes; CIDP, chronic inflammatory demyelinating polyneuropathy; HSCT, hematopoietic stem cell transplantation; NSAID, non-steroidal anti-inflammatory drug; TBM, tubular basement membrane.\n\nさらに，長い細胞外ドメインでは，抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し，新たな抗原エピトープを表出して，別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって，原因抗原の複数のエピトープに抗体が結合し，補体活性化や炎症細胞浸潤，サイトカイン産生などを増強する。このことが，膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また，PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり，PLA2R 抗体と THSD7A 抗体が共陽性となり，自己免疫反応が強化されることも報告されている  ^{38)} 。\n\n一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。\n\n体であり，その主要なサブクラスはIgG4である。したがって，膜性腎症はIgG4型の自己抗体を特徴とする疾患であり，最近提唱されているIgG4関連自己免疫疾患（IgG4-associated autoimmune disease: IgG4-AID）の一つと位置付けられる $ ^{4} $。IgG4-AIDの代表的な疾患は，抗muscle-specific tyrosine kinase（MuSK）抗体による重症筋無力症，抗desmoglein抗体による尋常性および落葉性天疱瘡，ランビエ絞輪部に対する自己抗体による末梢神経症（nodopathy），抗ADAMTS13抗体による後天性血栓性血小板減少性紫斑病（thrombotic thrombocytopenic purpura: TTP）などがある。これらの疾患の発症機序や病態を考えるうえで，IgG4の特性について理解することが重要である。\n\nIgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。\n\nIgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。\n\n補体活性化の機序の説明となっている47)。\n\nもちろん，膜性腎症の IgG 抗体には，IgG4 以外のサブクラスも存在する。IgG4 が優位でない膜性腎症の原因抗原は, NELL-1, SEMA3B, EXT1/EXT2 などで，続発性の場合が多い。したがって，これらの抗原は PLA2R や THSD7A などの主要なポドサイト抗原とは異なる免疫応答を引き起こす可能性がある。また，発症早期の免疫応答が IgG4 であっても，epitope spreading や second wave 現象で誘導される二次的な自己抗体が，他のサブクラスとして病態を修飾している可能性もあろう。その意味で，筆者はポドサイト抗原を原因とする特発性膜性腎症の発症機序には，IgG4 が本質的に重要なカギを握っていて，それ以外のサブクラスは二次的に病態を修飾するものではないかと考えている。\n\n一方，IgG4 関連自己免疫疾患とは別の疾患概念として，IgG4 関連疾患（IgG4-related disease：IgG4-RD）がある。この疾患は，唾液腺や涙腺，膵臓，腎臓などに IgG4 産生型形質細胞が浸潤し，線維化による臓器障害をもたらす炎症性疾患である。この IgG4-RD に膜性腎症を合併した症例の報告はあるが  ^{48} ，IgG4-RD と膜性腎症などの IgG4-AID との関連性についてはよく分かっていない  ^{46} 。IgG4 が持つ免疫抑制作用と免疫賦活作用の両価性が，これらの疾患群の病態や進展にどのような役割を担っているのか，今後の解明が待たれる。\n\n最近，環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で，大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として，大気汚染物質であるparticulate matter＜2.5 mm（PM2.5）が肺を傷害することで，肺胞上皮由来のPLA2R分子が放出され，その慢性的な刺激がPLA2Rに対する自己抗体を誘導し，膜性腎症を発症すると推論している  ^{50)} 。また，フランスのCremoniらは，膜性腎症が建設業従事者に多く，アスベスト，塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては，今後注意深く観察していく必要がある。",
+  "funding": [],
+  "software": [
+   {
+    "kind": "software",
+    "name": "R",
+    "locations": [
+     {
+      "uid": "u0_2",
+      "page": 1,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u0_6",
+      "page": 1,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u1_7",
+      "page": 2,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u1_1",
+      "page": 2,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_4",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_4",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_4",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_4",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_4",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_4",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_4",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_5",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_5",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u4_5",
+      "page": 5,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u5_8",
+      "page": 6,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u5_4",
+      "page": 6,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u5_4",
+      "page": 6,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u6_2",
+      "page": 7,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u6_5",
+      "page": 7,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u6_7",
+      "page": 7,
+      "evidence_span": "R"
+     },
+     {
+      "uid": "u6_7",
+      "page": 7,
+      "evidence_span": "R"
+     }
+    ]
+   }
+  ],
+  "datasets": [],
+  "references": [
+   {
+    "num": 10,
+    "style": "numbered",
+    "raw": "10) Kerjaschki D, Neale TJ. Molecular mechanisms of glomerular injury in rat experimental membranous nephropathy (Heymann nephritis). J Am Soc Nephrol. 1996; 7: 2518-2526.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Kerjaschki D",
+     "Neale TJ"
+    ],
+    "authors_raw": "Kerjaschki D, Neale TJ",
+    "et_al": false,
+    "year": "1996",
+    "title": "Molecular mechanisms of glomerular injury in rat experimental membranous nephropathy (Heymann nephritis)",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "2518-2526",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Molecular mechanisms of glomerular injury in rat experimental membranous nephropathy (Heymann nephritis)",
+     "authors_raw": "Kerjaschki D, Neale TJ",
+     "year": "1996",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 11,
+    "style": "numbered",
+    "raw": "11) Debiec H, Guigonis V, Mougenot B, Decobert F, Haymann JP, Bensman A, et al. Antenatal membranous glomerulonephritis due to anti-neutral endopeptidase antibodies. N Engl J Med. 2002; 346: 2053-2060.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Debiec H",
+     "Guigonis V",
+     "Mougenot B",
+     "Decobert F",
+     "Haymann JP",
+     "Bensman A"
+    ],
+    "authors_raw": "Debiec H, Guigonis V, Mougenot B, Decobert F, Haymann JP, Bensman A, et al",
+    "et_al": true,
+    "year": "2002",
+    "title": "Antenatal membranous glomerulonephritis due to anti-neutral endopeptidase antibodies",
+    "source": "N Engl J Med",
+    "volume": null,
+    "issue": null,
+    "pages": "2053-2060",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Antenatal membranous glomerulonephritis due to anti-neutral endopeptidase antibodies",
+     "authors_raw": "Debiec H, Guigonis V, Mougenot B, Decobert F, Haymann JP, Bensman A, et al",
+     "year": "2002",
+     "source": "N Engl J Med"
+    }
+   },
+   {
+    "num": 12,
+    "style": "numbered",
+    "raw": "12) Dixon FJ, Feldman JD, Vazquez JJ. Experimental glomerulonephritis. The pathogenesis of a laboratory model resembling the spectrum of human glomerulonephritis. J Exp Med. 1961; 113: 899-920.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Dixon FJ",
+     "Feldman JD",
+     "Vazquez JJ"
+    ],
+    "authors_raw": "Dixon FJ, Feldman JD, Vazquez JJ",
+    "et_al": false,
+    "year": "1961",
+    "title": "Experimental glomerulonephritis. The pathogenesis of a laboratory model resembling the spectrum of human glomerulonephritis",
+    "source": "J Exp Med",
+    "volume": null,
+    "issue": null,
+    "pages": "899-920",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Experimental glomerulonephritis. The pathogenesis of a laboratory model resembling the spectrum of human glomerulonephritis",
+     "authors_raw": "Dixon FJ, Feldman JD, Vazquez JJ",
+     "year": "1961",
+     "source": "J Exp Med"
+    }
+   },
+   {
+    "num": 13,
+    "style": "numbered",
+    "raw": "13) Adler SG, Wang H, Ward HJ, Cohen AH, Border WA. Electrical charge. Its role in the pathogenesis and prevention of experimental membranous nephropathy in the rabbit. J Clin Invest. 1983; 71: 487-499.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Adler SG",
+     "Wang H",
+     "Ward HJ",
+     "Cohen AH",
+     "Border WA"
+    ],
+    "authors_raw": "Adler SG, Wang H, Ward HJ, Cohen AH, Border WA",
+    "et_al": false,
+    "year": "1983",
+    "title": "Electrical charge. Its role in the pathogenesis and prevention of experimental membranous nephropathy in the rabbit",
+    "source": "J Clin Invest",
+    "volume": null,
+    "issue": null,
+    "pages": "487-499",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Electrical charge. Its role in the pathogenesis and prevention of experimental membranous nephropathy in the rabbit",
+     "authors_raw": "Adler SG, Wang H, Ward HJ, Cohen AH, Border WA",
+     "year": "1983",
+     "source": "J Clin Invest"
+    }
+   },
+   {
+    "num": 14,
+    "style": "numbered",
+    "raw": "14) Ronco P, Debiec H. Advances in membranous nephropathy: success stories of a long journey. Clin Exp Pharmacol Physiol. 2011; 38: 460-466.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Ronco P",
+     "Debiec H"
+    ],
+    "authors_raw": "Ronco P, Debiec H",
+    "et_al": false,
+    "year": "2011",
+    "title": "Advances in membranous nephropathy: success stories of a long journey",
+    "source": "Clin Exp Pharmacol Physiol",
+    "volume": null,
+    "issue": null,
+    "pages": "460-466",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Advances in membranous nephropathy: success stories of a long journey",
+     "authors_raw": "Ronco P, Debiec H",
+     "year": "2011",
+     "source": "Clin Exp Pharmacol Physiol"
+    }
+   },
+   {
+    "num": 15,
+    "style": "numbered",
+    "raw": "15) Wang R, Wu Y, Zheng B, Zhang X, An D, Guo N, et al. Clinicopathological characteristics and prognosis of hepatitis B associated membranous nephropathy and idiopathic membranous nephropathy complicated with hepatitis B virus infection. Sci Rep. 2021; 11: 18407.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Wang R",
+     "Wu Y",
+     "Zheng B",
+     "Zhang X",
+     "An D",
+     "Guo N"
+    ],
+    "authors_raw": "Wang R, Wu Y, Zheng B, Zhang X, An D, Guo N, et al",
+    "et_al": true,
+    "year": "2021",
+    "title": "Clinicopathological characteristics and prognosis of hepatitis B associated membranous nephropathy and idiopathic membranous nephropathy complicated with hepatitis B virus infection",
+    "source": "Sci Rep",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Clinicopathological characteristics and prognosis of hepatitis B associated membranous nephropathy and idiopathic membranous nephropathy complicated with hepatitis B virus infection",
+     "authors_raw": "Wang R, Wu Y, Zheng B, Zhang X, An D, Guo N, et al",
+     "year": "2021",
+     "source": "Sci Rep"
+    }
+   },
+   {
+    "num": 16,
+    "style": "numbered",
+    "raw": "16) Iwaoka T, Umeda T, Nakayama M, Shimada T, Fujii Y, Miura F, et al. A case of membranous nephropathy associated with thyroid antigens. Jpn J Med. 1982; 21: 29-34.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Iwaoka T",
+     "Umeda T",
+     "Nakayama M",
+     "Shimada T",
+     "Fujii Y",
+     "Miura F"
+    ],
+    "authors_raw": "Iwaoka T, Umeda T, Nakayama M, Shimada T, Fujii Y, Miura F, et al",
+    "et_al": true,
+    "year": "1982",
+    "title": "A case of membranous nephropathy associated with thyroid antigens",
+    "source": "Jpn J Med",
+    "volume": null,
+    "issue": null,
+    "pages": "29-34",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "A case of membranous nephropathy associated with thyroid antigens",
+     "authors_raw": "Iwaoka T, Umeda T, Nakayama M, Shimada T, Fujii Y, Miura F, et al",
+     "year": "1982",
+     "source": "Jpn J Med"
+    }
+   },
+   {
+    "num": 17,
+    "style": "numbered",
+    "raw": "17) Neves PDMM, Muniz MPR, Morgantetti GF, Cutrim ÉMM, Macieira CA, Salgado-Filho N, et al. Membranous Nephropathy Secondary to Graves' Disease: A Case Report. Front Immunol. 2022; 13: 824124.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Neves PDMM",
+     "Muniz MPR",
+     "Morgantetti GF",
+     "Cutrim ÉMM",
+     "Macieira CA",
+     "Salgado-Filho N"
+    ],
+    "authors_raw": "Neves PDMM, Muniz MPR, Morgantetti GF, Cutrim ÉMM, Macieira CA, Salgado-Filho N, et al",
+    "et_al": true,
+    "year": "2022",
+    "title": "Membranous Nephropathy Secondary to Graves' Disease: A Case Report",
+    "source": "Front Immunol",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Membranous Nephropathy Secondary to Graves' Disease: A Case Report",
+     "authors_raw": "Neves PDMM, Muniz MPR, Morgantetti GF, Cutrim ÉMM, Macieira CA, Salgado-Filho N, et al",
+     "year": "2022",
+     "source": "Front Immunol"
+    }
+   },
+   {
+    "num": 18,
+    "style": "numbered",
+    "raw": "18) Tominaga K, Toda E, Takeuchi K, Takakuma S, Sakamoto E, Kuno H, et al. Myeloperoxidase-Associated Membranous Nephropathy in Antineutrophil Cytoplasmic Antibody-Associated Glomerulonephritis. Kidney Int Rep. 2024; 9: 2240-2249.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Tominaga K",
+     "Toda E",
+     "Takeuchi K",
+     "Takakuma S",
+     "Sakamoto E",
+     "Kuno H"
+    ],
+    "authors_raw": "Tominaga K, Toda E, Takeuchi K, Takakuma S, Sakamoto E, Kuno H, et al",
+    "et_al": true,
+    "year": "2024",
+    "title": "Myeloperoxidase-Associated Membranous Nephropathy in Antineutrophil Cytoplasmic Antibody-Associated Glomerulonephritis",
+    "source": "Kidney Int Rep",
+    "volume": null,
+    "issue": null,
+    "pages": "2240-2249",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Myeloperoxidase-Associated Membranous Nephropathy in Antineutrophil Cytoplasmic Antibody-Associated Glomerulonephritis",
+     "authors_raw": "Tominaga K, Toda E, Takeuchi K, Takakuma S, Sakamoto E, Kuno H, et al",
+     "year": "2024",
+     "source": "Kidney Int Rep"
+    }
+   },
+   {
+    "num": 19,
+    "style": "numbered",
+    "raw": "19) Tomas NM, Beck LH Jr, Meyer-Schwesinger C, Seitz-Polski B, Ma H, Zahner G, Dolla G, et al. Thrombospondin type-1 domain-containing 7A in idiopathic membranous nephropathy. N Engl J Med. 2014; 371: 2277-2287.",
+    "page": 8,
+    "box": [
+     647.1,
+     644.8,
+     1136.8,
+     871.8
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Tomas NM",
+     "Beck LH Jr",
+     "Meyer-Schwesinger C",
+     "Seitz-Polski B",
+     "Ma H",
+     "Zahner G",
+     "Dolla G"
+    ],
+    "authors_raw": "Tomas NM, Beck LH Jr, Meyer-Schwesinger C, Seitz-Polski B, Ma H, Zahner G, Dolla G, et al",
+    "et_al": true,
+    "year": "2014",
+    "title": "Thrombospondin type-1 domain-containing 7A in idiopathic membranous nephropathy",
+    "source": "N Engl J Med",
+    "volume": null,
+    "issue": null,
+    "pages": "2277-2287",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Thrombospondin type-1 domain-containing 7A in idiopathic membranous nephropathy",
+     "authors_raw": "Tomas NM, Beck LH Jr, Meyer-Schwesinger C, Seitz-Polski B, Ma H, Zahner G, Dolla G, et al",
+     "year": "2014",
+     "source": "N Engl J Med"
+    }
+   },
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "1) Beck LH Jr, Bonegio RG, Lambeau G, Beck DM, Powell DW, Cummins TD, et al. M-type phospholipase A2 receptor as target antigen in idiopathic membranous nephropathy. N Engl J Med. 2009; 361: 11-21.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Beck LH Jr",
+     "Bonegio RG",
+     "Lambeau G",
+     "Beck DM",
+     "Powell DW",
+     "Cummins TD"
+    ],
+    "authors_raw": "Beck LH Jr, Bonegio RG, Lambeau G, Beck DM, Powell DW, Cummins TD, et al",
+    "et_al": true,
+    "year": "2009",
+    "title": "M-type phospholipase A2 receptor as target antigen in idiopathic membranous nephropathy",
+    "source": "N Engl J Med",
+    "volume": null,
+    "issue": null,
+    "pages": "11-21",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "M-type phospholipase A2 receptor as target antigen in idiopathic membranous nephropathy",
+     "authors_raw": "Beck LH Jr, Bonegio RG, Lambeau G, Beck DM, Powell DW, Cummins TD, et al",
+     "year": "2009",
+     "source": "N Engl J Med"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "2) Sethi S. New 'Antigens' in Membranous Nephropathy. J Am Soc Nephrol. 2021; 32: 268-278.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Sethi S"
+    ],
+    "authors_raw": "Sethi S",
+    "et_al": false,
+    "year": "2021",
+    "title": "New 'Antigens' in Membranous Nephropathy",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "268-278",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "New 'Antigens' in Membranous Nephropathy",
+     "authors_raw": "Sethi S",
+     "year": "2021",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "3) Sethi S, Fervenza FC. Membranous nephropathy-diagnosis and identification of target antigens. Nephrol Dial Transplant. 2024; 39: 600-606.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Sethi S",
+     "Fervenza FC"
+    ],
+    "authors_raw": "Sethi S, Fervenza FC",
+    "et_al": false,
+    "year": "2024",
+    "title": "Membranous nephropathy-diagnosis and identification of target antigens",
+    "source": "Nephrol Dial Transplant",
+    "volume": null,
+    "issue": null,
+    "pages": "600-606",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Membranous nephropathy-diagnosis and identification of target antigens",
+     "authors_raw": "Sethi S, Fervenza FC",
+     "year": "2024",
+     "source": "Nephrol Dial Transplant"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "4) Ünlü S, Sánchez Navarro BG, Cakan E, Berchtold D, Meleka Hanna R, Vural S, Vural A, Meisel A, Fichtner ML. Exploring the depths of IgG4: insights into autoimmunity and novel treatments. Front Immunol. 2024; 15: 1346671.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Ünlü S",
+     "Sánchez Navarro BG",
+     "Cakan E",
+     "Berchtold D",
+     "Meleka Hanna R",
+     "Vural S",
+     "Vural A",
+     "Meisel A",
+     "Fichtner ML"
+    ],
+    "authors_raw": "Ünlü S, Sánchez Navarro BG, Cakan E, Berchtold D, Meleka Hanna R, Vural S, Vural A, Meisel A, Fichtner ML",
+    "et_al": false,
+    "year": "2024",
+    "title": "Exploring the depths of IgG4: insights into autoimmunity and novel treatments",
+    "source": "Front Immunol",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Exploring the depths of IgG4: insights into autoimmunity and novel treatments",
+     "authors_raw": "Ünlü S, Sánchez Navarro BG, Cakan E, Berchtold D, Meleka Hanna R, Vural S, Vural A, Meisel A, Fichtner ML",
+     "year": "2024",
+     "source": "Front Immunol"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "5) Germuth FG, Pace MG, Tippett JC. Comparative histologic and immunologic studies in rabbits of induced hypersensitivity of the serum sickness type. II. The effect of sensitization to homologous and cross-reactive antigens on the rate of antigen elimination and the development of allergic lesions. J Exp Med. 1955; 101: 135-150.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Germuth FG",
+     "Pace MG",
+     "Tippett JC"
+    ],
+    "authors_raw": "Germuth FG, Pace MG, Tippett JC",
+    "et_al": false,
+    "year": "1955",
+    "title": "Comparative histologic and immunologic studies in rabbits of induced hypersensitivity of the serum sickness type. II. The effect of sensitization to homologous and cross-reactive antigens on the rate of antigen elimination and the development of allergic lesions",
+    "source": "J Exp Med",
+    "volume": null,
+    "issue": null,
+    "pages": "135-150",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Comparative histologic and immunologic studies in rabbits of induced hypersensitivity of the serum sickness type. II. The effect of sensitization to homologous and cross-reactive antigens on the rate of antigen elimination and the development of allergic lesions",
+     "authors_raw": "Germuth FG, Pace MG, Tippett JC",
+     "year": "1955",
+     "source": "J Exp Med"
+    }
+   },
+   {
+    "num": 6,
+    "style": "numbered",
+    "raw": "6) Heymann W, Hackel DB, Harwood S, Wilson I SG, Hunter JL. Production of nephrotic syndrome in rats by Freund's adjuvants and rat kidney suspensions. Proc Soc Exp Biol Med. 1959; 100: 660-664.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Heymann W",
+     "Hackel DB",
+     "Harwood S",
+     "Wilson I SG",
+     "Hunter JL"
+    ],
+    "authors_raw": "Heymann W, Hackel DB, Harwood S, Wilson I SG, Hunter JL",
+    "et_al": false,
+    "year": "1959",
+    "title": "Production of nephrotic syndrome in rats by Freund's adjuvants and rat kidney suspensions",
+    "source": "Proc Soc Exp Biol Med",
+    "volume": null,
+    "issue": null,
+    "pages": "660-664",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Production of nephrotic syndrome in rats by Freund's adjuvants and rat kidney suspensions",
+     "authors_raw": "Heymann W, Hackel DB, Harwood S, Wilson I SG, Hunter JL",
+     "year": "1959",
+     "source": "Proc Soc Exp Biol Med"
+    }
+   },
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "7) Couser WG. Membranous nephropathy: a long road but well traveled. J Am Soc Nephrol. 2005; 16: 1184-1187.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Couser WG"
+    ],
+    "authors_raw": "Couser WG",
+    "et_al": false,
+    "year": "2005",
+    "title": "Membranous nephropathy: a long road but well traveled",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "1184-1187",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Membranous nephropathy: a long road but well traveled",
+     "authors_raw": "Couser WG",
+     "year": "2005",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "8) Cybulsky AV. Membranous nephropathy. Contrib Nephrol. 2011; 169: 107-125.",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Cybulsky AV"
+    ],
+    "authors_raw": "Cybulsky AV",
+    "et_al": false,
+    "year": "2011",
+    "title": "Membranous nephropathy",
+    "source": "Contrib Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "107-125",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Membranous nephropathy",
+     "authors_raw": "Cybulsky AV",
+     "year": "2011",
+     "source": "Contrib Nephrol"
+    }
+   },
+   {
+    "num": 9,
+    "style": "numbered",
+    "raw": "9) Couser WG, Steinmuller DR, Stilmant MM, Salant DJ, Lowenstein LM. Experimental glomerulone-\n100 診断病理 2025, 42 (2)",
+    "page": 8,
+    "box": [
+     131.4,
+     1010.4,
+     604.8,
+     1310.6
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "9) Couser WG"
+    ],
+    "authors_raw": "9) Couser WG",
+    "et_al": false,
+    "year": "2025",
+    "title": "Steinmuller DR",
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Steinmuller DR",
+     "authors_raw": "9) Couser WG",
+     "year": "2025"
+    }
+   },
+   {
+    "num": 21,
+    "style": "numbered",
+    "raw": "21) Vrana JA, Gamez JD, Madden BJ, Theis JD, Bergen HR, III, Dogan A. Classification of amyloidosis by laser microdissection and mass spectrometry-based proteomic analysis in clinical biopsy specimens. Blood. 2009 ; 114 : 4957-4959.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Vrana JA",
+     "Gamez JD",
+     "Madden BJ",
+     "Theis JD",
+     "Bergen HR",
+     "III",
+     "Dogan A"
+    ],
+    "authors_raw": "Vrana JA, Gamez JD, Madden BJ, Theis JD, Bergen HR, III, Dogan A",
+    "et_al": false,
+    "year": "2009",
+    "title": "Classification of amyloidosis by laser microdissection and mass spectrometry-based proteomic analysis in clinical biopsy specimens",
+    "source": "Blood",
+    "volume": null,
+    "issue": null,
+    "pages": "4957-4959",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Classification of amyloidosis by laser microdissection and mass spectrometry-based proteomic analysis in clinical biopsy specimens",
+     "authors_raw": "Vrana JA, Gamez JD, Madden BJ, Theis JD, Bergen HR, III, Dogan A",
+     "year": "2009",
+     "source": "Blood"
+    }
+   },
+   {
+    "num": 22,
+    "style": "numbered",
+    "raw": "22) Sethi S, Theis JD. Pathology and diagnosis of renal non-AL amyloidosis. J Nephrol. 2018 ; 31 : 343-350.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Sethi S",
+     "Theis JD"
+    ],
+    "authors_raw": "Sethi S, Theis JD",
+    "et_al": false,
+    "year": "2018",
+    "title": "Pathology and diagnosis of renal non-AL amyloidosis",
+    "source": "J Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "343-350",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Pathology and diagnosis of renal non-AL amyloidosis",
+     "authors_raw": "Sethi S, Theis JD",
+     "year": "2018",
+     "source": "J Nephrol"
+    }
+   },
+   {
+    "num": 23,
+    "style": "numbered",
+    "raw": "23) Sethi S, Debiec H, Madden B, Charlesworth MC, Morelle J, Gross L, et al. Neural epidermal growth factor-like 1 protein (NELL-1) associated membranous nephropathy. Kidney Int. 2020 ; 97 : 163-174.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Sethi S",
+     "Debiec H",
+     "Madden B",
+     "Charlesworth MC",
+     "Morelle J",
+     "Gross L"
+    ],
+    "authors_raw": "Sethi S, Debiec H, Madden B, Charlesworth MC, Morelle J, Gross L, et al",
+    "et_al": true,
+    "year": "2020",
+    "title": "Neural epidermal growth factor-like 1 protein (NELL-1) associated membranous nephropathy",
+    "source": "Kidney Int",
+    "volume": null,
+    "issue": null,
+    "pages": "163-174",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Neural epidermal growth factor-like 1 protein (NELL-1) associated membranous nephropathy",
+     "authors_raw": "Sethi S, Debiec H, Madden B, Charlesworth MC, Morelle J, Gross L, et al",
+     "year": "2020",
+     "source": "Kidney Int"
+    }
+   },
+   {
+    "num": 24,
+    "style": "numbered",
+    "raw": "24) Sethi S, Debiec H, Madden B, Vivarelli M, Charlesworth MC, Ravindran A, et al. Semaphorin 3B-associated membranous nephropathy is a distinct type of disease predominantly present in pediatric patients. Kidney Int. 2020 ; 98 : 1253-1264.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Sethi S",
+     "Debiec H",
+     "Madden B",
+     "Vivarelli M",
+     "Charlesworth MC",
+     "Ravindran A"
+    ],
+    "authors_raw": "Sethi S, Debiec H, Madden B, Vivarelli M, Charlesworth MC, Ravindran A, et al",
+    "et_al": true,
+    "year": "2020",
+    "title": "Semaphorin 3B-associated membranous nephropathy is a distinct type of disease predominantly present in pediatric patients",
+    "source": "Kidney Int",
+    "volume": null,
+    "issue": null,
+    "pages": "1253-1264",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Semaphorin 3B-associated membranous nephropathy is a distinct type of disease predominantly present in pediatric patients",
+     "authors_raw": "Sethi S, Debiec H, Madden B, Vivarelli M, Charlesworth MC, Ravindran A, et al",
+     "year": "2020",
+     "source": "Kidney Int"
+    }
+   },
+   {
+    "num": 25,
+    "style": "numbered",
+    "raw": "25) Sethi S, Madden B, Debiec H, Morelle J, Charlesworth MC, Gross L, et al. Protocadherin 7-Associated Membranous Nephropathy. J Am Soc Nephrol. 2021 ; 32 : 1249-1261.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Sethi S",
+     "Madden B",
+     "Debiec H",
+     "Morelle J",
+     "Charlesworth MC",
+     "Gross L"
+    ],
+    "authors_raw": "Sethi S, Madden B, Debiec H, Morelle J, Charlesworth MC, Gross L, et al",
+    "et_al": true,
+    "year": "2021",
+    "title": "Protocadherin 7-Associated Membranous Nephropathy",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "1249-1261",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Protocadherin 7-Associated Membranous Nephropathy",
+     "authors_raw": "Sethi S, Madden B, Debiec H, Morelle J, Charlesworth MC, Gross L, et al",
+     "year": "2021",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 26,
+    "style": "numbered",
+    "raw": "26) Sethi S, Madden BJ, Debiec H, Charlesworth MC, Gross L, Ravindran A, Hummel AM, et al. Exostosin 1/Exostosin 2-Associated Membranous Nephropathy. J Am Soc Nephrol. 2019 ; 30 : 1123-1136.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Sethi S",
+     "Madden BJ",
+     "Debiec H",
+     "Charlesworth MC",
+     "Gross L",
+     "Ravindran A",
+     "Hummel AM"
+    ],
+    "authors_raw": "Sethi S, Madden BJ, Debiec H, Charlesworth MC, Gross L, Ravindran A, Hummel AM, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Exostosin 1/Exostosin 2-Associated Membranous Nephropathy",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "1123-1136",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Exostosin 1/Exostosin 2-Associated Membranous Nephropathy",
+     "authors_raw": "Sethi S, Madden BJ, Debiec H, Charlesworth MC, Gross L, Ravindran A, Hummel AM, et al",
+     "year": "2019",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 27,
+    "style": "numbered",
+    "raw": "27) Hofstra JM, Beck LH Jr, Beck DM, Wetzels JF, Salant DJ. Anti-phospholipase A2 receptor antibodies correlate with clinical status in idiopathic membranous nephropathy. Clin J Am Soc Nephrol. 2011 ; 6 : 1286-1291.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Hofstra JM",
+     "Beck LH Jr",
+     "Beck DM",
+     "Wetzels JF",
+     "Salant DJ"
+    ],
+    "authors_raw": "Hofstra JM, Beck LH Jr, Beck DM, Wetzels JF, Salant DJ",
+    "et_al": false,
+    "year": "2011",
+    "title": "Anti-phospholipase A2 receptor antibodies correlate with clinical status in idiopathic membranous nephropathy",
+    "source": "Clin J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "1286-1291",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Anti-phospholipase A2 receptor antibodies correlate with clinical status in idiopathic membranous nephropathy",
+     "authors_raw": "Hofstra JM, Beck LH Jr, Beck DM, Wetzels JF, Salant DJ",
+     "year": "2011",
+     "source": "Clin J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 28,
+    "style": "numbered",
+    "raw": "28) Ravindran A, Casal Moura M, Fervenza FC, Nasr SH, Alexander MP, Fidler ME, et al. In patients with membranous lupus nephritis, exostosin-positivity and exostosin-negativity represent two different phenotypes. J Am Soc Nephrol. 2021 ; 32 : 695-706.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Ravindran A",
+     "Casal Moura M",
+     "Fervenza FC",
+     "Nasr SH",
+     "Alexander MP",
+     "Fidler ME"
+    ],
+    "authors_raw": "Ravindran A, Casal Moura M, Fervenza FC, Nasr SH, Alexander MP, Fidler ME, et al",
+    "et_al": true,
+    "year": "2021",
+    "title": "In patients with membranous lupus nephritis, exostosin-positivity and exostosin-negativity represent two different phenotypes",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "695-706",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "In patients with membranous lupus nephritis, exostosin-positivity and exostosin-negativity represent two different phenotypes",
+     "authors_raw": "Ravindran A, Casal Moura M, Fervenza FC, Nasr SH, Alexander MP, Fidler ME, et al",
+     "year": "2021",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 29,
+    "style": "numbered",
+    "raw": "29) Sethi S, Madden B, Casal Moura M, Singh RD, Nasr SH, Hou J, et al. Membranous Nephropathy in Syphilis is Associated with Neuron-Derived Neurotrophic Factor. J Am Soc Nephrol. 2023 ; 34 : 374-384.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Sethi S",
+     "Madden B",
+     "Casal Moura M",
+     "Singh RD",
+     "Nasr SH",
+     "Hou J"
+    ],
+    "authors_raw": "Sethi S, Madden B, Casal Moura M, Singh RD, Nasr SH, Hou J, et al",
+    "et_al": true,
+    "year": "2023",
+    "title": "Membranous Nephropathy in Syphilis is Associated with Neuron-Derived Neurotrophic Factor",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "374-384",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Membranous Nephropathy in Syphilis is Associated with Neuron-Derived Neurotrophic Factor",
+     "authors_raw": "Sethi S, Madden B, Casal Moura M, Singh RD, Nasr SH, Hou J, et al",
+     "year": "2023",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 30,
+    "style": "numbered",
+    "raw": "30) Andeen NK, Kung VL, Avasare RS. NELL1 membranous nephropathy: clinical associations provide mechanistic clues. Front Nephrol. 2024 ; 4 : 1323432.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Andeen NK",
+     "Kung VL",
+     "Avasare RS"
+    ],
+    "authors_raw": "Andeen NK, Kung VL, Avasare RS",
+    "et_al": false,
+    "year": "2024",
+    "title": "NELL1 membranous nephropathy: clinical associations provide mechanistic clues",
+    "source": "Front Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "NELL1 membranous nephropathy: clinical associations provide mechanistic clues",
+     "authors_raw": "Andeen NK, Kung VL, Avasare RS",
+     "year": "2024",
+     "source": "Front Nephrol"
+    }
+   },
+   {
+    "num": 31,
+    "style": "numbered",
+    "raw": "31) Hoxha E, Beck LH Jr, Wiech T, Tomas NM, Probst C, Mindorf S, et al. An Indirect Immunofluorescence Method Facilitates Detection of Thrombospondin Type 1 Domain-Containing 7A-Specific Antibodies in Membranous Nephropathy. J Am Soc Nephrol. 2017 ; 28 : 520-531.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Hoxha E",
+     "Beck LH Jr",
+     "Wiech T",
+     "Tomas NM",
+     "Probst C",
+     "Mindorf S"
+    ],
+    "authors_raw": "Hoxha E, Beck LH Jr, Wiech T, Tomas NM, Probst C, Mindorf S, et al",
+    "et_al": true,
+    "year": "2017",
+    "title": "An Indirect Immunofluorescence Method Facilitates Detection of Thrombospondin Type 1 Domain-Containing 7A-Specific Antibodies in Membranous Nephropathy",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "520-531",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "An Indirect Immunofluorescence Method Facilitates Detection of Thrombospondin Type 1 Domain-Containing 7A-Specific Antibodies in Membranous Nephropathy",
+     "authors_raw": "Hoxha E, Beck LH Jr, Wiech T, Tomas NM, Probst C, Mindorf S, et al",
+     "year": "2017",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 32,
+    "style": "numbered",
+    "raw": "32) Caza TN, Hassen SI, Dvanajscak Z, Kuperman M, Edmondson R, Herzog C, et al. NELL1 is a target antigen in malignancy-associated membranous nephropathy. Kidney Int. 2021 ; 99 : 967-976.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Caza TN",
+     "Hassen SI",
+     "Dvanajscak Z",
+     "Kuperman M",
+     "Edmondson R",
+     "Herzog C"
+    ],
+    "authors_raw": "Caza TN, Hassen SI, Dvanajscak Z, Kuperman M, Edmondson R, Herzog C, et al",
+    "et_al": true,
+    "year": "2021",
+    "title": "NELL1 is a target antigen in malignancy-associated membranous nephropathy",
+    "source": "Kidney Int",
+    "volume": null,
+    "issue": null,
+    "pages": "967-976",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "NELL1 is a target antigen in malignancy-associated membranous nephropathy",
+     "authors_raw": "Caza TN, Hassen SI, Dvanajscak Z, Kuperman M, Edmondson R, Herzog C, et al",
+     "year": "2021",
+     "source": "Kidney Int"
+    }
+   },
+   {
+    "num": 33,
+    "style": "numbered",
+    "raw": "33) Honda K, Horita S, Toki D, Taneda S, Nitta K, Hattori M, Tanabe K, Teraoka S, Oda H, Yamaguchi Y. De novo membranous nephropathy and antibody-mediated rejection in transplanted kidney. Clin Transplant. 2011 ; 25 : 191-200.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Honda K",
+     "Horita S",
+     "Toki D",
+     "Taneda S",
+     "Nitta K",
+     "Hattori M",
+     "Tanabe K",
+     "Teraoka S",
+     "Oda H",
+     "Yamaguchi Y"
+    ],
+    "authors_raw": "Honda K, Horita S, Toki D, Taneda S, Nitta K, Hattori M, Tanabe K, Teraoka S, Oda H, Yamaguchi Y",
+    "et_al": false,
+    "year": "2011",
+    "title": "De novo membranous nephropathy and antibody-mediated rejection in transplanted kidney",
+    "source": "Clin Transplant",
+    "volume": null,
+    "issue": null,
+    "pages": "191-200",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "De novo membranous nephropathy and antibody-mediated rejection in transplanted kidney",
+     "authors_raw": "Honda K, Horita S, Toki D, Taneda S, Nitta K, Hattori M, Tanabe K, Teraoka S, Oda H, Yamaguchi Y",
+     "year": "2011",
+     "source": "Clin Transplant"
+    }
+   },
+   {
+    "num": 34,
+    "style": "numbered",
+    "raw": "34) Zhang P, Huang W, Zheng Q, Tang J, Dong Z, Jiang Y, et al. A Novel Insight into the Role of PLA2R and THSD7A in Membranous Nephropathy. J Immunol Res. 2021 ; 2021 : 8163298.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Zhang P",
+     "Huang W",
+     "Zheng Q",
+     "Tang J",
+     "Dong Z",
+     "Jiang Y"
+    ],
+    "authors_raw": "Zhang P, Huang W, Zheng Q, Tang J, Dong Z, Jiang Y, et al",
+    "et_al": true,
+    "year": "2021",
+    "title": "A Novel Insight into the Role of PLA2R and THSD7A in Membranous Nephropathy",
+    "source": "J Immunol Res",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "A Novel Insight into the Role of PLA2R and THSD7A in Membranous Nephropathy",
+     "authors_raw": "Zhang P, Huang W, Zheng Q, Tang J, Dong Z, Jiang Y, et al",
+     "year": "2021",
+     "source": "J Immunol Res"
+    }
+   },
+   {
+    "num": 35,
+    "style": "numbered",
+    "raw": "35) Kerjaschki D, Miettinen A, Farquhar MG. Initial events in the formation of immune deposits in passive Heymann nephritis. gp330-anti-gp330 immune complexes form in epithelial coated pits and rapidly become attached to the glomerular basement membrane. J Exp Med. 1987 ; 166 : 109-128.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Kerjaschki D",
+     "Miettinen A",
+     "Farquhar MG"
+    ],
+    "authors_raw": "Kerjaschki D, Miettinen A, Farquhar MG",
+    "et_al": false,
+    "year": "1987",
+    "title": "Initial events in the formation of immune deposits in passive Heymann nephritis. gp330-anti-gp330 immune complexes form in epithelial coated pits and rapidly become attached to the glomerular basement membrane",
+    "source": "J Exp Med",
+    "volume": null,
+    "issue": null,
+    "pages": "109-128",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Initial events in the formation of immune deposits in passive Heymann nephritis. gp330-anti-gp330 immune complexes form in epithelial coated pits and rapidly become attached to the glomerular basement membrane",
+     "authors_raw": "Kerjaschki D, Miettinen A, Farquhar MG",
+     "year": "1987",
+     "source": "J Exp Med"
+    }
+   },
+   {
+    "num": 36,
+    "style": "numbered",
+    "raw": "36) Fresquet M, Lockhart-Cairns MP, Rhoden SJ, Jowitt TA, Briggs DC, Baldock C, et al. Structure of PLA2R reveals presentation of the dominant membranous nephropathy epitope and an immunogenic patch. Proc Natl Acad Sci U S A. 2022 ; 119 : e2202209119.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Fresquet M",
+     "Lockhart-Cairns MP",
+     "Rhoden SJ",
+     "Jowitt TA",
+     "Briggs DC",
+     "Baldock C"
+    ],
+    "authors_raw": "Fresquet M, Lockhart-Cairns MP, Rhoden SJ, Jowitt TA, Briggs DC, Baldock C, et al",
+    "et_al": true,
+    "year": "2022",
+    "title": "Structure of PLA2R reveals presentation of the dominant membranous nephropathy epitope and an immunogenic patch",
+    "source": "Proc Natl Acad Sci U S A",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Structure of PLA2R reveals presentation of the dominant membranous nephropathy epitope and an immunogenic patch",
+     "authors_raw": "Fresquet M, Lockhart-Cairns MP, Rhoden SJ, Jowitt TA, Briggs DC, Baldock C, et al",
+     "year": "2022",
+     "source": "Proc Natl Acad Sci U S A"
+    }
+   },
+   {
+    "num": 37,
+    "style": "numbered",
+    "raw": "37) Seitz-Polski B, Dolla G, Payré C, Girard CA, Polidori J, Zorzi K, et al. Epitope Spreading of Auto-antibody Response to PLA2R Associates with Poor Prognosis in Membranous Nephropathy. J Am Soc Nephrol. 2016 ; 27 : 1517-1533.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Seitz-Polski B",
+     "Dolla G",
+     "Payré C",
+     "Girard CA",
+     "Polidori J",
+     "Zorzi K"
+    ],
+    "authors_raw": "Seitz-Polski B, Dolla G, Payré C, Girard CA, Polidori J, Zorzi K, et al",
+    "et_al": true,
+    "year": "2016",
+    "title": "Epitope Spreading of Auto-antibody Response to PLA2R Associates with Poor Prognosis in Membranous Nephropathy",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "1517-1533",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Epitope Spreading of Auto-antibody Response to PLA2R Associates with Poor Prognosis in Membranous Nephropathy",
+     "authors_raw": "Seitz-Polski B, Dolla G, Payré C, Girard CA, Polidori J, Zorzi K, et al",
+     "year": "2016",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 38,
+    "style": "numbered",
+    "raw": "38) Fresquet M, Rhoden SJ, Jowitt TA, McKenzie EA, Roberts I, Lennon R, et al. Autoantigens PLA2R and THSD7A in membranous nephropathy share a common epitope motif in the N-terminal domain. J Autoimmun. 2020 ; 106 : 102308.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Fresquet M",
+     "Rhoden SJ",
+     "Jowitt TA",
+     "McKenzie EA",
+     "Roberts I",
+     "Lennon R"
+    ],
+    "authors_raw": "Fresquet M, Rhoden SJ, Jowitt TA, McKenzie EA, Roberts I, Lennon R, et al",
+    "et_al": true,
+    "year": "2020",
+    "title": "Autoantigens PLA2R and THSD7A in membranous nephropathy share a common epitope motif in the N-terminal domain",
+    "source": "J Autoimmun",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Autoantigens PLA2R and THSD7A in membranous nephropathy share a common epitope motif in the N-terminal domain",
+     "authors_raw": "Fresquet M, Rhoden SJ, Jowitt TA, McKenzie EA, Roberts I, Lennon R, et al",
+     "year": "2020",
+     "source": "J Autoimmun"
+    }
+   },
+   {
+    "num": 39,
+    "style": "numbered",
+    "raw": "39) Prunotto M, Carnevali ML, Candiano G, Murtas C, Bruschi M, Corradini E, et al. Autoimmunity in membranous nephropathy targets aldose reductase and SOD2. J Am Soc Nephrol. 2010 ; 21 : 507-519.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Prunotto M",
+     "Carnevali ML",
+     "Candiano G",
+     "Murtas C",
+     "Bruschi M",
+     "Corradini E"
+    ],
+    "authors_raw": "Prunotto M, Carnevali ML, Candiano G, Murtas C, Bruschi M, Corradini E, et al",
+    "et_al": true,
+    "year": "2010",
+    "title": "Autoimmunity in membranous nephropathy targets aldose reductase and SOD2",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "507-519",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Autoimmunity in membranous nephropathy targets aldose reductase and SOD2",
+     "authors_raw": "Prunotto M, Carnevali ML, Candiano G, Murtas C, Bruschi M, Corradini E, et al",
+     "year": "2010",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 40,
+    "style": "numbered",
+    "raw": "40) Wakui H, Imai H, Komatsuda A, Miura AB. Circulating antibodies against alpha-enolase in patients with primary membranous nephropathy (MN). Clin Exp Immunol. 1999 ; 118 : 445-450.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Wakui H",
+     "Imai H",
+     "Komatsuda A",
+     "Miura AB"
+    ],
+    "authors_raw": "Wakui H, Imai H, Komatsuda A, Miura AB",
+    "et_al": false,
+    "year": "1999",
+    "title": "Circulating antibodies against alpha-enolase in patients with primary membranous nephropathy (MN)",
+    "source": "Clin Exp Immunol",
+    "volume": null,
+    "issue": null,
+    "pages": "445-450",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Circulating antibodies against alpha-enolase in patients with primary membranous nephropathy (MN)",
+     "authors_raw": "Wakui H, Imai H, Komatsuda A, Miura AB",
+     "year": "1999",
+     "source": "Clin Exp Immunol"
+    }
+   },
+   {
+    "num": 41,
+    "style": "numbered",
+    "raw": "41) Murtas C, Bruschi M, Spinelli S, Kajana X, Verrina EE, Angeletti A, et al. Novel biomarkers and pathophysiology of membranous nephropathy: PLA2R and beyond. Clin Kidney J. 2024 ; 17 : 1-9.",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "Murtas C",
+     "Bruschi M",
+     "Spinelli S",
+     "Kajana X",
+     "Verrina EE",
+     "Angeletti A"
+    ],
+    "authors_raw": "Murtas C, Bruschi M, Spinelli S, Kajana X, Verrina EE, Angeletti A, et al",
+    "et_al": true,
+    "year": "2024",
+    "title": "Novel biomarkers and pathophysiology of membranous nephropathy: PLA2R and beyond",
+    "source": "Clin Kidney J",
+    "volume": null,
+    "issue": null,
+    "pages": "1-9",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Novel biomarkers and pathophysiology of membranous nephropathy: PLA2R and beyond",
+     "authors_raw": "Murtas C, Bruschi M, Spinelli S, Kajana X, Verrina EE, Angeletti A, et al",
+     "year": "2024",
+     "source": "Clin Kidney J"
+    }
+   },
+   {
+    "num": 42,
+    "style": "numbered",
+    "raw": "42) Ghiggeri GM, Seitz-Polski B, Justino J, Zaghrini C, Payré C, Brglez V, et al. Multi-Autoantibody Signature and Clinical Outcome in Membranous\n診断病理 2025, 42 (2) 101",
+    "page": 9,
+    "box": [
+     122.8,
+     643.2,
+     1132.0,
+     953.1
+    ],
+    "uid": "u8_0",
+    "authors": [
+     "42) Ghiggeri GM"
+    ],
+    "authors_raw": "42) Ghiggeri GM",
+    "et_al": false,
+    "year": "2025",
+    "title": "Seitz-Polski B",
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Seitz-Polski B",
+     "authors_raw": "42) Ghiggeri GM",
+     "year": "2025"
+    }
+   },
+   {
+    "num": 48,
+    "style": "numbered",
+    "raw": "48) Zhang NN, Wang YY, Kong LX, Zou WZ, Dong B. IgG4-related kidney disease (IgG4-RKD) with membranous nephropathy as its initial manifestation: report of one case and literature review. BMC Nephrol. 2019; 20: 263.",
+    "page": 10,
+    "box": [
+     646.1,
+     276.1,
+     1135.8,
+     380.4
+    ],
+    "uid": "u9_1",
+    "authors": [
+     "Zhang NN",
+     "Wang YY",
+     "Kong LX",
+     "Zou WZ",
+     "Dong B"
+    ],
+    "authors_raw": "Zhang NN, Wang YY, Kong LX, Zou WZ, Dong B",
+    "et_al": false,
+    "year": "2019",
+    "title": "IgG4-related kidney disease (IgG4-RKD) with membranous nephropathy as its initial manifestation: report of one case and literature review",
+    "source": "BMC Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "IgG4-related kidney disease (IgG4-RKD) with membranous nephropathy as its initial manifestation: report of one case and literature review",
+     "authors_raw": "Zhang NN, Wang YY, Kong LX, Zou WZ, Dong B",
+     "year": "2019",
+     "source": "BMC Nephrol"
+    }
+   },
+   {
+    "num": 49,
+    "style": "numbered",
+    "raw": "49) Xu X, Wang G, Chen N, Lu T, Nie S, Xu G, et al. Long-Term Exposure to Air Pollution and Increased Risk of Membranous Nephropathy in China. J Am Soc Nephrol. 2016; 27: 3739-3746.",
+    "page": 10,
+    "box": [
+     646.1,
+     276.1,
+     1135.8,
+     380.4
+    ],
+    "uid": "u9_1",
+    "authors": [
+     "Xu X",
+     "Wang G",
+     "Chen N",
+     "Lu T",
+     "Nie S",
+     "Xu G"
+    ],
+    "authors_raw": "Xu X, Wang G, Chen N, Lu T, Nie S, Xu G, et al",
+    "et_al": true,
+    "year": "2016",
+    "title": "Long-Term Exposure to Air Pollution and Increased Risk of Membranous Nephropathy in China",
+    "source": "J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "3739-3746",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Long-Term Exposure to Air Pollution and Increased Risk of Membranous Nephropathy in China",
+     "authors_raw": "Xu X, Wang G, Chen N, Lu T, Nie S, Xu G, et al",
+     "year": "2016",
+     "source": "J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 50,
+    "style": "numbered",
+    "raw": "50) Cremoni M, Agbekodo S, Teisseyre M, Zorzi K, Brglez V, Benzaken S, et al. Toxic Occupational Exposures and Membranous Nephropathy. Clin J Am Soc Nephrol. 2022; 17: 1609-1619.",
+    "page": 10,
+    "box": [
+     646.1,
+     276.1,
+     1135.8,
+     380.4
+    ],
+    "uid": "u9_1",
+    "authors": [
+     "Cremoni M",
+     "Agbekodo S",
+     "Teisseyre M",
+     "Zorzi K",
+     "Brglez V",
+     "Benzaken S"
+    ],
+    "authors_raw": "Cremoni M, Agbekodo S, Teisseyre M, Zorzi K, Brglez V, Benzaken S, et al",
+    "et_al": true,
+    "year": "2022",
+    "title": "Toxic Occupational Exposures and Membranous Nephropathy",
+    "source": "Clin J Am Soc Nephrol",
+    "volume": null,
+    "issue": null,
+    "pages": "1609-1619",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Toxic Occupational Exposures and Membranous Nephropathy",
+     "authors_raw": "Cremoni M, Agbekodo S, Teisseyre M, Zorzi K, Brglez V, Benzaken S, et al",
+     "year": "2022",
+     "source": "Clin J Am Soc Nephrol"
+    }
+   },
+   {
+    "num": 43,
+    "style": "numbered",
+    "raw": "43) Koneczny I. Update on IgG4-mediated autoimmune diseases: New insights and new family members. Autoimmun Rev. 2020; 19: 102646.",
+    "page": 10,
+    "box": [
+     122.8,
+     280.4,
+     604.8,
+     556.2
+    ],
+    "uid": "u9_0",
+    "authors": [
+     "Koneczny I"
+    ],
+    "authors_raw": "Koneczny I",
+    "et_al": false,
+    "year": "2020",
+    "title": "Update on IgG4-mediated autoimmune diseases: New insights and new family members",
+    "source": "Autoimmun Rev",
+    "volume": "2020",
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Update on IgG4-mediated autoimmune diseases: New insights and new family members",
+     "authors_raw": "Koneczny I",
+     "year": "2020",
+     "source": "Autoimmun Rev"
+    }
+   },
+   {
+    "num": 44,
+    "style": "numbered",
+    "raw": "44) Horns F, Vollmers C, Croote D, Mackey SF, Swan GE, Dekker CL, Davis MM, Quake SR. Lineage tracing of human B cells reveals the in vivo landscape of human antibody class switching. Elife. 2016; 5: e16578.",
+    "page": 10,
+    "box": [
+     122.8,
+     280.4,
+     604.8,
+     556.2
+    ],
+    "uid": "u9_0",
+    "authors": [
+     "Horns F",
+     "Vollmers C",
+     "Croote D",
+     "Mackey SF",
+     "Swan GE",
+     "Dekker CL",
+     "Davis MM",
+     "Quake SR"
+    ],
+    "authors_raw": "Horns F, Vollmers C, Croote D, Mackey SF, Swan GE, Dekker CL, Davis MM, Quake SR",
+    "et_al": false,
+    "year": "2016",
+    "title": "Lineage tracing of human B cells reveals the in vivo landscape of human antibody class switching",
+    "source": "Elife",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Lineage tracing of human B cells reveals the in vivo landscape of human antibody class switching",
+     "authors_raw": "Horns F, Vollmers C, Croote D, Mackey SF, Swan GE, Dekker CL, Davis MM, Quake SR",
+     "year": "2016",
+     "source": "Elife"
+    }
+   },
+   {
+    "num": 45,
+    "style": "numbered",
+    "raw": "45) Ellebrecht CT, Mukherjee EM, Zheng Q, Choi EJ, Reddy SG, Mao X, Payne AS. Autoreactive IgG and IgA B Cells Evolve through Distinct Subclass Switch Pathways in the Autoimmune Disease Pemphigus Vulgaris. Cell Rep. 2018; 24: 2370-2380.",
+    "page": 10,
+    "box": [
+     122.8,
+     280.4,
+     604.8,
+     556.2
+    ],
+    "uid": "u9_0",
+    "authors": [
+     "Ellebrecht CT",
+     "Mukherjee EM",
+     "Zheng Q",
+     "Choi EJ",
+     "Reddy SG",
+     "Mao X",
+     "Payne AS"
+    ],
+    "authors_raw": "Ellebrecht CT, Mukherjee EM, Zheng Q, Choi EJ, Reddy SG, Mao X, Payne AS",
+    "et_al": false,
+    "year": "2018",
+    "title": "Autoreactive IgG and IgA B Cells Evolve through Distinct Subclass Switch Pathways in the Autoimmune Disease Pemphigus Vulgaris",
+    "source": "Cell Rep",
+    "volume": null,
+    "issue": null,
+    "pages": "2370-2380",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Autoreactive IgG and IgA B Cells Evolve through Distinct Subclass Switch Pathways in the Autoimmune Disease Pemphigus Vulgaris",
+     "authors_raw": "Ellebrecht CT, Mukherjee EM, Zheng Q, Choi EJ, Reddy SG, Mao X, Payne AS",
+     "year": "2018",
+     "source": "Cell Rep"
+    }
+   },
+   {
+    "num": 46,
+    "style": "numbered",
+    "raw": "46) Motta RV, Culver EL. IgG4 autoantibodies and autoantigens in the context of IgG4-autoimmune disease and IgG4-related disease. Front Immunol. 2024; 15: 1272084.",
+    "page": 10,
+    "box": [
+     122.8,
+     280.4,
+     604.8,
+     556.2
+    ],
+    "uid": "u9_0",
+    "authors": [
+     "Motta RV",
+     "Culver EL"
+    ],
+    "authors_raw": "Motta RV, Culver EL",
+    "et_al": false,
+    "year": "2024",
+    "title": "IgG4 autoantibodies and autoantigens in the context of IgG4-autoimmune disease and IgG4-related disease",
+    "source": "Front Immunol",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "IgG4 autoantibodies and autoantigens in the context of IgG4-autoimmune disease and IgG4-related disease",
+     "authors_raw": "Motta RV, Culver EL",
+     "year": "2024",
+     "source": "Front Immunol"
+    }
+   },
+   {
+    "num": 47,
+    "style": "numbered",
+    "raw": "47) Haddad G, Lorenzen JM, Ma H, de Haan N, Seeger H, Zaghrini C, et al. Altered glycosylation of IgG4 promotes lectin complement pathway activation in anti-PLA2R1-associated membranous nephropathy. J Clin Invest. 2021; 131: e140453.",
+    "page": 10,
+    "box": [
+     122.8,
+     280.4,
+     604.8,
+     556.2
+    ],
+    "uid": "u9_0",
+    "authors": [
+     "Haddad G",
+     "Lorenzen JM",
+     "Ma H",
+     "de Haan N",
+     "Seeger H",
+     "Zaghrini C"
+    ],
+    "authors_raw": "Haddad G, Lorenzen JM, Ma H, de Haan N, Seeger H, Zaghrini C, et al",
+    "et_al": true,
+    "year": "2021",
+    "title": "Altered glycosylation of IgG4 promotes lectin complement pathway activation in anti-PLA2R1-associated membranous nephropathy",
+    "source": "J Clin Invest",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Altered glycosylation of IgG4 promotes lectin complement pathway activation in anti-PLA2R1-associated membranous nephropathy",
+     "authors_raw": "Haddad G, Lorenzen JM, Ma H, de Haan N, Seeger H, Zaghrini C, et al",
+     "year": "2021",
+     "source": "J Clin Invest"
+    }
+   }
+  ],
+  "citation_spans": [
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "kind": "superscript",
+    "sentence": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "raw": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "citation_text": "^{5)}",
+    "offset": [
+     31,
+     36
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 14,
+      "num": 5,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "kind": "superscript",
+    "sentence": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "raw": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "citation_text": "^{6)}",
+    "offset": [
+     51,
+     56
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": 6,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "kind": "superscript",
+    "sentence": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "raw": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "citation_text": "7",
+    "offset": [
+     172,
+     173
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 7,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "kind": "superscript",
+    "sentence": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "raw": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "citation_text": "8",
+    "offset": [
+     174,
+     175
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 8,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "kind": "superscript",
+    "sentence": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "raw": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "citation_text": "9",
+    "offset": [
+     363,
+     364
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": 9,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "kind": "superscript",
+    "sentence": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "raw": "1950 年代から始まったウシ血清アルブミン（BSA）腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から，膜性腎症の IC の形成と沈着の機序として，preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は，血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので，ヒトのループス腎炎の IC 沈着の機序である。一方，後者は，抗体が係蹄壁を通過して，ポドサイトに存在する抗原と局所で結合して IC を形成するもので，実験腎炎では，ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎（active 型と passive 型）  ^{9,10)} の IC 沈着の機序である。すなわち，ラットでは megalin がポドサイトに発現しており，抗体がポドサイトの膜抗原に結合し，局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し，ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また，稀な疾患であるが，新生児の抗 neutral endopeptidase（NEP）",
+    "citation_text": "10",
+    "offset": [
+     365,
+     367
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 10,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{11)}",
+    "offset": [
+     17,
+     23
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 11,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{12)}",
+    "offset": [
+     187,
+     193
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 12,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{13)}",
+    "offset": [
+     290,
+     296
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 13,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{14)}",
+    "offset": [
+     375,
+     381
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 14,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{13)}",
+    "offset": [
+     552,
+     558
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 13,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{15)}",
+    "offset": [
+     599,
+     605
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 15,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{16)}",
+    "offset": [
+     615,
+     621
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 16,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{17)}",
+    "offset": [
+     630,
+     636
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 17,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_2",
+    "kind": "superscript",
+    "sentence": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "raw": "抗体型膜性腎症もこの機序である  ^{11)} 。この膜性腎症は，遺伝的に NEP を欠損する母親が NEP を持つ児を妊娠した場合に胎児期より発症するもので，母体中の抗 NEP 抗体が児のポドサイトの NEP 抗原に反応して in situ IC を形成するものである。一方，BSA 腎炎は当初 circulating IC deposition 説と考えられていたが  ^{12)} ，その後，Adler らの研究により，まず，陽性荷電の BSA が糸球体係蹄の上皮下に結合し（planted antigen），その後に抗体が結合して IC を形成することが明らかとなった  ^{13)} 。これは in situ IC formation 説の亜型で，planted antigen による in situ IC formation である  ^{14)} 。彼らはこのことを in vivo の実験に加え，摘出腎（ex vivo）の抗体灌流実験でも証明し，さらに，陽性荷電物質の protamine sulfate の投与により，IC 形成が抑制されることを示した。すなわち，外因性の抗原が上皮下に IC を形成するためには，抗原の分子サイズ（GBM を通過できる）と荷電が重要と結論している  ^{13)} 。Planted antigen によるヒトの膜性腎症の例として，B 型肝炎  ^{15)} ，慢性甲状腺炎  ^{16)} ，バセドウ病  ^{17)} ならびに MPO-ANCA 関連腎炎  ^{18)} に合併する膜性腎症などがあ\n診断病理 2025, 42 (2)",
+    "citation_text": "^{18)}",
+    "offset": [
+     657,
+     663
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 18,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_3",
+    "kind": "superscript",
+    "sentence": "ヒトの特発性膜性腎症の原因抗原の最初の発見は,前述したように2002年にDebiecらが報告した新生児膜性腎症のNEPである  ^{11)} 。しかし,この腎炎は特殊例であり,その他の大部分の特発性膜性腎症の原因は依然として不明であった。",
+    "raw": "ヒトの特発性膜性腎症の原因抗原の最初の発見は,前述したように2002年にDebiecらが報告した新生児膜性腎症のNEPである  ^{11)} 。しかし,この腎炎は特殊例であり,その他の大部分の特発性膜性腎症の原因は依然として不明であった。",
+    "citation_text": "^{11)}",
+    "offset": [
+     64,
+     70
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 11,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "2009年にBeckらは膜性腎症患者37名の血清と反応する185kDの糸球体由来の抗原蛋白を同定した  ^{1)} 。彼らの手法は，腎移植グラフトから抽出した糸球体蛋白成分をウエスタンブロットで膜性腎症患者の血清と反応させ，185kDのバンドを確認し，その部分のゲルを切り出して質量分析法で蛋白解析を行うものであった。いくつかのペプチドリストからPLA2Rを候補に絞り，PLA2R抗体や遺伝子情報から複製したPLA2R（rPLA2R）を用いて，原因抗原がPLA2Rであることを突き止めた。さらに彼らは，共焦点レーザー顕微鏡でポドサイト上のPLA2Rの局在や沈着したIgG4との共局在を確認している。特発性膜性腎症のおよそ70%の患者でこの抗PLA2R抗体が存在し，そのサブクラスが主にIgG4であることも明らかにした。この歴史的な発見の背景には，質量分析法によるプロテオミクス技術の進歩が大きい。2014年には，同グループが同じ手法を用いて，特発性膜性腎症の第2の抗原としてthrombospondin type-1 domain-containing 7A（THSD7A）を報告した  ^{19)} 。",
+    "raw": "2009年にBeckらは膜性腎症患者37名の血清と反応する185kDの糸球体由来の抗原蛋白を同定した  ^{1)} 。彼らの手法は，腎移植グラフトから抽出した糸球体蛋白成分をウエスタンブロットで膜性腎症患者の血清と反応させ，185kDのバンドを確認し，その部分のゲルを切り出して質量分析法で蛋白解析を行うものであった。いくつかのペプチドリストからPLA2Rを候補に絞り，PLA2R抗体や遺伝子情報から複製したPLA2R（rPLA2R）を用いて，原因抗原がPLA2Rであることを突き止めた。さらに彼らは，共焦点レーザー顕微鏡でポドサイト上のPLA2Rの局在や沈着したIgG4との共局在を確認している。特発性膜性腎症のおよそ70%の患者でこの抗PLA2R抗体が存在し，そのサブクラスが主にIgG4であることも明らかにした。この歴史的な発見の背景には，質量分析法によるプロテオミクス技術の進歩が大きい。2014年には，同グループが同じ手法を用いて，特発性膜性腎症の第2の抗原としてthrombospondin type-1 domain-containing 7A（THSD7A）を報告した  ^{19)} 。",
+    "citation_text": "^{1)}",
+    "offset": [
+     52,
+     57
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 1,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "2009年にBeckらは膜性腎症患者37名の血清と反応する185kDの糸球体由来の抗原蛋白を同定した  ^{1)} 。彼らの手法は，腎移植グラフトから抽出した糸球体蛋白成分をウエスタンブロットで膜性腎症患者の血清と反応させ，185kDのバンドを確認し，その部分のゲルを切り出して質量分析法で蛋白解析を行うものであった。いくつかのペプチドリストからPLA2Rを候補に絞り，PLA2R抗体や遺伝子情報から複製したPLA2R（rPLA2R）を用いて，原因抗原がPLA2Rであることを突き止めた。さらに彼らは，共焦点レーザー顕微鏡でポドサイト上のPLA2Rの局在や沈着したIgG4との共局在を確認している。特発性膜性腎症のおよそ70%の患者でこの抗PLA2R抗体が存在し，そのサブクラスが主にIgG4であることも明らかにした。この歴史的な発見の背景には，質量分析法によるプロテオミクス技術の進歩が大きい。2014年には，同グループが同じ手法を用いて，特発性膜性腎症の第2の抗原としてthrombospondin type-1 domain-containing 7A（THSD7A）を報告した  ^{19)} 。",
+    "raw": "2009年にBeckらは膜性腎症患者37名の血清と反応する185kDの糸球体由来の抗原蛋白を同定した  ^{1)} 。彼らの手法は，腎移植グラフトから抽出した糸球体蛋白成分をウエスタンブロットで膜性腎症患者の血清と反応させ，185kDのバンドを確認し，その部分のゲルを切り出して質量分析法で蛋白解析を行うものであった。いくつかのペプチドリストからPLA2Rを候補に絞り，PLA2R抗体や遺伝子情報から複製したPLA2R（rPLA2R）を用いて，原因抗原がPLA2Rであることを突き止めた。さらに彼らは，共焦点レーザー顕微鏡でポドサイト上のPLA2Rの局在や沈着したIgG4との共局在を確認している。特発性膜性腎症のおよそ70%の患者でこの抗PLA2R抗体が存在し，そのサブクラスが主にIgG4であることも明らかにした。この歴史的な発見の背景には，質量分析法によるプロテオミクス技術の進歩が大きい。2014年には，同グループが同じ手法を用いて，特発性膜性腎症の第2の抗原としてthrombospondin type-1 domain-containing 7A（THSD7A）を報告した  ^{19)} 。",
+    "citation_text": "^{19)}",
+    "offset": [
+     494,
+     500
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 19,
+      "uid": "u7_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{20} $",
+    "offset": [
+     121,
+     130
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{21} $",
+    "offset": [
+     157,
+     166
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 19,
+      "num": 21,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{22} $",
+    "offset": [
+     221,
+     230
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 20,
+      "num": 22,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{23} $",
+    "offset": [
+     320,
+     329
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 21,
+      "num": 23,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{24} $",
+    "offset": [
+     353,
+     362
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 22,
+      "num": 24,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{25} $",
+    "offset": [
+     387,
+     396
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 23,
+      "num": 25,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{26} $",
+    "offset": [
+     433,
+     442
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 24,
+      "num": 26,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "superscript",
+    "sentence": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "raw": "その後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション（LMD）を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法（LMD-LCMS/MS 法）が提唱されると $ ^{20} $，まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。",
+    "citation_text": "$ ^{27} $",
+    "offset": [
+     515,
+     524
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 25,
+      "num": 27,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_8",
+    "kind": "superscript",
+    "sentence": "これに対して，ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は，例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は，分子量がそれぞれ86kDと82kDのheterodimer型蛋白で，小胞体やゴルジ装置の膜に存在する膜貫通型の他，分泌型も存在する。腎臓ではポドサイトに局在し，GBMの基質成分であるヘパラン硫酸（HS）分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として，①抗体検出キットに用いられている抗原が複製蛋白であるため，患者の自己抗体が結合するエピトープが欠如している（検出手法上の問題），②血中の自己抗体の濃度が低い，もしくは，すみやかに抗原に吸着されている（sink effect），③原因抗原ではない可能性などを考察している  ^{26)} 。③については，その続報の論文で，EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し，EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて，上皮下のICを包み込む（coating）ことで，ICが惹起する炎症反応（細胞浸潤，補体活性化，サイトカイン産生）を抑制し，腎炎の進展を抑制していると推察している  ^{28)} 。すなわち，EXT1/EXT2はICの原因抗原ではなく，二次的にICに結合する分子であるとの考えであるが，今後さらなる検討が必要である。",
+    "raw": "これに対して，ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は，例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は，分子量がそれぞれ86kDと82kDのheterodimer型蛋白で，小胞体やゴルジ装置の膜に存在する膜貫通型の他，分泌型も存在する。腎臓ではポドサイトに局在し，GBMの基質成分であるヘパラン硫酸（HS）分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として，①抗体検出キットに用いられている抗原が複製蛋白であるため，患者の自己抗体が結合するエピトープが欠如している（検出手法上の問題），②血中の自己抗体の濃度が低い，もしくは，すみやかに抗原に吸着されている（sink effect），③原因抗原ではない可能性などを考察している  ^{26)} 。③については，その続報の論文で，EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し，EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて，上皮下のICを包み込む（coating）ことで，ICが惹起する炎症反応（細胞浸潤，補体活性化，サイトカイン産生）を抑制し，腎炎の進展を抑制していると推察している  ^{28)} 。すなわち，EXT1/EXT2はICの原因抗原ではなく，二次的にICに結合する分子であるとの考えであるが，今後さらなる検討が必要である。",
+    "citation_text": "^{26)}",
+    "offset": [
+     76,
+     82
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 24,
+      "num": 26,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_8",
+    "kind": "superscript",
+    "sentence": "これに対して，ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は，例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は，分子量がそれぞれ86kDと82kDのheterodimer型蛋白で，小胞体やゴルジ装置の膜に存在する膜貫通型の他，分泌型も存在する。腎臓ではポドサイトに局在し，GBMの基質成分であるヘパラン硫酸（HS）分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として，①抗体検出キットに用いられている抗原が複製蛋白であるため，患者の自己抗体が結合するエピトープが欠如している（検出手法上の問題），②血中の自己抗体の濃度が低い，もしくは，すみやかに抗原に吸着されている（sink effect），③原因抗原ではない可能性などを考察している  ^{26)} 。③については，その続報の論文で，EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し，EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて，上皮下のICを包み込む（coating）ことで，ICが惹起する炎症反応（細胞浸潤，補体活性化，サイトカイン産生）を抑制し，腎炎の進展を抑制していると推察している  ^{28)} 。すなわち，EXT1/EXT2はICの原因抗原ではなく，二次的にICに結合する分子であるとの考えであるが，今後さらなる検討が必要である。",
+    "raw": "これに対して，ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は，例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は，分子量がそれぞれ86kDと82kDのheterodimer型蛋白で，小胞体やゴルジ装置の膜に存在する膜貫通型の他，分泌型も存在する。腎臓ではポドサイトに局在し，GBMの基質成分であるヘパラン硫酸（HS）分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として，①抗体検出キットに用いられている抗原が複製蛋白であるため，患者の自己抗体が結合するエピトープが欠如している（検出手法上の問題），②血中の自己抗体の濃度が低い，もしくは，すみやかに抗原に吸着されている（sink effect），③原因抗原ではない可能性などを考察している  ^{26)} 。③については，その続報の論文で，EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し，EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて，上皮下のICを包み込む（coating）ことで，ICが惹起する炎症反応（細胞浸潤，補体活性化，サイトカイン産生）を抑制し，腎炎の進展を抑制していると推察している  ^{28)} 。すなわち，EXT1/EXT2はICの原因抗原ではなく，二次的にICに結合する分子であるとの考えであるが，今後さらなる検討が必要である。",
+    "citation_text": "^{26)}",
+    "offset": [
+     431,
+     437
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 24,
+      "num": 26,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_8",
+    "kind": "superscript",
+    "sentence": "これに対して，ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は，例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は，分子量がそれぞれ86kDと82kDのheterodimer型蛋白で，小胞体やゴルジ装置の膜に存在する膜貫通型の他，分泌型も存在する。腎臓ではポドサイトに局在し，GBMの基質成分であるヘパラン硫酸（HS）分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として，①抗体検出キットに用いられている抗原が複製蛋白であるため，患者の自己抗体が結合するエピトープが欠如している（検出手法上の問題），②血中の自己抗体の濃度が低い，もしくは，すみやかに抗原に吸着されている（sink effect），③原因抗原ではない可能性などを考察している  ^{26)} 。③については，その続報の論文で，EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し，EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて，上皮下のICを包み込む（coating）ことで，ICが惹起する炎症反応（細胞浸潤，補体活性化，サイトカイン産生）を抑制し，腎炎の進展を抑制していると推察している  ^{28)} 。すなわち，EXT1/EXT2はICの原因抗原ではなく，二次的にICに結合する分子であるとの考えであるが，今後さらなる検討が必要である。",
+    "raw": "これに対して，ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は，例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は，分子量がそれぞれ86kDと82kDのheterodimer型蛋白で，小胞体やゴルジ装置の膜に存在する膜貫通型の他，分泌型も存在する。腎臓ではポドサイトに局在し，GBMの基質成分であるヘパラン硫酸（HS）分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として，①抗体検出キットに用いられている抗原が複製蛋白であるため，患者の自己抗体が結合するエピトープが欠如している（検出手法上の問題），②血中の自己抗体の濃度が低い，もしくは，すみやかに抗原に吸着されている（sink effect），③原因抗原ではない可能性などを考察している  ^{26)} 。③については，その続報の論文で，EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し，EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて，上皮下のICを包み込む（coating）ことで，ICが惹起する炎症反応（細胞浸潤，補体活性化，サイトカイン産生）を抑制し，腎炎の進展を抑制していると推察している  ^{28)} 。すなわち，EXT1/EXT2はICの原因抗原ではなく，二次的にICに結合する分子であるとの考えであるが，今後さらなる検討が必要である。",
+    "citation_text": "^{28)}",
+    "offset": [
+     607,
+     613
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 26,
+      "num": 28,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_3",
+    "kind": "superscript",
+    "sentence": "PLA2R と THSD7A は, どちらも分子量の大きい長鎖状の細胞外ドメインを有している膜結合型蛋白である  ^{34)} 。この長い細胞外ドメイン鎖には抗体が結合しやすく (capping), IC が形成されると脱落 (shedding) しやすい。脱落した IC はポドサイト直下の基底膜内に凝集し, 上皮下沈着物を形成する。抗体を血中に投与して惹起する passive Heymann 腎炎モデルでは, 抗体投与後 15 分でポドサイト膜の coated pit やスリット膜の近傍に沈着物の形成が始まり, 1 時間～1 日後にはそのサイズが増大し, GBM 練密層内まで拡大することが分かっている  ^{35)} 。",
+    "raw": "PLA2R と THSD7A は, どちらも分子量の大きい長鎖状の細胞外ドメインを有している膜結合型蛋白である  ^{34)} 。この長い細胞外ドメイン鎖には抗体が結合しやすく (capping), IC が形成されると脱落 (shedding) しやすい。脱落した IC はポドサイト直下の基底膜内に凝集し, 上皮下沈着物を形成する。抗体を血中に投与して惹起する passive Heymann 腎炎モデルでは, 抗体投与後 15 分でポドサイト膜の coated pit やスリット膜の近傍に沈着物の形成が始まり, 1 時間～1 日後にはそのサイズが増大し, GBM 練密層内まで拡大することが分かっている  ^{35)} 。",
+    "citation_text": "^{34)}",
+    "offset": [
+     57,
+     63
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 32,
+      "num": 34,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_3",
+    "kind": "superscript",
+    "sentence": "PLA2R と THSD7A は, どちらも分子量の大きい長鎖状の細胞外ドメインを有している膜結合型蛋白である  ^{34)} 。この長い細胞外ドメイン鎖には抗体が結合しやすく (capping), IC が形成されると脱落 (shedding) しやすい。脱落した IC はポドサイト直下の基底膜内に凝集し, 上皮下沈着物を形成する。抗体を血中に投与して惹起する passive Heymann 腎炎モデルでは, 抗体投与後 15 分でポドサイト膜の coated pit やスリット膜の近傍に沈着物の形成が始まり, 1 時間～1 日後にはそのサイズが増大し, GBM 練密層内まで拡大することが分かっている  ^{35)} 。",
+    "raw": "PLA2R と THSD7A は, どちらも分子量の大きい長鎖状の細胞外ドメインを有している膜結合型蛋白である  ^{34)} 。この長い細胞外ドメイン鎖には抗体が結合しやすく (capping), IC が形成されると脱落 (shedding) しやすい。脱落した IC はポドサイト直下の基底膜内に凝集し, 上皮下沈着物を形成する。抗体を血中に投与して惹起する passive Heymann 腎炎モデルでは, 抗体投与後 15 分でポドサイト膜の coated pit やスリット膜の近傍に沈着物の形成が始まり, 1 時間～1 日後にはそのサイズが増大し, GBM 練密層内まで拡大することが分かっている  ^{35)} 。",
+    "citation_text": "^{35)}",
+    "offset": [
+     307,
+     313
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 33,
+      "num": 35,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "さらに，長い細胞外ドメインでは，抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し，新たな抗原エピトープを表出して，別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって，原因抗原の複数のエピトープに抗体が結合し，補体活性化や炎症細胞浸潤，サイトカイン産生などを増強する。このことが，膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また，PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり，PLA2R 抗体と THSD7A 抗体が共陽性となり，自己免疫反応が強化されることも報告されている  ^{38)} 。",
+    "raw": "さらに，長い細胞外ドメインでは，抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し，新たな抗原エピトープを表出して，別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって，原因抗原の複数のエピトープに抗体が結合し，補体活性化や炎症細胞浸潤，サイトカイン産生などを増強する。このことが，膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また，PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり，PLA2R 抗体と THSD7A 抗体が共陽性となり，自己免疫反応が強化されることも報告されている  ^{38)} 。",
+    "citation_text": "^{36)}",
+    "offset": [
+     83,
+     89
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 34,
+      "num": 36,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "さらに，長い細胞外ドメインでは，抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し，新たな抗原エピトープを表出して，別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって，原因抗原の複数のエピトープに抗体が結合し，補体活性化や炎症細胞浸潤，サイトカイン産生などを増強する。このことが，膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また，PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり，PLA2R 抗体と THSD7A 抗体が共陽性となり，自己免疫反応が強化されることも報告されている  ^{38)} 。",
+    "raw": "さらに，長い細胞外ドメインでは，抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し，新たな抗原エピトープを表出して，別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって，原因抗原の複数のエピトープに抗体が結合し，補体活性化や炎症細胞浸潤，サイトカイン産生などを増強する。このことが，膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また，PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり，PLA2R 抗体と THSD7A 抗体が共陽性となり，自己免疫反応が強化されることも報告されている  ^{38)} 。",
+    "citation_text": "^{37)}",
+    "offset": [
+     228,
+     234
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 35,
+      "num": 37,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "さらに，長い細胞外ドメインでは，抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し，新たな抗原エピトープを表出して，別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって，原因抗原の複数のエピトープに抗体が結合し，補体活性化や炎症細胞浸潤，サイトカイン産生などを増強する。このことが，膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また，PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり，PLA2R 抗体と THSD7A 抗体が共陽性となり，自己免疫反応が強化されることも報告されている  ^{38)} 。",
+    "raw": "さらに，長い細胞外ドメインでは，抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し，新たな抗原エピトープを表出して，別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって，原因抗原の複数のエピトープに抗体が結合し，補体活性化や炎症細胞浸潤，サイトカイン産生などを増強する。このことが，膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また，PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり，PLA2R 抗体と THSD7A 抗体が共陽性となり，自己免疫反応が強化されることも報告されている  ^{38)} 。",
+    "citation_text": "^{38)}",
+    "offset": [
+     325,
+     331
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 36,
+      "num": 38,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "superscript",
+    "sentence": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "raw": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "citation_text": "^{39)}",
+    "offset": [
+     40,
+     46
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 37,
+      "num": 39,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "superscript",
+    "sentence": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "raw": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "citation_text": "^{40)}",
+    "offset": [
+     63,
+     69
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 38,
+      "num": 40,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "superscript",
+    "sentence": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "raw": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "citation_text": "^{41)}",
+    "offset": [
+     108,
+     114
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 39,
+      "num": 41,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "superscript",
+    "sentence": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "raw": "一方，膜性腎症患者の血中には，aldose reductase や SOD2  ^{39)} ，alpha-enolase  ^{40)} など，ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は，ポドサイト細胞膜抗原を first antigen と呼ぶのに対し，second wave antigen と呼ばれ，自己免疫反応が拡大・増強する現象と考えられている。臨床的にも，これらの細胞質抗原に対する抗体が検出されると，疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで，別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり，自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。",
+    "citation_text": "^{42)}",
+    "offset": [
+     268,
+     274
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 40,
+      "num": 42,
+      "uid": "u8_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_6",
+    "kind": "superscript",
+    "sentence": "IgG4 サブクラスの特性と IgG4 関連免疫疾患\n膜性腎症で糸球体に沈着する IgG は血中の自己抗体であり，その主要なサブクラスは IgG4 である。したがって，膜性腎症は IgG4 型の自己抗体を特徴とする疾患であり，最近提唱されている IgG4 関連自己免疫疾患（IgG4-associated autoimmune disease：IgG4-AID）の一つと位置付けられる  ^{4)} 。IgG4-AID の代表的な疾患は，抗 muscle-specific tyrosine kinase（MuSK）抗体による重症筋無力症，抗 desmoglein 抗体による尋常性および落葉性天疱瘡，ランビエ絞輪部に対する自己抗体による末梢神経症（nodopathy），抗 ADAMTS13 抗体による後天性血栓性血小板減少性紫斑病（thrombotic thrombocytopenic purpura：TTP）などがある。これらの疾患の発症機序や病態を考えるうえで，IgG4 の特性について理解することが重要である。",
+    "raw": "IgG4 サブクラスの特性と IgG4 関連免疫疾患\n膜性腎症で糸球体に沈着する IgG は血中の自己抗体であり，その主要なサブクラスは IgG4 である。したがって，膜性腎症は IgG4 型の自己抗体を特徴とする疾患であり，最近提唱されている IgG4 関連自己免疫疾患（IgG4-associated autoimmune disease：IgG4-AID）の一つと位置付けられる  ^{4)} 。IgG4-AID の代表的な疾患は，抗 muscle-specific tyrosine kinase（MuSK）抗体による重症筋無力症，抗 desmoglein 抗体による尋常性および落葉性天疱瘡，ランビエ絞輪部に対する自己抗体による末梢神経症（nodopathy），抗 ADAMTS13 抗体による後天性血栓性血小板減少性紫斑病（thrombotic thrombocytopenic purpura：TTP）などがある。これらの疾患の発症機序や病態を考えるうえで，IgG4 の特性について理解することが重要である。",
+    "citation_text": "^{4)}",
+    "offset": [
+     194,
+     199
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 13,
+      "num": 4,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_0",
+    "kind": "superscript",
+    "sentence": "体であり，その主要なサブクラスはIgG4である。したがって，膜性腎症はIgG4型の自己抗体を特徴とする疾患であり，最近提唱されているIgG4関連自己免疫疾患（IgG4-associated autoimmune disease: IgG4-AID）の一つと位置付けられる $ ^{4} $。IgG4-AIDの代表的な疾患は，抗muscle-specific tyrosine kinase（MuSK）抗体による重症筋無力症，抗desmoglein抗体による尋常性および落葉性天疱瘡，ランビエ絞輪部に対する自己抗体による末梢神経症（nodopathy），抗ADAMTS13抗体による後天性血栓性血小板減少性紫斑病（thrombotic thrombocytopenic purpura: TTP）などがある。これらの疾患の発症機序や病態を考えるうえで，IgG4の特性について理解することが重要である。",
+    "raw": "体であり，その主要なサブクラスはIgG4である。したがって，膜性腎症はIgG4型の自己抗体を特徴とする疾患であり，最近提唱されているIgG4関連自己免疫疾患（IgG4-associated autoimmune disease: IgG4-AID）の一つと位置付けられる $ ^{4} $。IgG4-AIDの代表的な疾患は，抗muscle-specific tyrosine kinase（MuSK）抗体による重症筋無力症，抗desmoglein抗体による尋常性および落葉性天疱瘡，ランビエ絞輪部に対する自己抗体による末梢神経症（nodopathy），抗ADAMTS13抗体による後天性血栓性血小板減少性紫斑病（thrombotic thrombocytopenic purpura: TTP）などがある。これらの疾患の発症機序や病態を考えるうえで，IgG4の特性について理解することが重要である。",
+    "citation_text": "$ ^{4} $",
+    "offset": [
+     136,
+     144
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 13,
+      "num": 4,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_3",
+    "kind": "superscript",
+    "sentence": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "raw": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "citation_text": "^{43)}",
+    "offset": [
+     133,
+     139
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 44,
+      "num": 43,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_3",
+    "kind": "superscript",
+    "sentence": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "raw": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "citation_text": "^{43)}",
+    "offset": [
+     198,
+     204
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 44,
+      "num": 43,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_3",
+    "kind": "superscript",
+    "sentence": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "raw": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "citation_text": "^{44)}",
+    "offset": [
+     313,
+     319
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 45,
+      "num": 44,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_3",
+    "kind": "superscript",
+    "sentence": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "raw": "IgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。",
+    "citation_text": "^{45)}",
+    "offset": [
+     395,
+     401
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 46,
+      "num": 45,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "superscript",
+    "sentence": "一方，IgG4 関連自己免疫疾患とは別の疾患概念として，IgG4 関連疾患（IgG4-related disease：IgG4-RD）がある。この疾患は，唾液腺や涙腺，膵臓，腎臓などに IgG4 産生型形質細胞が浸潤し，線維化による臓器障害をもたらす炎症性疾患である。この IgG4-RD に膜性腎症を合併した症例の報告はあるが  ^{48)} ，IgG4-RD と膜性腎症などの IgG4-AID との関連性についてはよく分かっていない  ^{46)} 。IgG4 が持つ免疫抑制作用と免疫賦活作用の両価性が，これらの疾患群の病態や進展にどのような役割を担っているのか，今後の解明が待たれる。",
+    "raw": "一方，IgG4 関連自己免疫疾患とは別の疾患概念として，IgG4 関連疾患（IgG4-related disease：IgG4-RD）がある。この疾患は，唾液腺や涙腺，膵臓，腎臓などに IgG4 産生型形質細胞が浸潤し，線維化による臓器障害をもたらす炎症性疾患である。この IgG4-RD に膜性腎症を合併した症例の報告はあるが  ^{48)} ，IgG4-RD と膜性腎症などの IgG4-AID との関連性についてはよく分かっていない  ^{46)} 。IgG4 が持つ免疫抑制作用と免疫賦活作用の両価性が，これらの疾患群の病態や進展にどのような役割を担っているのか，今後の解明が待たれる。",
+    "citation_text": "^{48)}",
+    "offset": [
+     166,
+     172
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 41,
+      "num": 48,
+      "uid": "u9_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "superscript",
+    "sentence": "一方，IgG4 関連自己免疫疾患とは別の疾患概念として，IgG4 関連疾患（IgG4-related disease：IgG4-RD）がある。この疾患は，唾液腺や涙腺，膵臓，腎臓などに IgG4 産生型形質細胞が浸潤し，線維化による臓器障害をもたらす炎症性疾患である。この IgG4-RD に膜性腎症を合併した症例の報告はあるが  ^{48)} ，IgG4-RD と膜性腎症などの IgG4-AID との関連性についてはよく分かっていない  ^{46)} 。IgG4 が持つ免疫抑制作用と免疫賦活作用の両価性が，これらの疾患群の病態や進展にどのような役割を担っているのか，今後の解明が待たれる。",
+    "raw": "一方，IgG4 関連自己免疫疾患とは別の疾患概念として，IgG4 関連疾患（IgG4-related disease：IgG4-RD）がある。この疾患は，唾液腺や涙腺，膵臓，腎臓などに IgG4 産生型形質細胞が浸潤し，線維化による臓器障害をもたらす炎症性疾患である。この IgG4-RD に膜性腎症を合併した症例の報告はあるが  ^{48)} ，IgG4-RD と膜性腎症などの IgG4-AID との関連性についてはよく分かっていない  ^{46)} 。IgG4 が持つ免疫抑制作用と免疫賦活作用の両価性が，これらの疾患群の病態や進展にどのような役割を担っているのか，今後の解明が待たれる。",
+    "citation_text": "^{46)}",
+    "offset": [
+     221,
+     227
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 47,
+      "num": 46,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_5",
+    "kind": "superscript",
+    "sentence": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "raw": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "citation_text": "^{43)}",
+    "offset": [
+     174,
+     180
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 44,
+      "num": 43,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_5",
+    "kind": "superscript",
+    "sentence": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "raw": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "citation_text": "^{46)}",
+    "offset": [
+     270,
+     276
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 47,
+      "num": 46,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_5",
+    "kind": "superscript",
+    "sentence": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "raw": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "citation_text": "^{43)}",
+    "offset": [
+     365,
+     371
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 44,
+      "num": 43,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_5",
+    "kind": "superscript",
+    "sentence": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "raw": "IgG4 は基本的に免疫学的には不活性（inactive）で，補体活性化能も低く，抑制性の免疫グロブリンと考えられている。その理由としては，重鎖の CH3 領域がフレキシブルなため Y 型，T 型，λ 型など多彩な形態をとること，H 鎖間の結合性が低く半量体になりやすいこと，異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は，Fragment-antigen binding (Fab)-arm exchange と呼ばれ，IgG4 の最も重要な特性である  ^{46)} 。さらに，IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく，免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方，最近，PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて，その部分に mannose binding lectin (MBL) が結合しやすく，MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され，膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。",
+    "citation_text": "^{47)}",
+    "offset": [
+     612,
+     618
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 48,
+      "num": 47,
+      "uid": "u9_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_7",
+    "kind": "superscript",
+    "sentence": "最近，環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で，大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として，大気汚染物質であるparticulate matter＜2.5 mm（PM2.5）が肺を傷害することで，肺胞上皮由来のPLA2R分子が放出され，その慢性的な刺激がPLA2Rに対する自己抗体を誘導し，膜性腎症を発症すると推論している  ^{50)} 。また，フランスのCremoniらは，膜性腎症が建設業従事者に多く，アスベスト，塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては，今後注意深く観察していく必要がある。",
+    "raw": "最近，環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で，大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として，大気汚染物質であるparticulate matter＜2.5 mm（PM2.5）が肺を傷害することで，肺胞上皮由来のPLA2R分子が放出され，その慢性的な刺激がPLA2Rに対する自己抗体を誘導し，膜性腎症を発症すると推論している  ^{50)} 。また，フランスのCremoniらは，膜性腎症が建設業従事者に多く，アスベスト，塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては，今後注意深く観察していく必要がある。",
+    "citation_text": "^{49)}",
+    "offset": [
+     114,
+     120
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 42,
+      "num": 49,
+      "uid": "u9_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_7",
+    "kind": "superscript",
+    "sentence": "最近，環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で，大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として，大気汚染物質であるparticulate matter＜2.5 mm（PM2.5）が肺を傷害することで，肺胞上皮由来のPLA2R分子が放出され，その慢性的な刺激がPLA2Rに対する自己抗体を誘導し，膜性腎症を発症すると推論している  ^{50)} 。また，フランスのCremoniらは，膜性腎症が建設業従事者に多く，アスベスト，塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては，今後注意深く観察していく必要がある。",
+    "raw": "最近，環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で，大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として，大気汚染物質であるparticulate matter＜2.5 mm（PM2.5）が肺を傷害することで，肺胞上皮由来のPLA2R分子が放出され，その慢性的な刺激がPLA2Rに対する自己抗体を誘導し，膜性腎症を発症すると推論している  ^{50)} 。また，フランスのCremoniらは，膜性腎症が建設業従事者に多く，アスベスト，塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては，今後注意深く観察していく必要がある。",
+    "citation_text": "^{50)}",
+    "offset": [
+     247,
+     253
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 43,
+      "num": 50,
+      "uid": "u9_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_7",
+    "kind": "superscript",
+    "sentence": "最近，環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で，大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として，大気汚染物質であるparticulate matter＜2.5 mm（PM2.5）が肺を傷害することで，肺胞上皮由来のPLA2R分子が放出され，その慢性的な刺激がPLA2Rに対する自己抗体を誘導し，膜性腎症を発症すると推論している  ^{50)} 。また，フランスのCremoniらは，膜性腎症が建設業従事者に多く，アスベスト，塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては，今後注意深く観察していく必要がある。",
+    "raw": "最近，環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で，大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として，大気汚染物質であるparticulate matter＜2.5 mm（PM2.5）が肺を傷害することで，肺胞上皮由来のPLA2R分子が放出され，その慢性的な刺激がPLA2Rに対する自己抗体を誘導し，膜性腎症を発症すると推論している  ^{50)} 。また，フランスのCremoniらは，膜性腎症が建設業従事者に多く，アスベスト，塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては，今後注意深く観察していく必要がある。",
+    "citation_text": "^{50)}",
+    "offset": [
+     323,
+     329
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 43,
+      "num": 50,
+      "uid": "u9_1"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "citations_unresolved",
+    "references_incomplete"
+   ],
+   "checked": true
+  },
+  "quality_flags": [
+   "citations_unresolved",
+   "references_incomplete"
+  ],
+  "keywords_auto": [
+   "抗原",
+   "膜性",
+   "腎症",
+   "抗体",
+   "原因",
+   "自己",
+   "疾患",
+   "免疫"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 53,
+   "unresolved": 1,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "昭和医科大学医学部解剖学講座顕微解剖学部門",
+   "Department of Anatomy, Showa Medical University School of Medicine"
+  ],
+  "keywords_normalized": [
+   "抗原",
+   "膜性",
+   "腎症",
+   "抗体",
+   "原因",
+   "自己",
+   "疾患",
+   "免疫"
+  ],
+  "normalized_body": "Kazuho Honda, Dedong Kang, and Kunio Kawanishi\nDepartment of Anatomy, Showa Medical University School of Medicine\n\nKey words: podocyte antigen, in situ IC formation, LMD-LCMS/MS, IgG subclass, IgG4 related autoimmune disease <Abstract>\nMembranous nephropathy is an immune disease in which immune complexes are deposited under the glomerular epithelium, damaging the filtration barrier and resulting in severe proteinuria. Recently, a new technology called laser microdissection-liquid chromatography mass spectrometry (LMD-LCMS/MS) has been applied to pathological tissue sections, revealing the causative antigens of this disease. As a result, many causative antigens, including phospholipase A2 receptor (PLA2R), which is found in 70% of membranous nephropathy cases, have been identified as proteins expressed in glomerular podocytes. Corresponding autoantibodies are detected in the blood, leading to the understanding that membranous nephropathy is an autoimmune disease targeting podocytes. In addition, since the autoantibody subclass is IgG4, this disease can be considered an IgG4-related autoimmune disease. Membranous nephropathy was previously classified as idiopathic or secondary, but with the identification of causative antigens, it is now classified based on the specific antigen involved. The elucidation of the pathogenesis and selection of treatment strategies have begun based on the causative antigen and the characteristic IgG4 immune response in membranous nephropathy.\n\n本田 一穂 康 徳東 川西 邦夫\n(昭和医科大学医学部解剖学講座顕微解剖学部門)\n\n要旨:膜性腎症は糸球体係蹄壁の上皮下に沈着する免疫複合物が,補体活性化などを介して濾過バリアを傷害し,高度蛋白尿をきたす免疫疾患である。最近,病理組織切片にレーザーマイクロダイセクション・液体クロマトグラフィー・質量分析法 (LMD-LCMS/MS 法) の技術が応用され,この疾患の原因抗原が次々と解明されている。その結果,膜性腎症のおよそ 70% の原因抗原である phospholipase A2 receptor (PLA2R) をはじめ,多くの原因抗原が糸球体足細胞 (ポドサイト) に発現している蛋白であることが明らかとなった。また,血中に対応する自己抗体が検出されることから,膜性腎症はポドサイトに対する自己免疫疾患と理解されている。一方,自己抗体のサブクラスが主として IgG4 であることから,本疾患を IgG4 関連自己免疫疾患の一つととらえることもできる。従来,特発性と続発性に分類されていた膜性腎症は,原因抗原を特定することが診断の要となり,原因抗原と IgG4 免疫応答に基づいた病態の解明と治療の選択が始まっている。\n\n膜性腎症 membranous nephropathy (膜性腎炎 membranous nephritis) は,成人のネフローゼ症候群では,微小変化型ネフローゼ症候群 (minimal change disease) と並び頻度の高い疾患である。糸球体係蹄壁の上皮細胞であるポドサイト (podocyte) 直下に沈着した免疫\n\n2009年に phospholipase A2 receptor (PLA2R) が原因抗原として同定された1)。以来、レーザーマイクロダイセクション・液体クロマトグラフィー・質量分析法 (LMD-LCMS/MS 法) を利用して新規抗原が次々に同定され、現在その数は20種を超えている2,3)。報告された原因抗原の多くは、ポドサイトに発現している蛋白(自己抗原)であり、さらにその抗原に対応する自己抗体が患者の血液中に検出されることから、この疾患はポドサイトに対する自己免疫疾患と理解されるようになった。さらに、この自己抗体は IgG4 サブクラスが主体であることから、膜性腎症は IgG4 関連自己免疫疾患の一つとして注目されている4)。本総説では、これまでに明らかとなった膜性腎症の原因抗原と IgG4 の免疫学的特性についての最近の知見について紹介し、IgG4 関連自己免疫疾患としての膜性腎症の発症メカニズムについて考察する。\n\nSLE, systemic lupus erythematosus; ANCA, anti-neutrophil cytoplasmic antibody; MN, membranous nephropathy; PLA2R, phospholipase A2 receptor; NELL1, neural epidermal growth factor-like 1 protein; THSD7A, thrombospondin type-1 domain-containing 7A; SEMA3B, semaphorin 3B; EXT1/EXT2, exostosin-1/exostosin-2; MPO, myeloperoxidase; NDNF, neuron-derived neurotrophic factor.\n\n膜性腎症の病理診断の要となる所見は,糸球体係蹄壁の上皮側に沈着する IC である。組織学的には, periodic acid methenamine silver (PAM) 染色標本で, 係蹄壁のスパイク形成が観察される (図 1a)。発症早期で, IC が微細であると光顕では確認しづらいが, Masson trichrome (MT) 染色や PAM 染色で, 油浸レンズを用いて ×1,000 の倍率で子細に観察すると, 係蹄壁の上皮側に微細顆粒状の沈着物が同定される (図 1b, c)。また, PAM 染色では, 沈着物による基底膜の欠損孔を点刻像として確認できる (図 1d)。\n\n光顕で検出できない微細な IC の存在は、凍結切片を用いた蛍光抗体法 (immunofluorescence: IF) による IgG や補体成分 (C3, C1q など) の検出で証明できる。さらに、膜性腎症と診断されると、IF で IgG サブクラスや原因抗原を解析する(図2)。そのためには、サブクラスや原因抗原に対する抗体を準備する\n\n必要があるが,一般的な病理検査施設では対応が困難である。免疫染色は,ホルマリン固定パラフィン包埋 (FFPE) 切片を用いた酵素抗体法でも代用できるが,感度や特異性の点で凍結切片の IF に劣る。\n\n1950 年代から始まったウシ血清アルブミン(BSA)腎炎  ^{5)} や Heymann 腎炎  ^{6)} などの実験腎炎モデルの研究から,膜性腎症の IC の形成と沈着の機序として,preformed circulating IC deposition 説と in situ IC formation 説との2つが考えられてきた  ^{7,8)} 。前者は,血中で形成された IC が係蹄壁を通過して上皮下に凝集するもので,ヒトのループス腎炎の IC 沈着の機序である。一方,後者は,抗体が係蹄壁を通過して,ポドサイトに存在する抗原と局所で結合して IC を形成するもので,実験腎炎では,ラット近位尿細管抗原の megalin を免疫して作成する Heymann 腎炎(active 型と passive 型)  ^{9,10)} の IC 沈着の機序である。すなわち,ラットでは megalin がポドサイトに発現しており,抗体がポドサイトの膜抗原に結合し,局所で IC を形成する。膜性腎症の原因抗原の多くがポドサイトに関連する蛋白であることが判明し,ヒトの膜性腎症の多くの機序は in situ IC formation 説で説明される。また,稀な疾患であるが,新生児の抗 neutral endopeptidase(NEP)\n\n電顕では高電子密度沈着物 (electron dense deposit : EDD) として IC を同定する。EDD はポドサイトの細胞膜に接しており,大きさを増すと GBM 基質内に陥入する (図3)。EDD と GBM の所見から膜性腎症の病期 (stage I-IV) が分類される。膜性腎症の診断自体は光顕と IF で可能であるが,電顕により,病期分類の他,沈着物の量や特殊な微細構造,ポドサイト傷害の程度などを評価することは病態の理解に有用である。また,電顕的 stage 分類は基本的に罹病期間を反映するものであり,最近分かってきた原因抗原の種類との関連性はあまりないと思われるが,原因抗原の違いが IC の炎症惹起性や GBM 基質の変化に違いをもたらす可能性があり,今後の検討が必要である。\n\nヒトの特発性膜性腎症の原因抗原の最初の発見は,前述したように2002年にDebiecらが報告した新生児膜性腎症のNEPである  ^{11)} 。しかし,この腎炎は特殊例であり,その他の大部分の特発性膜性腎症の原因は依然として不明であった。\n\n2009年にBeckらは膜性腎症患者37名の血清と反応する185kDの糸球体由来の抗原蛋白を同定した  ^{1)} 。彼らの手法は,腎移植グラフトから抽出した糸球体蛋白成分をウエスタンブロットで膜性腎症患者の血清と反応させ,185kDのバンドを確認し,その部分のゲルを切り出して質量分析法で蛋白解析を行うものであった。いくつかのペプチドリストからPLA2Rを候補に絞り,PLA2R抗体や遺伝子情報から複製したPLA2R(rPLA2R)を用いて,原因抗原がPLA2Rであることを突き止めた。さらに彼らは,共焦点レーザー顕微鏡でポドサイト上のPLA2Rの局在や沈着したIgG4との共局在を確認している。特発性膜性腎症のおよそ70%の患者でこの抗PLA2R抗体が存在し,そのサブクラスが主にIgG4であることも明らかにした。この歴史的な発見の背景には,質量分析法によるプロテオミクス技術の進歩が大きい。2014年には,同グループが同じ手法を用いて,特発性膜性腎症の第2の抗原としてthrombospondin type-1 domain-containing 7A(THSD7A)を報告した  ^{19)} 。\n\nその後、しばらくは新規抗原の発見はなかったが、2008年に病理切片にレーザーマイクロダイセクション(LMD)を行って切離した検体から液体クロマトグラフィーと質量分析法によって蛋白成分を同定する手法(LMD-LCMS/MS 法)が提唱されると $ ^{20} $,まず、アミロイドーシスの前駆蛋白の解析に応用された $ ^{21} $。腎生検においては、Mayo Clinic の Sethi らが、H 鎖アミロイドーシスの前駆蛋白を解析した $ ^{22} $。さらに、彼らはこの手法を原因抗原不明の膜性腎症の腎生検検体に応用し、Neural epidermal growth factor-like 1 protein (NELL-1) $ ^{23} $、Semaphorin 3B (SEMA3B) $ ^{24} $、Protocadherin 7 (PCDH7) $ ^{25} $、Exostosin-1/Exostosin-2 (EXT1/EXT2) $ ^{26} $など新たな原因抗原を次々に同定した。これらの多くは、患者血清中に原因抗原に対する自己抗体が存在し、その抗体価が疾患活動性を表すことも示されている $ ^{27} $。\n\nこれに対して,ループス腎炎などの自己免疫疾患に合併する二次性腎炎のマーカーとして報告されたEXT1/EXT2は,例外的に血中の自己抗体は検出されない  ^{26)} 。EXT1/EXT2は,分子量がそれぞれ86kDと82kDのheterodimer型蛋白で,小胞体やゴルジ装置の膜に存在する膜貫通型の他,分泌型も存在する。腎臓ではポドサイトに局在し,GBMの基質成分であるヘパラン硫酸(HS)分子の糖鎖修飾に関与していると考えられている。このEXT1/EXT2に結合するIgGサブクラスはIgG4ではなくIgG1である。Sethiらは血中に抗EXT1/EXT2抗体が検出されない理由として,1抗体検出キットに用いられている抗原が複製蛋白であるため,患者の自己抗体が結合するエピトープが欠如している(検出手法上の問題),2血中の自己抗体の濃度が低い,もしくは,すみやかに抗原に吸着されている(sink effect),3原因抗原ではない可能性などを考察している  ^{26)} 。3については,その続報の論文で,EXT1/EXT2陽性のループス腎炎の方が臨床的に予後がよいことを報告し,EXT1/EXT2はポドサイトからヘパラン硫酸とともに分泌されて,上皮下のICを包み込む(coating)ことで,ICが惹起する炎症反応(細胞浸潤,補体活性化,サイトカイン産生)を抑制し,腎炎の進展を抑制していると推察している  ^{28)} 。すなわち,EXT1/EXT2はICの原因抗原ではなく,二次的にICに結合する分子であるとの考えであるが,今後さらなる検討が必要である。\n\nない26)。EXT1/EXT2 は、分子量がそれぞれ 86kD と 82kD の heterodimer 型蛋白で、小胞体やゴルジ装置の膜に存在する膜貫通型の他、分泌型も存在する。腎臓ではポドサイトに局在し、GBM の基質成分であるヘパラン硫酸 (HS) 分子の糖鎖修飾に関与していると考えられている。この EXT1/EXT2 に結合する IgG サブクラスは IgG4 ではなく IgG1 である。Sethi らは血中に抗 EXT1/EXT2 抗体が検出されない理由として、1 抗体検出キットに用いられている抗原が複製蛋白であるため、患者の自己抗体が結合するエピトープが欠如している (検出手法上の問題)、2 血中の自己抗体の濃度が低い、もしくは、すみやかに抗原に吸着されている (sink effect)、3 原因抗原ではない可能性などを考察している26)。3 については、その続報の論文で、EXT1/EXT2 陽性のループス腎炎の方が臨床的に予後がよいことを報告し、EXT1/EXT2 はポドサイトからヘパラン硫酸とともに分泌されて、上皮下の IC を包み込む (coating) ことで、IC が惹起する炎症反応 (細胞浸潤、補体活性化、サイトカイン産生) を抑制し、腎炎の進展を抑制していると推察している28)。すなわち、EXT1/EXT2 は IC の原因抗原ではなく、二次的に IC に結合する分子であるとの考えであるが、今後さらなる検討が必要である。\n\nこのように原因抗原が判明したことから,膜性腎症の分類は,従来の特発性と続発性に分けるものから,原因抗原によるものへと進化している。診断名は同定された原因抗原名を冠して,「PLA2R 関連(-associated)膜性腎症」のように表記される。これまで述べた通り,特発性膜性腎症の抗原は,PLA2R と THSD7A の他,NELL-1,SEMA3A,PCDH7 などの多数が同定されているが,この中には,後述するように THSD7A や NELL-1 のように悪性腫瘍や薬剤に関連するものがあったり,PLA2R が陽性でも SLE などが背景にあったりするので,原因抗原によって特発性と続発性を区別することも難しい。\n\n原に基づいて疾患を分類し,それぞれの臨床病理学的特徴を明らかにすることによって,各抗原をめぐる自己免疫現象の発症機序を考えていくことが重要であろう。\n\nPLA2R, phospholipase A2 receptor; THSD7A, thrombospondin type-1 domain-containing 7A; NELL1, neural epidermal growth factor-like 1 protein; SEMA3B, semaphorin 3B; PCDH7, protocadherin 7; EXT1/EXT2, exostosin 1/exostosin 2; NCAM1, neural cell adhesion molecule; CNTN1, contactin-1; FAT1, protocadherin FAT1; NDNF, neuron-derived neurotrophic factor; PCSK6, proprotein convertase subtilisin/kexin type 6; SLE, systemic lupus erythematodes; CIDP, chronic inflammatory demyelinating polyneuropathy; HSCT, hematopoietic stem cell transplantation; NSAID, non-steroidal anti-inflammatory drug; TBM, tubular basement membrane.\n\nさらに,長い細胞外ドメインでは,抗体が結合した最初の抗原決定基に隣接するドメインの蛋白構造が変化し,新たな抗原エピトープを表出して,別の自己抗体の産生が誘導される  ^{36)} 。この現象を epitope spreading 現象と呼び, 順次形成される多様な自己抗体によって,原因抗原の複数のエピトープに抗体が結合し,補体活性化や炎症細胞浸潤,サイトカイン産生などを増強する。このことが,膜性腎症の重症化や治療抵抗性に関与する機序と考えられている  ^{37)} 。また,PLA2R と THSD7A の抗原ドメインには構造的な共通性もあり,PLA2R 抗体と THSD7A 抗体が共陽性となり,自己免疫反応が強化されることも報告されている  ^{38)} 。\n\n一方,膜性腎症患者の血中には,aldose reductase や SOD2  ^{39)} ,alpha-enolase  ^{40)} など,ポドサイト細胞質抗原に対する抗体が複数出現することが報告されている  ^{41)} 。これらの細胞質内抗原は,ポドサイト細胞膜抗原を first antigen と呼ぶのに対し,second wave antigen と呼ばれ,自己免疫反応が拡大・増強する現象と考えられている。臨床的にも,これらの細胞質抗原に対する抗体が検出されると,疾患が重症化し腎機能低下に進展しやすいとされている  ^{42)} 。second-wave antigen 現象も epitope spreading 現象とならんで,別の抗原のエピトープに対する抗体産生の連鎖的な誘導であり,自己免疫疾患が進展・増悪していく病態を説明するものとして興味深い。\n\n体であり,その主要なサブクラスはIgG4である。したがって,膜性腎症はIgG4型の自己抗体を特徴とする疾患であり,最近提唱されているIgG4関連自己免疫疾患(IgG4-associated autoimmune disease: IgG4-AID)の一つと位置付けられる $ ^{4} $。IgG4-AIDの代表的な疾患は,抗muscle-specific tyrosine kinase(MuSK)抗体による重症筋無力症,抗desmoglein抗体による尋常性および落葉性天疱瘡,ランビエ絞輪部に対する自己抗体による末梢神経症(nodopathy),抗ADAMTS13抗体による後天性血栓性血小板減少性紫斑病(thrombotic thrombocytopenic purpura: TTP)などがある。これらの疾患の発症機序や病態を考えるうえで,IgG4の特性について理解することが重要である。\n\nIgG には 4 つのサブクラスがあるが, このうち IgG4 は最も量が少ない (全免疫グロブリンの 3-5%)。IgG4 は長期の慢性的な抗原刺激, 例えば, 気管支喘息や花粉症, 寄生虫感染, 大気汚染物質に対するアレルギー, 癌免疫などで産生が誘導される  ^{43)} 。また, IgG4 は Th2 サイトカイン (IL-4, IL-10, IL-13 など) で産生が誘導される  ^{43)} 。一方, 免疫グロブリンのクラススイッチは H 鎖の遺伝子配列順 (5'→3') に従い, IgM → IgG3 → IgG1 → IgA1 → IgG2 → IgG4 → IgE → IgA2 の順序で進行する  ^{44)} 。最近の研究では, IgG4 産生細胞は, IgG1 陽性細胞から分化する場合と, IgM 陽性細胞から直接分化する場合があることが報告されている  ^{45)} 。\n\nIgG4 は基本的に免疫学的には不活性(inactive)で,補体活性化能も低く,抑制性の免疫グロブリンと考えられている。その理由としては,重鎖の CH3 領域がフレキシブルなため Y 型,T 型,λ 型など多彩な形態をとること,H 鎖間の結合性が低く半量体になりやすいこと,異なる半量体と結合してキメラ体を形成しやすいことなどが想定されている  ^{43)} 。キメラ体の免疫グロブリンを形成する現象は,Fragment-antigen binding (Fab)-arm exchange と呼ばれ,IgG4 の最も重要な特性である  ^{46)} 。さらに,IgG4 の Fragment-constant (Fc) 部分は他の免疫グロブリンの Fc 部分と結合しやすく,免疫学的活性を抑制する機序の一つと考えられている  ^{43)} 。IgG4 の低補体活性化能も Fc 部分の不安定さや Fc 部分同志の結合のためと推察される。一方,最近,PLA2R 患者の IgG4 では重鎖のヒンジ部の糖鎖の galactose が欠損していて,その部分に mannose binding lectin (MBL) が結合しやすく,MBL-associated serine protease (MASP) 1/2 を介して補体レクチン経路が活性化されることが報告され,膜性腎症における補体活性化の機序の説明となっている  ^{47)} 。\n\n補体活性化の機序の説明となっている47)。\n\nもちろん,膜性腎症の IgG 抗体には,IgG4 以外のサブクラスも存在する。IgG4 が優位でない膜性腎症の原因抗原は, NELL-1, SEMA3B, EXT1/EXT2 などで,続発性の場合が多い。したがって,これらの抗原は PLA2R や THSD7A などの主要なポドサイト抗原とは異なる免疫応答を引き起こす可能性がある。また,発症早期の免疫応答が IgG4 であっても,epitope spreading や second wave 現象で誘導される二次的な自己抗体が,他のサブクラスとして病態を修飾している可能性もあろう。その意味で,筆者はポドサイト抗原を原因とする特発性膜性腎症の発症機序には,IgG4 が本質的に重要なカギを握っていて,それ以外のサブクラスは二次的に病態を修飾するものではないかと考えている。\n\n一方,IgG4 関連自己免疫疾患とは別の疾患概念として,IgG4 関連疾患(IgG4-related disease:IgG4-RD)がある。この疾患は,唾液腺や涙腺,膵臓,腎臓などに IgG4 産生型形質細胞が浸潤し,線維化による臓器障害をもたらす炎症性疾患である。この IgG4-RD に膜性腎症を合併した症例の報告はあるが  ^{48} ,IgG4-RD と膜性腎症などの IgG4-AID との関連性についてはよく分かっていない  ^{46} 。IgG4 が持つ免疫抑制作用と免疫賦活作用の両価性が,これらの疾患群の病態や進展にどのような役割を担っているのか,今後の解明が待たれる。\n\n最近,環境因子と膜性腎症の関係で興味深い論文が報告されている。Xuらは中国における2004年から2014年の11年間の71,151例の腎生検症例の解析で,大気汚染の悪化に関係して膜性腎症の頻度が増加していることを報告している  ^{49)} 。その機序として,大気汚染物質であるparticulate matter<2.5 mm(PM2.5)が肺を傷害することで,肺胞上皮由来のPLA2R分子が放出され,その慢性的な刺激がPLA2Rに対する自己抗体を誘導し,膜性腎症を発症すると推論している  ^{50)} 。また,フランスのCremoniらは,膜性腎症が建設業従事者に多く,アスベスト,塗料中の鉛や有機溶剤が自己免疫を誘導すると推察している  ^{50)} 。環境の変化が膜性腎症の疫学に影響しているか否かについては,今後注意深く観察していく必要がある。",
+  "document_type": "article",
+  "is_single_article": true
+ }
+}

@@ -1,0 +1,3335 @@
+{
+ "doc": "52_230302",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-B 人工核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "52_230302",
+  "generated": "2026-11-26 09:52",
+  "title": {
+   "value": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
+   "page": 1,
+   "box": [
+    246.0,
+    220.8,
+    992.7,
+    318.1
+   ],
+   "uid": "u0_2",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      37
+     ],
+     "norm_span": [
+      0,
+      37
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "High-pressure and high-temperature neutron diffraction experiments of Si-bearing iron deuteride with hcp structure",
+   "page": 1,
+   "box": [
+    256.6,
+    349.0,
+    982.1,
+    494.7
+   ],
+   "uid": "u0_3",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "High-pressure and high-temperature neutron diffraction experiments of Si-bearing iron deuteride with hcp structure",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      114
+     ],
+     "norm_span": [
+      0,
+      114
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "森 悠一郎",
+    "markers": [],
+    "affiliation": null,
+    "role": null,
+    "roman": "Yuichiro MORI",
+    "uid": "u0_3",
+    "page": 1,
+    "box": [
+     256.6,
+     349.0,
+     982.1,
+     494.7
+    ],
+    "normalized": "森 悠一郎",
+    "name_key": "森悠一郎",
+    "roman_normalized": "Yuichiro MORI",
+    "roman_key": "yuichiromori"
+   },
+   {
+    "name": "鍵 裕之",
+    "markers": [],
+    "affiliation": null,
+    "role": null,
+    "roman": "Hiroyuki KAGI",
+    "uid": "u0_3",
+    "page": 1,
+    "box": [
+     256.6,
+     349.0,
+     982.1,
+     494.7
+    ],
+    "normalized": "鍵 裕之",
+    "name_key": "鍵裕之",
+    "roman_normalized": "Hiroyuki KAGI",
+    "roman_key": "hiroyukikagi"
+   }
+  ],
+  "affiliations": [
+   "東京大学大学院理学系研究科, 〒113-0033 東京都文京区本郷7-3-1",
+   "Graduate School of Science, The University of Tokyo, Tokyo 113-0033, Japan"
+  ],
+  "journal": {
+   "value": "岩石鉱物科学",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "岩石鉱物科学",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      6
+     ],
+     "norm_span": [
+      0,
+      6
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2023,
+   "confidence": {
+    "level": "mid",
+    "source": "header"
+   },
+   "normalized": "2023",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 52,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "52",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "pages": {
+   "value": "1-7",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "1-7",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      3
+     ],
+     "norm_span": [
+      0,
+      3
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "回折",
+   "中性子",
+   "高圧",
+   "試料",
+   "構造",
+   "水素",
+   "重水素",
+   "サイト"
+  ],
+  "keywords_en": [
+   "Neutron diffraction",
+   "High pressure",
+   "Earth's core",
+   "Light elements"
+  ],
+  "abstract": {
+   "value": "The identification of light elements in the Earth's core has been an open question for more than 50 years. From seismic observation, the Earth's core is believed to contain some light elements because it is about 10% less dense than pure Fe at the corresponding pressure and temperature conditions. Among the candidates of light elements in the core, hydrogen is one of the promising light elements. Neutron diffraction is very useful in systems when detecting light atoms surrounded by heavy atoms because its scattering intensity is independent of atomic number. Hence, many neutron diffraction studies have been performed on the iron–hydrogen binary system. On the other hand, it is likely that there is more than one type of light elements dissolved in the core, and interactions between light elements are also involved. Here, we focused on an Fe–Si–H system, and we investigated the sites occupied by deuterium and its site occupancy of hcp  $ Fe_{0.95}Si_{0.05}H_{x} $ at 14.7 GPa and 800 K by in-situ neutron diffraction experiments. So far, this pressure condition is the highest for neutron diffraction experiments at high pressure and high temperature, where crystal structure analysis has been conducted.",
+   "page": 1,
+   "box": [
+    256.6,
+    349.0,
+    982.1,
+    494.7
+   ],
+   "confidence": {
+    "level": "mid",
+    "source": "abstract_en"
+   },
+   "lang": "en",
+   "fallback": true
+  },
+  "abstract_en": {
+   "value": "The identification of light elements in the Earth's core has been an open question for more than 50 years. From seismic observation, the Earth's core is believed to contain some light elements because it is about 10% less dense than pure Fe at the corresponding pressure and temperature conditions. Among the candidates of light elements in the core, hydrogen is one of the promising light elements. Neutron diffraction is very useful in systems when detecting light atoms surrounded by heavy atoms because its scattering intensity is independent of atomic number. Hence, many neutron diffraction studies have been performed on the iron–hydrogen binary system. On the other hand, it is likely that there is more than one type of light elements dissolved in the core, and interactions between light elements are also involved. Here, we focused on an Fe–Si–H system, and we investigated the sites occupied by deuterium and its site occupancy of hcp  $ Fe_{0.95}Si_{0.05}H_{x} $ at 14.7 GPa and 800 K by in-situ neutron diffraction experiments. So far, this pressure condition is the highest for neutron diffraction experiments at high pressure and high temperature, where crystal structure analysis has been conducted.",
+   "page": 1,
+   "box": [
+    256.6,
+    349.0,
+    982.1,
+    494.7
+   ],
+   "from_tail": false,
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_3"
+   },
+   "normalized": "The identification of light elements in the Earth's core has been an open question for more than 50 years. From seismic observation, the Earth's core is believed to contain some light elements because it is about 10% less dense than pure Fe at the corresponding pressure and temperature conditions. Among the candidates of light elements in the core, hydrogen is one of the promising light elements. Neutron diffraction is very useful in systems when detecting light atoms surrounded by heavy atoms because its scattering intensity is independent of atomic number. Hence, many neutron diffraction studies have been performed on the iron–hydrogen binary system. On the other hand, it is likely that there is more than one type of light elements dissolved in the core, and interactions between light elements are also involved. Here, we focused on an Fe–Si–H system, and we investigated the sites occupied by deuterium and its site occupancy of hcp  $ Fe_{0.95}Si_{0.05}H_{x} $ at 14.7 GPa and 800 K by in-situ neutron diffraction experiments. So far, this pressure condition is the highest for neutron diffraction experiments at high pressure and high temperature, where crystal structure analysis has been conducted.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1216
+     ],
+     "norm_span": [
+      0,
+      1216
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Keywords: Neutron diffraction, High pressure, Earth's core, Light elements"
+  ],
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+   },
+   "per_page_detail": {}
+  },
+  "body": "High-pressure and high-temperature neutron diffraction experiments of Si-bearing iron deuteride with hcp structure\n森 悠一郎(Yuichiro MORI)  ^{*}\n鍵 裕之(Hiroyuki KAGI)  ^{*}\n\nThe identification of light elements in the Earth's core has been an open question for more than 50 years. From seismic observation, the Earth's core is believed to contain some light elements because it is about 10% less dense than pure Fe at the corresponding pressure and temperature conditions. Among the candidates of light elements in the core, hydrogen is one of the promising light elements. Neutron diffraction is very useful in systems when detecting light atoms surrounded by heavy atoms because its scattering intensity is independent of atomic number. Hence, many neutron diffraction studies have been performed on the iron–hydrogen binary system. On the other hand, it is likely that there is more than one type of light elements dissolved in the core, and interactions between light elements are also involved. Here, we focused on an Fe–Si–H system, and we investigated the sites occupied by deuterium and its site occupancy of hcp  $ Fe_{0.95}Si_{0.05}H_{x} $ at 14.7 GPa and 800 K by in-situ neutron diffraction experiments. So far, this pressure condition is the highest for neutron diffraction experiments at high pressure and high temperature, where crystal structure analysis has been conducted.\n\nKeywords: Neutron diffraction, High pressure, Earth's core, Light elements\n\n地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で   FeH_{2} ,   FeH_{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。\n\nおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため、入射・受光のコリメーターを試料に近づけることができることである。これは、得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため、X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため、散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また、大きな開口をとることで、検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため、散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは、高圧セルからの散乱を効率的に除去することを可能とし、結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された $^3$He 位置敏感型検出器で検出される。このような独自の技術により、PLANET ビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また、6軸プレスの第二の利点は、独立した6つの加圧軸ストロークを一定に保つ制御を施すことで、試料中心位置をずらさずに加圧できることである。このような芸当は、上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。\n\n「圧姫」をもちいた高圧発生は1段目のアンビルによってできる立方体形状空間に2段目アンビルを入れることで加圧する二段式の加圧方式をとり，6-6加圧方式と6-8加圧方式に分けられる。前者は6個の1段目のアンビルによってできる立方体形状空間に，6個の2段目アンビルを入れ，それらの中心に配置した立方体状の固体圧媒体を圧すものである。後者は切り欠きを持った8個の立方体状アンビルを用いて，切り欠きによってできる八面体形状空間に8面体の固体圧媒体を入れて加圧するものである(Sano-Furukawa et al., 2021)。6-8方式は6-6方式に比べて発生圧力が上がるが，試料体積が著しく減少し，狭いアンビルギャップによって散乱中性子が遮られてしまう。そのため，構造精密化用のプロファイルの取得にはきわめて長い時間を必要とする。\n\nMori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は，大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り，それぞれの 1 段目アンビルに油圧ラムを備えており，独立した加圧軸を備えている。一方で，KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため，入射・受光のコリメーターを試料に近づけることができることである。これは，得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため，X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため，散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また，大きな開口をとることで，検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため，散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは，高圧セルからの散乱を効率的に除去することを可能とし，結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により，PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また，6軸プレスの第二の利点は，独立した6つの加圧軸ストロークを一定に保つ制御を施すことで，試料中心位置をずらさずに加圧できることである。このような芸当は，上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。\n\n水素を含む物質の中性子回折実験では，一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは，非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため，良質な回折プロファイルが得にくくなるためである。一方で，軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.（2019）は水素の同位体効果について明確な記述はしていないが，fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。\n\n軽水素による水素誘起体積膨張は重水素によるもの(Machida et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成駄道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。\n\nこれまで圧姫を利用して高温高压条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため，ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており，その地球科学的な重要性からも高圧下でのFe-Si二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で，内核の温度圧力条件での純鉄の結晶構造はhcpであることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも，実際の内核に存在する鉄合金の結晶構造としてhcp構造の重要性が指摘されている。そこで，本研究ではSiを含んだhcp鉄の重水素化挙動を高温高压下中性子回折実験によってその場観察することを目的とした。使用した試料は \\mathrm{Fe}_{0.95}\\mathrm{Si}_{0.05}合金である。試料合成はSi（純度  99.9999\\%）とFe板(純度  99.99\\% )の小片の混合物を出発試料として，量子科学技術研究開発機構(QST)に設置されている真空アーク炉(NEV-ADR, 日新技研)を利用して作製した。アーク溶融の際には活性ガスを除去するために，直径  20\\mathrm{mm}，厚み  10\\mathrm{mm} のTiを配置し，試料室内をロータリーポンプで  2\\mathrm{Pa} 程度に排気した後，Arを試料室内に導入した。この作業を4回繰り返してフラッシングし，アーク炉のチャンバー内を  0.04\\mathrm{MPa} のArで満たした。エネルギー分散型X線検出器付きの走査型電子顕微鏡(SEM)で観察し，出発物質の化学組成が均一であることを確認した。一方で，出発原料の断面をEBSD（電子後方散乱回折)観察したところ，アーク溶解した原料は大きな粒径  (500\\mu \\mathrm{m} 以上)を持っていることが分かった。そこで，高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために，作成したバルク合金を旋盤で削り，その削り屑をペレット化して試料とした。作成した \\mathrm{Fe}_{0.95}\\mathrm{Si}_{0.05}合金試料も純鉄と同様に常圧ではbcc構造をとり，Si量の増加とともにbcc構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer etal., 2014)。中性子回折プロファイルを用いて結晶構造精密化することを考えると，単相でプロファイルが得られるに越したことはない。そして，本研究では鉄—水素—ケイ素の三成分系を研究対象とするため，異なる組成あるいは構造の鉄ケイ素合金が共存した場合は水素とケイ素の分配を両方考えなくてはならない。このことからも，重水素化した hcp 構造の Fe-Si 化合物を単相として観察する必要があったため到達圧力が高い 6-8 加圧方式を採用した。\n\nal., 2014)。中性子回折プロファイルを用いて結晶構造精密化することを考えると、単相でプロファイルが得られるに越したことはない。そして、本研究では鉄―水素―ケイ素の三成分系を研究対象とするため、異なる組成あるいは構造の鉄ケイ素合金が共存した場合は水素とケイ素の分配を両方考えなくてはならない。このことからも、重水素化した hcp 構造の Fe-Si 化合物を単相として観察する必要があったため到達圧力が高い 6-8 加圧方式を採用した。\n\n高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず，試料を封入した高圧セルをセットして荷重をかけ，水素封止材として使用している NaCl の単位胞体積を測定し，Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は，加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合，放出された水素が金属と再結合する懸念があり，放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では，直流電源を用いて LaCrO₃ 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は，時分割で回折プロファイルを観察し，重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで，構造精密化に用いる回折プロファイルを半日ほどかけて取得した。\n\nおり、今後のデータ解析法の改善が期待される。\n\n強度が補正された中性子回折プロファイルはGSASやZ-Rietveldなどの解析ソフトを用いて結晶構造精密化をおこない，高温高压下の鉄水素化物の水素占有サイトと占有率を決める。hcp-Feの初期構造に重水素原子位置として八面体格子間サイトと4面体格子間サイトを入れてリートベルト解析を行い，重水素のサイト占有率を求めた。なお，ケイ素は鉄の原子位置に占有率0.05で取り込まれているものとして解析を行った。その結果，重水素原子は八面体サイトのみに入り，四面体サイトには入っていないことがわかった。また，重水素以外の原子の電子密度と構造精密化で得られた重水素化物の原子の電子密度の差フーリエ図を取ると，八面体サイトに強い正の異常をもち，四面体サイトには正の異常がみられない(Fig.3)。このことは，八面体サイトに正の散乱長をもった原子がいることに他ならず，この場合は格子間のinterstitial siteに溶け込んだ重水素に他ならない。八面体サイトのみを重水素が占有すると言う結果はMachida et al. (2019)によるhcp構造の純鉄の結果と同様で，ケイ素によるサイト占有率への影響は見られないことを示している。\n\n14.7 GPa, 800 K で得られた  $ Fe_{0.95}Si_{0.05} $ 重水素化物の回折プロファイルから試料は hcp 構造をもつことがわかった (Fig. 2)。得られた回折パターンから構造精密化を行うためには，得られた生データをそのまま使用できるわけではなく，以下に示すような強度補正を施す必要がある。詳細な補正方法は Hattori et al. (2015) などを参照していただきたいが，補正には高压セル中のサンプル位置に強度のレファレンスとしてロッド状のバナジウムを入れたものと，バックグラウンドとしてサンプル位置に何も入れていない Empty のデータが必要である。なお，補正強度はおおまかには  $ I = I_{s} - I_{E} $ と表される式を用いて行った。ここで，I は散乱強度，添字 S，V，E はそれぞれサンプル，バナジウム，Empty のデータを示す。しかし，試料部分に何も入れていない状態のセルは圧姫を用いて加圧することはできない。また，実験終了後に高压状態から回収された圧力媒体のサイズやガスケットの厚みなどを計測しても，減圧時の弾性変形などによって増加するため，実際に加圧されている状態でのアンビルギャップではわからない。そこで，通常は加圧されている状態でプレスのストロークセンサーの値からアンビルギャップを見積もってリファレンスセルを作成するが，この場合もプレスやアンビルなどの変形によって正確なアンビルギャップを求めることは難しい。中性子カメラを用いたラジオグラフィーの観察から高压発生中のアンビルギャップを観察できる可能性も見いだされており，今後のデータ解析法の改善が期待される。\n\nところで，水素のサイト占有率は原子変位パラメータとの相関が強い。これは熱振動などによる原子位置の揺らぎであり，原子散乱因子同様に結晶構造因子に比例するため，回折強度に直接影響してくる。結晶サイズが大きい場合には，消衰効果の影響も加味しなければならない。これは，結晶に入射した中性子が試料の上流側で回折され，内部まで到達する中性子が減少することで回折強度が低下する現象のことで，消衰効果の有無でも原子変位パラメーターは影響される。そのため，質の高いデータを取得することが不可欠だ。得られた鉄水素化物の中性子回折パターンに関して，今後，原子変位パラメーターを見極めつつ，種々のパラメーターが水素原子のサイト占有率に与える影響に気をつけた慎重な議論を進めていく必要があるだろう。",
+  "funding": [],
+  "software": [],
+  "datasets": [],
+  "references": [
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Antonov, V.E., Belash, I.T. and Ponyatovsky, E.G. (1982): T-P phase diagram of the Fe-H system at temperatures to 450 °C and pressures to 6.7 GPa. Scr. Mater., 16, 203–208.",
+    "page": 5,
+    "box": [
+     110.6,
+     774.3,
+     1136.0,
+     1347.8
+    ],
+    "uid": "u4_12",
+    "authors": [
+     "Antonov V.E",
+     "Belash I.T",
+     "Ponyatovsky E.G"
+    ],
+    "authors_raw": "Antonov, V.E., Belash, I.T. and Ponyatovsky, E.G.",
+    "et_al": false,
+    "year": "1982",
+    "title": "T-P phase diagram of the Fe-H system at temperatures to 450 °C and pressures to 6.7 GPa",
+    "source": "Scr. Mater., 16, 203–208",
+    "volume": null,
+    "issue": null,
+    "pages": "203-208",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "T-P phase diagram of the Fe-H system at temperatures to 450 °C and pressures to 6.7 GPa",
+     "authors_raw": "Antonov, V.E., Belash, I.T. and Ponyatovsky, E.G.",
+     "year": "1982",
+     "source": "Scr. Mater., 16, 203–208"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Antonov, V.E., Cornell, K., Fedotov, V.K., Kolesnikov, A.I., Ponyatovsky, E.G., Shiryaev, V.I. and Wipf, H. (1998): Neutron diffraction investigation of the dhcp and hcp hydrides and deuterides. J. Alloys Compd., 264, 214–222.",
+    "page": 5,
+    "box": [
+     110.6,
+     774.3,
+     1136.0,
+     1347.8
+    ],
+    "uid": "u4_12",
+    "authors": [
+     "Antonov V.E",
+     "Cornell K",
+     "Fedotov V.K",
+     "Kolesnikov A.I",
+     "Ponyatovsky E.G",
+     "Shiryaev V.I",
+     "Wipf H"
+    ],
+    "authors_raw": "Antonov, V.E., Cornell, K., Fedotov, V.K., Kolesnikov, A.I., Ponyatovsky, E.G., Shiryaev, V.I. and Wipf, H.",
+    "et_al": false,
+    "year": "1998",
+    "title": "Neutron diffraction investigation of the dhcp and hcp hydrides and deuterides",
+    "source": "J. Alloys Compd., 264, 214–222",
+    "volume": null,
+    "issue": null,
+    "pages": "214-222",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Neutron diffraction investigation of the dhcp and hcp hydrides and deuterides",
+     "authors_raw": "Antonov, V.E., Cornell, K., Fedotov, V.K., Kolesnikov, A.I., Ponyatovsky, E.G., Shiryaev, V.I. and Wipf, H.",
+     "year": "1998",
+     "source": "J. Alloys Compd., 264, 214–222"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Badding, J.V., Hemley, R.J. and Mao, H.K. (1991): High-Pressure Chemistry of Hydrogen in Metals: In Situ Study of Iron Hydride. Science, 253, 421–424.",
+    "page": 5,
+    "box": [
+     110.6,
+     774.3,
+     1136.0,
+     1347.8
+    ],
+    "uid": "u4_12",
+    "authors": [
+     "Badding J.V",
+     "Hemley R.J",
+     "Mao H.K"
+    ],
+    "authors_raw": "Badding, J.V., Hemley, R.J. and Mao, H.K.",
+    "et_al": false,
+    "year": "1991",
+    "title": "High-Pressure Chemistry of Hydrogen in Metals: In Situ Study of Iron Hydride",
+    "source": "Science, 253, 421–424",
+    "volume": null,
+    "issue": null,
+    "pages": "421-424",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "High-Pressure Chemistry of Hydrogen in Metals: In Situ Study of Iron Hydride",
+     "authors_raw": "Badding, J.V., Hemley, R.J. and Mao, H.K.",
+     "year": "1991",
+     "source": "Science, 253, 421–424"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Brosh, E., Makov, G. and Shneck, R.Z. (2009): Thermodynamic analysis of high-pressure phase equilibria in Fe–Si alloys, implications for the inner-core. Phys. Earth Planet. Inter., 172, 289–298.",
+    "page": 5,
+    "box": [
+     110.6,
+     774.3,
+     1136.0,
+     1347.8
+    ],
+    "uid": "u4_12",
+    "authors": [
+     "Brosh E",
+     "Makov G",
+     "Shneck R.Z"
+    ],
+    "authors_raw": "Brosh, E., Makov, G. and Shneck, R.Z.",
+    "et_al": false,
+    "year": "2009",
+    "title": "Thermodynamic analysis of high-pressure phase equilibria in Fe–Si alloys, implications for the inner-core",
+    "source": "Phys. Earth Planet. Inter., 172, 289–298",
+    "volume": null,
+    "issue": null,
+    "pages": "289-298",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Thermodynamic analysis of high-pressure phase equilibria in Fe–Si alloys, implications for the inner-core",
+     "authors_raw": "Brosh, E., Makov, G. and Shneck, R.Z.",
+     "year": "2009",
+     "source": "Phys. Earth Planet. Inter., 172, 289–298"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Dziewonski, A.M. and Anderson, D.L. (1981): Preliminary reference Earth model. Phys. Earth Planet. Inter., 25, 297–356.",
+    "page": 5,
+    "box": [
+     110.6,
+     774.3,
+     1136.0,
+     1347.8
+    ],
+    "uid": "u4_12",
+    "authors": [
+     "Dziewonski A.M",
+     "Anderson D.L"
+    ],
+    "authors_raw": "Dziewonski, A.M. and Anderson, D.L.",
+    "et_al": false,
+    "year": "1981",
+    "title": "Preliminary reference Earth model",
+    "source": "Phys. Earth Planet. Inter., 25, 297–356",
+    "volume": null,
+    "issue": null,
+    "pages": "297-356",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Preliminary reference Earth model",
+     "authors_raw": "Dziewonski, A.M. and Anderson, D.L.",
+     "year": "1981",
+     "source": "Phys. Earth Planet. Inter., 25, 297–356"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Fischer, R.A., Campbell, A.J., Caracas, R., Reaman, D.M., Heinz, D.L., Dera, P. and Prakapenka, V.B. (2014): Equations of state in the Fe–FeSi system at high pressures and temperatures. J. Geophys. Res. Solid Earth, 119, 2810–2827.",
+    "page": 5,
+    "box": [
+     110.6,
+     774.3,
+     1136.0,
+     1347.8
+    ],
+    "uid": "u4_12",
+    "authors": [
+     "Fischer R.A",
+     "Campbell A.J",
+     "Caracas R",
+     "Reaman D.M",
+     "Heinz D.L",
+     "Dera P",
+     "Prakapenka V.B"
+    ],
+    "authors_raw": "Fischer, R.A., Campbell, A.J., Caracas, R., Reaman, D.M., Heinz, D.L., Dera, P. and Prakapenka, V.B.",
+    "et_al": false,
+    "year": "2014",
+    "title": "Equations of state in the Fe–FeSi system at high pressures and temperatures",
+    "source": "J. Geophys. Res. Solid Earth, 119, 2810–2827",
+    "volume": null,
+    "issue": null,
+    "pages": "2810-2827",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Equations of state in the Fe–FeSi system at high pressures and temperatures",
+     "authors_raw": "Fischer, R.A., Campbell, A.J., Caracas, R., Reaman, D.M., Heinz, D.L., Dera, P. and Prakapenka, V.B.",
+     "year": "2014",
+     "source": "J. Geophys. Res. Solid Earth, 119, 2810–2827"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Fischer, R.A., Campbell, A.J., Reaman, D.M., Miller, N.A., Heinz, D.L., Dera, P. and Prakapenka, V.B. (2013): Phase relations in the Fe-FeSi system at high pressures and temperatures. *Earth Planet. Sci. Lett.*, **373**, 54-64.",
+    "page": 5,
+    "box": [
+     110.6,
+     774.3,
+     1136.0,
+     1347.8
+    ],
+    "uid": "u4_12",
+    "authors": [
+     "Fischer R.A",
+     "Campbell A.J",
+     "Reaman D.M",
+     "Miller N.A",
+     "Heinz D.L",
+     "Dera P",
+     "Prakapenka V.B"
+    ],
+    "authors_raw": "Fischer, R.A., Campbell, A.J., Reaman, D.M., Miller, N.A., Heinz, D.L., Dera, P. and Prakapenka, V.B.",
+    "et_al": false,
+    "year": "2013",
+    "title": "Phase relations in the Fe-FeSi system at high pressures and temperatures",
+    "source": "*Earth Planet. Sci. Lett.*, **373**, 54-64",
+    "volume": null,
+    "issue": null,
+    "pages": "54-64",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Phase relations in the Fe-FeSi system at high pressures and temperatures",
+     "authors_raw": "Fischer, R.A., Campbell, A.J., Reaman, D.M., Miller, N.A., Heinz, D.L., Dera, P. and Prakapenka, V.B.",
+     "year": "2013",
+     "source": "*Earth Planet. Sci. Lett.*, **373**, 54-64"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Fu, S., Chariton, S., Prakapenka, V.B., Chizmeshya, A. and Shim, S.H. (2022): Stable hexagonal ternary alloy phase in Fe-Si-H at 28.6-42.2 GPa and 3000 K. *Phys. Rev. B*, **105**, 104111.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Fu S",
+     "Chariton S",
+     "Prakapenka V.B",
+     "Chizmeshya A",
+     "Shim S.H"
+    ],
+    "authors_raw": "Fu, S., Chariton, S., Prakapenka, V.B., Chizmeshya, A",
+    "et_al": false,
+    "year": "2022",
+    "title": "and Shim, S.H",
+    "source": "*Phys. Rev. B*, **105**, 104111",
+    "volume": null,
+    "issue": null,
+    "pages": "6-42",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Fu, S., Chariton, S., Prakapenka, V.B., Chizmeshya, A. and Shim, S.H. (2022): Stable hexagonal ternary alloy phase in Fe-Si-H at 28.6-42.2 GPa and 3000 K. *Phys. Rev. B*, **105**, 104111.",
+    "normalized": {
+     "title": "and Shim, S.H",
+     "authors_raw": "Fu, S., Chariton, S., Prakapenka, V.B., Chizmeshya, A",
+     "year": "2022",
+     "source": "*Phys. Rev. B*, **105**, 104111"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Fukai, Y. (1984): The iron-water reaction and the evolution of the Earth. *Nature*, **308**, 174-175.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Fukai Y"
+    ],
+    "authors_raw": "Fukai, Y.",
+    "et_al": false,
+    "year": "1984",
+    "title": "The iron-water reaction and the evolution of the Earth",
+    "source": "*Nature*, **308**, 174-175",
+    "volume": null,
+    "issue": null,
+    "pages": "174-175",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "The iron-water reaction and the evolution of the Earth",
+     "authors_raw": "Fukai, Y.",
+     "year": "1984",
+     "source": "*Nature*, **308**, 174-175"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "服部高典, 佐野亜沙美, 有馬 寛 (2016): 超高圧中性子回折装置 PLANET がいかにしてつくられたか? , 波紋, **28**, 85-90.\nHattori, T., Sano-Furukawa, A., Arima, H., Komatsu, K., Yamada, A., Inamura, Y., Nakatani, T., Seto, Y., Nagai, T., Utsumi, W., Iitaka, T., Kagi, H., Katayama, Y., Inoue, T., Otomo, T., Suzuya, K., Kamiyama, T., Arai, M. and Yagi, T. (2015): Design and performance of high-pressure PLANET beamline at pulsed neutron source at J-PARC. *Nucl. Instrum. Methods Phys. Res. B*, **780**, 55-67.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "服部高典",
+     "佐野亜沙美",
+     "有馬 寛"
+    ],
+    "authors_raw": "服部高典, 佐野亜沙美, 有馬 寛",
+    "et_al": false,
+    "year": "2015",
+    "title": "Nucl. Instrum. Methods Phys. Res. B",
+    "source": "): Design and performance of high-pressure PLANET beamline at pulsed neutron source at J-PARC. Nucl. Instrum. Methods Phys. Res. B, *780*, 55-67",
+    "volume": null,
+    "issue": null,
+    "pages": "85-90",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Nucl. Instrum. Methods Phys. Res. B",
+     "authors_raw": "服部高典, 佐野亜沙美, 有馬 寛",
+     "year": "2015",
+     "source": "): Design and performance of high-pressure PLANET beamline at pulsed neutron source at J-PARC. Nucl. Instrum. Methods Phys. Res. B, *780*, 55-67"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Hikosaka, K., Tagawa, S., Hirose, K., Okuda, Y., Oka, K., Umemoto, K. and Ohishi, Y. (2022): Melting phase relations in Fe-Si-H at high pressure and implications for Earth's inner core crystallization. *Sci. Rep.*, **12**, 10000.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Hikosaka K",
+     "Tagawa S",
+     "Hirose K",
+     "Okuda Y",
+     "Oka K",
+     "Umemoto K",
+     "Ohishi Y"
+    ],
+    "authors_raw": "Hikosaka, K., Tagawa, S., Hirose, K., Okuda, Y., Oka, K., Umemoto, K",
+    "et_al": false,
+    "year": "2022",
+    "title": "and Ohishi, Y",
+    "source": "*Sci. Rep.*, **12**, 10000",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Hikosaka, K., Tagawa, S., Hirose, K., Okuda, Y., Oka, K., Umemoto, K. and Ohishi, Y. (2022): Melting phase relations in Fe-Si-H at high pressure and implications for Earth's inner core crystallization. *Sci. Rep.*, **12**, 10000.",
+    "normalized": {
+     "title": "and Ohishi, Y",
+     "authors_raw": "Hikosaka, K., Tagawa, S., Hirose, K., Okuda, Y., Oka, K., Umemoto, K",
+     "year": "2022",
+     "source": "*Sci. Rep.*, **12**, 10000"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Ikuta, D., Ohtani, E., Sano-Furukawa, A., Shibazaki, Y., Terasaki, H., Yuan, L. and Hattori, T. (2019): Interstitial hydrogen atoms in face-centered cubic iron in the Earth's core. *Sci. Rep.*, **9**, 7108.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Ikuta D",
+     "Ohtani E",
+     "Sano-Furukawa A",
+     "Shibazaki Y",
+     "Terasaki H",
+     "Yuan L",
+     "Hattori T"
+    ],
+    "authors_raw": "Ikuta, D., Ohtani, E., Sano-Furukawa, A., Shibazaki, Y., Terasaki, H., Yuan, L",
+    "et_al": false,
+    "year": "2019",
+    "title": "and Hattori, T",
+    "source": "*Sci. Rep.*, **9**, 7108",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Ikuta, D., Ohtani, E., Sano-Furukawa, A., Shibazaki, Y., Terasaki, H., Yuan, L. and Hattori, T. (2019): Interstitial hydrogen atoms in face-centered cubic iron in the Earth's core. *Sci. Rep.*, **9**, 7108.",
+    "normalized": {
+     "title": "and Hattori, T",
+     "authors_raw": "Ikuta, D., Ohtani, E., Sano-Furukawa, A., Shibazaki, Y., Terasaki, H., Yuan, L",
+     "year": "2019",
+     "source": "*Sci. Rep.*, **9**, 7108"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Kakizawa, S., Shito, C., Mori, Y., Saitoh, H., Aoki, K. and Kagi, H. (2021): Revised $\\alpha/\\varepsilon'\\gamma$ phase boundaries for the Fe-H system. *Solid State Commun.*, **340**, 114542.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Kakizawa S",
+     "Shito C",
+     "Mori Y",
+     "Saitoh H",
+     "Aoki K",
+     "Kagi H"
+    ],
+    "authors_raw": "Kakizawa, S., Shito, C., Mori, Y., Saitoh, H., Aoki, K",
+    "et_al": false,
+    "year": "2021",
+    "title": "and Kagi, H",
+    "source": "*Solid State Commun.*, **340**, 114542",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Kakizawa, S., Shito, C., Mori, Y., Saitoh, H., Aoki, K. and Kagi, H. (2021): Revised $\\alpha/\\varepsilon'\\gamma$ phase boundaries for the Fe-H system. *Solid State Commun.*, **340**, 114542.",
+    "normalized": {
+     "title": "and Kagi, H",
+     "authors_raw": "Kakizawa, S., Shito, C., Mori, Y., Saitoh, H., Aoki, K",
+     "year": "2021",
+     "source": "*Solid State Commun.*, **340**, 114542"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Larson, A.C. and Von Dreele, R.B. (2004): General Structure Analysis System (GSAS) manual. *Los Alamos Nat. Lab. Rep. LAUR*, 86-748.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Larson A.C",
+     "Von Dreele",
+     "R.B"
+    ],
+    "authors_raw": "Larson, A.C. and Von Dreele, R.B.",
+    "et_al": false,
+    "year": "2004",
+    "title": "General Structure Analysis System (GSAS) manual",
+    "source": "*Los Alamos Nat. Lab. Rep. LAUR*, 86-748",
+    "volume": null,
+    "issue": null,
+    "pages": "86-748",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "General Structure Analysis System (GSAS) manual",
+     "authors_raw": "Larson, A.C. and Von Dreele, R.B.",
+     "year": "2004",
+     "source": "*Los Alamos Nat. Lab. Rep. LAUR*, 86-748"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Lin, J.-F., Heinz, D.L., Campbell, A.J., Devine, J.M. and Shen, G. (2002): Iron-Silicon Alloy in Earth's Core? *Science*, **295**, 313-315.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Lin",
+     "J.-F",
+     "Heinz D.L",
+     "Campbell A.J",
+     "Devine J.M",
+     "Shen G"
+    ],
+    "authors_raw": "Lin, J.-F., Heinz, D.L., Campbell, A.J., Devine, J.M. and Shen, G.",
+    "et_al": false,
+    "year": "2002",
+    "title": "Iron-Silicon Alloy in Earth's Core? *Science*, **295**, 313-315.",
+    "source": "): Iron-Silicon Alloy in Earth's Core? Science, *295*, 313-315",
+    "volume": null,
+    "issue": null,
+    "pages": "313-315",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Iron-Silicon Alloy in Earth's Core? *Science*, **295**, 313-315.",
+     "authors_raw": "Lin, J.-F., Heinz, D.L., Campbell, A.J., Devine, J.M. and Shen, G.",
+     "year": "2002",
+     "source": "): Iron-Silicon Alloy in Earth's Core? Science, *295*, 313-315"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Lin, J.-F., Scott, H.P., Fischer, R.A., Chang, Y.Y., Kantor, I. and Prakapenka, V.B. (2009): Phase relations of Fe-Si alloy in Earth's core. *Geophys. Res. Lett.*, **36**, L06306.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Lin",
+     "J.-F",
+     "Scott H.P",
+     "Fischer R.A",
+     "Chang Y.Y",
+     "Kantor I",
+     "Prakapenka V.B"
+    ],
+    "authors_raw": "Lin, J.-F., Scott, H.P., Fischer, R.A., Chang, Y.Y., Kantor, I",
+    "et_al": false,
+    "year": "2009",
+    "title": "and Prakapenka, V.B",
+    "source": "*Geophys. Res. Lett.*, **36**, L06306",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Lin, J.-F., Scott, H.P., Fischer, R.A., Chang, Y.Y., Kantor, I. and Prakapenka, V.B. (2009): Phase relations of Fe-Si alloy in Earth's core. *Geophys. Res. Lett.*, **36**, L06306.",
+    "normalized": {
+     "title": "and Prakapenka, V.B",
+     "authors_raw": "Lin, J.-F., Scott, H.P., Fischer, R.A., Chang, Y.Y., Kantor, I",
+     "year": "2009",
+     "source": "*Geophys. Res. Lett.*, **36**, L06306"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Machida, A., Saitoh, H., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.I. and Aoki, K. (2019): Hexagonal Close-packed Iron Hydride behind the Conventional Phase Diagram. *Sci. Rep.*, **9**, 12290.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Machida A",
+     "Saitoh H",
+     "Hattori T",
+     "Sano-Furukawa A",
+     "Funakoshi K.I",
+     "Sato T",
+     "Orimo S.I",
+     "Aoki K"
+    ],
+    "authors_raw": "Machida, A., Saitoh, H., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.I",
+    "et_al": false,
+    "year": "2019",
+    "title": "and Aoki, K",
+    "source": "*Sci. Rep.*, **9**, 12290",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Machida, A., Saitoh, H., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.I. and Aoki, K. (2019): Hexagonal Close-packed Iron Hydride behind the Conventional Phase Diagram. *Sci. Rep.*, **9**, 12290.",
+    "normalized": {
+     "title": "and Aoki, K",
+     "authors_raw": "Machida, A., Saitoh, H., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.I",
+     "year": "2019",
+     "source": "*Sci. Rep.*, **9**, 12290"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Machida, A., Saitoh, H., Sugimoto, H., Hattori, T., Sano-Furukawa, A., Endo, N., Katayama, Y., Iizuka, R., Sato, T., Matsuo, M., Orimo, S. and Aoki, K. (2014): Site occupancy of interstitial deuterium atoms in face-centred cubic iron. *Nature Commun.*, **5**, 5063.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Machida A",
+     "Saitoh H",
+     "Sugimoto H",
+     "Hattori T",
+     "Sano-Furukawa A",
+     "Endo N",
+     "Katayama Y",
+     "Iizuka R",
+     "Sato T",
+     "Matsuo M",
+     "Orimo S",
+     "Aoki K"
+    ],
+    "authors_raw": "Machida, A., Saitoh, H., Sugimoto, H., Hattori, T., Sano-Furukawa, A., Endo, N., Katayama, Y., Iizuka, R., Sato, T., Matsuo, M., Orimo, S",
+    "et_al": false,
+    "year": "2014",
+    "title": "and Aoki, K",
+    "source": "*Nature Commun.*, **5**, 5063",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Machida, A., Saitoh, H., Sugimoto, H., Hattori, T., Sano-Furukawa, A., Endo, N., Katayama, Y., Iizuka, R., Sato, T., Matsuo, M., Orimo, S. and Aoki, K. (2014): Site occupancy of interstitial deuterium atoms in face-centred cubic iron. *Nature Commun.*, **5**, 5063.",
+    "normalized": {
+     "title": "and Aoki, K",
+     "authors_raw": "Machida, A., Saitoh, H., Sugimoto, H., Hattori, T., Sano-Furukawa, A., Endo, N., Katayama, Y., Iizuka, R., Sato, T., Matsuo, M., Orimo, S",
+     "year": "2014",
+     "source": "*Nature Commun.*, **5**, 5063"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Matsui, M., Higo, Y., Okamoto, Y., Irifune, T. and Funakoshi, K. (2012): Simultaneous sound velocity and density measurements of NaCl at high temperatures and pressures: Application as a primary pressure standard. *Am. Mineral.*, **97**, 1670-1675.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Matsui M",
+     "Higo Y",
+     "Okamoto Y",
+     "Irifune T",
+     "Funakoshi K"
+    ],
+    "authors_raw": "Matsui, M., Higo, Y., Okamoto, Y., Irifune, T. and Funakoshi, K.",
+    "et_al": false,
+    "year": "2012",
+    "title": "Simultaneous sound velocity and density measurements of NaCl at high temperatures and pressures: Application as a primary pressure standard",
+    "source": "*Am. Mineral.*, **97**, 1670-1675",
+    "volume": null,
+    "issue": null,
+    "pages": "1670-1675",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Simultaneous sound velocity and density measurements of NaCl at high temperatures and pressures: Application as a primary pressure standard",
+     "authors_raw": "Matsui, M., Higo, Y., Okamoto, Y., Irifune, T. and Funakoshi, K.",
+     "year": "2012",
+     "source": "*Am. Mineral.*, **97**, 1670-1675"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Momma, K. and Izumi, F. (2011): VESTA 3 for three-dimensional visualization of crystal, volumetric and morphology data. *J. Appl. Crystallogr.*, **44**, 1272-1276.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Momma K",
+     "Izumi F"
+    ],
+    "authors_raw": "Momma, K. and Izumi, F.",
+    "et_al": false,
+    "year": "2011",
+    "title": "VESTA 3 for three-dimensional visualization of crystal, volumetric and morphology data",
+    "source": "*J. Appl. Crystallogr.*, **44**, 1272-1276",
+    "volume": null,
+    "issue": null,
+    "pages": "1272-1276",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "VESTA 3 for three-dimensional visualization of crystal, volumetric and morphology data",
+     "authors_raw": "Momma, K. and Izumi, F.",
+     "year": "2011",
+     "source": "*J. Appl. Crystallogr.*, **44**, 1272-1276"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Mori, Y., Kagi, H., Kakizawa, S., Komatsu, K., Shito, C., Iizuka-Oku, R., Aoki, K., Hattori, T., Sano-Furukawa, A., Funakoshi, K. and Saitoh, H. (2021): Neutron diffraction study of hydrogen site occupancy in $Fe_{0.95}Si_{0.05}$ at 14.7 GPa and 800 K. *Journal of Mineralogical and Petrological Sciences*, **116**, 309-313.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Mori Y",
+     "Kagi H",
+     "Kakizawa S",
+     "Komatsu K",
+     "Shito C",
+     "Iizuka-Oku R",
+     "Aoki K",
+     "Hattori T",
+     "Sano-Furukawa A",
+     "Funakoshi K",
+     "Saitoh H"
+    ],
+    "authors_raw": "Mori, Y., Kagi, H., Kakizawa, S., Komatsu, K., Shito, C., Iizuka-Oku, R., Aoki, K., Hattori, T., Sano-Furukawa, A., Funakoshi, K. and Saitoh, H.",
+    "et_al": false,
+    "year": "2021",
+    "title": "Neutron diffraction study of hydrogen site occupancy in $Fe_{0.95}Si_{0.05}$ at 14.7 GPa and 800 K",
+    "source": "*Journal of Mineralogical and Petrological Sciences*, **116**, 309-313",
+    "volume": null,
+    "issue": null,
+    "pages": "309-313",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Neutron diffraction study of hydrogen site occupancy in $Fe_{0.95}Si_{0.05}$ at 14.7 GPa and 800 K",
+     "authors_raw": "Mori, Y., Kagi, H., Kakizawa, S., Komatsu, K., Shito, C., Iizuka-Oku, R., Aoki, K., Hattori, T., Sano-Furukawa, A., Funakoshi, K. and Saitoh, H.",
+     "year": "2021",
+     "source": "*Journal of Mineralogical and Petrological Sciences*, **116**, 309-313"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Nylén, J., Sato, T., Soignard, E., Yarger, J. L., Stoyanov, E. and Häussermann, U. (2009): Thermal decomposition of ammonia borane at high pressures. *J. Chem. Phys.*, **131**, 104506.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Nylén",
+     "J",
+     "Sato T",
+     "Soignard E",
+     "Yarger J. L",
+     "Stoyanov E",
+     "Häussermann",
+     "U"
+    ],
+    "authors_raw": "Nylén, J., Sato, T., Soignard, E., Yarger, J",
+    "et_al": false,
+    "year": "2009",
+    "title": "L., Stoyanov, E",
+    "source": "*J. Chem. Phys.*, **131**, 104506",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Nylén, J., Sato, T., Soignard, E., Yarger, J. L., Stoyanov, E. and Häussermann, U. (2009): Thermal decomposition of ammonia borane at high pressures. *J. Chem. Phys.*, **131**, 104506.",
+    "normalized": {
+     "title": "L., Stoyanov, E",
+     "authors_raw": "Nylén, J., Sato, T., Soignard, E., Yarger, J",
+     "year": "2009",
+     "source": "*J. Chem. Phys.*, **131**, 104506"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Oka, K., Ikuta, N., Tagawa, S., Hirose, K. and Ohishi, Y. (2022): Melting Experiments on Fe-O-H and Fe-H: Evidence for Eutectic Melting in Fe-FeH and Implications for Hydrogen in the Core. *Geophys. Res. Lett.*, **49**, e2022GL099420.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Oka K",
+     "Ikuta N",
+     "Tagawa S",
+     "Hirose K",
+     "Ohishi Y"
+    ],
+    "authors_raw": "Oka, K., Ikuta, N., Tagawa, S., Hirose, K",
+    "et_al": false,
+    "year": "2022",
+    "title": "and Ohishi, Y",
+    "source": "*Geophys. Res. Lett.*, **49**, e2022GL099420",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Oka, K., Ikuta, N., Tagawa, S., Hirose, K. and Ohishi, Y. (2022): Melting Experiments on Fe-O-H and Fe-H: Evidence for Eutectic Melting in Fe-FeH and Implications for Hydrogen in the Core. *Geophys. Res. Lett.*, **49**, e2022GL099420.",
+    "normalized": {
+     "title": "and Ohishi, Y",
+     "authors_raw": "Oka, K., Ikuta, N., Tagawa, S., Hirose, K",
+     "year": "2022",
+     "source": "*Geophys. Res. Lett.*, **49**, e2022GL099420"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Okuchi, T. (1997): Hydrogen Partitioning into Molten Iron at High Pressure: Implications for Earth's Core. Science, 278, 1781-1784.",
+    "page": 6,
+    "box": [
+     110.6,
+     774.3,
+     596.1,
+     818.7
+    ],
+    "uid": "u5_2",
+    "authors": [
+     "Okuchi T"
+    ],
+    "authors_raw": "Okuchi, T.",
+    "et_al": false,
+    "year": "1997",
+    "title": "Hydrogen Partitioning into Molten Iron at High Pressure: Implications for Earth's Core",
+    "source": "Science, 278, 1781-1784",
+    "volume": null,
+    "issue": null,
+    "pages": "1781-1784",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Hydrogen Partitioning into Molten Iron at High Pressure: Implications for Earth's Core",
+     "authors_raw": "Okuchi, T.",
+     "year": "1997",
+     "source": "Science, 278, 1781-1784"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Pépin, C.M., Dewaele, A., Geneste, G., Loubeyre, P. and Mezouar, M. (2014): New iron hydrides under high pressure. Phys. Rev. Lett., 113, 265504.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Pépin",
+     "C.M",
+     "Dewaele A",
+     "Geneste G",
+     "Loubeyre P",
+     "Mezouar M"
+    ],
+    "authors_raw": "Pépin, C.M., Dewaele, A., Geneste, G., Loubeyre, P",
+    "et_al": false,
+    "year": "2014",
+    "title": "and Mezouar, M",
+    "source": "Phys. Rev. Lett., 113, 265504",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Pépin, C.M., Dewaele, A., Geneste, G., Loubeyre, P. and Mezouar, M. (2014): New iron hydrides under high pressure. Phys. Rev. Lett., 113, 265504.",
+    "normalized": {
+     "title": "and Mezouar, M",
+     "authors_raw": "Pépin, C.M., Dewaele, A., Geneste, G., Loubeyre, P",
+     "year": "2014",
+     "source": "Phys. Rev. Lett., 113, 265504"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Poirier, J.-P. (1994): Light elements in the Earth's outer core: a critical review. Phys. Earth Planet. Inter., 85, 319–337.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Poirier",
+     "J.-P"
+    ],
+    "authors_raw": "Poirier, J.-P.",
+    "et_al": false,
+    "year": "1994",
+    "title": "Light elements in the Earth's outer core: a critical review",
+    "source": "Phys. Earth Planet. Inter., 85, 319–337",
+    "volume": null,
+    "issue": null,
+    "pages": "319-337",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Light elements in the Earth's outer core: a critical review",
+     "authors_raw": "Poirier, J.-P.",
+     "year": "1994",
+     "source": "Phys. Earth Planet. Inter., 85, 319–337"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Purevjav, N., Okuchi, T., Tomioka, N., Wang, X. and Hoffmann, C. (2016): Quantitative analysis of hydrogen sites and occupancy in deep mantle hydrous wadsleyite using single crystal neutron diffraction. Sci. Rep., 6, 34988.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Purevjav N",
+     "Okuchi T",
+     "Tomioka N",
+     "Wang X",
+     "Hoffmann C"
+    ],
+    "authors_raw": "Purevjav, N., Okuchi, T., Tomioka, N., Wang, X",
+    "et_al": false,
+    "year": "2016",
+    "title": "and Hoffmann, C",
+    "source": "Sci. Rep., 6, 34988",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Purevjav, N., Okuchi, T., Tomioka, N., Wang, X. and Hoffmann, C. (2016): Quantitative analysis of hydrogen sites and occupancy in deep mantle hydrous wadsleyite using single crystal neutron diffraction. Sci. Rep., 6, 34988.",
+    "normalized": {
+     "title": "and Hoffmann, C",
+     "authors_raw": "Purevjav, N., Okuchi, T., Tomioka, N., Wang, X",
+     "year": "2016",
+     "source": "Sci. Rep., 6, 34988"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Purevjav, N., Okuchi, T., Wang, X., Hoffmann, C. and Tomioka, N. (2018): Determination of hydrogen site and occupancy in hydrous   Mg_{2}SiO_{4}  spinel by single-crystal neutron diffraction. Acta Crystallogr. B. Struct. Sci. Cryst. Eng. Mater., 74, 115–120.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Purevjav N",
+     "Okuchi T",
+     "Wang X",
+     "Hoffmann C",
+     "Tomioka N"
+    ],
+    "authors_raw": "Purevjav, N., Okuchi, T., Wang, X., Hoffmann, C. and Tomioka, N.",
+    "et_al": false,
+    "year": "2018",
+    "title": "Determination of hydrogen site and occupancy in hydrous   Mg_{2}SiO_{4}  spinel by single-crystal neutron diffraction",
+    "source": "Acta Crystallogr. B. Struct. Sci. Cryst. Eng. Mater., 74, 115–120",
+    "volume": null,
+    "issue": null,
+    "pages": "115-120",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Determination of hydrogen site and occupancy in hydrous   Mg_{2}SiO_{4}  spinel by single-crystal neutron diffraction",
+     "authors_raw": "Purevjav, N., Okuchi, T., Wang, X., Hoffmann, C. and Tomioka, N.",
+     "year": "2018",
+     "source": "Acta Crystallogr. B. Struct. Sci. Cryst. Eng. Mater., 74, 115–120"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Saitoh, H., Machida, A., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.I. and Aoki, K. (2020a): Neutron diffraction study on the deuterium composition of nickel deuteride at high temperatures and high pressures. Phys. Rev., B Condens. Matter, 587, 412153.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Saitoh H",
+     "Machida A",
+     "Hattori T",
+     "Sano-Furukawa A",
+     "Funakoshi K.I",
+     "Sato T",
+     "Orimo S.I",
+     "Aoki K"
+    ],
+    "authors_raw": "Saitoh, H., Machida, A., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.I. and Aoki, K.",
+    "et_al": false,
+    "year": "2020",
+    "title": "Neutron diffraction study on the deuterium composition of nickel deuteride at high temperatures and high pressures",
+    "source": "Phys. Rev., B Condens. Matter, 587, 412153",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Neutron diffraction study on the deuterium composition of nickel deuteride at high temperatures and high pressures",
+     "authors_raw": "Saitoh, H., Machida, A., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.I. and Aoki, K.",
+     "year": "2020",
+     "source": "Phys. Rev., B Condens. Matter, 587, 412153"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Saitoh, H., Machida, A., Iizuka-Oku, R., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.-I. and Aoki, K. (2020b): Crystal and Magnetic Structures of Double Hexagonal close-packed iron Deuteride. Sci. Rep., 10, 9934",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Saitoh H",
+     "Machida A",
+     "Iizuka-Oku R",
+     "Hattori T",
+     "Sano-Furukawa A",
+     "Funakoshi K.I",
+     "Sato T",
+     "Orimo",
+     "S.-I",
+     "Aoki K"
+    ],
+    "authors_raw": "Saitoh, H., Machida, A., Iizuka-Oku, R., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.-I. and Aoki, K.",
+    "et_al": false,
+    "year": "2020",
+    "title": "Crystal and Magnetic Structures of Double Hexagonal close-packed iron Deuteride",
+    "source": "Sci. Rep., 10, 9934",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Crystal and Magnetic Structures of Double Hexagonal close-packed iron Deuteride",
+     "authors_raw": "Saitoh, H., Machida, A., Iizuka-Oku, R., Hattori, T., Sano-Furukawa, A., Funakoshi, K.I., Sato, T., Orimo, S.-I. and Aoki, K.",
+     "year": "2020",
+     "source": "Sci. Rep., 10, 9934"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Sano-Furukawa, A., Hattori, T., Arima, H., Yamada, A., Tabata, S., Kondo, M., Nakamura, A., Kagi, H. and Yagi, T. (2014): Six-axis multi-anvil press for high-pressure, high-temperature neutron diffraction experiments. Rev. Sci. Instrum., 85, 113905.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Sano-Furukawa A",
+     "Hattori T",
+     "Arima H",
+     "Yamada A",
+     "Tabata S",
+     "Kondo M",
+     "Nakamura A",
+     "Kagi H",
+     "Yagi T"
+    ],
+    "authors_raw": "Sano-Furukawa, A., Hattori, T., Arima, H., Yamada, A., Tabata, S., Kondo, M., Nakamura, A., Kagi, H",
+    "et_al": false,
+    "year": "2014",
+    "title": "and Yagi, T",
+    "source": "Rev. Sci. Instrum., 85, 113905",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Sano-Furukawa, A., Hattori, T., Arima, H., Yamada, A., Tabata, S., Kondo, M., Nakamura, A., Kagi, H. and Yagi, T. (2014): Six-axis multi-anvil press for high-pressure, high-temperature neutron diffraction experiments. Rev. Sci. Instrum., 85, 113905.",
+    "normalized": {
+     "title": "and Yagi, T",
+     "authors_raw": "Sano-Furukawa, A., Hattori, T., Arima, H., Yamada, A., Tabata, S., Kondo, M., Nakamura, A., Kagi, H",
+     "year": "2014",
+     "source": "Rev. Sci. Instrum., 85, 113905"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Sano-Furukawa, A., Hattori, T., Komatsu, K., Kagi, H., Nagai, T., Molaison, J.J., dos Santos, A.M. and Tulk, C.A. (2018): Direct observation of symmetrization of hydrogen bond in   \\delta -AlOOH under mantle conditions using neutron diffraction. Sci. Rep., 8, 15520.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Sano-Furukawa A",
+     "Hattori T",
+     "Komatsu K",
+     "Kagi H",
+     "Nagai T",
+     "Molaison J.J",
+     "dos Santos",
+     "A.M. Tulk",
+     "C.A"
+    ],
+    "authors_raw": "Sano-Furukawa, A., Hattori, T., Komatsu, K., Kagi, H., Nagai, T., Molaison, J.J., dos Santos, A.M",
+    "et_al": false,
+    "year": "2018",
+    "title": "and Tulk, C.A",
+    "source": "Sci. Rep., 8, 15520",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Sano-Furukawa, A., Hattori, T., Komatsu, K., Kagi, H., Nagai, T., Molaison, J.J., dos Santos, A.M. and Tulk, C.A. (2018): Direct observation of symmetrization of hydrogen bond in   \\delta -AlOOH under mantle conditions using neutron diffraction. Sci. Rep., 8, 15520.",
+    "normalized": {
+     "title": "and Tulk, C.A",
+     "authors_raw": "Sano-Furukawa, A., Hattori, T., Komatsu, K., Kagi, H., Nagai, T., Molaison, J.J., dos Santos, A.M",
+     "year": "2018",
+     "source": "Sci. Rep., 8, 15520"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Sano-Furukawa, A., Kakizawa, S., Shito, C., Hattori, T., Machida, S., Abe, J., Funakoshi, K. and Kagi, H. (2021): High-pressure and high-temperature neutron-diffraction experiments using Kawai-type multi-anvil assemblies. High Press. Res., 41, 65–74.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Sano-Furukawa A",
+     "Kakizawa S",
+     "Shito C",
+     "Hattori T",
+     "Machida S",
+     "Abe J",
+     "Funakoshi K",
+     "Kagi H"
+    ],
+    "authors_raw": "Sano-Furukawa, A., Kakizawa, S., Shito, C., Hattori, T., Machida, S., Abe, J., Funakoshi, K. and Kagi, H.",
+    "et_al": false,
+    "year": "2021",
+    "title": "High-pressure and high-temperature neutron-diffraction experiments using Kawai-type multi-anvil assemblies",
+    "source": "High Press. Res., 41, 65–74",
+    "volume": null,
+    "issue": null,
+    "pages": "65-74",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "High-pressure and high-temperature neutron-diffraction experiments using Kawai-type multi-anvil assemblies",
+     "authors_raw": "Sano-Furukawa, A., Kakizawa, S., Shito, C., Hattori, T., Machida, S., Abe, J., Funakoshi, K. and Kagi, H.",
+     "year": "2021",
+     "source": "High Press. Res., 41, 65–74"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Shibazaki, Y., Ohtani, E., Terasaki, H., Suzuki, A. and Funakoshi, K. (2009): Hydrogen partitioning between iron and ringwoodite: implications for water transport into the Martian core. Earth Planet. Sci. Lett., 287, 463–470.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Shibazaki Y",
+     "Ohtani E",
+     "Terasaki H",
+     "Suzuki A",
+     "Funakoshi K"
+    ],
+    "authors_raw": "Shibazaki, Y., Ohtani, E., Terasaki, H., Suzuki, A. and Funakoshi, K.",
+    "et_al": false,
+    "year": "2009",
+    "title": "Hydrogen partitioning between iron and ringwoodite: implications for water transport into the Martian core",
+    "source": "Earth Planet. Sci. Lett., 287, 463–470",
+    "volume": null,
+    "issue": null,
+    "pages": "463-470",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Hydrogen partitioning between iron and ringwoodite: implications for water transport into the Martian core",
+     "authors_raw": "Shibazaki, Y., Ohtani, E., Terasaki, H., Suzuki, A. and Funakoshi, K.",
+     "year": "2009",
+     "source": "Earth Planet. Sci. Lett., 287, 463–470"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Shibazaki, Y., Ohtani, E., Terasaki, H., Tatetama, R., Sakamaki, T., Tsuchitya, T. and Funakoshi, K. (2011): Effect of hydrogen on the melting temperature of FeS at high pressure: Implications for the core of ganymede. Earth Planet. Sci. Lett., 301, 153–158",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Shibazaki Y",
+     "Ohtani E",
+     "Terasaki H",
+     "Tatetama R",
+     "Sakamaki T",
+     "Tsuchitya T",
+     "Funakoshi K"
+    ],
+    "authors_raw": "Shibazaki, Y., Ohtani, E., Terasaki, H., Tatetama, R., Sakamaki, T., Tsuchitya, T. and Funakoshi, K.",
+    "et_al": false,
+    "year": "2011",
+    "title": "Effect of hydrogen on the melting temperature of FeS at high pressure: Implications for the core of ganymede",
+    "source": "Earth Planet. Sci. Lett., 301, 153–158",
+    "volume": null,
+    "issue": null,
+    "pages": "153-158",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Effect of hydrogen on the melting temperature of FeS at high pressure: Implications for the core of ganymede",
+     "authors_raw": "Shibazaki, Y., Ohtani, E., Terasaki, H., Tatetama, R., Sakamaki, T., Tsuchitya, T. and Funakoshi, K.",
+     "year": "2011",
+     "source": "Earth Planet. Sci. Lett., 301, 153–158"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Shito, C., Kagi, H., Kakizawa, S., Aoki, K., Komatsu, K., Iizuka-Oku, R., Abe, J., Saitoh, H., Sano-Furukawa, A. and Hattori, T. (2023): Hydrogen occupation and hydrogen-induced volume expansion in   Fe_{0.9}Ni_{0.1}D_{x}  at high P-T conditions. Am. Mineral., 108, 659–666.\nStähler, S.C., Khan, A., Banerdt, W.B., Lognonné, P., Giardini, D., Ceylan, S., Drilleau, M., Duran, A.C., Garcia, R.F., Huang, Q., Kim, D., Lekic, V., Samuel, H., Schimmel, M., Schmerr, N., Solberger, D., Strutzmann, E., Xu, Z., Antonangeli, D., Charalambous, C., Davis, P.M., Irvingm J.C.E., Kawamura, T., Knapmeyer, M., Maguire, R., Marusiak, A.G., Panning, M.P., Perrin, C., Plesa, A.-C., Rivoldini, A., Schmelzbach, C., Zenhäusern, G., Beucler, E., Clinton, J., Dahmen, N., van Driel, M., Gudkova, T., Horleston, A., Pike, W.T., Plasman, M. and Snerekar, S.E. (2021): Seismic detection of the martian core. Science, 373, 443–448.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Shito C",
+     "Kagi H",
+     "Kakizawa S",
+     "Aoki K",
+     "Komatsu K",
+     "Iizuka-Oku R",
+     "Abe J",
+     "Saitoh H",
+     "Sano-Furukawa A",
+     "Hattori T"
+    ],
+    "authors_raw": "Shito, C., Kagi, H., Kakizawa, S., Aoki, K., Komatsu, K., Iizuka-Oku, R., Abe, J., Saitoh, H., Sano-Furukawa, A. and Hattori, T",
+    "et_al": false,
+    "year": "2021",
+    "title": ": Seismic detection of the martian core. Science",
+    "source": "373",
+    "volume": null,
+    "issue": null,
+    "pages": "659-666",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": ": Seismic detection of the martian core. Science",
+     "authors_raw": "Shito, C., Kagi, H., Kakizawa, S., Aoki, K., Komatsu, K., Iizuka-Oku, R., Abe, J., Saitoh, H., Sano-Furukawa, A. and Hattori, T",
+     "year": "2021",
+     "source": "373"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Stevenson, D.J. (1977): Hydrogen in the Earth's core. Nature, 268, 130-131.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Stevenson D.J"
+    ],
+    "authors_raw": "Stevenson, D.J.",
+    "et_al": false,
+    "year": "1977",
+    "title": "Hydrogen in the Earth's core",
+    "source": "Nature, 268, 130-131",
+    "volume": null,
+    "issue": null,
+    "pages": "130-131",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Hydrogen in the Earth's core",
+     "authors_raw": "Stevenson, D.J.",
+     "year": "1977",
+     "source": "Nature, 268, 130-131"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Tagawa, S., Sakamoto, N., Hirose, K., Yokoo, S., Hernlund, J., Ohishi, Y. and Yurimoto, H. (2021): Experimental evidence for hydrogen incorporation into Earth's core. Nature Commun., 12, 2588.",
+    "page": 6,
+    "box": [
+     110.6,
+     168.8,
+     1132.0,
+     818.6
+    ],
+    "uid": "u5_3",
+    "authors": [
+     "Tagawa S",
+     "Sakamoto N",
+     "Hirose K",
+     "Yokoo S",
+     "Hernlund J",
+     "Ohishi Y",
+     "Yurimoto H"
+    ],
+    "authors_raw": "Tagawa, S., Sakamoto, N., Hirose, K., Yokoo, S., Hernlund, J., Ohishi, Y",
+    "et_al": false,
+    "year": "2021",
+    "title": "and Yurimoto, H",
+    "source": "Nature Commun., 12, 2588",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Tagawa, S., Sakamoto, N., Hirose, K., Yokoo, S., Hernlund, J., Ohishi, Y. and Yurimoto, H. (2021): Experimental evidence for hydrogen incorporation into Earth's core. Nature Commun., 12, 2588.",
+    "normalized": {
+     "title": "and Yurimoto, H",
+     "authors_raw": "Tagawa, S., Sakamoto, N., Hirose, K., Yokoo, S., Hernlund, J., Ohishi, Y",
+     "year": "2021",
+     "source": "Nature Commun., 12, 2588"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Tateno, S., Hirose, K., Ohishi, Y. and Tatsumi, Y. (2010): The structure of iron in Earth's inner core. Science, 330, 359–361.",
+    "page": 7,
+    "box": [
+     110.6,
+     168.8,
+     593.9,
+     269.8
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "Tateno S",
+     "Hirose K",
+     "Ohishi Y",
+     "Tatsumi Y"
+    ],
+    "authors_raw": "Tateno, S., Hirose, K., Ohishi, Y. and Tatsumi, Y.",
+    "et_al": false,
+    "year": "2010",
+    "title": "The structure of iron in Earth's inner core",
+    "source": "Science, 330, 359–361",
+    "volume": null,
+    "issue": null,
+    "pages": "359-361",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "The structure of iron in Earth's inner core",
+     "authors_raw": "Tateno, S., Hirose, K., Ohishi, Y. and Tatsumi, Y.",
+     "year": "2010",
+     "source": "Science, 330, 359–361"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Terasaki, H., Shibazaki, Y., Sakamaki, T., Tateyama, R., Ohtani, E., Funakoshi, K.I. and Higo, Y. (2011): Hydrogenation of FeSi under high pressure. Am. Mineral., 96, 93–99.",
+    "page": 7,
+    "box": [
+     110.6,
+     168.8,
+     593.9,
+     269.8
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "Terasaki H",
+     "Shibazaki Y",
+     "Sakamaki T",
+     "Tateyama R",
+     "Ohtani E",
+     "Funakoshi K.I",
+     "Higo Y"
+    ],
+    "authors_raw": "Terasaki, H., Shibazaki, Y., Sakamaki, T., Tateyama, R., Ohtani, E., Funakoshi, K.I. and Higo, Y.",
+    "et_al": false,
+    "year": "2011",
+    "title": "Hydrogenation of FeSi under high pressure",
+    "source": "Am. Mineral., 96, 93–99",
+    "volume": null,
+    "issue": null,
+    "pages": "93-99",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Hydrogenation of FeSi under high pressure",
+     "authors_raw": "Terasaki, H., Shibazaki, Y., Sakamaki, T., Tateyama, R., Ohtani, E., Funakoshi, K.I. and Higo, Y.",
+     "year": "2011",
+     "source": "Am. Mineral., 96, 93–99"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Toby, B.H. (2001): EXPGUI, a graphical user interface for GSAS. J.",
+    "page": 7,
+    "box": [
+     110.6,
+     168.8,
+     593.9,
+     269.8
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "Toby B.H"
+    ],
+    "authors_raw": "Toby, B.H",
+    "et_al": false,
+    "year": "2001",
+    "title": "(2001): EXPGUI, a graphical user interface for GSAS",
+    "source": "J",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Toby, B.H. (2001): EXPGUI, a graphical user interface for GSAS. J.",
+    "normalized": {
+     "title": "(2001): EXPGUI, a graphical user interface for GSAS",
+     "authors_raw": "Toby, B.H",
+     "year": "2001",
+     "source": "J"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Yagi, T. and Hishinuma, T. (1995): Iron hydride formed by the reaction of iron, silicate, and water: Implications for the light element of the Earth's core. Geophys. Res. Lett., 22, 1933–1936.",
+    "page": 7,
+    "box": [
+     646.3,
+     164.6,
+     1129.5,
+     231.2
+    ],
+    "uid": "u6_3",
+    "authors": [
+     "Yagi T",
+     "Hishinuma T"
+    ],
+    "authors_raw": "Yagi, T",
+    "et_al": false,
+    "year": "1995",
+    "title": "and Hishinuma, T",
+    "source": "Geophys. Res. Lett., 22, 1933–1936",
+    "volume": null,
+    "issue": null,
+    "pages": "1933-1936",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Yagi, T. and Hishinuma, T. (1995): Iron hydride formed by the reaction of iron, silicate, and water: Implications for the light element of the Earth's core. Geophys. Res. Lett., 22, 1933–1936.",
+    "normalized": {
+     "title": "and Hishinuma, T",
+     "authors_raw": "Yagi, T",
+     "year": "1995",
+     "source": "Geophys. Res. Lett., 22, 1933–1936"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Yokoo, S., Hirose, K., Tagawa, S., Morard, G. and Ohishi, Y. (2022): Stratification in planetary cores by liquid immiscibility in Fe–S–H. Nature Commun., 13, 644.",
+    "page": 7,
+    "box": [
+     646.3,
+     164.6,
+     1129.5,
+     231.2
+    ],
+    "uid": "u6_3",
+    "authors": [
+     "Yokoo S",
+     "Hirose K",
+     "Tagawa S",
+     "Morard G",
+     "Ohishi Y"
+    ],
+    "authors_raw": "Yokoo, S., Hirose, K., Tagawa, S., Morard, G",
+    "et_al": false,
+    "year": "2022",
+    "title": "and Ohishi, Y",
+    "source": "Nature Commun., 13, 644",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Yokoo, S., Hirose, K., Tagawa, S., Morard, G. and Ohishi, Y. (2022): Stratification in planetary cores by liquid immiscibility in Fe–S–H. Nature Commun., 13, 644.",
+    "normalized": {
+     "title": "and Ohishi, Y",
+     "authors_raw": "Yokoo, S., Hirose, K., Tagawa, S., Morard, G",
+     "year": "2022",
+     "source": "Nature Commun., 13, 644"
+    }
+   }
+  ],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "parenthetical",
+    "sentence": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "raw": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "citation_text": "e.g., Antonov et al., 1982",
+    "offset": [
+     116,
+     142
+    ],
+    "authors": [
+     "Antonov et al."
+    ],
+    "year": "1982",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": null,
+      "uid": "u4_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "parenthetical",
+    "sentence": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "raw": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "citation_text": "Fukai, 1984",
+    "offset": [
+     144,
+     155
+    ],
+    "authors": [
+     "Fukai"
+    ],
+    "year": "1984",
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "parenthetical",
+    "sentence": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "raw": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "citation_text": "(Pépin et al., 2014)",
+    "offset": [
+     218,
+     238
+    ],
+    "authors": [
+     "Pépin et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 24,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "parenthetical",
+    "sentence": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "raw": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "citation_text": "（Purejav et al., 2016, 2018）",
+    "offset": [
+     973,
+     1001
+    ],
+    "authors": [
+     "Purejav et al."
+    ],
+    "year": "2018",
+    "linked_refs": [
+     {
+      "index": 27,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "parenthetical",
+    "sentence": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "raw": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "citation_text": "（Sano-Furukawa et al., 2018）",
+    "offset": [
+     1009,
+     1037
+    ],
+    "authors": [
+     "Sano-Furukawa et al."
+    ],
+    "year": "2018",
+    "linked_refs": [
+     {
+      "index": 31,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "parenthetical",
+    "sentence": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "raw": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "citation_text": "（Machida et al., 2014, 2019）",
+    "offset": [
+     1065,
+     1093
+    ],
+    "authors": [
+     "Machida et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "parenthetical",
+    "sentence": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "raw": "水素化によるギブスエネルギー $\\Delta G$ が急激に低下するため、水素は鉄中に溶解した状態が安定となる。これにより、3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では、さらにメガバールを超えるような超高圧条件で $FeH_2$, $FeH_3$ などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように、水素は高圧環境で鉄に多く溶け込むことができるが、常圧状態に鉄水素化物を回収することは極めて難しい。そのため、鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化高温高压などの極限条件において，物質の構造を調べる最も有力な手法はX線回折である。X線回折はその散乱強度が電子数に依存するため，原子量の大きい（電子が多い）原子の中に水素に代表される原子量が小さい（電子が少ない）元素が入っても，散乱強度の変化を観察することは現実的でない。一方，中性子は構成原子の原子核と相互作用して散乱され，中性子散乱長（X線回折において原子形状因子にあたる）は原子核の核種に固有値をもつ。そのため散乱強度は原子番号に依存しない。ここで，例えば水素の散乱断面積を鉄の散乱断面積で割った値をX線と中性子でそれぞれ比較してみる。電子数は水素・鉄でそれぞれ1,26であるから，X線回折の場合はおおよそ $ 10^{-3} $オーダーが限界であるのに対し，中性子回折の場合は軽水素で約0.16である。特に，金属水素化物の中性子回折でよく用いられている軽水素の安定同位体である重水素（ $ ^{2}H $，D）は約0.50である（重水素については後述）。このように，中性子回折は重い元素に取り込まれた軽い元素の原子位置の決定に多大な威力を発揮する。これまで高温高压合成した含水Mg $ _{2} $SiO $ _{4} $（Purejav et al., 2016, 2018）やδ-AlOOH（Sano-Furukawa et al., 2018），金属水素化物では高温高压下でのFeD $ _{x} $（Machida et al., 2014, 2019）やNiD $ _{x} $（Saitoh et al., 2020a）の系などで中性子回折がおこなわれ，水素の原子位置が決定されてきた。本稿では鉄水素化物の高温高压下中性子回折に焦点を絞って述べる。",
+    "citation_text": "（Saitoh et al., 2020a）",
+    "offset": [
+     1106,
+     1128
+    ],
+    "authors": [
+     "Saitoh et al."
+    ],
+    "year": "2020a",
+    "linked_refs": [
+     {
+      "index": 28,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "(Dziewonski and Anderson, 1981)",
+    "offset": [
+     54,
+     85
+    ],
+    "authors": [
+     "Dziewonski and Anderson"
+    ],
+    "year": "1981",
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": null,
+      "uid": "u4_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "(e.g., Poirier, 1994)",
+    "offset": [
+     150,
+     171
+    ],
+    "authors": [
+     "Poirier"
+    ],
+    "year": "1994",
+    "linked_refs": [
+     {
+      "index": 25,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "e.g., Stevenson, 1977",
+    "offset": [
+     201,
+     222
+    ],
+    "authors": [
+     "Stevenson"
+    ],
+    "year": "1977",
+    "linked_refs": [
+     {
+      "index": 36,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "Badding et al., 1991",
+    "offset": [
+     224,
+     244
+    ],
+    "authors": [
+     "Badding et al."
+    ],
+    "year": "1991",
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": null,
+      "uid": "u4_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "Yagi and Hishinuma, 1995",
+    "offset": [
+     246,
+     270
+    ],
+    "authors": [
+     "Yagi and Hishinuma"
+    ],
+    "year": "1995",
+    "linked_refs": [
+     {
+      "index": 30,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "partial"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "Okuchi, 1997",
+    "offset": [
+     334,
+     346
+    ],
+    "authors": [
+     "Okuchi"
+    ],
+    "year": "1997",
+    "linked_refs": [
+     {
+      "index": 23,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "Tagawa et al., 2021",
+    "offset": [
+     348,
+     367
+    ],
+    "authors": [
+     "Tagawa et al."
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 37,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "e.g., Antonov et al., 1982",
+    "offset": [
+     544,
+     570
+    ],
+    "authors": [
+     "Antonov et al."
+    ],
+    "year": "1982",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": null,
+      "uid": "u4_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "Fukai, 1984",
+    "offset": [
+     572,
+     583
+    ],
+    "authors": [
+     "Fukai"
+    ],
+    "year": "1984",
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "(Pépin et al., 2014)",
+    "offset": [
+     652,
+     672
+    ],
+    "authors": [
+     "Pépin et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 24,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "parenthetical",
+    "sentence": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "raw": "地球核は主に鉄からなる合金であり，地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は，核に鉄よりも原子量の小さい軽元素が固溶しているためとされ，軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で，高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く，親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから，有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが，高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため，水素は鉄中に溶解した状態が安定となる。これにより，3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では，さらにメガバールを超えるような超高圧条件で FeH  _{2} , FeH  _{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように，水素は高圧環境で鉄に多く溶け込むことができるが，常圧状態に鉄水素化物を回収することは極めて難しい。そのため，鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は，鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には，他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで，著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない，その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また，投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では，実験やデータ解析に関する部分に重きを置いた解説をおこないたい。",
+    "citation_text": "(Mori et al., 2021)",
+    "offset": [
+     1060,
+     1079
+    ],
+    "authors": [
+     "Mori et al."
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_3",
+    "kind": "narrative",
+    "sentence": "おこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため、入射・受光のコリメーターを試料に近づけることができることである。これは、得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため、X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため、散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また、大きな開口をとることで、検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため、散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは、高圧セルからの散乱を効率的に除去することを可能とし、結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された $^3$He 位置敏感型検出器で検出される。このような独自の技術により、PLANET ビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また、6軸プレスの第二の利点は、独立した6つの加圧軸ストロークを一定に保つ制御を施すことで、試料中心位置をずらさずに加圧できることである。このような芸当は、上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "raw": "おこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため、入射・受光のコリメーターを試料に近づけることができることである。これは、得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため、X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため、散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また、大きな開口をとることで、検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため、散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは、高圧セルからの散乱を効率的に除去することを可能とし、結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された $^3$He 位置敏感型検出器で検出される。このような独自の技術により、PLANET ビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また、6軸プレスの第二の利点は、独立した6つの加圧軸ストロークを一定に保つ制御を施すことで、試料中心位置をずらさずに加圧できることである。このような芸当は、上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "citation_text": "服部ら(2016)",
+    "offset": [
+     655,
+     664
+    ],
+    "authors": [
+     "服部"
+    ],
+    "year": "2016",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "partial"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "「圧姫」をもちいた高圧発生は1段目のアンビルによってできる立方体形状空間に2段目アンビルを入れることで加圧する二段式の加圧方式をとり，6-6加圧方式と6-8加圧方式に分けられる。前者は6個の1段目のアンビルによってできる立方体形状空間に，6個の2段目アンビルを入れ，それらの中心に配置した立方体状の固体圧媒体を圧すものである。後者は切り欠きを持った8個の立方体状アンビルを用いて，切り欠きによってできる八面体形状空間に8面体の固体圧媒体を入れて加圧するものである(Sano-Furukawa et al., 2021)。6-8方式は6-6方式に比べて発生圧力が上がるが，試料体積が著しく減少し，狭いアンビルギャップによって散乱中性子が遮られてしまう。そのため，構造精密化用のプロファイルの取得にはきわめて長い時間を必要とする。",
+    "raw": "「圧姫」をもちいた高圧発生は1段目のアンビルによってできる立方体形状空間に2段目アンビルを入れることで加圧する二段式の加圧方式をとり，6-6加圧方式と6-8加圧方式に分けられる。前者は6個の1段目のアンビルによってできる立方体形状空間に，6個の2段目アンビルを入れ，それらの中心に配置した立方体状の固体圧媒体を圧すものである。後者は切り欠きを持った8個の立方体状アンビルを用いて，切り欠きによってできる八面体形状空間に8面体の固体圧媒体を入れて加圧するものである(Sano-Furukawa et al., 2021)。6-8方式は6-6方式に比べて発生圧力が上がるが，試料体積が著しく減少し，狭いアンビルギャップによって散乱中性子が遮られてしまう。そのため，構造精密化用のプロファイルの取得にはきわめて長い時間を必要とする。",
+    "citation_text": "(Sano-Furukawa et al., 2021)",
+    "offset": [
+     231,
+     259
+    ],
+    "authors": [
+     "Sano-Furukawa et al."
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 20,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 3,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_9",
+    "kind": "narrative",
+    "sentence": "Mori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は，大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り，それぞれの 1 段目アンビルに油圧ラムを備えており，独立した加圧軸を備えている。一方で，KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため，入射・受光のコリメーターを試料に近づけることができることである。これは，得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため，X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため，散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また，大きな開口をとることで，検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため，散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは，高圧セルからの散乱を効率的に除去することを可能とし，結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により，PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また，6軸プレスの第二の利点は，独立した6つの加圧軸ストロークを一定に保つ制御を施すことで，試料中心位置をずらさずに加圧できることである。このような芸当は，上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "raw": "Mori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は，大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り，それぞれの 1 段目アンビルに油圧ラムを備えており，独立した加圧軸を備えている。一方で，KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため，入射・受光のコリメーターを試料に近づけることができることである。これは，得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため，X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため，散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また，大きな開口をとることで，検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため，散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは，高圧セルからの散乱を効率的に除去することを可能とし，結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により，PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また，6軸プレスの第二の利点は，独立した6つの加圧軸ストロークを一定に保つ制御を施すことで，試料中心位置をずらさずに加圧できることである。このような芸当は，上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "citation_text": "Mori et al. (2021)",
+    "offset": [
+     0,
+     18
+    ],
+    "authors": [
+     "Mori et al."
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_9",
+    "kind": "parenthetical",
+    "sentence": "Mori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は，大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り，それぞれの 1 段目アンビルに油圧ラムを備えており，独立した加圧軸を備えている。一方で，KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため，入射・受光のコリメーターを試料に近づけることができることである。これは，得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため，X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため，散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また，大きな開口をとることで，検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため，散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは，高圧セルからの散乱を効率的に除去することを可能とし，結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により，PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また，6軸プレスの第二の利点は，独立した6つの加圧軸ストロークを一定に保つ制御を施すことで，試料中心位置をずらさずに加圧できることである。このような芸当は，上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "raw": "Mori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は，大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り，それぞれの 1 段目アンビルに油圧ラムを備えており，独立した加圧軸を備えている。一方で，KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため，入射・受光のコリメーターを試料に近づけることができることである。これは，得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため，X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため，散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また，大きな開口をとることで，検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため，散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは，高圧セルからの散乱を効率的に除去することを可能とし，結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により，PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また，6軸プレスの第二の利点は，独立した6つの加圧軸ストロークを一定に保つ制御を施すことで，試料中心位置をずらさずに加圧できることである。このような芸当は，上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "citation_text": "(Sano-Furukawa et al., 2014)",
+    "offset": [
+     147,
+     175
+    ],
+    "authors": [
+     "Sano-Furukawa et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_9",
+    "kind": "narrative",
+    "sentence": "Mori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は，大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り，それぞれの 1 段目アンビルに油圧ラムを備えており，独立した加圧軸を備えている。一方で，KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため，入射・受光のコリメーターを試料に近づけることができることである。これは，得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため，X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため，散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また，大きな開口をとることで，検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため，散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは，高圧セルからの散乱を効率的に除去することを可能とし，結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により，PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また，6軸プレスの第二の利点は，独立した6つの加圧軸ストロークを一定に保つ制御を施すことで，試料中心位置をずらさずに加圧できることである。このような芸当は，上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "raw": "Mori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は，大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り，それぞれの 1 段目アンビルに油圧ラムを備えており，独立した加圧軸を備えている。一方で，KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため，入射・受光のコリメーターを試料に近づけることができることである。これは，得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため，X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため，散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また，大きな開口をとることで，検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため，散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは，高圧セルからの散乱を効率的に除去することを可能とし，結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により，PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また，6軸プレスの第二の利点は，独立した6つの加圧軸ストロークを一定に保つ制御を施すことで，試料中心位置をずらさずに加圧できることである。このような芸当は，上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。",
+    "citation_text": "服部ら(2016)",
+    "offset": [
+     1001,
+     1010
+    ],
+    "authors": [
+     "服部"
+    ],
+    "year": "2016",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "partial"
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "kind": "narrative",
+    "sentence": "水素を含む物質の中性子回折実験では，一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは，非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため，良質な回折プロファイルが得にくくなるためである。一方で，軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.（2019）は水素の同位体効果について明確な記述はしていないが，fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "raw": "水素を含む物質の中性子回折実験では，一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは，非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため，良質な回折プロファイルが得にくくなるためである。一方で，軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.（2019）は水素の同位体効果について明確な記述はしていないが，fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "citation_text": "Ikuta et al.（2019）",
+    "offset": [
+     175,
+     193
+    ],
+    "authors": [
+     "Ikuta et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 11,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "kind": "parenthetical",
+    "sentence": "水素を含む物質の中性子回折実験では，一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは，非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため，良質な回折プロファイルが得にくくなるためである。一方で，軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.（2019）は水素の同位体効果について明確な記述はしていないが，fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "raw": "水素を含む物質の中性子回折実験では，一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは，非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため，良質な回折プロファイルが得にくくなるためである。一方で，軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.（2019）は水素の同位体効果について明確な記述はしていないが，fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "citation_text": "(Machi-da et al., 2014)",
+    "offset": [
+     248,
+     271
+    ],
+    "authors": [
+     "Machi-da et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "kind": "parenthetical",
+    "sentence": "水素を含む物質の中性子回折実験では，一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは，非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため，良質な回折プロファイルが得にくくなるためである。一方で，軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.（2019）は水素の同位体効果について明確な記述はしていないが，fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "raw": "水素を含む物質の中性子回折実験では，一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは，非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため，良質な回折プロファイルが得にくくなるためである。一方で，軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.（2019）は水素の同位体効果について明確な記述はしていないが，fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "citation_text": "(Antonov et al., 1998)",
+    "offset": [
+     351,
+     373
+    ],
+    "authors": [
+     "Antonov et al."
+    ],
+    "year": "1998",
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": null,
+      "uid": "u4_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "parenthetical",
+    "sentence": "軽水素による水素誘起体積膨張は重水素によるもの(Machida et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成駄道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "raw": "軽水素による水素誘起体積膨張は重水素によるもの(Machida et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成駄道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "citation_text": "(Machida et al., 2014)",
+    "offset": [
+     23,
+     45
+    ],
+    "authors": [
+     "Machida et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "parenthetical",
+    "sentence": "軽水素による水素誘起体積膨張は重水素によるもの(Machida et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成駄道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "raw": "軽水素による水素誘起体積膨張は重水素によるもの(Machida et al., 2014)と誤差範囲で一致する結果を報告している。一方，急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により，鉄原子からなる単位胞の膨張と混成駄道の形成がおこる。これらは，フェルミ面のDoS（状態密度）を変化させ鉄水素化物の物性を変化させる。そのため，水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。",
+    "citation_text": "(Antonov et al., 1998)",
+    "offset": [
+     125,
+     147
+    ],
+    "authors": [
+     "Antonov et al."
+    ],
+    "year": "1998",
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": null,
+      "uid": "u4_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_4",
+    "kind": "narrative",
+    "sentence": "高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず，試料を封入した高圧セルをセットして荷重をかけ，水素封止材として使用している NaCl の単位胞体積を測定し，Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は，加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合，放出された水素が金属と再結合する懸念があり，放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では，直流電源を用いて LaCrO₃ 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は，時分割で回折プロファイルを観察し，重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで，構造精密化に用いる回折プロファイルを半日ほどかけて取得した。",
+    "raw": "高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず，試料を封入した高圧セルをセットして荷重をかけ，水素封止材として使用している NaCl の単位胞体積を測定し，Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は，加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合，放出された水素が金属と再結合する懸念があり，放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では，直流電源を用いて LaCrO₃ 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は，時分割で回折プロファイルを観察し，重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで，構造精密化に用いる回折プロファイルを半日ほどかけて取得した。",
+    "citation_text": "Matsui et al. (2012)",
+    "offset": [
+     103,
+     123
+    ],
+    "authors": [
+     "Matsui et al."
+    ],
+    "year": "2012",
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_4",
+    "kind": "parenthetical",
+    "sentence": "高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず，試料を封入した高圧セルをセットして荷重をかけ，水素封止材として使用している NaCl の単位胞体積を測定し，Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は，加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合，放出された水素が金属と再結合する懸念があり，放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では，直流電源を用いて LaCrO₃ 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は，時分割で回折プロファイルを観察し，重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで，構造精密化に用いる回折プロファイルを半日ほどかけて取得した。",
+    "raw": "高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず，試料を封入した高圧セルをセットして荷重をかけ，水素封止材として使用している NaCl の単位胞体積を測定し，Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は，加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合，放出された水素が金属と再結合する懸念があり，放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では，直流電源を用いて LaCrO₃ 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は，時分割で回折プロファイルを観察し，重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで，構造精密化に用いる回折プロファイルを半日ほどかけて取得した。",
+    "citation_text": "(Nylén et al., 2009)",
+    "offset": [
+     248,
+     268
+    ],
+    "authors": [
+     "Nylén et al."
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 21,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_4",
+    "kind": "parenthetical",
+    "sentence": "高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず，試料を封入した高圧セルをセットして荷重をかけ，水素封止材として使用している NaCl の単位胞体積を測定し，Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は，加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合，放出された水素が金属と再結合する懸念があり，放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では，直流電源を用いて LaCrO₃ 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は，時分割で回折プロファイルを観察し，重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで，構造精密化に用いる回折プロファイルを半日ほどかけて取得した。",
+    "raw": "高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず，試料を封入した高圧セルをセットして荷重をかけ，水素封止材として使用している NaCl の単位胞体積を測定し，Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は，加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合，放出された水素が金属と再結合する懸念があり，放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では，直流電源を用いて LaCrO₃ 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は，時分割で回折プロファイルを観察し，重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで，構造精密化に用いる回折プロファイルを半日ほどかけて取得した。",
+    "citation_text": "(Kakizawa et al., 2021)",
+    "offset": [
+     368,
+     391
+    ],
+    "authors": [
+     "Kakizawa et al."
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 4,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "parenthetical",
+    "sentence": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "raw": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "citation_text": "e.g., Machida et al., 2014",
+    "offset": [
+     62,
+     88
+    ],
+    "authors": [
+     "Machida et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "parenthetical",
+    "sentence": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "raw": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "citation_text": "Saitoh et al., 2020b",
+    "offset": [
+     90,
+     110
+    ],
+    "authors": [
+     "Saitoh et al."
+    ],
+    "year": "2020b",
+    "linked_refs": [
+     {
+      "index": 28,
+      "num": null,
+      "uid": "u5_3"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "narrative",
+    "sentence": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "raw": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "citation_text": "Mori et al. (2021)",
+    "offset": [
+     112,
+     130
+    ],
+    "authors": [
+     "Mori et al."
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "parenthetical",
+    "sentence": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "raw": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "citation_text": "Lin et al., 2009",
+    "offset": [
+     262,
+     278
+    ],
+    "authors": [
+     "Lin et al."
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "parenthetical",
+    "sentence": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "raw": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "citation_text": "Fischer et al., 2013",
+    "offset": [
+     280,
+     300
+    ],
+    "authors": [
+     "Fischer et al."
+    ],
+    "year": "2013",
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": null,
+      "uid": "u4_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "parenthetical",
+    "sentence": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "raw": "これまで圧姫を利用して高温高圧条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこなわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため、ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており、その地球科学的な重要性からも高圧下での Fe-Si 二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で、内核の温度圧力条件での純鉄の結晶構造は hcp であることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも、実際の内核に存在する鉄合金の結晶構造として hcp 構造の重要性が指摘されている。そこで、本研究では Si を含んだ hcp 鉄の重水素化挙動を高温高圧下中性子回折実験によってその場観察することを目的とした。使用した試料は $Fe_{0.95}Si_{0.05}$ 合金である。試料合成は Si (純度 99.9999%)と Fe 板(純度 99.99%)の小片の混合物を出発試料として、量子科学技術研究開発機構 (QST) に設置されている真空アーク炉 (NEV-ADR, 日新技研) を利用して作製した。アーク溶融の際には活性ガスを除去するために、直径 20 mm、厚み 10 mm の Ti を配置し、試料室内をロータリーポンプで 2 Pa 程度に排気した後、Ar を試料室内に導入した。この作業を 4 回繰り返してフラッシングし、アーク炉のチャンバー内を 0.04 MPa の Ar で満たした。エネルギー分散型 X 線検出器付きの走査型電子顕微鏡 (SEM) で観察し、出発物質の化学組成が均一であることを確認した。一方で、出発原料の断面を EBSD (電子後方散乱回折) 観察したところ、アーク溶解した原料は大きな粒径 (500 µm 以上) を持っていることが分かった。そこで、高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために、作成したバルク合金を旋盤で削り、その削り屑をペレット化して試料とした。作成した $Fe_{0.95}Si_{0.05}$ 合金試料も純鉄と同様に常圧では bcc 構造をとり、Si 量の増加とともに bcc 構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer et",
+    "citation_text": "(Tateno et al., 2010)",
+    "offset": [
+     347,
+     368
+    ],
+    "authors": [
+     "Tateno et al."
+    ],
+    "year": "2010",
+    "linked_refs": [
+     {
+      "index": 38,
+      "num": null,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "narrative",
+    "sentence": "強度が補正された中性子回折プロファイルはGSASやZ-Rietveldなどの解析ソフトを用いて結晶構造精密化をおこない，高温高压下の鉄水素化物の水素占有サイトと占有率を決める。hcp-Feの初期構造に重水素原子位置として八面体格子間サイトと4面体格子間サイトを入れてリートベルト解析を行い，重水素のサイト占有率を求めた。なお，ケイ素は鉄の原子位置に占有率0.05で取り込まれているものとして解析を行った。その結果，重水素原子は八面体サイトのみに入り，四面体サイトには入っていないことがわかった。また，重水素以外の原子の電子密度と構造精密化で得られた重水素化物の原子の電子密度の差フーリエ図を取ると，八面体サイトに強い正の異常をもち，四面体サイトには正の異常がみられない(Fig.3)。このことは，八面体サイトに正の散乱長をもった原子がいることに他ならず，この場合は格子間のinterstitial siteに溶け込んだ重水素に他ならない。八面体サイトのみを重水素が占有すると言う結果はMachida et al. (2019)によるhcp構造の純鉄の結果と同様で，ケイ素によるサイト占有率への影響は見られないことを示している。",
+    "raw": "強度が補正された中性子回折プロファイルはGSASやZ-Rietveldなどの解析ソフトを用いて結晶構造精密化をおこない，高温高压下の鉄水素化物の水素占有サイトと占有率を決める。hcp-Feの初期構造に重水素原子位置として八面体格子間サイトと4面体格子間サイトを入れてリートベルト解析を行い，重水素のサイト占有率を求めた。なお，ケイ素は鉄の原子位置に占有率0.05で取り込まれているものとして解析を行った。その結果，重水素原子は八面体サイトのみに入り，四面体サイトには入っていないことがわかった。また，重水素以外の原子の電子密度と構造精密化で得られた重水素化物の原子の電子密度の差フーリエ図を取ると，八面体サイトに強い正の異常をもち，四面体サイトには正の異常がみられない(Fig.3)。このことは，八面体サイトに正の散乱長をもった原子がいることに他ならず，この場合は格子間のinterstitial siteに溶け込んだ重水素に他ならない。八面体サイトのみを重水素が占有すると言う結果はMachida et al. (2019)によるhcp構造の純鉄の結果と同様で，ケイ素によるサイト占有率への影響は見られないことを示している。",
+    "citation_text": "Machida et al. (2019)",
+    "offset": [
+     442,
+     463
+    ],
+    "authors": [
+     "Machida et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": null,
+      "uid": "u5_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "abstract_from_en",
+    "references_incomplete"
+   ],
+   "checked": true
+  },
+  "quality_flags": [
+   "abstract_from_en",
+   "references_incomplete"
+  ],
+  "keywords_auto": [
+   "回折",
+   "中性子",
+   "高圧",
+   "試料",
+   "構造",
+   "水素",
+   "重水素",
+   "サイト"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 38,
+   "unresolved": 0,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "東京大学大学院理学系研究科, 東京都文京区本郷7-3-1",
+   "Graduate School of Science, The University of Tokyo, Tokyo, Japan"
+  ],
+  "keywords_normalized": [
+   "回折",
+   "中性子",
+   "高圧",
+   "試料",
+   "構造",
+   "水素",
+   "重水素",
+   "サイト"
+  ],
+  "normalized_body": "High-pressure and high-temperature neutron diffraction experiments of Si-bearing iron deuteride with hcp structure\n森 悠一郎(Yuichiro MORI)  ^{*}\n鍵 裕之(Hiroyuki KAGI)  ^{*}\n\nThe identification of light elements in the Earth's core has been an open question for more than 50 years. From seismic observation, the Earth's core is believed to contain some light elements because it is about 10% less dense than pure Fe at the corresponding pressure and temperature conditions. Among the candidates of light elements in the core, hydrogen is one of the promising light elements. Neutron diffraction is very useful in systems when detecting light atoms surrounded by heavy atoms because its scattering intensity is independent of atomic number. Hence, many neutron diffraction studies have been performed on the iron–hydrogen binary system. On the other hand, it is likely that there is more than one type of light elements dissolved in the core, and interactions between light elements are also involved. Here, we focused on an Fe–Si–H system, and we investigated the sites occupied by deuterium and its site occupancy of hcp  $ Fe_{0.95}Si_{0.05}H_{x} $ at 14.7 GPa and 800 K by in-situ neutron diffraction experiments. So far, this pressure condition is the highest for neutron diffraction experiments at high pressure and high temperature, where crystal structure analysis has been conducted.\n\nKeywords: Neutron diffraction, High pressure, Earth's core, Light elements\n\n地球核は主に鉄からなる合金であり,地震波から推定される地球核の密度は純鉄で予測される値とくらべて有意に小さい(Dziewonski and Anderson, 1981)。密度低下の原因は,核に鉄よりも原子量の小さい軽元素が固溶しているためとされ,軽元素の特定に向けてこれまで多大な研究がなされてきた(e.g., Poirier, 1994)。なかでも注目されている軽元素の一つとして水素が挙げられる(e.g., Stevenson, 1977; Badding et al., 1991; Yagi and Hishinuma, 1995)。水素は太陽系の元素存在度が最も高い元素で,高圧下では金属鉄とケイ酸塩の間での分配係数が非常に高く,親鉄性元素として振る舞う(Okuchi, 1997; Tagawa et al., 2021)ことから,有力な軽元素の候補の一つである。鉄は常圧環境下で難水素化金属としてふるまうが,高圧下での著しい体積減少により水素化によるギブスエネルギー   \\Delta G  が急激に低下するため,水素は鉄中に溶解した状態が安定となる。これにより,3.5 GPa 以上では dhcp 構造の鉄水素化物 (FeH) が生成されることが古くより知られている (e.g., Antonov et al., 1982; Fukai, 1984)。近年では,さらにメガバールを超えるような超高圧条件で   FeH_{2} ,   FeH_{3}  などの鉄水素化物が見つかっている (Pépin et al., 2014)。このように,水素は高圧環境で鉄に多く溶け込むことができるが,常圧状態に鉄水素化物を回収することは極めて難しい。そのため,鉄水素化物中の実際の水素量や水素の固溶サイトは高圧環境下でのその場回折実験が非常に重要な役割を果たす。高圧環境下で鉄水素化物の結晶構造に取り込まれている水素量・固溶サイトを直接的に測定する方法として高温高圧環境での「その場」中性子回折が挙げられる。これまで中性子回折によっておこなわれてきた鉄水素化物中の結晶構造精密化は,鉄一水素二元系にほぼ限定されていた。“地球核の軽元素問題”を考える際には,他の軽元素の共存が鉄の水素化にどのような影響を及ぼすかを知ることが非常に重要である。そこで,著者らはSiを含んだhcp鉄の重水素化実験をJ-PARC MLFに設置されている高圧専用ビームラインBL11でおこない,その結晶構造精密化の結果がJMPSに出版された(Mori et al., 2021)。また,投稿時点では結晶構造精密化をおこなった高温高圧中性子回折実験としては最高圧力を記録していた(後述)。本稿では,実験やデータ解析に関する部分に重きを置いた解説をおこないたい。\n\nおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため、入射・受光のコリメーターを試料に近づけることができることである。これは、得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため、X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため、散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また、大きな開口をとることで、検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため、散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは、高圧セルからの散乱を効率的に除去することを可能とし、結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された $^3$He 位置敏感型検出器で検出される。このような独自の技術により、PLANET ビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また、6軸プレスの第二の利点は、独立した6つの加圧軸ストロークを一定に保つ制御を施すことで、試料中心位置をずらさずに加圧できることである。このような芸当は、上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。\n\n「圧姫」をもちいた高圧発生は1段目のアンビルによってできる立方体形状空間に2段目アンビルを入れることで加圧する二段式の加圧方式をとり,6-6加圧方式と6-8加圧方式に分けられる。前者は6個の1段目のアンビルによってできる立方体形状空間に,6個の2段目アンビルを入れ,それらの中心に配置した立方体状の固体圧媒体を圧すものである。後者は切り欠きを持った8個の立方体状アンビルを用いて,切り欠きによってできる八面体形状空間に8面体の固体圧媒体を入れて加圧するものである(Sano-Furukawa et al., 2021)。6-8方式は6-6方式に比べて発生圧力が上がるが,試料体積が著しく減少し,狭いアンビルギャップによって散乱中性子が遮られてしまう。そのため,構造精密化用のプロファイルの取得にはきわめて長い時間を必要とする。\n\nMori et al. (2021)での高温高圧下中性子回折は J-PARC MLF の高圧専用ビームライン BL11 PLANET でおこなった。PLANET ビームラインの最大の特徴は,大型 6 軸マルチアンビルプレス「圧姫」を用いた高温高圧条件での中性子回折をおこなうことができる点にある(Sano-Furukawa et al., 2014)。「圧姫」の特徴は 6 軸プレスであることだ。6 軸プレスとはその名の通り,それぞれの 1 段目アンビルに油圧ラムを備えており,独立した加圧軸を備えている。一方で,KEK-PF AR や SPring-8 などの放射光施設に設置されている大容量プレスはいずれも 1 軸プレスで中に DIA 型のガイドブロックなどを組み込むことで等方的な圧縮をおこなう装置となっている。6軸プレスによる第一の利点は加圧軸以外の部分がガイドブロックやサイドブロックに干渉されないため,入射・受光のコリメーターを試料に近づけることができることである。これは,得られる散乱プロファイルの強度の確保の点で欠かせない。中性子は物質との相互作用が弱く散乱強度が小さいため,X線回折で得られるプロファイルに比べて中性子回折は格段に弱い。そのため,散乱中性子を可能な限り広い立体角で検出する必要があるため大きな開口を有することが欠かせない。また,大きな開口をとることで,検出器をできるだけ試料に近づけることができる。高圧下の試料はサイズが小さいため,散乱強度の確保と反することになる。試料手前の小型の四象限スリットと検出器の手前に設置されたラジアルコリメーターは,高圧セルからの散乱を効率的に除去することを可能とし,結晶構造精密化用の良質な回折プロファイルを得ることができる。高圧下の試料から散乱された中性子はアンビルの隙間を抜けてビームから90°方向に設置された  ^{3} He位置敏感型検出器で検出される。このような独自の技術により,PLANETビームラインでは高温高圧条件下の試料から良質な中性子回折パターンを取得できる。また,6軸プレスの第二の利点は,独立した6つの加圧軸ストロークを一定に保つ制御を施すことで,試料中心位置をずらさずに加圧できることである。このような芸当は,上下どちらかの油圧ラムが動くことで加圧する1軸プレスでは不可能である。建設にまつわる詳しい経緯などは服部ら(2016)などを参考にされたい。\n\n水素を含む物質の中性子回折実験では,一般的に水素をその安定同位体である重水素( ^{2}H, D)に置換して実験をおこなう。これは,非干渉性散乱が強い軽水素を用いることで散乱角に依存しないバックグラウンドが上昇してしまうため,良質な回折プロファイルが得にくくなるためである。一方で,軽水素を用いた鉄水素化物の高温高圧中性子回折実験もおこなわれている。Ikuta et al.(2019)は水素の同位体効果について明確な記述はしていないが,fcc 鉄の軽水素による水素誘起体積膨張は重水素によるもの(Machi-da et al., 2014)と誤差範囲で一致する結果を報告している。一方,急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により,鉄原子からなる単位胞の膨張と混成軌道の形成がおこる。これらは,フェルミ面のDoS(状態密度)を変化させ鉄水素化物の物性を変化させる。そのため,水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。\n\n軽水素による水素誘起体積膨張は重水素によるもの(Machida et al., 2014)と誤差範囲で一致する結果を報告している。一方,急冷回収したdhcp-FeHとdhcp-FeDの中性子回折から軽水素と重水素の位置がわずかに異なるという報告もある(Antonov et al., 1998)。鉄は水素化することでそれぞれの原子の相互作用により,鉄原子からなる単位胞の膨張と混成駄道の形成がおこる。これらは,フェルミ面のDoS(状態密度)を変化させ鉄水素化物の物性を変化させる。そのため,水素位置・サイト占有率の同位体効果があるとすれば鉄水素化物と鉄重水素化物の物性が異なる可能性がある。\n\nこれまで圧姫を利用して高温高压条件における鉄水素化物中の水素原子のサイトとその占有率の決定が世界に先駆けておこわれてきた(e.g., Machida et al., 2014; Saitoh et al., 2020b)。Mori et al. (2021)では他の軽元素が共存した場合に鉄の水素化に与える影響を知るため,ケイ素を含んだ鉄合金の水素化実験をおこなった。ケイ素は地球核に含まれる軽元素の候補として古くから着目されており,その地球科学的な重要性からも高圧下でのFe-Si二成分系の相図は多くの報告例がある(Lin et al., 2009; Fischer et al., 2013)。一方で,内核の温度圧力条件での純鉄の結晶構造はhcpであることが実験的に示唆されている(Tateno et al., 2010)。内核における地震波速度の異方性などからも,実際の内核に存在する鉄合金の結晶構造としてhcp構造の重要性が指摘されている。そこで,本研究ではSiを含んだhcp鉄の重水素化挙動を高温高压下中性子回折実験によってその場観察することを目的とした。使用した試料は \\mathrm{Fe}_{0.95}\\mathrm{Si}_{0.05}合金である。試料合成はSi(純度  99.9999\\%)とFe板(純度  99.99\\% )の小片の混合物を出発試料として,量子科学技術研究開発機構(QST)に設置されている真空アーク炉(NEV-ADR, 日新技研)を利用して作製した。アーク溶融の際には活性ガスを除去するために,直径  20\\mathrm{mm},厚み  10\\mathrm{mm} のTiを配置し,試料室内をロータリーポンプで  2\\mathrm{Pa} 程度に排気した後,Arを試料室内に導入した。この作業を4回繰り返してフラッシングし,アーク炉のチャンバー内を  0.04\\mathrm{MPa} のArで満たした。エネルギー分散型X線検出器付きの走査型電子顕微鏡(SEM)で観察し,出発物質の化学組成が均一であることを確認した。一方で,出発原料の断面をEBSD(電子後方散乱回折)観察したところ,アーク溶解した原料は大きな粒径  (500\\mu \\mathrm{m} 以上)を持っていることが分かった。そこで,高圧高温中性子回折実験で回折パターンがスポッティになるのを防ぐために,作成したバルク合金を旋盤で削り,その削り屑をペレット化して試料とした。作成した \\mathrm{Fe}_{0.95}\\mathrm{Si}_{0.05}合金試料も純鉄と同様に常圧ではbcc構造をとり,Si量の増加とともにbcc構造の安定領域が広がることが熱力学計算や実験から示されている(e.g., Lin et al., 2002; Brosh et al., 2009; Fischer etal., 2014)。中性子回折プロファイルを用いて結晶構造精密化することを考えると,単相でプロファイルが得られるに越したことはない。そして,本研究では鉄—水素—ケイ素の三成分系を研究対象とするため,異なる組成あるいは構造の鉄ケイ素合金が共存した場合は水素とケイ素の分配を両方考えなくてはならない。このことからも,重水素化した hcp 構造の Fe-Si 化合物を単相として観察する必要があったため到達圧力が高い 6-8 加圧方式を採用した。\n\nal., 2014)。中性子回折プロファイルを用いて結晶構造精密化することを考えると、単相でプロファイルが得られるに越したことはない。そして、本研究では鉄―水素―ケイ素の三成分系を研究対象とするため、異なる組成あるいは構造の鉄ケイ素合金が共存した場合は水素とケイ素の分配を両方考えなくてはならない。このことからも、重水素化した hcp 構造の Fe-Si 化合物を単相として観察する必要があったため到達圧力が高い 6-8 加圧方式を採用した。\n\n高温高圧中性子回折実験のセル構成を Figure 1 に示す。実験の手順は以下の通りである。まず,試料を封入した高圧セルをセットして荷重をかけ,水素封止材として使用している NaCl の単位胞体積を測定し,Matsui et al. (2012) の状態方程式から圧力を算出した。荷重 1500 kN で発生圧力は約 15.2 GPa であった。サンプル上下に設置した固体重水素源であるアンモニアボラン(  ND_{3}BD_{3} )は,加熱によって分解して不可逆的に重水素を放出する性質をもつ(Nylén et al., 2009)。同じく水素源として用いられる水素化アルミニウムといった金属水素化物の場合,放出された水素が金属と再結合する懸念があり,放出させる水素量を調整する意味ではアンモニアボランの方が有利であるとも考えられる(Kakizawa et al., 2021)。本研究では,直流電源を用いて LaCrO3 製のヒーターに電流を流し 800 K まで昇温して試料を重水素化させた。試料の重水素化の進行は,時分割で回折プロファイルを観察し,重水素化による鉄の体積膨張を観察することで判断した。水素化反応が落ち着いてきたところで,構造精密化に用いる回折プロファイルを半日ほどかけて取得した。\n\nおり、今後のデータ解析法の改善が期待される。\n\n強度が補正された中性子回折プロファイルはGSASやZ-Rietveldなどの解析ソフトを用いて結晶構造精密化をおこない,高温高压下の鉄水素化物の水素占有サイトと占有率を決める。hcp-Feの初期構造に重水素原子位置として八面体格子間サイトと4面体格子間サイトを入れてリートベルト解析を行い,重水素のサイト占有率を求めた。なお,ケイ素は鉄の原子位置に占有率0.05で取り込まれているものとして解析を行った。その結果,重水素原子は八面体サイトのみに入り,四面体サイトには入っていないことがわかった。また,重水素以外の原子の電子密度と構造精密化で得られた重水素化物の原子の電子密度の差フーリエ図を取ると,八面体サイトに強い正の異常をもち,四面体サイトには正の異常がみられない(Fig.3)。このことは,八面体サイトに正の散乱長をもった原子がいることに他ならず,この場合は格子間のinterstitial siteに溶け込んだ重水素に他ならない。八面体サイトのみを重水素が占有すると言う結果はMachida et al. (2019)によるhcp構造の純鉄の結果と同様で,ケイ素によるサイト占有率への影響は見られないことを示している。\n\n14.7 GPa, 800 K で得られた  $ Fe_{0.95}Si_{0.05} $ 重水素化物の回折プロファイルから試料は hcp 構造をもつことがわかった (Fig. 2)。得られた回折パターンから構造精密化を行うためには,得られた生データをそのまま使用できるわけではなく,以下に示すような強度補正を施す必要がある。詳細な補正方法は Hattori et al. (2015) などを参照していただきたいが,補正には高压セル中のサンプル位置に強度のレファレンスとしてロッド状のバナジウムを入れたものと,バックグラウンドとしてサンプル位置に何も入れていない Empty のデータが必要である。なお,補正強度はおおまかには  $ I = I_{s} - I_{E} $ と表される式を用いて行った。ここで,I は散乱強度,添字 S,V,E はそれぞれサンプル,バナジウム,Empty のデータを示す。しかし,試料部分に何も入れていない状態のセルは圧姫を用いて加圧することはできない。また,実験終了後に高压状態から回収された圧力媒体のサイズやガスケットの厚みなどを計測しても,減圧時の弾性変形などによって増加するため,実際に加圧されている状態でのアンビルギャップではわからない。そこで,通常は加圧されている状態でプレスのストロークセンサーの値からアンビルギャップを見積もってリファレンスセルを作成するが,この場合もプレスやアンビルなどの変形によって正確なアンビルギャップを求めることは難しい。中性子カメラを用いたラジオグラフィーの観察から高压発生中のアンビルギャップを観察できる可能性も見いだされており,今後のデータ解析法の改善が期待される。\n\nところで,水素のサイト占有率は原子変位パラメータとの相関が強い。これは熱振動などによる原子位置の揺らぎであり,原子散乱因子同様に結晶構造因子に比例するため,回折強度に直接影響してくる。結晶サイズが大きい場合には,消衰効果の影響も加味しなければならない。これは,結晶に入射した中性子が試料の上流側で回折され,内部まで到達する中性子が減少することで回折強度が低下する現象のことで,消衰効果の有無でも原子変位パラメーターは影響される。そのため,質の高いデータを取得することが不可欠だ。得られた鉄水素化物の中性子回折パターンに関して,今後,原子変位パラメーターを見極めつつ,種々のパラメーターが水素原子のサイト占有率に与える影響に気をつけた慎重な議論を進めていく必要があるだろう。",
+  "document_type": "article",
+  "is_single_article": true
+ }
+}
