@@ -360,6 +360,10 @@ STAGES = [
 BY_ID = {s[0]: s for s in STAGES}
 ORDER = [s[0] for s in STAGES]
 META_IDS = ("m3", "refs", "frefs", "front", "abs", "issue", "cspan")
+# 收敛链(2026-11-26 移植上游): 只重跑会改 metadata/呈现的后段——不重取数(acquire)、不跑 NER。
+# 本库比上游多竖排三步(vreorder/vertical/normalize): 它们只读 unified/metadata、不烧 OCR/LLM,
+# 且 viewer 的竖排题名与规范化字段都取自这三步, 所以必须一起进链, 否则呈现会退回旧值。
+LEAN_IDS = list(META_IDS) + ["vreorder", "vertical", "normalize", "viewer", "index"]
 
 
 def _stage_missing(sid, dd, have, pdf=None):
@@ -386,13 +390,14 @@ for _m in META_IDS:
 
 PRESETS = [
     ("全链(等价一键重跑)", ORDER),
+    ("收敛链(元数据+呈现,不取数/不跑NER)", list(LEAN_IDS)),
     ("只后链(元数据+实体)", list(META_IDS) + ["vreorder", "vertical", "normalize", "ner"]),
     ("只重建呈现(查看器+总览)", ["viewer", "index"]),
     ("只归一化及以下", ["merge", "unify"]),
 ]
 # 菜单默认勾选: 全选。因为「一键重跑」主区的动作 = 执行当前勾选(= 菜单里的"执行选中阶段"),
 # 默认若不勾全, 这个键就不再是"一键重跑"了。想少跑/不烧 LLM 有两条路:
-# 「快速重跑(跳NER)」独立键, 或在箭头菜单里取消勾选后回来点主区。
+# 「快速重跑(收敛链)」独立键, 或在箭头菜单里取消勾选后回来点主区。
 DEFAULT_IDS = list(ORDER)
 
 
