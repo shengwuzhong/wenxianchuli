@@ -380,6 +380,9 @@ section{margin:20px 0}h2{font-size:15px;color:#374151;border-left:4px solid #256
 .ck.ok{background:#e4f6ef;color:#087b5c}.ck.no{background:#fdebec;color:#bd353d}
 .ck.abs{background:#fef3c7;color:#92400e}.ck.unk{background:#f1f5f9;color:#64748b}
 .ckl{font-size:10px;color:#9aa6b8;margin-left:8px}
+.mf.supp{background:#fbfbfd;border-left:3px dashed #d8dbe6;font-size:11.5px;color:#4b5563}
+.msup,.mauto{display:inline-block;font-size:10px;border-radius:4px;padding:0 5px;margin-right:4px}
+.msup{background:#eef2ff;color:#4338ca}.mauto{background:#fef3c7;color:#92400e}
 .ckg{font-size:10px;color:#9aa6b8;margin:0 2px 0 10px;font-weight:700}
 .mfdrawer{background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;padding:6px 8px;font-size:11px;line-height:1.55;max-height:300px;overflow:auto}
 .mfdrawer .mfpane{border-bottom:1px dashed #e2e8f0;padding:3px 0}
@@ -1841,11 +1844,23 @@ def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
     if pno == 1 and W.get("abstract") and not str((meta.get("abstract") or {}).get("value") or "").strip():
         grp.append(("摘要", row("warn", None, dot(0) + "<b>%s</b> " % L["abstract"]
                                  + _wbadge(W["abstract"]))))
+    _abm = meta.get("abstract") or {}
+    _ab_fb = bool(_abm.get("fallback")) or \
+        ((_abm.get("confidence") or {}).get("source") == "abstract_en")
     for k, lab in (("abstract", L["abstract"]), ("abstract_en", L["abstract_en"])):
         f = meta.get(k) or {}
         if f.get("value") and (f.get("page") or 1) == pno:
+            if k == "abstract" and _ab_fb:
+                # 英文顶替: 主项写"原文献无", 不把英文摆到原文摘要的位置
+                grp.append(("摘要", row("supp", None,
+                                        dot(0) + "<b>%s</b> " % lab
+                                        + '<span class="mftag">原文献无</span>'
+                                        + '<span class="mfwnote">原文仅提供英文摘要，见下方补充</span>')))
+                continue
             v = f["value"]
-            inner = dot(0) + "<b>%s</b>" % lab + _wbadge(W.get(k)) + " "
+            inner = dot(0) + ("<b>%s</b>" % lab if k != "abstract_en"
+                              else '<span class="msup">补充</span> <b>%s</b>' % lab) \
+                + _wbadge(W.get(k)) + " "
             if len(v) > 140:
                 inner += ('<details class="mfd"><summary>%s…(全文 %d 字)</summary>'
                           '<div class="mft">%s</div></details>' % (_texesc(v[:140]), len(v), _texesc(v)))
@@ -2077,9 +2092,11 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
                                  dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value"):
-        grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"), _p1_uid(te),
-                                 dot() + "<b>%s</b>" % L["title_en"] + _wbadge(W.get("title_en")) + " "
-                                 + _pg_hint(te) + esc(te["value"]))))
+        # 2026-11-26 用户定: 英文是补充项, 不与被抽语种题名平级 —— 弱化成可折叠补充行
+        grp.append(("题录", row("supp", _p1_uid(te),
+                                 dot() + '<span class="msup">补充</span> <b>%s</b>' % L["title_en"]
+                                 + _wbadge(W.get("title_en")) + " " + _pg_hint(te)
+                                 + _meta_longtext(te["value"], 80, esc))))
     aus = meta.get("authors") or []
     for _ai, a in enumerate(aus):
         nm = a.get("name") or ""
@@ -2128,37 +2145,72 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
         return kw_lines[0] if kw_lines else ""
 
     kws = meta.get("keywords") or []
-    if kws:
+    kws_en = meta.get("keywords_en") or []
+    kw_auto = meta.get("keywords_source") == "auto"
+    kw_state = (presence or {}).get("keywords") or (qc.PRESENT if (kws and not kw_auto)
+                                                    else qc.MISSING)
+    if kw_state == qc.PRESENT and kws:
         grp.append(("关键词", row("mid", _uid(_kw_raw(False) or ", ".join(kws),
                                             (kw_src.get("source") or {}).get("uid"), 1),
                                   dot() + "<b>%s %d 个</b> " % (L["keywords"], len(kws))
                                   + esc(", ".join(kws)[:200]))))
-    kws_en = meta.get("keywords_en") or []
+    else:
+        # 主项缺: 显式写"原文献无/未抽到", 不拿推定词或英文行冒充主项
+        grp.append(("关键词", row("supp" if kw_state == qc.ABSENT else "warn", None,
+                                  dot() + "<b>%s</b> " % L["keywords"]
+                                  + '<span class="mftag">%s</span>'
+                                  % qc.PRESENCE_ZH.get(kw_state, u"未抽到"))))
+    if kws and (kw_auto or kw_state != qc.PRESENT):
+        grp.append(("关键词补充", row("supp", None,
+                                     dot() + '<span class="mauto">%s</span> <b>%s %d 个</b> '
+                                     % (u"推定词·非原文" if kw_auto else u"补充",
+                                        L["keywords"], len(kws))
+                                     + esc(", ".join(kws)[:200]))))
     if kws_en:
-        grp.append(("关键词(英)", row("mid", _uid(_kw_raw(True) or ", ".join(kws_en),
+        # 级别仍用 mid(保持行可点击定位的既有形态), 层次靠"关键词补充"组 + 补充徽标表达
+        grp.append(("关键词补充", row("mid", _uid(_kw_raw(True) or ", ".join(kws_en),
                                                (kw_src.get("source_en") or {}).get("uid"), 1),
-                                      dot() + "<b>%s %d 个</b> " % (L["keywords_en"], len(kws_en))
+                                      dot() + '<span class="msup">补充</span> <b>%s %d 个</b> '
+                                      % (L["keywords_en"], len(kws_en))
                                       + esc(", ".join(kws_en)[:200]))))
     # —— 摘要(折叠全文) ——
     # 摘要为空时没有行可挂: 组首补一行“待复核”(只提示, 不造数据)
-    if W.get("abstract") and not str((meta.get("abstract") or {}).get("value") or "").strip():
-        grp.append(("摘要", row("warn", None, dot() + "<b>%s</b> " % L["abstract"]
-                                 + _wbadge(W["abstract"]))))
-    for k in ("abstract", "abstract_en"):
-        f = meta.get(k) or {}
-        if f.get("value"):
-            v = f["value"]
-            inner = dot() + "<b>%s</b>" % L[k] + _wbadge(W.get(k)) + " "
-            if (f.get("page") or 1) != 1:
-                inner += '<span class="mftag">证据在第 %d 页</span>' % f["page"]
-            if len(v) > 140:
-                inner += ('<details class="mfd"><summary>%s…(全文 %d 字)</summary>'
-                          '<div class="mft">%s</div></details>' % (_texesc(v[:140]), len(v), _texesc(v)))
-            else:
-                inner += _texesc(v)
-            grp.append(("摘要", row((f.get("confidence") or {}).get("level", "mid"),
-                                    _uid(v, (f.get("confidence") or {}).get("uid_head")
-                                         if (f.get("page") or 1) == 1 else None, 1), inner)))
+    ab = meta.get("abstract") or {}
+    ab_conf = ab.get("confidence") or {}
+    ab_val = str(ab.get("value") or "").strip()
+    # 英文顶替(abstract_from_en / fallback): 值虽然是英文, 但它是"补充项", 不能当主项显示
+    ab_fb = bool(ab.get("fallback")) or ab_conf.get("source") == "abstract_en"
+    ab_state = (presence or {}).get("abstract") or (qc.MISSING if not ab_val else qc.PRESENT)
+    if ab_val and not ab_fb:
+        v = ab_val
+        inner = dot() + "<b>%s</b>" % L["abstract"] + _wbadge(W.get("abstract")) + " "
+        if (ab.get("page") or 1) != 1:
+            inner += '<span class="mftag">证据在第 %d 页</span>' % ab["page"]
+        if len(v) > 140:
+            inner += ('<details class="mfd"><summary>%s…(全文 %d 字)</summary>'
+                      '<div class="mft">%s</div></details>' % (_texesc(v[:140]), len(v), _texesc(v)))
+        else:
+            inner += _texesc(v)
+        grp.append(("摘要", row(ab_conf.get("level", "mid"),
+                                _uid(v, ab_conf.get("uid_head")
+                                     if (ab.get("page") or 1) == 1 else None, 1), inner)))
+    else:
+        note = qc.PRESENCE_ZH.get(ab_state, u"未抽到")
+        tail = u"原文仅提供英文摘要，英文见下方补充" if ab_fb else ""
+        grp.append(("摘要", row("supp" if ab_state == qc.ABSENT else "warn", None,
+                                dot() + "<b>%s</b> " % L["abstract"]
+                                + '<span class="mftag">%s</span>' % note
+                                + ('<span class="mfwnote">%s</span>' % tail if tail else "")
+                                + ("" if ab_fb else _wbadge(W.get("abstract"))))))
+    abe = meta.get("abstract_en") or {}
+    if abe.get("value") and (ab_fb or abe.get("value") != ab_val):
+        v = abe["value"]
+        grp.append(("摘要补充", row("supp", None,
+                                   dot() + '<span class="msup">补充</span> <b>%s</b> '
+                                   % L["abstract_en"]
+                                   + ('<details class="mfd"><summary>英文摘要…(全文 %d 字)</summary>'
+                                      '<div class="mft">%s</div></details>'
+                                      % (len(v), _texesc(v)) if len(v) > 80 else _texesc(v)))))
     # —— 三类大列表: 全库计数 + 分布(明细在每页横带) ——
     refs = meta.get("references") or []
     if refs:
@@ -2384,7 +2436,9 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
                                     for u in _us)
     # 16 类存在性四态(2026-11-26): 原文献无/未抽到分开, 供清单与质检同口径显示
     _dd = os.path.dirname(os.path.abspath(out_fp))
-    presence = qc.presence_of(os.path.basename(_dd), _dd)
+    # 用本次要渲染的那份 meta 判存在性: 归档预览/测试里磁盘 metadata.json 可能缺或旧,
+    # 以磁盘为准会和页面上显示的内容自相矛盾
+    presence = qc.presence_of(os.path.basename(_dd), _dd, meta=meta) if meta is not None else None
     # 缩略图导航(复用 pages/page_N.jpg, 不新增静态资源; lazy load)
     thumbs = "".join(
         '<a href="#p%d" data-p="%d" title="第 %d 页"><img src="pages/page_%d.jpg" loading="lazy"'

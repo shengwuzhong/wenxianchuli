@@ -273,5 +273,42 @@ class PresenceTest(unittest.TestCase):
         self.assertEqual(r["presence"]["keywords"], qc.ABSENT)
 
 
+class LanguageTierTest(unittest.TestCase):
+    """主项/补充分离(2026-11-26 用户定): 英文只能当补充, 不能占原文语种字段的位置。"""
+
+    def _ov(self, meta, presence=None):
+        return viewer._meta_overview(meta, None, None, ents=None, body_chars=3000,
+                                     presence=presence or {})
+
+    def test_english_abstract_is_not_shown_as_main(self):
+        en = "Supercritical carbon dioxide is being investigated as a material for cooling."
+        meta = {"abstract": {"value": en, "confidence": {"source": "abstract_en"},
+                             "fallback": True},
+                "abstract_en": {"value": en, "confidence": {"source": "regex"}}}
+        html = self._ov(meta, {"abstract": "absent_in_source"})
+        self.assertIn(u"原文献无", html)
+        self.assertIn(u"原文仅提供英文摘要", html)
+        # 英文正文只能出现在"摘要补充"组里, 不能出现在摘要主行
+        self.assertIn(u"摘要补充", html)
+        self.assertIn(u'class="msup"', html)
+        head = html.split(u"摘要补充")[0]
+        self.assertNotIn("Supercritical carbon dioxide", head)
+
+    def test_auto_keywords_are_tagged_not_counted_as_main(self):
+        meta = {"keywords": [u"反応", u"試験"], "keywords_source": "auto"}
+        html = self._ov(meta, {"keywords": "absent_in_source"})
+        self.assertIn(u'class="mauto"', html)
+        self.assertIn(u"推定词·非原文", html)
+        main = html.split(u"关键词补充")[0]
+        self.assertIn(u"原文献无", main)
+        self.assertNotIn(u"反応", main)          # 推定词不进主行
+
+    def test_title_en_is_supplementary_row(self):
+        meta = {"title": {"value": u"題名"}, "title_en": {"value": "English Title"}}
+        html = self._ov(meta)
+        self.assertIn(u'class="mf supp"', html)
+        self.assertIn(u'class="msup"', html)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
