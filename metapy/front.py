@@ -133,8 +133,13 @@ def _pick_title(j, want_hangul, want_japanese=False):
                 # 英文作者行不是题名(全拉丁、位于题名区, 按字号/位置打分会胜出)
                 if looks_like_author_line(ln):
                     continue
-                # 机构地址 / 公式 / 参考文献条目同样不是题名
-                if is_address_line(ln) or is_formula_line(ln) or is_reference_line(ln):
+                # 机构地址 / 公式 / 参考文献条目 / 通讯信息行同样不是题名
+                # (2026-11-26) is_contact_line 漏加会出事: 首页作者块第 2 行常是
+                # '$ ^{*} $E-mail: …', 纯拉丁、长度够、无 CJK, 逐行试选时会顶掉英文题名
+                # (9_1/5_55 golden 实证: title_en 变成 E-mail, 并连带把 abs 的英文摘要
+                #  锚点拉到该块, abstract_en 收进正文列表、keywords_lines 整段丢失)。
+                if is_address_line(ln) or is_formula_line(ln) or is_reference_line(ln) \
+                        or is_contact_line(ln):
                     continue
                 cand = ln
                 break
