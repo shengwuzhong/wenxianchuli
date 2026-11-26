@@ -1,0 +1,12 @@
+{
+ "merge_commit": "31f80b7",
+ "feature_commits": [
+  "31f80b7"
+ ],
+ "verification": "代码 -643 行; 16/16 产物 sha256 一致; raw/ndl 0 处; 128 单测 OK",
+ "task": "T-20261125-NDL-UNINSTALL",
+ "tool": "workbuddy",
+ "tag": "ndl-removed-2026-11-26",
+ "merged_at": "2026-11-26T14:30:00+08:00",
+ "review": "Integrator 复核并合并"
+}

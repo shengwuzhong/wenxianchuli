@@ -1,0 +1,37 @@
+{
+ "id": "T-20261126-NDL-VERIFY",
+ "title": "NDL 卸载在 29ad9de 上的复核: 已随 main 合入, 补残留审计与回归闸门",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "test_ndl_uninstall.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-NDL-VERIFY",
+ "base_commit": "29ad9de",
+ "acceptance": [
+  "活跃代码无 NDL 渠道标识",
+  "渠道三元组固定三家",
+  "ndl_shadow 不回来",
+  "全量 >=208 通过"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-26T05:53:53+00:00",
+ "updated_at": "2026-11-26T14:30:00+08:00",
+ "merged_in": "1500216",
+ "merged_at": "2026-11-26T14:30:00+08:00",
+ "note": " 闸门 7/7 通过后合入 main(1500216)。"
+}

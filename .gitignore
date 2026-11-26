@@ -77,9 +77,6 @@ _lang_collect/
 _lang_downloads/
 audit_ja/
 
-# NDLOCR 影子渠道对照产物(生成物: coordination/shadow/<doc>/report.{json,md})
-coordination/shadow/
-
 # 实验运行产物(AGENTS.md §8: 实验统一 --out out_agent/<tool>/<doc>)
 out_agent/
 

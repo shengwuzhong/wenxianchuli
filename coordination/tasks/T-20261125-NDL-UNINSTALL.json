@@ -3,7 +3,7 @@
  "title": "卸载 NDLOCR-Lite: 清除第4渠道接入与程序本体(实体准确率无收益)",
  "priority": "P2",
  "owner": "workbuddy",
- "status": "review",
+ "status": "done",
  "depends_on": [
   "T-20261125-NDLADAPT",
   "T-20261125-CORPUS25-EVAL"
@@ -32,7 +32,7 @@
  "allow_frozen": [],
  "branch": "main",
  "base_commit": "af8686d",
- "note": "人类指示: NDL 对 16 类实体准确率无帮助则卸载, 要求卸载干净且不影响原工具。依据 coordination/eval/ndl_entity_accuracy_report.md: 抽取器只读 unified/, ndl 只进 merged/channels, delta 严格为 0; 14 个失败案例 GT 存在度全 1.00 = 规则层未选中而非 OCR 漏读。",
+ "note": "人类指示: NDL 对 16 类实体准确率无帮助则卸载, 要求卸载干净且不影响原工具。依据 coordination/eval/ndl_entity_accuracy_report.md: 抽取器只读 unified/, ndl 只进 merged/channels, delta 严格为 0; 14 个失败案例 GT 存在度全 1.00 = 规则层未选中而非 OCR 漏读。 实际上 31f80b7 早已是 main 祖先(2026-11-26 复核确认), 元数据此前误标 review。",
  "changes": [
   "merge_out.py: 删 NDL 常量 / render_channels() / adapt_channel 的 ndl 分支; render_chs 固定 CH 三家。'merged 只放三家'的结构与注释保留(中性表述), 作为将来任何行级渠道的约束",
   "pipeline.py: 删 chans.setdefault('ndl') / raw/ndl 本地产物探测 / jobs 里的 ndl 适配项 / 渠道来源汇总与 _nch 中的 ndl",
@@ -51,5 +51,7 @@
  "rollback": "coordination/backups/T-20261125-NDL-UNINSTALL-20261125-170135/ 内含 5 个文件删除前副本 + MANIFEST sha256 + RESTORE.md; 程序本体需重新下载安装(见 RESTORE.md 第五节)",
  "handoff_to": "",
  "created_at": "2026-11-25T17:02:00+08:00",
- "updated_at": "2026-11-25T17:16:00+08:00"
+ "updated_at": "2026-11-26T14:30:00+08:00",
+ "merged_in": "31f80b7",
+ "merged_at": "2026-11-26T14:30:00+08:00"
 }
