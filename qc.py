@@ -386,10 +386,12 @@ def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
             st[k] = PRESENT if str(_val(k) or "").strip() else MISSING
     # 题名: 英文兜底(title_en_fallback)不算"有原文语种题名" —— 用户口径是英文只能作补充。
     # 值保留在 title 供查看器显示, 但不进准确率分母的分子, 否则标题命中率被英文虚增。
+    # 例外: 原文本身就是英文的文献, 英文题名就是原文题名(与 abstract 的 source_lang_en 同理)。
+    _lang_en = (lang or "") == u"英文"
     _tv = str(_val("title") or "").strip()
     _tsrc = ((m.get("title") or {}).get("confidence") or {}).get("source") \
         if isinstance(m.get("title"), dict) else None
-    st["title"] = PRESENT if _tv and _tsrc != "title_en_fallback" else MISSING
+    st["title"] = PRESENT if _tv and (_tsrc != "title_en_fallback" or _lang_en) else MISSING
     st["authors"] = PRESENT if m.get("authors") else MISSING
     recs = ner_lite_records(doc, ner_root)
     org_n = sum(1 for r in recs if isinstance(r, dict) and r.get("kind") == "org")
@@ -412,6 +414,8 @@ def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
     kw_lines = [ln for ln in text.split("\n") if _KW_LABEL.search(ln)]
     if m.get("keywords") and not auto_kw:
         st["keywords"] = PRESENT
+    elif _lang_en and (m.get("keywords_en") or []):
+        st["keywords"] = PRESENT          # 英文文献: 英文关键词就是原文关键词
     elif kw_lines and lang in (u"日文", u"韩文") and not any(_doc_lang_hit(ln, lang)
                                                              for ln in kw_lines):
         st["keywords"] = ABSENT           # 只印了英文 KEYWORDS 行, 原文语种关键词确实没有
