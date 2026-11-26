@@ -6,6 +6,17 @@
 import os, re, io, json, html, hashlib
 import qc   # 公共判据(正文/机构三源)唯一实现处, 2026-11-17 收敛; 实体清单直接复用
 from pipeline_io import _cin, _fold_sym, _gdice, _iou
+def _looks_like_author_line(s):
+    """旧产物的展示兜底: title_en 是否其实是英文作者行。
+
+    判据与抽取层共用 metapy.common.looks_like_author_line(不另造一份, 否则两处标准会漂移)。
+    延迟导入: metapy 包在 import 期会拉 pipeline/unify, 与 viewer 存在循环, 运行时再导即可。
+    """
+    try:
+        from metapy.common import looks_like_author_line as _f
+        return bool(_f(s))
+    except Exception:
+        return False
 
 NS = {"Section-header":"sec","Text":"txt","Footnote":"ftn","Picture":"pic","Caption":"cap",
       "Page-header":"hd","Page-footer":"ft","Page-number":"pn","Table":"tbl","Formula":"fm"}
@@ -1805,14 +1816,18 @@ def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
     # —— 题录 ——
     t = meta.get("title") or {}
     if t.get("value") and (t.get("page") or 1) == pno:
-        grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"),
+        _tfb = (t.get("confidence") or {}).get("source") == "title_en_fallback"
+        grp.append(("题录", row("supp" if _tfb else (t.get("confidence") or {}).get("level", "mid"),
                                  _uid(t["value"], t.get("uid"), pno),
-                                 dot(0) + "<b>%s</b> " % L["title"] + esc(t["value"]))))
+                                 dot(0) + ('<span class="msup">英文兜底</span> ' if _tfb else "")
+                                 + "<b>%s</b> " % L["title"] + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value") and (te.get("page") or 1) == pno:
+        _te_bad = _looks_like_author_line(te["value"])
         grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"),
                                  _uid(te["value"], te.get("uid"), pno),
-                                 dot(0) + "<b>%s</b> " % L["title_en"] + _wbadge(W.get("title_en"))
+                                 dot(0) + ('<span class="mauto">疑似作者行</span> ' if _te_bad else "")
+                                 + "<b>%s</b> " % L["title_en"] + _wbadge(W.get("title_en"))
                                  + esc(te["value"]))))
     aus = [a for a in (meta.get("authors") or []) if (a.get("page") or 1) == pno]
     for _ai, a in enumerate(aus):
@@ -2088,13 +2103,22 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
 
     t = meta.get("title") or {}
     if t.get("value"):
-        grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"), _p1_uid(t),
-                                 dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
+        # 英文题名兜底(title_en_fallback): 值能看, 但不是原文语种题名 —— 打标 + 降为补充行,
+        # 清单里同时记"未抽到"(presence 口径), 不虚增标题命中率。
+        _tfb = (t.get("confidence") or {}).get("source") == "title_en_fallback"
+        grp.append(("题录", row("supp" if _tfb else (t.get("confidence") or {}).get("level", "mid"),
+                                _p1_uid(t),
+                                dot() + ('<span class="msup">英文兜底·非原文语种</span> ' if _tfb else "")
+                                + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value"):
-        # 2026-11-26 用户定: 英文是补充项, 不与被抽语种题名平级 —— 弱化成可折叠补充行
+        # 2026-11-26 用户定: 英文是补充项, 不与被抽语种题名平级 —— 弱化成可折叠补充行。
+        # 旧产物里 title_en 可能是英文作者行(抽取层已修, 重跑前存量仍是旧值), 打标提示重跑。
+        _te_bad = _looks_like_author_line(te["value"])
         grp.append(("题录", row("supp", _p1_uid(te),
-                                 dot() + '<span class="msup">补充</span> <b>%s</b>' % L["title_en"]
+                                 dot() + ('<span class="mauto">疑似作者行·待重抽</span> '
+                                          if _te_bad else '<span class="msup">补充</span> ')
+                                 + "<b>%s</b>" % L["title_en"]
                                  + _wbadge(W.get("title_en")) + " " + _pg_hint(te)
                                  + _meta_longtext(te["value"], 80, esc))))
     aus = meta.get("authors") or []
@@ -2160,11 +2184,17 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
                                   dot() + "<b>%s</b> " % L["keywords"]
                                   + '<span class="mftag">%s</span>'
                                   % qc.PRESENCE_ZH.get(kw_state, u"未抽到"))))
-    if kws and (kw_auto or kw_state != qc.PRESENT):
+    # 推定词: 抽取层已不再写进 keywords(2026-11-26), 只在 keywords_auto 里, 这里单独摆出来
+    kw_auto_list = meta.get("keywords_auto") or []
+    if kw_auto and kw_auto_list:
         grp.append(("关键词补充", row("supp", None,
                                      dot() + '<span class="mauto">%s</span> <b>%s %d 个</b> '
-                                     % (u"推定词·非原文" if kw_auto else u"补充",
-                                        L["keywords"], len(kws))
+                                     % (u"推定词·非原文", L["keywords"], len(kw_auto_list))
+                                     + esc(", ".join(kw_auto_list)[:200]))))
+    elif kws and kw_state != qc.PRESENT:
+        grp.append(("关键词补充", row("supp", None,
+                                     dot() + '<span class="mauto">%s</span> <b>%s %d 个</b> '
+                                     % (u"补充", L["keywords"], len(kws))
                                      + esc(", ".join(kws)[:200]))))
     if kws_en:
         # 级别仍用 mid(保持行可点击定位的既有形态), 层次靠"关键词补充"组 + 补充徽标表达

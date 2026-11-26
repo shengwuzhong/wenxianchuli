@@ -295,13 +295,23 @@ class LanguageTierTest(unittest.TestCase):
         self.assertNotIn("Supercritical carbon dioxide", head)
 
     def test_auto_keywords_are_tagged_not_counted_as_main(self):
-        meta = {"keywords": [u"反応", u"試験"], "keywords_source": "auto"}
+        # 抽取层已不再把推定词写进 keywords(2026-11-26), 真实产物只有 keywords_auto
+        meta = {"keywords": [u"反応", u"試験"], "keywords_auto": [u"反応", u"試験"],
+                "keywords_source": "auto"}
         html = self._ov(meta, {"keywords": "absent_in_source"})
         self.assertIn(u'class="mauto"', html)
         self.assertIn(u"推定词·非原文", html)
         main = html.split(u"关键词补充")[0]
         self.assertIn(u"原文献无", main)
         self.assertNotIn(u"反応", main)          # 推定词不进主行
+
+    def test_legacy_auto_keywords_without_keywords_auto(self):
+        # 存量产物: keywords 里还是 auto 词但没有 keywords_auto —— 主行仍写"原文献无"
+        meta = {"keywords": [u"反応"], "keywords_source": "auto"}
+        html = self._ov(meta, {"keywords": "absent_in_source"})
+        main = html.split(u"关键词补充")[0]
+        self.assertIn(u"原文献无", main)
+        self.assertNotIn(u"反応", main)
 
     def test_title_en_is_supplementary_row(self):
         meta = {"title": {"value": u"題名"}, "title_en": {"value": "English Title"}}

@@ -16,6 +16,7 @@ import re
 import unicodedata
 
 from .ja_names import enrich_author, name_key, normalize_person_name
+from .common import looks_like_author_line
 
 JP = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
 _WS = re.compile(r"[\s\u3000]+")
@@ -641,6 +642,14 @@ def repair_metadata(meta, doc_dir):
     cur = str(_value(out.get("title")) or "")
     cur_clean, cur_author, cur_affil = clean_title_text(cur)
     ten = str(_value(out.get("title_en")) or "")
+    if ten and looks_like_author_line(ten):
+        # 存量产物兜底: 旧 front 按字号/位置把英文作者行选成 title_en(00256 实证),
+        # 归一化时丢弃它, 否则它会继续当英文题名, 甚至被当成 title 的兜底来源。
+        info["changed"] = True
+        out["title_en"] = {"value": None, "page": None, "box": None, "uid": None,
+                           "confidence": {"level": "low", "source": "author_line_rejected"}}
+        ten = ""
+        flags.add("title_en_author_line")
     ten_clean, _, _ = clean_title_text(ten)
 
     chosen = cur
@@ -729,21 +738,37 @@ def repair_metadata(meta, doc_dir):
     elif len(new_authors) < len(old_authors):
         flags.add("authors_filtered")
 
+    # (2026-11-26 用户定) 推定词不得占主项: 旧口径把 Sudachi 从题名切出的词写进 keywords
+    # (keywords_source=auto), 归一化时收回, 只留 keywords_auto 作补充项。收回后 qc 按
+    # 「原文无关键词行」判 absent, 不再让推定词虚增关键词命中率(全库 662 篇)。
+    if out.get("keywords_source") == "auto" or (
+            out.get("keywords_auto") and out.get("keywords") == out.get("keywords_auto")):
+        if out.get("keywords"):
+            out["keywords"] = []
+            info["changed"] = True
+        out["keywords_source"] = "auto"
+
     abstract = str(_value(out.get("abstract")) or "")
     abstract_en = str(_value(out.get("abstract_en")) or "")
+    # (2026-11-26 用户定) 原文语种才是主项: 英文摘要只能作补充, 不得写进 abstract。
+    # 旧口径把英文摘要直接写进主字段, qc 只看"非空"就判通过, 全库 325 篇的「日文摘要」
+    # 实际是英文(00256 实证: 值是机构地址+英文摘要)。这里两件事:
+    #   ① 存量产物里由英文顶替的主项(fallback=True / source=abstract_en)先清空;
+    #   ② 新跑时只记 fallback 标记, 供查看器写「原文献无 · 原文仅提供英文摘要」。
+    _ab = out.get("abstract") if isinstance(out.get("abstract"), dict) else {}
+    if _ab.get("fallback") or (_ab.get("confidence") or {}).get("source") == "abstract_en":
+        if not _ab.get("fallback") or _ab.get("value"):
+            info["changed"] = True
+        out["abstract"] = {"value": None, "page": None, "box": None,
+                           "confidence": {"level": "empty", "source": "abstract_en"},
+                           "lang": None, "fallback": True}
+        abstract = ""
+        flags.add("abstract_from_en")
     if not abstract:
         if abstract_en and single:
-            src = out.get("abstract_en") if isinstance(out.get("abstract_en"), dict) else {}
-            out["abstract"] = {
-                "value": abstract_en,
-                "page": src.get("page"),
-                "box": src.get("box"),
-                "confidence": {"level": (src.get("confidence") or {}).get("level", "mid")
-                               if isinstance(src.get("confidence"), dict) else "mid",
-                               "source": "abstract_en"},
-                "lang": "en",
-                "fallback": True,
-            }
+            out["abstract"] = {"value": None, "page": None, "box": None,
+                               "confidence": {"level": "empty", "source": "abstract_en"},
+                               "lang": None, "fallback": True}
             flags.add("abstract_from_en")
             info["changed"] = True
         else:

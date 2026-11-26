@@ -5,7 +5,7 @@ r"""metapy 各 stage 共享的阈值、正则、文本折叠与 metadata/audit s
 pipeline 的 _fold_sym/_gdice 在此 re-export，保持既有 `from .common import *` 调用契约。
 """
 
-__all__ = ['ABSTRACT_START', 'ABS_HEAD_EN', 'ABS_HEAD_KO', 'ABS_INLINE_KO', 'AFFIL_HEAD', 'AGREE_CHARS', 'AUDIT_NAME', 'AY_HEAD', 'BOUND_DICE', 'CITE_HINT', 'CONTENT_TYPES', 'CONT_GAP', 'DEGREE', 'DOI_RE', 'ENTRY_MIN_LEN', 'FOOTNOTE_CITE', 'HEAD_EXCLUDE', 'HEAD_ZONE_LINES', 'HONORIFIC', 'ITALIC_TITLE', 'KNAME', 'KW_LINE', 'KW_NO', 'KW_VOL', 'LIST_MARK', 'LV_COLOR', 'MARGIN_X', 'MARKER_LINE', 'MIN_GLUE_LEN', 'NARROW_W', 'NEW_START', 'NEW_WORDS', 'NOTE_LINE', 'NOTE_WORDS', 'NO_RE', 'NUMERIC_CITE_MIN', 'NUM_MARK', 'PGNO_LINE', 'PG_RANGE', 'PP_RE', 'QUOTE_TITLE', 'RAW_HEAD_LEN', 'ROLE_WORDS', 'ROOT', 'STRUCT_TYPES', 'SUP_LATEX', 'TAIL_SOFT_LINES', 'TERM', 'TITLE_EN_ZONE', 'TITLE_READING_DICE', 'TITLE_ZONE', 'URL_LINE', 'VOL_RE', 'YEAR_OK', 'YEAR_RE', '_BIO_MARK', '_clean_lines', '_col_blocks', '_col_of', '_col_of_b', '_complete', '_content_blocks', '_dh_core', '_doc_heads', '_fold', '_foldv', '_frag_ok', '_gdice', '_group_from_members', '_hangul_ratio', '_head_agree', '_is_margin', '_is_running', '_join_sep', '_lang_mismatch', '_line_h', '_norm_ws', '_page_col_boundary', '_rebuild', '_standalone_note', '_strip_glued', '_struct_texts', 'load_audit', 'save_audit', '_japanese_ratio', '_script_kind', 'JP_KW_HEAD', 'JP_ABS_HEAD', 'JP_ABS_INLINE', 'JP_REF_HEAD', 'JP_AFFIL_HEAD', 'JP_KW', 'JP_SECTION_TAG', 'EN_AFFIL_STRONG']
+__all__ = ['ABSTRACT_START', 'ABS_HEAD_EN', 'ABS_HEAD_KO', 'ABS_INLINE_KO', 'AFFIL_HEAD', 'AGREE_CHARS', 'AUDIT_NAME', 'AY_HEAD', 'BOUND_DICE', 'CITE_HINT', 'CONTENT_TYPES', 'CONT_GAP', 'DEGREE', 'DOI_RE', 'ENTRY_MIN_LEN', 'FOOTNOTE_CITE', 'HEAD_EXCLUDE', 'HEAD_ZONE_LINES', 'HONORIFIC', 'ITALIC_TITLE', 'KNAME', 'KW_LINE', 'KW_NO', 'KW_VOL', 'LIST_MARK', 'LV_COLOR', 'MARGIN_X', 'MARKER_LINE', 'MIN_GLUE_LEN', 'NARROW_W', 'NEW_START', 'NEW_WORDS', 'NOTE_LINE', 'NOTE_WORDS', 'NO_RE', 'NUMERIC_CITE_MIN', 'NUM_MARK', 'PGNO_LINE', 'PG_RANGE', 'PP_RE', 'QUOTE_TITLE', 'RAW_HEAD_LEN', 'ROLE_WORDS', 'ROOT', 'STRUCT_TYPES', 'SUP_LATEX', 'TAIL_SOFT_LINES', 'TERM', 'TITLE_EN_ZONE', 'TITLE_READING_DICE', 'TITLE_ZONE', 'URL_LINE', 'VOL_RE', 'YEAR_OK', 'YEAR_RE', '_BIO_MARK', '_clean_lines', '_col_blocks', '_col_of', '_col_of_b', '_complete', '_content_blocks', '_dh_core', '_doc_heads', '_fold', '_foldv', '_frag_ok', '_gdice', '_group_from_members', '_hangul_ratio', '_head_agree', '_is_margin', '_is_running', '_join_sep', '_lang_mismatch', '_line_h', '_norm_ws', '_page_col_boundary', '_rebuild', '_standalone_note', '_strip_glued', '_struct_texts', 'load_audit', 'save_audit', '_japanese_ratio', '_script_kind', 'JP_KW_HEAD', 'JP_ABS_HEAD', 'JP_ABS_INLINE', 'JP_REF_HEAD', 'JP_AFFIL_HEAD', 'JP_KW', 'JP_SECTION_TAG', 'EN_AFFIL_STRONG', 'looks_like_author_line', 'is_address_line', 'is_formula_line', 'is_reference_line', 'is_contact_line']
 
 import os, re, io, json, collections, datetime
 
@@ -360,6 +360,121 @@ KW_LINE = re.compile(u"^(?:[■◆]\\s*)?(키\\s*워드|중심\\s*어|핵심\\s*
 # 2026-11-11: 增日文头词 キーワード/キー・ワード/鍵語/キイワード(52_230302 日文文献实证);
 # group(1)=头词(不含符号前缀), issue 阶段按头词是否含 ASCII 字母区分英/日韩组——改动需同步
 # abs.py(keywords_lines/摘要边界守卫)与 issue.py 自检
+
+# ---------------------------------------------------------------------------
+# 英文作者行判定(2026-11-26, 用户口径: 英文只能是补充项, 不能占原文语种字段的位置)
+#
+# 形态实证(00256_taesj): 首页排 日题 → 日作者 → 英题 → 英作者, 英作者行
+#   'Hiroyasu ISHIKAWA , Shinya MIYAHARA and Yoshio YOSHIZAWA $ ^{3}'
+# 全拉丁、位于题名区、单行长度也像题名, front._pick_title 按字号/位置打分把它选成
+# title_en; 摘要回退英文时又以该块为起点, 连带把后面两行机构地址收进 abstract_en。
+#
+# 判据: ①带上标/投稿历程标记(题名不会有) ②≥2 个「名 + 全大写姓」组合且这些串占
+# 行内字符过半(题名里的大小写词占比远低于此)。单纯看 ', ' 或 'and' 不行——
+# 'Effects of Sodium and Carbon Dioxide' 是正常题名。
+# ---------------------------------------------------------------------------
+_EN_NAME_PAIR = re.compile(
+    r"\b[A-Z][a-z\u00c0-\u024f][\w\u00c0-\u024f\-']*\s+[A-Z]{2,}(?:\s+[A-Z]{2,})?\b")
+# 「名 姓」两段式(含首字母缩写 'Y. Inose'): 只在有作者上标时才作作者行证据
+_EN_NAME_TC = re.compile(
+    r"\b(?:[A-Z][a-z\u00c0-\u024f]{1,20}|[A-Z]\.(?:\s*[A-Z]\.)?)\s+[A-Z][A-Za-z\u00c0-\u024f\-']{1,25}\b")
+# 姓在前的国际惯例行: 'HASEGAWA, M.' / 'AZEGAMI, K.'
+_EN_SURNAME_INITIAL = re.compile(r"\b[A-Z]{2,}\s*,\s*[A-Z]\.")
+_EN_AUTHOR_MARKS = re.compile(r"\$\s*\^|\^\s*\{")
+# 投稿历程行: 'Received March 24, 2008 and accepted in revised form August 12, 2008'
+# 不能只认 Received 这个词——正题名里也有('…Using Received Signal Powers', 01005 实测误杀)。
+# 只认"整行以投稿历程开头"的形态: 题名里的括号注释('… (revised August 20, 2006)')不算(01195 实测)。
+_EN_HISTORY_LINE = re.compile(
+    r"(?i)^\s*(?:[\[(（]\s*)?(?:received|accepted|revised)\b.{0,60}\b\d{4}\b")
+
+
+def looks_like_author_line(s):
+    """英文行是否为作者行(而非题名/摘要首句)。返回 bool, 空串返回 False。
+
+    只看"姓名证据 + 上标/逗号列表结构", 不看单个上标: 正题名也常带 LaTeX 上标
+    ('…analyzer “HM-JACKarc $ ^{\\circledR} $”'、化学式 'Li_{2}Pd_{3}B'),
+    用上标单独判会误杀正题名(实测 4 篇)。
+    """
+    s = (s or "").strip()
+    if not s:
+        return False
+    # ⓪ 投稿历程行(受理/修订日期)不是题名
+    if _EN_HISTORY_LINE.search(s):
+        return True
+    # ① 「名 + 全大写姓」成串且占行内字符近半 —— 不需要上标就是作者行
+    pairs = _EN_NAME_PAIR.findall(s)
+    if len(pairs) >= 2 and sum(len(p) for p in pairs) >= len(s) * 0.45:
+        return True
+    # ② 姓前式 'HASEGAWA, M. … AZEGAMI, K.' (日本英文期刊常见)
+    if len(_EN_SURNAME_INITIAL.findall(s)) >= 2:
+        return True
+    # ③ 带上标/投稿历程: 需姓名串占行内比例很高才算作者行 — 正题名也是 Title Case,
+    #    但词数多、占比低('Algorithm to Derive Optimal Mask and Movement Patterns…' 实测误杀)。
+    if _EN_AUTHOR_MARKS.search(s):
+        tc = _EN_NAME_TC.findall(s)
+        # 覆盖率按"剥掉上标后"的正文长度算: 上标本身占十几个字符, 直接除以原串会把真作者行
+        # 压到阈值以下('Y. Inose ^{A}, T. Ohtsuki ^{A,B}…' 实测)。
+        base = re.sub(r"\$\s*\^\{[^}]*\}\s*\$|\^\{[^}]*\}|\*{1,4}\d*", " ", s)
+        denom = max(1, len(re.sub(r"\s+", " ", base).strip()))
+        cov = sum(len(p) for p in tc) / float(denom)
+        if len(tc) >= 3 and s.count(",") >= 2 and cov >= 0.5:
+            return True
+        if len(tc) >= 2 and cov >= 0.62:
+            return True
+    # ④ 纯全大写姓串: 'ISHIKAWA, MIYAHARA, YOSHIZAWA'(逗号分隔单姓, 2-6 个)
+    segs = [x.strip() for x in s.split(",") if x.strip()]
+    if 2 <= len(segs) <= 6 and all(re.fullmatch(r"[A-Z][A-Z\-']{2,15}", x) for x in segs):
+        return True
+    return False
+
+
+# 日文/英文机构地址行(2026-11-26): 摘要无头时, 英题下常先排机构地址。
+# 00256 实证: '4002 Narita-cho, Oarai-machi, Higashi-ibaraki-gun Ibaraki 311-1393, Japan'
+# 无机构强词、无句末标点, 被判成英文摘要开头, 于是 abstract_en 前两行是地址。
+_ADDR_LINE = re.compile(
+    u"(?:〒\\s*\\d{3}(?:-\\d{4})?"          # 日本邮编(〒)
+    r"|(?<!\d)\d{3}-\d{4}(?!\d)"          # 裸邮编 311-1393
+    r"|(?i:\b(?:Japan|JAPAN)\b\.?\s*$)"   # 行末国名
+    r"|(?:[\u4e00-\u9fff]{2,}(?:県|市|町|村|区|郡).{0,20}?(?:丁目|番地|\d+)))")  # 日文地址
+_ADDR_MAXLEN = 140                         # 地址行都很短; 超长行不判(防摘要长句误伤)
+
+
+def is_address_line(s):
+    """是否机构/地址行(短行 + 邮编/国名/日文地址特征)。"""
+    s = (s or "").strip()
+    return bool(s) and len(s) <= _ADDR_MAXLEN and bool(_ADDR_LINE.search(s))
+
+
+# 公式/参考文献行也不是题名(2026-11-26): 题名候选放宽到块内逐行后, 这两类会冒充英文题名
+# (00890 '$$ (u_{B},\\nu_{B})=… $$'、00007 '[1] R. Vrijen and E. Yablonovitch, Physica E 10…')。
+_FORMULA_CMD = re.compile(
+    r"\$\$|\\(?:frac|mathrm|left|right|sum|int|partial|cdot|times|alpha|beta|gamma|"
+    r"eta|nu|Psi|phi|sigma|Delta|nabla|theta|lambda|omega)")
+_REF_LINE = re.compile(r"^\[\s*\d+\s*(?:[,–\-]\s*\d+)*\s*\]")
+
+
+def is_formula_line(s):
+    """是否公式/LaTeX 片段(题名候选要排除)。"""
+    s = (s or "").strip()
+    if not s:
+        return False
+    return bool(_FORMULA_CMD.search(s)) or s.count("\\") >= 3
+
+
+def is_reference_line(s):
+    """是否参考文献条目('[1] Author, Journal 10, 123-130 (2001)' 之类)。"""
+    return bool(_REF_LINE.match((s or "").strip()))
+
+
+# 通讯/联系信息行: '^{\\dagger} Corresponding author, E-mail: …' / 'FAX: 075-…'
+_CONTACT_LINE = re.compile(r"(?i)corresponding\s+author|e-?mail\s*[:：]|fax\s*[:：]|"
+                           r"tel(?:ephone)?\s*[:：]|\b\S+@\S+\.\S+")
+
+
+def is_contact_line(s):
+    """是否通讯作者/邮箱/传真行(不是摘要正文)。"""
+    return bool(_CONTACT_LINE.search((s or "").strip()))
+
 
 LV_COLOR = {"high": "#16a34a", "mid": "#d97706", "low": "#dc2626"}
 

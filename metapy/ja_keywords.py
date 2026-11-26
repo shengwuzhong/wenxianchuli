@@ -80,7 +80,19 @@ def looks_japanese(meta):
 
 
 def ensure_keywords(meta, limit=8):
-    """原地补齐 keywords；返回是否写入。已有非空 keywords 不改。"""
+    """原地补齐推定词；返回是否写入。已有非空 keywords 不改。
+
+    (2026-11-26 用户定) 推定词不得充当主项: 只写 keywords_auto + keywords_source,
+    keywords 保持空 —— 由 qc.presence_of 判「原文献无关键词行」。旧口径把它写进
+    keywords, 页面就把 Sudachi 从题名切出的词当原文关键词显示(全库 662 篇),
+    准确率也被这批词虚增。
+    """
+    if meta.get("keywords_source") == "auto" or (
+            meta.get("keywords_auto") and meta.get("keywords") == meta.get("keywords_auto")):
+        # 存量产物: 旧口径把推定词写进了主字段(keywords_source=auto), 这里收回
+        meta.pop("keywords", None)
+        meta["keywords_source"] = "auto"
+        return False
     if meta.get("keywords"):
         return False
     if not looks_japanese(meta):
@@ -88,7 +100,6 @@ def ensure_keywords(meta, limit=8):
     kws = extract_keywords(meta, limit=limit)
     if not kws:
         return False
-    meta["keywords"] = kws
     meta["keywords_auto"] = list(kws)
     meta["keywords_source"] = "auto"
     return True

@@ -94,11 +94,12 @@ def _pick_title(j, want_hangul, want_japanese=False):
             continue
         if u["type"] in ("Page-header", "Page-footer", "Page-number"):
             continue
-        t = (u["main_text"] or "").strip()
+        t = u["main_text"].strip()
         if not t:
             continue
         if t.startswith("<") and "<table" in t:
             continue   # 目录表格(1892171 TOC) 不参与题名
+        _lines = [x.strip() for x in t.split("\n") if x.strip()]
         t = t.split("\n")[0].strip()   # 多行块取首行(英题名+韩作者行同块的 1892171 形态)
         f = _fold(t)
         if not (10 <= len(f) <= 220):
@@ -118,8 +119,28 @@ def _pick_title(j, want_hangul, want_japanese=False):
         else:
             # 英文题: 排除韩文、日文仮名与 CJK 汉字(纯汉字日文名如'古市真木雄'既非谚文也非仮名,
             # 误归英文题会导致 title_en 被作者行污染 — 5_55 实证)
-            if hr > 0.35 or jr > 0.1 or re.search(u"[一-鿿々〆]", t):
+            # (2026-11-26) 逐行试: 日文期刊常把「和文著者 + 英文題名」排进同一个块
+            # (00256: u0_3 首行是'石川 浩康 …'，第二行才是 'Experimental Study of
+            # Sodium/Carbon Dioxide Reaction')。只取首行会让英文题名整块丢失。
+            cand = None
+            for ln in _lines[:3]:
+                lf = _fold(ln)
+                if not (10 <= len(lf) <= 220):
+                    continue
+                if _hangul_ratio(ln) > 0.35 or _japanese_ratio(ln) > 0.1 \
+                        or re.search(u"[一-鿿々〆]", ln):
+                    continue
+                # 英文作者行不是题名(全拉丁、位于题名区, 按字号/位置打分会胜出)
+                if looks_like_author_line(ln):
+                    continue
+                # 机构地址 / 公式 / 参考文献条目同样不是题名
+                if is_address_line(ln) or is_formula_line(ln) or is_reference_line(ln):
+                    continue
+                cand = ln
+                break
+            if cand is None:
                 continue
+            t = cand
         first = t.strip()[:12]
         if HEAD_EXCLUDE.match(t.strip()) or HEAD_EXCLUDE.match(first):
             continue
@@ -132,7 +153,9 @@ def _pick_title(j, want_hangul, want_japanese=False):
         score += 2.0 - abs(y1 - 0.20) * 4     # 垂直位置因子(页 10%-45% 最佳)
         score += min(1.5, len(f) / 80.0)
         if score > bs:
-            best, bs = u, score
+            # 选中的是块内第 2 行时, 用该行单行版本返回: _best_text 只按 main_text 取值,
+            # 整块回填会把和文著者行拼进英文题名。
+            best, bs = (dict(u, main_text=t, readings=[]) if _lines and t != _lines[0] else u), score
     return best
 
 def _parse_author_line(line, u, foot_affil):
