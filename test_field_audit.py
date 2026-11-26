@@ -181,6 +181,31 @@ class FieldAuditTest(unittest.TestCase):
             ctx = {"doc": self.doc, "out_root": self.z.out, "log": lambda _s: None}
             stages._st_ner(ctx)
         self.assertEqual("not_checked", ctx["ner_status"])
+    def test_p1_entity_boundaries_and_normalization(self):
+        from metapy import entity
+        block = {"uid": "u1", "page": 1, "type": "Text", "in_ref": False}
+        sentence = "本研究は科研費(JP18H05224)と科研費(22J21462)の助成を受けた。"
+        grants = entity._dedup(entity._extract_funding([dict(block, text=sentence)]))
+        self.assertEqual({"JP18H05224", "22J21462"}, {g["grant_no"] for g in grants})
+        self.assertTrue(all(g["name"] in sentence and all(
+            loc["evidence_span"] in sentence for loc in g["locations"]) for g in grants))
+        software = entity._dedup(entity._extract_software([
+            dict(block, text="SPSS 26とSPSS 27を用い、NumPy 2とPython 3も使用した。")]))
+        self.assertEqual({("SPSS", "26"), ("SPSS", "27")},
+                         {(s["name"], s["version"]) for s in software if s["name"] == "SPSS"})
+        self.assertIn("NumPy", {s["name"] for s in software})
+        datasets = entity._extract_datasets([dict(block, text="ICD-10、DSM-5、CiNii、NDL Searchを参照した。")])
+        self.assertEqual([], datasets)
+        merged = entity._merge_records([], [
+            {"kind": "software", "name_model": "Slice Omatic", "locations": []},
+            {"kind": "software", "name_model": "sliceomatic", "locations": []},
+            {"kind": "software", "name_model": "SPSS", "version": "26", "locations": []},
+            {"kind": "software", "name_model": "SPSS", "version": "27", "locations": []},
+            {"kind": "software", "name_model": "AMOS", "annotations": ["mention_in_biblio_footnote"],
+             "locations": []},
+        ])
+        self.assertEqual({("Slice Omatic", None), ("SPSS", "26"), ("SPSS", "27")},
+                         {(r["name_model"], r.get("version")) for r in merged})
 
 
 if __name__ == "__main__":

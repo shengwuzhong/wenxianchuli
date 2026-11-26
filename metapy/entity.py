@@ -28,10 +28,16 @@ from .common import (_fold, _foldv, load_audit, save_audit, CONTENT_TYPES, STRUC
 # 软件: 名称 -> 别名/大小写无关匹配键(全部小写)
 _SOFTWARE_DICT = {
     "SPSS": ["spss", "pasw"],
-    "R": ["r", "r-project", "rstudio"],
+    "R": ["r", "r-project"],
+    "RStudio": ["rstudio"],
     "Stata": ["stata"],
     "SAS": ["sas"],
-    "Python": ["python", "numpy", "scipy", "pandas", "scikit-learn", "matplotlib"],
+    "Python": ["python"],
+    "NumPy": ["numpy"],
+    "SciPy": ["scipy"],
+    "pandas": ["pandas"],
+    "scikit-learn": ["scikit-learn"],
+    "Matplotlib": ["matplotlib"],
     "MATLAB": ["matlab"],
     "AMOS": ["amos"],
     "Mplus": ["mplus"],
@@ -88,15 +94,11 @@ _DATASET_DICT = {
     "dbSNP": ["dbsnp"],
     "ClinVar": ["clinvar"],
     "HGMD": ["hgmd"],
-    "ICD": ["icd-10", "icd10"],
-    "DSM": ["dsm-5", "dsm5", "dsm-iv", "dsm4"],
     "GBIF": ["gbif"],
     "Kaggle": ["kaggle"],
     "ImageNet": ["imagenet"],
     "COCO": ["ms-coco", "coco dataset"],
     "JPND": ["jpnd"],
-    "CiNii": ["cinii", "cinii research"],
-    "NDL Search": ["ndl search", "ndlサーチ", "国立国会図書館サーチ"],
 }
 
 # 基金: 资助声明触发词(命中后取整句或就近提取机构/编号)
@@ -263,37 +265,36 @@ def _is_funding_sent(sent):
 
 
 def _extract_funding(blocks):
-    """基金: 触发词句 → 机构/项目名 + 编号。返回 [{name, evidence_span, uid, page, kind}]。"""
+    """逐课题返回原文名称，并拆出 agency/program/grant_no；不把分散原文拼成合成名。"""
     out = []
     for b in blocks:
-        t = b["text"]
-        for sent in _split_sents(t):
+        for sent in _split_sents(b["text"]):
             if not _is_funding_sent(sent):
                 continue
-            agency = None
-            m = _FUNDING_AGENCY.search(sent) or _FUNDING_PROGRAM.search(sent)
-            if m:
-                agency = m.group(0)
-            no = None
-            m2 = _FUNDING_NO_STRICT.search(sent) or _FUNDING_NO.search(sent)
-            if m2:
-                no = m2.group(1) or m2.group(0)
-            if not agency and not no:
-                continue
-            parts = []
-            if agency:
-                parts.append(agency.strip())
-            if no:
-                g = no.strip()
-                if not any(g in p for p in parts):
-                    parts.append(g)
-            name = " ".join(parts).strip()
-            span = sent.strip()
-            if not name or not span:
-                continue
-            out.append({"kind": "funding", "name": name,
-                        "evidence_span": span, "uid": b["uid"],
-                        "page": b["page"], "agency": agency, "grant_no": no})
+            agencies, programs = [], []
+            for rx, dst in ((_FUNDING_AGENCY, agencies), (_FUNDING_PROGRAM, programs)):
+                for m in rx.finditer(sent):
+                    value = m.group(0).strip()
+                    if value and value not in dst:
+                        dst.append(value)
+            matches = list(_FUNDING_NO_STRICT.finditer(sent)) or list(_FUNDING_NO.finditer(sent))
+            grants = []
+            for m in matches:
+                value = (m.group(1) or m.group(0)).strip()
+                if value and value not in grants:
+                    grants.append(value)
+            agency = agencies[0] if agencies else None
+            program = programs[0] if programs else None
+            if grants:
+                for no in grants:
+                    out.append({"kind": "funding", "name": no, "evidence_span": no,
+                                "uid": b["uid"], "page": b["page"], "agency": agency,
+                                "agencies": agencies, "program": program, "grant_no": no})
+            else:
+                for value in agencies or programs:
+                    out.append({"kind": "funding", "name": value, "evidence_span": value,
+                                "uid": b["uid"], "page": b["page"], "agency": value,
+                                "agencies": agencies, "program": program, "grant_no": None})
     return out
 
 
@@ -324,7 +325,7 @@ def _alias_rx(al, short=False):
 def _extract_software(blocks):
     """软件: 词典匹配(全角归一 + 词边界) + 版本号右向外延。"""
     out = []
-    ver_re = re.compile(r"\s*(?:v(?:er(?:sion)?)?\.?\s*)?(\d+(?:\.\d+)+)")
+    ver_re = re.compile(r"\s*(?:v(?:er(?:sion)?)?\.?\s*)?(\d+(?:\.\d+)*)(?![\d.])")
     for b in blocks:
         if b.get("in_ref"):        # 文献表里的软件名多为他人引用, 不入库
             continue
@@ -389,11 +390,11 @@ def _split_sents(t):
 # ================= 去重 =================
 
 def _dedup(entities):
-    """按 (kind, name) 去重, 保留首个 evidence_span 与全部定位。"""
+    """同义名同版本/课题号去重；软件多版本与基金多课题不得互相覆盖。"""
     seen = {}
     order = []
     for e in entities:
-        key = (e["kind"], e["name"])
+        key = (e["kind"], e["name"], e.get("version"), e.get("grant_no"))
         if key in seen:
             seen[key]["locations"].append({"uid": e["uid"], "page": e["page"],
                                            "evidence_span": e["evidence_span"]})
@@ -401,12 +402,9 @@ def _dedup(entities):
         seen[key] = {"kind": e["kind"], "name": e["name"],
                      "locations": [{"uid": e["uid"], "page": e["page"],
                                     "evidence_span": e["evidence_span"]}]}
-        if e.get("agency") is not None:
-            seen[key]["agency"] = e["agency"]
-        if e.get("grant_no") is not None:
-            seen[key]["grant_no"] = e["grant_no"]
-        if e.get("version") is not None:
-            seen[key]["version"] = e["version"]
+        for attr in ("agency", "agencies", "program", "grant_no", "version"):
+            if e.get(attr) is not None:
+                seen[key][attr] = e[attr]
         order.append(key)
     return [seen[k] for k in order]
 
@@ -464,7 +462,7 @@ def _rule_records(groups):
                    "locations": [{"segments": [{"uid": loc.get("uid"), "page": loc.get("page"),
                                                 "slice": loc.get("evidence_span") or ""}]}
                                  for loc in e.get("locations") or []]}
-            for key in ("agency", "grant_no", "version"):
+            for key in ("agency", "agencies", "program", "grant_no", "version"):
                 if e.get(key) is not None:
                     rec[key] = e[key]
             out.append(rec)
@@ -475,13 +473,16 @@ def _merge_records(rule_records, llm_records):
     """唯一 Schema: kind/name_model/locations/source；同一名称保留双方证据。"""
     merged, order = {}, []
     for original in list(rule_records) + list(llm_records or []):
+        if "mention_in_biblio_footnote" in (original.get("annotations") or []):
+            continue  # 仅参考文献提及不等于本研究实际使用
         rec = json.loads(json.dumps(original, ensure_ascii=False))
         rec["name_model"] = rec.get("name_model") or rec.get("name") or rec.get("text") or ""
         rec.pop("name", None)
         rec.pop("text", None)
         rec.setdefault("source", "llm")
         rec.setdefault("locations", [])
-        key = (rec.get("kind"), rec["name_model"])
+        norm_name = re.sub(r"\s+", "", unicodedata.normalize("NFKC", rec["name_model"])).casefold()
+        key = (rec.get("kind"), norm_name, rec.get("version"), rec.get("grant_no"))
         if key not in merged:
             rec["sources"] = [rec["source"]]
             merged[key] = rec
@@ -497,7 +498,7 @@ def _merge_records(rule_records, llm_records):
             if marker not in seen:
                 dst["locations"].append(loc)
                 seen.add(marker)
-        for key2 in ("agency", "grant_no", "version"):
+        for key2 in ("agency", "agencies", "program", "grant_no", "version"):
             if dst.get(key2) is None and rec.get(key2) is not None:
                 dst[key2] = rec[key2]
     return [merged[k] for k in order]
@@ -613,10 +614,11 @@ def _selftest():
     ok2 = any(d["name"] == "GenBank" for d in ds)
     # 3) 基金触发 + 机构 + 编号
     fd = _extract_funding([blk(u"本研究は JSPS 科研費 (KAKENHI 21K00000) の助成を受けた。")])
-    ok3 = any(f["kind"] == "funding" and "JSPS" in f["name"] for f in fd)
+    ok3 = any(f["kind"] == "funding" and f.get("agency") == "JSPS"
+              and f.get("grant_no") for f in fd)
     # 4) 韩文基金
     fd2 = _extract_funding([blk(u"이 논문은 한국연구재단의 지원을 받아 수행되었음 (NRF-2023R1A2C1000000).")])
-    ok4 = any("한국연구재단" in f["name"] for f in fd2)
+    ok4 = any("한국연구재단" in (f.get("agency") or "") for f in fd2)
     # 5) 去重
     ded = _dedup([{"kind": "software", "name": "SPSS", "uid": "a", "page": 1,
                    "evidence_span": "SPSS"},
@@ -626,23 +628,24 @@ def _selftest():
     # 6) 日文谢辞: JSPS 科研費 + JP 编号
     fd3 = _extract_funding([blk(u"本稿で紹介した研究は, JSPS 科研費 (JP18H05224), "
                                u"特別研究員奨励費(22J21462)の助成を受けたものである。")])
-    ok6 = any(f["grant_no"] and f["grant_no"].startswith("JP18H05224") for f in fd3)
+    ok6 = {f["grant_no"] for f in fd3} == {"JP18H05224", "22J21462"}
     # 7) 日文谢辞: 文部科学省 + 課題番号
     fd4 = _extract_funding([blk(u"本研究は文部科学省科学研究費補助金の支援を受け，"
                                u"課題番号 20K12345 で実施した。")])
-    ok7 = any("文部科学省" in f["name"] for f in fd4)
+    ok7 = any("文部科学省" in (f.get("agency") or "") for f in fd4)
     # 8) 无机构/项目的泛致谢句不入库
     fd5 = _extract_funding([blk(u"本研究の一部は，研究成果の公表のために助成を受けた。")])
     ok8 = len(fd5) == 0
     # 9) 全角写法(ＳＰＳＳ ２６)可匹配, evidence_span 取原文全角
     sw2 = _extract_software([blk(u"統計解析にはＳＰＳＳ ２６を用いた。")])
-    ok9 = any(s["name"] == "SPSS" and u"ＳＰＳＳ" in s["evidence_span"] for s in sw2)
+    ok9 = any(s["name"] == "SPSS" and s.get("version") == "26"
+              and u"ＳＰＳＳ" in s["evidence_span"] for s in sw2)
     # 10) 日文数据集写法 + 正文引用(报告书目)不入库
     ds2 = _extract_datasets([blk(u"構造はタンパク質立体構造データベース(PDB)に登録され，"
                                  u"国立国会図書館サーチでも公開されている。")])
     cit = _extract_funding([blk(u"文部科学省研究開発局・京都大学防災研究所（2021）により"
                                 u"掘削されたコアを解析した。")])
-    ok10 = any(d["name"] == "PDB" for d in ds2) and any(d["name"] == "NDL Search" for d in ds2) \
+    ok10 = any(d["name"] == "PDB" for d in ds2) and not any(d["name"] == "NDL Search" for d in ds2) \
         and len(cit) == 0
     cases = (ok1, ok2, ok3, ok4, ok5, ok6, ok7, ok8, ok9, ok10)
     for i, ok in enumerate(cases, 1):
