@@ -378,6 +378,8 @@ section{margin:20px 0}h2{font-size:15px;color:#374151;border-left:4px solid #256
 .mf .esl{color:#6b7280;font-size:11px}
 .ck{display:inline-block;border-radius:5px;padding:1px 7px;margin:2px 3px 2px 0;font-size:11px;font-weight:600}
 .ck.ok{background:#e4f6ef;color:#087b5c}.ck.no{background:#fdebec;color:#bd353d}
+.ck.abs{background:#fef3c7;color:#92400e}.ck.unk{background:#f1f5f9;color:#64748b}
+.ckl{font-size:10px;color:#9aa6b8;margin-left:8px}
 .ckg{font-size:10px;color:#9aa6b8;margin:0 2px 0 10px;font-weight:700}
 .mfdrawer{background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;padding:6px 8px;font-size:11px;line-height:1.55;max-height:300px;overflow:auto}
 .mfdrawer .mfpane{border-bottom:1px dashed #e2e8f0;padding:3px 0}
@@ -1685,14 +1687,43 @@ def _entity_counts(ents):
     return c
 
 
-def _meta_checklist(meta, ents, body_chars):
+def _meta_checklist(meta, ents, body_chars, presence=None):
     """16 类实体清单(2026-11-26 从上游移植): 分组一眼看全抽出/未抽。
 
-    口径与 qc.py 保持一致(机构三源/正文 >=500 字), 不做第二套判断——
-    本函数只负责"看得见", 判定真假由 qc 的 presence 三态接管(下一步)。
+    有 presence(qc.presence_of)时按四态出标记: ✓有 / ○原文献无 / ✗未抽到 / ?未检测;
+    无 presence 时退回旧的 ✓/✗ 二态(兼容旧调用与归档预览)。
+    口径全部取自 qc, 本函数不做第二套判断。
     """
     has = lambda v: bool(v and str(v).strip())
     kinds = _entity_counts(ents)
+
+    if presence:
+        P, A, M, U = qc.PRESENT, qc.ABSENT, qc.MISSING, qc.UNKNOWN
+        # 脚注与引文句是两套引证体系(二存一): 用引文句时, 脚注"原文无"是正常体例
+        foot = P if meta.get("footnote_refs") else (
+            A if presence.get("citation_spans") == P else presence.get("citation_spans", M))
+        items = [
+            ("题录", [("标题", presence.get("title")), ("作者", presence.get("authors")),
+                      ("机构", presence.get("affiliations"))]),
+            ("来源", [("期刊", presence.get("journal")), ("出版年", presence.get("year")),
+                      ("卷", presence.get("volume")), ("期", presence.get("issue")),
+                      ("页码", presence.get("pages"))]),
+            ("内容", [("关键词", presence.get("keywords")), ("摘要", presence.get("abstract")),
+                      ("正文", presence.get("body"))]),
+            ("引证", [("脚注", foot), ("引文句", presence.get("citation_spans"))]),
+            ("文献", [("参考文献", presence.get("references"))]),
+            ("实体", [("基金", presence.get("funding")), ("研究软件", presence.get("software")),
+                      ("科学数据集", presence.get("datasets"))]),
+        ]
+        cells = ""
+        for gname, grp in items:
+            cells += '<span class="ckg">%s</span>' % gname
+            cells += "".join('<span class="ck %s" title="%s">%s %s</span>'
+                             % (viewer_state_cls(st), qc.PRESENCE_ZH.get(st, ""),
+                                qc.PRESENCE_MARK.get(st, u"?"), name)
+                             for name, st in grp)
+        return cells
+
     groups = [
         ("题录", [("标题", has((meta.get("title") or {}).get("value"))),
                   ("作者", bool(meta.get("authors"))),
@@ -1719,6 +1750,14 @@ def _meta_checklist(meta, ents, body_chars):
                          % ("ok" if ok else "no", u"✓" if ok else u"✗", name)
                          for name, ok in items)
     return cells
+
+
+def viewer_state_cls(state):
+    return {qc.PRESENT: "ok", qc.ABSENT: "abs", qc.MISSING: "no"}.get(state, "unk")
+
+
+def viewer_state_mark(state):
+    return qc.PRESENCE_MARK.get(state, u"?")
 
 
 def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
@@ -1976,7 +2015,7 @@ def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
            '<div class="mfw">%s</div><div class="pmask"></div></div>' % "".join(out)
 
 
-def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0):
+def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, presence=None):
     """metadata 总览横带(只挂第 1 页 section): 16 类实体清单 + 全部抽取字段一览——题录/来源
     (期刊年卷期页)/关键词/摘要(折叠全文)/三类大列表计数(refs/frefs/cspan 全库分布+徽标,
     不展开, 明细在每页横带)。
@@ -2017,7 +2056,10 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0):
     grp = []
     # —— 16 类实体清单(2026-11-26 移植上游): 一眼看全 抽出/未抽, 口径与 qc 一致 ——
     grp.append(("实体清单", row("mid", None,
-                                dot() + "<b>实体清单</b> " + _meta_checklist(meta, ents, body_chars))))
+                                dot() + "<b>实体清单</b> " + _meta_checklist(meta, ents, body_chars,
+                                                                            presence=presence)
+                                + (u'<span class="ckl">✓有 ○原文献无 ✗未抽到 ?未检测'
+                                   u'(不计准确率: ○ 与 ?)</span>' if presence else ""))))
     # —— 题录 ——
     def _p1_uid(f):
         """字段 evidence 在第 1 页才给锚(点击钉证据); 跨页字段维持原口径不给——
@@ -2340,6 +2382,9 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
     ents = _load_ner_lite(out_fp)
     body_chars = qc.body_text_chars(u for _us in (unified_pages or {}).values()
                                     for u in _us)
+    # 16 类存在性四态(2026-11-26): 原文献无/未抽到分开, 供清单与质检同口径显示
+    _dd = os.path.dirname(os.path.abspath(out_fp))
+    presence = qc.presence_of(os.path.basename(_dd), _dd)
     # 缩略图导航(复用 pages/page_N.jpg, 不新增静态资源; lazy load)
     thumbs = "".join(
         '<a href="#p%d" data-p="%d" title="第 %d 页"><img src="pages/page_%d.jpg" loading="lazy"'
@@ -2474,7 +2519,8 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
             if p == 0:
                 # 实体清单(16 类)并入总览首行, 不另起横带; 正文项判据 = qc.body_text_chars
                 ov_cell = _meta_overview(meta, audit, meta_evidence,
-                                         ents=ents, body_chars=body_chars) or ""
+                                         ents=ents, body_chars=body_chars,
+                                         presence=presence) or ""
             ch_cells += _meta_cell(meta, p + 1, audit, choices, meta_evidence) or ""
         # 本页实体面板(ner_lite): 无产物/本页无实体时返回空串, 页面行为不变
         ch_cells += _entity_cell((ents or {}).get(p + 1)) or ""

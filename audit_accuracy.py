@@ -150,6 +150,53 @@ def _fmt_val(v, maxlen=50):
     return s
 
 
+PRESENCE_FIELDS = (("title", u"标题"), ("authors", u"作者"), ("affiliations", u"机构"),
+                   ("journal", u"期刊"), ("year", u"出版年"), ("volume", u"卷"),
+                   ("issue", u"期"), ("pages", u"页码"), ("keywords", u"关键词"),
+                   ("abstract", u"摘要"), ("body", u"正文"), ("references", u"参考文献"),
+                   ("citation_spans", u"引文句/脚注"), ("funding", u"基金"),
+                   ("software", u"研究软件"), ("datasets", u"科学数据集"))
+
+
+def _presence_report(docs):
+    """存在性四态汇总(2026-11-26): 准确率分母只算 present+missing。
+
+    absent_in_source(原文献无)与 unknown(未检测)都不该算"抽错", 但两者含义不同:
+    前者有原文结构反证, 后者是根本没跑 NER —— 混在一起会把"没抽"洗成"原文没有"。
+    """
+    try:
+        import qc
+    except Exception:
+        return
+    import collections
+    stat = {k: collections.Counter() for k, _zh in PRESENCE_FIELDS}
+    n = 0
+    for d in docs:
+        dd = os.path.join(OUT, d)
+        if not os.path.isfile(os.path.join(dd, "metadata.json")):
+            continue
+        n += 1
+        try:
+            p = qc.presence_of(d, dd)
+        except Exception:
+            continue
+        for k, _zh in PRESENCE_FIELDS:
+            stat[k][p.get(k, qc.UNKNOWN)] += 1
+    if not n:
+        return
+    print(u"—— 存在性四态（分母 = 有 + 未抽到；原文献无/未检测 剔除）——")
+    print(u"%-14s %7s %7s %7s %7s   %s" % (u"字段", u"有", u"原文献无", u"未抽到", u"未检测",
+                                          u"应有篇数/命中率"))
+    for k, zh in PRESENCE_FIELDS:
+        c = stat[k]
+        pres, ab, mi, un = c["present"], c["absent_in_source"], c["missing"], c["unknown"]
+        denom = pres + mi
+        rate = (100.0 * pres / denom) if denom else 0.0
+        print(u"%-14s %7d %7d %7d %7d   %d 篇 / %.1f%%" % (zh, pres, ab, mi, un, denom, rate))
+    print(u"  (合计 %d 篇有 metadata)" % n)
+    print()
+
+
 def _report_all(docs, full=False):
     print(u"=" * 78)
     print(u"metadata 抽取准确性自检")
@@ -180,9 +227,11 @@ def _report_all(docs, full=False):
     print(u"  mid(需复核)    : %d  (%.0f%%)" % (lv_stat["mid"], 100.0 * lv_stat["mid"] / total if total else 0))
     print(u"  low(高风险)    : %d  (%.0f%%)" % (lv_stat["low"], 100.0 * lv_stat["low"] / total if total else 0))
     print(u"  fail(抽取失败) : %d  (%.0f%%)  ← 值空但有置信度, 规则未命中, 重点修" % (lv_stat["fail"], 100.0 * lv_stat["fail"] / total if total else 0))
-    print(u"  empty(未抽/原文无): %d  (%.0f%%)" % (lv_stat["empty"], 100.0 * lv_stat["empty"] / total if total else 0))
+    print(u"  empty(未抽/原文无): %d  (%.0f%%)  ← 已拆分, 明细见下方「存在性四态」"
+          % (lv_stat["empty"], 100.0 * lv_stat["empty"] / total if total else 0))
     print(u"  —— 合计 %d 个标量字段" % total)
     print()
+    _presence_report(docs)
     # 每篇汇总表
     print(u"—— 每篇汇总 ——")
     print(u"%-12s %-28s %s" % (u"文档", u"需复核字段(级别)", u"校验拦截"))

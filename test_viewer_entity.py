@@ -174,5 +174,104 @@ class QcNerPathTest(unittest.TestCase):
         self.assertIn(u"東京工業大学", cells["org"])
 
 
+class PresenceTest(unittest.TestCase):
+    """qc.presence_of: 原文献无 vs 未抽到, 判错会让准确率虚高或虚低。"""
+
+    def setUp(self):
+        self.root = tempfile.mkdtemp()
+        self.out = os.path.join(self.root, "out")
+        self.ner = os.path.join(self.root, "out_llm_trial")
+        os.makedirs(self.ner)
+
+    def tearDown(self):
+        shutil.rmtree(self.root, ignore_errors=True)
+
+    def _doc(self, doc, meta, blocks, ner_recs=None):
+        dd = os.path.join(self.out, doc)
+        os.makedirs(os.path.join(dd, "unified"))
+        io.open(os.path.join(dd, "metadata.json"), "w", encoding="utf-8").write(
+            json.dumps(meta, ensure_ascii=False))
+        io.open(os.path.join(dd, "unified", "page_0.json"), "w", encoding="utf-8").write(
+            json.dumps({"unified": blocks}, ensure_ascii=False))
+        io.open(os.path.join(dd, "unified", "_unified_summary.json"), "w",
+                encoding="utf-8").write("{}")
+        if ner_recs is not None:
+            fp = os.path.join(self.ner, "fds_extract", "ner_lite", doc, "ner_lite.json")
+            os.makedirs(os.path.dirname(fp), exist_ok=True)
+            io.open(fp, "w", encoding="utf-8").write(
+                json.dumps({"doc": doc, "records": ner_recs}, ensure_ascii=False))
+        return dd
+
+    def _blk(self, typ, text, uid="u0_1"):
+        return {"type": typ, "main_text": text, "uid": uid, "box": [0, 0, 10, 10]}
+
+    def _body(self):
+        return self._blk("Text", u"本文" * 400, "u0_9")
+
+    def test_keywords_absent_when_no_label(self):
+        import qc
+        dd = self._doc("d1", {"title": {"value": "題"}}, [self._body()])
+        self.assertEqual(qc.presence_of("d1", dd)["keywords"], qc.ABSENT)
+
+    def test_keywords_missing_when_jp_line_unparsed(self):
+        import qc
+        dd = self._doc("d2", {"keywords": [], "keywords_lines": [u"キーワード：熱"]},
+                       [self._blk("Text", u"キーワード：熱, 流れ"), self._body()])
+        self.assertEqual(qc.presence_of("d2", dd)["keywords"], qc.MISSING)
+
+    def test_keywords_absent_when_only_english_line(self):
+        # 日文文献只印英文 KEYWORDS 行 → 日文关键词"原文献无", 英文作补充(不能当主项)
+        import qc
+        body_ja = self._blk("Text", u"本稿では実験を行い、結果を考察する。" * 60, "u0_9")
+        blocks = [self._blk("Text", u"ナトリウム反応の研究"),
+                  self._blk("Text", "KEYWORDS: sodium, reaction", "u0_2"), body_ja]
+        dd = self._doc("d3", {"keywords": [u"反応"], "keywords_source": "auto",
+                              "keywords_lines": ["KEYWORDS: sodium, reaction"]}, blocks)
+        self.assertEqual(qc.presence_of("d3", dd)["keywords"], qc.ABSENT)
+
+    def test_abstract_absent_when_only_english_abstract(self):
+        import qc
+        en = "Supercritical carbon dioxide is being investigated as a material. " * 2
+        blocks = [self._blk("Text", u"石川 浩康", "u0_1"),
+                  self._blk("Text", "Hiroyasu ISHIKAWA, Tokyo Institute of Technology", "u0_2"),
+                  self._blk("Text", en, "u0_3"), self._body()]
+        meta = {"abstract": {"value": en, "confidence": {"source": "abstract_en"}},
+                "abstract_en": {"value": en}, "authors": [{"name": u"石川 浩康"}]}
+        dd = self._doc("d4", meta, blocks)
+        self.assertEqual(qc.presence_of("d4", dd)["abstract"], qc.ABSENT)
+
+    def test_abstract_missing_when_jp_paragraph_exists(self):
+        import qc
+        en = "Supercritical carbon dioxide is being investigated as a material. " * 2
+        jp = u"本稿では超臨界二酸化炭素を用いた冷却系の安全性について実験的に検討した。" * 3
+        blocks = [self._blk("Text", jp, "u0_1"),
+                  self._blk("Text", en, "u0_2"), self._body()]
+        meta = {"abstract": {"value": en, "confidence": {"source": "abstract_en"}},
+                "abstract_en": {"value": en}}
+        dd = self._doc("d5", meta, blocks)
+        self.assertEqual(qc.presence_of("d5", dd)["abstract"], qc.MISSING)
+
+    def test_entity_unknown_without_ner_product(self):
+        import qc
+        dd = self._doc("d6", {"title": {"value": "題"}}, [self._body()], ner_recs=None)
+        p = qc.presence_of("d6", dd)
+        for k in ("funding", "software", "datasets"):
+            self.assertEqual(p[k], qc.UNKNOWN)
+
+    def test_entity_absent_when_ner_ran_and_found_nothing(self):
+        import qc
+        dd = self._doc("d7", {"title": {"value": "題"}}, [self._body()], ner_recs=[])
+        p = qc.presence_of("d7", dd)
+        for k in ("funding", "software", "datasets"):
+            self.assertEqual(p[k], qc.ABSENT)
+
+    def test_qc_of_does_not_count_absent_as_missing(self):
+        import qc
+        dd = self._doc("d8", {"title": {"value": "題"}, "keywords": []}, [self._body()])
+        r = qc.qc_of("d8", out_dir=self.out, ner_root=self.ner)
+        self.assertNotIn(u"关键词", r["issues"])
+        self.assertEqual(r["presence"]["keywords"], qc.ABSENT)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
