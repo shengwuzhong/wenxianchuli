@@ -116,6 +116,12 @@ def _collect_abstract(pdata, pages, head_u, max_pages=3, skip_fold=None, stop_on
                 # 英文摘要实证): 上标是作者-机构关联信号, 摘要正文不含上标。
                 if SUP_LATEX.search(s) and _hangul_ratio(s) < 0.2 and _japanese_ratio(s) < 0.1:
                     continue
+                # (2026-11-26) 编号节头行('1. Introduction' / '2.1 Materials')即摘要区结束:
+                # 双栏页摘要块下方紧跟的正文块常是 Text 型(非 Section-header), 旧判据只看
+                # Section-header, 00170_arfe 的 abstract_en 因此吞掉整篇正文(9459 字)。
+                if re.match(r"^\d{1,2}(?:\.\d{1,2})*\.?\s+[A-Z][A-Za-z]", s):
+                    stop = True
+                    break
                 if KW_LINE.match(s):
                     stop = True
                     break
@@ -428,7 +434,11 @@ def abstract_doc(doc, out_root):
             stop = False
             for p in range(0, min(3, len(pages))):
                 for u in pdata[p]["unified"]:
-                    if u.get("cross_page", {}).get("role"):
+                    # (2026-11-26) 摘要尚未开始时放行 cross_page.role='head' 块:
+                    # 双栏页的摘要常被 unify 标成跨页头块(00170_arfe: 摘要块 u0_3 role='head'),
+                    # 旧逻辑整块跳过, 摘要只能从下方正文 'market price…' 起, 吞掉整篇正文(9459 字)。
+                    _cp_role = (u.get("cross_page") or {}).get("role")
+                    if _cp_role and not (not started and _cp_role == "head"):
                         continue
                     if u["type"] in ("Page-header", "Page-footer", "Page-number"):
                         continue
@@ -465,6 +475,12 @@ def abstract_doc(doc, out_root):
                             else:
                                 continue
                         if KW_LINE.match(s):
+                            stop = True
+                            break
+                        # (2026-11-26) 编号节头行('1. Introduction'/'2.1 Materials')即摘要结束:
+                        # 双栏页正文块紧跟摘要且常为 Text 型(非 Section-header), 旧判据接不住,
+                        # 00170_arfe 的 abstract_en 因此从 '1. Introduction' 起吞掉整篇正文(9459 字)。
+                        if re.match(r"^\d{1,2}(?:\.\d{1,2})*\.?\s+[A-Z][A-Za-z]", s):
                             stop = True
                             break
                         if re.match(r"(?i)^abstract$", s):

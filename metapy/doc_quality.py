@@ -139,10 +139,36 @@ def raw_author_names(doc_dir):
             break
     if start is None:
         return []
-    picked = []
+    # (2026-11-26) 竖排 OCR 常把姓名逐字拆成独立行('市'/'沢'/'哲', 00580_mgkk 实证),
+    # 逐行判 is_person_name 会因 <2 字全被拒。合并出的姓名直接入结果, 不再走 picked 的
+    # "从行尾抠名"逻辑——那条路径正是「要旨行末尾汉字被当作者」的旧伤来源。
+    window = []
+    _run = []
+    _vertical_names = []
     for line in lines[start:start + 6]:
+        core = re.sub(r"<[^>]+>", "", line).strip()
+        if re.fullmatch(u"[\u3400-\u9fff々〆]", core):
+            _run.append(core)
+            continue
+        if _run:
+            if len(_run) >= 2:
+                _vertical_names.append("".join(_run))
+            _run = []
+        window.append(line)
+    if _run and len(_run) >= 2:
+        _vertical_names.append("".join(_run))
+
+    picked = []
+    _title_run = 0
+    for line in window:
         if line.startswith("# "):
-            break
+            # (2026-11-26) 日英双题时 H1 之后紧跟第二个 "# " 英文题, 那是同一篇的英题而非文章边界:
+            # 跳过继续找作者(00619_jjsidre 实证, 旧逻辑在此 break 导致作者全丢);
+            # 连续两个以上标题行才视为跑到下一篇。
+            _title_run += 1
+            if _title_run >= 2:
+                break
+            continue
         if line.startswith("## "):
             line = line[3:].strip()   # 69_3 author line is emitted as H2
         if re.match(r"^(?:\d+\s*[.．]|はじめに|序|背景|目的|方法|結果|考察|参考文献)", line):
@@ -158,8 +184,17 @@ def raw_author_names(doc_dir):
 
     out = []
     seen = set()
+    for nm in _vertical_names:
+        if is_person_name(nm):
+            k = name_key(nm)
+            if k not in seen:
+                seen.add(k)
+                out.append(nm)
     for line in picked:
-        line = re.sub(r"<sup>.*?</sup>", "", line, flags=re.I)
+        # (2026-11-26) <sup> 是作者-机构标记, 天然分隔作者: 换成逗号而非删掉
+        # (00619_jjsidre 实证: '三 木 秀 一<sup>＊</sup> 栗 田 徹<sup>＊＊</sup>' 是两位作者,
+        #  直接删除会把两人粘成一个 7 字串, is_person_name 判不过, 两人一起丢)
+        line = re.sub(r"<sup>.*?</sup>", u"，", line, flags=re.I)
         line = re.sub(r"<[^>]+>", "", line)
         line = re.sub(r"\$[^$]*\$", "", line)
         line = line.replace("\\", "")
@@ -167,21 +202,45 @@ def raw_author_names(doc_dir):
         line = re.sub(r"\([^()]{0,80}\)", "", line)
         line = _EN_ROLE.sub("", line)
         line = re.sub(r"[○◎●]\s*", "", line)
-        for part in re.split(r"[,，;；]|\band\b|\s{2,}", line):
+        # (2026-11-26) 整行本身就是合格人名时不再按双空格切分: 英文名 'Apichaya Lilavanichakul'
+        # 在删除 $^{1)}$ 后常留双空格, 旧逻辑会把一个人切成 'Apichaya' + 'Lilavanichakul'
+        # (00170_arfe 实证)。多人行(折叠后超 6 字)仍照旧切。
+        _whole = _WS.sub(" ", line).strip(" .")
+        _parts = [_whole] if is_person_name(_whole) else re.split(r"[,，;；]|\band\b|\s{2,}", line)
+        for part in _parts:
             part = part.strip(" .")
             if not part:
                 continue
+            # (2026-11-26) 全大写短词是 OCR 切碎的罗马姓残片('IKI'/'URITA', 00619_jjsidre 实证),
+            # 不是完整人名——完整罗马名要么带空格, 要么首字母大写+小写混排。
+            if re.fullmatch(r"[A-Z\-']{2,7}", part):
+                continue
+            # (2026-11-26) 日文 OCR 字间空格('三 木 秀 一'): 只在「单字+空格」交替的形态下压缩,
+            # '山田 太郎' 这类正常两段姓名不受影响; 压缩后须过姓名判据。
+            if re.fullmatch(u"[\u3400-\u9fff々〆](?:[ 　][\u3400-\u9fff々〆])+", part):
+                _compact = _WS.sub("", part)
+                if 2 <= len(_compact) <= 6 and is_person_name(_compact):
+                    part = _compact
+            elif not is_person_name(part):
+                _compact = _WS.sub("", part)
+                if 2 <= len(_compact) <= 6 and is_person_name(_compact):
+                    part = _compact
             part = re.sub(r"\b(?:MD|PhD|M\.D\.|Ph\.D\.|Dr\.?|Prof\.?)\b", "",
                           part, flags=re.I)
             # 名前の後ろに読み(こばやし かずと)が続く形を落とす
             part = re.sub(r"^([\u3400-\u9fff々〆]{1,6}\s+[\u3400-\u9fff々〆]{1,6})[\u3040-\u30ff].*$",
                           r"\1", part)
             # 所属+○名前/所属+名前の行から、末尾の日本人名だけを拾う
-            m = re.search(r"([\u3400-\u9fff々〆]{1,6}(?:[ 　][\u3400-\u9fff々〆]{1,6})?)$", part)
-            if m and len(m.group(1).replace(" ", "")) >= 2:
-                cand = m.group(1)
-            else:
+            # (2026-11-26) 整段本身已是合格人名时不再抠尾: '三 木 秀 一' 会被尾部正则截成 '秀 一'
+            # (00619_jjsidre 实证); 抠尾只留给「所属+姓名」这类长行。
+            if is_person_name(part):
                 cand = part
+            else:
+                m = re.search(r"([\u3400-\u9fff々〆]{1,6}(?:[ 　][\u3400-\u9fff々〆]{1,6})?)$", part)
+                if m and len(m.group(1).replace(" ", "")) >= 2:
+                    cand = m.group(1)
+                else:
+                    cand = part
             cand = _WS.sub(" ", cand).strip(" .")
             toks = cand.split(" ")
             if len(toks) >= 2 and all(len(t) >= 3 and JP.search(t) for t in toks) \
