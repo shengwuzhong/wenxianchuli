@@ -56,10 +56,24 @@ _EN_ROLE = re.compile(r"\b(?:Student|Non-member|Member|Fellow|Professor|Doctor)\
 _EN_AFFIL = re.compile(
     r"\b(?:Univ|University|Institute|Research|Technology|Metropolitan|Industrial|"
     r"Kinki|Sch|Fac|Agric|Natl|Resour|Center|Centre|Department|College|School|"
-    r"Laboratory|Acad|Sci|Eng|Dept|Division|Faculty)\b", re.I)
+    r"Laboratory|Acad|Sci|Eng|Dept|Division|Faculty|"
+    # (2026-11-26) 两段式机构名('Materials Engineering'/'Intelligent Metrology')
+    # 在放宽长度上限后会冒充人名, 这里补全词形(旧词表只有 Sci/Eng 缩写, \b 匹配不到全词)
+    r"Engineering|Sciences?|Metrology|Medicine|Hospital|Agency|Society|Association|"
+    r"Corporation|Company|Office|Group|Function|Bureau|Council|Foundation)\b", re.I)
 _EN_NON_NAME = re.compile(
     r"^(?:First|Second|Third|Fourth|Atomic|Energy|Damage|Compensation|Law|"
     r"Article|Figure|Table|Introduction|Conclusion|References?)$", re.I)
+# (2026-11-26) 拉丁姓名形态: 恰好两段首字母大写词(名+姓)。只有这种形态才放宽
+# is_person_name 的 20 字上限——日/中长行仍按 20 字挡。'Apichaya Lilavanichakul'
+# (23 字, 00170_arfe) 就是被 20 字上限整串判否、再被双空格切成两个词的。
+# 限死两段是实测口径: 三/四段只要放宽就会把机构名('Japan Meteorological Agency')
+# 或两个作者('Junichi KUROKAWA Jun MATSUI') 粘成一条, 全库 873 篇扫下来得不偿失。
+_LATIN_NAME = re.compile(r"^[A-Z][A-Za-z\-']{1,15}\s+[A-Z][A-Za-z\-']{1,20}$")
+# 编辑部日期行('Received January Accepted February')同样满足上面的形态, 需单独挡
+_EN_META = re.compile(
+    r"\b(?:Received|Accepted|Published|Revised|Available|Corresponding|"
+    r"Submitted|Online)\b", re.I)
 _AUTHOR_MARK = re.compile(r"^[\s○◎●◦○※■□◆◇▪▫♣♠*＊\-\u2013\u2014]+")
 _AUTHOR_SUP = re.compile(r"(?:\^\{[^}]*\}|\$[^$]*\$|<sup>.*?</sup>)", re.I)
 _AUTHOR_TAIL = re.compile(r"\s*[（(][^（()）]{0,80}[）)]\s*$")
@@ -205,7 +219,9 @@ def raw_author_names(doc_dir):
         # (2026-11-26) 整行本身就是合格人名时不再按双空格切分: 英文名 'Apichaya Lilavanichakul'
         # 在删除 $^{1)}$ 后常留双空格, 旧逻辑会把一个人切成 'Apichaya' + 'Lilavanichakul'
         # (00170_arfe 实证)。多人行(折叠后超 6 字)仍照旧切。
-        _whole = _WS.sub(" ", line).strip(" .")
+        # 尾随标点要连全角逗号一起去掉: <sup>1)</sup> 换成「，」后残留在行尾, 会让
+        # 'Apichaya Lilavanichakul，'(24 字) 判否、退回切分路径。
+        _whole = _WS.sub(" ", line).strip(" .,，、;；:：")
         _parts = [_whole] if is_person_name(_whole) else re.split(r"[,，;；]|\band\b|\s{2,}", line)
         for part in _parts:
             part = part.strip(" .")
@@ -373,7 +389,11 @@ def is_person_name(name):
     s = _AUTHOR_MARK.sub("", s)
     s = _strip_trailing_parens(s)
     s = _AUTHOR_MARKER_TAIL.sub("", s).strip(" ,，、;；:：")
-    if not s or len(s) > 20:
+    if not s:
+        return False
+    # (2026-11-26) 20 字上限本意是挡长串 CJK 垃圾行; 拉丁姓名天然更长
+    # ('Apichaya Lilavanichakul' 23 字)。仅对「名+姓」两段式拉丁形态放宽到 40。
+    if len(s) > (40 if (_LATIN_NAME.match(s) and not _EN_META.search(s)) else 20):
         return False
     if s.strip(" .") in _DEGREES:
         return False
@@ -490,8 +510,14 @@ def detect_document_type(doc_dir, meta):
     # (70_2 contains a body word "目次" somewhere; don't classify on that.)
     if re.search(r"(?:^\s*CONTENTS\b|\bCONTENTS\b|^\s*目\s*次\s*$)", head, re.M | re.I):
         return "toc"
-    if re.search(r"(?:^\s*CONTENTS\b|^\s*目\s*次\s*$)", first[:1200], re.M | re.I):
-        return "toc"
+    _m = re.search(r"(?:^\s*CONTENTS\b|^\s*目\s*次\s*$)", first[:1200], re.M | re.I)
+    if _m:
+        # (2026-11-26) 論文自带小节名「目 次」(題名+著者+要旨 之后)不是目录页: 00074_jslis
+        # 首页要旨段长 400 字, 之前把正文里的 目 次 当成目录页, 单篇判定翻成 toc。
+        # 目录页在标记之前只有刊头/期号短行(全库 16 篇 toc 实测最长 189 字), 故以 250 字为界。
+        _pre = first[:_m.start()]
+        if max((len(x) for x in _pre.splitlines()), default=0) < 250:
+            return "toc"
 
     # Program/abstract collection: require the signal in title/H1, not body prose.
     if re.search(r"(?:学会・研究会抄録|研究発表会|プログラム|Program\b)", head, re.I) \

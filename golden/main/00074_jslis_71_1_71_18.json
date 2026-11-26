@@ -1,0 +1,1670 @@
+{
+ "doc": "00074_jslis_71_1_71_18",
+ "ws": "main",
+ "frozen_at": "2026-11-26 10:31",
+ "frozen_by": "golden add",
+ "note": "首页正文自带「目 次」小节被误判为目录页(要旨段400字), 已按'标记前150字以上长段落=正文'修正为 article",
+ "metadata": {
+  "doc": "00074_jslis_71_1_71_18",
+  "generated": "2026-11-26 10:30",
+  "references": [
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "7) https://dl.ndl.go.jp/pid/11629162, (参照 2024-07-01). 前掲 6).",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "https://dl.ndl.go.jp/pid/11629162",
+     "(参照"
+    ],
+    "authors_raw": "https",
+    "et_al": false,
+    "year": "2024",
+    "title": "//dl.ndl.go.jp/pid/11629162, (参照 2024-07-01)",
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "7) https://dl.ndl.go.jp/pid/11629162, (参照 2024-07-01). 前掲 6).",
+    "normalized": {
+     "title": "//dl.ndl.go.jp/pid/11629162, (参照 2024-07-01)",
+     "authors_raw": "https",
+     "year": "2024"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "8) 毎日新聞社『読書世論調査 2015 年版』毎日新聞社, 2015, p. 40.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "毎日新聞社"
+    ],
+    "authors_raw": "毎日新聞社",
+    "et_al": false,
+    "year": "2015",
+    "title": "読書世論調査 2015 年版",
+    "source": "毎日新聞社",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ko",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "読書世論調査 2015 年版",
+     "authors_raw": "毎日新聞社",
+     "year": "2015",
+     "source": "毎日新聞社"
+    }
+   },
+   {
+    "num": 9,
+    "style": "numbered",
+    "raw": "9) 林望「図書館は「無料貸本屋」か」『文藝春秋』vol. 78, no. 15, 2000, p. 294-302.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "林望"
+    ],
+    "authors_raw": "林望",
+    "et_al": false,
+    "year": "2000",
+    "title": "図書館は「無料貸本屋",
+    "source": "か」『文藝春秋』",
+    "volume": "78",
+    "issue": "15",
+    "pages": "294-302",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "図書館は「無料貸本屋",
+     "authors_raw": "林望",
+     "year": "2000",
+     "source": "か」『文芸春秋』"
+    }
+   },
+   {
+    "num": 10,
+    "style": "numbered",
+    "raw": "10) 日本書籍出版協会図書館委員会『2015年「図書館と出版」を考える:新たな協働に向けて』2016, p. 6-9.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "日本書籍出版協会図書館委員会『2015年「図書館と出版」を考える"
+    ],
+    "authors_raw": "日本書籍出版協会図書館委員会『2015年「図書館と出版」を考える",
+    "et_al": false,
+    "year": "2016",
+    "title": "新たな協働に向けて』2016",
+    "source": "p. 6-9",
+    "volume": null,
+    "issue": null,
+    "pages": "6-9",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "新たな協働に向けて』2016",
+     "authors_raw": "日本書籍出版協会図書館委員会『2015年「図書館と出版」を考える",
+     "year": "2016",
+     "source": "p. 6-9"
+    }
+   },
+   {
+    "num": 12,
+    "style": "numbered",
+    "raw": "12) 日本書籍出版協会図書館委員会『公共図書館の役割と蔵書、出版文化維持のために:2017年第103回全国図書館大会第21分科会報告集』2018, p. 32.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "日本書籍出版協会図書館委員会『公共図書館の役割と蔵書、出版文化維持のために"
+    ],
+    "authors_raw": "日本書籍出版協会図書館委員会『公共図書館の役割と蔵書、出版文化維持のために",
+    "et_al": false,
+    "year": "2018",
+    "title": "2017年第103回全国図書館大会第21分科会報告集』2018",
+    "source": "p. 32",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "2017年第103回全国図書館大会第21分科会報告集』2018",
+     "authors_raw": "日本書籍出版協会図書館委員会『公共図書館の役割と蔵書、出版文化維持のために",
+     "year": "2018",
+     "source": "p. 32"
+    }
+   },
+   {
+    "num": 13,
+    "style": "numbered",
+    "raw": "13) 安井一徳「「無料貸本屋」論」『公共図書館の論点整理』勁草書房, 2008, p. 1-34.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": "2008",
+    "title": "「無料貸本屋",
+    "source": "公共図書館の論点整理",
+    "volume": null,
+    "issue": null,
+    "pages": "1-34",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_chapter",
+    "container_title": "公共図書館の論点整理",
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "「無料貸本屋",
+     "year": "2008",
+     "source": "公共図書館の論点整理",
+     "container_title": "公共図書館の論点整理"
+    }
+   },
+   {
+    "num": 14,
+    "style": "numbered",
+    "raw": "14) 薬袋秀樹「公共図書館の貸出が図書の販売に与える影響に関する議論の特徴」『三田図書館・情報学会研究大会発表論文集』2016, p. 21-24.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "薬袋秀樹"
+    ],
+    "authors_raw": "薬袋秀樹",
+    "et_al": false,
+    "year": "2016",
+    "title": "公共図書館の貸出が図書の販売に与える影響に関する議論の特徴",
+    "source": "『三田図書館・情報学会研究大会発表論文集』2016",
+    "volume": null,
+    "issue": null,
+    "pages": "21-24",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "公共図書館の貸出が図書の販売に与える影響に関する議論の特徴",
+     "authors_raw": "薬袋秀樹",
+     "year": "2016",
+     "source": "『三田図書館・情報学会研究大会発表論文集』2016"
+    }
+   },
+   {
+    "num": 15,
+    "style": "numbered",
+    "raw": "15) 貫名貴洋「図書館貸出冊数が書籍販売金額に与える影響の計量分析の一考察」『マス・コミュニケーション研究』vol. 90, 2017, p. 105-122.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "貫名貴洋"
+    ],
+    "authors_raw": "貫名貴洋",
+    "et_al": false,
+    "year": "2017",
+    "title": "図書館貸出冊数が書籍販売金額に与える影響の計量分析の一考察",
+    "source": "『マス・コミュニケーション研究』",
+    "volume": "90",
+    "issue": null,
+    "pages": "105-122",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "図書館貸出冊数が書籍販売金額に与える影響の計量分析の一考察",
+     "authors_raw": "貫名貴洋",
+     "year": "2017",
+     "source": "『マス・コミュニケーション研究』"
+    }
+   },
+   {
+    "num": 16,
+    "style": "numbered",
+    "raw": "16) 浅井澄子『書籍市場の経済分析』日本評論社, 2019.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "浅井澄子"
+    ],
+    "authors_raw": "浅井澄子",
+    "et_al": false,
+    "year": "2019",
+    "title": "書籍市場の経済分析",
+    "source": "日本評論社",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "書籍市場の経済分析",
+     "authors_raw": "浅井澄子",
+     "year": "2019",
+     "source": "日本評論社"
+    }
+   },
+   {
+    "num": 17,
+    "style": "numbered",
+    "raw": "17) Kanazawa, K.; and Kawaguchi, K. \"Displacement effects of public libraries,\" *Journal of the Japanese and International Economies*, vol. 6, 2022.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "Kanazawa",
+     "K.;",
+     "Kawaguchi K"
+    ],
+    "authors_raw": "Kanazawa, K.; and Kawaguchi, K",
+    "et_al": false,
+    "year": "2022",
+    "title": "Displacement effects of public libraries",
+    "source": "Journal of the Japanese and International Economies",
+    "volume": "6",
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Displacement effects of public libraries",
+     "authors_raw": "Kanazawa, K.; and Kawaguchi, K",
+     "year": "2022",
+     "source": "Journal of the Japanese and International Economies"
+    }
+   },
+   {
+    "num": 18,
+    "style": "numbered",
+    "raw": "18) 佐藤健二「テクスト空間論の構想」『テクストと人文学:知の土台を解剖する』齋藤晃編, 人文書院, 2009, p. 153-171.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "佐藤健二「テクスト空間論の構想」『テクストと人文学"
+    ],
+    "authors_raw": "佐藤健二「テクスト空間論の構想」『テクストと人文学",
+    "et_al": false,
+    "year": "2009",
+    "title": "知の土台を解剖する』齋藤晃編",
+    "source": "人文書院, 2009, p. 153-171",
+    "volume": null,
+    "issue": null,
+    "pages": "153-171",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "知の土台を解剖する』齋藤晃編",
+     "authors_raw": "佐藤健二「テクスト空間論の構想」『テクストと人文学",
+     "year": "2009",
+     "source": "人文書院, 2009, p. 153-171"
+    }
+   },
+   {
+    "num": 19,
+    "style": "numbered",
+    "raw": "19) 永嶺重敏『モダン都市の読書空間』日本エディタースクール出版部, 2001.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "永嶺重敏"
+    ],
+    "authors_raw": "永嶺重敏",
+    "et_al": false,
+    "year": "2001",
+    "title": "モダン都市の読書空間",
+    "source": "日本エディタースクール出版部",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "モダン都市の読書空間",
+     "authors_raw": "永嶺重敏",
+     "year": "2001",
+     "source": "日本エディタースクール出版部"
+    }
+   },
+   {
+    "num": 20,
+    "style": "numbered",
+    "raw": "20) 志村瑠璃「書店が読者に媒介しうる本:名著文庫を対象として」『日本図書館情報学会誌』vol. 67, no. 1, 2021, p. 1-15.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "志村瑠璃「書店が読者に媒介しうる本"
+    ],
+    "authors_raw": "志村瑠璃「書店が読者に媒介しうる本",
+    "et_al": false,
+    "year": "2021",
+    "title": "名著文庫を対象として」『日本図書館情報学会誌』vol. 67",
+    "source": "no. 1, 2021, p. 1-15",
+    "volume": "67",
+    "issue": "1",
+    "pages": "1-15",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "名著文庫を対象として」『日本図書館情報学会誌』vol. 67",
+     "authors_raw": "志村瑠璃「書店が読者に媒介しうる本",
+     "year": "2021",
+     "source": "no. 1, 2021, p. 1-15"
+    }
+   },
+   {
+    "num": 21,
+    "style": "numbered",
+    "raw": "21) 大場博幸ほか「図書館はどのような本を所蔵しているか:2006年上半期総刊行書籍を対象とした包括的所蔵調査」『日本図書館情報学会誌』vol. 58, no. 3, 2012, p. 139-154.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "大場博幸ほか「図書館はどのような本を所蔵しているか"
+    ],
+    "authors_raw": "大場博幸ほか「図書館はどのような本を所蔵しているか",
+    "et_al": false,
+    "year": "2012",
+    "title": "2006年上半期総刊行書籍を対象とした包括的所蔵調査」『日本図書館情報学会誌』vol. 58",
+    "source": "no. 3, 2012, p. 139-154",
+    "volume": "58",
+    "issue": "3",
+    "pages": "139-154",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "2006年上半期総刊行書籍を対象とした包括的所蔵調査」『日本図書館情報学会誌』vol. 58",
+     "authors_raw": "大場博幸ほか「図書館はどのような本を所蔵しているか",
+     "year": "2012",
+     "source": "no. 3, 2012, p. 139-154"
+    }
+   },
+   {
+    "num": 22,
+    "style": "numbered",
+    "raw": "22) 伊藤民雄「東京都の公立図書館所蔵実態調査」『図書館評論』no. 58, 2017, p. 29-39.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "伊藤民雄"
+    ],
+    "authors_raw": "伊藤民雄",
+    "et_al": false,
+    "year": "2017",
+    "title": "東京都の公立図書館所蔵実態調査",
+    "source": "『図書館評論』",
+    "volume": null,
+    "issue": "58",
+    "pages": "29-39",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "東京都の公立図書館所蔵実態調査",
+     "authors_raw": "伊藤民雄",
+     "year": "2017",
+     "source": "『図書館評論』"
+    }
+   },
+   {
+    "num": 23,
+    "style": "numbered",
+    "raw": "23) 安形輝・橋詰秋子「学校図書館の蔵書分析:13校の全蔵書データを対象に」『三田図書館・情報学会研究大会発表論文集 2013年度』2013, p. 33-36.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "安形輝",
+     "橋詰秋子「学校図書館の蔵書分析"
+    ],
+    "authors_raw": "安形輝・橋詰秋子「学校図書館の蔵書分析",
+    "et_al": false,
+    "year": "2013",
+    "title": "13校の全蔵書データを対象に」『三田図書館・情報学会研究大会発表論文集 2013年度』2013",
+    "source": "p. 33-36",
+    "volume": null,
+    "issue": null,
+    "pages": "33-36",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "13校の全蔵書データを対象に」『三田図書館・情報学会研究大会発表論文集 2013年度』2013",
+     "authors_raw": "安形輝・橋詰秋子「学校図書館の蔵書分析",
+     "year": "2013",
+     "source": "p. 33-36"
+    }
+   },
+   {
+    "num": 24,
+    "style": "numbered",
+    "raw": "24) 文京区立真砂中央図書館『ぶんきょうの図書館令和5年度版(令和4年度実績)』2023, https://www.lib.city.bunkyo.tokyo.jp/Portals/0/digital/D61001089/pdf/content_0001.pdf, (参照 2024-07-01).",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "文京区立真砂中央図書館『ぶんきょうの図書館令和5年度版(令和4年度実績)』2023",
+     "https"
+    ],
+    "authors_raw": "文京区立真砂中央図書館『ぶんきょうの図書館令和5年度版(令和4年度実績)』2023, https",
+    "et_al": false,
+    "year": "2023",
+    "title": "//www.lib.city.bunkyo.tokyo.jp/Portals/0/digital/D61001089/pdf/content_0001.pdf",
+    "source": "(参照 2024-07-01)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "//www.lib.city.bunkyo.tokyo.jp/Portals/0/digital/D61001089/pdf/content_0001.pdf",
+     "authors_raw": "文京区立真砂中央図書館『ぶんきょうの図書館令和5年度版(令和4年度実績)』2023, https",
+     "year": "2023",
+     "source": "(参照 2024-07-01)"
+    }
+   },
+   {
+    "num": 25,
+    "style": "numbered",
+    "raw": "25) 辻慶太ほか「国立国会図書館が所蔵せず公立図書館が所蔵・除籍している図書」『日本図書館情報学会誌』vol. 67, no. 2, 2021, p. 69-86.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "辻慶太ほか"
+    ],
+    "authors_raw": "辻慶太ほか",
+    "et_al": false,
+    "year": "2021",
+    "title": "国立国会図書館が所蔵せず公立図書館が所蔵・除籍している図書",
+    "source": "『日本図書館情報学会誌』",
+    "volume": "67",
+    "issue": "2",
+    "pages": "69-86",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "国立国会図書館が所蔵せず公立図書館が所蔵・除籍している図書",
+     "authors_raw": "辻慶太ほか",
+     "year": "2021",
+     "source": "『日本図書館情報学会誌』"
+    }
+   },
+   {
+    "num": 26,
+    "style": "numbered",
+    "raw": "26) 安形輝・上田修一「オープンデータに基づく各\n国立図書館の蔵書の特徴と重複状況」『日本図書館情報学会研究大会発表論文集』vol. 69, 2021, p. 53-56.",
+    "page": 17,
+    "box": [
+     113.5,
+     509.1,
+     968.6,
+     1261.5
+    ],
+    "uid": "u16_2",
+    "authors": [
+     "安形輝・上田修一「オープンデータに基づく各",
+     "国立図書館の蔵書の特徴と重複状況」"
+    ],
+    "authors_raw": "安形輝・上田修一「オープンデータに基づく各\n国立図書館の蔵書の特徴と重複状況」『日本図書館情報学会研究大会発表論文集』vol",
+    "et_al": false,
+    "year": "2021",
+    "title": "69, 2021, p",
+    "source": null,
+    "volume": "69",
+    "issue": null,
+    "pages": "53-56",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "26) 安形輝・上田修一「オープンデータに基づく各\n国立図書館の蔵書の特徴と重複状況」『日本図書館情報学会研究大会発表論文集』vol. 69, 2021, p. 53-56.",
+    "normalized": {
+     "title": "69, 2021, p",
+     "authors_raw": "安形輝・上田修一「オープンデータに基づく各\n国立図書館の蔵書の特徴と重複状況」『日本図書館情報学会研究大会発表論文集』vol",
+     "year": "2021"
+    }
+   },
+   {
+    "num": 28,
+    "style": "numbered",
+    "raw": "28) 前掲21), p. 150-151.",
+    "page": 18,
+    "box": [
+     109.2,
+     389.4,
+     517.7,
+     437.2
+    ],
+    "uid": "u17_2",
+    "authors": [
+     "前掲21)",
+     "p. 150-151"
+    ],
+    "authors_raw": "前掲21), p. 150-151",
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": "150-151",
+    "doi": null,
+    "lang": "ko",
+    "notice_no": null,
+    "grammar": "unknown",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    },
+    "normalized": {
+     "authors_raw": "前掲21), p. 150-151"
+    }
+   },
+   {
+    "num": 29,
+    "style": "numbered",
+    "raw": "29) 岩野裕一『文庫はなぜ読まれるのか：文庫の歴史と現在そして近未来』出版メディアパル, 2012, p. 18-26.",
+    "page": 18,
+    "box": [
+     109.2,
+     389.4,
+     517.7,
+     437.2
+    ],
+    "uid": "u17_2",
+    "authors": [
+     "岩野裕一『文庫はなぜ読まれるのか"
+    ],
+    "authors_raw": "岩野裕一『文庫はなぜ読まれるのか",
+    "et_al": false,
+    "year": "2012",
+    "title": "文庫の歴史と現在そして近未来』出版メディアパル",
+    "source": "2012, p. 18-26",
+    "volume": null,
+    "issue": null,
+    "pages": "18-26",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "文庫の歴史と現在そして近未来』出版メディアパル",
+     "authors_raw": "岩野裕一『文庫はなぜ読まれるのか",
+     "year": "2012",
+     "source": "2012, p. 18-26"
+    }
+   },
+   {
+    "num": 30,
+    "style": "numbered",
+    "raw": "30) 川井良介「書籍」『出版メディア入門第2版』川井良介編, 日本評論社, 2012, p. 37-58.",
+    "page": 18,
+    "box": [
+     109.2,
+     389.4,
+     517.7,
+     437.2
+    ],
+    "uid": "u17_2",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": "2012",
+    "title": null,
+    "source": "出版メディア入門第2版",
+    "volume": null,
+    "issue": null,
+    "pages": "37-58",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_chapter",
+    "container_title": "出版メディア入門第2版",
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    },
+    "normalized": {
+     "year": "2012",
+     "source": "出版メディア入門第2版",
+     "container_title": "出版メディア入門第2版"
+    }
+   },
+   {
+    "num": 31,
+    "style": "numbered",
+    "raw": "31) 竹内洋『教養主義の没落：変わりゆくエリート学生文化』中央公論新社, 2003.",
+    "page": 18,
+    "box": [
+     109.2,
+     389.4,
+     517.7,
+     437.2
+    ],
+    "uid": "u17_2",
+    "authors": [
+     "竹内洋『教養主義の没落"
+    ],
+    "authors_raw": "竹内洋『教養主義の没落",
+    "et_al": false,
+    "year": "2003",
+    "title": "変わりゆくエリート学生文化』中央公論新社",
+    "source": "2003",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "変わりゆくエリート学生文化』中央公論新社",
+     "authors_raw": "竹内洋『教養主義の没落",
+     "year": "2003",
+     "source": "2003"
+    }
+   },
+   {
+    "num": 32,
+    "style": "numbered",
+    "raw": "32) 前掲29), p. 146.",
+    "page": 18,
+    "box": [
+     109.2,
+     389.4,
+     517.7,
+     437.2
+    ],
+    "uid": "u17_2",
+    "authors": [
+     "前掲29)",
+     "p. 146"
+    ],
+    "authors_raw": "前掲29), p. 146",
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ko",
+    "notice_no": null,
+    "grammar": "unknown",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    },
+    "normalized": {
+     "authors_raw": "前掲29), p. 146"
+    }
+   },
+   {
+    "num": 33,
+    "style": "numbered",
+    "raw": "33) 出版科学研究所『出版指標年報2023年版』全国出版協会出版科学研究所, 2023, p. 109.",
+    "page": 18,
+    "box": [
+     109.2,
+     389.4,
+     517.7,
+     437.2
+    ],
+    "uid": "u17_2",
+    "authors": [
+     "出版科学研究所"
+    ],
+    "authors_raw": "出版科学研究所",
+    "et_al": false,
+    "year": "2023",
+    "title": "出版指標年報2023年版",
+    "source": "全国出版協会出版科学研究所",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ko",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "出版指標年報2023年版",
+     "authors_raw": "出版科学研究所",
+     "year": "2023",
+     "source": "全国出版協会出版科学研究所"
+    }
+   },
+   {
+    "num": 34,
+    "style": "numbered",
+    "raw": "34) 総務省統計局『令和2年国勢調査 大都市圏及び都市圏 構成市町村一覧』https://www.stat.go.jp/data/ Ruri SHIMURA\nThe aim of this study is to clarify the role of libraries as intermediaries between books and readers and to describe the similarities and differences between library collections and publisher inventories. In Japan, the publishing industry has criticized library collections and lending services for potentially di minishing the economic benefits of book sales. Library professionals, however, contest these claims. De spite this ongoing debate, there remains uncertainty regarding the availability of books from libraries compared to bookstores. This study examines the relationship between library collections and publish er inventories by investigating: (1) all titles within eight major paperback series published since 2000; (2) the presence of these titles in public libraries across six municipalities; and (3) the inventory status of these titles at publishers. This paper quantitatively describes the overlap and disparities between library collections and publisher inventories by counting the number of titles. The results indicate that approximately 67% of the titles found in the surveyed libraries are also available through bookstores with new titles. In addition, the library collections contain about 67% of the out-of-stock titles at publishers.",
+    "page": 18,
+    "box": [
+     109.2,
+     389.4,
+     517.7,
+     437.2
+    ],
+    "uid": "u17_2",
+    "authors": [
+     "総務省統計局"
+    ],
+    "authors_raw": "総務省統計局",
+    "et_al": false,
+    "year": "2000",
+    "title": "令和2年国勢調査 大都市圏及び都市圏 構成市町村一覧",
+    "source": "https://www.stat.go.jp/data/ Ruri SHIMURA The aim of this study is to clarify the role of libraries as intermediaries between books and readers and to describe the similarities and differences between library collections and publisher inventories. In Japan, the publishing industry has criticized library collections and lending services for potentially di minishing the economic benefits of book sales. Library professionals, however, contest these claims. De spite this ongoing debate, there remains uncertainty regarding the availability of books from libraries compared to bookstores. This study examines the relationship between library collections and publish er inventories by investigating: (1) all titles within eight major paperback series published since 2000; (2) the presence of these titles in public libraries across six municipalities; and (3) the inventory status of these titles at publishers. This paper quantitatively describes the overlap and disparities between library collections and publisher inventories by counting the number of titles. The results indicate that approximately 67% of the titles found in the surveyed libraries are also available through bookstores with new titles. In addition, the library collections contain about 67% of the out-of-stock titles at publishers",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "令和2年国勢調査 大都市圏及び都市圏 構成市町村一覧",
+     "authors_raw": "総務省統計局",
+     "year": "2000",
+     "source": "https://www.stat.go.jp/data/ Ruri SHIMURA The aim of this study is to clarify the role of libraries as intermediaries between books and readers and to describe the similarities and differences between library collections and publisher inventories. In Japan, the publishing industry has criticized library collections and lending services for potentially di minishing the economic benefits of book sales. Library professionals, however, contest these claims. De spite this ongoing debate, there remains uncertainty regarding the availability of books from libraries compared to bookstores. This study examines the relationship between library collections and publish er inventories by investigating: (1) all titles within eight major paperback series published since 2000; (2) the presence of these titles in public libraries across six municipalities; and (3) the inventory status of these titles at publishers. This paper quantitatively describes the overlap and disparities between library collections and publisher inventories by counting the number of titles. The results indicate that approximately 67% of the titles found in the surveyed libraries are also available through bookstores with new titles. In addition, the library collections contain about 67% of the out-of-stock titles at publishers"
+    }
+   },
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "1) 「図書館利用者の情報行動の傾向及び図書館に関する意識調査」『カレントアウェアネス・ポータル』https://current.ndl.go.jp/FY2014_research, (参照 2024-07-01).",
+    "page": 17,
+    "box": [
+     109.3,
+     1106.8,
+     518.8,
+     1268.5
+    ],
+    "uid": "u16_6",
+    "authors": [
+     "「図書館利用者の情報行動の傾向及び図書館に関する意識調査」『カレントアウェアネス",
+     "ポータル』https"
+    ],
+    "authors_raw": "「図書館利用者の情報行動の傾向及び図書館に関する意識調査」『カレントアウェアネス・ポータル』https",
+    "et_al": false,
+    "year": "2014",
+    "title": "//current.ndl.go.jp/FY2014_research",
+    "source": "(参照 2024-07-01)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "//current.ndl.go.jp/FY2014_research",
+     "authors_raw": "「図書館利用者の情報行動の傾向及び図書館に関する意識調査」『カレントアウェアネス・ポータル』https",
+     "year": "2014",
+     "source": "(参照 2024-07-01)"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "2) 「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和元年度)」『カレントアウェアネス・ポータル』https://current.ndl.go.jp/FY2019_research, (参照 2024-07-01).",
+    "page": 17,
+    "box": [
+     109.3,
+     1106.8,
+     518.8,
+     1268.5
+    ],
+    "uid": "u16_6",
+    "authors": [
+     "「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和元年度)」『カレントアウェアネス",
+     "ポータル』https"
+    ],
+    "authors_raw": "「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和元年度)」『カレントアウェアネス・ポータル』https",
+    "et_al": false,
+    "year": "2019",
+    "title": "//current.ndl.go.jp/FY2019_research",
+    "source": "(参照 2024-07-01)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "//current.ndl.go.jp/FY2019_research",
+     "authors_raw": "「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和元年度)」『カレントアウェアネス・ポータル』https",
+     "year": "2019",
+     "source": "(参照 2024-07-01)"
+    }
+   },
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "3) 「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和2年度)」『カレントアウェアネス・ポータル』https://current.ndl.go.jp/FY2020_research, (参照 2024-07-01).",
+    "page": 17,
+    "box": [
+     109.3,
+     1106.8,
+     518.8,
+     1268.5
+    ],
+    "uid": "u16_6",
+    "authors": [
+     "「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和2年度)」『カレントアウェアネス",
+     "ポータル』https"
+    ],
+    "authors_raw": "「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和2年度)」『カレントアウェアネス・ポータル』https",
+    "et_al": false,
+    "year": "2020",
+    "title": "//current.ndl.go.jp/FY2020_research",
+    "source": "(参照 2024-07-01)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "//current.ndl.go.jp/FY2020_research",
+     "authors_raw": "「図書館利用者の情報行動の傾向及び図書館に関する意識調査(令和2年度)」『カレントアウェアネス・ポータル』https",
+     "year": "2020",
+     "source": "(参照 2024-07-01)"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "4) 「03_report.pdf」『図書館利用者の情報行動の傾向及び図書館に関する意識調査』2015, https://dl.ndl.go.jp/pid/9111358/1/1, (参照 2024-07-01).",
+    "page": 17,
+    "box": [
+     109.3,
+     1106.8,
+     518.8,
+     1268.5
+    ],
+    "uid": "u16_6",
+    "authors": [
+     "「03_report.pdf」『図書館利用者の情報行動の傾向及び図書館に関する意識調査』2015",
+     "https"
+    ],
+    "authors_raw": "「03_report.pdf」『図書館利用者の情報行動の傾向及び図書館に関する意識調査』2015, https",
+    "et_al": false,
+    "year": "2015",
+    "title": "//dl.ndl.go.jp/pid/9111358/1/1",
+    "source": "(参照 2024-07-01)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "//dl.ndl.go.jp/pid/9111358/1/1",
+     "authors_raw": "「03_report.pdf」『図書館利用者の情報行動の傾向及び図書館に関する意識調査』2015, https",
+     "year": "2015",
+     "source": "(参照 2024-07-01)"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "5) 「00_result.xlsx」『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和元年度』2019, https://dl.ndl.go.jp/pid/11376641/1/1, (参照 2024-07-01).",
+    "page": 17,
+    "box": [
+     109.3,
+     1106.8,
+     518.8,
+     1268.5
+    ],
+    "uid": "u16_6",
+    "authors": [
+     "5)"
+    ],
+    "authors_raw": "5)",
+    "et_al": false,
+    "year": "2019",
+    "title": "00_result.xlsx",
+    "source": "『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和元年度』2019, https://dl.ndl.go.jp/pid/11376641/1/1, (参照 2024-07-01)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "00_result.xlsx",
+     "authors_raw": "5)",
+     "year": "2019",
+     "source": "『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和元年度』2019, https://dl.ndl.go.jp/pid/11376641/1/1, (参照 2024-07-01)"
+    }
+   },
+   {
+    "num": 6,
+    "style": "numbered",
+    "raw": "6) 「result2020.xlsx」『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和2年度』2021, kokusei/2020/kekka/pdf/ma_arealist.pdf，（参照 2024-11-09）\n35） 総務省統計局編『統計でみる市区町村のすがた2023』日本統計協会，2023.\n36） 本図書館協会図書館調査事業委員会 本図書館調査委員会編『日本の図書館　統計と名簿2022』日本図書館協会，2023.\n37） 前掲 29），p. 146.\n38） 全国公共図書館協議会『公立図書館における蔵書構成・管理に関する実態調査報告書』2019，https://www.library.metro.tokyo.lg.jp/uploads10zentai.pdf, p. 38–39，（参照 2024-07-01）\n39） これは，書目 1 点について「本」「書店が媒介しうる本」「図書館が媒介しようとしている本」の明確な対応関係を保つこと，パッケージレベルとコンテンッレベルをー度に検索することでオンライン目録に対するアクセス回数を必要最小限 抑え とを目的とした整理 あ\n40） 前掲 38），p. 41.",
+    "page": 17,
+    "box": [
+     109.3,
+     1106.8,
+     518.8,
+     1268.5
+    ],
+    "uid": "u16_6",
+    "authors": [
+     "6)"
+    ],
+    "authors_raw": "「result2020.xlsx」『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和2年度』2021, kokusei/2020/kekka/pdf/ma_arealist.pdf,(参照 2024-11-09)\n35) 総務省統計局編『統計でみる市区町村のすがた2023』日本統計協会,2023",
+    "et_al": false,
+    "year": "2019",
+    "title": "36) 本図書館協会図書館調査事業委員会 本図書館調査委員会編『日本の図書館 統計と名簿2022』日本図書館協会,2023",
+    "source": "『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和2年度』2021, kokusei/2020/kekka/pdf/ma_arealist.pdf，（参照 2024-11-09） 35） 総務省統計局編『統計でみる市区町村のすがた2023』日本統計協会，2023. 36） 本図書館協会図書館調査事業委員会 本図書館調査委員会編『日本の図書館 統計と名簿2022』日本図書館協会，2023. 37） 前掲 29），",
+    "volume": null,
+    "issue": null,
+    "pages": "2024-07",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "6) 「result2020.xlsx」『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和2年度』2021, kokusei/2020/kekka/pdf/ma_arealist.pdf，（参照 2024-11-09）\n35） 総務省統計局編『統計でみる市区町村のすがた2023』日本統計協会，2023.\n36） 本図書館協会図書館調査事業委員会 本図書館調査委員会編『日本の図書館　統計と名簿2022』日本図書館協会，2023.\n37） 前掲 29），p. 146.\n38） 全国公共図書館協議会『公立図書館における蔵書構成・管理に関する実態調査報告書』2019，https://www.library.metro.tokyo.lg.jp/uploads10zentai.pdf, p. 38–39，（参照 2024-07-01）\n39） これは，書目 1 点について「本」「書店が媒介しうる本」「図書館が媒介しようとしている本」の明確な対応関係を保つこと，パッケージレベルとコンテンッレベルをー度に検索することでオンライン目録に対するアクセス回数を必要最小限 抑え とを目的とした整理 あ\n40） 前掲 38），p. 41.",
+    "normalized": {
+     "title": "36) 本図書館協会図書館調査事業委員会 本図書館調査委員会編『日本の図書館 統計と名簿2022』日本図書館協会,2023",
+     "authors_raw": "「result2020.xlsx」『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和2年度』2021, kokusei/2020/kekka/pdf/ma_arealist.pdf,(参照 2024-11-09)\n35) 総務省統計局編『統計でみる市区町村のすがた2023』日本統計協会,2023",
+     "year": "2019",
+     "source": "『図書館利用者の情報行動の傾向及び図書館に関する意識調査 令和2年度』2021, kokusei/2020/kekka/pdf/ma_arealist.pdf,(参照 2024-11-09) 35) 総務省統計局編『統計でみる市区町村のすがた2023』日本統計協会,2023. 36) 本図書館協会図書館調査事業委員会 本図書館調査委員会編『日本の図書館 統計と名簿2022』日本図書館協会,2023. 37) 前掲 29),"
+    }
+   }
+  ],
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+   },
+   "per_page_detail": {}
+  },
+  "title": {
+   "value": "図書館が媒介しようとしている本と書店が媒介しうる本の重複と乖離：数量に着目して<sup>＊</sup>",
+   "page": 1,
+   "box": [
+    140.9,
+    241.5,
+    928.4,
+    337.3
+   ],
+   "uid": "u0_1",
+   "confidence": {
+    "level": "high",
+    "source": "mineru_h1"
+   },
+   "normalized": "図書館が媒介しようとしている本と",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      16
+     ],
+     "norm_span": [
+      0,
+      16
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "The Descriptive Study of Overlap and Disparities Between Library Collections and Publisher Inventories: Focused on Number of Titles",
+   "page": 18,
+   "box": [
+    158.3,
+    727.7,
+    911.6,
+    786.8
+   ],
+   "uid": "u17_4",
+   "confidence": {
+    "level": "mid",
+    "source": "tail_matter"
+   },
+   "normalized": "The Descriptive Study of Overlap and Disparities Between Library Collections and Publisher Inventories: Focused on Number of Titles",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      131
+     ],
+     "norm_span": [
+      0,
+      131
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "志村瑠璃",
+    "markers": [],
+    "affiliation": null,
+    "role": null,
+    "roman": null,
+    "normalized": "志村瑠璃",
+    "name_key": "志村瑠璃"
+   },
+   {
+    "name": "目次",
+    "markers": [],
+    "affiliation": null,
+    "role": null,
+    "roman": null,
+    "normalized": "目次",
+    "name_key": "目次"
+   }
+  ],
+  "affiliations": [],
+  "abstract": {
+   "value": "読者に本を媒介する装置のひとつとして図書館を捉えるために、出版流通との関係に着目して図書館が所蔵している本を実証的に示す。8つの文庫本レーベルによって2000年1月から2021年2月までに出版された本を対象に、出版社における在庫状況および6つの市町村の公立図書館における所蔵状況を調査した。本論文では在庫状況および所蔵状況の数量を分析し、書店を介した流通が可能な本と図書館が所蔵している本の重複と乖離を記述した。調査対象の図書館が所蔵している調査対象の本の約67%は、書店を介した流通が可能な本であることがわかった。一方で、調査対象の本のうち出版社に在庫が無く書店を介した流通が見込めない本の約67%が、調査対象の図書館によって所蔵されていることがわかった。ただし、レーベルごとに見ると、図書館が所蔵している本と書店を介した新品の流通が可能な本の重複と乖離は、レーベルによって異なることが確認された。",
+   "page": 1,
+   "box": [
+    198.7,
+    467.5,
+    876.6,
+    741.2
+   ],
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_3"
+   },
+   "normalized": "読者に本を媒介する装置のひとつとして図書館を捉えるために、出版流通との関係に着目して図書館が所蔵している本を実証的に示す。8つの文庫本レーベルによって2000年1月から2021年2月までに出版された本を対象に、出版社における在庫状況および6つの市町村の公立図書館における所蔵状況を調査した。本論文では在庫状況および所蔵状況の数量を分析し、書店を介した流通が可能な本と図書館が所蔵している本の重複と乖離を記述した。調査対象の図書館が所蔵している調査対象の本の約67%は、書店を介した流通が可能な本であることがわかった。一方で、調査対象の本のうち出版社に在庫が無く書店を介した流通が見込めない本の約67%が、調査対象の図書館によって所蔵されていることがわかった。ただし、レーベルごとに見ると、図書館が所蔵している本と書店を介した新品の流通が可能な本の重複と乖離は、レーベルによって異なることが確認された。",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      400
+     ],
+     "norm_span": [
+      0,
+      400
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "abstract_en": {
+   "value": null,
+   "from_tail": false,
+   "confidence": {
+    "level": "empty",
+    "source": "regex",
+    "uid_head": null
+   }
+  },
+  "keywords_lines": [],
+  "journal": {
+   "value": "日本図書館情報学会誌",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "日本図書館情報学会誌",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      10
+     ],
+     "norm_span": [
+      0,
+      10
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2025,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2025",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 71,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "71",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": 1,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "1",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1
+     ],
+     "norm_span": [
+      0,
+      1
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "pages": {
+   "value": "18-35",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "18-35",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      5
+     ],
+     "norm_span": [
+      0,
+      5
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "図書館",
+   "所蔵",
+   "流通",
+   "調査対象",
+   "書店",
+   "状況",
+   "レーベル",
+   "在庫"
+  ],
+  "keywords_en": [],
+  "citation_spans": [],
+  "keywords_auto": [
+   "図書館",
+   "所蔵",
+   "流通",
+   "調査対象",
+   "書店",
+   "状況",
+   "レーベル",
+   "在庫"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 0,
+   "unresolved": 0,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [],
+  "keywords_normalized": [
+   "図書館",
+   "所蔵",
+   "流通",
+   "調査対象",
+   "書店",
+   "状況",
+   "レーベル",
+   "在庫"
+  ],
+  "document_type": "article",
+  "is_single_article": true,
+  "quality_flags": [
+   "authors_from_raw",
+   "citations_missing",
+   "references_incomplete",
+   "title_repaired"
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "authors_from_raw",
+    "citations_missing",
+    "references_incomplete",
+    "title_repaired"
+   ],
+   "checked": true
+  },
+  "title_source": "mineru_h1"
+ }
+}

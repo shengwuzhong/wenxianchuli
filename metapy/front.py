@@ -587,7 +587,8 @@ def front_doc(doc, out_root):
             affils.append(a["affiliation"])
     for v in affils_zone:
         # (2026-11-11) 去上标前缀(^{1})再收录, 与作者关联的去前缀机构对齐去重
-        v = re.sub(u"^\\^\\{?\\d+\\}?\\s*", "", v).strip()
+        # (2026-11-26) 同一标记在 LaTeX 读数里是 '$ ^{2} $机构'(01241_trol 实证), 一并去
+        v = re.sub(u"^(?:\\$\\s*)?\\^\\{?\\d+\\}?\\s*(?:\\$)?\\s*", "", v).strip()
         if v and v not in affils:
             affils.append(v)
     # (2026-11-11 扩展日文) 机构兜底: 首页脚注里 '标记) 机构' 行(如 '* 東京大学大学院理学系研究科…')

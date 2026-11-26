@@ -1,12 +1,12 @@
 {
  "doc": "00170_arfe_56_3_56_124",
  "ws": "main",
- "frozen_at": "2026-11-26 10:16",
+ "frozen_at": "2026-11-26 10:25",
  "frozen_by": "golden add",
- "note": "英文摘要起点修复(不再从1.Introduction吞全文,9459->1363字); 注意: 作者字段已知拆名缺陷(Apichaya/Lilavanichakul 应为一个名字), 修好后需重新 add",
+ "note": "英文摘要起点修复(9459->1363字); 拉丁长姓名不再拆名(Apichaya Lilavanichakul 为一位作者, 20字上限对两段式拉丁名放宽到40); 尾随全角逗号已清",
  "metadata": {
   "doc": "00170_arfe_56_3_56_124",
-  "generated": "2026-11-26 10:15",
+  "generated": "2026-11-26 10:25",
   "references": [
    {
     "num": 1,
@@ -1063,22 +1063,13 @@
   },
   "authors": [
    {
-    "name": "Apichaya",
+    "name": "Apichaya Lilavanichakul",
     "markers": [],
     "affiliation": null,
     "role": null,
     "roman": null,
-    "normalized": "Apichaya",
-    "name_key": "apichaya"
-   },
-   {
-    "name": "Lilavanichakul",
-    "markers": [],
-    "affiliation": null,
-    "role": null,
-    "roman": null,
-    "normalized": "Lilavanichakul",
-    "name_key": "lilavanichakul"
+    "normalized": "Apichaya Lilavanichakul",
+    "name_key": "apichayalilavanichakul"
    }
   ],
   "affiliations": [
