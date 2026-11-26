@@ -624,6 +624,9 @@ def front_doc(doc, out_root):
     for v in affil_foot_all:
         if v and v not in affils:
             affils.append(v)
+    # (2026-11-26) 剥 LaTeX 上标前缀/投稿历程尾巴, 并剔掉整条其实是摘要/正文/参考文献的
+    # 假机构(首页脚注区解析错位: 'あらまし …' / '[1] H. Amitsuka…' 被当成机构)
+    affils = clean_affiliations(affils)
 
     def _best_text(u):
         """题名取值: 主读法之外, 若各渠道 dice 与主读法≥0.8, 取断行/空格最多者(dots 断行='\n' 版

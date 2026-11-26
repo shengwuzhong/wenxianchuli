@@ -2447,6 +2447,45 @@ def _layout_overlay(u_list, W, H):
     return '<div class="laybar">%s</div>' % "".join(parts), '<g class="layg">%s</g>' % "".join(svg)
 
 
+def _meta_clean_affiliations(meta):
+    """展示层机构清洗(2026-11-26): 旧产物的 affiliations 带 '$ ^{1} $' 前缀、
+    'Received … accepted …' 尾巴, 或整条其实是摘要/引文(全库 334 篇)。
+
+    只改本次渲染的副本, 不动磁盘 metadata —— 判据与抽取层共用 metapy.common.
+    clean_affiliations, 不另造一份。重跑过元数据链的产物本来就已经干净, 这里是兜底。
+    """
+    if not meta:
+        return meta
+    try:
+        from metapy.common import clean_affiliations
+    except Exception:
+        return meta
+    try:
+        affs = meta.get("affiliations") or []
+        cleaned = clean_affiliations(affs)
+        aus = meta.get("authors") or []
+        aus2 = []
+        aus_changed = False
+        for a in aus:
+            if isinstance(a, dict) and a.get("affiliation"):
+                c = clean_affiliations([a["affiliation"]])
+                v = c[0] if c else None
+                if v != a["affiliation"]:
+                    a = dict(a)
+                    a["affiliation"] = v
+                    aus_changed = True
+            aus2.append(a)
+        if cleaned == list(affs) and not aus_changed:
+            return meta
+    except Exception:
+        return meta
+    m = dict(meta)
+    m["affiliations"] = cleaned
+    if aus_changed:
+        m["authors"] = aus2
+    return m
+
+
 def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pages=None, unified_driven=False, meta=None, audit=None, choices=None):
     """1:3 对照查看器: 每页 左原图(叠全部块框) + 右三栏各渠道块列表。
     per_ch = {"mineru": per_page|md字符串|None, ...}; 块 id 带渠道前缀, 同渠道内 rect<->文本联动, 无跨渠道联动。
@@ -2456,6 +2495,7 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
     原图栏叠加共识几何虚线框。
     unified_driven=False(老产物/--no-unify)时走旧的临时聚组逻辑; 为 True 时旧的差异眼一律不出——
     两套判据叠加会把归一化层判定无分歧的块又点亮一批, 复检队列被人为放大。"""
+    meta = _meta_clean_affiliations(meta)   # 展示层兜底: 旧产物的脏机构串不端到页面上
     n = len(sizes)
     nav = "".join('<a href="#p%d">%d</a>' % (i, i + 1) for i in range(n))
     # 字段级证据回找: 题录值在 unified 文本里反查块 uid(抽取器没给 uid 时用它兜底)

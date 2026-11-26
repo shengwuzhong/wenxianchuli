@@ -16,7 +16,7 @@ import re
 import unicodedata
 
 from .ja_names import enrich_author, name_key, normalize_person_name
-from .common import looks_like_author_line
+from .common import looks_like_author_line, clean_affiliations
 
 JP = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
 _WS = re.compile(r"[\s\u3000]+")
@@ -799,6 +799,21 @@ def repair_metadata(meta, doc_dir):
             flags.add("abstract_missing")
     if isinstance(out.get("abstract"), dict) and out["abstract"].get("fallback"):
         flags.add("abstract_from_en")
+
+    # (2026-11-26) 机构串清洗: LaTeX 上标前缀/投稿历程尾巴/假机构(摘要或引文被当机构)。
+    # 存量 334 篇带这类脏值, 重跑即修; 展示层另有兜底(旧产物不重跑也能看)。
+    if out.get("affiliations"):
+        _aff = clean_affiliations(out["affiliations"])
+        if _aff != out["affiliations"]:
+            out["affiliations"] = _aff
+            info["changed"] = True
+    for _a in (out.get("authors") or []):
+        if isinstance(_a, dict) and _a.get("affiliation"):
+            _c = clean_affiliations([_a["affiliation"]])
+            _v = _c[0] if _c else None
+            if _v != _a["affiliation"]:
+                _a["affiliation"] = _v
+                info["changed"] = True
 
     j = _value(out.get("journal"))
     if j and _bad_journal(j):
