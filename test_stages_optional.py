@@ -20,7 +20,8 @@ class OptionalNerTest(unittest.TestCase):
         ctx = {"doc": "no_such_doc", "log": lambda m: None}
         msg = stages._st_ner(ctx)
         self.assertIn("跳过", msg)
-        self.assertEqual(ctx.get("ner_status"), "extraction_failed")
+        # 缺 key 表示 LLM 未尝试(not_checked)；已尝试但网络/解析失败才是 extraction_failed。
+        self.assertEqual(ctx.get("ner_status"), "not_checked")
         self.assertIn("KCI_LLM_KEY", ctx.get("warn", ""))
 
     def test_ner_is_not_required_for_order(self):

@@ -56,9 +56,9 @@ class NerPathTest(unittest.TestCase):
         os.environ["KCI_ZJLAB_KEY"] = "test-only"
         seen = {}
 
-        def _write(*args, **kwargs):
+        def _entity_doc(*args, **kwargs):
             seen.update(kwargs)
-            return kwargs.get("dst")
+            return {}
 
         audit = {"counts": {"nominations": 0, "admitted": 0, "records": 0,
                             "dropped_anchor_miss": 0}}
@@ -73,9 +73,10 @@ class NerPathTest(unittest.TestCase):
                 with mock.patch("pipeline.load_cfg", return_value={"llm": {}}), \
                         mock.patch("ner_lite.make_model", return_value=object()), \
                         mock.patch("ner_lite.run_doc", return_value=({}, audit)), \
-                        mock.patch("ner_lite.write_outputs", side_effect=_write):
+                        mock.patch("metapy.entity.entity_doc", side_effect=_entity_doc):
                     stages._st_ner(ctx)
-                self.assertEqual(seen.get("dst"), ctx["ner_root"])
+                # 重构后由 entity_doc 合并并落盘；ctx.ner_root 必须原样传入。
+                self.assertEqual(seen.get("ner_root"), ctx["ner_root"])
         finally:
             if old is None:
                 os.environ.pop("KCI_ZJLAB_KEY", None)
