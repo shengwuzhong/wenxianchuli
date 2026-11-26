@@ -589,7 +589,7 @@ JP_KW_HEAD = re.compile(u"^(?:キー\\s*ワード|キーワード|キー\\s*ワ�
 JP_ABS_HEAD = re.compile(u"^(?:要\\s*旨|概\\s*要|抄\\s*録|要\\s*約)\\s*[:：]?$")
 JP_ABS_INLINE = re.compile(u"^(?:要\\s*旨|概\\s*要|抄\\s*録|要\\s*約)\\s*[:：]")
 JP_REF_HEAD = re.compile(u"^(?:参\\s*考\\s*文\\s*献|引\\s*用\\s*文\\s*献|References|REFERENCES|Bibliography)\\s*$", re.I)
-JP_AFFIL_HEAD = re.compile(u"(大学|大学院|研究科|研究部|研究所|研究センター|研究会|研究ネットワーク|学部|学科|病院|学会|協会|株式会社|財団|センター|University|College|Institute|Laboratory|Dept\\.|School of|Hospital)")
+JP_AFFIL_HEAD = re.compile(u"(大学|大学院|研究科|研究部|研究所|研究センター|研究会|研究ネットワーク|学部|学科|病院|学会|協会|株式会社|財団|センター|機構|部門|駐在|事業所|支社|本社|University|College|Institute|Laboratory|Dept\\.|School of|Hospital)")
 JP_KW = re.compile(u"キーワード|キー\\s*ワード|鍵\\s*語|キイ\\s*ワード")
 JP_SECTION_TAG = re.compile(u"^(?:総\\s*説|総説|解\\s*説|特\\s*集|原\\s*著|症\\s*例\\s*報告|症\\s*例|短\\s*報|資\\s*料|研究\\s*報告|報\\s*告|話題|連\\s*載|背景\\s*および\\s*目的|背景\\s*と\\s*目的|対象\\s*と\\s*方法|対象\\s*及び\\s*方法|方法|結果|考察|結\\s*論|緒\\s*言|はじめに|おわりに|ま\\s*と\\s*め)\\s*$")
 
@@ -597,7 +597,12 @@ JP_SECTION_TAG = re.compile(u"^(?:総\\s*説|総説|解\\s*説|特\\s*集|原\\s
 # 被误当英文作者/摘要 — 42_93/42_103/42_185 实证)。人名行(逗号分隔 '名 姓' 词)不含这些词, 不误伤。
 EN_AFFIL_STRONG = re.compile(
     r"\b(?:Department|Dept\.?|University|Univ\.?|College|School|Center|Centre|"
-    r"Hospital|Institute|Laboratory|Lab\.?|Corporation|Corp\.?|Inc\.?|Ltd\.?|Co\.?)\b", re.I)
+    r"Hospital|Institute|Laboratory|Lab\.?|Corporation|Corp\.?|Inc\.?|Ltd\.?|Co\.?|"
+    # (2026-11-26 T-20261126-AFFIL-MAP) 日本独法/官厅类机构没有 University/Institute 等词:
+    # 'Advanced Nuclear System R&D Directorate, Japan Atomic Energy Agency,' 旧词表不认,
+    # 整行被当作者行丢掉, 机构只能靠第 3 条(含 Institute)兜底 → 全员挂到第 3 作者单位(00256 实证)。
+    r"Agency|Directorate|Authority|Organization|Organisation|Foundation|Academy|"
+    r"Secretariat|Bureau|Ministry|Administration)\b", re.I)
 
 
 def _selftest():
