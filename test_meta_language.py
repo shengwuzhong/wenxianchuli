@@ -1,0 +1,160 @@
+# -*- coding: utf-8 -*-
+"""主项/补充分离的抽取层契约(2026-11-26)。
+
+用户口径:
+  1) 日文文献的主项必须是日文原文, 英文只能当补充 —— 英文摘要不得写进 abstract;
+  2) 推定关键词不得占主项 keywords, 只留 keywords_auto;
+  3) 英文作者行/机构地址/公式/参考文献行不得冒充 title_en;
+  4) 英文摘要起点不得是机构地址或通讯作者行。
+"""
+import io
+import json
+import os
+import shutil
+import tempfile
+import unittest
+
+from metapy.common import (is_address_line, is_contact_line, is_formula_line,
+                           is_reference_line, looks_like_author_line)
+from metapy.doc_quality import repair_metadata
+from metapy.ja_keywords import ensure_keywords
+
+
+class AuthorLineTest(unittest.TestCase):
+    def test_author_lines_are_detected(self):
+        for s in (
+            "Hiroyasu ISHIKAWA , Shinya MIYAHARA and Yoshio YOSHIZAWA $ ^{3}",   # 00256
+            "Masashi Toda, ^{*1} Junichi Akita, ^{*2} Shigeru Sakurazawa, ^{*1} Kunio Iwata ^{*1} and",
+            "HASEGAWA, M.  ^{1*} , AZEGAMI, K.  ^{2} , YOSHIDA, H.  ^{3}  and OTANI, N.",
+            "Y. Inose  ^{A}, T. Ohtsuki  ^{A,B}, H. Kunugita  ^{A,B}, K. Ema  ^{A,B}",
+            "Satoru YONEYAMA and Keisuke IIZUKA",
+            "Received March 24, 2008 and accepted in revised form August 12, 2008",
+        ):
+            self.assertTrue(looks_like_author_line(s), s)
+
+    def test_real_titles_are_not_author_lines(self):
+        for s in (
+            "Experimental Study of Sodium/Carbon Dioxide Reaction",
+            "Effects of Sodium and Carbon Dioxide on Growth",
+            # 带注册商标/化学式的正题名: 单个 LaTeX 上标不算作者证据(实测误杀 4 篇)
+            u"Performance of automated fecal occult blood test analyzer “HM-JACKarc $ ^{\\circledR} $”",
+            "Pressure Dependence of Superconductivity on Li_{2}Pd_{3}B and Li_{2}Pt",
+            "ASSOCIATION BETWEEN DELIVERY AND MENOPAUSE, AND ARTERIOSCLEROSIS",
+            # 正题名里带 Received 这个词
+            "Statistical Models and ML Positioning Using Received Signal Powers",
+            "Ion Pairing-Driven Approach to Control Regioselectivity in Aromatic $ C(sp^{2})-H $ Boronic Acids",
+        ):
+            self.assertFalse(looks_like_author_line(s), s)
+
+
+class NonTitleLineTest(unittest.TestCase):
+    def test_address(self):
+        self.assertTrue(is_address_line(
+            "4002 Narita-cho, Oarai-machi, Higashi-ibaraki-gun Ibaraki 311-1393, Japan"))
+        self.assertTrue(is_address_line("1 Shiraki, Turuga-shi, Fukui 919-1279, Japan"))
+        self.assertFalse(is_address_line(
+            "Supercritical carbon dioxide is being investigated as a material for cooling."))
+
+    def test_contact_formula_reference(self):
+        self.assertTrue(is_contact_line(u"^{\\dagger} Corresponding author, E-mail: a@b.ac.jp"))
+        self.assertTrue(is_contact_line("FAX: 075-753-7272"))
+        self.assertTrue(is_formula_line(r"$$ (u_{B},\nu_{B})=(U_{B},m\Psi_{B0}\sin mx) $$"))
+        self.assertTrue(is_reference_line("[1] R. Vrijen and E. Yablonovitch, Physica E 10, 569-575 (2001)."))
+        self.assertFalse(is_reference_line("Experimental Study of Sodium/Carbon Dioxide Reaction"))
+
+
+class AbstractLanguageTest(unittest.TestCase):
+    """英文摘要不得写进 abstract 主字段(00256 实证: 325 篇'日文摘要'其实是英文)。"""
+
+    def setUp(self):
+        self.dd = tempfile.mkdtemp(prefix="meta_lang_")
+
+    def tearDown(self):
+        shutil.rmtree(self.dd, ignore_errors=True)
+
+    def _run(self, meta):
+        out, info = repair_metadata(meta, self.dd)
+        return out, info
+
+    def test_english_abstract_not_written_into_abstract(self):
+        en = "Supercritical carbon dioxide is being investigated as a cooling material."
+        meta = {"title": {"value": u"ナトリウム反応の試験研究"},
+                "authors": [{"name": u"石川 浩康"}],
+                "abstract": {"value": None, "confidence": {"level": "empty", "source": "regex"}},
+                "abstract_en": {"value": en, "page": 1,
+                                "confidence": {"level": "mid", "source": "regex"}}}
+        out, _ = self._run(meta)
+        self.assertIsNone((out.get("abstract") or {}).get("value"))
+        self.assertTrue(out["abstract"].get("fallback"))
+        self.assertIn("abstract_from_en", out.get("quality_flags") or [])
+
+    def test_existing_english_fallback_is_cleared(self):
+        meta = {"title": {"value": u"題名"},
+                "authors": [{"name": u"著者"}],
+                "abstract": {"value": "English text from an old run", "fallback": True,
+                             "confidence": {"level": "mid", "source": "abstract_en"}},
+                "abstract_en": {"value": "English text from an old run"}}
+        out, _ = self._run(meta)
+        self.assertIsNone((out.get("abstract") or {}).get("value"))
+
+    def test_real_japanese_abstract_is_kept(self):
+        meta = {"title": {"value": u"題名"}, "authors": [{"name": u"著者"}],
+                "abstract": {"value": u"本稿では実験を行い、結果を考察する。",
+                             "confidence": {"level": "mid", "source": "regex"}}}
+        out, _ = self._run(meta)
+        self.assertEqual(out["abstract"]["value"], u"本稿では実験を行い、結果を考察する。")
+
+
+class KeywordMainFieldTest(unittest.TestCase):
+    def setUp(self):
+        self.dd = tempfile.mkdtemp(prefix="meta_kw_")
+
+    def tearDown(self):
+        shutil.rmtree(self.dd, ignore_errors=True)
+
+    def test_auto_keywords_do_not_take_main_field(self):
+        meta = {"title": {"value": u"アプタマー技術による疾患プロテオミクス"},
+                "abstract": {"value": u"血液中のタンパク質を解析する研究。"},
+                "authors": [{"name": u"著者"}], "keywords": [], "keywords_lines": []}
+        self.assertTrue(ensure_keywords(meta))
+        self.assertEqual(meta.get("keywords_auto") and len(meta["keywords_auto"]) > 0, True)
+        self.assertFalse(meta.get("keywords"))          # 主项留空, 由 presence 判"原文献无"
+        self.assertEqual(meta.get("keywords_source"), "auto")
+
+    def test_legacy_auto_keywords_are_withdrawn(self):
+        meta = {"title": {"value": u"題名"}, "authors": [{"name": u"著者"}],
+                "keywords": [u"反応", u"試験"], "keywords_auto": [u"反応", u"試験"],
+                "keywords_source": "auto"}
+        out, _ = repair_metadata(meta, self.dd)
+        self.assertEqual(out.get("keywords"), [])
+        self.assertEqual(out.get("keywords_source"), "auto")
+        self.assertEqual(len(out.get("keywords_auto") or []), 2)
+
+
+class TitleEnglishTest(unittest.TestCase):
+    def setUp(self):
+        self.dd = tempfile.mkdtemp(prefix="meta_title_")
+
+    def tearDown(self):
+        shutil.rmtree(self.dd, ignore_errors=True)
+
+    def test_author_line_title_en_is_dropped(self):
+        meta = {"title": {"value": u"ナトリウム/二酸化炭素反応に関する試験研究"},
+                "authors": [{"name": u"石川 浩康"}],
+                "title_en": {"value": "Hiroyasu ISHIKAWA , Shinya MIYAHARA and Yoshio YOSHIZAWA $ ^{3}",
+                             "confidence": {"level": "low", "source": "regex"}}}
+        out, _ = repair_metadata(meta, self.dd)
+        self.assertIsNone((out.get("title_en") or {}).get("value"))
+        self.assertIn("title_en_author_line", out.get("quality_flags") or [])
+
+    def test_real_title_en_kept(self):
+        meta = {"title": {"value": u"題名"}, "authors": [{"name": u"著者"}],
+                "title_en": {"value": "Experimental Study of Sodium/Carbon Dioxide Reaction",
+                             "confidence": {"level": "mid", "source": "regex"}}}
+        out, _ = repair_metadata(meta, self.dd)
+        self.assertEqual(out["title_en"]["value"],
+                         "Experimental Study of Sodium/Carbon Dioxide Reaction")
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

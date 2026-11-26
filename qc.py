@@ -379,11 +379,17 @@ def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
     st = {}
 
     # —— 结构必备件: 只分 有/未抽到 ——
-    for k in ("title", "journal", "year", "pages", "body"):
+    for k in ("journal", "year", "pages", "body"):
         if k == "body":
             st[k] = PRESENT if body_ok(doc, dd) else MISSING
         else:
             st[k] = PRESENT if str(_val(k) or "").strip() else MISSING
+    # 题名: 英文兜底(title_en_fallback)不算"有原文语种题名" —— 用户口径是英文只能作补充。
+    # 值保留在 title 供查看器显示, 但不进准确率分母的分子, 否则标题命中率被英文虚增。
+    _tv = str(_val("title") or "").strip()
+    _tsrc = ((m.get("title") or {}).get("confidence") or {}).get("source") \
+        if isinstance(m.get("title"), dict) else None
+    st["title"] = PRESENT if _tv and _tsrc != "title_en_fallback" else MISSING
     st["authors"] = PRESENT if m.get("authors") else MISSING
     recs = ner_lite_records(doc, ner_root)
     org_n = sum(1 for r in recs if isinstance(r, dict) and r.get("kind") == "org")

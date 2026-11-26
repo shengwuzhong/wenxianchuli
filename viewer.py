@@ -1805,9 +1805,11 @@ def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
     # —— 题录 ——
     t = meta.get("title") or {}
     if t.get("value") and (t.get("page") or 1) == pno:
-        grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"),
+        _tfb = (t.get("confidence") or {}).get("source") == "title_en_fallback"
+        grp.append(("题录", row("supp" if _tfb else (t.get("confidence") or {}).get("level", "mid"),
                                  _uid(t["value"], t.get("uid"), pno),
-                                 dot(0) + "<b>%s</b> " % L["title"] + esc(t["value"]))))
+                                 dot(0) + ('<span class="msup">英文兜底</span> ' if _tfb else "")
+                                 + "<b>%s</b> " % L["title"] + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value") and (te.get("page") or 1) == pno:
         grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"),
@@ -2088,8 +2090,13 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
 
     t = meta.get("title") or {}
     if t.get("value"):
-        grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"), _p1_uid(t),
-                                 dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
+        # 英文题名兜底(title_en_fallback): 值能看, 但不是原文语种题名 —— 打标 + 降为补充行,
+        # 清单里同时记"未抽到"(presence 口径), 不虚增标题命中率。
+        _tfb = (t.get("confidence") or {}).get("source") == "title_en_fallback"
+        grp.append(("题录", row("supp" if _tfb else (t.get("confidence") or {}).get("level", "mid"),
+                                _p1_uid(t),
+                                dot() + ('<span class="msup">英文兜底·非原文语种</span> ' if _tfb else "")
+                                + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value"):
         # 2026-11-26 用户定: 英文是补充项, 不与被抽语种题名平级 —— 弱化成可折叠补充行
@@ -2160,11 +2167,17 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
                                   dot() + "<b>%s</b> " % L["keywords"]
                                   + '<span class="mftag">%s</span>'
                                   % qc.PRESENCE_ZH.get(kw_state, u"未抽到"))))
-    if kws and (kw_auto or kw_state != qc.PRESENT):
+    # 推定词: 抽取层已不再写进 keywords(2026-11-26), 只在 keywords_auto 里, 这里单独摆出来
+    kw_auto_list = meta.get("keywords_auto") or []
+    if kw_auto and kw_auto_list:
         grp.append(("关键词补充", row("supp", None,
                                      dot() + '<span class="mauto">%s</span> <b>%s %d 个</b> '
-                                     % (u"推定词·非原文" if kw_auto else u"补充",
-                                        L["keywords"], len(kws))
+                                     % (u"推定词·非原文", L["keywords"], len(kw_auto_list))
+                                     + esc(", ".join(kw_auto_list)[:200]))))
+    elif kws and kw_state != qc.PRESENT:
+        grp.append(("关键词补充", row("supp", None,
+                                     dot() + '<span class="mauto">%s</span> <b>%s %d 个</b> '
+                                     % (u"补充", L["keywords"], len(kws))
                                      + esc(", ".join(kws)[:200]))))
     if kws_en:
         # 级别仍用 mid(保持行可点击定位的既有形态), 层次靠"关键词补充"组 + 补充徽标表达

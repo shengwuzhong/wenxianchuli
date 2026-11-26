@@ -25,6 +25,13 @@ def _is_en_abstract_start(s, u):
         return False
     if _AUTHOR_ROW.search(s):
         return False
+    # (2026-11-26) 机构地址行不是摘要开头: 日本地址既没有机构强词也没有句末标点,
+    # 旧判据放行 → abstract_en 前两行是地址(00256: '4002 Narita-cho, Oarai-machi…')。
+    if is_address_line(s) or is_contact_line(s):
+        return False
+    # (2026-11-26) 英文作者行也不是摘要开头(与 front 的 title_en 守卫同一判据)。
+    if looks_like_author_line(s):
+        return False
     # (2026-11-12 T-20261112-WB-META2) 机构行不能当摘要开头: 'Asahi TelePathology Center,
     # Asahi General Hospital' / 'Division of Pathology, Department of Oral Diagnostic
     # Sciences...' 是机构/作者行(42_103/42_185/42_93 实证), 含强机构词即排除。
@@ -416,7 +423,8 @@ def abstract_doc(doc, out_root):
                 continue
             first = (u["main_text"] or "").split("\n")[0].strip()
             if len(_fold(first)) >= 15 and _hangul_ratio(first) < 0.2 \
-               and not KW_LINE.match(first) and not ABS_HEAD_EN.match(first):
+               and not KW_LINE.match(first) and not ABS_HEAD_EN.match(first) \
+               and not looks_like_author_line(first) and not is_address_line(first):
                 ten_fold = ten_fold or _fold(first)
                 break
     if h_en is not None:
@@ -496,6 +504,10 @@ def abstract_doc(doc, out_root):
                                 and _hangul_ratio(s) < 0.1:
                             stop = True
                             break
+                        # (2026-11-26) 起步偏早时(如英题块第 2 行被当成摘要首句),
+                        # 后续机构地址/联系行也不能混进摘要正文。
+                        if is_address_line(s) or is_contact_line(s):
+                            continue
                         if u["type"] != "Footnote":
                             lines.append(s)
                     if stop:
@@ -529,7 +541,8 @@ def abstract_doc(doc, out_root):
                 first = (u["main_text"] or "").split("\n")[0].strip()
                 if len(_fold(first)) >= 15 and _hangul_ratio(first) < 0.2 \
                    and _japanese_ratio(first) < 0.1 and not KW_LINE.match(first) \
-                   and not ABS_HEAD_EN.match(first) and not regress.REF_HEAD.search(first):
+                   and not ABS_HEAD_EN.match(first) and not regress.REF_HEAD.search(first) \
+                   and not looks_like_author_line(first) and not is_address_line(first):
                     tail_title_en = {"value": first, "page": p + 1, "box": u["box"], "uid": u["uid"]}
                     # 英文标题下方首个英文作者行(罗马拼音, 逗号分隔)
                     below = sorted([x for x in jp["unified"]
@@ -557,8 +570,8 @@ def abstract_doc(doc, out_root):
                                 tail_roman = rn
                                 _saw_author = True
                             continue
-                        # 机构行(以 '$ ^{n} $' 上标开头或纯机构词)跳过; 其余英文长段即摘要正文
-                        if re.match(r"^\$\s*\^", seg):
+                        # 机构行(以 '$ ^{n} $' 上标开头或纯机构词/地址)跳过; 其余英文长段即摘要正文
+                        if re.match(r"^\$\s*\^", seg) or is_address_line(seg):
                             continue
                         if _hangul_ratio(seg) < 0.2 and _japanese_ratio(seg) < 0.1 \
                            and len(_fold(seg)) >= 40:
@@ -586,7 +599,8 @@ def abstract_doc(doc, out_root):
             first = t.split("\n")[0].strip()
             if tail_title_en is None and (u["type"] == "Section-header" or _hangul_ratio(first) < 0.2) \
                and len(_fold(first)) >= 15 and not KW_LINE.match(first) \
-               and not ABS_HEAD_EN.match(first):
+               and not ABS_HEAD_EN.match(first) \
+               and not looks_like_author_line(first) and not is_address_line(first):
                 tail_title_en = {"value": first, "page": hp + 1, "box": u["box"], "uid": u["uid"]}
             for ln in t.split("\n"):
                 m = re.match(r"^-\s*([A-Z][A-Za-z .\-']{3,40})\s*-$", ln.strip())
