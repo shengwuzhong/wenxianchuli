@@ -149,5 +149,40 @@ class AffilMappingEndToEndTest(unittest.TestCase):
         self.assertIsNone(aff.get(u"吉澤 善男"))
 
 
+class JsceMemberLineTest(unittest.TestCase):
+    """土木学会式 '^{1} 正会員 工修 東京電力(株) 工務部（〒…）': 公司名不含 大学/研究所 等头词,
+    旧判据判否 → 只有含"大学"的那行入区, 其余作者全被挂到那位作者单位(01277 实证)。"""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.doc = "fake_01277"
+        self.udir = os.path.join(self.tmp, self.doc, "unified")
+        os.makedirs(self.udir)
+        self.page0 = {"w": 1240, "h": 1755, "page": 1, "unified": [
+            _blk("u0_1", "Section-header", u"開削による地盤および既設トンネルのリバウンドに関する予測手法", 142, h=40),
+            _blk("u0_2", "Text",
+                 u"岡田 仁  ^{1} ・中村益美  ^{2} ・山本 稔  ^{3}\n"
+                 u"^{1} 正会員 工修 東京電力(株) 工務部（〒100-0011 東京都千代田区内幸町 1 丁目 1 番 3 号）\n"
+                 u"^{2} 正会員 東京都 下水道局 建設部（〒163-8001 東京都新宿区西新宿 2 丁目 8 番 1 号）\n"
+                 u"^{3} 正会員 工博 東京都立大学 名誉教授（〒194-0041 東京都町田市玉川学園 1 丁目 15 番）", 309, h=150),
+            _blk("u0_3", "Text", u"開削工事に伴う地盤のリバウンド現象について簡易的に事前予測する手法を提案した。", 518),
+            _blk("u0_4", "Text", u"Key Words : prediction of influence, open cut", 691),
+        ]}
+        with io.open(os.path.join(self.udir, "page_0.json"), "w", encoding="utf-8") as f:
+            json.dump(self.page0, f, ensure_ascii=False)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_member_lines_without_university_head(self):
+        jp = self.page0["unified"][0]
+        with mock.patch.object(front, "_pick_title", side_effect=lambda j, w, want_japanese=False: jp):
+            meta = front_doc(self.doc, self.tmp)
+        got = {a["name"]: a["affiliation"] or "" for a in meta["authors"]}
+        self.assertIn(u"東京電力", got.get(u"岡田 仁", ""))
+        self.assertIn(u"下水道局", got.get(u"中村益美", ""))
+        self.assertIn(u"東京都立大学", got.get(u"山本 稔", ""))
+
+
 if __name__ == "__main__":
     unittest.main()
