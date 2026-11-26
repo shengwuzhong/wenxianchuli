@@ -467,7 +467,6 @@ def scan_inbox(doc=None):
         if "__mineru" in nl: ch = "mineru"
         elif "__dots" in nl: ch = "dots"
         elif "__paddle" in nl: ch = "paddle"
-        elif "__ndl" in nl: ch = "ndl"  # NDLOCR-Lite(本地): page_N.json 归一化坐标, 免标定
         elif os.path.isdir(p):
             fs = os.listdir(p)
             if any(f.endswith("_content_list_v2.json") for f in fs): ch = "mineru"

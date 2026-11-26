@@ -1,0 +1,1929 @@
+{
+ "doc": "00170_arfe_56_3_56_124",
+ "ws": "main",
+ "frozen_at": "2026-11-26 10:25",
+ "frozen_by": "golden add",
+ "note": "英文摘要起点修复(9459->1363字); 拉丁长姓名不再拆名(Apichaya Lilavanichakul 为一位作者, 20字上限对两段式拉丁名放宽到40); 尾随全角逗号已清",
+ "metadata": {
+  "doc": "00170_arfe_56_3_56_124",
+  "generated": "2026-11-26 10:25",
+  "references": [
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "Angkasith, P. (2002) Coffee production status and potential of organic Arabica coffee in Thailand, *AU Journal of Technology* 5(3). http://www.assumptionjournal.au.edu/index.php/AUJournalofTechnology/article/view/1181/1060 (accessed on August 3, 2019).",
+    "page": 7,
+    "box": [
+     115.5,
+     530.6,
+     966.3,
+     1387.5
+    ],
+    "uid": "u6_12",
+    "authors": [
+     "Angkasith P"
+    ],
+    "authors_raw": "Angkasith, P",
+    "et_al": false,
+    "year": "2019",
+    "title": "(2002) Coffee production status and potential of organic Arabica coffee in Thailand, *AU Journal of Technology* 5(3)",
+    "source": ") Coffee production status and potential of organic Arabica coffee in Thailand, AU Journal of Technology 5(3). http://www.assumptionjournal.au.edu/index.php/AUJournalofTechnology/article/view/1181/1060 (accessed on August 3",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Angkasith, P. (2002) Coffee production status and potential of organic Arabica coffee in Thailand, *AU Journal of Technology* 5(3). http://www.assumptionjournal.au.edu/index.php/AUJournalofTechnology/article/view/1181/1060 (accessed on August 3, 2019).",
+    "normalized": {
+     "title": "(2002) Coffee production status and potential of organic Arabica coffee in Thailand, *AU Journal of Technology* 5(3)",
+     "authors_raw": "Angkasith, P",
+     "year": "2019",
+     "source": ") Coffee production status and potential of organic Arabica coffee in Thailand, AU Journal of Technology 5(3). http://www.assumptionjournal.au.edu/index.php/AUJournalofTechnology/article/view/1181/1060 (accessed on August 3"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "Belletti, G., A. Marescotti, and J. M. Touzard (2017) Geographical indications, public goods, and sustainable development: The roles of actors' strategies and public policies, *World* Development 98: 45–57.",
+    "page": 7,
+    "box": [
+     115.5,
+     530.6,
+     966.3,
+     1387.5
+    ],
+    "uid": "u6_12",
+    "authors": [
+     "Belletti G",
+     "A. Marescotti",
+     "J. M. Touzard"
+    ],
+    "authors_raw": "Belletti, G., A",
+    "et_al": false,
+    "year": "2017",
+    "title": "Marescotti, and J",
+    "source": ") Geographical indications, public goods, and sustainable development: The roles of actors' strategies and public policies, World Development 98: 45–57",
+    "volume": "98",
+    "issue": null,
+    "pages": "45-57",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Belletti, G., A. Marescotti, and J. M. Touzard (2017) Geographical indications, public goods, and sustainable development: The roles of actors' strategies and public policies, *World* Development 98: 45–57.",
+    "normalized": {
+     "title": "Marescotti, and J",
+     "authors_raw": "Belletti, G., A",
+     "year": "2017",
+     "source": ") Geographical indications, public goods, and sustainable development: The roles of actors' strategies and public policies, World Development 98: 45–57"
+    }
+   },
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "Bramley, C., E. Biénabe, and J. Kirsten (2009) The economics of geographical indications: towards a conceptual framework for geographical indication research in developing countries, The economics of intellectual property 109–149. https:// www.wipo.int/edocs/pubdocs/en/economics/1012/ wipo_pub_1012.pdf#page=121 (accessed on August 3, 2019).",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Bramley C",
+     "E. Biénabe",
+     "J. Kirsten"
+    ],
+    "authors_raw": "Bramley, C., E. Biénabe, and J. Kirsten",
+    "et_al": false,
+    "year": "2009",
+    "title": "The economics of geographical indications: towards a conceptual framework for geographical indication research in developing countries",
+    "source": "The economics of intellectual property 109–149. https:// www.wipo.int/edocs/pubdocs/en/economics/1012/ wipo_pub_1012.pdf#page=121 (accessed on August 3",
+    "volume": null,
+    "issue": null,
+    "pages": "109-149",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "The economics of geographical indications: towards a conceptual framework for geographical indication research in developing countries",
+     "authors_raw": "Bramley, C., E. Biénabe, and J. Kirsten",
+     "year": "2009",
+     "source": "The economics of intellectual property 109–149. https:// www.wipo.int/edocs/pubdocs/en/economics/1012/ wipo_pub_1012.pdf#page=121 (accessed on August 3"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "Caliendo, M. and S. Kopeinig (2008) Some practical guidance for the implementation of propensity score matching, Journal of Economic Surveys 22(1): 31–72.",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Caliendo M",
+     "S. Kopeinig"
+    ],
+    "authors_raw": "Caliendo, M. and S. Kopeinig",
+    "et_al": false,
+    "year": "2008",
+    "title": "Some practical guidance for the implementation of propensity score matching",
+    "source": "Journal of Economic Surveys 22(1): 31–72",
+    "volume": null,
+    "issue": null,
+    "pages": "31-72",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Some practical guidance for the implementation of propensity score matching",
+     "authors_raw": "Caliendo, M. and S. Kopeinig",
+     "year": "2008",
+     "source": "Journal of Economic Surveys 22(1): 31–72"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "Chiputwa, B., D. J. Spielman, and M. Qaim (2015) Food Standards, Certification, and Poverty among Coffee Farmers in Uganda, World Development 66: 400–412.",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Chiputwa B",
+     "D. J. Spielman",
+     "M. Qaim"
+    ],
+    "authors_raw": "Chiputwa, B., D. J. Spielman, and M. Qaim",
+    "et_al": false,
+    "year": "2015",
+    "title": "Food Standards",
+    "source": "Certification",
+    "volume": null,
+    "issue": null,
+    "pages": "400-412",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Food Standards",
+     "authors_raw": "Chiputwa, B., D. J. Spielman, and M. Qaim",
+     "year": "2015",
+     "source": "Certification"
+    }
+   },
+   {
+    "num": 6,
+    "style": "numbered",
+    "raw": "Department of intellectual property of Thailand (DIP) (2016) GI Thailand Volume 1. https://www.ipthailand.go.th/th/ gi-014.html (accessed on August 3, 2019).",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Department",
+     "of",
+     "intellectual",
+     "property",
+     "of",
+     "Thailand",
+     "(DIP)"
+    ],
+    "authors_raw": "Department of intellectual property of Thailand (DIP)",
+    "et_al": false,
+    "year": "2016",
+    "title": "GI Thailand Volume 1. https://www.ipthailand.go.th/th/ gi-014.html (accessed on August 3",
+    "source": "2019",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "GI Thailand Volume 1. https://www.ipthailand.go.th/th/ gi-014.html (accessed on August 3",
+     "authors_raw": "Department of intellectual property of Thailand (DIP)",
+     "year": "2016",
+     "source": "2019"
+    }
+   },
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "Fatehah, L., L. Apichaya, and P. Parthanadee (2019) An Analysis of Sustainability Indications on a Thai Arabica Coffee Value Chain, Panyapiwat Journal 11(1): 139–154.",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Fatehah L",
+     "L. Apichaya",
+     "P. Parthanadee"
+    ],
+    "authors_raw": "Fatehah, L., L. Apichaya, and P. Parthanadee",
+    "et_al": false,
+    "year": "2019",
+    "title": "An Analysis of Sustainability Indications on a Thai Arabica Coffee Value Chain",
+    "source": "Panyapiwat Journal 11(1): 139–154",
+    "volume": null,
+    "issue": null,
+    "pages": "139-154",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "An Analysis of Sustainability Indications on a Thai Arabica Coffee Value Chain",
+     "authors_raw": "Fatehah, L., L. Apichaya, and P. Parthanadee",
+     "year": "2019",
+     "source": "Panyapiwat Journal 11(1): 139–154"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "Food and Agriculture Organization of the United Nations (FAO) (2018) Strengthening sustainable food systems through geographical indications: An analysis of economic impact, http://www.fao.org/3/a-i8737en.pdf (accessed on August 10, 2019).",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Food",
+     "Agriculture",
+     "Organization",
+     "of",
+     "the",
+     "United",
+     "Nations",
+     "(FAO)"
+    ],
+    "authors_raw": "Food and Agriculture Organization of the United Nations (FAO)",
+    "et_al": false,
+    "year": "2018",
+    "title": "Strengthening sustainable food systems through geographical indications: An analysis of economic impact",
+    "source": "http://www.fao.org/3/a-i8737en.pdf (accessed on August 10",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Strengthening sustainable food systems through geographical indications: An analysis of economic impact",
+     "authors_raw": "Food and Agriculture Organization of the United Nations (FAO)",
+     "year": "2018",
+     "source": "http://www.fao.org/3/a-i8737en.pdf (accessed on August 10"
+    }
+   },
+   {
+    "num": 9,
+    "style": "numbered",
+    "raw": "Jena, P.R., C. Ngokkuen, D. B. Rahut, and U. Grote (2015) Geographical indication protection and rural livelihoods: insights from India and Thailand, Asian ‐ Pacific Economic Literature 29(1): 174–185.",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Jena P.R",
+     "C. Ngokkuen",
+     "D. B. Rahut",
+     "U. Grote"
+    ],
+    "authors_raw": "Jena, P.R., C. Ngokkuen, D. B. Rahut, and U. Grote",
+    "et_al": false,
+    "year": "2015",
+    "title": "Geographical indication protection and rural livelihoods: insights from India and Thailand",
+    "source": "Asian ‐ Pacific Economic Literature 29(1): 174–185",
+    "volume": null,
+    "issue": null,
+    "pages": "174-185",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Geographical indication protection and rural livelihoods: insights from India and Thailand",
+     "authors_raw": "Jena, P.R., C. Ngokkuen, D. B. Rahut, and U. Grote",
+     "year": "2015",
+     "source": "Asian ‐ Pacific Economic Literature 29(1): 174–185"
+    }
+   },
+   {
+    "num": 10,
+    "style": "numbered",
+    "raw": "Mojo, D., C. Fischer, and T. Degefa (2017) The determinants and economic impacts of membership in coffee farmer cooperatives: recent evidence from rural Ethiopia, *Journal of Rural Studies* 50: 84–94.",
+    "page": 8,
+    "box": [
+     115.5,
+     530.6,
+     520.3,
+     673.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Mojo D",
+     "C. Fischer",
+     "T. Degefa"
+    ],
+    "authors_raw": "Mojo, D., C. Fischer, and T. Degefa",
+    "et_al": false,
+    "year": "2017",
+    "title": "Journal of Rural Studies",
+    "source": ") The determinants and economic impacts of membership in coffee farmer cooperatives: recent evidence from rural Ethiopia, Journal of Rural Studies 50: 84–94",
+    "volume": null,
+    "issue": null,
+    "pages": "84-94",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Journal of Rural Studies",
+     "authors_raw": "Mojo, D., C. Fischer, and T. Degefa",
+     "year": "2017",
+     "source": ") The determinants and economic impacts of membership in coffee farmer cooperatives: recent evidence from rural Ethiopia, Journal of Rural Studies 50: 84–94"
+    }
+   },
+   {
+    "num": 11,
+    "style": "numbered",
+    "raw": "Ngokkuen, C. and U. Grote (2012) Geographical indication for Jasmine Rice: applying a logit model to predict adoption behavior of Thai Farm Households, *Quarterly Journal of International Agriculture* 51(2): 157–185.",
+    "page": 8,
+    "box": [
+     556.3,
+     480.9,
+     967.7,
+     648.0
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Ngokkuen C",
+     "U. Grote"
+    ],
+    "authors_raw": "Ngokkuen, C. and U. Grote",
+    "et_al": false,
+    "year": "2012",
+    "title": "Quarterly Journal of International Agriculture",
+    "source": ") Geographical indication for Jasmine Rice: applying a logit model to predict adoption behavior of Thai Farm Households, Quarterly Journal of International Agriculture 51(2): 157–185",
+    "volume": null,
+    "issue": null,
+    "pages": "157-185",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Quarterly Journal of International Agriculture",
+     "authors_raw": "Ngokkuen, C. and U. Grote",
+     "year": "2012",
+     "source": ") Geographical indication for Jasmine Rice: applying a logit model to predict adoption behavior of Thai Farm Households, Quarterly Journal of International Agriculture 51(2): 157–185"
+    }
+   },
+   {
+    "num": 12,
+    "style": "numbered",
+    "raw": "Office of Agricultural Economics (OAE) (2019) Agricultural Statistics of Thailand 2018. http://www.oae.go.th/assets/portals/1/files/jounal/2562/yearbook2561.pdf (accessed on August 1, 2019).",
+    "page": 8,
+    "box": [
+     556.3,
+     480.9,
+     967.7,
+     648.0
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Office",
+     "of",
+     "Agricultural",
+     "Economics",
+     "(OAE)"
+    ],
+    "authors_raw": "Office of Agricultural Economics (OAE)",
+    "et_al": false,
+    "year": "2019",
+    "title": "Agricultural Statistics of Thailand 2018. http://www.oae.go.th/assets/portals/1/files/jounal/2562/yearbook2561.pdf (accessed on August 1",
+    "source": "2019",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Agricultural Statistics of Thailand 2018. http://www.oae.go.th/assets/portals/1/files/jounal/2562/yearbook2561.pdf (accessed on August 1",
+     "authors_raw": "Office of Agricultural Economics (OAE)",
+     "year": "2019",
+     "source": "2019"
+    }
+   },
+   {
+    "num": 13,
+    "style": "numbered",
+    "raw": "Pongvinyoo, P., M. Yamao, and K. Hosono (2014) Factors affecting the implementation of good agricultural practices (GAP) among coffee farmers in Chumphon Province, Thailand, *American Journal of Agricultural Development* 2: 34–39.",
+    "page": 8,
+    "box": [
+     556.3,
+     480.9,
+     967.7,
+     648.0
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Pongvinyoo P",
+     "M. Yamao",
+     "K. Hosono"
+    ],
+    "authors_raw": "Pongvinyoo, P., M. Yamao, and K. Hosono",
+    "et_al": false,
+    "year": "2014",
+    "title": "American Journal of Agricultural Development",
+    "source": ") Factors affecting the implementation of good agricultural practices (GAP) among coffee farmers in Chumphon Province, Thailand, American Journal of Agricultural Development 2: 34–39",
+    "volume": null,
+    "issue": null,
+    "pages": "34-39",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "American Journal of Agricultural Development",
+     "authors_raw": "Pongvinyoo, P., M. Yamao, and K. Hosono",
+     "year": "2014",
+     "source": ") Factors affecting the implementation of good agricultural practices (GAP) among coffee farmers in Chumphon Province, Thailand, American Journal of Agricultural Development 2: 34–39"
+    }
+   },
+   {
+    "num": 14,
+    "style": "numbered",
+    "raw": "Rosenbaum, P. R. and D. B. Rubin (1983) The central role of the propensity score in observational studies for causal effects, *Biometrika* 70(1): 41–55.",
+    "page": 8,
+    "box": [
+     556.3,
+     480.9,
+     967.7,
+     648.0
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Rosenbaum P. R",
+     "D. B. Rubin"
+    ],
+    "authors_raw": "Rosenbaum, P. R. and D. B. Rubin",
+    "et_al": false,
+    "year": "1983",
+    "title": "Biometrika",
+    "source": ") The central role of the propensity score in observational studies for causal effects, Biometrika 70(1): 41–55",
+    "volume": null,
+    "issue": null,
+    "pages": "41-55",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Biometrika",
+     "authors_raw": "Rosenbaum, P. R. and D. B. Rubin",
+     "year": "1983",
+     "source": ") The central role of the propensity score in observational studies for causal effects, Biometrika 70(1): 41–55"
+    }
+   },
+   {
+    "num": 15,
+    "style": "numbered",
+    "raw": "Rubin, D. B. (2001) Using propensity scores to help design observational studies: Application to the tobacco litigation, *Health Services and Outcomes Research Methodology* 2: 169–188.",
+    "page": 8,
+    "box": [
+     556.3,
+     480.9,
+     967.7,
+     648.0
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Rubin D. B"
+    ],
+    "authors_raw": "Rubin, D. B",
+    "et_al": false,
+    "year": "2001",
+    "title": "Health Services and Outcomes Research Methodology",
+    "source": ") Using propensity scores to help design observational studies: Application to the tobacco litigation, Health Services and Outcomes Research Methodology 2: 169–188",
+    "volume": null,
+    "issue": null,
+    "pages": "169-188",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Health Services and Outcomes Research Methodology",
+     "authors_raw": "Rubin, D. B",
+     "year": "2001",
+     "source": ") Using propensity scores to help design observational studies: Application to the tobacco litigation, Health Services and Outcomes Research Methodology 2: 169–188"
+    }
+   },
+   {
+    "num": 16,
+    "style": "numbered",
+    "raw": "Ruben, R. and R. Fort (2011) The Impact of Fair Trade Certification for Coffee Farmers in Peru, *World Development* 40(3): 570–582.",
+    "page": 8,
+    "box": [
+     556.3,
+     480.9,
+     967.7,
+     648.0
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Ruben R",
+     "R. Fort"
+    ],
+    "authors_raw": "Ruben, R. and R. Fort",
+    "et_al": false,
+    "year": "2011",
+    "title": "World Development",
+    "source": ") The Impact of Fair Trade Certification for Coffee Farmers in Peru, World Development 40(3): 570–582",
+    "volume": null,
+    "issue": null,
+    "pages": "570-582",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "World Development",
+     "authors_raw": "Ruben, R. and R. Fort",
+     "year": "2011",
+     "source": ") The Impact of Fair Trade Certification for Coffee Farmers in Peru, World Development 40(3): 570–582"
+    }
+   },
+   {
+    "num": 17,
+    "style": "numbered",
+    "raw": "Takahashi, R. and Y. Todo (2013) The impact of a shade coffee certification program on forest conservation: A case study from a wild coffee forest in Ethiopia, *Journal of Environmental Management* 130: 48–54.",
+    "page": 8,
+    "box": [
+     556.3,
+     480.9,
+     967.7,
+     648.0
+    ],
+    "uid": "u7_3",
+    "authors": [
+     "Takahashi R",
+     "Y. Todo"
+    ],
+    "authors_raw": "Takahashi, R. and Y. Todo",
+    "et_al": false,
+    "year": "2013",
+    "title": "Journal of Environmental Management",
+    "source": ") The impact of a shade coffee certification program on forest conservation: A case study from a wild coffee forest in Ethiopia, Journal of Environmental Management 130: 48–54",
+    "volume": null,
+    "issue": null,
+    "pages": "48-54",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Journal of Environmental Management",
+     "authors_raw": "Takahashi, R. and Y. Todo",
+     "year": "2013",
+     "source": ") The impact of a shade coffee certification program on forest conservation: A case study from a wild coffee forest in Ethiopia, Journal of Environmental Management 130: 48–54"
+    }
+   }
+  ],
+  "footnote_refs": [
+   {
+    "num": "1",
+    "raw": "***, **, * Significant at 1% level (P<0.01), at 5% level (P<0.05, at 10% level (P<0.10), respectively.",
+    "page": 4,
+    "box": [
+     104.2,
+     1350.7,
+     781.8,
+     1392.8
+    ],
+    "uid": "u3_8",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": null,
+    "notice_no": null,
+    "grammar": null,
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    }
+   },
+   {
+    "num": "2",
+    "raw": "s.d. stands for standard deviation.",
+    "page": 4,
+    "box": [
+     104.2,
+     1350.7,
+     781.8,
+     1392.8
+    ],
+    "uid": "u3_8",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": null,
+    "notice_no": null,
+    "grammar": null,
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    }
+   },
+   {
+    "num": "1",
+    "raw": "Total cost=Total variable cost+Total fixed cost; Gross farm income=Total production×Farmgate price; Profit=Gross farm income−Total cost. Note that total variable cost includes hired labor (i.e. spraying herbicides, transplanting, and trimming costs), fertilizers and herbicides, and other costs (i.e. transportation). The total cost does not include the registration fee for GI since the fee has been covered by the coffee manufacturer. Total fixed coat includes the depreciation of equipment, opportunity cost o investment on the farm, loan interest, and land tax where the depreciation of coffee trees and shade trees do not include in the fixed cost due to the limits of data on the depreciation of trees. Both GI and non-GI groups have started coffee cultivation in the same period, thus the depreciation of trees are assumed no difference between two groups.",
+    "page": 5,
+    "box": [
+     111.3,
+     1348.3,
+     964.3,
+     1373.3
+    ],
+    "uid": "u4_9",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": null,
+    "notice_no": null,
+    "grammar": null,
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    }
+   },
+   {
+    "num": "2",
+    "raw": "accessed on November 8, 2019",
+    "page": 5,
+    "box": [
+     111.3,
+     1348.3,
+     964.3,
+     1373.3
+    ],
+    "uid": "u4_9",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": null,
+    "notice_no": null,
+    "grammar": null,
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    }
+   },
+   {
+    "num": "3",
+    "raw": "s.d. stands for standard deviation.",
+    "page": 5,
+    "box": [
+     111.3,
+     1348.3,
+     964.3,
+     1373.3
+    ],
+    "uid": "u4_9",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": null,
+    "notice_no": null,
+    "grammar": null,
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    }
+   },
+   {
+    "num": "4",
+    "raw": "***<sup>,</sup> **<sup>,</sup> * Significant at 10% level (P<0.10), at 5% level (P<0.05), at 1% level (P<0.01), respectively.",
+    "page": 5,
+    "box": [
+     111.3,
+     1348.3,
+     964.3,
+     1373.3
+    ],
+    "uid": "u4_9",
+    "authors": [],
+    "authors_raw": null,
+    "et_al": false,
+    "year": null,
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": null,
+    "notice_no": null,
+    "grammar": null,
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    }
+   }
+  ],
+  "footnote_ref_validation": {
+   "entry_count": 6,
+   "per_page": {
+    "4": 2,
+    "5": 4
+   },
+   "applicability": {
+    "status": "ok",
+    "reason": "行首编号脚注 6 条"
+   },
+   "per_page_detail": {
+    "4": {
+     "markers": [
+      "1",
+      "2"
+     ],
+     "collected": [
+      "1",
+      "2"
+     ]
+    },
+    "5": {
+     "markers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "collected": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   }
+  },
+  "title": {
+   "value": "The Economic Impact of Arabica Coffee Farmers’ Participation in Geographical Indication in Northern Highland of Thailand",
+   "page": 1,
+   "box": [
+    140.9,
+    202.0,
+    930.3,
+    258.2
+   ],
+   "uid": "u0_1",
+   "confidence": {
+    "level": "high",
+    "source": "title_en_fallback"
+   },
+   "normalized": "The Economic Impact of Arabica Coffee Farmers’ Participation in Geographical Indication in Northern Highland of Thailand",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      120
+     ],
+     "norm_span": [
+      0,
+      120
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "The Economic Impact of Arabica Coffee Farmers’ Participation in Geographical Indication in Northern Highland of Thailand",
+   "page": 1,
+   "box": [
+    140.9,
+    202.0,
+    930.3,
+    258.2
+   ],
+   "uid": "u0_1",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "The Economic Impact of Arabica Coffee Farmers’ Participation in Geographical Indication in Northern Highland of Thailand",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      120
+     ],
+     "norm_span": [
+      0,
+      120
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "Apichaya Lilavanichakul",
+    "markers": [],
+    "affiliation": null,
+    "role": null,
+    "roman": null,
+    "normalized": "Apichaya Lilavanichakul",
+    "name_key": "apichayalilavanichakul"
+   }
+  ],
+  "affiliations": [
+   "Department of Agro-Industrial Technology, Faculty of Agro-industry, Kasetsart University;"
+  ],
+  "title_fallback_from_en": true,
+  "abstract": {
+   "value": "The use of geographical indication (GI) has been applied to many coffee farms aiming to link to origin and provide benefits and costs to the farmers and local community. This study examines the economic impact of GI for small-scale coffee farmers in Northern highland of Thailand. Propensity score matching (PSM) is used to estimate the comparison between GI and non-GI farmers on economic indicators: total cost, profit, and land productivity. Empirical result reveal that the number of off-farm family member and the distance from farm to a selling point increase the likelihood of GI participation. Another finding suggests that GI coffee farmers gain economic benefits from increasing profit and reducing the total cost, bu lowering the land productivity. Thus, encouraging coffee farmers participating in GI scheme would improve economic benefits and boost farmer livelihoods in the specific geographical area.\nthat the number of off-farm family member and the distance from farm to a selling point increase the likelihood of GI participation. Another finding suggests that GI coffee farmers gain economic benefits from increasing profit and reducing the total cost, but lowering the land productivity. Thus, encouraging coffee farmers participating in GI scheme would improve economic benefits and boost farmer livelihoods in the specific geographical area.",
+   "page": 1,
+   "box": [
+    140.9,
+    202.0,
+    930.3,
+    258.2
+   ],
+   "confidence": {
+    "level": "mid",
+    "source": "abstract_en"
+   },
+   "lang": "en",
+   "fallback": true
+  },
+  "abstract_en": {
+   "value": "The use of geographical indication (GI) has been applied to many coffee farms aiming to link to origin and provide benefits and costs to the farmers and local community. This study examines the economic impact of GI for small-scale coffee farmers in Northern highland of Thailand. Propensity score matching (PSM) is used to estimate the comparison between GI and non-GI farmers on economic indicators: total cost, profit, and land productivity. Empirical result reveal that the number of off-farm family member and the distance from farm to a selling point increase the likelihood of GI participation. Another finding suggests that GI coffee farmers gain economic benefits from increasing profit and reducing the total cost, bu lowering the land productivity. Thus, encouraging coffee farmers participating in GI scheme would improve economic benefits and boost farmer livelihoods in the specific geographical area.\nthat the number of off-farm family member and the distance from farm to a selling point increase the likelihood of GI participation. Another finding suggests that GI coffee farmers gain economic benefits from increasing profit and reducing the total cost, but lowering the land productivity. Thus, encouraging coffee farmers participating in GI scheme would improve economic benefits and boost farmer livelihoods in the specific geographical area.",
+   "page": 1,
+   "box": [
+    140.9,
+    202.0,
+    930.3,
+    258.2
+   ],
+   "from_tail": false,
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_1"
+   },
+   "normalized": "The use of geographical indication (GI) has been applied to many coffee farms aiming to link to origin and provide benefits and costs to the farmers and local community. This study examines the economic impact of GI for small-scale coffee farmers in Northern highland of Thailand. Propensity score matching (PSM) is used to estimate the comparison between GI and non-GI farmers on economic indicators: total cost, profit, and land productivity. Empirical result reveal that the number of off-farm family member and the distance from farm to a selling point increase the likelihood of GI participation. Another finding suggests that GI coffee farmers gain economic benefits from increasing profit and reducing the total cost, bu lowering the land productivity. Thus, encouraging coffee farmers participating in GI scheme would improve economic benefits and boost farmer livelihoods in the specific geographical area.\nthat the number of off-farm family member and the distance from farm to a selling point increase the likelihood of GI participation. Another finding suggests that GI coffee farmers gain economic benefits from increasing profit and reducing the total cost, but lowering the land productivity. Thus, encouraging coffee farmers participating in GI scheme would improve economic benefits and boost farmer livelihoods in the specific geographical area.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1363
+     ],
+     "norm_span": [
+      0,
+      1363
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [],
+  "journal": {
+   "value": "農林業問題研究 56(3), 124–131",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "農林業問題研究 56(3), 124–131",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      22
+     ],
+     "norm_span": [
+      0,
+      22
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": "Journal of Rural Problems",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "Journal of Rural Problems",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      25
+     ],
+     "norm_span": [
+      0,
+      25
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "year": {
+   "value": 2020,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2020",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "issue": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "pages": {
+   "value": "124-131",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "124-131",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      7
+     ],
+     "norm_span": [
+      0,
+      7
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [],
+  "keywords_en": [],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "parenthetical",
+    "sentence": "Arabica coffee is located in the Northern region of Thailand with the total production area of 19,900 ha (OAE, 2019).",
+    "raw": "Arabica coffee is located in the Northern region of Thailand with the total production area of 19,900 ha (OAE, 2019).",
+    "citation_text": "(OAE, 2019)",
+    "offset": [
+     105,
+     116
+    ],
+    "authors": [
+     "OAE"
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 11,
+      "num": 12,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "raw": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "citation_text": "Angkasith, 2002",
+    "offset": [
+     99,
+     114
+    ],
+    "authors": [
+     "Angkasith"
+    ],
+    "year": "2002",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "raw": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "citation_text": "FAO, 2018",
+    "offset": [
+     116,
+     125
+    ],
+    "authors": [
+     "FAO"
+    ],
+    "year": "2018",
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 8,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Ruben and Fort, 2011)",
+    "offset": [
+     82,
+     104
+    ],
+    "authors": [
+     "Ruben and Fort"
+    ],
+    "year": "2011",
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": 16,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Chiputwa et al., 2015)",
+    "offset": [
+     114,
+     137
+    ],
+    "authors": [
+     "Chiputwa et al."
+    ],
+    "year": "2015",
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Mojo et al. 2017)",
+    "offset": [
+     152,
+     170
+    ],
+    "authors": [
+     "Mojo et al."
+    ],
+    "year": "2017",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Takahashi and Todo, 2013)",
+    "offset": [
+     207,
+     233
+    ],
+    "authors": [
+     "Takahashi and Todo"
+    ],
+    "year": "2013",
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 17,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "raw": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "citation_text": "Pongvinyoo et al., 2014",
+    "offset": [
+     173,
+     196
+    ],
+    "authors": [
+     "Pongvinyoo et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 13,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "raw": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "citation_text": "Fatehah et al., 2019",
+    "offset": [
+     198,
+     218
+    ],
+    "authors": [
+     "Fatehah et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_12",
+    "kind": "narrative",
+    "sentence": "Source: DIP (2016)",
+    "raw": "Source: DIP (2016)",
+    "citation_text": "DIP (2016)",
+    "offset": [
+     8,
+     18
+    ],
+    "authors": [
+     "DIP"
+    ],
+    "year": "2016",
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "raw": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "citation_text": "(Jena et al., 2015)",
+    "offset": [
+     79,
+     98
+    ],
+    "authors": [
+     "Jena et al."
+    ],
+    "year": "2015",
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 9,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "raw": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "citation_text": "(Belletti et al., 2017)",
+    "offset": [
+     106,
+     129
+    ],
+    "authors": [
+     "Belletti et al."
+    ],
+    "year": "2017",
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "raw": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "citation_text": "(Mojo et al., 2017)",
+    "offset": [
+     156,
+     175
+    ],
+    "authors": [
+     "Mojo et al."
+    ],
+    "year": "2017",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "citation_text": "Bramley, et al., 2009",
+    "offset": [
+     190,
+     211
+    ],
+    "authors": [
+     "Bramley"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 3,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "citation_text": "Ngokkuen and Grote, 2012",
+    "offset": [
+     213,
+     237
+    ],
+    "authors": [
+     "Ngokkuen and Grote"
+    ],
+    "year": "2012",
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 11,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "citation_text": "Chiputwa et al., 2015",
+    "offset": [
+     239,
+     260
+    ],
+    "authors": [
+     "Chiputwa et al."
+    ],
+    "year": "2015",
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "kind": "parenthetical",
+    "sentence": "PSM refers to the pairing of the treatment variable and control variable with similar values on the propensity score (Rosenbaum and Rubin, 1983; Rubin, 2001).",
+    "raw": "PSM refers to the pairing of the treatment variable and control variable with similar values on the propensity score (Rosenbaum and Rubin, 1983; Rubin, 2001).",
+    "citation_text": "Rosenbaum and Rubin, 1983",
+    "offset": [
+     118,
+     143
+    ],
+    "authors": [
+     "Rosenbaum and Rubin"
+    ],
+    "year": "1983",
+    "linked_refs": [
+     {
+      "index": 13,
+      "num": 14,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "kind": "parenthetical",
+    "sentence": "PSM refers to the pairing of the treatment variable and control variable with similar values on the propensity score (Rosenbaum and Rubin, 1983; Rubin, 2001).",
+    "raw": "PSM refers to the pairing of the treatment variable and control variable with similar values on the propensity score (Rosenbaum and Rubin, 1983; Rubin, 2001).",
+    "citation_text": "Rubin, 2001",
+    "offset": [
+     145,
+     156
+    ],
+    "authors": [
+     "Rubin"
+    ],
+    "year": "2001",
+    "linked_refs": [
+     {
+      "index": 14,
+      "num": 15,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_5",
+    "kind": "superscript",
+    "sentence": "$$ ATU=\\mathrm{E}\\left[Y_{i}^{1}\\middle|T=0,p(x)\\right]-\\mathrm{E}\\left[Y_{i}^{0}\\middle|T=0,p(x)\\right] $$ \nTo implement PSM, the conditional independence assumption (CIA) must be satisfied where this refers to no confounding factors affecting the outcomes and the covariates.",
+    "raw": "$$ ATU=\\mathrm{E}\\left[Y_{i}^{1}\\middle|T=0,p(x)\\right]-\\mathrm{E}\\left[Y_{i}^{0}\\middle|T=0,p(x)\\right] $$ \nTo implement PSM, the conditional independence assumption (CIA) must be satisfied where this refers to no confounding factors affecting the outcomes and the covariates.",
+    "citation_text": "^{1}",
+    "offset": [
+     28,
+     32
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_5",
+    "kind": "superscript",
+    "sentence": "$$ ATU=\\mathrm{E}\\left[Y_{i}^{1}\\middle|T=0,p(x)\\right]-\\mathrm{E}\\left[Y_{i}^{0}\\middle|T=0,p(x)\\right] $$ \nTo implement PSM, the conditional independence assumption (CIA) must be satisfied where this refers to no confounding factors affecting the outcomes and the covariates.",
+    "raw": "$$ ATU=\\mathrm{E}\\left[Y_{i}^{1}\\middle|T=0,p(x)\\right]-\\mathrm{E}\\left[Y_{i}^{0}\\middle|T=0,p(x)\\right] $$ \nTo implement PSM, the conditional independence assumption (CIA) must be satisfied where this refers to no confounding factors affecting the outcomes and the covariates.",
+    "citation_text": "^{0}",
+    "offset": [
+     77,
+     81
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked"
+   },
+   {
+    "page": 3,
+    "uid": "u2_7",
+    "kind": "superscript",
+    "sentence": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "raw": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "citation_text": "^{0}",
+    "offset": [
+     8,
+     12
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked"
+   },
+   {
+    "page": 3,
+    "uid": "u2_7",
+    "kind": "superscript",
+    "sentence": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "raw": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "citation_text": "^{1}",
+    "offset": [
+     19,
+     23
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "parenthetical",
+    "sentence": "Thus, the differences in the outcomes of GI and non-GI participation groups can be estimated (Caliendo and Kopeinig, 2008).",
+    "raw": "Thus, the differences in the outcomes of GI and non-GI participation groups can be estimated (Caliendo and Kopeinig, 2008).",
+    "citation_text": "(Caliendo and Kopeinig, 2008)",
+    "offset": [
+     93,
+     122
+    ],
+    "authors": [
+     "Caliendo and Kopeinig"
+    ],
+    "year": "2008",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_3",
+    "kind": "parenthetical",
+    "sentence": "Note that the selection of shade tree on macadamia has been recommended by the agricultural research officers and local government (Angkasith, 2002).",
+    "raw": "Note that the selection of shade tree on macadamia has been recommended by the agricultural research officers and local government (Angkasith, 2002).",
+    "citation_text": "(Angkasith, 2002)",
+    "offset": [
+     131,
+     148
+    ],
+    "authors": [
+     "Angkasith"
+    ],
+    "year": "2002",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_7",
+    "kind": "parenthetical",
+    "sentence": "Note that the selection of shade tree on macadamia has been recommended by the agricultura research officers and local government (Angkasith 2002).",
+    "raw": "Note that the selection of shade tree on macadamia has been recommended by the agricultura research officers and local government (Angkasith 2002).",
+    "citation_text": "(Angkasith 2002)",
+    "offset": [
+     130,
+     146
+    ],
+    "authors": [
+     "Angkasith"
+    ],
+    "year": "2002",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_6",
+    "kind": "parenthetical",
+    "sentence": "family member and farming experience) have an influence on farmer’s decision (Bramley, et al., 2009; Fatehah et al., 2019).",
+    "raw": "family member and farming experience) have an influence on farmer’s decision (Bramley, et al., 2009; Fatehah et al., 2019).",
+    "citation_text": "Bramley, et al., 2009",
+    "offset": [
+     78,
+     99
+    ],
+    "authors": [
+     "Bramley"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 3,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_6",
+    "kind": "parenthetical",
+    "sentence": "family member and farming experience) have an influence on farmer’s decision (Bramley, et al., 2009; Fatehah et al., 2019).",
+    "raw": "family member and farming experience) have an influence on farmer’s decision (Bramley, et al., 2009; Fatehah et al., 2019).",
+    "citation_text": "Fatehah et al., 2019",
+    "offset": [
+     101,
+     121
+    ],
+    "authors": [
+     "Fatehah et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "keywords_auto": [
+   "オブ",
+   "パーティシペーション",
+   "ジオグラフィカル",
+   "インパクト",
+   "タイランド",
+   "ハイランド",
+   "アラビカ",
+   "コーヒー"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 27,
+   "unresolved": 2,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "Department of Agro-Industrial Technology, Faculty of Agro-industry, Kasetsart University"
+  ],
+  "keywords_normalized": [],
+  "document_type": "article",
+  "is_single_article": true,
+  "quality_flags": [
+   "abstract_from_en",
+   "authors_from_raw",
+   "citations_unresolved",
+   "references_incomplete"
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "abstract_from_en",
+    "authors_from_raw",
+    "citations_unresolved",
+    "references_incomplete"
+   ],
+   "checked": true
+  }
+ }
+}

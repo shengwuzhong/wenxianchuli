@@ -250,21 +250,25 @@ def _st_ner(ctx):
     # 实体抽取是可选层：没配 LLM key、或模型/网络失败时，不能把整篇 OCR 结果判死。
     # 否则每次自动处理都会卡在 NER，viewer/index 永远不生成，还会被反复重跑。
     if not (os.environ.get("KCI_ZJLAB_KEY") or os.environ.get("KCI_LLM_KEY")):
-        ctx["warn"] = "未配置 KCI_LLM_KEY / KCI_ZJLAB_KEY，实体未查"
-        ctx["ner_status"] = "extraction_failed"
-        return "跳过: 未配置 LLM key（实体未查）"
+        ctx["warn"] = "未配置 KCI_LLM_KEY / KCI_ZJLAB_KEY；已保留规则实体，LLM 未查"
+        ctx["ner_status"] = "not_checked"
+        return "跳过: 未配置 LLM key（规则实体已保留，LLM 未查）"
     try:
         model = ner_lite.make_model(cfg)
         product, audit = ner_lite.run_doc(ctx["doc"], model, echo=ctx["log"],
                                           out_root=ctx["out_root"])
         ner_root = ctx.get("ner_root") or os.path.join(
             os.path.dirname(os.path.abspath(ctx["out_root"])), "out_llm_trial")
-        ner_lite.write_outputs(ctx["doc"], product, audit, dst=ner_root)
+        from metapy.entity import entity_doc
+        meta = entity_doc(ctx["doc"], ctx["out_root"], ner_root=ner_root,
+                          llm_product=product, llm_audit=audit)
     except Exception as e:
         ctx["warn"] = "实体抽取失败，已跳过: %s" % e
         ctx["ner_status"] = "extraction_failed"
         return "跳过: 实体抽取失败（%s）" % str(e)[:120]
-    c = audit["counts"]
+    c = dict(audit["counts"])
+    if meta is not None:
+        c["records"] = sum(len(meta.get(k) or []) for k in ("funding", "software", "datasets"))
     ctx["ner_counts"] = c
     ctx["ner_status"] = "present"
     return "提名 %d 准入 %d 记录 %d (丢弃 anchor_miss %d)" % (
@@ -350,6 +354,7 @@ STAGES = [
     ("abs",     "③ 元数据", "摘要关键词", "abstract/keywords",             ("unified",), False),
     ("issue",   "③ 元数据", "期刊年卷期", "journal/year/volume/issue",     ("unified", "metadata"), False),
     ("cspan",   "③ 元数据", "引文句",     "citation_spans[]",              ("unified", "metadata"), False),
+    ("entity",  "③ 元数据", "正文规则实体", "body + 规则实体唯一产物",       ("unified", "metadata"), False),
     ("vertical", "③ 元数据", "竖排题名",   "竖排题名/作者候选",              ("unified", "metadata"), False),
     ("normalize", "③ 元数据", "字段规范化", "normalized 主字段 + sidecar",   ("metadata",), False),
     ("ner",     "④ 实体/呈现", "实体抽取", "ner_lite.json(需 LLM key)",     ("unified",), False),
@@ -359,7 +364,11 @@ STAGES = [
 
 BY_ID = {s[0]: s for s in STAGES}
 ORDER = [s[0] for s in STAGES]
-META_IDS = ("m3", "refs", "frefs", "front", "abs", "issue", "cspan")
+META_IDS = ("m3", "refs", "frefs", "front", "abs", "issue", "cspan", "entity")
+# 收敛链(2026-11-26 移植上游): 只重跑会改 metadata/呈现的后段——不重取数(acquire)、不跑 NER。
+# 本库比上游多竖排三步(vreorder/vertical/normalize): 它们只读 unified/metadata、不烧 OCR/LLM,
+# 且 viewer 的竖排题名与规范化字段都取自这三步, 所以必须一起进链, 否则呈现会退回旧值。
+LEAN_IDS = list(META_IDS) + ["vreorder", "vertical", "normalize", "viewer", "index"]
 
 
 def _stage_missing(sid, dd, have, pdf=None):
@@ -371,7 +380,7 @@ def _stage_missing(sid, dd, have, pdf=None):
 # 阶段 id -> metapy 入口函数名。不能靠 "<id>_doc" 拼: abs 的入口是 abstract_doc
 # (2026-11-12 实跑踩过: 全链跑到 abs 抛 module 'metapy' has no attribute 'abs_doc')。
 META_FN = {"m3": "m3_doc", "refs": "refs_doc", "frefs": "frefs_doc", "front": "front_doc",
-           "abs": "abstract_doc", "issue": "issue_doc", "cspan": "cspan_doc"}
+           "abs": "abstract_doc", "issue": "issue_doc", "cspan": "cspan_doc", "entity": "entity_doc"}
 
 RUNNERS = {
     "render": _st_render, "acquire": _st_acquire, "adapt": _st_adapt,
@@ -386,13 +395,14 @@ for _m in META_IDS:
 
 PRESETS = [
     ("全链(等价一键重跑)", ORDER),
+    ("收敛链(元数据+呈现,不取数/不跑NER)", list(LEAN_IDS)),
     ("只后链(元数据+实体)", list(META_IDS) + ["vreorder", "vertical", "normalize", "ner"]),
     ("只重建呈现(查看器+总览)", ["viewer", "index"]),
     ("只归一化及以下", ["merge", "unify"]),
 ]
 # 菜单默认勾选: 全选。因为「一键重跑」主区的动作 = 执行当前勾选(= 菜单里的"执行选中阶段"),
 # 默认若不勾全, 这个键就不再是"一键重跑"了。想少跑/不烧 LLM 有两条路:
-# 「快速重跑(跳NER)」独立键, 或在箭头菜单里取消勾选后回来点主区。
+# 「快速重跑(收敛链)」独立键, 或在箭头菜单里取消勾选后回来点主区。
 DEFAULT_IDS = list(ORDER)
 
 

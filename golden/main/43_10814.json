@@ -1,0 +1,1563 @@
+{
+ "doc": "43_10814",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-B 人工核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "43_10814",
+  "generated": "2026-11-26 09:52",
+  "references": [
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "1) 北原孝雄, 増田 卓, 相馬一亥: くも膜下出血における急死の原因の検討. Neurol Surg 21: 781-786, 1993",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "北原孝雄",
+     "増田卓",
+     "相馬一亥"
+    ],
+    "authors_raw": "北原孝雄, 増田 卓, 相馬一亥",
+    "et_al": false,
+    "year": "1993",
+    "title": "くも膜下出血における急死の原因の検討",
+    "source": "Neurol Surg 21: 781-786",
+    "volume": null,
+    "issue": null,
+    "pages": "781-786",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "くも膜下出血における急死の原因の検討",
+     "authors_raw": "北原孝雄, 増田 卓, 相馬一亥",
+     "year": "1993",
+     "source": "Neurol Surg 21: 781-786"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "2) Schievink WI, Wijdicks EF, Parisi JE, et al: Sudden death from aneurysmal subarachnoid hemorrhage. Neurology 45: 871-874, 1995",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "Schievink WI",
+     "Wijdicks EF",
+     "Parisi JE"
+    ],
+    "authors_raw": "Schievink WI, Wijdicks EF, Parisi JE, et al",
+    "et_al": true,
+    "year": "1995",
+    "title": "Sudden death from aneurysmal subarachnoid hemorrhage",
+    "source": "Neurology 45: 871-874",
+    "volume": null,
+    "issue": null,
+    "pages": "871-874",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Sudden death from aneurysmal subarachnoid hemorrhage",
+     "authors_raw": "Schievink WI, Wijdicks EF, Parisi JE, et al",
+     "year": "1995",
+     "source": "Neurology 45: 871-874"
+    }
+   },
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "3) Ogura T, Satoh A, Ooigawa H, et al: Characteristics and prognostic value of acute catecholamine surge in patients with aneurysmal subarachnoid hemorrhage. Neurol Res 34: 484-490, 2012",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "Ogura T",
+     "Satoh A",
+     "Ooigawa H"
+    ],
+    "authors_raw": "Ogura T, Satoh A, Ooigawa H, et al",
+    "et_al": true,
+    "year": "2012",
+    "title": "Characteristics and prognostic value of acute catecholamine surge in patients with aneurysmal subarachnoid hemorrhage",
+    "source": "Neurol Res 34: 484-490",
+    "volume": null,
+    "issue": null,
+    "pages": "484-490",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Characteristics and prognostic value of acute catecholamine surge in patients with aneurysmal subarachnoid hemorrhage",
+     "authors_raw": "Ogura T, Satoh A, Ooigawa H, et al",
+     "year": "2012",
+     "source": "Neurol Res 34: 484-490"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "4) Chen S, Li Q, Wu H, et al: The harmful effects of subarachnoid hemorrhage on extracerebral organs. Biomed Res Int 2014. DOI: 10.1155/2014/858496",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "Chen S",
+     "Li Q",
+     "Wu H"
+    ],
+    "authors_raw": "Chen S, Li Q, Wu H, et al",
+    "et_al": true,
+    "year": "2014",
+    "title": "The harmful effects of subarachnoid hemorrhage on extracerebral organs",
+    "source": "Biomed Res Int",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1155/2014/858496",
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "The harmful effects of subarachnoid hemorrhage on extracerebral organs",
+     "authors_raw": "Chen S, Li Q, Wu H, et al",
+     "year": "2014",
+     "source": "Biomed Res Int",
+     "doi": "10.1155/2014/858496"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "5) 佐藤 章: 重症くも膜下出血急性期の病態と治療. 脳神外ジャーナル7: 24-31, 1998",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "佐藤章"
+    ],
+    "authors_raw": "佐藤 章",
+    "et_al": false,
+    "year": "1998",
+    "title": "重症くも膜下出血急性期の病態と治療",
+    "source": "脳神外ジャーナル7: 24-31",
+    "volume": null,
+    "issue": null,
+    "pages": "24-31",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "重症くも膜下出血急性期の病態と治療",
+     "authors_raw": "佐藤 章",
+     "year": "1998",
+     "source": "脳神外ジャーナル7: 24-31"
+    }
+   },
+   {
+    "num": 6,
+    "style": "numbered",
+    "raw": "6) 佐藤 章, 中村 弘, 小林繁樹ら: 重症くも膜下出血急性期治療における頭蓋内および全身的複合病態の意義. 脳卒中の外 32: 97-102, 2004",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "佐藤章",
+     "中村弘",
+     "小林繁樹"
+    ],
+    "authors_raw": "佐藤 章, 中村 弘, 小林繁樹ら",
+    "et_al": false,
+    "year": "2004",
+    "title": "重症くも膜下出血急性期治療における頭蓋内および全身的複合病態の意義",
+    "source": "脳卒中の外 32: 97-102",
+    "volume": null,
+    "issue": null,
+    "pages": "97-102",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "重症くも膜下出血急性期治療における頭蓋内および全身的複合病態の意義",
+     "authors_raw": "佐藤 章, 中村 弘, 小林繁樹ら",
+     "year": "2004",
+     "source": "脳卒中の外 32: 97-102"
+    }
+   },
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "7) 佐瀬泰玄, 小野寺英孝, 内田将司ら: Stress index からみるくも膜下出血の重症度と転帰. 脳卒中 39: 1-5, 2017",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "佐瀬泰玄",
+     "小野寺英孝",
+     "内田将司"
+    ],
+    "authors_raw": "佐瀬泰玄, 小野寺英孝, 内田将司ら",
+    "et_al": false,
+    "year": "2017",
+    "title": "Stress index からみるくも膜下出血の重症度と転帰",
+    "source": "脳卒中 39: 1-5",
+    "volume": null,
+    "issue": null,
+    "pages": "1-5",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Stress index からみるくも膜下出血の重症度と転帰",
+     "authors_raw": "佐瀬泰玄, 小野寺英孝, 内田将司ら",
+     "year": "2017",
+     "source": "脳卒中 39: 1-5"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "8) 吉田康成, 峰岸明美, 阿波根朝光ら: 破裂脳動脈瘤によるクモ膜下出血症例における生理活性アミンの変動とその臨床的意義. Neurol Med Chir (Tokyo) 27: 946-953, 1987 SAH 重症例に対する外科的治療介入の適否の決定に迷うことがある。これまでに、重症例における転帰別のSIの有意差が示された研究は、泷錐しうる限りない。佐瀬らは、軽症例で転帰不良となった群は転帰良好群よりもSIが高値であったことを示し、重症例では臨床的予後によるSIの差を認めなかったことを示した $ ^{7} $。本研究では、重症例における転帰良好群では、転帰不良群よりも血糖値とSIが有意に低値であるという、過去には示されていない結果を得た。重症例の中の転帰良好例を治療介入前に抽出することを目的とし、一般的に外科治療介入困難なWFNS grade Vにおける転帰と血糖値、SIの関連について検討を行った。その結果、血糖値とSIは予後予測因子となり、両者で感度は同等であったが、SIは血糖値より特異度が高い結果が得られた。さらに、心肺停止後と両側瞳孔散大を除いたWFNS grade Vを対象にして、SIの予後予測能を解析すると、カットオフ値は56.00であり、WFNS grade V全体と同等の感度で特異度はより高く、重症であってもSI 56.00以下であれば良好な転帰をたどる可能性があることが示唆された。\n本研究で得られたSIのカットオフ値である56.00は，過去の報告のSI50以上での高度重症例の提唱 $ ^{6} $と近似する．心肺停止後，両側瞳孔散大後かつSIが高ければ救命困難と判断するのもやむを得ないかもしれないが，それ以外の症例に対しては，積極的外科治療介入が可能となることを考慮して，全身管理に努めるべきであ ると考える。",
+    "page": 4,
+    "box": [
+     643.0,
+     1261.3,
+     1126.2,
+     1377.4
+    ],
+    "uid": "u3_11",
+    "authors": [
+     "吉田康成",
+     "峰岸明美",
+     "阿波根朝光ら: 破裂脳動脈瘤によるクモ膜下出血症例における生理活性アミンの変動とその臨床的意義. Neurol Med Chir (Tokyo) 27: 946-953"
+    ],
+    "authors_raw": "吉田康成, 峰岸明美, 阿波根朝光ら",
+    "et_al": false,
+    "year": "1987",
+    "title": "破裂脳動脈瘤によるクモ膜下出血症例における生理活性アミンの変動とその臨床的意義",
+    "source": null,
+    "volume": "27",
+    "issue": null,
+    "pages": "946-953",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "8) 吉田康成, 峰岸明美, 阿波根朝光ら: 破裂脳動脈瘤によるクモ膜下出血症例における生理活性アミンの変動とその臨床的意義. Neurol Med Chir (Tokyo) 27: 946-953, 1987 SAH 重症例に対する外科的治療介入の適否の決定に迷うことがある。これまでに、重症例における転帰別のSIの有意差が示された研究は、泷錐しうる限りない。佐瀬らは、軽症例で転帰不良となった群は転帰良好群よりもSIが高値であったことを示し、重症例では臨床的予後によるSIの差を認めなかったことを示した $ ^{7} $。本研究では、重症例における転帰良好群では、転帰不良群よりも血糖値とSIが有意に低値であるという、過去には示されていない結果を得た。重症例の中の転帰良好例を治療介入前に抽出することを目的とし、一般的に外科治療介入困難なWFNS grade Vにおける転帰と血糖値、SIの関連について検討を行った。その結果、血糖値とSIは予後予測因子となり、両者で感度は同等であったが、SIは血糖値より特異度が高い結果が得られた。さらに、心肺停止後と両側瞳孔散大を除いたWFNS grade Vを対象にして、SIの予後予測能を解析すると、カットオフ値は56.00であり、WFNS grade V全体と同等の感度で特異度はより高く、重症であってもSI 56.00以下であれば良好な転帰をたどる可能性があることが示唆された。\n本研究で得られたSIのカットオフ値である56.00は，過去の報告のSI50以上での高度重症例の提唱 $ ^{6} $と近似する．心肺停止後，両側瞳孔散大後かつSIが高ければ救命困難と判断するのもやむを得ないかもしれないが，それ以外の症例に対しては，積極的外科治療介入が可能となることを考慮して，全身管理に努めるべきであ ると考える。",
+    "normalized": {
+     "title": "破裂脳動脈瘤によるクモ膜下出血症例における生理活性アミンの変動とその臨床的意義",
+     "authors_raw": "吉田康成, 峰岸明美, 阿波根朝光ら",
+     "year": "1987"
+    }
+   }
+  ],
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+   },
+   "per_page_detail": {}
+  },
+  "title": {
+   "value": "くも膜下出血急性期患者における stress index の検討",
+   "page": 1,
+   "box": [
+    296.4,
+    261.7,
+    971.7,
+    298.9
+   ],
+   "uid": "u0_3",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "くも膜下出血急性期患者における stress index の検討",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      32
+     ],
+     "norm_span": [
+      0,
+      32
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "Assessment of stress index in patients with subarachnoid hemorrhage of acute phase",
+   "page": 5,
+   "box": [
+    255.3,
+    218.7,
+    1009.2,
+    245.2
+   ],
+   "uid": "u4_3",
+   "confidence": {
+    "level": "mid",
+    "source": "tail_matter"
+   },
+   "normalized": "Assessment of stress index in patients with subarachnoid hemorrhage of acute phase",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      82
+     ],
+     "norm_span": [
+      0,
+      82
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "伊藤 清佳",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "京都岡本記念病院脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     192.9,
+     339.6,
+     1070.0,
+     699.0
+    ],
+    "normalized": "伊藤 清佳",
+    "name_key": "伊藤清佳",
+    "affiliation_normalized": "京都岡本記念病院脳神経外科",
+    "affiliation_key": "京都岡本記念病院脳神経外科"
+   },
+   {
+    "name": "深尾 繁治",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "京都岡本記念病院脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     192.9,
+     339.6,
+     1070.0,
+     699.0
+    ],
+    "normalized": "深尾 繁治",
+    "name_key": "深尾繁治",
+    "affiliation_normalized": "京都岡本記念病院脳神経外科",
+    "affiliation_key": "京都岡本記念病院脳神経外科"
+   },
+   {
+    "name": "野々山 裕",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "京都岡本記念病院脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     192.9,
+     339.6,
+     1070.0,
+     699.0
+    ],
+    "normalized": "野々山 裕",
+    "name_key": "野々山裕",
+    "affiliation_normalized": "京都岡本記念病院脳神経外科",
+    "affiliation_key": "京都岡本記念病院脳神経外科"
+   },
+   {
+    "name": "藤田 智昭",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "京都岡本記念病院脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     192.9,
+     339.6,
+     1070.0,
+     699.0
+    ],
+    "normalized": "藤田 智昭",
+    "name_key": "藤田智昭",
+    "affiliation_normalized": "京都岡本記念病院脳神経外科",
+    "affiliation_key": "京都岡本記念病院脳神経外科"
+   },
+   {
+    "name": "辻 篤司",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "滋賀医科大学脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     192.9,
+     339.6,
+     1070.0,
+     699.0
+    ],
+    "normalized": "辻 篤司",
+    "name_key": "辻篤司",
+    "affiliation_normalized": "滋賀医科大学脳神経外科",
+    "affiliation_key": "滋賀医科大学脳神経外科"
+   },
+   {
+    "name": "野崎 和彦",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "滋賀医科大学脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     192.9,
+     339.6,
+     1070.0,
+     699.0
+    ],
+    "normalized": "野崎 和彦",
+    "name_key": "野崎和彦",
+    "affiliation_normalized": "滋賀医科大学脳神経外科",
+    "affiliation_key": "滋賀医科大学脳神経外科"
+   },
+   {
+    "name": "木戸岡 実",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "京都岡本記念病院脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     192.9,
+     339.6,
+     1070.0,
+     699.0
+    ],
+    "normalized": "木戸岡 実",
+    "name_key": "木戸岡実",
+    "affiliation_normalized": "京都岡本記念病院脳神経外科",
+    "affiliation_key": "京都岡本記念病院脳神経外科"
+   }
+  ],
+  "affiliations": [
+   "京都岡本記念病院脳神経外科",
+   "滋賀医科大学脳神経外科"
+  ],
+  "abstract": {
+   "value": "【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+   "page": 1,
+   "box": [
+    192.9,
+    339.6,
+    1070.0,
+    699.0
+   ],
+   "confidence": {
+    "level": "high",
+    "source": "regex",
+    "uid_head": "u0_4"
+   },
+   "normalized": "【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり,CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する.本研究はSIとSAH重症度や転帰との関連を解析することを目的とした.【方法】4年間に2施設で治療したSAHを対象とし,重症度と転帰別に各々2群に分け,搬入時の生化学因子(K, Glu)を診療録より収集し,各群間,およびGrade(G)Vでの生化学因子の解析を行った.【結果】対象症例122例について,重症群(66例),転帰不良群(62例)は,それぞれ軽症群(56例),転帰良好群(60例)に比べ,GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった.【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      399
+     ],
+     "norm_span": [
+      0,
+      399
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "abstract_en": {
+   "value": "Background and Purpose: Subarachnoid hemorrhage (SAH) in an acute phase causes increase in serum catecholamine concentration, which is well associated with stress index (SI) calculated as serum glucose (Glu) divided by potassium (K). The purpose of this study was to analyze the relationship between SI and severity of SAH, and SI and patient's outcome. Methods: We collected SAH patient's clinical data (including K and Glu on arrival) from two institutes for the past four years. We divided SAH patients into two groups based on severity of SAH and patient's outcome. K, Glu, and SI were compared between the two groups. Results: We retrospectively analyzed 122 SAH patients. Glu and SI were significantly higher (p < 0.01 for both Glu and SI) in the severe (n=66) and poor outcome (n=62) groups than in the moderate (n=56) and good outcome (n=60) groups. In World Federation of Neurological Surgeons grade V patients, the receiver operating characteristics assessment revealed that the good outcome group could be detected by SI  $ \\leq $56.00. Conclusion: SI might be simply used as a prognosis predicting factor in clinical situations.",
+   "page": 5,
+   "box": [
+    590.8,
+    164.5,
+    675.2,
+    188.6
+   ],
+   "from_tail": true,
+   "confidence": {
+    "level": "high",
+    "source": "regex",
+    "uid_head": "u4_2"
+   },
+   "normalized": "Background and Purpose: Subarachnoid hemorrhage (SAH) in an acute phase causes increase in serum catecholamine concentration, which is well associated with stress index (SI) calculated as serum glucose (Glu) divided by potassium (K). The purpose of this study was to analyze the relationship between SI and severity of SAH, and SI and patient's outcome. Methods: We collected SAH patient's clinical data (including K and Glu on arrival) from two institutes for the past four years. We divided SAH patients into two groups based on severity of SAH and patient's outcome. K, Glu, and SI were compared between the two groups. Results: We retrospectively analyzed 122 SAH patients. Glu and SI were significantly higher (p < 0.01 for both Glu and SI) in the severe (n=66) and poor outcome (n=62) groups than in the moderate (n=56) and good outcome (n=60) groups. In World Federation of Neurological Surgeons grade V patients, the receiver operating characteristics assessment revealed that the good outcome group could be detected by SI  $ \\leq $56.00. Conclusion: SI might be simply used as a prognosis predicting factor in clinical situations.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1140
+     ],
+     "norm_span": [
+      0,
+      1140
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Key words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication",
+   "Key words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication"
+  ],
+  "journal": {
+   "value": "脳卒中",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "脳卒中",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      3
+     ],
+     "norm_span": [
+      0,
+      3
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2021,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2021",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 43,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "43",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "pages": {
+   "value": "201-205",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "201-205",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      7
+     ],
+     "norm_span": [
+      0,
+      7
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "転帰",
+   "症例",
+   "アウトカム",
+   "治療",
+   "カテコラミン",
+   "血糖値",
+   "グレード",
+   "急性"
+  ],
+  "keywords_en": [
+   "subarachnoid hemorrhage",
+   "stress index",
+   "acute phase",
+   "catecholamine surge",
+   "surgical indication"
+  ],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "raw": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "citation_text": "^{1)}",
+    "offset": [
+     7,
+     12
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "raw": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "citation_text": "^{1)}",
+    "offset": [
+     21,
+     26
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "raw": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "citation_text": "^{1)}",
+    "offset": [
+     35,
+     40
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "raw": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "citation_text": "^{1)}",
+    "offset": [
+     49,
+     54
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "raw": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "citation_text": "^{2)}",
+    "offset": [
+     62,
+     67
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "raw": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "citation_text": "^{2)}",
+    "offset": [
+     76,
+     81
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "raw": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)} \n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．",
+    "citation_text": "^{1)}",
+    "offset": [
+     90,
+     95
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "1",
+    "offset": [
+     93,
+     94
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "4",
+    "offset": [
+     95,
+     96
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "5",
+    "offset": [
+     173,
+     174
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "7",
+    "offset": [
+     175,
+     176
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "5",
+    "offset": [
+     254,
+     255
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "6",
+    "offset": [
+     256,
+     257
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "5",
+    "offset": [
+     281,
+     282
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_7",
+    "kind": "superscript",
+    "sentence": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "raw": "くも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および",
+    "citation_text": "7",
+    "offset": [
+     283,
+     284
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_14",
+    "kind": "superscript",
+    "sentence": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "raw": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "citation_text": "5",
+    "offset": [
+     77,
+     78
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_14",
+    "kind": "superscript",
+    "sentence": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "raw": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "citation_text": "8",
+    "offset": [
+     79,
+     80
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 8,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_14",
+    "kind": "superscript",
+    "sentence": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "raw": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "citation_text": "5",
+    "offset": [
+     196,
+     197
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_14",
+    "kind": "superscript",
+    "sentence": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "raw": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "citation_text": "6",
+    "offset": [
+     198,
+     199
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_14",
+    "kind": "superscript",
+    "sentence": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "raw": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "citation_text": "^{5)}",
+    "offset": [
+     299,
+     304
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_14",
+    "kind": "superscript",
+    "sentence": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "raw": "実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．",
+    "citation_text": "^{6)}",
+    "offset": [
+     458,
+     463
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "raw": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     18,
+     27
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "raw": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     51,
+     60
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "raw": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     91,
+     100
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "raw": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     123,
+     132
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "raw": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     161,
+     170
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "raw": "Sayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D.",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     201,
+     210
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "$ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital  \n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science",
+    "raw": "$ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital  \n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     0,
+     9
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "$ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital  \n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science",
+    "raw": "$ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital  \n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     11,
+     20
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_4",
+    "kind": "superscript",
+    "sentence": "$ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital  \n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science",
+    "raw": "$ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital  \n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     83,
+     92
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u3_11"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "kind": "parenthetical",
+    "sentence": "Key words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication\n(Jpn J Stroke 43: 201–205, 2021)",
+    "raw": "Key words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication\n(Jpn J Stroke 43: 201–205, 2021)",
+    "citation_text": "(Jpn J Stroke 43: 201–205, 2021)",
+    "offset": [
+     104,
+     136
+    ],
+    "authors": [
+     "Jpn J Stroke 43: 201–205"
+    ],
+    "year": "2021",
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked",
+    "resolve_note": "no_ref_for_author_year"
+   }
+  ],
+  "body": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)}\n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨：【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり，CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する．本研究はSIとSAH重症度や転帰との関連を解析することを目的とした．【方法】4年間に2施設で治療したSAHを対象とし，重症度と転帰別に各々2群に分け，搬入時の生化学因子(K, Glu)を診療録より収集し，各群間，およびGrade(G)Vでの生化学因子の解析を行った．【結果】対象症例122例について，重症群(66例)，転帰不良群(62例)は，それぞれ軽症群(56例)，転帰良好群(60例)に比べ，GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった．【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された．\n\nKey words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication\nSI と臨床的予後との関連を明らかにすることを目的とした.\n\nくも膜下出血(subarachnoid hemorrhage: SAH)の急性期には，種々の血算，生化学的異常や全身合併症が生じる．その原因の一つはカテコラミンサージとされており  ^{1-4} ，血糖値を血清K値で除した値で表されるstress index(SI)は，SAH重症度と関連し，血中カテコラミン推移と相関することが報告された  ^{5-7} ．カテコラミンには，ノルエピネフリン，エピネフリン，ドパミンがあり，血中カテコラミン濃度測定の対象物質，またその測定方法について一定の見解はない  ^{5,6} ．SAH急性期には数値の変動が大きく  ^{5-7} ，短時間内に繰り返し測定することは困難である．SIは通常診療において簡便に算出可能であり，カテコラミンサージの状態をある程度予測できると思われるが，SAH患者の予後予測におけるSIの有用性に関する報告は少ない．本研究では，急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において，SIとSAH重症度との関連および\n\n京都岡本記念病院と滋賀医科大学に，2014年5月から2018年4月までの期間に来院し，発症から72時間以内に治療介入(保存的治療，開頭クリッピング術，およびコイル塞栓術による治療)した症例162例を対象とし，発症前に糖尿病と診断されていた症例19例，経静脈的輸液開始後に転院搬送された患者18例，手術合併症による転帰不良症例3例を除いた122例を研究対象とした．経静脈的輸液は血清生化学値に影響を与えるため除外した．明らかに手術手技による合併症により不良な転帰となった症例は，本研究の結果に大きな偏りを与えると判断したため除外した．対象症例の搬入時World Federation of Neurological Surgeons grade(WFNS grade)，退院時modified Rankin Scale(mRS)，搬入時血中K値，血糖値，SI, rANの部位(前方循環，後方循環に分類)を診療録から収集した．治療方法の選択は各施設に委ねられた．なお，本研究は，各施設のIRBの承認(京都岡本記念病院IRB許可番号2019-12，2019年4月9日承認，滋賀医科大学IRB整理番号R2019-073，2019年6月7日承認)を受けて行われた．\n患者を重症度と転帰により各々2群に分け，軽症群（moderate群）をWFNS grade I–IIとし，重症群(severe群）を III-V，また，転帰良好群(good outcome 群)を mRS0-2，不良群(poor outcome 群)を 3-6 とした．各群間における血清 K 値，血糖値，SI の差の有無，および，一般的に外科治療介入をためらう WFNS grade V，さらに心肺停止後と両側瞳孔散大を除いた WFNS grade V での SI を用いた転帰の予測能について，受信者動作特性(receiver operating characteristics: ROC)解析を行った．統計手法に SPSS  ^{®} を用いた．\n\n群）をⅢ-V，また，転帰良好群(good outcome群）をmRS0-2，不良群(poor outcome群）を3-6とした．各群間における血清K値，血糖値，SIの差の有無，および，一般的に外科治療介入をためらうWFNS grade V，さらに心肺停止後と両側瞳孔散大を除いたWFNS grade VでのSIを用いた転帰の予測能について，受信者動作特性(receiver operating characteristics: ROC)解析を行った．統計手法にSPSS $ ^{®} $を用いた．\n対象症例総数 122 例について, WFNS 分類は, grade I が 34 例, II が 22 例, III が 7 例, IV が 13 例, V が 46 例であった. mRS は, 0 が 38 例, 1 が 8 例, 2 が 14 例, 3 が 10 例, 4 が 11 例, 5 が 11 例, 6 が 30 例であった. moderate 群は 56 例, severe 群が 66 例, good outcome 群は 60 例, poor outcome 群が 62 例であった(Table 1).\n\n明らかに発症から72時間以内であるが明確な発症時刻が不明な症例(31例)を除き, 91例に対して発症からSI測定までの時間の平均値は81.03分(30~660分)であった.\n\nModerate 群(56 例)は, severe 群(66 例)と比較し, 血清 K 値は有意に高く (p=0.046), 血糖値, SI は有意に低かった (血糖値 p=0.000, SI p=0.000). Good outcome 群(60 例)は, poor outcome 群(62 例)と比較し, 血糖値, SI は有意に低かった (血糖値 p=0.000, SI p=0.000) (Table 2).\n\nModerate 群(56 例)における good outcome(45 例), poor outcome(11 例)両群間では, 生化学因子の有意差を認めなかった. Severe 群(66 例)における good outcome (15 例)では, poor outcome(51 例)と比較し, 有意に血糖値と SI が低値を示した(血糖値 p=0.014, SI p=0.038). WFNS grade V(46 例)における good outcome(7 例)は, poor outcome(39 例)と比較し, 血糖値と SI が有意に低値だった(血糖 p=0.046, SI p=0.026)(Table 3).\n\nrAN の部位別では, 前方循環(110 例)において, 後方循環(12 例)より有意に血清 K 値が高かった(p=0.025)が, 血糖値と SI に関しては有意差を認めなかった.\n\n心肺停止後(3例)と両側瞳孔散大(1例)を除いたWFNS grade V (42例)を対象に, 独立変数SIにおける転帰予測能のROC解析を行った結果, AUCは0.749, カットオフ値は56.00であり, この時の感度は0.857, 特異度は0.657(偽陽性率0.343)であった.\n\n現在のSAH治療において, 軽症例に対しては超急性期の積極的外科治療が行われることに異論はない. しかし, SAH 重症例, 特にWFNS grade Vに属する症例の中では, 圧迫効果を持つ血腫を伴うものや水頭症を合併するものを除くと, 積極的外科治療適応となる可能性が低い. 重症例における発症後比較的短時間内の症状は, 昏睡状態から回復過程にあるのか, 増悪過程にあるのか, 来院時の診察のみでは判断が困難な場合も多い⁶⁾. 一見外科治療介入の適応にないとされる重症例の中に, 実は不可逆的脳損傷が強くない症例が含まれているとすれば, それらに対する外科治療を考慮して, 積極的に呼吸循環系の維持, 頭蓋内圧管理を中心とした内科治療に努めるべきであり, 治療の機会を逸してはならない⁵, ⁶⁾. 重症例の中の転帰良好例を治療介入前に抽出できる生化学因子が存在すれば, その意義は大きいと考えられる.\nこれまでに, SAH患者を用いた後方視的研究において, SIが高いほど血中状态の変動が大きく, SIはSAH 重症度によく相関し, 血中状态の変動ともよく相関することが報告され⁵, ⁶⁾, カテコラミンサージによる神経学的, 全身的重症例をSIで予測しうることも報告されている⁵⁻⁷⁾.\n\n実臨床において，エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり，具体的な評価方法が存在しない  ^{5,8)} ことから，血中カテコラミン値をカテコラミンサージの指標とすることは困難である．したがって，即時に算出可能なSIという指標で，急性期SAH患者のカテコラミンサージの状態をある程度推測できることは，臨床上きわめて有用である  ^{5,6)} ．SIの正常値は，血糖値，血清K値の正常値から計算され，18以上35以下である．佐藤は，血中カテコラミン値同様に，SIは発症24時間で正常化するが，SAH重症例では高値が持続することを示した  ^{5)} ．佐藤らは，単施設で1431例のSAH患者について後方視的に検討した結果，SI50以上がカテコラミンサージによる神経学的，全身的高度重症例であることを示し，比較的軽症であるにもかかわらずSI50以上を示す症例では，カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} ．\n\nK; serum potassium level, mean ± standard deviation, Glu; serum glucose level, mean ± standard deviation, SI; stress index, mean ± standard deviation\n* p<0.05, ** p<0.01\n\nK; serum potassium level, mean ± standard deviation, Glu; serum glucose level, mean ± standard deviation, SI; stress index, mean ± standard deviation\n* p<0.05\n\nGlu: serum glucose level\nAUC: area under the curve\n\nAUC: area under the curve\n\nSayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D. $ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital\n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science\n\nBackground and Purpose: Subarachnoid hemorrhage (SAH) in an acute phase causes increase in serum catecholamine concentration, which is well associated with stress index (SI) calculated as serum glucose (Glu) divided by potassium (K). The purpose of this study was to analyze the relationship between SI and severity of SAH, and SI and patient's outcome. Methods: We collected SAH patient's clinical data (including K and Glu on arrival) from two institutes for the past four years. We divided SAH patients into two groups based on severity of SAH and patient's outcome. K, Glu, and SI were compared between the two groups. Results: We retrospectively analyzed 122 SAH patients. Glu and SI were significantly higher (p < 0.01 for both Glu and SI) in the severe (n=66) and poor outcome (n=62) groups than in the moderate (n=56) and good outcome (n=60) groups. In World Federation of Neurological Surgeons grade V patients, the receiver operating characteristics assessment revealed that the good outcome group could be detected by SI  $ \\leq $56.00. Conclusion: SI might be simply used as a prognosis predicting factor in clinical situations.\n\nKey words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication\n(Jpn J Stroke 43: 201–205, 2021)",
+  "funding": [],
+  "software": [
+   {
+    "kind": "software",
+    "name": "SPSS",
+    "locations": [
+     {
+      "uid": "u0_9",
+      "page": 1,
+      "evidence_span": "SPSS"
+     },
+     {
+      "uid": "u1_2",
+      "page": 2,
+      "evidence_span": "SPSS"
+     }
+    ]
+   },
+   {
+    "kind": "software",
+    "name": "R",
+    "locations": [
+     {
+      "uid": "u0_9",
+      "page": 1,
+      "evidence_span": "R"
+     }
+    ]
+   }
+  ],
+  "datasets": [],
+  "keywords_auto": [
+   "転帰",
+   "症例",
+   "アウトカム",
+   "治療",
+   "カテコラミン",
+   "血糖値",
+   "グレード",
+   "急性"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 31,
+   "unresolved": 1,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "京都岡本記念病院脳神経外科",
+   "滋賀医科大学脳神経外科"
+  ],
+  "keywords_normalized": [
+   "転帰",
+   "症例",
+   "アウトカム",
+   "治療",
+   "カテコラミン",
+   "血糖値",
+   "グレード",
+   "急性"
+  ],
+  "normalized_body": "伊藤 清佳  ^{1)}  深尾 繁治  ^{1)}  野々山 裕  ^{1)}  藤田 智昭  ^{1)}\n辻 篤司  ^{2)}  野崎 和彦  ^{2)}  木戸岡 実  ^{1)}\n要旨:【背景および目的】くも膜下出血(SAH)急性期の病態はカテコラミン血中濃度(CA)の推移と関連があり,CAと血糖値(Glu)を血清K値(K)で除した値であるstress index(SI)は相関する.本研究はSIとSAH重症度や転帰との関連を解析することを目的とした.【方法】4年間に2施設で治療したSAHを対象とし,重症度と転帰別に各々2群に分け,搬入時の生化学因子(K, Glu)を診療録より収集し,各群間,およびGrade(G)Vでの生化学因子の解析を行った.【結果】対象症例122例について,重症群(66例),転帰不良群(62例)は,それぞれ軽症群(56例),転帰良好群(60例)に比べ,GluとSIが有意に高値だった(いずれもp<0.01).GVではSI 56.00以下で転帰良好例を抽出することが可能だった.【結論】SIがSAH急性期における簡便な予後予測因子となる可能性が示唆された.\n\nKey words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication\nSI と臨床的予後との関連を明らかにすることを目的とした.\n\nくも膜下出血(subarachnoid hemorrhage: SAH)の急性期には,種々の血算,生化学的異常や全身合併症が生じる.その原因の一つはカテコラミンサージとされており  ^{1-4} ,血糖値を血清K値で除した値で表されるstress index(SI)は,SAH重症度と関連し,血中カテコラミン推移と相関することが報告された  ^{5-7} .カテコラミンには,ノルエピネフリン,エピネフリン,ドパミンがあり,血中カテコラミン濃度測定の対象物質,またその測定方法について一定の見解はない  ^{5,6} .SAH急性期には数値の変動が大きく  ^{5-7} ,短時間内に繰り返し測定することは困難である.SIは通常診療において簡便に算出可能であり,カテコラミンサージの状態をある程度予測できると思われるが,SAH患者の予後予測におけるSIの有用性に関する報告は少ない.本研究では,急性期に治療した破裂動脈瘤(ruptured aneurysm: rAN)によるSAH患者において,SIとSAH重症度との関連および\n\n京都岡本記念病院と滋賀医科大学に,2014年5月から2018年4月までの期間に来院し,発症から72時間以内に治療介入(保存的治療,開頭クリッピング術,およびコイル塞栓術による治療)した症例162例を対象とし,発症前に糖尿病と診断されていた症例19例,経静脈的輸液開始後に転院搬送された患者18例,手術合併症による転帰不良症例3例を除いた122例を研究対象とした.経静脈的輸液は血清生化学値に影響を与えるため除外した.明らかに手術手技による合併症により不良な転帰となった症例は,本研究の結果に大きな偏りを与えると判断したため除外した.対象症例の搬入時World Federation of Neurological Surgeons grade(WFNS grade),退院時modified Rankin Scale(mRS),搬入時血中K値,血糖値,SI, rANの部位(前方循環,後方循環に分類)を診療録から収集した.治療方法の選択は各施設に委ねられた.なお,本研究は,各施設のIRBの承認(京都岡本記念病院IRB許可番号2019-12,2019年4月9日承認,滋賀医科大学IRB整理番号R2019-073,2019年6月7日承認)を受けて行われた.\n患者を重症度と転帰により各々2群に分け,軽症群(moderate群)をWFNS grade I–IIとし,重症群(severe群)を III-V,また,転帰良好群(good outcome 群)を mRS0-2,不良群(poor outcome 群)を 3-6 とした.各群間における血清 K 値,血糖値,SI の差の有無,および,一般的に外科治療介入をためらう WFNS grade V,さらに心肺停止後と両側瞳孔散大を除いた WFNS grade V での SI を用いた転帰の予測能について,受信者動作特性(receiver operating characteristics: ROC)解析を行った.統計手法に SPSS  ^{®} を用いた.\n\n群)をIII-V,また,転帰良好群(good outcome群)をmRS0-2,不良群(poor outcome群)を3-6とした.各群間における血清K値,血糖値,SIの差の有無,および,一般的に外科治療介入をためらうWFNS grade V,さらに心肺停止後と両側瞳孔散大を除いたWFNS grade VでのSIを用いた転帰の予測能について,受信者動作特性(receiver operating characteristics: ROC)解析を行った.統計手法にSPSS $ ^{®} $を用いた.\n対象症例総数 122 例について, WFNS 分類は, grade I が 34 例, II が 22 例, III が 7 例, IV が 13 例, V が 46 例であった. mRS は, 0 が 38 例, 1 が 8 例, 2 が 14 例, 3 が 10 例, 4 が 11 例, 5 が 11 例, 6 が 30 例であった. moderate 群は 56 例, severe 群が 66 例, good outcome 群は 60 例, poor outcome 群が 62 例であった(Table 1).\n\n明らかに発症から72時間以内であるが明確な発症時刻が不明な症例(31例)を除き, 91例に対して発症からSI測定までの時間の平均値は81.03分(30~660分)であった.\n\nModerate 群(56 例)は, severe 群(66 例)と比較し, 血清 K 値は有意に高く (p=0.046), 血糖値, SI は有意に低かった (血糖値 p=0.000, SI p=0.000). Good outcome 群(60 例)は, poor outcome 群(62 例)と比較し, 血糖値, SI は有意に低かった (血糖値 p=0.000, SI p=0.000) (Table 2).\n\nModerate 群(56 例)における good outcome(45 例), poor outcome(11 例)両群間では, 生化学因子の有意差を認めなかった. Severe 群(66 例)における good outcome (15 例)では, poor outcome(51 例)と比較し, 有意に血糖値と SI が低値を示した(血糖値 p=0.014, SI p=0.038). WFNS grade V(46 例)における good outcome(7 例)は, poor outcome(39 例)と比較し, 血糖値と SI が有意に低値だった(血糖 p=0.046, SI p=0.026)(Table 3).\n\nrAN の部位別では, 前方循環(110 例)において, 後方循環(12 例)より有意に血清 K 値が高かった(p=0.025)が, 血糖値と SI に関しては有意差を認めなかった.\n\n心肺停止後(3例)と両側瞳孔散大(1例)を除いたWFNS grade V (42例)を対象に, 独立変数SIにおける転帰予測能のROC解析を行った結果, AUCは0.749, カットオフ値は56.00であり, この時の感度は0.857, 特異度は0.657(偽陽性率0.343)であった.\n\n現在のSAH治療において, 軽症例に対しては超急性期の積極的外科治療が行われることに異論はない. しかし, SAH 重症例, 特にWFNS grade Vに属する症例の中では, 圧迫効果を持つ血腫を伴うものや水頭症を合併するものを除くと, 積極的外科治療適応となる可能性が低い. 重症例における発症後比較的短時間内の症状は, 昏睡状態から回復過程にあるのか, 増悪過程にあるのか, 来院時の診察のみでは判断が困難な場合も多い6). 一見外科治療介入の適応にないとされる重症例の中に, 実は不可逆的脳損傷が強くない症例が含まれているとすれば, それらに対する外科治療を考慮して, 積極的に呼吸循環系の維持, 頭蓋内圧管理を中心とした内科治療に努めるべきであり, 治療の機会を逸してはならない5, 6). 重症例の中の転帰良好例を治療介入前に抽出できる生化学因子が存在すれば, その意義は大きいと考えられる.\nこれまでに, SAH患者を用いた後方視的研究において, SIが高いほど血中状态の変動が大きく, SIはSAH 重症度によく相関し, 血中状态の変動ともよく相関することが報告され5, 6), カテコラミンサージによる神経学的, 全身的重症例をSIで予測しうることも報告されている5−7).\n\n実臨床において,エピネフリンやノルエピネフリンなどのカテコラミン血中濃度を短時間内に繰り返し測定することは困難であり,具体的な評価方法が存在しない  ^{5,8)} ことから,血中カテコラミン値をカテコラミンサージの指標とすることは困難である.したがって,即時に算出可能なSIという指標で,急性期SAH患者のカテコラミンサージの状態をある程度推測できることは,臨床上きわめて有用である  ^{5,6)} .SIの正常値は,血糖値,血清K値の正常値から計算され,18以上35以下である.佐藤は,血中カテコラミン値同様に,SIは発症24時間で正常化するが,SAH重症例では高値が持続することを示した  ^{5)} .佐藤らは,単施設で1431例のSAH患者について後方視的に検討した結果,SI50以上がカテコラミンサージによる神経学的,全身的高度重症例であることを示し,比較的軽症であるにもかかわらずSI50以上を示す症例では,カテコラミンサージによる呼吸循環系の合併症を疑いモニタリングすることが望ましいと指摘した  ^{6)} .\n\nK; serum potassium level, mean ± standard deviation, Glu; serum glucose level, mean ± standard deviation, SI; stress index, mean ± standard deviation\n* p<0.05, ** p<0.01\n\nK; serum potassium level, mean ± standard deviation, Glu; serum glucose level, mean ± standard deviation, SI; stress index, mean ± standard deviation\n* p<0.05\n\nGlu: serum glucose level\nAUC: area under the curve\n\nAUC: area under the curve\n\nSayaka Ito, M.D., $ ^{1)} $ Shigeharu Fukao, M.D., $ ^{1)} $ Yutaka Nonoyama, M.D., Ph.D., $ ^{1)} $ Tomoaki Fujita, M.D., $ ^{1)} $ Atsushi Tsuji, M.D., Ph.D., $ ^{2)} $ Kazuhiko Nozaki, M.D., Ph.D., $ ^{2)} $ and Minoru Kidooka, M.D., Ph.D. $ ^{1)} $\n $ ^{1)} $Department of Neurosurgery, Kyoto Okamoto Memorial Hospital\n $ ^{2)} $Department of Neurosurgery, Shiga University of Medical Science\n\nBackground and Purpose: Subarachnoid hemorrhage (SAH) in an acute phase causes increase in serum catecholamine concentration, which is well associated with stress index (SI) calculated as serum glucose (Glu) divided by potassium (K). The purpose of this study was to analyze the relationship between SI and severity of SAH, and SI and patient's outcome. Methods: We collected SAH patient's clinical data (including K and Glu on arrival) from two institutes for the past four years. We divided SAH patients into two groups based on severity of SAH and patient's outcome. K, Glu, and SI were compared between the two groups. Results: We retrospectively analyzed 122 SAH patients. Glu and SI were significantly higher (p < 0.01 for both Glu and SI) in the severe (n=66) and poor outcome (n=62) groups than in the moderate (n=56) and good outcome (n=60) groups. In World Federation of Neurological Surgeons grade V patients, the receiver operating characteristics assessment revealed that the good outcome group could be detected by SI  $ \\leq $56.00. Conclusion: SI might be simply used as a prognosis predicting factor in clinical situations.\n\nKey words: subarachnoid hemorrhage, stress index, acute phase, catecholamine surge, surgical indication\n(Jpn J Stroke 43: 201–205, 2021)",
+  "document_type": "article",
+  "is_single_article": true,
+  "quality_flags": [
+   "citations_unresolved",
+   "references_incomplete"
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "citations_unresolved",
+    "references_incomplete"
+   ],
+   "checked": true
+  }
+ }
+}

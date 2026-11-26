@@ -1,0 +1,2411 @@
+{
+ "doc": "40_10569",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-A 人工逐条核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "40_10569",
+  "generated": "2026-11-26 09:52",
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+   },
+   "per_page_detail": {}
+  },
+  "title": {
+   "value": "脳卒中の病型ごとの急性期から回復期までの実態調査 —熊本脳卒中地域連携パスの9年間のデータを用いて—",
+   "page": 1,
+   "box": [
+    266.7,
+    262.4,
+    999.4,
+    339.6
+   ],
+   "uid": "u0_3",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "脳卒中の病型ごとの急性期から回復期までの実態調査 —熊本脳卒中地域連携パスの9年間のデータを用いて—",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      50
+     ],
+     "norm_span": [
+      0,
+      50
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "Survey of stroke types in acute hospitals and Kaifukuki rehabilitation wards: nine years of Kumamoto Stroke Liaison Critical Pathway data",
+   "page": 7,
+   "box": [
+    286.5,
+    997.9,
+    976.9,
+    1055.9
+   ],
+   "uid": "u6_6",
+   "confidence": {
+    "level": "mid",
+    "source": "tail_matter"
+   },
+   "normalized": "Survey of stroke types in acute hospitals and Kaifukuki rehabilitation wards: nine years of Kumamoto Stroke Liaison Critical Pathway data",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      137
+     ],
+     "norm_span": [
+      0,
+      137
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "本田 省二",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "熊本機能病院リハビリテーション科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "本田 省二",
+    "name_key": "本田省二",
+    "affiliation_normalized": "熊本機能病院リハビリテーション科",
+    "affiliation_key": "熊本機能病院リハビリテーション科"
+   },
+   {
+    "name": "徳永 誠",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "熊本機能病院リハビリテーション科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "徳永 誠",
+    "name_key": "徳永誠",
+    "affiliation_normalized": "熊本機能病院リハビリテーション科",
+    "affiliation_key": "熊本機能病院リハビリテーション科"
+   },
+   {
+    "name": "渡邊 進",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "熊本機能病院リハビリテーション科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "渡邊 進",
+    "name_key": "渡邊進",
+    "affiliation_normalized": "熊本機能病院リハビリテーション科",
+    "affiliation_key": "熊本機能病院リハビリテーション科"
+   },
+   {
+    "name": "田北 智裕",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "田北 智裕",
+    "name_key": "田北智裕",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "大塚 忠弘",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "大塚 忠弘",
+    "name_key": "大塚忠弘",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "米原 敏郎",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "米原 敏郎",
+    "name_key": "米原敏郎",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "西徹",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "西徹",
+    "name_key": "西徹",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "寺崎 修司",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "寺崎 修司",
+    "name_key": "寺崎修司",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "三浦 正毅",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "三浦 正毅",
+    "name_key": "三浦正毅",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "平田 好文",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "平田 好文",
+    "name_key": "平田好文",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "山鹿真紀夫",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "山鹿真紀夫",
+    "name_key": "山鹿真紀夫",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   },
+   {
+    "name": "橋本洋一郎",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "熊本脳卒中地域連携ネットワーク研究会",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     193.6,
+     382.2,
+     1069.1,
+     738.8
+    ],
+    "normalized": "橋本洋一郎",
+    "name_key": "橋本洋一郎",
+    "affiliation_normalized": "熊本脳卒中地域連携ネットワーク研究会",
+    "affiliation_key": "熊本脳卒中地域連携ネットワーク研究会"
+   }
+  ],
+  "affiliations": [
+   "熊本機能病院リハビリテーション科",
+   "熊本脳卒中地域連携ネットワーク研究会"
+  ],
+  "abstract": {
+   "value": "【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+   "page": 1,
+   "box": [
+    193.6,
+    382.2,
+    1069.1,
+    738.8
+   ],
+   "confidence": {
+    "level": "high",
+    "source": "regex",
+    "uid_head": "u0_4"
+   },
+   "normalized": "【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8~96.2%,回復期リハ病院で57.5~64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      365
+     ],
+     "norm_span": [
+      0,
+      365
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "abstract_en": {
+   "value": "Background and purpose: This study aimed to identify the types of stroke in acute care hospitals and Kaifukuki rehabilitation wards (KRW). Methods: A total of 20,758 stroke patients were enrolled in the Kumamoto Stroke Liaison Critical Pathway over a period of 9 years. We examined the data from acute hospitals and KRW and their annual trends. Results: The rate of data entry was 60.8–96.1% in acute hospitals and 57.5–64.1% in KRW. The median patient age was 76 years, median length of stay (LOS) in acute hospitals was 14 days, median Functional Independence Measure (FIM) score on admission to KRW was 66, median FIM score on discharge from KRW was 101, and median LOS in KRW was 85 days. The annual trends showed that LOS in acute hospitals and KRW were decreasing, and that data entry rates, FIM on admission, and home discharge rates from KRW were also increasing. Conclusions: If the data entry rate improves, the Stroke Liaison Critical Pathway will be very useful in the stroke survey.",
+   "page": 7,
+   "box": [
+    591.8,
+    943.3,
+    674.4,
+    967.3
+   ],
+   "from_tail": true,
+   "confidence": {
+    "level": "high",
+    "source": "regex",
+    "uid_head": "u6_5"
+   },
+   "normalized": "Background and purpose: This study aimed to identify the types of stroke in acute care hospitals and Kaifukuki rehabilitation wards (KRW). Methods: A total of 20,758 stroke patients were enrolled in the Kumamoto Stroke Liaison Critical Pathway over a period of 9 years. We examined the data from acute hospitals and KRW and their annual trends. Results: The rate of data entry was 60.8–96.1% in acute hospitals and 57.5–64.1% in KRW. The median patient age was 76 years, median length of stay (LOS) in acute hospitals was 14 days, median Functional Independence Measure (FIM) score on admission to KRW was 66, median FIM score on discharge from KRW was 101, and median LOS in KRW was 85 days. The annual trends showed that LOS in acute hospitals and KRW were decreasing, and that data entry rates, FIM on admission, and home discharge rates from KRW were also increasing. Conclusions: If the data entry rate improves, the Stroke Liaison Critical Pathway will be very useful in the stroke survey.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      995
+     ],
+     "norm_span": [
+      0,
+      995
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Key words: stroke, liaison clinical pathway, actual situation, annual trend",
+   "Key words: stroke, liaison clinical pathway, actual situation, annual trend"
+  ],
+  "journal": {
+   "value": "脳卒中",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "脳卒中",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      3
+     ],
+     "norm_span": [
+      0,
+      3
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2018,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2018",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 40,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "40",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "pages": {
+   "value": "343-349",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "343-349",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      7
+     ],
+     "norm_span": [
+      0,
+      7
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "病院",
+   "回復期",
+   "リハ",
+   "急性",
+   "脳卒中",
+   "データ",
+   "退院",
+   "日数"
+  ],
+  "keywords_en": [
+   "stroke",
+   "liaison clinical pathway",
+   "actual situation",
+   "annual trend"
+  ],
+  "body": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている. しかし, 脳卒中としてまとめられていて, 脳梗塞, 脳出血, くも膜下出血ごとの解析が行われていなかったり, 急性期病院だけあるいは回復期リハビリテーション(リハ)病院だけのデータであったりして, 脳卒中の病型ごとの急性期から回復期までの実態は明確ではない.\n本研究は，熊本脳卒中地域連携クリティカルパス(パス)の9年間，20,758例のデータを解析することで，熊本における脳卒中の急性期から回復期までの実態を明らかにすることを目的とした。\n\nKey words: stroke, liaison clinical pathway, actual situation, annual trend\n\n日～2017年3月18日に急性期病院に入院した脳卒中患者20,758例を対象とした．本疫学研究は後ろ向き調査であり，熊本地域連携パス電子版から匿名化した患者データを取り出し，以下の検討を行った．\n急性期病院が入力している脳卒中の病型(脳梗塞, 脳出血, くも膜下出血), 年齢, 性別, 発症から入院までの日数, 在院日数, 退院時 modified Rankin Scale(mRS), 退院時日常生活機能評価, 退院時転帰, データ入力率を調査した.\n\n急性期病院から回復期リハ病院に転院した13,651例について，回復期リハ病院が入力している入院時Functional Independence Measure(FIM)，退院時FIM，FIM利得(退院時FIM-入院時FIM)，在院日数，退院時日常生活機能評価，退院時転帰，データ入力率を調査した．なおFIMは，日常生活活動(ADL)の評価法であり18点(全介助)～126点(自立)で評価する．日常生活機能評価は，看護必要度の評価法であり0点(自立)～19点(全介助)で評価する．\n検討 3：回復期リハ病院に転院した患者について急性期病院退院時 mRS ごとの調査\n急性期病院から回復期リハ病院に転院した13,651例のうち，急性期病院退院時mRSが0～5の12,305例について，mRS ごとの急性期病院在院日数，回復期リハ病院在院日数，回復期リハ病院退院時 FIM，回復期リハ病院退院時転帰を調査した。\n\n検討 4 で年次推移に明らかな変化のあった，急性期病院在院日数，回復期リハ病院入院時 FIM，回復期リハ病院の在院日数，回復期リハ病院からの在宅復帰率について，脳卒中の病型ごとに年次推移を調査した。\n\nなお検討3と4では, Kruskal-Wallis 検定(p<0.05を有意)を行った. 統計ソフトは4 Steps エクセル統計  ^{12)} を用いた.\n\n急性期病院の実態：データ組み入れ基準と入力率をTable 1に示す．急性期病院でのデータ入力率(8項目)は，60.8(退院時日常生活機能評価)～96.2%(性別)の範囲にあった．脳卒中の病型が入力されていたのは17,853例(86.0%)であり，そのうち脳梗塞は12,648例(70.9%)，脳出血は4,140例(23.2%)，くも膜下出血は1,065例(6.0%)であった(Table 2a)．脳卒中において年齢の中央値は76歳，在院日数の中央値は14日であった．くも膜下出血は年齢が若く，女性が多く，在院日数が長く，死亡割合が高かった．脳出血は退院時日常生活機能評価の点数が高かった．\n回復期リハ病院の実態：回復期リハ病院のデータ入力率(6項目)は，57.7(退院時日常生活機能評価)～64.1%(在院日数)の範囲にあった(Table 1). 脳卒中の入院時FIM，退院時FIM，FIM利得，在院日数の中央値は，それぞれ66点，101点，16点，85日であった(Table 2b). 脳出血の入院時FIMは低く，FIM利得は大きく，在院日数は長かった．回復期リハ病院の退院時転帰をFig. 1とTable 2bに示す．脳卒中の自宅退院率は62.7%，居宅系施設を加えた在宅復帰率は68.6%であった．くも膜下出血では急性期病院への転院が多く，居宅系施設への入所が少なかった．\n急性期病院退院時 mRS ごとの調査：mRS が高いほど有意に，急性期病院と回復期リハ病院の在院日数が長く，回復期リハ病院退院時 FIM が低く，自宅退院率が\n\nmRS: modified Rankin Scale, FIM: Functional Independence Measure\n急性期病院の全データ数は20,758例、回復期リハ病院の全データ数は13,651例\n\n低かった(Table 3).\n\n年次推移：急性期病院と回復期リハ病院の在院日数は有意に短縮，急性期病院退院時の日常生活機能評価は有意に低下，年齢のデータ入力率，回復期リハ病院入院時FIM，回復期リハ病院からの在宅復帰率は有意に上昇していた(Fig. 2). 年齢と回復期リハ病院のFIM利得には年度による有意な違いはなかった.\n\n脳卒中の病型ごとの年次推移：脳梗塞では脳卒中と同様に，急性期病院の在院日数は短縮，回復期リハ病院の入院時FIMは上昇，回復期リハ病院の在院日数は2016年度に短縮，在宅復帰率は上昇した(Fig.3). 脳出血では回復期リハ病院の入院時FIMが年度間で違いがなかったことを除けば脳梗塞と同様の結果であった．くも膜下出血は患者数が少なく年度間で結果にバラツキがみられたが，脳梗塞と同様の傾向を示した.\n\n本研究は、熊本脳卒中地域連携パスの9年間、20,758例のデータを用い、「脳卒中の病型ごとの急性期から回\n\n数値：平均±標準偏差(中央値)\n\n脳卒中患者の回復期リハ病院から自宅退院した患者の割合(62.7%)は、5,397/(13,651-5,049)で求めた。\n\n復期までの実態」を明らかにした。\n\nくから地域完結型の脳卒中診療態勢に取り組んでおり13)、1999年度の脳梗塞患者806例の調査6)でも、急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが、急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において、急性期病院退院時の日常生活機能評価は低下、回復期リハ病院入院時FIMは上昇しており、これらは急性期病院のアウトカムが改善したことを示している。一方、回復期リハ病棟協会の全国調査2)では、脳卒中患者の回復期リハ病棟までの日数は、2016年度において平均28.6日と報告されており、熊本との違いは大きい。\n\n脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．\n回復期リハ病院における脳卒中患者の平均在院日数は数値：中央値あるいはパーセント，横軸：年度，*：Kruskal-Wallis 検定で有意(p<0.05).患者数は，最も多い年齢と最も少ない FIM 利得において記載した.\n\nmRS: modified Rankin Scale, 数値: 平均±標準偏差(中央値), *: Kruskal-Wallis 検定で有意(p<0.05)\n\n数値：中央値あるいはパーセント，横軸：年度， $ ^{*} $：Kruskal-Wallis 検定で有意(p<0.05).\n患者数は，最も多い年齢と最も少ないFIM利得において記載した.\n\n91.3 日であった。一方，回復期リハ病棟の全国調査  ^{2)} では，診療報酬上の算定上限日数が150日の脳卒中(脳卒中の64.4%)では79.6日，180日の脳卒中(脳卒中の35.6%)では101.4日であった。そのため，全国の脳卒中の平均在院日数は，87.4日(79.6×0.644+101.4×0.356)と考えられる。\n回復期リハ病院からの自宅退院率は62.7%，居宅系施設を加えた在宅復帰率は68.6%であった．回復期リハ病棟の全国調査  ^{2)} で，自宅退院率は64.8%（算定上限日数が150日の脳卒中）と57.1%（180日の脳卒中）と報告されており，全国の脳卒中の自宅退院率は62.1%（64.8×0.644+57.1×0.356）と考えられる．\n回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は，それぞれ2.7%と7.0%であった．熊本の1病院(2,304例)の調査では，それぞれ0.5%と6.9%であり  ^{17)} ，回復期リハ病棟の全国調査  ^{2)} では，急変・死亡をまとめて6.4%と報告されている．この全国調査  ^{2)} では，脳卒中の病型ごとの転帰は検討されていない．本研究において，くも膜下出血では，急性期病院への転院が多く，居宅系施設への入所が少なかった．前者は，水頭症の治療目的で急性期病院に戻る例があること，後者は他の病型よりも年齢が若いために，自宅の代わりとしての居宅系施設への入所が少ないことが，理由として考えられる．\n\n急性期病院でのデータ入力率(8項目)は, 60.8～96.1%, 回復期リハ病院でのデータ入力率(6項目)は57.7～64.1%であった。日本リハビリテーション・データベースに登録された回復期脳卒中患者4,949例の調査では, 14項目のデータ入力率は, 61.7～99.7%の範囲にあった  ^{18} 。このデータ入力率の課題は, 多くのデータベースに共通するものであり, 日本外傷データバンクにおける調査においても, 調査した6項目のうち1つ以上に欠損値がある割合は41.8%と報告されている  ^{19} 。データ入力率が低い原因は, データ入力が保険診療請求と直結していないためと考えられる。データ入力を全く行わない病院でも年3回の会合に参加していれば地域連携パスの保険診療請求は可能である。熊本脳卒中地域連携パスでは, 会合のたびにデータ入力の徹底を依頼しており, 入力率の年次推移ではその効果がみられた。さらに今後は各病院にデータ未入力項目の督促を行う予定にしている。データ入力は義務ではないため, 各病院にお願いするしかない。\n急性期病院退院時 mRS が高いほど，急性期病院と回復期リハ病院の在院日数が長く，回復期リハ病院退院時 FIM が低く，自宅退院率が低かった。このことは，埼玉の1急性期病院から回復期リハ病院に転院した脳卒中患者627例の調査においても報告されている  ^{7)} .\n\n玉の1急性期病院から回復期リハ病院に転院した脳卒中患者627例の調査においても報告されている7)。\n\n年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．\n本研究の限界として以下の点が挙げられる．第1に，急性期病院から自宅退院した患者の登録が少ない点である．急性期病院での全例登録を徹底する必要がある．第2にデータの未入力や異常値がある点である．信頼性の高い調査には，欠損のない正確なデータが必要である．第3に，くも膜下出血を年度で層別化すると，1群あたりの患者数が減ってデータのばらつきが生じた点である．逆に患者数が多い場合には，小さな違いでも統計学的に有意になりやすい．第4に，熊本と全国では違いがみられる点である．地域によって脳卒中診療の現状は異なっている可能性がある．\n\n急性期病院と回復期リハ病院が協力してデータを入力している地域連携パスは、急性期病院入院から回復期リハ病院退院までの地域の脳卒中患者の実態を明らかにするために有用と考えられる。急性期病院で脳卒中患者を全例登録すること、各病院で間違いのないデータを欠損なく入力すること、維持期の病院・施設もデータを入力することが望まれる。\n著者は日本脳卒中学会への COI 自己申告は完了しており、本論文の発表に関して、開示すべき COI はない。",
+  "funding": [],
+  "software": [],
+  "datasets": [],
+  "references": [
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "1) 小林祥泰監修: 脳卒中データバンク 2009. 東京, 中山書店. 2009, pp1-205",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "小林祥泰"
+    ],
+    "authors_raw": "小林祥泰監修",
+    "et_al": false,
+    "year": "2009",
+    "title": "脳卒中データバンク 2009. 東京, 中山書店",
+    "source": "2009",
+    "volume": null,
+    "issue": null,
+    "pages": "1-205",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "脳卒中データバンク 2009. 東京, 中山書店",
+     "authors_raw": "小林祥泰監修",
+     "year": "2009",
+     "source": "2009"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "2) 回復期リハビリテーション病棟協会: 回復期リハビリテーション病棟の現状と課題に関する調査報告書, pp1-170, 2017. http://plus1co.net/d_data/27zitai_book.pdf",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "回復期リハビリテーション病棟協会"
+    ],
+    "authors_raw": "回復期リハビリテーション病棟協会",
+    "et_al": false,
+    "year": "2017",
+    "title": "回復期リハビリテーション病棟の現状と課題に関する調査報告書",
+    "source": "pp1-170, 2017. http://plus1co.net/d_data/27zitai_book.pdf",
+    "volume": null,
+    "issue": null,
+    "pages": "1-170",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "回復期リハビリテーション病棟の現状と課題に関する調査報告書",
+     "authors_raw": "回復期リハビリテーション病棟協会",
+     "year": "2017",
+     "source": "pp1-170, 2017. http://plus1co.net/d_data/27zitai_book.pdf"
+    }
+   },
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "3) 近藤克則: リハビリテーション患者データベースの二次分析―プロセス, 可能性と限界―. Jpn J Rehabil Med 49: 142-148, 2012",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "近藤克則"
+    ],
+    "authors_raw": "近藤克則",
+    "et_al": false,
+    "year": "2012",
+    "title": "リハビリテーション患者データベースの二次分析―プロセス, 可能性と限界―",
+    "source": "Jpn J Rehabil Med 49: 142-148",
+    "volume": null,
+    "issue": null,
+    "pages": "142-148",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "リハビリテーション患者データベースの二次分析―プロセス, 可能性と限界―",
+     "authors_raw": "近藤克則",
+     "year": "2012",
+     "source": "Jpn J Rehabil Med 49: 142-148"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "4) 木村和美, 数井誠司, 山口武典: 脳梗塞急性期医療の全国実態調査. 臨床医 29: 19-22, 2003",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "木村和美",
+     "数井誠司",
+     "山口武典"
+    ],
+    "authors_raw": "木村和美, 数井誠司, 山口武典",
+    "et_al": false,
+    "year": "2003",
+    "title": "脳梗塞急性期医療の全国実態調査",
+    "source": "臨床医 29: 19-22",
+    "volume": null,
+    "issue": null,
+    "pages": "19-22",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "脳梗塞急性期医療の全国実態調査",
+     "authors_raw": "木村和美, 数井誠司, 山口武典",
+     "year": "2003",
+     "source": "臨床医 29: 19-22"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "5) 白井和歌子, 徳光直樹, 和田 始ら: 北海道北部における脳卒中の実態調査―道北脳卒中共同研究9年間のデータより―. 脳卒中 36: 23-28, 2014",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "白井和歌子",
+     "徳光直樹",
+     "和田始"
+    ],
+    "authors_raw": "白井和歌子, 徳光直樹, 和田 始ら",
+    "et_al": false,
+    "year": "2014",
+    "title": "北海道北部における脳卒中の実態調査―道北脳卒中共同研究9年間のデータより―",
+    "source": "脳卒中 36: 23-28",
+    "volume": null,
+    "issue": null,
+    "pages": "23-28",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "北海道北部における脳卒中の実態調査―道北脳卒中共同研究9年間のデータより―",
+     "authors_raw": "白井和歌子, 徳光直樹, 和田 始ら",
+     "year": "2014",
+     "source": "脳卒中 36: 23-28"
+    }
+   },
+   {
+    "num": 6,
+    "style": "numbered",
+    "raw": "6) 平野照之, 橋本洋一郎, 米原敏郎ら: 地域完結型脳卒中診療態勢―熊本市神経内科関連3施設の虚血性脳血管障害診療状況―. 脳卒中 24: 201-207, 2002",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "平野照之",
+     "橋本洋一郎",
+     "米原敏郎"
+    ],
+    "authors_raw": "平野照之, 橋本洋一郎, 米原敏郎ら",
+    "et_al": false,
+    "year": "2002",
+    "title": "地域完結型脳卒中診療態勢―熊本市神経内科関連3施設の虚血性脳血管障害診療状況―",
+    "source": "脳卒中 24: 201-207",
+    "volume": null,
+    "issue": null,
+    "pages": "201-207",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "地域完結型脳卒中診療態勢―熊本市神経内科関連3施設の虚血性脳血管障害診療状況―",
+     "authors_raw": "平野照之, 橋本洋一郎, 米原敏郎ら",
+     "year": "2002",
+     "source": "脳卒中 24: 201-207"
+    }
+   },
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "7) 前島伸一郎, 大沢愛子, 棚橋紀夫: 地域連携クリニカルパス, 埼玉西部地域の現状と特徴. Jpn J Rehabil Med 50: 441-447, 2013",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "前島伸一郎",
+     "大沢愛子",
+     "棚橋紀夫"
+    ],
+    "authors_raw": "前島伸一郎, 大沢愛子, 棚橋紀夫",
+    "et_al": false,
+    "year": "2013",
+    "title": "地域連携クリニカルパス, 埼玉西部地域の現状と特徴",
+    "source": "Jpn J Rehabil Med 50: 441-447",
+    "volume": null,
+    "issue": null,
+    "pages": "441-447",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "地域連携クリニカルパス, 埼玉西部地域の現状と特徴",
+     "authors_raw": "前島伸一郎, 大沢愛子, 棚橋紀夫",
+     "year": "2013",
+     "source": "Jpn J Rehabil Med 50: 441-447"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "8) 徳永 誠, 渡邊 進, 三宮克彦ら: 熊本脳卒中地域連携パス運用3年間における臨床指標の変化. J Clin Rehabil 22: 935-941, 2013",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "徳永誠",
+     "渡邊進",
+     "三宮克彦"
+    ],
+    "authors_raw": "徳永 誠, 渡邊 進, 三宮克彦ら",
+    "et_al": false,
+    "year": "2013",
+    "title": "熊本脳卒中地域連携パス運用3年間における臨床指標の変化",
+    "source": "J Clin Rehabil 22: 935-941",
+    "volume": null,
+    "issue": null,
+    "pages": "935-941",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "熊本脳卒中地域連携パス運用3年間における臨床指標の変化",
+     "authors_raw": "徳永 誠, 渡辺 進, 三宮克彦ら",
+     "year": "2013",
+     "source": "J Clin Rehabil 22: 935-941"
+    }
+   },
+   {
+    "num": 9,
+    "style": "numbered",
+    "raw": "9) 中西俊人, 徳永 誠, 渡邊 進ら: 実績指数の導入前後におけるFIM利得と在院日数の変化―熊本脳卒中地域連携パスにおける重症度・病院ごとの調査―. J Clin Rehabil 26: 925-929, 2017",
+    "page": 7,
+    "box": [
+     127.1,
+     465.6,
+     610.9,
+     610.4
+    ],
+    "uid": "u6_4",
+    "authors": [
+     "中西俊人",
+     "徳永誠",
+     "渡邊進"
+    ],
+    "authors_raw": "中西俊人, 徳永 誠, 渡邊 進ら",
+    "et_al": false,
+    "year": "2017",
+    "title": "実績指数の導入前後におけるFIM利得と在院日数の変化―熊本脳卒中地域連携パスにおける重症度・病院ごとの調査―",
+    "source": "J Clin Rehabil 26: 925-929",
+    "volume": null,
+    "issue": null,
+    "pages": "925-929",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "実績指数の導入前後におけるFIM利得と在院日数の変化―熊本脳卒中地域連携パスにおける重症度・病院ごとの調査―",
+     "authors_raw": "中西俊人, 徳永 誠, 渡辺 進ら",
+     "year": "2017",
+     "source": "J Clin Rehabil 26: 925-929"
+    }
+   },
+   {
+    "num": 10,
+    "style": "numbered",
+    "raw": "10) 川野眞一, 児島勇樹, 黒土達也ら: 熊本脳卒中地域連携パス電子版を用いた回復期リハビリテーション病院からの転帰分析. J Clin Rehabil 22: 1242-1246, 2013",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "川野眞一",
+     "児島勇樹",
+     "黒土達也"
+    ],
+    "authors_raw": "川野眞一, 児島勇樹, 黒土達也ら",
+    "et_al": false,
+    "year": "2013",
+    "title": "熊本脳卒中地域連携パス電子版を用いた回復期リハビリテーション病院からの転帰分析",
+    "source": "J Clin Rehabil 22: 1242-1246",
+    "volume": null,
+    "issue": null,
+    "pages": "1242-1246",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "熊本脳卒中地域連携パス電子版を用いた回復期リハビリテーション病院からの転帰分析",
+     "authors_raw": "川野真一, 児島勇樹, 黒土達也ら",
+     "year": "2013",
+     "source": "J Clin Rehabil 22: 1242-1246"
+    }
+   },
+   {
+    "num": 11,
+    "style": "numbered",
+    "raw": "11) 寺崎修司, 平田好文, 橋本洋一郎ら: 脳卒中地域連携パス電子版の開発. 脳卒中 32: 654-659, 2010",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "寺崎修司",
+     "平田好文",
+     "橋本洋一郎"
+    ],
+    "authors_raw": "寺崎修司, 平田好文, 橋本洋一郎ら",
+    "et_al": false,
+    "year": "2010",
+    "title": "脳卒中地域連携パス電子版の開発",
+    "source": "脳卒中 32: 654-659",
+    "volume": null,
+    "issue": null,
+    "pages": "654-659",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "脳卒中地域連携パス電子版の開発",
+     "authors_raw": "寺崎修司, 平田好文, 橋本洋一郎ら",
+     "year": "2010",
+     "source": "脳卒中 32: 654-659"
+    }
+   },
+   {
+    "num": 12,
+    "style": "numbered",
+    "raw": "12) 柳井久江: 4 steps エクセル統計, 第4版. 埼玉, オーエムエス出版. 2016, pp1-310",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "柳井久江"
+    ],
+    "authors_raw": "柳井久江",
+    "et_al": false,
+    "year": "2016",
+    "title": "4 steps エクセル統計, 第4版. 埼玉, オーエムエス出版",
+    "source": "2016",
+    "volume": null,
+    "issue": null,
+    "pages": "1-310",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "4 steps エクセル統計, 第4版. 埼玉, オーエムエス出版",
+     "authors_raw": "柳井久江",
+     "year": "2016",
+     "source": "2016"
+    }
+   },
+   {
+    "num": 13,
+    "style": "numbered",
+    "raw": "13) 橋本洋一郎, 平野照之, 米原敏郎ら: 脳卒中の診療態勢―地域完結型―. 脳卒中 23: 364-369, 2001",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "橋本洋一郎",
+     "平野照之",
+     "米原敏郎"
+    ],
+    "authors_raw": "橋本洋一郎, 平野照之, 米原敏郎ら",
+    "et_al": false,
+    "year": "2001",
+    "title": "脳卒中の診療態勢―地域完結型―",
+    "source": "脳卒中 23: 364-369",
+    "volume": null,
+    "issue": null,
+    "pages": "364-369",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "脳卒中の診療態勢―地域完結型―",
+     "authors_raw": "橋本洋一郎, 平野照之, 米原敏郎ら",
+     "year": "2001",
+     "source": "脳卒中 23: 364-369"
+    }
+   },
+   {
+    "num": 14,
+    "style": "numbered",
+    "raw": "14) 園田 茂, 永井将太, 才藤栄一: 回復期リハビリテーション病棟の着目点と課題. Jpn J Rehabil Med 42: 614-617, 2005",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "園田茂",
+     "永井将太",
+     "才藤栄一"
+    ],
+    "authors_raw": "園田 茂, 永井将太, 才藤栄一",
+    "et_al": false,
+    "year": "2005",
+    "title": "回復期リハビリテーション病棟の着目点と課題",
+    "source": "Jpn J Rehabil Med 42: 614-617",
+    "volume": null,
+    "issue": null,
+    "pages": "614-617",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "回復期リハビリテーション病棟の着目点と課題",
+     "authors_raw": "園田 茂, 永井将太, 才藤栄一",
+     "year": "2005",
+     "source": "Jpn J Rehabil Med 42: 614-617"
+    }
+   },
+   {
+    "num": 15,
+    "style": "numbered",
+    "raw": "15) 徳永 誠, 中西亮二, 渡邊 進ら: 患者層の違いを考慮したADLデータ処理. Jpn J Rehabil Med 52: 404-407, 2015",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "徳永誠",
+     "中西亮二",
+     "渡邊進"
+    ],
+    "authors_raw": "徳永 誠, 中西亮二, 渡邊 進ら",
+    "et_al": false,
+    "year": "2015",
+    "title": "患者層の違いを考慮したADLデータ処理",
+    "source": "Jpn J Rehabil Med 52: 404-407",
+    "volume": null,
+    "issue": null,
+    "pages": "404-407",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "患者層の違いを考慮したADLデータ処理",
+     "authors_raw": "徳永 誠, 中西亮二, 渡辺 進ら",
+     "year": "2015",
+     "source": "Jpn J Rehabil Med 52: 404-407"
+    }
+   },
+   {
+    "num": 16,
+    "style": "numbered",
+    "raw": "16) Tokunaga M, Watanabe S, Nakanishi R, et al: The influence of stroke type, gender, and age on FIM improvement. Jpn J Compr Rehabil Sci 5: 136-140, 2014",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "Tokunaga M",
+     "Watanabe S",
+     "Nakanishi R"
+    ],
+    "authors_raw": "Tokunaga M, Watanabe S, Nakanishi R, et al",
+    "et_al": true,
+    "year": "2014",
+    "title": "The influence of stroke type, gender, and age on FIM improvement",
+    "source": "Jpn J Compr Rehabil Sci 5: 136-140",
+    "volume": null,
+    "issue": null,
+    "pages": "136-140",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "The influence of stroke type, gender, and age on FIM improvement",
+     "authors_raw": "Tokunaga M, Watanabe S, Nakanishi R, et al",
+     "year": "2014",
+     "source": "Jpn J Compr Rehabil Sci 5: 136-140"
+    }
+   },
+   {
+    "num": 17,
+    "style": "numbered",
+    "raw": "17) 時里 香, 徳永 誠, 奥村幸祐ら: 合併症のため回復期リハビリテーション病棟から急性期病院へ転院あるいは死亡退院した脳卒中患者の原因に関する調査. J Clin Rehabil 24: 734-739, 2015",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "時里香",
+     "徳永誠",
+     "奥村幸祐"
+    ],
+    "authors_raw": "時里 香, 徳永 誠, 奥村幸祐ら",
+    "et_al": false,
+    "year": "2015",
+    "title": "合併症のため回復期リハビリテーション病棟から急性期病院へ転院あるいは死亡退院した脳卒中患者の原因に関する調査",
+    "source": "J Clin Rehabil 24: 734-739",
+    "volume": null,
+    "issue": null,
+    "pages": "734-739",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "合併症のため回復期リハビリテーション病棟から急性期病院へ転院あるいは死亡退院した脳卒中患者の原因に関する調査",
+     "authors_raw": "時里 香, 徳永 誠, 奥村幸祐ら",
+     "year": "2015",
+     "source": "J Clin Rehabil 24: 734-739"
+    }
+   },
+   {
+    "num": 18,
+    "style": "numbered",
+    "raw": "18) 徳永 誠, 久保皇之, 鉄田直大ら: 日本リハビリテーション・データベースへのデータ入力率と病院の脳卒中患者アウトカムとの関連―回復期リハ9病院における調査―. J Clin Rehabil 25: 311-316, 2016",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "徳永誠",
+     "久保皇之",
+     "鉄田直大"
+    ],
+    "authors_raw": "徳永 誠, 久保皇之, 鉄田直大ら",
+    "et_al": false,
+    "year": "2016",
+    "title": "日本リハビリテーション・データベースへのデータ入力率と病院の脳卒中患者アウトカムとの関連―回復期リハ9病院における調査―",
+    "source": "J Clin Rehabil 25: 311-316",
+    "volume": null,
+    "issue": null,
+    "pages": "311-316",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "日本リハビリテーション・データベースへのデータ入力率と病院の脳卒中患者アウトカムとの関連―回復期リハ9病院における調査―",
+     "authors_raw": "徳永 誠, 久保皇之, 鉄田直大ら",
+     "year": "2016",
+     "source": "J Clin Rehabil 25: 311-316"
+    }
+   },
+   {
+    "num": 19,
+    "style": "numbered",
+    "raw": "19) 東平日出夫, 松岡哲也, 渡部広明ら: 日本外傷データバンクにおけるデータ欠損の特徴. 日救急医会誌 22: 147-155, 2011",
+    "page": 7,
+    "box": [
+     662.2,
+     463.6,
+     1152.4,
+     584.3
+    ],
+    "uid": "u6_2",
+    "authors": [
+     "東平日出夫",
+     "松岡哲也",
+     "渡部広明"
+    ],
+    "authors_raw": "東平日出夫, 松岡哲也, 渡部広明ら",
+    "et_al": false,
+    "year": "2011",
+    "title": "日本外傷データバンクにおけるデータ欠損の特徴",
+    "source": "日救急医会誌 22: 147-155",
+    "volume": null,
+    "issue": null,
+    "pages": "147-155",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "日本外傷データバンクにおけるデータ欠損の特徴",
+     "authors_raw": "東平日出夫, 松岡哲也, 渡部広明ら",
+     "year": "2011",
+     "source": "日救急医会誌 22: 147-155"
+    }
+   }
+  ],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     6,
+     15
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     21,
+     30
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     36,
+     45
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     52,
+     61
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     68,
+     77
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     84,
+     93
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     97,
+     106
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     113,
+     122
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     129,
+     138
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     145,
+     154
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     161,
+     170
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "raw": "本田 省二 $ ^{1)} $ 徳永 誠 $ ^{1)} $ 渡邊 進 $ ^{1)} $ 田北 智裕 $ ^{2)} $ 大塚 忠弘 $ ^{2)} $ 米原 敏郎 $ ^{2)} $ 西徹 $ ^{2)} $ 寺崎 修司 $ ^{2)} $ 三浦 正毅 $ ^{2)} $ 平田 好文 $ ^{2)} $ 山鹿真紀夫 $ ^{2)} $ 橋本洋一郎 $ ^{2)} $\n要旨：【目的】脳卒中の病型ごとに急性期から回復期までの実態を明らかにする。【対象と方法】対象は9年間に熊本脳卒中地域連携バスに登録された脳卒中患者20,758例である。急性期病院と回復期リハ病院の現状とその年次推移を調査した。【結果】データ入力率は、急性期病院で60.8～96.2%，回復期リハ病院で57.5～64.1%であった。年齢、急性期病院在院日数、回復期リハ病院の入院時Functional Independence Measure(FIM)、退院時FIM、在院日数の中央値は、それぞれ76歳、14日、66点、101点、85日であった。年次推移では、急性期と回復期の在院日数は短縮、データ入力率、回復期入院時FIM、回復期からの在宅復帰率は上昇していた。【結論】データ入力率が改善すれば地域連携バスは実態調査の有力な手段になる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     177,
+     186
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "superscript",
+    "sentence": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "raw": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "citation_text": "1",
+    "offset": [
+     20,
+     21
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "superscript",
+    "sentence": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "raw": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "citation_text": "4",
+    "offset": [
+     22,
+     23
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "superscript",
+    "sentence": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "raw": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "citation_text": "5",
+    "offset": [
+     37,
+     38
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "superscript",
+    "sentence": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "raw": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている.",
+    "citation_text": "10",
+    "offset": [
+     39,
+     41
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_13",
+    "kind": "superscript",
+    "sentence": "熊本脳卒中地域連携パスは，2007年度に運用を開始し，2017年3月現在，熊本県内の10急性期病院，41回復期リハ病院，40療養型病院，19介護老人保健施設，41クリニックが参加しており，21,025例の患者データが電子版  ^{11)} に登録されている．このうち2008年4月1日～2017年3月18日に急性期病院に入院した脳卒中患者20,758例を対象とした．本疫学研究は後ろ向き調査であり，熊本地域連携パス電子版から匿名化した患者データを取り出し，以下の検討を行った．",
+    "raw": "熊本脳卒中地域連携パスは，2007年度に運用を開始し，2017年3月現在，熊本県内の10急性期病院，41回復期リハ病院，40療養型病院，19介護老人保健施設，41クリニックが参加しており，21,025例の患者データが電子版  ^{11)} に登録されている．このうち2008年4月1日～2017年3月18日に急性期病院に入院した脳卒中患者20,758例を対象とした．本疫学研究は後ろ向き調査であり，熊本地域連携パス電子版から匿名化した患者データを取り出し，以下の検討を行った．",
+    "citation_text": "^{11)}",
+    "offset": [
+     113,
+     119
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 11,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_8",
+    "kind": "superscript",
+    "sentence": "統計ソフトは4 Steps エクセル統計  ^{12)} を用いた.",
+    "raw": "統計ソフトは4 Steps エクセル統計  ^{12)} を用いた.",
+    "citation_text": "^{12)}",
+    "offset": [
+     22,
+     28
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 11,
+      "num": 12,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_5",
+    "kind": "superscript",
+    "sentence": "25.9%, くも膜下出血は6.3%であり、急性期の調査¹)よりも脳梗塞の割合が低く、脳出血の割合が高かった。脳出血は、脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く(重症), 転院になりやすいために、回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本平均年齢は，脳梗塞75.0歳，脳出血71.0歳，くも膜下出血66.9歳であった．北海道北部での2002年からの9年間の脳卒中患者の調査(2,345例)  ^{5)} では，平均年齢は，脳梗塞74.0歳，脳出血70.5歳，くも膜下出血65.2歳と報告されており，本研究はこれより1歳ほど高齢である．",
+    "raw": "25.9%, くも膜下出血は6.3%であり、急性期の調査¹)よりも脳梗塞の割合が低く、脳出血の割合が高かった。脳出血は、脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く(重症), 転院になりやすいために、回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本平均年齢は，脳梗塞75.0歳，脳出血71.0歳，くも膜下出血66.9歳であった．北海道北部での2002年からの9年間の脳卒中患者の調査(2,345例)  ^{5)} では，平均年齢は，脳梗塞74.0歳，脳出血70.5歳，くも膜下出血65.2歳と報告されており，本研究はこれより1歳ほど高齢である．",
+    "citation_text": "^{5)}",
+    "offset": [
+     235,
+     240
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_5",
+    "kind": "superscript",
+    "sentence": "急性期病院の在院日数の中央値は，脳梗塞14日，脳出血13日，くも膜下出血24日であった．熊本では，早くから地域完結型の脳卒中診療態勢に取り組んでおり  ^{13)} ，1999年度の脳梗塞患者806例の調査  ^{6)} でも，急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが，急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において，急性期病院退院時の日常生活機能評価は低下，回復期リハ病院入院時FIMは上昇しており，これらは急性期病院のアウトカムが改善したことを示している。一方，回復期リハ病棟協会の全国調査  ^{2)} では，脳卒中患者の回復期リハ病棟までの日数は，2016年度において平均28.6日と報告されており，熊本との違いは大きい。",
+    "raw": "急性期病院の在院日数の中央値は，脳梗塞14日，脳出血13日，くも膜下出血24日であった．熊本では，早くから地域完結型の脳卒中診療態勢に取り組んでおり  ^{13)} ，1999年度の脳梗塞患者806例の調査  ^{6)} でも，急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが，急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において，急性期病院退院時の日常生活機能評価は低下，回復期リハ病院入院時FIMは上昇しており，これらは急性期病院のアウトカムが改善したことを示している。一方，回復期リハ病棟協会の全国調査  ^{2)} では，脳卒中患者の回復期リハ病棟までの日数は，2016年度において平均28.6日と報告されており，熊本との違いは大きい。",
+    "citation_text": "^{13)}",
+    "offset": [
+     76,
+     82
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 13,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_5",
+    "kind": "superscript",
+    "sentence": "急性期病院の在院日数の中央値は，脳梗塞14日，脳出血13日，くも膜下出血24日であった．熊本では，早くから地域完結型の脳卒中診療態勢に取り組んでおり  ^{13)} ，1999年度の脳梗塞患者806例の調査  ^{6)} でも，急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが，急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において，急性期病院退院時の日常生活機能評価は低下，回復期リハ病院入院時FIMは上昇しており，これらは急性期病院のアウトカムが改善したことを示している。一方，回復期リハ病棟協会の全国調査  ^{2)} では，脳卒中患者の回復期リハ病棟までの日数は，2016年度において平均28.6日と報告されており，熊本との違いは大きい。",
+    "raw": "急性期病院の在院日数の中央値は，脳梗塞14日，脳出血13日，くも膜下出血24日であった．熊本では，早くから地域完結型の脳卒中診療態勢に取り組んでおり  ^{13)} ，1999年度の脳梗塞患者806例の調査  ^{6)} でも，急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが，急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において，急性期病院退院時の日常生活機能評価は低下，回復期リハ病院入院時FIMは上昇しており，これらは急性期病院のアウトカムが改善したことを示している。一方，回復期リハ病棟協会の全国調査  ^{2)} では，脳卒中患者の回復期リハ病棟までの日数は，2016年度において平均28.6日と報告されており，熊本との違いは大きい。",
+    "citation_text": "^{6)}",
+    "offset": [
+     105,
+     110
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_5",
+    "kind": "superscript",
+    "sentence": "急性期病院の在院日数の中央値は，脳梗塞14日，脳出血13日，くも膜下出血24日であった．熊本では，早くから地域完結型の脳卒中診療態勢に取り組んでおり  ^{13)} ，1999年度の脳梗塞患者806例の調査  ^{6)} でも，急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが，急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において，急性期病院退院時の日常生活機能評価は低下，回復期リハ病院入院時FIMは上昇しており，これらは急性期病院のアウトカムが改善したことを示している。一方，回復期リハ病棟協会の全国調査  ^{2)} では，脳卒中患者の回復期リハ病棟までの日数は，2016年度において平均28.6日と報告されており，熊本との違いは大きい。",
+    "raw": "急性期病院の在院日数の中央値は，脳梗塞14日，脳出血13日，くも膜下出血24日であった．熊本では，早くから地域完結型の脳卒中診療態勢に取り組んでおり  ^{13)} ，1999年度の脳梗塞患者806例の調査  ^{6)} でも，急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが，急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において，急性期病院退院時の日常生活機能評価は低下，回復期リハ病院入院時FIMは上昇しており，これらは急性期病院のアウトカムが改善したことを示している。一方，回復期リハ病棟協会の全国調査  ^{2)} では，脳卒中患者の回復期リハ病棟までの日数は，2016年度において平均28.6日と報告されており，熊本との違いは大きい。",
+    "citation_text": "^{2)}",
+    "offset": [
+     349,
+     354
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "superscript",
+    "sentence": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "raw": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     63,
+     72
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "superscript",
+    "sentence": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "raw": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     127,
+     136
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "superscript",
+    "sentence": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "raw": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     179,
+     188
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "superscript",
+    "sentence": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "raw": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     406,
+     415
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_6",
+    "kind": "superscript",
+    "sentence": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "raw": "脳梗塞は70.9%，脳出血は23.2%，くも膜下出血は6.0%であった。急性期病院の患者を登録した脳卒中データバンク2009 $ ^{1)} $では，脳梗塞は75.4%，脳出血は17.8%，くも膜下出血は6.8%であった。一方，回復期リハ病棟の全国調査 $ ^{2)} $では，脳梗塞67.8%，脳出血25.9%，くも膜下出血は6.3%であり，急性期の調査 $ ^{1)} $よりも脳梗塞の割合が低く，脳出血の割合が高かった。脳出血は，脳梗塞よりも急性期病院退院時の日常生活機能評価の点数が高く（重症），転院になりやすいために，回復期リハ病院で調査すると急性期病院での調査よりも脳出血の割合が高いという結果になると考えられる。熊本脳卒中地域連携パスでは，急性期病院に入院した脳卒中患者の全例登録を呼びかけているが，急性期病院から直接自宅退院した患者が登録から漏れている可能性があり，脳出血の割合は急性期での調査 $ ^{1)} $と回復期での調査 $ ^{2)} $の間の数値になっていた.",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     424,
+     433
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "raw": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "citation_text": "^{2)}",
+    "offset": [
+     86,
+     91
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "raw": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "citation_text": "14",
+    "offset": [
+     248,
+     250
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 13,
+      "num": 14,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "raw": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "citation_text": "15",
+    "offset": [
+     251,
+     253
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 14,
+      "num": 15,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "raw": "脳卒中の回復期リハ病院の入院時FIM，退院時FIM，FIM利得の平均値は，それぞれ65.6点，85.6点，20.0点であった．回復期リハ病棟協会の全国調査(2016年)  ^{2)} では，それぞれ68.5点，88.5点，20.0点であり，本研究はこの全国データとほぼ同様の結果であった．ただし回復期リハ病棟協会の調査では，脳卒中の病型ごとの調査は行われていない．本研究で，脳出血は脳梗塞よりも，入院時FIMが低く，FIM利得が大きかった．これは，中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ，年齢・性別・入院時FIMの違いを考慮しても，回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ，の両者が加わった結果と考えられる．",
+    "citation_text": "^{16)}",
+    "offset": [
+     320,
+     326
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": 16,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "raw": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "citation_text": "^{2)}",
+    "offset": [
+     69,
+     74
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "raw": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "citation_text": "^{8)}",
+    "offset": [
+     189,
+     194
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 8,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "raw": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "citation_text": "^{2)}",
+    "offset": [
+     351,
+     356
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "raw": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "citation_text": "^{9)}",
+    "offset": [
+     405,
+     410
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 9,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_4",
+    "kind": "superscript",
+    "sentence": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "raw": "年次推移では，年齢とFIM利得は横ばい，急性期と回復期の在院日数は短縮，回復期からの在宅復帰率は上昇していた．回復期リハ病棟の全国調査  ^{2)} では，平均年齢は2009年度が71.2歳，2016年度が72.6歳であり，7年間で1.4歳高齢化していた．急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は，熊本の2009年から3年間の調査においても示されている  ^{8)} ．2016年に実績指数が回復期リハ病棟に導入されたが，これは，FIM利得が大きく，在院日数が短いほど，数値が大きくなるもので，基準を下回るとペナルティが課せられる．その結果，全国的には，平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し，在院日数が88.2日から85.6日に短縮した  ^{2)} ．一方，熊本ではFIM利得には有意な変化はなく，在院日数は有意に短縮したことが報告されている  ^{9)} ．回復期リハ病院からの在宅復帰率に関して，熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え，在宅復帰率が上がったことも報告されている  ^{10)} ．社会情勢の変化によって脳卒中の診療状況は変化してきている．",
+    "citation_text": "^{10)}",
+    "offset": [
+     491,
+     497
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_2",
+    "kind": "superscript",
+    "sentence": "91.3 日であった。一方，回復期リハ病棟の全国調査  ^{2)} では，診療報酬上の算定上限日数が150日の脳卒中(脳卒中の64.4%)では79.6日，180日の脳卒中(脳卒中の35.6%)では101.4日であった。そのため，全国の脳卒中の平均在院日数は，87.4日(79.6×0.644+101.4×0.356)と考えられる。",
+    "raw": "91.3 日であった。一方，回復期リハ病棟の全国調査  ^{2)} では，診療報酬上の算定上限日数が150日の脳卒中(脳卒中の64.4%)では79.6日，180日の脳卒中(脳卒中の35.6%)では101.4日であった。そのため，全国の脳卒中の平均在院日数は，87.4日(79.6×0.644+101.4×0.356)と考えられる。",
+    "citation_text": "^{2)}",
+    "offset": [
+     28,
+     33
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_2",
+    "kind": "superscript",
+    "sentence": "回復期リハ病院からの自宅退院率は62.7%，居宅系施設を加えた在宅復帰率は68.6%であった．回復期リハ病棟の全国調査  ^{2)} で，自宅退院率は64.8%（算定上限日数が150日の脳卒中）と57.1%（180日の脳卒中）と報告されており，全国の脳卒中の自宅退院率は62.1%（64.8×0.644+57.1×0.356）と考えられる．",
+    "raw": "回復期リハ病院からの自宅退院率は62.7%，居宅系施設を加えた在宅復帰率は68.6%であった．回復期リハ病棟の全国調査  ^{2)} で，自宅退院率は64.8%（算定上限日数が150日の脳卒中）と57.1%（180日の脳卒中）と報告されており，全国の脳卒中の自宅退院率は62.1%（64.8×0.644+57.1×0.356）と考えられる．",
+    "citation_text": "^{2)}",
+    "offset": [
+     61,
+     66
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_2",
+    "kind": "superscript",
+    "sentence": "回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は，それぞれ2.7%と7.0%であった．熊本の1病院(2,304例)の調査では，それぞれ0.5%と6.9%であり  ^{17)} ，回復期リハ病棟の全国調査  ^{2)} では，急変・死亡をまとめて6.4%と報告されている．この全国調査  ^{2)} では，脳卒中の病型ごとの転帰は検討されていない．本研究において，くも膜下出血では，急性期病院への転院が多く，居宅系施設への入所が少なかった．前者は，水頭症の治療目的で急性期病院に戻る例があること，後者は他の病型よりも年齢が若いために，自宅の代わりとしての居宅系施設への入所が少ないことが，理由として考えられる．",
+    "raw": "回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は，それぞれ2.7%と7.0%であった．熊本の1病院(2,304例)の調査では，それぞれ0.5%と6.9%であり  ^{17)} ，回復期リハ病棟の全国調査  ^{2)} では，急変・死亡をまとめて6.4%と報告されている．この全国調査  ^{2)} では，脳卒中の病型ごとの転帰は検討されていない．本研究において，くも膜下出血では，急性期病院への転院が多く，居宅系施設への入所が少なかった．前者は，水頭症の治療目的で急性期病院に戻る例があること，後者は他の病型よりも年齢が若いために，自宅の代わりとしての居宅系施設への入所が少ないことが，理由として考えられる．",
+    "citation_text": "^{17)}",
+    "offset": [
+     89,
+     95
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 17,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_2",
+    "kind": "superscript",
+    "sentence": "回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は，それぞれ2.7%と7.0%であった．熊本の1病院(2,304例)の調査では，それぞれ0.5%と6.9%であり  ^{17)} ，回復期リハ病棟の全国調査  ^{2)} では，急変・死亡をまとめて6.4%と報告されている．この全国調査  ^{2)} では，脳卒中の病型ごとの転帰は検討されていない．本研究において，くも膜下出血では，急性期病院への転院が多く，居宅系施設への入所が少なかった．前者は，水頭症の治療目的で急性期病院に戻る例があること，後者は他の病型よりも年齢が若いために，自宅の代わりとしての居宅系施設への入所が少ないことが，理由として考えられる．",
+    "raw": "回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は，それぞれ2.7%と7.0%であった．熊本の1病院(2,304例)の調査では，それぞれ0.5%と6.9%であり  ^{17)} ，回復期リハ病棟の全国調査  ^{2)} では，急変・死亡をまとめて6.4%と報告されている．この全国調査  ^{2)} では，脳卒中の病型ごとの転帰は検討されていない．本研究において，くも膜下出血では，急性期病院への転院が多く，居宅系施設への入所が少なかった．前者は，水頭症の治療目的で急性期病院に戻る例があること，後者は他の病型よりも年齢が若いために，自宅の代わりとしての居宅系施設への入所が少ないことが，理由として考えられる．",
+    "citation_text": "^{2)}",
+    "offset": [
+     111,
+     116
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_2",
+    "kind": "superscript",
+    "sentence": "回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は，それぞれ2.7%と7.0%であった．熊本の1病院(2,304例)の調査では，それぞれ0.5%と6.9%であり  ^{17)} ，回復期リハ病棟の全国調査  ^{2)} では，急変・死亡をまとめて6.4%と報告されている．この全国調査  ^{2)} では，脳卒中の病型ごとの転帰は検討されていない．本研究において，くも膜下出血では，急性期病院への転院が多く，居宅系施設への入所が少なかった．前者は，水頭症の治療目的で急性期病院に戻る例があること，後者は他の病型よりも年齢が若いために，自宅の代わりとしての居宅系施設への入所が少ないことが，理由として考えられる．",
+    "raw": "回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は，それぞれ2.7%と7.0%であった．熊本の1病院(2,304例)の調査では，それぞれ0.5%と6.9%であり  ^{17)} ，回復期リハ病棟の全国調査  ^{2)} では，急変・死亡をまとめて6.4%と報告されている．この全国調査  ^{2)} では，脳卒中の病型ごとの転帰は検討されていない．本研究において，くも膜下出血では，急性期病院への転院が多く，居宅系施設への入所が少なかった．前者は，水頭症の治療目的で急性期病院に戻る例があること，後者は他の病型よりも年齢が若いために，自宅の代わりとしての居宅系施設への入所が少ないことが，理由として考えられる．",
+    "citation_text": "^{2)}",
+    "offset": [
+     151,
+     156
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "superscript",
+    "sentence": "急性期病院でのデータ入力率(8項目)は, 60.8～96.1%, 回復期リハ病院でのデータ入力率(6項目)は57.7～64.1%であった。日本リハビリテーション・データベースに登録された回復期脳卒中患者4,949例の調査では, 14項目のデータ入力率は, 61.7～99.7%の範囲にあった  ^{18} 。このデータ入力率の課題は, 多くのデータベースに共通するものであり, 日本外傷データバンクにおける調査においても, 調査した6項目のうち1つ以上に欠損値がある割合は41.8%と報告されている  ^{19} 。データ入力率が低い原因は, データ入力が保険診療請求と直結していないためと考えられる。データ入力を全く行わない病院でも年3回の会合に参加していれば地域連携パスの保険診療請求は可能である。熊本脳卒中地域連携パスでは, 会合のたびにデータ入力の徹底を依頼しており, 入力率の年次推移ではその効果がみられた。さらに今後は各病院にデータ未入力項目の督促を行う予定にしている。データ入力は義務ではないため, 各病院にお願いするしかない。",
+    "raw": "急性期病院でのデータ入力率(8項目)は, 60.8～96.1%, 回復期リハ病院でのデータ入力率(6項目)は57.7～64.1%であった。日本リハビリテーション・データベースに登録された回復期脳卒中患者4,949例の調査では, 14項目のデータ入力率は, 61.7～99.7%の範囲にあった  ^{18} 。このデータ入力率の課題は, 多くのデータベースに共通するものであり, 日本外傷データバンクにおける調査においても, 調査した6項目のうち1つ以上に欠損値がある割合は41.8%と報告されている  ^{19} 。データ入力率が低い原因は, データ入力が保険診療請求と直結していないためと考えられる。データ入力を全く行わない病院でも年3回の会合に参加していれば地域連携パスの保険診療請求は可能である。熊本脳卒中地域連携パスでは, 会合のたびにデータ入力の徹底を依頼しており, 入力率の年次推移ではその効果がみられた。さらに今後は各病院にデータ未入力項目の督促を行う予定にしている。データ入力は義務ではないため, 各病院にお願いするしかない。",
+    "citation_text": "^{18}",
+    "offset": [
+     147,
+     152
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 18,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "superscript",
+    "sentence": "急性期病院でのデータ入力率(8項目)は, 60.8～96.1%, 回復期リハ病院でのデータ入力率(6項目)は57.7～64.1%であった。日本リハビリテーション・データベースに登録された回復期脳卒中患者4,949例の調査では, 14項目のデータ入力率は, 61.7～99.7%の範囲にあった  ^{18} 。このデータ入力率の課題は, 多くのデータベースに共通するものであり, 日本外傷データバンクにおける調査においても, 調査した6項目のうち1つ以上に欠損値がある割合は41.8%と報告されている  ^{19} 。データ入力率が低い原因は, データ入力が保険診療請求と直結していないためと考えられる。データ入力を全く行わない病院でも年3回の会合に参加していれば地域連携パスの保険診療請求は可能である。熊本脳卒中地域連携パスでは, 会合のたびにデータ入力の徹底を依頼しており, 入力率の年次推移ではその効果がみられた。さらに今後は各病院にデータ未入力項目の督促を行う予定にしている。データ入力は義務ではないため, 各病院にお願いするしかない。",
+    "raw": "急性期病院でのデータ入力率(8項目)は, 60.8～96.1%, 回復期リハ病院でのデータ入力率(6項目)は57.7～64.1%であった。日本リハビリテーション・データベースに登録された回復期脳卒中患者4,949例の調査では, 14項目のデータ入力率は, 61.7～99.7%の範囲にあった  ^{18} 。このデータ入力率の課題は, 多くのデータベースに共通するものであり, 日本外傷データバンクにおける調査においても, 調査した6項目のうち1つ以上に欠損値がある割合は41.8%と報告されている  ^{19} 。データ入力率が低い原因は, データ入力が保険診療請求と直結していないためと考えられる。データ入力を全く行わない病院でも年3回の会合に参加していれば地域連携パスの保険診療請求は可能である。熊本脳卒中地域連携パスでは, 会合のたびにデータ入力の徹底を依頼しており, 入力率の年次推移ではその効果がみられた。さらに今後は各病院にデータ未入力項目の督促を行う予定にしている。データ入力は義務ではないため, 各病院にお願いするしかない。",
+    "citation_text": "^{19}",
+    "offset": [
+     251,
+     256
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": 19,
+      "uid": "u6_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "superscript",
+    "sentence": "急性期病院退院時 mRS が高いほど，急性期病院と回復期リハ病院の在院日数が長く，回復期リハ病院退院時 FIM が低く，自宅退院率が低かった。このことは，埼玉の1急性期病院から回復期リハ病院に転院した脳卒中患者627例の調査においても報告されている  ^{7)} .",
+    "raw": "急性期病院退院時 mRS が高いほど，急性期病院と回復期リハ病院の在院日数が長く，回復期リハ病院退院時 FIM が低く，自宅退院率が低かった。このことは，埼玉の1急性期病院から回復期リハ病院に転院した脳卒中患者627例の調査においても報告されている  ^{7)} .",
+    "citation_text": "^{7)}",
+    "offset": [
+     126,
+     131
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u6_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "keywords_auto": [
+   "病院",
+   "回復期",
+   "リハ",
+   "急性",
+   "脳卒中",
+   "データ",
+   "退院",
+   "日数"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 44,
+   "unresolved": 0,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "熊本機能病院リハビリテーション科",
+   "熊本脳卒中地域連携ネットワーク研究会"
+  ],
+  "keywords_normalized": [
+   "病院",
+   "回復期",
+   "リハ",
+   "急性",
+   "脳卒中",
+   "データ",
+   "退院",
+   "日数"
+  ],
+  "normalized_body": "脳卒中患者のデータが, 日本全国  ^{1-4)} あるいは各地域  ^{5-10)} において収集され解析されている. しかし, 脳卒中としてまとめられていて, 脳梗塞, 脳出血, くも膜下出血ごとの解析が行われていなかったり, 急性期病院だけあるいは回復期リハビリテーション(リハ)病院だけのデータであったりして, 脳卒中の病型ごとの急性期から回復期までの実態は明確ではない.\n本研究は,熊本脳卒中地域連携クリティカルパス(パス)の9年間,20,758例のデータを解析することで,熊本における脳卒中の急性期から回復期までの実態を明らかにすることを目的とした。\n\nKey words: stroke, liaison clinical pathway, actual situation, annual trend\n\n日~2017年3月18日に急性期病院に入院した脳卒中患者20,758例を対象とした.本疫学研究は後ろ向き調査であり,熊本地域連携パス電子版から匿名化した患者データを取り出し,以下の検討を行った.\n急性期病院が入力している脳卒中の病型(脳梗塞, 脳出血, くも膜下出血), 年齢, 性別, 発症から入院までの日数, 在院日数, 退院時 modified Rankin Scale(mRS), 退院時日常生活機能評価, 退院時転帰, データ入力率を調査した.\n\n急性期病院から回復期リハ病院に転院した13,651例について,回復期リハ病院が入力している入院時Functional Independence Measure(FIM),退院時FIM,FIM利得(退院時FIM-入院時FIM),在院日数,退院時日常生活機能評価,退院時転帰,データ入力率を調査した.なおFIMは,日常生活活動(ADL)の評価法であり18点(全介助)~126点(自立)で評価する.日常生活機能評価は,看護必要度の評価法であり0点(自立)~19点(全介助)で評価する.\n検討 3:回復期リハ病院に転院した患者について急性期病院退院時 mRS ごとの調査\n急性期病院から回復期リハ病院に転院した13,651例のうち,急性期病院退院時mRSが0~5の12,305例について,mRS ごとの急性期病院在院日数,回復期リハ病院在院日数,回復期リハ病院退院時 FIM,回復期リハ病院退院時転帰を調査した。\n\n検討 4 で年次推移に明らかな変化のあった,急性期病院在院日数,回復期リハ病院入院時 FIM,回復期リハ病院の在院日数,回復期リハ病院からの在宅復帰率について,脳卒中の病型ごとに年次推移を調査した。\n\nなお検討3と4では, Kruskal-Wallis 検定(p<0.05を有意)を行った. 統計ソフトは4 Steps エクセル統計  ^{12)} を用いた.\n\n急性期病院の実態:データ組み入れ基準と入力率をTable 1に示す.急性期病院でのデータ入力率(8項目)は,60.8(退院時日常生活機能評価)~96.2%(性別)の範囲にあった.脳卒中の病型が入力されていたのは17,853例(86.0%)であり,そのうち脳梗塞は12,648例(70.9%),脳出血は4,140例(23.2%),くも膜下出血は1,065例(6.0%)であった(Table 2a).脳卒中において年齢の中央値は76歳,在院日数の中央値は14日であった.くも膜下出血は年齢が若く,女性が多く,在院日数が長く,死亡割合が高かった.脳出血は退院時日常生活機能評価の点数が高かった.\n回復期リハ病院の実態:回復期リハ病院のデータ入力率(6項目)は,57.7(退院時日常生活機能評価)~64.1%(在院日数)の範囲にあった(Table 1). 脳卒中の入院時FIM,退院時FIM,FIM利得,在院日数の中央値は,それぞれ66点,101点,16点,85日であった(Table 2b). 脳出血の入院時FIMは低く,FIM利得は大きく,在院日数は長かった.回復期リハ病院の退院時転帰をFig. 1とTable 2bに示す.脳卒中の自宅退院率は62.7%,居宅系施設を加えた在宅復帰率は68.6%であった.くも膜下出血では急性期病院への転院が多く,居宅系施設への入所が少なかった.\n急性期病院退院時 mRS ごとの調査:mRS が高いほど有意に,急性期病院と回復期リハ病院の在院日数が長く,回復期リハ病院退院時 FIM が低く,自宅退院率が\n\nmRS: modified Rankin Scale, FIM: Functional Independence Measure\n急性期病院の全データ数は20,758例、回復期リハ病院の全データ数は13,651例\n\n低かった(Table 3).\n\n年次推移:急性期病院と回復期リハ病院の在院日数は有意に短縮,急性期病院退院時の日常生活機能評価は有意に低下,年齢のデータ入力率,回復期リハ病院入院時FIM,回復期リハ病院からの在宅復帰率は有意に上昇していた(Fig. 2). 年齢と回復期リハ病院のFIM利得には年度による有意な違いはなかった.\n\n脳卒中の病型ごとの年次推移:脳梗塞では脳卒中と同様に,急性期病院の在院日数は短縮,回復期リハ病院の入院時FIMは上昇,回復期リハ病院の在院日数は2016年度に短縮,在宅復帰率は上昇した(Fig.3). 脳出血では回復期リハ病院の入院時FIMが年度間で違いがなかったことを除けば脳梗塞と同様の結果であった.くも膜下出血は患者数が少なく年度間で結果にバラツキがみられたが,脳梗塞と同様の傾向を示した.\n\n本研究は、熊本脳卒中地域連携パスの9年間、20,758例のデータを用い、「脳卒中の病型ごとの急性期から回\n\n数値:平均±標準偏差(中央値)\n\n脳卒中患者の回復期リハ病院から自宅退院した患者の割合(62.7%)は、5,397/(13,651-5,049)で求めた。\n\n復期までの実態」を明らかにした。\n\nくから地域完結型の脳卒中診療態勢に取り組んでおり13)、1999年度の脳梗塞患者806例の調査6)でも、急性期病院の在院日数の中央値は14日であった。さらに今回の調査で2016年度の脳卒中の急性期病院在院日数(中央値)は12日まで短縮していた。急性期病院における在院日数短縮の理由に関しては調査していないが、急性期血行再建術を含めた急性期治療の進歩が関係していると考えられる。年次推移において、急性期病院退院時の日常生活機能評価は低下、回復期リハ病院入院時FIMは上昇しており、これらは急性期病院のアウトカムが改善したことを示している。一方、回復期リハ病棟協会の全国調査2)では、脳卒中患者の回復期リハ病棟までの日数は、2016年度において平均28.6日と報告されており、熊本との違いは大きい。\n\n脳卒中の回復期リハ病院の入院時FIM,退院時FIM,FIM利得の平均値は,それぞれ65.6点,85.6点,20.0点であった.回復期リハ病棟協会の全国調査(2016年)  ^{2)} では,それぞれ68.5点,88.5点,20.0点であり,本研究はこの全国データとほぼ同様の結果であった.ただし回復期リハ病棟協会の調査では,脳卒中の病型ごとの調査は行われていない.本研究で,脳出血は脳梗塞よりも,入院時FIMが低く,FIM利得が大きかった.これは,中等度介助の患者でFIM利得が大きいこと  ^{14,15)} ,年齢・性別・入院時FIMの違いを考慮しても,回復期リハ病棟における69歳以下の脳出血のFIM改善度は脳梗塞よりも大きいこと  ^{16)} ,の両者が加わった結果と考えられる.\n回復期リハ病院における脳卒中患者の平均在院日数は数値:中央値あるいはパーセント,横軸:年度,*:Kruskal-Wallis 検定で有意(p<0.05).患者数は,最も多い年齢と最も少ない FIM 利得において記載した.\n\nmRS: modified Rankin Scale, 数値: 平均±標準偏差(中央値), *: Kruskal-Wallis 検定で有意(p<0.05)\n\n数値:中央値あるいはパーセント,横軸:年度, $ ^{*} $:Kruskal-Wallis 検定で有意(p<0.05).\n患者数は,最も多い年齢と最も少ないFIM利得において記載した.\n\n91.3 日であった。一方,回復期リハ病棟の全国調査  ^{2)} では,診療報酬上の算定上限日数が150日の脳卒中(脳卒中の64.4%)では79.6日,180日の脳卒中(脳卒中の35.6%)では101.4日であった。そのため,全国の脳卒中の平均在院日数は,87.4日(79.6×0.644+101.4×0.356)と考えられる。\n回復期リハ病院からの自宅退院率は62.7%,居宅系施設を加えた在宅復帰率は68.6%であった.回復期リハ病棟の全国調査  ^{2)} で,自宅退院率は64.8%(算定上限日数が150日の脳卒中)と57.1%(180日の脳卒中)と報告されており,全国の脳卒中の自宅退院率は62.1%(64.8×0.644+57.1×0.356)と考えられる.\n回復期リハ病院の退院時転帰が「死亡」と「急性期病院転院」の割合は,それぞれ2.7%と7.0%であった.熊本の1病院(2,304例)の調査では,それぞれ0.5%と6.9%であり  ^{17)} ,回復期リハ病棟の全国調査  ^{2)} では,急変・死亡をまとめて6.4%と報告されている.この全国調査  ^{2)} では,脳卒中の病型ごとの転帰は検討されていない.本研究において,くも膜下出血では,急性期病院への転院が多く,居宅系施設への入所が少なかった.前者は,水頭症の治療目的で急性期病院に戻る例があること,後者は他の病型よりも年齢が若いために,自宅の代わりとしての居宅系施設への入所が少ないことが,理由として考えられる.\n\n急性期病院でのデータ入力率(8項目)は, 60.8~96.1%, 回復期リハ病院でのデータ入力率(6項目)は57.7~64.1%であった。日本リハビリテーション・データベースに登録された回復期脳卒中患者4,949例の調査では, 14項目のデータ入力率は, 61.7~99.7%の範囲にあった  ^{18} 。このデータ入力率の課題は, 多くのデータベースに共通するものであり, 日本外傷データバンクにおける調査においても, 調査した6項目のうち1つ以上に欠損値がある割合は41.8%と報告されている  ^{19} 。データ入力率が低い原因は, データ入力が保険診療請求と直結していないためと考えられる。データ入力を全く行わない病院でも年3回の会合に参加していれば地域連携パスの保険診療請求は可能である。熊本脳卒中地域連携パスでは, 会合のたびにデータ入力の徹底を依頼しており, 入力率の年次推移ではその効果がみられた。さらに今後は各病院にデータ未入力項目の督促を行う予定にしている。データ入力は義務ではないため, 各病院にお願いするしかない。\n急性期病院退院時 mRS が高いほど,急性期病院と回復期リハ病院の在院日数が長く,回復期リハ病院退院時 FIM が低く,自宅退院率が低かった。このことは,埼玉の1急性期病院から回復期リハ病院に転院した脳卒中患者627例の調査においても報告されている  ^{7)} .\n\n玉の1急性期病院から回復期リハ病院に転院した脳卒中患者627例の調査においても報告されている7)。\n\n年次推移では,年齢とFIM利得は横ばい,急性期と回復期の在院日数は短縮,回復期からの在宅復帰率は上昇していた.回復期リハ病棟の全国調査  ^{2)} では,平均年齢は2009年度が71.2歳,2016年度が72.6歳であり,7年間で1.4歳高齢化していた.急性期病院と回復期リハ病院の在院日数の短縮と自宅退院率の上昇は,熊本の2009年から3年間の調査においても示されている  ^{8)} .2016年に実績指数が回復期リハ病棟に導入されたが,これは,FIM利得が大きく,在院日数が短いほど,数値が大きくなるもので,基準を下回るとペナルティが課せられる.その結果,全国的には,平均FIM利得が17.0点(2015年)から20.3点(2016年)に上昇し,在院日数が88.2日から85.6日に短縮した  ^{2)} .一方,熊本ではFIM利得には有意な変化はなく,在院日数は有意に短縮したことが報告されている  ^{9)} .回復期リハ病院からの在宅復帰率に関して,熊本では有料老人ホームが増えたことで2012年に居宅系施設への入所が増え,在宅復帰率が上がったことも報告されている  ^{10)} .社会情勢の変化によって脳卒中の診療状況は変化してきている.\n本研究の限界として以下の点が挙げられる.第1に,急性期病院から自宅退院した患者の登録が少ない点である.急性期病院での全例登録を徹底する必要がある.第2にデータの未入力や異常値がある点である.信頼性の高い調査には,欠損のない正確なデータが必要である.第3に,くも膜下出血を年度で層別化すると,1群あたりの患者数が減ってデータのばらつきが生じた点である.逆に患者数が多い場合には,小さな違いでも統計学的に有意になりやすい.第4に,熊本と全国では違いがみられる点である.地域によって脳卒中診療の現状は異なっている可能性がある.\n\n急性期病院と回復期リハ病院が協力してデータを入力している地域連携パスは、急性期病院入院から回復期リハ病院退院までの地域の脳卒中患者の実態を明らかにするために有用と考えられる。急性期病院で脳卒中患者を全例登録すること、各病院で間違いのないデータを欠損なく入力すること、維持期の病院・施設もデータを入力することが望まれる。\n著者は日本脳卒中学会への COI 自己申告は完了しており、本論文の発表に関して、開示すべき COI はない。",
+  "document_type": "article",
+  "is_single_article": true,
+  "quality_flags": [],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [],
+   "checked": true
+  }
+ }
+}

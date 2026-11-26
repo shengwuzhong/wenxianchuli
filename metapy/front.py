@@ -436,6 +436,16 @@ def front_doc(doc, out_root):
            ((_hangul_ratio(s) < 0.2 and _japanese_ratio(s) < 0.1) and (AFFIL_HEAD.search(s) or JP_AFFIL_HEAD.search(s)) and "," not in s):
             affils_zone.append(re.sub(ROLE_WORDS, "", s).strip("() ").strip())
             continue
+        # (2026-11-26) 非机构行里的表格说明/图注排除: 含冒号, 或以 凡例/図/表/注 起头, 或整行
+        # 是无分隔符的长 CJK 短语(00619_jjsidre 实证: '凡例：新築'、
+        # '水源增強等老朽化対策大規模地震対策等' 被 _parse_author_line 当作者)。
+        # 必须放在机构行判定之后: 日文机构行本身常带全角冒号与长串地名
+        # ('フォーネスライフ株式会社：103-0023 東京都…', 5_55/9_1/42_103 实证), 先排除会误伤机构。
+        if re.search(u"[：:]", s) or re.match(u"^(?:凡\\s*例|図|表|注|資料|出典)", s):
+            continue
+        if not re.search(u"[\\s·•，,、]", s) and len(_fold(s)) > 12 \
+                and _japanese_ratio(s) > 0.3:
+            continue
         if len(_fold(s)) > 80 and not re.search(u"[·•]", s):
             # 长行无作者分隔符 → 更像正文/摘要, 仅取首段尝试。
             # (2026-11-12 修复日文) 日文作者行常以「空格 + 上标 marker」分隔多位作者(40_10569 实证:
@@ -577,7 +587,8 @@ def front_doc(doc, out_root):
             affils.append(a["affiliation"])
     for v in affils_zone:
         # (2026-11-11) 去上标前缀(^{1})再收录, 与作者关联的去前缀机构对齐去重
-        v = re.sub(u"^\\^\\{?\\d+\\}?\\s*", "", v).strip()
+        # (2026-11-26) 同一标记在 LaTeX 读数里是 '$ ^{2} $机构'(01241_trol 实证), 一并去
+        v = re.sub(u"^(?:\\$\\s*)?\\^\\{?\\d+\\}?\\s*(?:\\$)?\\s*", "", v).strip()
         if v and v not in affils:
             affils.append(v)
     # (2026-11-11 扩展日文) 机构兜底: 首页脚注里 '标记) 机构' 行(如 '* 東京大学大学院理学系研究科…')

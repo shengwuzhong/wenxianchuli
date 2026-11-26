@@ -46,7 +46,9 @@ _NON_NAME = re.compile(
     r"現状|編集|出版|応募|募集|公募|プログラム|抄録|発表会|講演|会場|日時|主催|"
     r"連絡先|氏名|年齢|所属|締め切り|期間|対象|応募方法|電話|番号|機関名|審査|"
     r"抗ウイルス|抗腫瘍|細胞増殖|増殖|など|等|我々|近未来|医学系|人間環境|"
-    r"食形態|患者|形態)")
+    r"食形態|患者|形態|場合|以上|以下|今回|近年|検討|解析|分析|評価|調査|"
+    r"増加|減少|傾向|特徴|必要|可能|重要|実際|一部|多数|少数|短縮|入力|"
+    r"各群|重症|軽症|症例|入院|退院|既往|主訴)")
 _ELEMENTS = {"鉄", "アルミニウム", "亜鉛", "マンガン", "カドミウム", "銅",
              "鉛", "水銀", "カルシウム", "ナトリウム", "カリウム"}
 _DEGREES = {"MD", "PhD", "M.D.", "Ph.D.", "Dr", "Prof", "Dr.", "Prof."}
@@ -54,10 +56,24 @@ _EN_ROLE = re.compile(r"\b(?:Student|Non-member|Member|Fellow|Professor|Doctor)\
 _EN_AFFIL = re.compile(
     r"\b(?:Univ|University|Institute|Research|Technology|Metropolitan|Industrial|"
     r"Kinki|Sch|Fac|Agric|Natl|Resour|Center|Centre|Department|College|School|"
-    r"Laboratory|Acad|Sci|Eng|Dept|Division|Faculty)\b", re.I)
+    r"Laboratory|Acad|Sci|Eng|Dept|Division|Faculty|"
+    # (2026-11-26) 两段式机构名('Materials Engineering'/'Intelligent Metrology')
+    # 在放宽长度上限后会冒充人名, 这里补全词形(旧词表只有 Sci/Eng 缩写, \b 匹配不到全词)
+    r"Engineering|Sciences?|Metrology|Medicine|Hospital|Agency|Society|Association|"
+    r"Corporation|Company|Office|Group|Function|Bureau|Council|Foundation)\b", re.I)
 _EN_NON_NAME = re.compile(
     r"^(?:First|Second|Third|Fourth|Atomic|Energy|Damage|Compensation|Law|"
     r"Article|Figure|Table|Introduction|Conclusion|References?)$", re.I)
+# (2026-11-26) 拉丁姓名形态: 恰好两段首字母大写词(名+姓)。只有这种形态才放宽
+# is_person_name 的 20 字上限——日/中长行仍按 20 字挡。'Apichaya Lilavanichakul'
+# (23 字, 00170_arfe) 就是被 20 字上限整串判否、再被双空格切成两个词的。
+# 限死两段是实测口径: 三/四段只要放宽就会把机构名('Japan Meteorological Agency')
+# 或两个作者('Junichi KUROKAWA Jun MATSUI') 粘成一条, 全库 873 篇扫下来得不偿失。
+_LATIN_NAME = re.compile(r"^[A-Z][A-Za-z\-']{1,15}\s+[A-Z][A-Za-z\-']{1,20}$")
+# 编辑部日期行('Received January Accepted February')同样满足上面的形态, 需单独挡
+_EN_META = re.compile(
+    r"\b(?:Received|Accepted|Published|Revised|Available|Corresponding|"
+    r"Submitted|Online)\b", re.I)
 _AUTHOR_MARK = re.compile(r"^[\s○◎●◦○※■□◆◇▪▫♣♠*＊\-\u2013\u2014]+")
 _AUTHOR_SUP = re.compile(r"(?:\^\{[^}]*\}|\$[^$]*\$|<sup>.*?</sup>)", re.I)
 _AUTHOR_TAIL = re.compile(r"\s*[（(][^（()）]{0,80}[）)]\s*$")
@@ -137,16 +153,43 @@ def raw_author_names(doc_dir):
             break
     if start is None:
         return []
-    picked = []
+    # (2026-11-26) 竖排 OCR 常把姓名逐字拆成独立行('市'/'沢'/'哲', 00580_mgkk 实证),
+    # 逐行判 is_person_name 会因 <2 字全被拒。合并出的姓名直接入结果, 不再走 picked 的
+    # "从行尾抠名"逻辑——那条路径正是「要旨行末尾汉字被当作者」的旧伤来源。
+    window = []
+    _run = []
+    _vertical_names = []
     for line in lines[start:start + 6]:
+        core = re.sub(r"<[^>]+>", "", line).strip()
+        if re.fullmatch(u"[\u3400-\u9fff々〆]", core):
+            _run.append(core)
+            continue
+        if _run:
+            if len(_run) >= 2:
+                _vertical_names.append("".join(_run))
+            _run = []
+        window.append(line)
+    if _run and len(_run) >= 2:
+        _vertical_names.append("".join(_run))
+
+    picked = []
+    _title_run = 0
+    for line in window:
         if line.startswith("# "):
-            break
+            # (2026-11-26) 日英双题时 H1 之后紧跟第二个 "# " 英文题, 那是同一篇的英题而非文章边界:
+            # 跳过继续找作者(00619_jjsidre 实证, 旧逻辑在此 break 导致作者全丢);
+            # 连续两个以上标题行才视为跑到下一篇。
+            _title_run += 1
+            if _title_run >= 2:
+                break
+            continue
         if line.startswith("## "):
             line = line[3:].strip()   # 69_3 author line is emitted as H2
         if re.match(r"^(?:\d+\s*[.．]|はじめに|序|背景|目的|方法|結果|考察|参考文献)", line):
             break   # section heading, not author line (29_0 实证)
         if line.startswith("<sup>") or re.match(
-                r"^(?:Abstract|Received|Key\s*words?|Keywords?|DOI|Vol\.|No\.|CONTENTS)",
+                r"^(?:Abstract|Received|Key\s*words?|Keywords?|DOI|Vol\.|No\.|CONTENTS|"
+                r"要旨|概要|抄録|摘要|要約|キーワード|J-?STAGE|JOI\b)",
                 line, re.I):
             break
         picked.append(line)
@@ -155,8 +198,17 @@ def raw_author_names(doc_dir):
 
     out = []
     seen = set()
+    for nm in _vertical_names:
+        if is_person_name(nm):
+            k = name_key(nm)
+            if k not in seen:
+                seen.add(k)
+                out.append(nm)
     for line in picked:
-        line = re.sub(r"<sup>.*?</sup>", "", line, flags=re.I)
+        # (2026-11-26) <sup> 是作者-机构标记, 天然分隔作者: 换成逗号而非删掉
+        # (00619_jjsidre 实证: '三 木 秀 一<sup>＊</sup> 栗 田 徹<sup>＊＊</sup>' 是两位作者,
+        #  直接删除会把两人粘成一个 7 字串, is_person_name 判不过, 两人一起丢)
+        line = re.sub(r"<sup>.*?</sup>", u"，", line, flags=re.I)
         line = re.sub(r"<[^>]+>", "", line)
         line = re.sub(r"\$[^$]*\$", "", line)
         line = line.replace("\\", "")
@@ -164,21 +216,47 @@ def raw_author_names(doc_dir):
         line = re.sub(r"\([^()]{0,80}\)", "", line)
         line = _EN_ROLE.sub("", line)
         line = re.sub(r"[○◎●]\s*", "", line)
-        for part in re.split(r"[,，;；]|\band\b|\s{2,}", line):
+        # (2026-11-26) 整行本身就是合格人名时不再按双空格切分: 英文名 'Apichaya Lilavanichakul'
+        # 在删除 $^{1)}$ 后常留双空格, 旧逻辑会把一个人切成 'Apichaya' + 'Lilavanichakul'
+        # (00170_arfe 实证)。多人行(折叠后超 6 字)仍照旧切。
+        # 尾随标点要连全角逗号一起去掉: <sup>1)</sup> 换成「，」后残留在行尾, 会让
+        # 'Apichaya Lilavanichakul，'(24 字) 判否、退回切分路径。
+        _whole = _WS.sub(" ", line).strip(" .,，、;；:：")
+        _parts = [_whole] if is_person_name(_whole) else re.split(r"[,，;；]|\band\b|\s{2,}", line)
+        for part in _parts:
             part = part.strip(" .")
             if not part:
                 continue
+            # (2026-11-26) 全大写短词是 OCR 切碎的罗马姓残片('IKI'/'URITA', 00619_jjsidre 实证),
+            # 不是完整人名——完整罗马名要么带空格, 要么首字母大写+小写混排。
+            if re.fullmatch(r"[A-Z\-']{2,7}", part):
+                continue
+            # (2026-11-26) 日文 OCR 字间空格('三 木 秀 一'): 只在「单字+空格」交替的形态下压缩,
+            # '山田 太郎' 这类正常两段姓名不受影响; 压缩后须过姓名判据。
+            if re.fullmatch(u"[\u3400-\u9fff々〆](?:[ 　][\u3400-\u9fff々〆])+", part):
+                _compact = _WS.sub("", part)
+                if 2 <= len(_compact) <= 6 and is_person_name(_compact):
+                    part = _compact
+            elif not is_person_name(part):
+                _compact = _WS.sub("", part)
+                if 2 <= len(_compact) <= 6 and is_person_name(_compact):
+                    part = _compact
             part = re.sub(r"\b(?:MD|PhD|M\.D\.|Ph\.D\.|Dr\.?|Prof\.?)\b", "",
                           part, flags=re.I)
             # 名前の後ろに読み(こばやし かずと)が続く形を落とす
             part = re.sub(r"^([\u3400-\u9fff々〆]{1,6}\s+[\u3400-\u9fff々〆]{1,6})[\u3040-\u30ff].*$",
                           r"\1", part)
             # 所属+○名前/所属+名前の行から、末尾の日本人名だけを拾う
-            m = re.search(r"([\u3400-\u9fff々〆]{1,6}(?:[ 　][\u3400-\u9fff々〆]{1,6})?)$", part)
-            if m and len(m.group(1).replace(" ", "")) >= 2:
-                cand = m.group(1)
-            else:
+            # (2026-11-26) 整段本身已是合格人名时不再抠尾: '三 木 秀 一' 会被尾部正则截成 '秀 一'
+            # (00619_jjsidre 实证); 抠尾只留给「所属+姓名」这类长行。
+            if is_person_name(part):
                 cand = part
+            else:
+                m = re.search(r"([\u3400-\u9fff々〆]{1,6}(?:[ 　][\u3400-\u9fff々〆]{1,6})?)$", part)
+                if m and len(m.group(1).replace(" ", "")) >= 2:
+                    cand = m.group(1)
+                else:
+                    cand = part
             cand = _WS.sub(" ", cand).strip(" .")
             toks = cand.split(" ")
             if len(toks) >= 2 and all(len(t) >= 3 and JP.search(t) for t in toks) \
@@ -311,7 +389,11 @@ def is_person_name(name):
     s = _AUTHOR_MARK.sub("", s)
     s = _strip_trailing_parens(s)
     s = _AUTHOR_MARKER_TAIL.sub("", s).strip(" ,，、;；:：")
-    if not s or len(s) > 20:
+    if not s:
+        return False
+    # (2026-11-26) 20 字上限本意是挡长串 CJK 垃圾行; 拉丁姓名天然更长
+    # ('Apichaya Lilavanichakul' 23 字)。仅对「名+姓」两段式拉丁形态放宽到 40。
+    if len(s) > (40 if (_LATIN_NAME.match(s) and not _EN_META.search(s)) else 20):
         return False
     if s.strip(" .") in _DEGREES:
         return False
@@ -428,8 +510,14 @@ def detect_document_type(doc_dir, meta):
     # (70_2 contains a body word "目次" somewhere; don't classify on that.)
     if re.search(r"(?:^\s*CONTENTS\b|\bCONTENTS\b|^\s*目\s*次\s*$)", head, re.M | re.I):
         return "toc"
-    if re.search(r"(?:^\s*CONTENTS\b|^\s*目\s*次\s*$)", first[:1200], re.M | re.I):
-        return "toc"
+    _m = re.search(r"(?:^\s*CONTENTS\b|^\s*目\s*次\s*$)", first[:1200], re.M | re.I)
+    if _m:
+        # (2026-11-26) 論文自带小节名「目 次」(題名+著者+要旨 之后)不是目录页: 00074_jslis
+        # 首页要旨段长 400 字, 之前把正文里的 目 次 当成目录页, 单篇判定翻成 toc。
+        # 目录页在标记之前只有刊头/期号短行(全库 16 篇 toc 实测最长 189 字), 故以 250 字为界。
+        _pre = first[:_m.start()]
+        if max((len(x) for x in _pre.splitlines()), default=0) < 250:
+            return "toc"
 
     # Program/abstract collection: require the signal in title/H1, not body prose.
     if re.search(r"(?:学会・研究会抄録|研究発表会|プログラム|Program\b)", head, re.I) \

@@ -1,0 +1,1722 @@
+{
+ "doc": "42_185",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-B 人工核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "42_185",
+  "generated": "2026-11-26 09:52",
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+   },
+   "per_page_detail": {}
+  },
+  "title": {
+   "value": "唾液腺細胞の可塑性解析 ーマウスモデルを用いた実験的考察ー",
+   "page": 1,
+   "box": [
+    363.9,
+    675.0,
+    872.1,
+    748.0
+   ],
+   "uid": "u0_5",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "唾液腺細胞の可塑性解析 ーマウスモデルを用いた実験的考察ー",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      29
+     ],
+     "norm_span": [
+      0,
+      29
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "Analysis of cellular plasticity in salivary glands using mouse models",
+   "page": 1,
+   "box": [
+    102.0,
+    146.9,
+    919.1,
+    182.3
+   ],
+   "uid": "u0_0",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "Analysis of cellular plasticity in salivary glands using mouse models",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      69
+     ],
+     "norm_span": [
+      0,
+      69
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "美島 健二",
+    "markers": [],
+    "affiliation": "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
+    "role": null,
+    "roman": "Kenji Mishima",
+    "uid": "u0_6",
+    "page": 1,
+    "box": [
+     339.2,
+     765.2,
+     896.6,
+     822.1
+    ],
+    "normalized": "美島 健二",
+    "name_key": "美島健二",
+    "roman_normalized": "Kenji Mishima",
+    "roman_key": "kenjimishima",
+    "affiliation_normalized": "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
+    "affiliation_key": "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門"
+   }
+  ],
+  "affiliations": [
+   "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
+   "Division of Pathology, Department of Oral Diagnostic Sciences, Showa Medical University School of Dentistry"
+  ],
+  "abstract": {
+   "value": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞や分化に逆行して，幹細胞などのより未分化な細胞に変化することである。唾液腺細胞における可塑性に関する解析は，マウスの顎下腺を用いた実験的解析がなされており，放射線照射や導管結紮後の再生過程において唾液腺細胞が可塑性を示すことが報告されている。また，我々は，マウス顎下腺より唾液腺筋上皮細胞の単離に成功し，in vitro における3次元的細胞培養系を用いて，その可塑性について検証したので本稿において概説したい。",
+   "page": 1,
+   "box": [
+    277.6,
+    868.7,
+    958.9,
+    1033.3
+   ],
+   "confidence": {
+    "level": "high",
+    "source": "regex",
+    "uid_head": "u0_7"
+   },
+   "normalized": "細胞の可塑性とは,最終分化した細胞が他の分化した細胞や分化に逆行して,幹細胞などのより未分化な細胞に変化することである。唾液腺細胞における可塑性に関する解析は,マウスの顎下腺を用いた実験的解析がなされており,放射線照射や導管結紮後の再生過程において唾液腺細胞が可塑性を示すことが報告されている。また,我々は,マウス顎下腺より唾液腺筋上皮細胞の単離に成功し,in vitro における3次元的細胞培養系を用いて,その可塑性について検証したので本稿において概説したい。",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      232
+     ],
+     "norm_span": [
+      0,
+      232
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "abstract_en": {
+   "value": "Cellular plasticity is a phenomenon in which differentiated cells change into other differentiated cells, or into undifferentiated cells such as stem cells in the opposite direction to differentiation. Experimental analysis of salivary gland cell plasticity has been performed using mouse submandibular glands, and it has been reported that salivary gland cells exhibit plasticity in mouse models of radiation exposure and duct ligation. Ductal and myoepithelial cells can acquire cellular plasticity such as dedifferentiation, through damaged stimulation. To recapitulate this phenomenon in vitro, we isolated salivary gland myoepithelial cells from mouse submandibular glands and analyzed their plasticity using a three-dimensional cell culture system in vitro. Consequently, activation of Notch signaling induced a ductal marker, Krt18 expression, but reduced myoepithelial cell makers,   \\alpha -SMA, and Snai2 expression. Thus, we clarified part of the mechanism by which myoepithelial cells acquire cellular plasticity, and we would like to outline this in the present article.",
+   "page": 1,
+   "box": [
+    102.0,
+    146.9,
+    919.1,
+    182.3
+   ],
+   "from_tail": false,
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_0"
+   },
+   "normalized": "Cellular plasticity is a phenomenon in which differentiated cells change into other differentiated cells, or into undifferentiated cells such as stem cells in the opposite direction to differentiation. Experimental analysis of salivary gland cell plasticity has been performed using mouse submandibular glands, and it has been reported that salivary gland cells exhibit plasticity in mouse models of radiation exposure and duct ligation. Ductal and myoepithelial cells can acquire cellular plasticity such as dedifferentiation, through damaged stimulation. To recapitulate this phenomenon in vitro, we isolated salivary gland myoepithelial cells from mouse submandibular glands and analyzed their plasticity using a three-dimensional cell culture system in vitro. Consequently, activation of Notch signaling induced a ductal marker, Krt18 expression, but reduced myoepithelial cell makers,   \\alpha -SMA, and Snai2 expression. Thus, we clarified part of the mechanism by which myoepithelial cells acquire cellular plasticity, and we would like to outline this in the present article.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1083
+     ],
+     "norm_span": [
+      0,
+      1083
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Key words : salivary glands, plasticity, myoepithelial cells, salivary gland tumor"
+  ],
+  "journal": {
+   "value": "診断病理",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "診断病理",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2025,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2025",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 42,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "42",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": 3,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "3",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1
+     ],
+     "norm_span": [
+      0,
+      1
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "pages": {
+   "value": "185-191",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "185-191",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      7
+     ],
+     "norm_span": [
+      0,
+      7
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "細胞",
+   "分化",
+   "唾液腺",
+   "マウス",
+   "可塑性",
+   "組織",
+   "上皮",
+   "幹細胞"
+  ],
+  "keywords_en": [
+   "salivary glands",
+   "plasticity",
+   "myoepithelial cells",
+   "salivary gland tumor"
+  ],
+  "body": "Key words : salivary glands, plasticity, myoepithelial cells, salivary gland tumor\n<Abstract>\n\nKenji Mishima\nDivision of Pathology, Department of Oral Diagnostic Sciences, Showa Medical University School of Dentistry\n\nCellular plasticity is a phenomenon in which differentiated cells change into other differentiated cells, or into undifferentiated cells such as stem cells in the opposite direction to differentiation. Experimental analysis of salivary gland cell plasticity has been performed using mouse submandibular glands, and it has been reported that salivary gland cells exhibit plasticity in mouse models of radiation exposure and duct ligation. Ductal and myoepithelial cells can acquire cellular plasticity such as dedifferentiation, through damaged stimulation. To recapitulate this phenomenon in vitro, we isolated salivary gland myoepithelial cells from mouse submandibular glands and analyzed their plasticity using a three-dimensional cell culture system in vitro. Consequently, activation of Notch signaling induced a ductal marker, Krt18 expression, but reduced myoepithelial cell makers,   \\alpha -SMA, and Snai2 expression. Thus, we clarified part of the mechanism by which myoepithelial cells acquire cellular plasticity, and we would like to outline this in the present article.\n\n美島 健二\n(昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門)\n\n要旨：細胞の可塑性とは，最終分化した細胞が他の分化した細胞や分化に逆行して，幹細胞などのより未分化な細胞に変化することである。唾液腺細胞における可塑性に関する解析は，マウスの顎下腺を用いた実験的解析がなされており，放射線照射や導管結紮後の再生過程において唾液腺細胞が可塑性を示すことが報告されている。また，我々は，マウス顎下腺より唾液腺筋上皮細胞の単離に成功し，in vitro における3次元的細胞培養系を用いて，その可塑性について検証したので本稿において概説したい。\n\n組織幹細胞は臓器・組織が障害された際に活性化し，新たな細胞の供給源として積極的に損傷組織の再生に寄与することも知られている。しかしながら，損傷組織においては，前述した通り最終分化を遂げた細胞自身が複製して損傷組織の再生に寄与する可能性も報告されている。加えて，今回の主題である細胞の可塑性（cellular plasticity）により，①分化した細胞が幹細胞ヒエラルキーを逆行して組織幹細胞様の多分化能を有する細胞に変化し，腺組織の再生に寄与している場合や②分化した細胞が，他の種類の分化した細胞に変化して腺組織の再生に寄与している場合も報告されている。\n\n細胞の可塑性とは，最終分化した細胞が他の分化した細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が，同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。\n\nた細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。\n\n本稿においては，われわれが研究対象としている唾液腺に焦点を絞り，当該組織の恒常性維持や損傷時における実質細胞の供給システムについて概説する。また，我々が報告した，マウスモデルを用いた唾液腺筋上皮細胞に関する可塑性解析についても紹介する。\n\nヒトの大唾液腺の発生は，耳下腺が胎生4週，顎下腺が胎生6週，さらに舌下腺が胎生6週以降に口腔粘膜上皮の肥厚とその陷入から始まる。その後，上皮・間葉相互作用により導管の伸長，分枝および腺房形成を繰り返しその大きさを増し，生後すぐに唾液を分泌することが可能になる。唾液腺の発生過程の解析には，マウスの唾液腺を用いた解析が多くなされている。その中でも顎下腺は，マウスの大唾液腺の中でも最もサイズが大きく，頸部皮下に存在しアプローチしやすいことから実験モデルとして発生，再生研究に応用されている。\n\nマウスの顎下腺組織は胎生11.5日に口腔粘膜上皮の肥厚として発生する。その後上皮・間葉相互作用により胎生13.5日に分枝を開始し，胎生15.5日に管腔形成，胎生17.5日に終末部（腺房）の形成に至る。出生後，既に分泌能を有する事が確認されているが，生後90日まで重量が増加し，定常状態に至る事が知られている  ^{6)} 。マウスは，遺伝子改変が比較的容易なため，遺伝子改変マウスを用いた唾液腺発生過程の解析がなされ，発生段階を制御する複数の重要な遺伝子\n\nが同定されてきた。例えば，Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては，顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は，Lacrimo Auriculo Dento Digital（LADD）症候群や Aplasia of Lacrimal and Salivary Glands（ALSG）患者において認められ，いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており，ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。\n\nマウス唾液腺の基本的構築もヒトと同じで，導管細胞（Ductal cells），腺房細胞（Acinar cells）および筋上皮細胞（myoepithelial cells）の3系統の細胞より構成される。これまで成体マウス唾液腺における実質細胞の供給は，介在部導管に存在する唾液腺幹細胞を頂点とする，いわゆる“幹細胞ヒエラルキー”によるとの報告がなされてきた  ^{10} 。加えて，マウスおよびヒト唾液腺細胞の中に低接着性の培養皿でepidermal growth factor（EGF），basic fibroblast growth factor（bFGF）およびN2 supplement存在下で形成されるsphere（Salisphere）に多分化能を有する組織幹細胞が濃縮されているとの報告がなされ，成体唾液腺における幹細胞の存在を示唆するものと考えられた。さらには，成体マウス唾液腺やヒトの唾液腺からはc-Kitなどの表面マーカーを用いて，細胞培養やマウス唾液腺損傷部位への移入により 3 系統への細胞分化（多分化能）を示す幹細胞の単離に関する報告もなされている。\n\nへの移入により3系統への細胞分化（多分化能）を示す幹細胞の単離に関する報告もなされている。\n\n一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。\n\n蛍光標識後1日\n\n蛍光標識後8週\n\nそれでは、唾液腺損傷モデルの再生過程においても組織幹細胞の関与は認められないのだろうか。このことを検証するために、マウス顎下腺の導管結紮モデルが一般的に用いられている。マウスの顎下腺導管を一定期間 (7 日間) 持続結紮し唾液の流出を障害することにより唾液腺実質細胞が圧迫萎縮し、ほぼ全ての腺房細胞が消失する。その後の結紮解除により唾液の流出を再開することにより唾液腺細胞が再生することが知られている。本モデルを用いて、マウスの顎下腺障害後の再生過程が詳細に解析されている。すなわち、唾液腺の損傷モデルにおいても、唾液腺細胞の再生に既存の組織幹細胞の関与は認められず、細胞の可塑性を介した脱分化により多分化能を獲得した幹/前駆細胞による細胞供給がなされているという興味深い内容であった (図 4)。すなわち、導管細胞や筋上皮細胞が脱分化により多分化能を獲得し、腺房細胞や導管細胞に分化していることが示された<sup>13,15,16)</sup>。このことより、マウスモデルではあるが、唾液腺細胞が細胞障害刺激により可塑性を獲得することが明らかとなった。\n\n前述した通り，唾液腺障害モデルにおいては，既存の唾液腺細胞が脱分化し，多分化能を獲得することにより腺組織を再生することが報告されている。一方，実際に唾液腺細胞が可塑性を示すメカニズムに関する報告は少なく，その詳細についても明らかにされていない。そこで，我々はマウス顎下腺から筋上皮細胞を単離する方法を確立し，遺伝子発現レベルで解析するとともに，培養系における可塑性の獲得機構について詳細な解析を行った  ^{14)} 。すなわち，マウスの顎下腺よりフローサイトメーターを用いて，EpCAM  ^{+} CD49f  ^{high} の分画にα-smooth muscle actin（SMA）陽性の筋上皮細胞が濃縮されることを明らかとした。次に，本分画に特異性の高いmyosin heavy chain 11（Myh11）のプロモーター下流で赤色の蛍光色素（tdTomato）を発現する遺伝子改変マウス（Myh11-CreERT2/tdTomato  ^{fl/fl} ）を利用して，より純度の高い筋上皮細胞を単離し，RNAシークエンスにより網羅的遺伝子発現解析を行った。その結果，極めて興味深いことに筋上皮細胞が上皮間葉転換（EMT）への関与が知られている\n\n図4：導管結紮モデルにおける唾液腺細胞の可塑性獲得。マウスの顎下腺の導管を結紮後1週間で結紮を解除し，腺組織の再生過程の解析により，導管細胞や筋上皮細胞が多分化能を有する幹/前駆細胞に脱分化し新たな細胞の供給ソースとなっている  ^{15)} 。\n\nSnai2 遺伝子を高発現していることが明らかとなった。さらに, Snai2 の発現抑制により, a-SMA の発現低下が認められ, 当該因子が筋上皮細胞の特性に関与していることが明らかとなった。次に, 単離した筋上皮細胞に in vitro で 3 次元的に分化誘導刺激を加え, その特性変化を解析した。その結果, 筋上皮細胞は, 分化誘導刺激により導管細胞マーカー (Krt7, 18) 遺伝子の発現が誘導され, 形態学的にも基底細胞及び腺腔細胞を有する 2 層性の導管への分化を示した (図 5A)。さらに, この分化に Notch シグナルの活性化の関与が明らかとなった (図 5A)。すなわち, notch intercellular domain (NICD) の遺伝子導入により Notch シグナルを活性化した筋上皮細胞では, 筋上皮細胞特異的発現遺伝子 (a-SMA, Snai2) の遺伝子発現が低下し, 導管細胞マーカー (Krt18) の遺伝子発現の増加がみられた。このことから，筋上皮細胞は，分化誘導刺激下において細胞の分化転換すなわち可塑性を示すことが明らかとなった。\n\nられた。このことから、筋上皮細胞は、分化誘導刺激下において細胞の分化転換すなわち可塑性を示すことが明らかとなった。\n\nこの結果と一致して, Kim らは, SLUG (SNAI2) がヒト唾液腺腫瘍の多形腺腫で腫瘍性筋上皮細胞や周囲間質細胞に高発現し, その発現が EMT の誘導に関与していると報告している  ^{17)} 。\n\n細胞が可塑性を獲得するメカニズムとしては，成熟細胞の induced pluripotent stem cells（iPSCs）へのリプログラミングが4つの転写因子（Oct4, Sox2, Klf4, and c-Myc）の発現を介して行われる通り，転写因子を介した遺伝子発現制御によるものと考えられている。また，その過程でエピゲノム変化が生じていると考えられている。一方，われわれは，これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子（Sox9, Foxc1）を遺伝子導入することにより唾液腺原基様組織（オルガノイド）を誘導可能なことを報告した  ^{18} 。このことから，唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら，マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり，新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18} 。この問題を解決すべく，我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し，その作出に成功した  ^{19} 。現在，当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。\n\nマウスを用いた実験系は，ヒトのモデルとして利用され多くの疾患解析に利用されてきた。本稿においても，唾液腺組織の恒常性維持や損傷時における細胞供給システムの解析に遺伝子改変マウスを用いた細胞系譜追跡法が応用され多くのことが明らかとなった。また，in vitro の培養系ではあるが，マウス唾液腺筋上皮細胞が特定の刺激状況下において可塑性を獲得することが証明された。\n\n本稿では触れなかったが，近年，腫瘍細胞の可塑性がその多様性や生物学的動態に関与しているとの報告がなされている。唾液腺腫瘍は，極めて多彩な組織像を呈することが知られており，我々の研究からも，腫瘍性筋上皮の可塑性がその形成に関与している可能性が想定される。また，唾液腺腫瘍にみられる高悪性転化（high-grade transformation）についても，まさに腫瘍細胞の可塑性が大きな役割を果たしているものと考えられる。今後，シングルセル解析技術や細胞の位置情報を含んだ空間トランスクリプトーム解析により唾液腺腫瘍の細胞系譜解析が進み，唾液腺細胞の可塑性を介した唾液腺腫瘍の多様性獲得機構の一端が明らかになることを期待する。",
+  "funding": [],
+  "software": [],
+  "datasets": [],
+  "references": [
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "3) Huyghe A, Trajkova A, Lavial F. Cellular plasticity in reprogramming, rejuvenation and tumorigenesis: a pioneer TF perspective. Trends Cell Biol. 2024; 34: 255-267.",
+    "page": 6,
+    "box": [
+     656.1,
+     1246.1,
+     1129.5,
+     1325.0
+    ],
+    "uid": "u5_5",
+    "authors": [
+     "Huyghe A",
+     "Trajkova A",
+     "Lavial F"
+    ],
+    "authors_raw": "Huyghe A, Trajkova A, Lavial F",
+    "et_al": false,
+    "year": "2024",
+    "title": "Cellular plasticity in reprogramming, rejuvenation and tumorigenesis: a pioneer TF perspective",
+    "source": "Trends Cell Biol",
+    "volume": null,
+    "issue": null,
+    "pages": "255-267",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Cellular plasticity in reprogramming, rejuvenation and tumorigenesis: a pioneer TF perspective",
+     "authors_raw": "Huyghe A, Trajkova A, Lavial F",
+     "year": "2024",
+     "source": "Trends Cell Biol"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "4) Slack JM. Metaplasia and transdifferentiation: from pure biology to the clinic. Nat Rev Mol Cell Biol. 2007; 8: 369-378.",
+    "page": 6,
+    "box": [
+     656.1,
+     1246.1,
+     1129.5,
+     1325.0
+    ],
+    "uid": "u5_5",
+    "authors": [
+     "Slack JM"
+    ],
+    "authors_raw": "Slack JM",
+    "et_al": false,
+    "year": "2007",
+    "title": "Metaplasia and transdifferentiation: from pure biology to the clinic",
+    "source": "Nat Rev Mol Cell Biol",
+    "volume": null,
+    "issue": null,
+    "pages": "369-378",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Metaplasia and transdifferentiation: from pure biology to the clinic",
+     "authors_raw": "Slack JM",
+     "year": "2007",
+     "source": "Nat Rev Mol Cell Biol"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "5) Giroux V, Rustgi AK. Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence. Nat Rev Cancer. 2017; 17: 594-604.",
+    "page": 6,
+    "box": [
+     656.1,
+     1246.1,
+     1129.5,
+     1325.0
+    ],
+    "uid": "u5_5",
+    "authors": [
+     "Giroux V",
+     "Rustgi AK"
+    ],
+    "authors_raw": "Giroux V, Rustgi AK",
+    "et_al": false,
+    "year": "2017",
+    "title": "Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence",
+    "source": "Nat Rev Cancer",
+    "volume": null,
+    "issue": null,
+    "pages": "594-604",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence",
+     "authors_raw": "Giroux V, Rustgi AK",
+     "year": "2017",
+     "source": "Nat Rev Cancer"
+    }
+   },
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "1) Desai BM, Oliver-Krasinski J, De Leon DD, et al. Preexisting pancreatic acinar cells contribute to acinar cell, but not islet beta cell, regeneration. J Clin Invest. 2007; 117: 971-977.",
+    "page": 6,
+    "box": [
+     124.0,
+     1303.1,
+     604.8,
+     1478.2
+    ],
+    "uid": "u5_7",
+    "authors": [
+     "Desai BM",
+     "Oliver-Krasinski J",
+     "De Leon DD"
+    ],
+    "authors_raw": "Desai BM, Oliver-Krasinski J, De Leon DD, et al",
+    "et_al": true,
+    "year": "2007",
+    "title": "Preexisting pancreatic acinar cells contribute to acinar cell, but not islet beta cell, regeneration",
+    "source": "J Clin Invest",
+    "volume": null,
+    "issue": null,
+    "pages": "971-977",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Preexisting pancreatic acinar cells contribute to acinar cell, but not islet beta cell, regeneration",
+     "authors_raw": "Desai BM, Oliver-Krasinski J, De Leon DD, et al",
+     "year": "2007",
+     "source": "J Clin Invest"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "2) Yanger K, Knigin D, Zong Y, et al. Adult hepatocytes are generated by self-duplication rather than stem cell differentiation. Cell Stem Cell. 2014;",
+    "page": 6,
+    "box": [
+     124.0,
+     1303.1,
+     604.8,
+     1478.2
+    ],
+    "uid": "u5_7",
+    "authors": [
+     "Yanger K",
+     "Knigin D",
+     "Zong Y"
+    ],
+    "authors_raw": "Yanger K, Knigin D, Zong Y, et al",
+    "et_al": true,
+    "year": "2014",
+    "title": "Adult hepatocytes are generated by self-duplication rather than stem cell differentiation",
+    "source": "Cell Stem Cell",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Adult hepatocytes are generated by self-duplication rather than stem cell differentiation",
+     "authors_raw": "Yanger K, Knigin D, Zong Y, et al",
+     "year": "2014",
+     "source": "Cell Stem Cell"
+    }
+   },
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "7) Ohuchi H, Hori Y, Yamasaki M, et al. FGF10 acts as a major ligand for FGF receptor 2 IIIb in mouse multi-organ development. Biochem Biophys Res Commun. 2000; 277: 643-649.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Ohuchi H",
+     "Hori Y",
+     "Yamasaki M"
+    ],
+    "authors_raw": "Ohuchi H, Hori Y, Yamasaki M, et al",
+    "et_al": true,
+    "year": "2000",
+    "title": "FGF10 acts as a major ligand for FGF receptor 2 IIIb in mouse multi-organ development",
+    "source": "Biochem Biophys Res Commun",
+    "volume": null,
+    "issue": null,
+    "pages": "643-649",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "FGF10 acts as a major ligand for FGF receptor 2 IIIb in mouse multi-organ development",
+     "authors_raw": "Ohuchi H, Hori Y, Yamasaki M, et al",
+     "year": "2000",
+     "source": "Biochem Biophys Res Commun"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "8) Shams I, Rohmann E, Eswarakumar VP, et al. Lacrimo-auriculo-dento-digital syndrome is caused by reduced activity of the fibroblast growth factor 10 (FGF10)-FGF receptor 2 signaling pathway. Mol Cell Biol. 2007; 27: 6903-6912.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Shams I",
+     "Rohmann E",
+     "Eswarakumar VP"
+    ],
+    "authors_raw": "Shams I, Rohmann E, Eswarakumar VP, et al",
+    "et_al": true,
+    "year": "2007",
+    "title": "Lacrimo-auriculo-dento-digital syndrome is caused by reduced activity of the fibroblast growth factor 10 (FGF10)-FGF receptor 2 signaling pathway",
+    "source": "Mol Cell Biol",
+    "volume": null,
+    "issue": null,
+    "pages": "6903-6912",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Lacrimo-auriculo-dento-digital syndrome is caused by reduced activity of the fibroblast growth factor 10 (FGF10)-FGF receptor 2 signaling pathway",
+     "authors_raw": "Shams I, Rohmann E, Eswarakumar VP, et al",
+     "year": "2007",
+     "source": "Mol Cell Biol"
+    }
+   },
+   {
+    "num": 9,
+    "style": "numbered",
+    "raw": "9) Milunsky JM, Zhao G, Maher TA, Colby R, Everman DB. LADD syndrome is caused by FGF10 mutations. Clin Genet. 2006; 69: 349-354.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Milunsky JM",
+     "Zhao G",
+     "Maher TA",
+     "Colby R",
+     "Everman DB"
+    ],
+    "authors_raw": "Milunsky JM, Zhao G, Maher TA, Colby R, Everman DB",
+    "et_al": false,
+    "year": "2006",
+    "title": "LADD syndrome is caused by FGF10 mutations",
+    "source": "Clin Genet",
+    "volume": null,
+    "issue": null,
+    "pages": "349-354",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "LADD syndrome is caused by FGF10 mutations",
+     "authors_raw": "Milunsky JM, Zhao G, Maher TA, Colby R, Everman DB",
+     "year": "2006",
+     "source": "Clin Genet"
+    }
+   },
+   {
+    "num": 10,
+    "style": "numbered",
+    "raw": "10) Man YG, Ball WD, Marchetti L, Hand AR. Contributions of intercalated duct cells to the normal parenchyma of submandibular glands of adult rats. The Anatomical Record: An Official Publication of the American Association of Anatomists. 2001; 263: 202-214.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Man YG",
+     "Ball WD",
+     "Marchetti L",
+     "Hand AR"
+    ],
+    "authors_raw": "Man YG, Ball WD, Marchetti L, Hand AR",
+    "et_al": false,
+    "year": "2001",
+    "title": "Contributions of intercalated duct cells to the normal parenchyma of submandibular glands of adult rats",
+    "source": "The Anatomical Record: An Official Publication of the American Association of Anatomists",
+    "volume": null,
+    "issue": null,
+    "pages": "202-214",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Contributions of intercalated duct cells to the normal parenchyma of submandibular glands of adult rats",
+     "authors_raw": "Man YG, Ball WD, Marchetti L, Hand AR",
+     "year": "2001",
+     "source": "The Anatomical Record: An Official Publication of the American Association of Anatomists"
+    }
+   },
+   {
+    "num": 11,
+    "style": "numbered",
+    "raw": "11) Hauser BR, Aure MH, Kelly MC, et al. Generation of a Single-Cell RNAseq Atlas of Murine Salivary Gland Development. iScience. 2020; 23: 101838.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Hauser BR",
+     "Aure MH",
+     "Kelly MC"
+    ],
+    "authors_raw": "Hauser BR, Aure MH, Kelly MC, et al",
+    "et_al": true,
+    "year": "2020",
+    "title": "Generation of a Single-Cell RNAseq Atlas of Murine Salivary Gland Development",
+    "source": "iScience",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Generation of a Single-Cell RNAseq Atlas of Murine Salivary Gland Development",
+     "authors_raw": "Hauser BR, Aure MH, Kelly MC, et al",
+     "year": "2020",
+     "source": "iScience"
+    }
+   },
+   {
+    "num": 12,
+    "style": "numbered",
+    "raw": "12) Aure MH, Konieczny SF, Ovitt CE. Salivary gland homeostasis is maintained through acinar cell self-duplication. Developmental cell. 2015; 33: 231-237.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Aure MH",
+     "Konieczny SF",
+     "Ovitt CE"
+    ],
+    "authors_raw": "Aure MH, Konieczny SF, Ovitt CE",
+    "et_al": false,
+    "year": "2015",
+    "title": "Salivary gland homeostasis is maintained through acinar cell self-duplication",
+    "source": "Developmental cell",
+    "volume": null,
+    "issue": null,
+    "pages": "231-237",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Salivary gland homeostasis is maintained through acinar cell self-duplication",
+     "authors_raw": "Aure MH, Konieczny SF, Ovitt CE",
+     "year": "2015",
+     "source": "Developmental cell"
+    }
+   },
+   {
+    "num": 13,
+    "style": "numbered",
+    "raw": "13) Weng P-L, Aure MH, Maruyama T, Ovitt CE. Limited regeneration of adult salivary glands after severe injury involves cellular plasticity. Cell reports. 2018; 24: 1464-1470. e3.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Weng P-L",
+     "Aure MH",
+     "Maruyama T",
+     "Ovitt CE"
+    ],
+    "authors_raw": "Weng P-L, Aure MH, Maruyama T, Ovitt CE",
+    "et_al": false,
+    "year": "2018",
+    "title": "Limited regeneration of adult salivary glands after severe injury involves cellular plasticity",
+    "source": "Cell reports",
+    "volume": null,
+    "issue": null,
+    "pages": "1464-1470",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Limited regeneration of adult salivary glands after severe injury involves cellular plasticity",
+     "authors_raw": "Weng P-L, Aure MH, Maruyama T, Ovitt CE",
+     "year": "2018",
+     "source": "Cell reports"
+    }
+   },
+   {
+    "num": 14,
+    "style": "numbered",
+    "raw": "14) Yasuhara R, Kang S, Irie T, et al. Role of Snai2 and Notch signaling in salivary gland myoepithelial cell fate. Lab Invest. 2022; 102: 1245-1256.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Yasuhara R",
+     "Kang S",
+     "Irie T"
+    ],
+    "authors_raw": "Yasuhara R, Kang S, Irie T, et al",
+    "et_al": true,
+    "year": "2022",
+    "title": "Role of Snai2 and Notch signaling in salivary gland myoepithelial cell fate",
+    "source": "Lab Invest",
+    "volume": null,
+    "issue": null,
+    "pages": "1245-1256",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Role of Snai2 and Notch signaling in salivary gland myoepithelial cell fate",
+     "authors_raw": "Yasuhara R, Kang S, Irie T, et al",
+     "year": "2022",
+     "source": "Lab Invest"
+    }
+   },
+   {
+    "num": 15,
+    "style": "numbered",
+    "raw": "15) Ninche N, Kwak M, Ghazizadeh S. Diverse epithelial cell populations contribute to the regeneration of secretory units in injured salivary glands. Development. 2020; 147.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Ninche N",
+     "Kwak M",
+     "Ghazizadeh S"
+    ],
+    "authors_raw": "Ninche N, Kwak M, Ghazizadeh S",
+    "et_al": false,
+    "year": "2020",
+    "title": "Diverse epithelial cell populations contribute to the regeneration of secretory units in injured salivary glands",
+    "source": "Development",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Diverse epithelial cell populations contribute to the regeneration of secretory units in injured salivary glands",
+     "authors_raw": "Ninche N, Kwak M, Ghazizadeh S",
+     "year": "2020",
+     "source": "Development"
+    }
+   },
+   {
+    "num": 16,
+    "style": "numbered",
+    "raw": "16) Rocchi C, Barazzuol L, Coppes RP. The evolving definition of salivary gland stem cells. NPJ Regen Med. 2021; 6: 4.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Rocchi C",
+     "Barazzuol L",
+     "Coppes RP"
+    ],
+    "authors_raw": "Rocchi C, Barazzuol L, Coppes RP",
+    "et_al": false,
+    "year": "2021",
+    "title": "The evolving definition of salivary gland stem cells",
+    "source": "NPJ Regen Med",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "The evolving definition of salivary gland stem cells",
+     "authors_raw": "Rocchi C, Barazzuol L, Coppes RP",
+     "year": "2021",
+     "source": "NPJ Regen Med"
+    }
+   },
+   {
+    "num": 17,
+    "style": "numbered",
+    "raw": "17) Kim H, Lee SB, Myung JK, et al. SLUG is a key regulator of epithelial-mesenchymal transition in pleomorphic adenoma. Lab Invest. 2022; 102: 631-640.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Kim H",
+     "Lee SB",
+     "Myung JK"
+    ],
+    "authors_raw": "Kim H, Lee SB, Myung JK, et al",
+    "et_al": true,
+    "year": "2022",
+    "title": "SLUG is a key regulator of epithelial-mesenchymal transition in pleomorphic adenoma",
+    "source": "Lab Invest",
+    "volume": null,
+    "issue": null,
+    "pages": "631-640",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "SLUG is a key regulator of epithelial-mesenchymal transition in pleomorphic adenoma",
+     "authors_raw": "Kim H, Lee SB, Myung JK, et al",
+     "year": "2022",
+     "source": "Lab Invest"
+    }
+   },
+   {
+    "num": 18,
+    "style": "numbered",
+    "raw": "18) Tanaka J, Ogawa M, Hojo H, et al. Generation of orthotopically functional salivary gland from embryonic stem cells. Nat Commun. 2018; 9: 4216.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Tanaka J",
+     "Ogawa M",
+     "Hojo H"
+    ],
+    "authors_raw": "Tanaka J, Ogawa M, Hojo H, et al",
+    "et_al": true,
+    "year": "2018",
+    "title": "Generation of orthotopically functional salivary gland from embryonic stem cells",
+    "source": "Nat Commun",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Generation of orthotopically functional salivary gland from embryonic stem cells",
+     "authors_raw": "Tanaka J, Ogawa M, Hojo H, et al",
+     "year": "2018",
+     "source": "Nat Commun"
+    }
+   },
+   {
+    "num": 19,
+    "style": "numbered",
+    "raw": "19) Tanaka J, Senpuku H, Ogawa M, et al. Human induced pluripotent stem cell-derived salivary gland organoids model SARS-CoV-2 infection and replication. Nat Cell Biol. 2022; 24: 1595-1605.",
+    "page": 7,
+    "box": [
+     125.3,
+     278.8,
+     1132.0,
+     636.7
+    ],
+    "uid": "u6_0",
+    "authors": [
+     "Tanaka J",
+     "Senpuku H",
+     "Ogawa M"
+    ],
+    "authors_raw": "Tanaka J, Senpuku H, Ogawa M, et al",
+    "et_al": true,
+    "year": "2022",
+    "title": "Human induced pluripotent stem cell-derived salivary gland organoids model SARS-CoV-2 infection and replication",
+    "source": "Nat Cell Biol",
+    "volume": null,
+    "issue": null,
+    "pages": "1595-1605",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Human induced pluripotent stem cell-derived salivary gland organoids model SARS-CoV-2 infection and replication",
+     "authors_raw": "Tanaka J, Senpuku H, Ogawa M, et al",
+     "year": "2022",
+     "source": "Nat Cell Biol"
+    }
+   }
+  ],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_9",
+    "kind": "superscript",
+    "sentence": "る$^{1,2)}$。",
+    "raw": "る$^{1,2)}$。",
+    "citation_text": "1",
+    "offset": [
+     4,
+     5
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 1,
+      "uid": "u5_7"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_9",
+    "kind": "superscript",
+    "sentence": "る$^{1,2)}$。",
+    "raw": "る$^{1,2)}$。",
+    "citation_text": "2",
+    "offset": [
+     6,
+     7
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 2,
+      "uid": "u5_7"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_10",
+    "kind": "superscript",
+    "sentence": "多くの臓器・組織では，その恒常性維持のために老朽化した細胞を新たな細胞で置き換えるシステムとして，組織幹細胞（成体幹細胞）を頂点とした幹細胞ヒエラルキーが存在することが知られている。例えば，骨髓に存在する造血幹細胞，皮膚に存在する表皮幹細胞あるいは腸管に存在する腸上皮幹細胞などが代表的な組織幹細胞であり，これらの幹細胞を頂点として分化した実質細胞が供給されている。一方，恒常性維持において組織幹細胞が必ずしも分化した実質細胞の供給源として機能していない臓器・組織も認められることが明らかとなっている。例えば，膚臓のβ細胞や肝細胞などは，最終分化しているにも関わらず，自己複製により新たな細胞を供給することが報告されている $ ^{1,2} $。",
+    "raw": "多くの臓器・組織では，その恒常性維持のために老朽化した細胞を新たな細胞で置き換えるシステムとして，組織幹細胞（成体幹細胞）を頂点とした幹細胞ヒエラルキーが存在することが知られている。例えば，骨髓に存在する造血幹細胞，皮膚に存在する表皮幹細胞あるいは腸管に存在する腸上皮幹細胞などが代表的な組織幹細胞であり，これらの幹細胞を頂点として分化した実質細胞が供給されている。一方，恒常性維持において組織幹細胞が必ずしも分化した実質細胞の供給源として機能していない臓器・組織も認められることが明らかとなっている。例えば，膚臓のβ細胞や肝細胞などは，最終分化しているにも関わらず，自己複製により新たな細胞を供給することが報告されている $ ^{1,2} $。",
+    "citation_text": "1",
+    "offset": [
+     316,
+     317
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 1,
+      "uid": "u5_7"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_10",
+    "kind": "superscript",
+    "sentence": "多くの臓器・組織では，その恒常性維持のために老朽化した細胞を新たな細胞で置き換えるシステムとして，組織幹細胞（成体幹細胞）を頂点とした幹細胞ヒエラルキーが存在することが知られている。例えば，骨髓に存在する造血幹細胞，皮膚に存在する表皮幹細胞あるいは腸管に存在する腸上皮幹細胞などが代表的な組織幹細胞であり，これらの幹細胞を頂点として分化した実質細胞が供給されている。一方，恒常性維持において組織幹細胞が必ずしも分化した実質細胞の供給源として機能していない臓器・組織も認められることが明らかとなっている。例えば，膚臓のβ細胞や肝細胞などは，最終分化しているにも関わらず，自己複製により新たな細胞を供給することが報告されている $ ^{1,2} $。",
+    "raw": "多くの臓器・組織では，その恒常性維持のために老朽化した細胞を新たな細胞で置き換えるシステムとして，組織幹細胞（成体幹細胞）を頂点とした幹細胞ヒエラルキーが存在することが知られている。例えば，骨髓に存在する造血幹細胞，皮膚に存在する表皮幹細胞あるいは腸管に存在する腸上皮幹細胞などが代表的な組織幹細胞であり，これらの幹細胞を頂点として分化した実質細胞が供給されている。一方，恒常性維持において組織幹細胞が必ずしも分化した実質細胞の供給源として機能していない臓器・組織も認められることが明らかとなっている。例えば，膚臓のβ細胞や肝細胞などは，最終分化しているにも関わらず，自己複製により新たな細胞を供給することが報告されている $ ^{1,2} $。",
+    "citation_text": "2",
+    "offset": [
+     318,
+     319
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 2,
+      "uid": "u5_7"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_12",
+    "kind": "superscript",
+    "sentence": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が，同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。",
+    "raw": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が，同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。",
+    "citation_text": "^{3)}",
+    "offset": [
+     167,
+     172
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 3,
+      "uid": "u5_5"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_12",
+    "kind": "superscript",
+    "sentence": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が，同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。",
+    "raw": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が，同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。",
+    "citation_text": "4",
+    "offset": [
+     429,
+     430
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 4,
+      "uid": "u5_5"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_12",
+    "kind": "superscript",
+    "sentence": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が，同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。",
+    "raw": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が，同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。",
+    "citation_text": "5",
+    "offset": [
+     431,
+     432
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 5,
+      "uid": "u5_5"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_0",
+    "kind": "superscript",
+    "sentence": "た細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。",
+    "raw": "た細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。",
+    "citation_text": "$ ^{3} $",
+    "offset": [
+     143,
+     151
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 3,
+      "uid": "u5_5"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_0",
+    "kind": "superscript",
+    "sentence": "た細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。",
+    "raw": "た細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。",
+    "citation_text": "4",
+    "offset": [
+     407,
+     408
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 4,
+      "uid": "u5_5"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_0",
+    "kind": "superscript",
+    "sentence": "た細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。",
+    "raw": "た細胞（分化転換：transdifferentiation）や分化に逆行して，幹細胞などのより未分化な細胞に変化（脱分化：dedifferentiation）することである（図1）。一方，同様な表現で用いられるリプログラミングは，細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また，未分化な組織幹細胞が胚葉を超えた細胞に分化する現象（stem-cell plasticity）についても組織幹細胞の可塑性として報告がなされている。なお，分化転換に類似した言葉に化生（metaplasia）がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり，組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方，分化転換は，分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。",
+    "citation_text": "5",
+    "offset": [
+     409,
+     410
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 5,
+      "uid": "u5_5"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_4",
+    "kind": "superscript",
+    "sentence": "マウスの顎下腺組織は胎生11.5日に口腔粘膜上皮の肥厚として発生する。その後上皮・間葉相互作用により胎生13.5日に分枝を開始し，胎生15.5日に管腔形成，胎生17.5日に終末部（腺房）の形成に至る。出生後，既に分泌能を有する事が確認されているが，生後90日まで重量が増加し，定常状態に至る事が知られている  ^{6)} 。マウスは，遺伝子改変が比較的容易なため，遺伝子改変マウスを用いた唾液腺発生過程の解析がなされ，発生段階を制御する複数の重要な遺伝子",
+    "raw": "マウスの顎下腺組織は胎生11.5日に口腔粘膜上皮の肥厚として発生する。その後上皮・間葉相互作用により胎生13.5日に分枝を開始し，胎生15.5日に管腔形成，胎生17.5日に終末部（腺房）の形成に至る。出生後，既に分泌能を有する事が確認されているが，生後90日まで重量が増加し，定常状態に至る事が知られている  ^{6)} 。マウスは，遺伝子改変が比較的容易なため，遺伝子改変マウスを用いた唾液腺発生過程の解析がなされ，発生段階を制御する複数の重要な遺伝子",
+    "citation_text": "^{6)}",
+    "offset": [
+     155,
+     160
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked"
+   },
+   {
+    "page": 3,
+    "uid": "u2_0",
+    "kind": "superscript",
+    "sentence": "が同定されてきた。例えば，Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては，顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は，Lacrimo Auriculo Dento Digital（LADD）症候群や Aplasia of Lacrimal and Salivary Glands（ALSG）患者において認められ，いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており，ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。",
+    "raw": "が同定されてきた。例えば，Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては，顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は，Lacrimo Auriculo Dento Digital（LADD）症候群や Aplasia of Lacrimal and Salivary Glands（ALSG）患者において認められ，いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており，ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。",
+    "citation_text": "^{7)}",
+    "offset": [
+     65,
+     70
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 7,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_0",
+    "kind": "superscript",
+    "sentence": "が同定されてきた。例えば，Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては，顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は，Lacrimo Auriculo Dento Digital（LADD）症候群や Aplasia of Lacrimal and Salivary Glands（ALSG）患者において認められ，いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており，ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。",
+    "raw": "が同定されてきた。例えば，Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては，顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は，Lacrimo Auriculo Dento Digital（LADD）症候群や Aplasia of Lacrimal and Salivary Glands（ALSG）患者において認められ，いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており，ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。",
+    "citation_text": "8",
+    "offset": [
+     257,
+     258
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 8,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_0",
+    "kind": "superscript",
+    "sentence": "が同定されてきた。例えば，Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては，顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は，Lacrimo Auriculo Dento Digital（LADD）症候群や Aplasia of Lacrimal and Salivary Glands（ALSG）患者において認められ，いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており，ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。",
+    "raw": "が同定されてきた。例えば，Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては，顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は，Lacrimo Auriculo Dento Digital（LADD）症候群や Aplasia of Lacrimal and Salivary Glands（ALSG）患者において認められ，いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており，ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。",
+    "citation_text": "9",
+    "offset": [
+     259,
+     260
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 9,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "superscript",
+    "sentence": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "raw": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "citation_text": "^{11}",
+    "offset": [
+     181,
+     186
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 11,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "superscript",
+    "sentence": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "raw": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "citation_text": "12",
+    "offset": [
+     356,
+     358
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 12,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "superscript",
+    "sentence": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "raw": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "citation_text": "13",
+    "offset": [
+     359,
+     361
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 11,
+      "num": 13,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "superscript",
+    "sentence": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "raw": "一方，最近の報告としては，成体唾液腺においては，幹細胞ヒエラルキーの存在が確認できないとする，組織幹細胞を介した細胞供給に否定的なものが多い。例えば，胎生期および成体マウス唾液腺のシングルセル解析（scRNAseq）により，幹細胞主体の細胞供給システムは，胎生期には確認できるものの，成体では分化した細胞の自己複製が主体となることが明らかとされている（図2）  ^{11} 。実際，唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス（レインボーマウス）を用いた細胞系譜解析などにより，成体の唾液腺組織の定常状態における細胞供給は，導管細胞から導管細胞，腺房細胞から腺房細胞，筋上皮細胞から筋上皮細胞と個別の複製が主体で，組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても，同様の可能性が検証されている  ^{14} 。具体的には，筋上皮細胞を赤色蛍光色素（tdTomato）により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても，赤色蛍光は筋上皮細胞に限局しており，赤色蛍光を有する腺房細胞や導管細胞は検出されなかった（図3）。",
+    "citation_text": "^{14}",
+    "offset": [
+     407,
+     412
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 14,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_4",
+    "kind": "superscript",
+    "sentence": "マウス唾液腺の基本的構築もヒトと同じで，導管細胞（Ductal cells），腺房細胞（Acinar cells）および筋上皮細胞（myoepithelial cells）の3系統の細胞より構成される。これまで成体マウス唾液腺における実質細胞の供給は，介在部導管に存在する唾液腺幹細胞を頂点とする，いわゆる“幹細胞ヒエラルキー”によるとの報告がなされてきた  ^{10} 。加えて，マウスおよびヒト唾液腺細胞の中に低接着性の培養皿でepidermal growth factor（EGF），basic fibroblast growth factor（bFGF）およびN2 supplement存在下で形成されるsphere（Salisphere）に多分化能を有する組織幹細胞が濃縮されているとの報告がなされ，成体唾液腺における幹細胞の存在を示唆するものと考えられた。さらには，成体マウス唾液腺やヒトの唾液腺からはc-Kitなどの表面マーカーを用いて，細胞培養やマウス唾液腺損傷部位への移入により 3 系統への細胞分化（多分化能）を示す幹細胞の単離に関する報告もなされている。",
+    "raw": "マウス唾液腺の基本的構築もヒトと同じで，導管細胞（Ductal cells），腺房細胞（Acinar cells）および筋上皮細胞（myoepithelial cells）の3系統の細胞より構成される。これまで成体マウス唾液腺における実質細胞の供給は，介在部導管に存在する唾液腺幹細胞を頂点とする，いわゆる“幹細胞ヒエラルキー”によるとの報告がなされてきた  ^{10} 。加えて，マウスおよびヒト唾液腺細胞の中に低接着性の培養皿でepidermal growth factor（EGF），basic fibroblast growth factor（bFGF）およびN2 supplement存在下で形成されるsphere（Salisphere）に多分化能を有する組織幹細胞が濃縮されているとの報告がなされ，成体唾液腺における幹細胞の存在を示唆するものと考えられた。さらには，成体マウス唾液腺やヒトの唾液腺からはc-Kitなどの表面マーカーを用いて，細胞培養やマウス唾液腺損傷部位への移入により 3 系統への細胞分化（多分化能）を示す幹細胞の単離に関する報告もなされている。",
+    "citation_text": "^{10}",
+    "offset": [
+     180,
+     185
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 10,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "前述した通り，唾液腺障害モデルにおいては，既存の唾液腺細胞が脱分化し，多分化能を獲得することにより腺組織を再生することが報告されている。一方，実際に唾液腺細胞が可塑性を示すメカニズムに関する報告は少なく，その詳細についても明らかにされていない。そこで，我々はマウス顎下腺から筋上皮細胞を単離する方法を確立し，遺伝子発現レベルで解析するとともに，培養系における可塑性の獲得機構について詳細な解析を行った  ^{14)} 。すなわち，マウスの顎下腺よりフローサイトメーターを用いて，EpCAM  ^{+} CD49f  ^{high} の分画にα-smooth muscle actin（SMA）陽性の筋上皮細胞が濃縮されることを明らかとした。次に，本分画に特異性の高いmyosin heavy chain 11（Myh11）のプロモーター下流で赤色の蛍光色素（tdTomato）を発現する遺伝子改変マウス（Myh11-CreERT2/tdTomato  ^{fl/fl} ）を利用して，より純度の高い筋上皮細胞を単離し，RNAシークエンスにより網羅的遺伝子発現解析を行った。その結果，極めて興味深いことに筋上皮細胞が上皮間葉転換（EMT）への関与が知られている",
+    "raw": "前述した通り，唾液腺障害モデルにおいては，既存の唾液腺細胞が脱分化し，多分化能を獲得することにより腺組織を再生することが報告されている。一方，実際に唾液腺細胞が可塑性を示すメカニズムに関する報告は少なく，その詳細についても明らかにされていない。そこで，我々はマウス顎下腺から筋上皮細胞を単離する方法を確立し，遺伝子発現レベルで解析するとともに，培養系における可塑性の獲得機構について詳細な解析を行った  ^{14)} 。すなわち，マウスの顎下腺よりフローサイトメーターを用いて，EpCAM  ^{+} CD49f  ^{high} の分画にα-smooth muscle actin（SMA）陽性の筋上皮細胞が濃縮されることを明らかとした。次に，本分画に特異性の高いmyosin heavy chain 11（Myh11）のプロモーター下流で赤色の蛍光色素（tdTomato）を発現する遺伝子改変マウス（Myh11-CreERT2/tdTomato  ^{fl/fl} ）を利用して，より純度の高い筋上皮細胞を単離し，RNAシークエンスにより網羅的遺伝子発現解析を行った。その結果，極めて興味深いことに筋上皮細胞が上皮間葉転換（EMT）への関与が知られている",
+    "citation_text": "^{14)}",
+    "offset": [
+     202,
+     208
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 14,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_2",
+    "kind": "superscript",
+    "sentence": "この結果と一致して, Kim らは, SLUG (SNAI2) がヒト唾液腺腫瘍の多形腺腫で腫瘍性筋上皮細胞や周囲間質細胞に高発現し, その発現が EMT の誘導に関与していると報告している  ^{17)} 。",
+    "raw": "この結果と一致して, Kim らは, SLUG (SNAI2) がヒト唾液腺腫瘍の多形腺腫で腫瘍性筋上皮細胞や周囲間質細胞に高発現し, その発現が EMT の誘導に関与していると報告している  ^{17)} 。",
+    "citation_text": "^{17)}",
+    "offset": [
+     97,
+     103
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": 17,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_3",
+    "kind": "superscript",
+    "sentence": "細胞が可塑性を獲得するメカニズムとしては，成熟細胞の induced pluripotent stem cells（iPSCs）へのリプログラミングが4つの転写因子（Oct4, Sox2, Klf4, and c-Myc）の発現を介して行われる通り，転写因子を介した遺伝子発現制御によるものと考えられている。また，その過程でエピゲノム変化が生じていると考えられている。一方，われわれは，これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子（Sox9, Foxc1）を遺伝子導入することにより唾液腺原基様組織（オルガノイド）を誘導可能なことを報告した  ^{18)} 。このことから，唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら，マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり，新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18)} 。この問題を解決すべく，我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し，その作出に成功した  ^{19)} 。現在，当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。",
+    "raw": "細胞が可塑性を獲得するメカニズムとしては，成熟細胞の induced pluripotent stem cells（iPSCs）へのリプログラミングが4つの転写因子（Oct4, Sox2, Klf4, and c-Myc）の発現を介して行われる通り，転写因子を介した遺伝子発現制御によるものと考えられている。また，その過程でエピゲノム変化が生じていると考えられている。一方，われわれは，これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子（Sox9, Foxc1）を遺伝子導入することにより唾液腺原基様組織（オルガノイド）を誘導可能なことを報告した  ^{18)} 。このことから，唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら，マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり，新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18)} 。この問題を解決すべく，我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し，その作出に成功した  ^{19)} 。現在，当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。",
+    "citation_text": "^{18)}",
+    "offset": [
+     283,
+     289
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 18,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_3",
+    "kind": "superscript",
+    "sentence": "細胞が可塑性を獲得するメカニズムとしては，成熟細胞の induced pluripotent stem cells（iPSCs）へのリプログラミングが4つの転写因子（Oct4, Sox2, Klf4, and c-Myc）の発現を介して行われる通り，転写因子を介した遺伝子発現制御によるものと考えられている。また，その過程でエピゲノム変化が生じていると考えられている。一方，われわれは，これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子（Sox9, Foxc1）を遺伝子導入することにより唾液腺原基様組織（オルガノイド）を誘導可能なことを報告した  ^{18)} 。このことから，唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら，マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり，新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18)} 。この問題を解決すべく，我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し，その作出に成功した  ^{19)} 。現在，当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。",
+    "raw": "細胞が可塑性を獲得するメカニズムとしては，成熟細胞の induced pluripotent stem cells（iPSCs）へのリプログラミングが4つの転写因子（Oct4, Sox2, Klf4, and c-Myc）の発現を介して行われる通り，転写因子を介した遺伝子発現制御によるものと考えられている。また，その過程でエピゲノム変化が生じていると考えられている。一方，われわれは，これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子（Sox9, Foxc1）を遺伝子導入することにより唾液腺原基様組織（オルガノイド）を誘導可能なことを報告した  ^{18)} 。このことから，唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら，マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり，新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18)} 。この問題を解決すべく，我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し，その作出に成功した  ^{19)} 。現在，当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。",
+    "citation_text": "^{18)}",
+    "offset": [
+     419,
+     425
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 18,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_3",
+    "kind": "superscript",
+    "sentence": "細胞が可塑性を獲得するメカニズムとしては，成熟細胞の induced pluripotent stem cells（iPSCs）へのリプログラミングが4つの転写因子（Oct4, Sox2, Klf4, and c-Myc）の発現を介して行われる通り，転写因子を介した遺伝子発現制御によるものと考えられている。また，その過程でエピゲノム変化が生じていると考えられている。一方，われわれは，これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子（Sox9, Foxc1）を遺伝子導入することにより唾液腺原基様組織（オルガノイド）を誘導可能なことを報告した  ^{18)} 。このことから，唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら，マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり，新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18)} 。この問題を解決すべく，我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し，その作出に成功した  ^{19)} 。現在，当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。",
+    "raw": "細胞が可塑性を獲得するメカニズムとしては，成熟細胞の induced pluripotent stem cells（iPSCs）へのリプログラミングが4つの転写因子（Oct4, Sox2, Klf4, and c-Myc）の発現を介して行われる通り，転写因子を介した遺伝子発現制御によるものと考えられている。また，その過程でエピゲノム変化が生じていると考えられている。一方，われわれは，これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子（Sox9, Foxc1）を遺伝子導入することにより唾液腺原基様組織（オルガノイド）を誘導可能なことを報告した  ^{18)} 。このことから，唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら，マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり，新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18)} 。この問題を解決すべく，我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し，その作出に成功した  ^{19)} 。現在，当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。",
+    "citation_text": "^{19)}",
+    "offset": [
+     480,
+     486
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 19,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_5",
+    "kind": "superscript",
+    "sentence": "図4：導管結紮モデルにおける唾液腺細胞の可塑性獲得。マウスの顎下腺の導管を結紮後1週間で結紮を解除し，腺組織の再生過程の解析により，導管細胞や筋上皮細胞が多分化能を有する幹/前駆細胞に脱分化し新たな細胞の供給ソースとなっている  ^{15)} 。",
+    "raw": "図4：導管結紮モデルにおける唾液腺細胞の可塑性獲得。マウスの顎下腺の導管を結紮後1週間で結紮を解除し，腺組織の再生過程の解析により，導管細胞や筋上皮細胞が多分化能を有する幹/前駆細胞に脱分化し新たな細胞の供給ソースとなっている  ^{15)} 。",
+    "citation_text": "^{15)}",
+    "offset": [
+     115,
+     121
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 13,
+      "num": 15,
+      "uid": "u6_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "citations_unresolved",
+    "references_incomplete"
+   ],
+   "checked": true
+  },
+  "quality_flags": [
+   "citations_unresolved",
+   "references_incomplete"
+  ],
+  "keywords_auto": [
+   "細胞",
+   "分化",
+   "唾液腺",
+   "マウス",
+   "可塑性",
+   "組織",
+   "上皮",
+   "幹細胞"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 25,
+   "unresolved": 1,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
+   "Division of Pathology, Department of Oral Diagnostic Sciences, Showa Medical University School of Dentistry"
+  ],
+  "keywords_normalized": [
+   "細胞",
+   "分化",
+   "唾液腺",
+   "マウス",
+   "可塑性",
+   "組織",
+   "上皮",
+   "幹細胞"
+  ],
+  "normalized_body": "Key words : salivary glands, plasticity, myoepithelial cells, salivary gland tumor\n<Abstract>\n\nKenji Mishima\nDivision of Pathology, Department of Oral Diagnostic Sciences, Showa Medical University School of Dentistry\n\nCellular plasticity is a phenomenon in which differentiated cells change into other differentiated cells, or into undifferentiated cells such as stem cells in the opposite direction to differentiation. Experimental analysis of salivary gland cell plasticity has been performed using mouse submandibular glands, and it has been reported that salivary gland cells exhibit plasticity in mouse models of radiation exposure and duct ligation. Ductal and myoepithelial cells can acquire cellular plasticity such as dedifferentiation, through damaged stimulation. To recapitulate this phenomenon in vitro, we isolated salivary gland myoepithelial cells from mouse submandibular glands and analyzed their plasticity using a three-dimensional cell culture system in vitro. Consequently, activation of Notch signaling induced a ductal marker, Krt18 expression, but reduced myoepithelial cell makers,   \\alpha -SMA, and Snai2 expression. Thus, we clarified part of the mechanism by which myoepithelial cells acquire cellular plasticity, and we would like to outline this in the present article.\n\n美島 健二\n(昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門)\n\n要旨:細胞の可塑性とは,最終分化した細胞が他の分化した細胞や分化に逆行して,幹細胞などのより未分化な細胞に変化することである。唾液腺細胞における可塑性に関する解析は,マウスの顎下腺を用いた実験的解析がなされており,放射線照射や導管結紮後の再生過程において唾液腺細胞が可塑性を示すことが報告されている。また,我々は,マウス顎下腺より唾液腺筋上皮細胞の単離に成功し,in vitro における3次元的細胞培養系を用いて,その可塑性について検証したので本稿において概説したい。\n\n組織幹細胞は臓器・組織が障害された際に活性化し,新たな細胞の供給源として積極的に損傷組織の再生に寄与することも知られている。しかしながら,損傷組織においては,前述した通り最終分化を遂げた細胞自身が複製して損傷組織の再生に寄与する可能性も報告されている。加えて,今回の主題である細胞の可塑性(cellular plasticity)により,1分化した細胞が幹細胞ヒエラルキーを逆行して組織幹細胞様の多分化能を有する細胞に変化し,腺組織の再生に寄与している場合や2分化した細胞が,他の種類の分化した細胞に変化して腺組織の再生に寄与している場合も報告されている。\n\n細胞の可塑性とは,最終分化した細胞が他の分化した細胞(分化転換:transdifferentiation)や分化に逆行して,幹細胞などのより未分化な細胞に変化(脱分化:dedifferentiation)することである(図1)。一方,同様な表現で用いられるリプログラミングは,細胞が段階的に可塑性を獲得する過程のことを意味している  ^{3)} 。また,未分化な組織幹細胞が胚葉を超えた細胞に分化する現象(stem-cell plasticity)についても組織幹細胞の可塑性として報告がなされている。なお,分化転換に類似した言葉に化生(metaplasia)がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり,組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方,分化転換は,分化した細胞が,同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている  ^{4,5)} 。\n\nた細胞(分化転換:transdifferentiation)や分化に逆行して,幹細胞などのより未分化な細胞に変化(脱分化:dedifferentiation)することである(図1)。一方,同様な表現で用いられるリプログラミングは,細胞が段階的に可塑性を獲得する過程のことを意味している $ ^{3} $。また,未分化な組織幹細胞が胚葉を超えた細胞に分化する現象(stem-cell plasticity)についても組織幹細胞の可塑性として報告がなされている。なお,分化転換に類似した言葉に化生(metaplasia)がある。化生は病的刺激により分化した細胞・組織が異所性の他の分化した細胞・組織に変化することであり,組織構築全体が変化することから組織幹細胞に起こった変化と考えられている。一方,分化転換は,分化した細胞が同一組織内の他の分化した細胞に変化する細胞単位の変化で化生とは厳密には区別されている $ ^{4,5} $。\n\n本稿においては,われわれが研究対象としている唾液腺に焦点を絞り,当該組織の恒常性維持や損傷時における実質細胞の供給システムについて概説する。また,我々が報告した,マウスモデルを用いた唾液腺筋上皮細胞に関する可塑性解析についても紹介する。\n\nヒトの大唾液腺の発生は,耳下腺が胎生4週,顎下腺が胎生6週,さらに舌下腺が胎生6週以降に口腔粘膜上皮の肥厚とその陷入から始まる。その後,上皮・間葉相互作用により導管の伸長,分枝および腺房形成を繰り返しその大きさを増し,生後すぐに唾液を分泌することが可能になる。唾液腺の発生過程の解析には,マウスの唾液腺を用いた解析が多くなされている。その中でも顎下腺は,マウスの大唾液腺の中でも最もサイズが大きく,頸部皮下に存在しアプローチしやすいことから実験モデルとして発生,再生研究に応用されている。\n\nマウスの顎下腺組織は胎生11.5日に口腔粘膜上皮の肥厚として発生する。その後上皮・間葉相互作用により胎生13.5日に分枝を開始し,胎生15.5日に管腔形成,胎生17.5日に終末部(腺房)の形成に至る。出生後,既に分泌能を有する事が確認されているが,生後90日まで重量が増加し,定常状態に至る事が知られている  ^{6)} 。マウスは,遺伝子改変が比較的容易なため,遺伝子改変マウスを用いた唾液腺発生過程の解析がなされ,発生段階を制御する複数の重要な遺伝子\n\nが同定されてきた。例えば,Fgf10 やその受容体である Fgfr2b の欠損マウスにおいては,顎下腺の無形成が報告されている  ^{7)} 。ヒトにおいても FGF10 ないし FGFR2 遺伝子の変異は,Lacrimo Auriculo Dento Digital(LADD)症候群や Aplasia of Lacrimal and Salivary Glands(ALSG)患者において認められ,いずれにおいても涙腺や唾液腺の無形成ないし低形成が報告されており,ヒト疾患をよく反映したモデルと言えよう  ^{8,9)} 。\n\nマウス唾液腺の基本的構築もヒトと同じで,導管細胞(Ductal cells),腺房細胞(Acinar cells)および筋上皮細胞(myoepithelial cells)の3系統の細胞より構成される。これまで成体マウス唾液腺における実質細胞の供給は,介在部導管に存在する唾液腺幹細胞を頂点とする,いわゆる“幹細胞ヒエラルキー”によるとの報告がなされてきた  ^{10} 。加えて,マウスおよびヒト唾液腺細胞の中に低接着性の培養皿でepidermal growth factor(EGF),basic fibroblast growth factor(bFGF)およびN2 supplement存在下で形成されるsphere(Salisphere)に多分化能を有する組織幹細胞が濃縮されているとの報告がなされ,成体唾液腺における幹細胞の存在を示唆するものと考えられた。さらには,成体マウス唾液腺やヒトの唾液腺からはc-Kitなどの表面マーカーを用いて,細胞培養やマウス唾液腺損傷部位への移入により 3 系統への細胞分化(多分化能)を示す幹細胞の単離に関する報告もなされている。\n\nへの移入により3系統への細胞分化(多分化能)を示す幹細胞の単離に関する報告もなされている。\n\n一方,最近の報告としては,成体唾液腺においては,幹細胞ヒエラルキーの存在が確認できないとする,組織幹細胞を介した細胞供給に否定的なものが多い。例えば,胎生期および成体マウス唾液腺のシングルセル解析(scRNAseq)により,幹細胞主体の細胞供給システムは,胎生期には確認できるものの,成体では分化した細胞の自己複製が主体となることが明らかとされている(図2)  ^{11} 。実際,唾液腺細胞をランダムに蛍光色素で標識可能な遺伝子改変マウス(レインボーマウス)を用いた細胞系譜解析などにより,成体の唾液腺組織の定常状態における細胞供給は,導管細胞から導管細胞,腺房細胞から腺房細胞,筋上皮細胞から筋上皮細胞と個別の複製が主体で,組織幹細胞を頂点とした幹細胞ヒエラルキーは認められないとの報告がなされている  ^{12,13} 。我々のマウスモデルを用いた筋上皮細胞の解析においても,同様の可能性が検証されている  ^{14} 。具体的には,筋上皮細胞を赤色蛍光色素(tdTomato)により標識可能な遺伝子改変マウスを用いた成体マウスの長期観察モデルにおいても,赤色蛍光は筋上皮細胞に限局しており,赤色蛍光を有する腺房細胞や導管細胞は検出されなかった(図3)。\n\n蛍光標識後1日\n\n蛍光標識後8週\n\nそれでは、唾液腺損傷モデルの再生過程においても組織幹細胞の関与は認められないのだろうか。このことを検証するために、マウス顎下腺の導管結紮モデルが一般的に用いられている。マウスの顎下腺導管を一定期間 (7 日間) 持続結紮し唾液の流出を障害することにより唾液腺実質細胞が圧迫萎縮し、ほぼ全ての腺房細胞が消失する。その後の結紮解除により唾液の流出を再開することにより唾液腺細胞が再生することが知られている。本モデルを用いて、マウスの顎下腺障害後の再生過程が詳細に解析されている。すなわち、唾液腺の損傷モデルにおいても、唾液腺細胞の再生に既存の組織幹細胞の関与は認められず、細胞の可塑性を介した脱分化により多分化能を獲得した幹/前駆細胞による細胞供給がなされているという興味深い内容であった (図 4)。すなわち、導管細胞や筋上皮細胞が脱分化により多分化能を獲得し、腺房細胞や導管細胞に分化していることが示された<sup>13,15,16)</sup>。このことより、マウスモデルではあるが、唾液腺細胞が細胞障害刺激により可塑性を獲得することが明らかとなった。\n\n前述した通り,唾液腺障害モデルにおいては,既存の唾液腺細胞が脱分化し,多分化能を獲得することにより腺組織を再生することが報告されている。一方,実際に唾液腺細胞が可塑性を示すメカニズムに関する報告は少なく,その詳細についても明らかにされていない。そこで,我々はマウス顎下腺から筋上皮細胞を単離する方法を確立し,遺伝子発現レベルで解析するとともに,培養系における可塑性の獲得機構について詳細な解析を行った  ^{14)} 。すなわち,マウスの顎下腺よりフローサイトメーターを用いて,EpCAM  ^{+} CD49f  ^{high} の分画にα-smooth muscle actin(SMA)陽性の筋上皮細胞が濃縮されることを明らかとした。次に,本分画に特異性の高いmyosin heavy chain 11(Myh11)のプロモーター下流で赤色の蛍光色素(tdTomato)を発現する遺伝子改変マウス(Myh11-CreERT2/tdTomato  ^{fl/fl} )を利用して,より純度の高い筋上皮細胞を単離し,RNAシークエンスにより網羅的遺伝子発現解析を行った。その結果,極めて興味深いことに筋上皮細胞が上皮間葉転換(EMT)への関与が知られている\n\n図4:導管結紮モデルにおける唾液腺細胞の可塑性獲得。マウスの顎下腺の導管を結紮後1週間で結紮を解除し,腺組織の再生過程の解析により,導管細胞や筋上皮細胞が多分化能を有する幹/前駆細胞に脱分化し新たな細胞の供給ソースとなっている  ^{15)} 。\n\nSnai2 遺伝子を高発現していることが明らかとなった。さらに, Snai2 の発現抑制により, a-SMA の発現低下が認められ, 当該因子が筋上皮細胞の特性に関与していることが明らかとなった。次に, 単離した筋上皮細胞に in vitro で 3 次元的に分化誘導刺激を加え, その特性変化を解析した。その結果, 筋上皮細胞は, 分化誘導刺激により導管細胞マーカー (Krt7, 18) 遺伝子の発現が誘導され, 形態学的にも基底細胞及び腺腔細胞を有する 2 層性の導管への分化を示した (図 5A)。さらに, この分化に Notch シグナルの活性化の関与が明らかとなった (図 5A)。すなわち, notch intercellular domain (NICD) の遺伝子導入により Notch シグナルを活性化した筋上皮細胞では, 筋上皮細胞特異的発現遺伝子 (a-SMA, Snai2) の遺伝子発現が低下し, 導管細胞マーカー (Krt18) の遺伝子発現の増加がみられた。このことから,筋上皮細胞は,分化誘導刺激下において細胞の分化転換すなわち可塑性を示すことが明らかとなった。\n\nられた。このことから、筋上皮細胞は、分化誘導刺激下において細胞の分化転換すなわち可塑性を示すことが明らかとなった。\n\nこの結果と一致して, Kim らは, SLUG (SNAI2) がヒト唾液腺腫瘍の多形腺腫で腫瘍性筋上皮細胞や周囲間質細胞に高発現し, その発現が EMT の誘導に関与していると報告している  ^{17)} 。\n\n細胞が可塑性を獲得するメカニズムとしては,成熟細胞の induced pluripotent stem cells(iPSCs)へのリプログラミングが4つの転写因子(Oct4, Sox2, Klf4, and c-Myc)の発現を介して行われる通り,転写因子を介した遺伝子発現制御によるものと考えられている。また,その過程でエピゲノム変化が生じていると考えられている。一方,われわれは,これまでマウス ES 細胞より誘導した口腔粘膜上皮に2つの転写因子(Sox9, Foxc1)を遺伝子導入することにより唾液腺原基様組織(オルガノイド)を誘導可能なことを報告した  ^{18} 。このことから,唾液腺細胞の可塑性獲得にも転写因子を介した遺伝子発現制御が重要な役割を担っていることが想定された。しかしながら,マウスモデルでの解析結果がヒトに応用可能かどうかは疑問の残るところであり,新たなヒト細胞を用いた解析系の構築が必要とされていた  ^{18} 。この問題を解決すべく,我々はヒト iPS 細胞より唾液腺オルガノイドの作出に着手し,その作出に成功した  ^{19} 。現在,当該オルガノイドを用いた唾液腺細胞の可塑性解析を進めているところである。\n\nマウスを用いた実験系は,ヒトのモデルとして利用され多くの疾患解析に利用されてきた。本稿においても,唾液腺組織の恒常性維持や損傷時における細胞供給システムの解析に遺伝子改変マウスを用いた細胞系譜追跡法が応用され多くのことが明らかとなった。また,in vitro の培養系ではあるが,マウス唾液腺筋上皮細胞が特定の刺激状況下において可塑性を獲得することが証明された。\n\n本稿では触れなかったが,近年,腫瘍細胞の可塑性がその多様性や生物学的動態に関与しているとの報告がなされている。唾液腺腫瘍は,極めて多彩な組織像を呈することが知られており,我々の研究からも,腫瘍性筋上皮の可塑性がその形成に関与している可能性が想定される。また,唾液腺腫瘍にみられる高悪性転化(high-grade transformation)についても,まさに腫瘍細胞の可塑性が大きな役割を果たしているものと考えられる。今後,シングルセル解析技術や細胞の位置情報を含んだ空間トランスクリプトーム解析により唾液腺腫瘍の細胞系譜解析が進み,唾液腺細胞の可塑性を介した唾液腺腫瘍の多様性獲得機構の一端が明らかになることを期待する。",
+  "document_type": "article",
+  "is_single_article": true
+ }
+}

@@ -1,0 +1,837 @@
+{
+ "doc": "52_230725",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-A 人工逐条核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "52_230725",
+  "generated": "2026-11-26 09:52",
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+   },
+   "per_page_detail": {}
+  },
+  "title": {
+   "value": "表面形状観察のための高分解能走査電子顕微鏡法",
+   "page": 1,
+   "box": [
+    249.1,
+    221.8,
+    985.9,
+    262.5
+   ],
+   "uid": "u0_2",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "表面形状観察のための高分解能走査電子顕微鏡法",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      22
+     ],
+     "norm_span": [
+      0,
+      22
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "High-resolution scanning electron microscopy to observe surface morphology",
+   "page": 1,
+   "box": [
+    223.6,
+    294.7,
+    1012.9,
+    376.0
+   ],
+   "uid": "u0_3",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "High-resolution scanning electron microscopy to observe surface morphology",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      74
+     ],
+     "norm_span": [
+      0,
+      74
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "小暮 敏博",
+    "markers": [
+     "*"
+    ],
+    "affiliation": "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
+    "role": null,
+    "roman": "Toshihiro KOGURE",
+    "uid": "u0_3",
+    "page": 1,
+    "box": [
+     223.6,
+     294.7,
+     1012.9,
+     376.0
+    ],
+    "normalized": "小暮 敏博",
+    "name_key": "小暮敏博",
+    "roman_normalized": "Toshihiro KOGURE",
+    "roman_key": "toshihirokogure",
+    "affiliation_normalized": "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo, Japan",
+    "affiliation_key": "departmentofearthandplanetarysciencegraduateschoolofsciencetheuniversityoftokyo7-3-1hongobunkyo-kutokyojapan"
+   }
+  ],
+  "affiliations": [
+   "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
+   "東京大学大学院理学系研究科地球惑星科学専攻, 〒113-0033 東京都文京区本郷 7-3-1"
+  ],
+  "abstract": {
+   "value": "Basis, conditions, and practical techniques for scanning electron microscopy (SEM) are described, to obtain high–resolution secondary–electron images (SEIs) which give valuable information for fine morphology of mineral specimens. Although minimization of the electron–probe diameter on specimens is the primary request for high–resolution imaging, a smaller scattering volume in the specimen with a lower acceleration voltage is often important to acquire clear SEIs to show surface structures of the specimens. The operators are recommended to optimize the acceleration voltage and other operating conditions of SEM, as well as specimen preparation conditions, depending on their samples and purpose of the observation.",
+   "page": 1,
+   "box": [
+    223.6,
+    294.7,
+    1012.9,
+    376.0
+   ],
+   "confidence": {
+    "level": "mid",
+    "source": "abstract_en"
+   },
+   "lang": "en",
+   "fallback": true
+  },
+  "abstract_en": {
+   "value": "Basis, conditions, and practical techniques for scanning electron microscopy (SEM) are described, to obtain high–resolution secondary–electron images (SEIs) which give valuable information for fine morphology of mineral specimens. Although minimization of the electron–probe diameter on specimens is the primary request for high–resolution imaging, a smaller scattering volume in the specimen with a lower acceleration voltage is often important to acquire clear SEIs to show surface structures of the specimens. The operators are recommended to optimize the acceleration voltage and other operating conditions of SEM, as well as specimen preparation conditions, depending on their samples and purpose of the observation.",
+   "page": 1,
+   "box": [
+    223.6,
+    294.7,
+    1012.9,
+    376.0
+   ],
+   "from_tail": false,
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_3"
+   },
+   "normalized": "Basis, conditions, and practical techniques for scanning electron microscopy (SEM) are described, to obtain high–resolution secondary–electron images (SEIs) which give valuable information for fine morphology of mineral specimens. Although minimization of the electron–probe diameter on specimens is the primary request for high–resolution imaging, a smaller scattering volume in the specimen with a lower acceleration voltage is often important to acquire clear SEIs to show surface structures of the specimens. The operators are recommended to optimize the acceleration voltage and other operating conditions of SEM, as well as specimen preparation conditions, depending on their samples and purpose of the observation.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      721
+     ],
+     "norm_span": [
+      0,
+      721
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Keywords: SEM, Secondary electron image, High–resolution, Scattering volume, Acceleration volt age, Coating materials"
+  ],
+  "journal": {
+   "value": "岩石鉱物科学",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "岩石鉱物科学",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      6
+     ],
+     "norm_span": [
+      0,
+      6
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2023,
+   "confidence": {
+    "level": "mid",
+    "source": "header"
+   },
+   "normalized": "2023",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 52,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "52",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "pages": {
+   "value": "1-7",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "1-7",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      3
+     ],
+     "norm_span": [
+      0,
+      3
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "試料",
+   "観察",
+   "加速",
+   "プローブ",
+   "電圧",
+   "分解能",
+   "電子",
+   "レンズ"
+  ],
+  "keywords_en": [
+   "SEM",
+   "Secondary electron image",
+   "High–resolution",
+   "Scattering volume",
+   "Acceleration volt age",
+   "Coating materials"
+  ],
+  "body": "鉱物の分析及び実験・解説のコツと勘どころ\n\nBasis, conditions, and practical techniques for scanning electron microscopy (SEM) are described, to obtain high–resolution secondary–electron images (SEIs) which give valuable information for fine morphology of mineral specimens. Although minimization of the electron–probe diameter on specimens is the primary request for high–resolution imaging, a smaller scattering volume in the specimen with a lower acceleration voltage is often important to acquire clear SEIs to show surface structures of the specimens. The operators are recommended to optimize the acceleration voltage and other operating conditions of SEM, as well as specimen preparation conditions, depending on their samples and purpose of the observation.\n\nKeywords: SEM, Secondary electron image, High–resolution, Scattering volume, Acceleration volt age, Coating materials\nケースが往々にしてあるように思う。もちろんそれで観察の目的を達成できていれば、横から口出しする必要はないのであろうが、形状観察に適した条件に変えることにより、試料からさらに新しい情報が得られる可能性もある筈である。本解説では、試料の表面形状を二次電子像で高分解能観察するための SEM の条件や操作の指針を主に筆者の経験をもとに述べたいと思う。但しそのような指針はあくまでも観察目的、試料そして使用する SEM 自体にも依存するため、具体的に最適な観察条件が示された虎の巻にはなり得ない。大事なことは SEM の基礎的な理解のもと、試料や観察目的に適した観察条件を研究者自身が時間の許す限り探すことであろう。\n走査電子顕微鏡(scanning electron microscope: 以下 SEMと略記)は，今日多くの分野で光学顕微鏡などでは見ることのできない試料の微細な構造を観察し，そこでの化学組成を分析するための不可欠な装置となっているが，これは地球科学でも同様と言える。しかしながら鉱物学や岩石学では，伝統的に偏光顕微鏡観察のための岩石薄片や，電子線 マ イ ク ロ ア ナ ラ イ ザ ー (electron–probe microanalyzer:EPMA)による鉱物の化学組成の定量分析を行なうために研磨試料を扱うことが多く，微細な鉱物の形態観察や試料そのままの表面形状観察などの頻度や比重が相対的に低いと言えるかも知れない。鉱物や岩石の研磨試料における観察などでは，鉱物の化学組成の平均原子番号に比例した組成コントラストを見ることのできる反射電子像(backscat-tered electron image: BEI)が概して有益だろう。また，例えば，様々な元素の特性 線を励起し，元素マッピングをするのに十分な X 線量を得るためには，それなりの高加速電圧と大きなプローブ電流が要求される。このような組成分析からSEM を使い始めた初学者や学生などは，試料の形状観察のために二次電子像(secondary electron image:SEI)を得るときでも，同様の観察の条件で行っているケースが往々にしてあるように思う。もちろんそれで観察の目的を達成できていれば，横から口出しする必要はないのであろうが，形状観察に適した条件に変えることにより，試料からさらに新しい情報が得られる可能性もある筈である。本解説では，試料の表面形状を二次電子像で高分解能観察するための の条件や操作の指針を主に筆者の経験をもとに述べたいと思う。但しそのような指針はあくまでも観察目的，試料そして使用する SEM自体にも依存するため，具体的に最適な観察条件が示された虎の巻にはなり得ない。大事なことは SEM の基礎的な理解のもと，試料や観察目的に適した観察条件を研究者自身が時間の許す限り探すことであろう。\n\n尚、本解説では「高分解能な SEM 観察」ということで、熱電子放射型 (thermal-emission: TE) ではなく電界放射型 (field-emission: FE) の電子銃を装着した FE-SEM を前提に話を進めることをご容赦願いたい。\n\nSEM の基本的な機能は、試料表面を 2 次元的に走査 (scan) する微小な入射電子プローブによって試料から発生する様々な信号をそれに対応した検出器で取り込み、この走査に用いた鋸波電流と同期したモニターの輝度の変化か\n\nぼ対応することになる。一方 BE の表面分布は，Figure 1b のように入射プローブ径への依存性はそれほど大きくなく，プローブ径をある程度より小さくしても分解能の向上はそれほど期待できない。\n\nそれでは電子顕微鏡によって達成できる最小の入射プローブ径 ( d _ { p } )はどのように決まるかというと，それは例えば，以下の式で表すことができる。\n\n$$ {d_{p}}^{2}={d_{o}}^{^{\\prime}2}+{d_{s}}^{2}+{d_{c}}^{2}+{d_{d}}^{2} $$\nここで d _ { o } ^ { \\prime }は電子銃という‘光源’の直径 ( d _ { o } )<sup>が</sup>SEM<sup>の光学</sup>系(コンデンサーレンズや対物レンズ)で縮小された直径であり， d _ { s } ,，d<sub>c</sub>， d _ { d }はそれぞれ対物レンズの球面収差，色収差，回折収差による焦点の拡がり(ボケ)を表す。さらにこの3つの収差は以下のように表現できる(田中，2009)。\n\n$$ \\begin{aligned}&d_{s}=0.5C_{s}\\cdot\\alpha^{3}\\\\&d_{c}=0.43C_{c}\\cdot\\frac{\\Delta E}{E}\\cdot\\alpha\\\\&d_{d}=1.22\\cdot\\frac{\\lambda}{\\alpha}=1.22\\cdot\\frac{1.224}{\\alpha\\sqrt{V}}\\\\ \\end{aligned} $$\nここで， C _ { s }は対物レンズの球面収差係数，αは対物 V = \\piで形成されるプローブの収束角(radian)， C _ { c }は色収差係数，ΔEは入射電子のエネルギー幅，Eは加速電圧 Vに対応する電子のエネルギー(= V)，λ は電子線の波長を表す。また回折収差(d )の係数1.224は波長の単位がnm，電圧の単位が (ボルト)のときの値である。この式の d _ { o } ^ { \\prime }はTEの電子銃ではそれなりの値をもち無視できないが，FEの電子銃ではその光源の直径が に比べて – 桁程度小さいなどのため，対物レンズの3つの収差による拡がりに比べると無視することができる(佐藤， 5)。一方，の操作においては，主に次の3つの観察条件を選択することができる。\n\n- 加速電圧\n- 対物レンズ絞りの径\n\n- 作動距離 (Working Distance: WD)\n\nもちろん高分解能観察のためには、非点補正装置 (stigmator) を操作してレンズの軸対称性からのずれ (実際はそれ以外に様々な要因が関係する) による非点収差をほぼ完全に除く必要がある。次にこの3つ観察条件が球面収差、色収差、回折収差にどのように影響するかを簡単に説明する。\n\nまず加速電圧 正確には入射電子のエネルギーあるいは波長)は，原理的には球面収差に影響しないが，色収差は加速電圧に反比例し，また回折収差はその平方根に反比例する。つまり加速電圧が高いほどプローブ径は小さくなると言ってよい。次に対物レンズ絞りの径はプローブ電流とともにプローブの収束角 α を変化させる。上式のように球面収差，色収差，回折収差はそれぞれαの 乗， 乗，そして逆数に比例する。そのためこれらの収差の合算となるプローブ径を最小にするには，最適なα，そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後に WD のプローブ径への影響を考えてみる。WDとは試料の高さ位置，正確には試料室内で対物レンズのポールピースの下端とプローブが収束する(フォーカスが合う)位置との間の距離である。 を小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 ( C _ { s } )や色収差係数 ( C _ { c } )は概して焦点距離に比例するため(堀内，1988)，WDを小さくすることによって対物レンズの収差が減りプローブ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さい WD の方がこの影響も減らすことができる。但し，WD を小さくする(試料を対物レンズに接近させる)と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端に WD を小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している(佐藤，1995)。\n\nるプロープ径を最小にするには，最適なα，そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後にWDのプロープ径への影響を考えてみる。WDとは試料の高さ位置，正確には試料室内で対物レンズのポールピースの下端とプロープが収束する（フォーカスが合う）位置との間の距離である。WDを小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 $ (C_{s}) $や色収差係数 $ (C_{c}) $は概して焦点距離に比例するため（堀内，1988），WDを小さくすることによって対物レンズの収差が減りプロープ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さいWDの方がこの影響も減らすことができる。但し，WDを小さくする（試料を対物レンズに接近させる）と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端にWDを小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している（佐藤，1995）。\n\n以上，高分解能な二次電子像観察のためには小さなプローブ径を用いることが基本であるが，実際は試料や観察の目的によっては必ずしもそれが最良な結果に繋がるとは限らない。以下では加速電圧など，各々の観察条件に分けてその最適化のための考え方を実例とともに述べることにする。\n\n上述のようにプローブ径は加速電圧の増加と共に減少することは明白であり、事実 SEM のカタログ等にある SEI の分解能は、その SEM の最高の加速電圧での値が記されている(但し、FE-SEM では後述のように低加速観察もよく行なわれるので、1 kV などの低加速条件での分解能の値\n\nも併記されている)。しかしながら、観察の目的があくまでも‘表面形状の詳細な観察’である場合、プローブ径を最小にする高い加速電圧が最良の選択であるとは限らない。\n\nFigure 1 にある入射電子の試料中の散乱領域の直径($D$)は、近似的に次の式で表せる(Kanaya and Okayama, 1972)。\n\n$$ D\\propto E^{5/3}\\cdot\\frac{A}{Z^{8/9}}\\cdot\\frac{1}{\\rho} $$\nここで E は入射電子のエネルギーすなわち加速電圧，A, Z, ρ はそれぞれ試料の（平均）原子量，（平均）原子番号，密度を表す。A/Z^{8/9} はほぼ定数であるから，D はほぼ加速電圧の 5/3 乗に比例し，密度に反比例することになる。例えば，モンテカルロシミュレーション（神田，1997）で石英 (SiO_{2}) の試料中の散乱領域を計算すると，15 keV で約 2 μm であるのに対して，5 keV では約 300 nm，1 keV で数十 nm と非常に小さくなる（Fig. 2）。このような散乱領域の大きな減少は，岩石薄片のような表面が平坦で内部が詰まった試料ならば関係ないが，それが造岩珪酸塩鉱物や粘土鉱物のように密度もそれほど大きくなく，小さい鉱物粒子の集合だとすると，加速電圧の違いによって Figure 3 のような現象が予想される。つまり入射プローブが 15 keV のような高いエネルギーをもつと，最も上にある鉱物粒子に入射したプローブは，その内部であまり散乱すること無く，この粒子を貫通し（Fig. 3a），その下の粒子あるいは試料台に到達する。そして最も上にある粒子の上下の表面近傍，さらにその下の粒子の表面近傍から真空中に放出された SE は，その位置から SE 検出器が望めるかどうかに関わりなく，検出器前面のグリッドで形成される正電界によって吸い寄せられて，このプローブ位置の SE 信号となる。つまり SEI はそのプローブ位置の複数の表面からの SE 信号の重ね合わせとなってしまう（Fig. 3b）。一方，入射エネルギーが 2 keV のように小さければ，プローブは最上にある鉱物粒子を通過せず（Fig. 3a），その表面近傍から出た SE のみが信号\n\nになる。プローブ径は多少大きくなっているが，低加速電圧の方が純粋に試料の表面形状を示した像となっている。Figure 3c と 3d は粘土鉱物のイライト(illite)の集合体を 15と で観察した例であるが，イライトの粒子形態は2 kVの方が遙かに明瞭に観察されている。尚，このような低加速電圧による高分解能観察は，あくまでも輝度が高くかつエネルギー幅が小さい(よって色収差が小さい) –でのみで利用できると考えておいた方がよい。エネルギー幅がその10倍近い熱電子型の電子銃では，1–2 kVの低加速電圧では色収差が圧倒的に大きくなり，実用的な分解能は期待できない。\n\n速電圧では色収差が圧倒的に大きくなり、実用的な分解能は期待できない。\n\nこのような低加速電圧による小さな拡散領域あるいはプローブが薄い試料を貫通しにくいという利点は，我々の扱う様々な試料で発揮される。例えば，炭酸カルシウム( )などでできた生体鉱物の観察などでも概して低加速で観察した方が試料表面からの情報をより得られる場合が多い。 は代表的な微化石として知られる円石藻がつくる炭酸カルシウムの鱗，いわゆるココリス(cocco-lith)であるが，低加速の方が構成する方解石のユニットの形態が明瞭に認識できている。これも入射プローブが照射された最表面近傍から出た のみで結像されているためである。さらにそれほどの高倍率ではないが，低加速電圧の有用性が再確認できた例を に示す。これは土壌中の∼ 0.1 mmの土壌団粒をArイオンビームによって切断し，その構成粒子を観察したものであるが， の観察ではイオンビームで形成された構成粒子の切断面が明瞭に観察され，その隙間の空間も認識することができるが，15kVでは入射プローブが粒子を貫通してしまうため，切断面や隙間がほとんど認識できない(尚，この つの像はこれまでの図と違って同一な視野でないことに留意)。また，主題からややずれるが，反射電子( )における組成コントラストにおいても，低加速電圧による散乱領域の減少はその高分解能化に寄与する(Fig. 1b)。Figure 6 は研磨した輝石の断面に見られた離溶組織(augite 中に析出したpigeonite)であるが，15 kV よりも 5 kV の方がはるかに離溶境界がシャープに記録されている。これはプローブ径とは関係なく，あくまでも が発生する散乱領域の問題である。同じ理由で(励起できる特性X線のエネルギー範囲が限られるという問題はあるが)， 線組成分析における空間分解能の向上にも低加速電圧は有効である。\n\nlith)であるが，低加速の方が構成する方解石のユニットの形態が明瞭に認識できている。これも入射プローブが照射された最表面近傍から出たSEのみで結像されているためである。さらにそれほどの高倍率ではないが，低加速電圧の有用性が再確認できた例をFigure 5に示す。これは土壌中の～0.1 mmの土壌団粒をArイオンビームによって切断し，その構成粒子を観察したものであるが，2 kVの観察ではイオンビームで形成された構成粒子の切断面が明瞭に観察され，その隙間の空間も認識することができるが，15 kVでは入射プローブが粒子を貫通してしまうため，切断面や隙間がほとんど認識できない（尚，この2つの像はこれまでの図と違って同一な視野でないことに留意）。また，主題からややずれるが，反射電子（BE）における組成コントラストにおいても，低加速電圧による散乱領域の減少はその高分解能化に寄与する（Fig. 1b）。Figure 6は研磨した輝石の断面に見られた離落組織（augite中に析出したpigeonite）であるが，15 kVよりも5 kVの方がはるかに離溶境界がシャープに記録されている。これはプローブ径とは関係なく，あくまでもBEが発生する散乱領域の問題である。同じ理由で（励起できる特性X線のエネルギー範囲が限られるという問題はあるが），X線組成分析における空間分解能の向上にも低加速電圧は有効である。\n\nこのように密度が低い物質の複雑な表面形状の観察において，低加速電圧の優位性はしばしば認められるが，いつも加速電圧が小さければいいのか，またどの程度の低加速電圧を選択するのがいいのかは観察目的や試料によりケースバイケースで判断する必要がある。加速電圧を下げればプローブ径が大きくなることは明らかだが，それが観察目的においてどの程度許容されるかという問題となるだろう。筆者も時には同じ試料を1 kV，2 kV，5 kVといくつかの加速電圧で観察し，目的に合った条件・像を探すことがある。ただ，このように加速電圧を大きく変えると非点補正を含む軸調整作業をその度にやり直さなくてはならず，これに習熟していない初心者にはかなり負担になるかも知れない。しかしそれを乗り越えることで新たな発見に結びつく可能性もある訳で，精度の高い軸調整を迅速に行えるようトレーニングを日々怠らないことが重要である。\n\nも加速電圧が小さければいいのか、またどの程度の低加速電圧を選択するのがいいのかは観察目的や試料によりケースバイケースで判断する必要がある。加速電圧を下げればプローブ径が大きくなることは明らかだが、それが観察目的においてどの程度許容されるかという問題となるだろう。筆者も時には同じ試料を 1 kV, 2 kV, 5 kV といくつかの加速電圧で観察し、目的に合った条件・像を探すことがある。ただ、このように加速電圧を大きく変えると非点補正を含む軸調整作業をその度にやり直さなくてはならず、これに習熟していない初心者にはかなり負担になるかも知れない。しかしそを乗り越えることで新たな発見に結びつく可能性もある訳で、精度の高い軸調整を迅速に行えるようトレーニングを日々怠らないことが重要である。\n\n上述したように対物レンズ絞りによりプローブの収束角αは変化する。高加速電圧では概ね球面収差と回折収差，低加速電圧では色収差と回折収差の兼ね合いでプローブ径を最小にする収束角そして対物レンズ絞りの径が決まるが，通常の高分解能観察では装置に付いている最小か，そのひとつ上ぐらいのα = 5–10 mrad程度になる絞りが適当だろう。なぜならそれより絞り径が小さい場合，回折収差のためにプローブ径は増大するとともに必要以上に電流量を落としてしまうため，実用に適さないからである。一\n\nFig. 8. High–resolution images of tubular halloysite [Al Si O (OH) ] coated with (a) Pt–Pd (5 nm thick) and (b) osmium (3 nm thick). The acceleration voltage is 2 kV.\n\n方，小さな絞りを用いると α の減少により焦点深度が大きくなり，凹凸の大きい試料の低倍観察にも有利になるが，プローブ電流は減るため， の信号強度が低下してざらざらとしたノイズの大きい像となり，表面情報が得られにくくなることもある( )。電子銃やコンデンサーレンズの動作条件を変えて対物レンズまでの電子線の電流を大きくすることも可能だが，電流が大きいといわゆるBoersch 効果(Boersch, 1954)などにより電子のエネルギー幅は大きくなり，色収差が増大することが予想される。つまりプローブ径とプローブ電流はトレードオフの関係にあり，観察者は の分解能と画像ノイズの妥協点を探ることになる。また以下に述べるように，試料(あるいはコーティング材料)の二次電子発生効率や像記録時の走査速度も画像ノイズに影響する。\n\nが少なくそれ自身の特性 X 線が試料中の元素の特性 X 線と重なりにくい (低エネルギーの特性 X 線しか出さない) 非晶質カーボン膜が用いられる。非晶質であるが故にそのコーティングは条件 ii) を満たすが、2 次電子発生効率が悪く高分解能観察には不適と言える。同じ SEM 試料で組成分析もしたい場合はやむを得ないかも知れないが、高分解能観察を追求したいのであれば、非晶質カーボン以外のコーティングを施した SEM 試料を新たにした方がよい。上記の i) と ii) を満たすコーティング材料としては金属オスミウム (Os) の非晶質膜が挙げられ、高分解能観察に向いている。粒状性ではオスミウムにやや劣るが白金-パラジウム (Pt-Pd) の合金膜も金 (Au) などに比べて遙かに粒状性が小さいので高分解能観察によく用いられる (Fig. 8)。また、ここでは研磨試料ではなく凹凸のある試料を前提に話しているので、如何に薄いコーティング膜厚で試料表面の導電性が取れるかも重要となる。コーティングが厚すぎるとチャージアップは防げても、あたかも厚い雪に覆われた冬の庭園を見ているように、本来の微細構造が観察できなくなってしまう。Os の成膜に用いられる CVD 法や Pt-Pd を成膜するスパッタ法はいわゆる「膜の回り込み」がいいので、薄い膜厚でも凹凸のある試料のチャージアップをある程度防ぐことができる。しかし、それにも限界があるため、SEM 試料は可能な限り小さなものとし、観察する必要のない周囲の領域には導電性ペーストを塗っておくなど、\n\n実際の高分解能観察に大きく影響するもう一つの要因は，多くが絶縁体である鉱物試料を観察するために試料表面に施す導電性コーティングである。まずコーティング材料は環境中で長時間安定な物質であることと共に，i) 二次電子発生効率が高い， ) 一様に連続しており粒状性(島状構造)が生じないものを選ぶ必要がある。ただし，微結晶粒子によるコーティングの粒状性は，試料界面との‘濡れ性’にも依存する。X 線組成分析においては，X 線の吸収が少なくそれ自身の特性 線が試料中の元素の特性 線と重なりにくい(低エネルギーの特性X線しか出さない)非晶質カーボン膜が用いられる。非晶質であるが故にそのコーティングは条件ii)を満たすが，2次電子発生効率が悪く高分解能観察には不適と言える。同じ 試料で組成分析もしたい場合はやむを得ないかも知れないが，高分解能観察を追求したいのであれば，非晶質カーボン以外のコーティングを施した SEM 試料を新たに作った方がよい。上記の )と )を満たすコーティング材料としては金属オスミウム(Os)の非晶質膜が挙げられ，高分解能観察に向いている。粒状性ではオスミウムにやや劣るが白金－パラジウム(Pt–Pd)の合金膜も金(Au)などに比べて遙かに粒状性が小さいので高分解能観察によく用いられる(Fig. 8)。また，ここでは研磨試料ではなく凹凸のある試料を前提に話しているので，如何に薄いコーティング膜厚で試料表面の導電性が取れるかも重要となる。コーティングが厚すぎるとチャージアップは防げても，あたかも厚い雪に覆われた冬の庭園を見ているように，本来の微細構造が観察できな<sup>くなってしまう。</sup>Os <sup>の成膜に用いられる</sup> CVD <sup>法や</sup> Pt<sup>–</sup>Pdを成膜するスパッタ法はいわゆる‘膜の回り込み’がいいので，薄い膜厚でも凹凸のある試料のチャージアップをある程度防ぐことができる。しかし，それにも限界があるため， 試料は可能な限り小さなものとし，観察する必要のない周囲の領域には導電性ペーストを塗っておくなど，薄いコーティング膜厚でもチャージアップを防ぐ工夫が必要となる。また，高分解能 ≅ 高倍率であるから試料のドリフトも大きな問題となる。ドリフトさえ無ければ像記録時の走査速度を遅くすることができるので，(時間はかかるが)より小さなプローブ電流でも画像ノイズが目立たない明瞭な像を得ることができる。ドリフトの原因としては，試料やそれを試料台に固定している導電性ペーストや両面テープなどからの脱ガス，試料がSEM内で熱平衡あるいは力学的平衡に達していないなどの原因が考えられるため，SEM試料の十分な乾燥，脱ガスなどとともに，可能ならばSEMに挿入後，十分な時間を待ってから観察を開始するなどの対応が考えられる。\n\n薄いコーティング膜厚でもチャージアップを防ぐ工夫が必要となる。また，高分解能≡高倍率であるから試料のドリフトも大きな問題となる。ドリフトさえ無ければ像記録時の走査速度を遅くすることができるので，（時間はかかるが）より小さなプローブ電流でも画像ノイズが目立たない明瞭な像を得ることができる。ドリフトの原因としては，試料やそれを試料台に固定している導電性ペーストや両面テーブなどからの脱ガス，試料がSEM内で熱平衡あるいは力学的平衡に達していないなどの原因が考えられるため，SEM試料の十分な乾燥，脱ガスなどとともに，可能ならばSEMに挿入後，十分な時間を待ってから観察を開始するなどの対応が考えられる。\n\n筆者の愛用している FE-SEM (Hitachi S-4500) はもう 30 年以上前に製品化されたものであるため、最新の高分解能観察で用いられているいくつかの重要な手法については経験がないために紹介できていない。その中には、例えば、対物レンズまでは高エネルギーの電子を通過させ、試料直上で減速させる（これによりレンズの収差を小さくする）リターデイング法などに触れることができなかった。最新の SEM を使っているユーザーには、あくまでもここに書かれたことを「踏み台」にしてもらい、そのような新しい手法も取り入れて、より良い成果を出していただければ幸いである。SEM による形状観察においては、目的の物がそれなりに見られればそれで十分という考えもあるだろう。しかし、さらに明瞭な電顕像を得ることによって、ときには自分の成果を他者に対して議論の余地無く納得させることができるし、また思いもよらない新しい発見が導かれる可能性もある。自らの操作でその SEM の分解能の限界に挑戦しそれを実感しておくことは、若い研究者には貴重な経験となるはずである。そのときにこの解説が少しでも役に立てば幸いである。最後にこのような解説記事の執筆の機会を与えていただくとともに、丁寧な査読をしていただいた岩石鉱物科学編集委員の大藤弘明会員に感謝いたします。また本稿について貴重なコメントをいただいた JFE テクノリサーチの佐藤 馨博士、東京大学の奥村大河会員に御礼申し上げます。\n\nは自分の成果を他者に対して議論の余地無く納得させることができるし、また思いもよらない新しい発見が導かれる可能性もある。自らの操作でそのSEMの分解能の限界に挑戦しそれを実感しておくことは、若い研究者には貴重な経験となるはずである。そのときにこの解説が少しでも役に立てば幸いである。最後にこのような解説記事の執筆の機会を与えていただくとともに、丁寧な査読をしていただいた岩石鉱物科学編集委員の大藤弘明会員に感謝いたします。また本稿について貴重なコメントをいただいたJFEテクノリサーチの佐藤馨博士、東京大学の奥村大河会員に御礼申し上げます。\n\nBoersch, H. (1954): Experimentelle Bestimmung der Energieverteilung in thermisch ausgelösten Elektronenstrahlen. Z. Phys., 139, 115-146.\nFuchs, E., Oppolzer, H. and Rehme, H. (1990): Particle Beam Micro-analysis: Fundamentals, Methods and Applications. pp. 507, VCH Publishing, New York.\n堀内繁雄(1988): 高分解能電子顕微鏡―原理と利用法―. pp. 236, 共立出版, 東京.\nKanaya, K. and Okayama, S. (1972): Penetration and energy-loss theory of electrons in solid targets. J. Phys. D: Appl. Phys., 5, 43-58.\n神田公生(1997): 走査電顕モンテ・カルロ(フリーソフト) https://www vector.co.jp/soft / win95/edu/se059369.html\n佐藤貢(1995): 低加速電圧走査電子顕微鏡法における結像理論―低加速電圧における高分解能技術―. 電子顕微鏡, 30, 164-169.\n田中信夫(2009): 電子線ナノイメージング―高分解能 TEMとSTEMによる可視化. pp. 247, 内田老鶴圃, 東京.",
+  "funding": [],
+  "software": [],
+  "datasets": [],
+  "references": [
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Boersch, H. (1954): Experimentelle Bestimmung der Energieverteilung in thermisch ausgelösten Elektronenstrahlen. Z. Phys., 139, 115-146.",
+    "page": 7,
+    "box": [
+     646.3,
+     634.8,
+     1135.8,
+     718.7
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Boersch H"
+    ],
+    "authors_raw": "Boersch, H.",
+    "et_al": false,
+    "year": "1954",
+    "title": "Experimentelle Bestimmung der Energieverteilung in thermisch ausgelösten Elektronenstrahlen",
+    "source": "Z. Phys., 139, 115-146",
+    "volume": null,
+    "issue": null,
+    "pages": "115-146",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Experimentelle Bestimmung der Energieverteilung in thermisch ausgelösten Elektronenstrahlen",
+     "authors_raw": "Boersch, H.",
+     "year": "1954",
+     "source": "Z. Phys., 139, 115-146"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Fuchs, E., Oppolzer, H. and Rehme, H. (1990): Particle Beam Micro-analysis: Fundamentals, Methods and Applications. pp. 507, VCH Publishing, New York.",
+    "page": 7,
+    "box": [
+     646.3,
+     634.8,
+     1135.8,
+     718.7
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Fuchs E",
+     "Oppolzer H",
+     "Rehme H"
+    ],
+    "authors_raw": "Fuchs, E., Oppolzer, H",
+    "et_al": false,
+    "year": "1990",
+    "title": "and Rehme, H",
+    "source": "pp. 507, VCH Publishing, New York",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "Fuchs, E., Oppolzer, H. and Rehme, H. (1990): Particle Beam Micro-analysis: Fundamentals, Methods and Applications. pp. 507, VCH Publishing, New York.",
+    "normalized": {
+     "title": "and Rehme, H",
+     "authors_raw": "Fuchs, E., Oppolzer, H",
+     "year": "1990",
+     "source": "pp. 507, VCH Publishing, New York"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "堀内繁雄(1988): 高分解能電子顕微鏡―原理と利用法―. pp. 236, 共立出版, 東京.",
+    "page": 7,
+    "box": [
+     646.3,
+     634.8,
+     1135.8,
+     718.7
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "堀内繁雄"
+    ],
+    "authors_raw": "堀内繁雄(1988)",
+    "et_al": false,
+    "year": "1988",
+    "title": "高分解能電子顕微鏡―原理と利用法―",
+    "source": "pp. 236, 共立出版, 東京",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "堀内繁雄(1988): 高分解能電子顕微鏡―原理と利用法―. pp. 236, 共立出版, 東京.",
+    "normalized": {
+     "title": "高分解能電子顕微鏡―原理と利用法―",
+     "authors_raw": "堀内繁雄(1988)",
+     "year": "1988",
+     "source": "pp. 236, 共立出版, 東京"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Kanaya, K. and Okayama, S. (1972): Penetration and energy-loss theory of electrons in solid targets. J. Phys. D: Appl. Phys., 5, 43-58.",
+    "page": 7,
+    "box": [
+     646.3,
+     634.8,
+     1135.8,
+     718.7
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Kanaya K",
+     "Okayama S"
+    ],
+    "authors_raw": "Kanaya, K. and Okayama, S.",
+    "et_al": false,
+    "year": "1972",
+    "title": "Penetration and energy-loss theory of electrons in solid targets",
+    "source": "J. Phys. D: Appl. Phys., 5, 43-58",
+    "volume": null,
+    "issue": null,
+    "pages": "43-58",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Penetration and energy-loss theory of electrons in solid targets",
+     "authors_raw": "Kanaya, K. and Okayama, S.",
+     "year": "1972",
+     "source": "J. Phys. D: Appl. Phys., 5, 43-58"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "神田公生(1997): 走査電顕モンテ・カルロ(フリーソフト) https://www vector.co.jp/soft / win95/edu/se059369.html",
+    "page": 7,
+    "box": [
+     646.3,
+     634.8,
+     1135.8,
+     718.7
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "神田公生"
+    ],
+    "authors_raw": "神田公生",
+    "et_al": false,
+    "year": "1997",
+    "title": "走査電顕モンテ・カルロ(フリーソフト) https://www vector.co.jp/soft / win95/edu/se059369.html",
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "走査電顕モンテ・カルロ(フリーソフト) https://www vector.co.jp/soft / win95/edu/se059369.html",
+     "authors_raw": "神田公生",
+     "year": "1997"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "佐藤貢(1995): 低加速電圧走査電子顕微鏡法における結像理論―低加速電圧における高分解能技術―. 電子顕微鏡, 30, 164-169.",
+    "page": 7,
+    "box": [
+     646.3,
+     634.8,
+     1135.8,
+     718.7
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "佐藤貢"
+    ],
+    "authors_raw": "佐藤貢",
+    "et_al": false,
+    "year": "1995",
+    "title": "低加速電圧走査電子顕微鏡法における結像理論―低加速電圧における高分解能技術―",
+    "source": "電子顕微鏡, 30, 164-169",
+    "volume": null,
+    "issue": null,
+    "pages": "164-169",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "低加速電圧走査電子顕微鏡法における結像理論―低加速電圧における高分解能技術―",
+     "authors_raw": "佐藤貢",
+     "year": "1995",
+     "source": "電子顕微鏡, 30, 164-169"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "田中信夫(2009): 電子線ナノイメージング―高分解能 TEMとSTEMによる可視化. pp. 247, 内田老鶴圃, 東京.",
+    "page": 7,
+    "box": [
+     646.3,
+     634.8,
+     1135.8,
+     718.7
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "田中信夫"
+    ],
+    "authors_raw": "田中信夫(2009)",
+    "et_al": false,
+    "year": "2009",
+    "title": "電子線ナノイメージング―高分解能 TEMとSTEMによる可視化",
+    "source": "pp. 247, 内田老鶴圃, 東京",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "田中信夫(2009): 電子線ナノイメージング―高分解能 TEMとSTEMによる可視化. pp. 247, 内田老鶴圃, 東京.",
+    "normalized": {
+     "title": "電子線ナノイメージング―高分解能 TEMとSTEMによる可視化",
+     "authors_raw": "田中信夫(2009)",
+     "year": "2009",
+     "source": "pp. 247, 内田老鶴圃, 東京"
+    }
+   }
+  ],
+  "citation_spans": [
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "$$ {d_{p}}^{2}={d_{o}}^{^{\\prime}2}+{d_{s}}^{2}+{d_{c}}^{2}+{d_{d}}^{2} $$ \nここで d _ { o } ^ { \\prime }は電子銃という‘光源’の直径 ( d _ { o } )<sup>が</sup>SEM<sup>の光学</sup>系(コンデンサーレンズや対物レンズ)で縮小された直径であり， d _ { s } ,，d<sub>c</sub>， d _ { d }はそれぞれ対物レンズの球面収差，色収差，回折収差による焦点の拡がり(ボケ)を表す。さらにこの3つの収差は以下のように表現できる(田中，2009)。",
+    "raw": "$$ {d_{p}}^{2}={d_{o}}^{^{\\prime}2}+{d_{s}}^{2}+{d_{c}}^{2}+{d_{d}}^{2} $$ \nここで d _ { o } ^ { \\prime }は電子銃という‘光源’の直径 ( d _ { o } )<sup>が</sup>SEM<sup>の光学</sup>系(コンデンサーレンズや対物レンズ)で縮小された直径であり， d _ { s } ,，d<sub>c</sub>， d _ { d }はそれぞれ対物レンズの球面収差，色収差，回折収差による焦点の拡がり(ボケ)を表す。さらにこの3つの収差は以下のように表現できる(田中，2009)。",
+    "citation_text": "(田中，2009)",
+    "offset": [
+     289,
+     298
+    ],
+    "authors": [
+     "田中"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "kind": "parenthetical",
+    "sentence": "を小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 ( C _ { s } )や色収差係数 ( C _ { c } )は概して焦点距離に比例するため(堀内，1988)，WDを小さくすることによって対物レンズの収差が減りプローブ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さい WD の方がこの影響も減らすことができる。但し，WD を小さくする(試料を対物レンズに接近させる)と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端に WD を小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している(佐藤，1995)。",
+    "raw": "を小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 ( C _ { s } )や色収差係数 ( C _ { c } )は概して焦点距離に比例するため(堀内，1988)，WDを小さくすることによって対物レンズの収差が減りプローブ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さい WD の方がこの影響も減らすことができる。但し，WD を小さくする(試料を対物レンズに接近させる)と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端に WD を小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している(佐藤，1995)。",
+    "citation_text": "(堀内，1988)",
+    "offset": [
+     89,
+     98
+    ],
+    "authors": [
+     "堀内"
+    ],
+    "year": "1988",
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "kind": "parenthetical",
+    "sentence": "を小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 ( C _ { s } )や色収差係数 ( C _ { c } )は概して焦点距離に比例するため(堀内，1988)，WDを小さくすることによって対物レンズの収差が減りプローブ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さい WD の方がこの影響も減らすことができる。但し，WD を小さくする(試料を対物レンズに接近させる)と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端に WD を小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している(佐藤，1995)。",
+    "raw": "を小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 ( C _ { s } )や色収差係数 ( C _ { c } )は概して焦点距離に比例するため(堀内，1988)，WDを小さくすることによって対物レンズの収差が減りプローブ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さい WD の方がこの影響も減らすことができる。但し，WD を小さくする(試料を対物レンズに接近させる)と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端に WD を小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している(佐藤，1995)。",
+    "citation_text": "(佐藤，1995)",
+    "offset": [
+     384,
+     393
+    ],
+    "authors": [
+     "佐藤"
+    ],
+    "year": "1995",
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "parenthetical",
+    "sentence": "るプロープ径を最小にするには，最適なα，そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後にWDのプロープ径への影響を考えてみる。WDとは試料の高さ位置，正確には試料室内で対物レンズのポールピースの下端とプロープが収束する（フォーカスが合う）位置との間の距離である。WDを小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 $ (C_{s}) $や色収差係数 $ (C_{c}) $は概して焦点距離に比例するため（堀内，1988），WDを小さくすることによって対物レンズの収差が減りプロープ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さいWDの方がこの影響も減らすことができる。但し，WDを小さくする（試料を対物レンズに接近させる）と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端にWDを小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している（佐藤，1995）。",
+    "raw": "るプロープ径を最小にするには，最適なα，そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後にWDのプロープ径への影響を考えてみる。WDとは試料の高さ位置，正確には試料室内で対物レンズのポールピースの下端とプロープが収束する（フォーカスが合う）位置との間の距離である。WDを小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 $ (C_{s}) $や色収差係数 $ (C_{c}) $は概して焦点距離に比例するため（堀内，1988），WDを小さくすることによって対物レンズの収差が減りプロープ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さいWDの方がこの影響も減らすことができる。但し，WDを小さくする（試料を対物レンズに接近させる）と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端にWDを小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している（佐藤，1995）。",
+    "citation_text": "（堀内，1988）",
+    "offset": [
+     233,
+     242
+    ],
+    "authors": [
+     "堀内"
+    ],
+    "year": "1988",
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "parenthetical",
+    "sentence": "るプロープ径を最小にするには，最適なα，そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後にWDのプロープ径への影響を考えてみる。WDとは試料の高さ位置，正確には試料室内で対物レンズのポールピースの下端とプロープが収束する（フォーカスが合う）位置との間の距離である。WDを小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 $ (C_{s}) $や色収差係数 $ (C_{c}) $は概して焦点距離に比例するため（堀内，1988），WDを小さくすることによって対物レンズの収差が減りプロープ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さいWDの方がこの影響も減らすことができる。但し，WDを小さくする（試料を対物レンズに接近させる）と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端にWDを小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している（佐藤，1995）。",
+    "raw": "るプロープ径を最小にするには，最適なα，そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後にWDのプロープ径への影響を考えてみる。WDとは試料の高さ位置，正確には試料室内で対物レンズのポールピースの下端とプロープが収束する（フォーカスが合う）位置との間の距離である。WDを小さくすることは対物レンズの焦点距離を小さくすることであり，上述の回折収差係数 $ (C_{s}) $や色収差係数 $ (C_{c}) $は概して焦点距離に比例するため（堀内，1988），WDを小さくすることによって対物レンズの収差が減りプロープ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが，小さいWDの方がこの影響も減らすことができる。但し，WDを小さくする（試料を対物レンズに接近させる）と，大きな試料ではその傾斜角が制限されたり，試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため，それなりの注意が必要となる。また極端にWDを小さくすると，試料室横に設置されたSE検出器に入る信号が減少してしまうが，そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している（佐藤，1995）。",
+    "citation_text": "（佐藤，1995）",
+    "offset": [
+     523,
+     532
+    ],
+    "authors": [
+     "佐藤"
+    ],
+    "year": "1995",
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "parenthetical",
+    "sentence": "Figure 1 にある入射電子の試料中の散乱領域の直径($D$)は、近似的に次の式で表せる(Kanaya and Okayama, 1972)。",
+    "raw": "Figure 1 にある入射電子の試料中の散乱領域の直径($D$)は、近似的に次の式で表せる(Kanaya and Okayama, 1972)。",
+    "citation_text": "(Kanaya and Okayama, 1972)",
+    "offset": [
+     46,
+     72
+    ],
+    "authors": [
+     "Kanaya and Okayama"
+    ],
+    "year": "1972",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_4",
+    "kind": "parenthetical",
+    "sentence": "$$ D\\propto E^{5/3}\\cdot\\frac{A}{Z^{8/9}}\\cdot\\frac{1}{\\rho} $$ \nここで E は入射電子のエネルギーすなわち加速電圧，A, Z, ρ はそれぞれ試料の（平均）原子量，（平均）原子番号，密度を表す。A/Z^{8/9} はほぼ定数であるから，D はほぼ加速電圧の 5/3 乗に比例し，密度に反比例することになる。例えば，モンテカルロシミュレーション（神田，1997）で石英 (SiO_{2}) の試料中の散乱領域を計算すると，15 keV で約 2 μm であるのに対して，5 keV では約 300 nm，1 keV で数十 nm と非常に小さくなる（Fig. 2）。このような散乱領域の大きな減少は，岩石薄片のような表面が平坦で内部が詰まった試料ならば関係ないが，それが造岩珪酸塩鉱物や粘土鉱物のように密度もそれほど大きくなく，小さい鉱物粒子の集合だとすると，加速電圧の違いによって Figure 3 のような現象が予想される。つまり入射プローブが 15 keV のような高いエネルギーをもつと，最も上にある鉱物粒子に入射したプローブは，その内部であまり散乱すること無く，この粒子を貫通し（Fig. 3a），その下の粒子あるいは試料台に到達する。そして最も上にある粒子の上下の表面近傍，さらにその下の粒子の表面近傍から真空中に放出された SE は，その位置から SE 検出器が望めるかどうかに関わりなく，検出器前面のグリッドで形成される正電界によって吸い寄せられて，このプローブ位置の SE 信号となる。つまり SEI はそのプローブ位置の複数の表面からの SE 信号の重ね合わせとなってしまう（Fig. 3b）。一方，入射エネルギーが 2 keV のように小さければ，プローブは最上にある鉱物粒子を通過せず（Fig. 3a），その表面近傍から出た SE のみが信号",
+    "raw": "$$ D\\propto E^{5/3}\\cdot\\frac{A}{Z^{8/9}}\\cdot\\frac{1}{\\rho} $$ \nここで E は入射電子のエネルギーすなわち加速電圧，A, Z, ρ はそれぞれ試料の（平均）原子量，（平均）原子番号，密度を表す。A/Z^{8/9} はほぼ定数であるから，D はほぼ加速電圧の 5/3 乗に比例し，密度に反比例することになる。例えば，モンテカルロシミュレーション（神田，1997）で石英 (SiO_{2}) の試料中の散乱領域を計算すると，15 keV で約 2 μm であるのに対して，5 keV では約 300 nm，1 keV で数十 nm と非常に小さくなる（Fig. 2）。このような散乱領域の大きな減少は，岩石薄片のような表面が平坦で内部が詰まった試料ならば関係ないが，それが造岩珪酸塩鉱物や粘土鉱物のように密度もそれほど大きくなく，小さい鉱物粒子の集合だとすると，加速電圧の違いによって Figure 3 のような現象が予想される。つまり入射プローブが 15 keV のような高いエネルギーをもつと，最も上にある鉱物粒子に入射したプローブは，その内部であまり散乱すること無く，この粒子を貫通し（Fig. 3a），その下の粒子あるいは試料台に到達する。そして最も上にある粒子の上下の表面近傍，さらにその下の粒子の表面近傍から真空中に放出された SE は，その位置から SE 検出器が望めるかどうかに関わりなく，検出器前面のグリッドで形成される正電界によって吸い寄せられて，このプローブ位置の SE 信号となる。つまり SEI はそのプローブ位置の複数の表面からの SE 信号の重ね合わせとなってしまう（Fig. 3b）。一方，入射エネルギーが 2 keV のように小さければ，プローブは最上にある鉱物粒子を通過せず（Fig. 3a），その表面近傍から出た SE のみが信号",
+    "citation_text": "（神田，1997）",
+    "offset": [
+     204,
+     213
+    ],
+    "authors": [
+     "神田"
+    ],
+    "year": "1997",
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "kind": "parenthetical",
+    "sentence": "方，小さな絞りを用いると α の減少により焦点深度が大きくなり，凹凸の大きい試料の低倍観察にも有利になるが，プローブ電流は減るため， の信号強度が低下してざらざらとしたノイズの大きい像となり，表面情報が得られにくくなることもある( )。電子銃やコンデンサーレンズの動作条件を変えて対物レンズまでの電子線の電流を大きくすることも可能だが，電流が大きいといわゆるBoersch 効果(Boersch, 1954)などにより電子のエネルギー幅は大きくなり，色収差が増大することが予想される。つまりプローブ径とプローブ電流はトレードオフの関係にあり，観察者は の分解能と画像ノイズの妥協点を探ることになる。また以下に述べるように，試料(あるいはコーティング材料)の二次電子発生効率や像記録時の走査速度も画像ノイズに影響する。",
+    "raw": "方，小さな絞りを用いると α の減少により焦点深度が大きくなり，凹凸の大きい試料の低倍観察にも有利になるが，プローブ電流は減るため， の信号強度が低下してざらざらとしたノイズの大きい像となり，表面情報が得られにくくなることもある( )。電子銃やコンデンサーレンズの動作条件を変えて対物レンズまでの電子線の電流を大きくすることも可能だが，電流が大きいといわゆるBoersch 効果(Boersch, 1954)などにより電子のエネルギー幅は大きくなり，色収差が増大することが予想される。つまりプローブ径とプローブ電流はトレードオフの関係にあり，観察者は の分解能と画像ノイズの妥協点を探ることになる。また以下に述べるように，試料(あるいはコーティング材料)の二次電子発生効率や像記録時の走査速度も画像ノイズに影響する。",
+    "citation_text": "(Boersch, 1954)",
+    "offset": [
+     189,
+     204
+    ],
+    "authors": [
+     "Boersch"
+    ],
+    "year": "1954",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": null,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "abstract_from_en",
+    "references_incomplete"
+   ],
+   "checked": true
+  },
+  "quality_flags": [
+   "abstract_from_en",
+   "references_incomplete"
+  ],
+  "keywords_auto": [
+   "試料",
+   "観察",
+   "加速",
+   "プローブ",
+   "電圧",
+   "分解能",
+   "電子",
+   "レンズ"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 8,
+   "unresolved": 0,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo, Japan",
+   "東京大学大学院理学系研究科地球惑星科学専攻, 東京都文京区本郷 7-3-1"
+  ],
+  "keywords_normalized": [
+   "試料",
+   "観察",
+   "加速",
+   "プローブ",
+   "電圧",
+   "分解能",
+   "電子",
+   "レンズ"
+  ],
+  "normalized_body": "鉱物の分析及び実験・解説のコツと勘どころ\n\nBasis, conditions, and practical techniques for scanning electron microscopy (SEM) are described, to obtain high–resolution secondary–electron images (SEIs) which give valuable information for fine morphology of mineral specimens. Although minimization of the electron–probe diameter on specimens is the primary request for high–resolution imaging, a smaller scattering volume in the specimen with a lower acceleration voltage is often important to acquire clear SEIs to show surface structures of the specimens. The operators are recommended to optimize the acceleration voltage and other operating conditions of SEM, as well as specimen preparation conditions, depending on their samples and purpose of the observation.\n\nKeywords: SEM, Secondary electron image, High–resolution, Scattering volume, Acceleration volt age, Coating materials\nケースが往々にしてあるように思う。もちろんそれで観察の目的を達成できていれば、横から口出しする必要はないのであろうが、形状観察に適した条件に変えることにより、試料からさらに新しい情報が得られる可能性もある筈である。本解説では、試料の表面形状を二次電子像で高分解能観察するための SEM の条件や操作の指針を主に筆者の経験をもとに述べたいと思う。但しそのような指針はあくまでも観察目的、試料そして使用する SEM 自体にも依存するため、具体的に最適な観察条件が示された虎の巻にはなり得ない。大事なことは SEM の基礎的な理解のもと、試料や観察目的に適した観察条件を研究者自身が時間の許す限り探すことであろう。\n走査電子顕微鏡(scanning electron microscope: 以下 SEMと略記)は,今日多くの分野で光学顕微鏡などでは見ることのできない試料の微細な構造を観察し,そこでの化学組成を分析するための不可欠な装置となっているが,これは地球科学でも同様と言える。しかしながら鉱物学や岩石学では,伝統的に偏光顕微鏡観察のための岩石薄片や,電子線 マ イ ク ロ ア ナ ラ イ ザ ー (electron–probe microanalyzer:EPMA)による鉱物の化学組成の定量分析を行うために研磨試料を扱うことが多く,微細な鉱物の形態観察や試料そのままの表面形状観察などの頻度や比重が相対的に低いと言えるかも知れない。鉱物や岩石の研磨試料における観察などでは,鉱物の化学組成の平均原子番号に比例した組成コントラストを見ることのできる反射電子像(backscat-tered electron image: BEI)が概して有益だろう。また,例えば,様々な元素の特性 線を励起し,元素マッピングをするのに十分な X 線量を得るためには,それなりの高加速電圧と大きなプローブ電流が要求される。このような組成分析からSEM を使い始めた初学者や学生などは,試料の形状観察のために二次電子像(secondary electron image:SEI)を得るときでも,同様の観察の条件で行っているケースが往々にしてあるように思う。もちろんそれで観察の目的を達成できていれば,横から口出しする必要はないのであろうが,形状観察に適した条件に変えることにより,試料からさらに新しい情報が得られる可能性もある筈である。本解説では,試料の表面形状を二次電子像で高分解能観察するための の条件や操作の指針を主に筆者の経験をもとに述べたいと思う。但しそのような指針はあくまでも観察目的,試料そして使用する SEM自体にも依存するため,具体的に最適な観察条件が示された虎の巻にはなり得ない。大事なことは SEM の基礎的な理解のもと,試料や観察目的に適した観察条件を研究者自身が時間の許す限り探すことであろう。\n\n尚、本解説では「高分解能な SEM 観察」ということで、熱電子放射型 (thermal-emission: TE) ではなく電界放射型 (field-emission: FE) の電子銃を装着した FE-SEM を前提に話を進めることをご容赦願いたい。\n\nSEM の基本的な機能は、試料表面を 2 次元的に走査 (scan) する微小な入射電子プローブによって試料から発生する様々な信号をそれに対応した検出器で取り込み、この走査に用いた鋸波電流と同期したモニターの輝度の変化か\n\nぼ対応することになる。一方 BE の表面分布は,Figure 1b のように入射プローブ径への依存性はそれほど大きくなく,プローブ径をある程度より小さくしても分解能の向上はそれほど期待できない。\n\nそれでは電子顕微鏡によって達成できる最小の入射プローブ径 ( d _ { p } )はどのように決まるかというと,それは例えば,以下の式で表すことができる。\n\n$$ {d_{p}}^{2}={d_{o}}^{^{\\prime}2}+{d_{s}}^{2}+{d_{c}}^{2}+{d_{d}}^{2} $$\nここで d _ { o } ^ { \\prime }は電子銃という‘光源’の直径 ( d _ { o } )<sup>が</sup>SEM<sup>の光学</sup>系(コンデンサーレンズや対物レンズ)で縮小された直径であり, d _ { s } ,,d<sub>c</sub>, d _ { d }はそれぞれ対物レンズの球面収差,色収差,回折収差による焦点の拡がり(ボケ)を表す。さらにこの3つの収差は以下のように表現できる(田中,2009)。\n\n$$ \\begin{aligned}&d_{s}=0.5C_{s}\\cdot\\alpha^{3}\\\\&d_{c}=0.43C_{c}\\cdot\\frac{\\Delta E}{E}\\cdot\\alpha\\\\&d_{d}=1.22\\cdot\\frac{\\lambda}{\\alpha}=1.22\\cdot\\frac{1.224}{\\alpha\\sqrt{V}}\\\\ \\end{aligned} $$\nここで, C _ { s }は対物レンズの球面収差係数,αは対物 V = \\piで形成されるプローブの収束角(radian), C _ { c }は色収差係数,ΔEは入射電子のエネルギー幅,Eは加速電圧 Vに対応する電子のエネルギー(= V),λ は電子線の波長を表す。また回折収差(d )の係数1.224は波長の単位がnm,電圧の単位が (ボルト)のときの値である。この式の d _ { o } ^ { \\prime }はTEの電子銃ではそれなりの値をもち無視できないが,FEの電子銃ではその光源の直径が に比べて – 桁程度小さいなどのため,対物レンズの3つの収差による拡がりに比べると無視することができる(佐藤, 5)。一方,の操作においては,主に次の3つの観察条件を選択することができる。\n\n- 加速電圧\n- 対物レンズ絞りの径\n\n- 作動距離 (Working Distance: WD)\n\nもちろん高分解能観察のためには、非点補正装置 (stigmator) を操作してレンズの軸対称性からのずれ (実際はそれ以外に様々な要因が関係する) による非点収差をほぼ完全に除く必要がある。次にこの3つ観察条件が球面収差、色収差、回折収差にどのように影響するかを簡単に説明する。\n\nまず加速電圧 正確には入射電子のエネルギーあるいは波長)は,原理的には球面収差に影響しないが,色収差は加速電圧に反比例し,また回折収差はその平方根に反比例する。つまり加速電圧が高いほどプローブ径は小さくなると言ってよい。次に対物レンズ絞りの径はプローブ電流とともにプローブの収束角 α を変化させる。上式のように球面収差,色収差,回折収差はそれぞれαの 乗, 乗,そして逆数に比例する。そのためこれらの収差の合算となるプローブ径を最小にするには,最適なα,そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後に WD のプローブ径への影響を考えてみる。WDとは試料の高さ位置,正確には試料室内で対物レンズのポールピースの下端とプローブが収束する(フォーカスが合う)位置との間の距離である。 を小さくすることは対物レンズの焦点距離を小さくすることであり,上述の回折収差係数 ( C _ { s } )や色収差係数 ( C _ { c } )は概して焦点距離に比例するため(堀内,1988),WDを小さくすることによって対物レンズの収差が減りプローブ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが,小さい WD の方がこの影響も減らすことができる。但し,WD を小さくする(試料を対物レンズに接近させる)と,大きな試料ではその傾斜角が制限されたり,試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため,それなりの注意が必要となる。また極端に WD を小さくすると,試料室横に設置されたSE検出器に入る信号が減少してしまうが,そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している(佐藤,1995)。\n\nるプロープ径を最小にするには,最適なα,そしてそれに近い値を実現させる最適な対物レンズ絞りを選択する必要がある。最後にWDのプロープ径への影響を考えてみる。WDとは試料の高さ位置,正確には試料室内で対物レンズのポールピースの下端とプロープが収束する(フォーカスが合う)位置との間の距離である。WDを小さくすることは対物レンズの焦点距離を小さくすることであり,上述の回折収差係数 $ (C_{s}) $や色収差係数 $ (C_{c}) $は概して焦点距離に比例するため(堀内,1988),WDを小さくすることによって対物レンズの収差が減りプロープ径は小さくなる。また設置環境によっては低加速の電子線は環境中の磁場変動などの外乱を受けやすいが,小さいWDの方がこの影響も減らすことができる。但し,WDを小さくする(試料を対物レンズに接近させる)と,大きな試料ではその傾斜角が制限されたり,試料上部に挿入された反射電子検出器に試料がぶつかる危険があるため,それなりの注意が必要となる。また極端にWDを小さくすると,試料室横に設置されたSE検出器に入る信号が減少してしまうが,そのため対物レンズ内あるいは上部にもSE検出器を設置してこの問題を解決している(佐藤,1995)。\n\n以上,高分解能な二次電子像観察のためには小さなプローブ径を用いることが基本であるが,実際は試料や観察の目的によっては必ずしもそれが最良な結果に繋がるとは限らない。以下では加速電圧など,各々の観察条件に分けてその最適化のための考え方を実例とともに述べることにする。\n\n上述のようにプローブ径は加速電圧の増加と共に減少することは明白であり、事実 SEM のカタログ等にある SEI の分解能は、その SEM の最高の加速電圧での値が記されている(但し、FE-SEM では後述のように低加速観察もよく行なわれるので、1 kV などの低加速条件での分解能の値\n\nも併記されている)。しかしながら、観察の目的があくまでも‘表面形状の詳細な観察’である場合、プローブ径を最小にする高い加速電圧が最良の選択であるとは限らない。\n\nFigure 1 にある入射電子の試料中の散乱領域の直径($D$)は、近似的に次の式で表せる(Kanaya and Okayama, 1972)。\n\n$$ D\\propto E^{5/3}\\cdot\\frac{A}{Z^{8/9}}\\cdot\\frac{1}{\\rho} $$\nここで E は入射電子のエネルギーすなわち加速電圧,A, Z, ρ はそれぞれ試料の(平均)原子量,(平均)原子番号,密度を表す。A/Z^{8/9} はほぼ定数であるから,D はほぼ加速電圧の 5/3 乗に比例し,密度に反比例することになる。例えば,モンテカルロシミュレーション(神田,1997)で石英 (SiO_{2}) の試料中の散乱領域を計算すると,15 keV で約 2 μm であるのに対して,5 keV では約 300 nm,1 keV で数十 nm と非常に小さくなる(Fig. 2)。このような散乱領域の大きな減少は,岩石薄片のような表面が平坦で内部が詰まった試料ならば関係ないが,それが造岩珪酸塩鉱物や粘土鉱物のように密度もそれほど大きくなく,小さい鉱物粒子の集合だとすると,加速電圧の違いによって Figure 3 のような現象が予想される。つまり入射プローブが 15 keV のような高いエネルギーをもつと,最も上にある鉱物粒子に入射したプローブは,その内部であまり散乱すること無く,この粒子を貫通し(Fig. 3a),その下の粒子あるいは試料台に到達する。そして最も上にある粒子の上下の表面近傍,さらにその下の粒子の表面近傍から真空中に放出された SE は,その位置から SE 検出器が望めるかどうかに関わりなく,検出器前面のグリッドで形成される正電界によって吸い寄せられて,このプローブ位置の SE 信号となる。つまり SEI はそのプローブ位置の複数の表面からの SE 信号の重ね合わせとなってしまう(Fig. 3b)。一方,入射エネルギーが 2 keV のように小さければ,プローブは最上にある鉱物粒子を通過せず(Fig. 3a),その表面近傍から出た SE のみが信号\n\nになる。プローブ径は多少大きくなっているが,低加速電圧の方が純粋に試料の表面形状を示した像となっている。Figure 3c と 3d は粘土鉱物のイライト(illite)の集合体を 15と で観察した例であるが,イライトの粒子形態は2 kVの方が遙かに明瞭に観察されている。尚,このような低加速電圧による高分解能観察は,あくまでも輝度が高くかつエネルギー幅が小さい(よって色収差が小さい) –でのみで利用できると考えておいた方がよい。エネルギー幅がその10倍近い熱電子型の電子銃では,1–2 kVの低加速電圧では色収差が圧倒的に大きくなり,実用的な分解能は期待できない。\n\n速電圧では色収差が圧倒的に大きくなり、実用的な分解能は期待できない。\n\nこのような低加速電圧による小さな拡散領域あるいはプローブが薄い試料を貫通しにくいという利点は,我々の扱う様々な試料で発揮される。例えば,炭酸カルシウム( )などでできた生体鉱物の観察などでも概して低加速で観察した方が試料表面からの情報をより得られる場合が多い。 は代表的な微化石として知られる円石藻がつくる炭酸カルシウムの鱗,いわゆるココリス(cocco-lith)であるが,低加速の方が構成する方解石のユニットの形態が明瞭に認識できている。これも入射プローブが照射された最表面近傍から出た のみで結像されているためである。さらにそれほどの高倍率ではないが,低加速電圧の有用性が再確認できた例を に示す。これは土壌中の∼ 0.1 mmの土壌団粒をArイオンビームによって切断し,その構成粒子を観察したものであるが, の観察ではイオンビームで形成された構成粒子の切断面が明瞭に観察され,その隙間の空間も認識することができるが,15kVでは入射プローブが粒子を貫通してしまうため,切断面や隙間がほとんど認識できない(尚,この つの像はこれまでの図と違って同一な視野でないことに留意)。また,主題からややずれるが,反射電子( )における組成コントラストにおいても,低加速電圧による散乱領域の減少はその高分解能化に寄与する(Fig. 1b)。Figure 6 は研磨した輝石の断面に見られた離溶組織(augite 中に析出したpigeonite)であるが,15 kV よりも 5 kV の方がはるかに離溶境界がシャープに記録されている。これはプローブ径とは関係なく,あくまでも が発生する散乱領域の問題である。同じ理由で(励起できる特性X線のエネルギー範囲が限られるという問題はあるが), 線組成分析における空間分解能の向上にも低加速電圧は有効である。\n\nlith)であるが,低加速の方が構成する方解石のユニットの形態が明瞭に認識できている。これも入射プローブが照射された最表面近傍から出たSEのみで結像されているためである。さらにそれほどの高倍率ではないが,低加速電圧の有用性が再確認できた例をFigure 5に示す。これは土壌中の~0.1 mmの土壌団粒をArイオンビームによって切断し,その構成粒子を観察したものであるが,2 kVの観察ではイオンビームで形成された構成粒子の切断面が明瞭に観察され,その隙間の空間も認識することができるが,15 kVでは入射プローブが粒子を貫通してしまうため,切断面や隙間がほとんど認識できない(尚,この2つの像はこれまでの図と違って同一な視野でないことに留意)。また,主題からややずれるが,反射電子(BE)における組成コントラストにおいても,低加速電圧による散乱領域の減少はその高分解能化に寄与する(Fig. 1b)。Figure 6は研磨した輝石の断面に見られた離落組織(augite中に析出したpigeonite)であるが,15 kVよりも5 kVの方がはるかに離溶境界がシャープに記録されている。これはプローブ径とは関係なく,あくまでもBEが発生する散乱領域の問題である。同じ理由で(励起できる特性X線のエネルギー範囲が限られるという問題はあるが),X線組成分析における空間分解能の向上にも低加速電圧は有効である。\n\nこのように密度が低い物質の複雑な表面形状の観察において,低加速電圧の優位性はしばしば認められるが,いつも加速電圧が小さければいいのか,またどの程度の低加速電圧を選択するのがいいのかは観察目的や試料によりケースバイケースで判断する必要がある。加速電圧を下げればプローブ径が大きくなることは明らかだが,それが観察目的においてどの程度許容されるかという問題となるだろう。筆者も時には同じ試料を1 kV,2 kV,5 kVといくつかの加速電圧で観察し,目的に合った条件・像を探すことがある。ただ,このように加速電圧を大きく変えると非点補正を含む軸調整作業をその度にやり直さなくてはならず,これに習熟していない初心者にはかなり負担になるかも知れない。しかしそれを乗り越えることで新たな発見に結びつく可能性もある訳で,精度の高い軸調整を迅速に行えるようトレーニングを日々怠らないことが重要である。\n\nも加速電圧が小さければいいのか、またどの程度の低加速電圧を選択するのがいいのかは観察目的や試料によりケースバイケースで判断する必要がある。加速電圧を下げればプローブ径が大きくなることは明らかだが、それが観察目的においてどの程度許容されるかという問題となるだろう。筆者も時には同じ試料を 1 kV, 2 kV, 5 kV といくつかの加速電圧で観察し、目的に合った条件・像を探すことがある。ただ、このように加速電圧を大きく変えると非点補正を含む軸調整作業をその度にやり直さなくてはならず、これに習熟していない初心者にはかなり負担になるかも知れない。しかしそを乗り越えることで新たな発見に結びつく可能性もある訳で、精度の高い軸調整を迅速に行えるようトレーニングを日々怠らないことが重要である。\n\n上述したように対物レンズ絞りによりプローブの収束角αは変化する。高加速電圧では概ね球面収差と回折収差,低加速電圧では色収差と回折収差の兼ね合いでプローブ径を最小にする収束角そして対物レンズ絞りの径が決まるが,通常の高分解能観察では装置に付いている最小か,そのひとつ上ぐらいのα = 5–10 mrad程度になる絞りが適当だろう。なぜならそれより絞り径が小さい場合,回折収差のためにプローブ径は増大するとともに必要以上に電流量を落としてしまうため,実用に適さないからである。一\n\nFig. 8. High–resolution images of tubular halloysite [Al Si O (OH) ] coated with (a) Pt–Pd (5 nm thick) and (b) osmium (3 nm thick). The acceleration voltage is 2 kV.\n\n方,小さな絞りを用いると α の減少により焦点深度が大きくなり,凹凸の大きい試料の低倍観察にも有利になるが,プローブ電流は減るため, の信号強度が低下してざらざらとしたノイズの大きい像となり,表面情報が得られにくくなることもある( )。電子銃やコンデンサーレンズの動作条件を変えて対物レンズまでの電子線の電流を大きくすることも可能だが,電流が大きいといわゆるBoersch 効果(Boersch, 1954)などにより電子のエネルギー幅は大きくなり,色収差が増大することが予想される。つまりプローブ径とプローブ電流はトレードオフの関係にあり,観察者は の分解能と画像ノイズの妥協点を探ることになる。また以下に述べるように,試料(あるいはコーティング材料)の二次電子発生効率や像記録時の走査速度も画像ノイズに影響する。\n\nが少なくそれ自身の特性 X 線が試料中の元素の特性 X 線と重なりにくい (低エネルギーの特性 X 線しか出さない) 非晶質カーボン膜が用いられる。非晶質であるが故にそのコーティングは条件 ii) を満たすが、2 次電子発生効率が悪く高分解能観察には不適と言える。同じ SEM 試料で組成分析もしたい場合はやむを得ないかも知れないが、高分解能観察を追求したいのであれば、非晶質カーボン以外のコーティングを施した SEM 試料を新たにした方がよい。上記の i) と ii) を満たすコーティング材料としては金属オスミウム (Os) の非晶質膜が挙げられ、高分解能観察に向いている。粒状性ではオスミウムにやや劣るが白金-パラジウム (Pt-Pd) の合金膜も金 (Au) などに比べて遙かに粒状性が小さいので高分解能観察によく用いられる (Fig. 8)。また、ここでは研磨試料ではなく凹凸のある試料を前提に話しているので、如何に薄いコーティング膜厚で試料表面の導電性が取れるかも重要となる。コーティングが厚すぎるとチャージアップは防げても、あたかも厚い雪に覆われた冬の庭園を見ているように、本来の微細構造が観察できなくなってしまう。Os の成膜に用いられる CVD 法や Pt-Pd を成膜するスパッタ法はいわゆる「膜の回り込み」がいいので、薄い膜厚でも凹凸のある試料のチャージアップをある程度防ぐことができる。しかし、それにも限界があるため、SEM 試料は可能な限り小さなものとし、観察する必要のない周囲の領域には導電性ペーストを塗っておくなど、\n\n実際の高分解能観察に大きく影響するもう一つの要因は,多くが絶縁体である鉱物試料を観察するために試料表面に施す導電性コーティングである。まずコーティング材料は環境中で長時間安定な物質であることと共に,i) 二次電子発生効率が高い, ) 一様に連続しており粒状性(島状構造)が生じないものを選ぶ必要がある。ただし,微結晶粒子によるコーティングの粒状性は,試料界面との‘濡れ性’にも依存する。X 線組成分析においては,X 線の吸収が少なくそれ自身の特性 線が試料中の元素の特性 線と重なりにくい(低エネルギーの特性X線しか出さない)非晶質カーボン膜が用いられる。非晶質であるが故にそのコーティングは条件ii)を満たすが,2次電子発生効率が悪く高分解能観察には不適と言える。同じ 試料で組成分析もしたい場合はやむを得ないかも知れないが,高分解能観察を追求したいのであれば,非晶質カーボン以外のコーティングを施した SEM 試料を新たに作った方がよい。上記の )と )を満たすコーティング材料としては金属オスミウム(Os)の非晶質膜が挙げられ,高分解能観察に向いている。粒状性ではオスミウムにやや劣るが白金-パラジウム(Pt–Pd)の合金膜も金(Au)などに比べて遙かに粒状性が小さいので高分解能観察によく用いられる(Fig. 8)。また,ここでは研磨試料ではなく凹凸のある試料を前提に話しているので,如何に薄いコーティング膜厚で試料表面の導電性が取れるかも重要となる。コーティングが厚すぎるとチャージアップは防げても,あたかも厚い雪に覆われた冬の庭園を見ているように,本来の微細構造が観察できな<sup>くなってしまう。</sup>Os <sup>の成膜に用いられる</sup> CVD <sup>法や</sup> Pt<sup>–</sup>Pdを成膜するスパッタ法はいわゆる‘膜の回り込み’がいいので,薄い膜厚でも凹凸のある試料のチャージアップをある程度防ぐことができる。しかし,それにも限界があるため, 試料は可能な限り小さなものとし,観察する必要のない周囲の領域には導電性ペーストを塗っておくなど,薄いコーティング膜厚でもチャージアップを防ぐ工夫が必要となる。また,高分解能 ≅ 高倍率であるから試料のドリフトも大きな問題となる。ドリフトさえ無ければ像記録時の走査速度を遅くすることができるので,(時間はかかるが)より小さなプローブ電流でも画像ノイズが目立たない明瞭な像を得ることができる。ドリフトの原因としては,試料やそれを試料台に固定している導電性ペーストや両面テープなどからの脱ガス,試料がSEM内で熱平衡あるいは力学的平衡に達していないなどの原因が考えられるため,SEM試料の十分な乾燥,脱ガスなどとともに,可能ならばSEMに挿入後,十分な時間を待ってから観察を開始するなどの対応が考えられる。\n\n薄いコーティング膜厚でもチャージアップを防ぐ工夫が必要となる。また,高分解能≡高倍率であるから試料のドリフトも大きな問題となる。ドリフトさえ無ければ像記録時の走査速度を遅くすることができるので,(時間はかかるが)より小さなプローブ電流でも画像ノイズが目立たない明瞭な像を得ることができる。ドリフトの原因としては,試料やそれを試料台に固定している導電性ペーストや両面テーブなどからの脱ガス,試料がSEM内で熱平衡あるいは力学的平衡に達していないなどの原因が考えられるため,SEM試料の十分な乾燥,脱ガスなどとともに,可能ならばSEMに挿入後,十分な時間を待ってから観察を開始するなどの対応が考えられる。\n\n筆者の愛用している FE-SEM (Hitachi S-4500) はもう 30 年以上前に製品化されたものであるため、最新の高分解能観察で用いられているいくつかの重要な手法については経験がないために紹介できていない。その中には、例えば、対物レンズまでは高エネルギーの電子を通過させ、試料直上で減速させる(これによりレンズの収差を小さくする)リターデイング法などに触れることができなかった。最新の SEM を使っているユーザーには、あくまでもここに書かれたことを「踏み台」にしてもらい、そのような新しい手法も取り入れて、より良い成果を出していただければ幸いである。SEM による形状観察においては、目的の物がそれなりに見られればそれで十分という考えもあるだろう。しかし、さらに明瞭な電顕像を得ることによって、ときには自分の成果を他者に対して議論の余地無く納得させることができるし、また思いもよらない新しい発見が導かれる可能性もある。自らの操作でその SEM の分解能の限界に挑戦しそれを実感しておくことは、若い研究者には貴重な経験となるはずである。そのときにこの解説が少しでも役に立てば幸いである。最後にこのような解説記事の執筆の機会を与えていただくとともに、丁寧な査読をしていただいた岩石鉱物科学編集委員の大藤弘明会員に感謝いたします。また本稿について貴重なコメントをいただいた JFE テクノリサーチの佐藤 馨博士、東京大学の奥村大河会員に御礼申し上げます。\n\nは自分の成果を他者に対して議論の余地無く納得させることができるし、また思いもよらない新しい発見が導かれる可能性もある。自らの操作でそのSEMの分解能の限界に挑戦しそれを実感しておくことは、若い研究者には貴重な経験となるはずである。そのときにこの解説が少しでも役に立てば幸いである。最後にこのような解説記事の執筆の機会を与えていただくとともに、丁寧な査読をしていただいた岩石鉱物科学編集委員の大藤弘明会員に感謝いたします。また本稿について貴重なコメントをいただいたJFEテクノリサーチの佐藤馨博士、東京大学の奥村大河会員に御礼申し上げます。\n\nBoersch, H. (1954): Experimentelle Bestimmung der Energieverteilung in thermisch ausgelösten Elektronenstrahlen. Z. Phys., 139, 115-146.\nFuchs, E., Oppolzer, H. and Rehme, H. (1990): Particle Beam Micro-analysis: Fundamentals, Methods and Applications. pp. 507, VCH Publishing, New York.\n堀内繁雄(1988): 高分解能電子顕微鏡―原理と利用法―. pp. 236, 共立出版, 東京.\nKanaya, K. and Okayama, S. (1972): Penetration and energy-loss theory of electrons in solid targets. J. Phys. D: Appl. Phys., 5, 43-58.\n神田公生(1997): 走査電顕モンテ・カルロ(フリーソフト) https://www vector.co.jp/soft / win95/edu/se059369.html\n佐藤貢(1995): 低加速電圧走査電子顕微鏡法における結像理論―低加速電圧における高分解能技術―. 電子顕微鏡, 30, 164-169.\n田中信夫(2009): 電子線ナノイメージング―高分解能 TEMとSTEMによる可視化. pp. 247, 内田老鶴圃, 東京.",
+  "document_type": "article",
+  "is_single_article": true
+ }
+}

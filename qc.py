@@ -13,7 +13,9 @@ import json
 import os
 import re
 
-__all__ = ["QC_REQUIRED", "QC_ONE_OF", "qc_of", "body_ok", "language_of", "clear_cache"]
+__all__ = ["QC_REQUIRED", "QC_ONE_OF", "qc_of", "body_ok", "language_of", "clear_cache",
+           "affiliation_present", "ner_lite_file", "ner_lite_records", "ner_lite_records_at",
+           "ner_lite_path"]
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "out")
@@ -56,6 +58,54 @@ def affiliation_present(meta, org_entity_count=0):
            for a in (meta.get("authors") or [])):
         return True
     return bool(org_entity_count)
+
+
+def ner_lite_file(doc, ner_root=None):
+    """[公共判据·唯一实现] ner_lite 产物路径: 嵌套优先, 扁平兜底。找不到返回 None。
+
+    2026-11-26: 库里两套布局长期并存(2026-11-20 的 stages 传错 dst 造成, 已由
+    ner_lite._leaf 修好写入侧, 历史产物用 tools/ner_migrate.py 归位):
+      ① <ner_root>/fds_extract/ner_lite/<doc>/ner_lite.json   写入侧标准位置
+      ② <ner_root>/<doc>/ner_lite.json                        历史错位产物
+    此前 qc(机构第三源)/gui(已跑未跑列)/entview(实体矩阵) 三处各自硬编码①, 于是②那批
+    文档"跑成功却永远显示未跑、实体列空白"(B 区 133 篇; 00256 有 MALT/Mac Science YPRESS
+    两个 software, 页面仍报 ✗)。统一走本函数, 别再各写一份 os.path.join。
+    """
+    doc = os.path.basename(str(doc).replace("\\", "/").rstrip("/"))
+    root = ner_root or NER_ROOT
+    for fp in (os.path.join(root, "fds_extract", "ner_lite", doc, "ner_lite.json"),
+               os.path.join(root, doc, "ner_lite.json")):
+        if os.path.isfile(fp):
+            return fp
+    return None
+
+
+def ner_lite_path(doc_dir, out_root=None):
+    """按产物目录(<zone>/out/<doc>)推 ner_lite 路径; out_root 缺省 = <zone>/out_llm_trial。
+    与 pipeline.ner_root_for_out 同构, 供查看器/工作台从 doc_dir 直接取。"""
+    doc_dir = os.path.abspath(doc_dir)
+    if out_root is None:
+        out_root = os.path.join(os.path.dirname(os.path.dirname(doc_dir)), "out_llm_trial")
+    return ner_lite_file(os.path.basename(doc_dir), out_root)
+
+
+def _read_ner_records(fp):
+    if not fp:
+        return []
+    try:
+        return json.load(io.open(fp, encoding="utf-8")).get("records") or []
+    except Exception:
+        return []
+
+
+def ner_lite_records(doc, ner_root=None):
+    """ner_lite 的 records 列表; 产物缺失/损坏一律返回 [](调用方不必判空)。"""
+    return _read_ner_records(ner_lite_file(doc, ner_root))
+
+
+def ner_lite_records_at(doc_dir, out_root=None):
+    """按产物目录(<zone>/out/<doc>)读 records; 查看器/工作台这类只有 doc_dir 的调用方用。"""
+    return _read_ner_records(ner_lite_path(doc_dir, out_root))
 
 
 def _body_stats(doc, dd):
@@ -200,6 +250,211 @@ def _non_regular_article_impl(dd, m):
     return not any(section.search(t) for t in texts)
 
 
+# ==================== 存在性三态(2026-11-26, 用户拍板) ====================
+# 只判"有没有"的旧口径把「抽失败」和「原文本来就没有」混成一类(audit_accuracy 的
+# empty(未抽/原文无) 一格), 两头都失真: 抽失败被"原文无"掩护, 原文无又被算成失败。
+# 这里按字段给四态, 只有 MISSING 计入准确率分母; ABSENT 必须带反证(标签+结构),
+# 拿不到反证就老实记 UNKNOWN —— 不许把"没检测"洗成"原文没有"。
+PRESENT, ABSENT, MISSING, UNKNOWN = "present", "absent_in_source", "missing", "unknown"
+PRESENCE_ZH = {PRESENT: u"有", ABSENT: u"原文献无", MISSING: u"未抽到", UNKNOWN: u"未检测"}
+PRESENCE_MARK = {PRESENT: u"✓", ABSENT: u"○", MISSING: u"✗", UNKNOWN: u"?"}
+
+_SCAN_CACHE = {}
+
+_KW_LABEL = re.compile(u"(?im)^[\\s　]*(?:【|\\[)?\\s*(?:key\\s*[・\\-]?\\s*words?"
+                       u"|キー\\s*[・\\-]?\\s*ワード|キーワード|著者キーワード)"
+                       u"\\s*(?:】|\\])?\\s*[:：]?")
+_ABS_LABEL = re.compile(u"要\\s*旨|概\\s*要|抄\\s*録|^\\s*abstract\\s*$", re.I | re.M)
+_REF_LABEL = re.compile(u"参\\s*考\\s*文\\s*献|^\\s*references?\\s*$|\\bbibliography\\b", re.I | re.M)
+_REF_MARK = re.compile(r"\[\s*\d{1,3}\s*\]|［\s*\d{1,3}\s*］|\\\^\{?\\s*\d{1,3}\\s*\}?")
+_SEC_START = re.compile(u"^(?:[IVXLCⅠ-Ⅻ]+\\.|\\d{1,2}\\.\\d{0,2}|は\\s*じ\\s*め\\s*に|"
+                        u"序|緒\\s*言|背\\s*景|目\\s*的|結\\s*論|ま\\s*と\\s*め)")
+
+
+def _doc_scan(doc, dd):
+    """一次扫描: 全篇文本 + 首页块序列 + 有无方括号引用标记。按 summary mtime 缓存。"""
+    sp = os.path.join(dd, "unified", "_unified_summary.json")
+    mt = os.path.getmtime(sp) if os.path.isfile(sp) else 0
+    # 缓存键用绝对目录而不是 doc 名: 同名文档可能同时存在主库/归档/两个区, 只用 doc 名会串味
+    key = os.path.abspath(dd)
+    hit = _SCAN_CACHE.get(key)
+    if hit and hit[0] == mt:
+        return hit[1]
+    p0, texts, marks = [], [], False
+    udir = os.path.join(dd, "unified")
+    if os.path.isdir(udir):
+        for f in sorted(os.listdir(udir)):
+            mm = re.match(r"page_(\d+)\.json$", f)
+            if not mm:
+                continue
+            try:
+                j = json.load(io.open(os.path.join(udir, f), encoding="utf-8"))
+            except Exception:
+                continue
+            for u in j.get("unified") or []:
+                t = (u.get("main_text") or "").strip()
+                if not t:
+                    continue
+                texts.append(t)
+                if u.get("type") != "Footnote" and _REF_MARK.search(t):
+                    marks = True
+                if int(mm.group(1)) == 0:
+                    p0.append((u.get("type"), t))
+    info = {"p0": p0, "text": "\n".join(texts), "ref_marks": marks}
+    if len(_SCAN_CACHE) > 512:
+        _SCAN_CACHE.clear()
+    _SCAN_CACHE[key] = (mt, info)
+    return info
+
+
+def _doc_lang_hit(text, lang):
+    """该段文字是否属于文献主语种(用于判断"摘要段是不是原文语种")。"""
+    t = text or ""
+    if lang == u"日文":
+        return bool(_JP_KANA_RE.search(t))
+    if lang == u"韩文":
+        return bool(re.search(u"[\uac00-\ud7a3]", t))
+    if lang == u"中文":
+        return len(re.findall(u"[\u4e00-\u9fff]", t)) >= 20
+    n = len(re.sub(r"[\s\d\W_]", "", t))
+    return bool(n) and len(re.findall(r"[A-Za-z]", t)) / float(n) >= 0.6
+
+
+def _abstract_head_state(p0, meta, lang):
+    """摘要主项(原文语种)的状态: 有原文语种段却没抽到 = MISSING; 只有英文摘要 = ABSENT。
+
+    判据(2026-11-26): 在首页"作者块之后、第一个节头之前"的段落里, 先按 abstract_en
+    的文本定位英文摘要块, 再看它**之前**有没有原文语种的长段(>=80 字, 且不含作者名)。
+    00256 实证: 英文摘要前只有日文作者行和英文机构地址 → 日文摘要 ABSENT(原文确实没印),
+    不是"抽取失败"; 反过来若前面有日文长段, 就是没抽出来, 记 MISSING。
+    """
+    names = [re.sub(r"\s+", "", a.get("name") or "")
+             for a in (meta.get("authors") or []) if isinstance(a, dict)]
+    names = [n for n in names if len(n) >= 2]
+    blocks = [t for typ, t in p0
+              if typ in ("Text", "Footnote") and len(t) >= 60][:8]
+    en = re.sub(r"\s+", "", str((meta.get("abstract_en") or {}).get("value") or ""))[:60]
+    idx = None
+    if en:
+        for i, t in enumerate(blocks):
+            if en and en in re.sub(r"\s+", "", t):
+                idx = i
+                break
+    head = blocks[:idx] if idx is not None else blocks
+    for t in head:
+        flat = re.sub(r"\s+", "", t)
+        if any(n and n in flat for n in names):
+            continue                      # 作者行/署名块, 不算摘要候选
+        if _doc_lang_hit(t, lang):
+            return MISSING
+    return ABSENT
+
+
+def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
+    """16 类字段的存在性三态(+未检测)。返回 {字段key: 状态}。
+
+    保守原则: 只有拿到"原文结构反证"才判 absent_in_source; 其余空缺一律 missing
+    (算失败)。标题/作者/期刊/年/页码/正文/机构 永不判 absent —— 这些是论文的结构
+    必备件, 抽不到就是抽不到, 不该由程序替它开脱。
+    """
+    m = meta
+    if m is None:
+        mfp = os.path.join(dd, "metadata.json")
+        try:
+            m = json.load(io.open(mfp, encoding="utf-8")) or {}
+        except Exception:
+            m = {}
+    # ner_root 缺省按产物目录推(dd=<zone>/out/<doc> → <zone>/out_llm_trial):
+    # 查看器/归档预览只给 doc_dir, 不能回落到仓库级 NER_ROOT, 否则 B 区永远查不到实体
+    ner_root = ner_root or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(dd))),
+                                        "out_llm_trial")
+    lang = lang or language_of(doc, dd)
+    scan = _doc_scan(doc, dd)
+    text = scan["text"]
+
+    def _val(k):
+        f = m.get(k)
+        return f.get("value") if isinstance(f, dict) else f
+
+    st = {}
+
+    # —— 结构必备件: 只分 有/未抽到 ——
+    for k in ("title", "journal", "year", "pages", "body"):
+        if k == "body":
+            st[k] = PRESENT if body_ok(doc, dd) else MISSING
+        else:
+            st[k] = PRESENT if str(_val(k) or "").strip() else MISSING
+    st["authors"] = PRESENT if m.get("authors") else MISSING
+    recs = ner_lite_records(doc, ner_root)
+    org_n = sum(1 for r in recs if isinstance(r, dict) and r.get("kind") == "org")
+    st["affiliations"] = PRESENT if affiliation_present(m, org_n) else MISSING
+
+    # —— 卷/期: 免卷期刊(通卷编号)与 DOI 期位留空 = 原文结构里没有 ——
+    jv = _journal_value(m)
+    vol_only = ((m.get("issue") or {}).get("confidence") or {}).get("source") == "volume_only"
+    st["volume"] = PRESENT if _val("volume") not in (None, "") else MISSING
+    if _val("issue") not in (None, ""):
+        st["issue"] = PRESENT
+    elif vol_only or jv in _NO_VOL_JOURNALS:
+        st["issue"] = ABSENT
+    else:
+        st["issue"] = MISSING
+
+    # —— 关键词: 主项必须是原文语种的关键词行; auto 推定词与英文行都不算主项 ——
+    # 注意 auto 词本身不能作为"原文有行"的证据 —— 它正是"没行"时从标题造出来的。
+    auto_kw = m.get("keywords_source") == "auto"
+    kw_lines = [ln for ln in text.split("\n") if _KW_LABEL.search(ln)]
+    if m.get("keywords") and not auto_kw:
+        st["keywords"] = PRESENT
+    elif kw_lines and lang in (u"日文", u"韩文") and not any(_doc_lang_hit(ln, lang)
+                                                             for ln in kw_lines):
+        st["keywords"] = ABSENT           # 只印了英文 KEYWORDS 行, 原文语种关键词确实没有
+    elif kw_lines or m.get("keywords_lines"):
+        st["keywords"] = MISSING          # 原文有原文语种的行, 却没解析成关键词
+    else:
+        st["keywords"] = ABSENT           # 全篇无关键词标签(auto 词只是推定, 不算原文有)
+
+    # —— 摘要: 原文语种为主项; 英文顶替(abstract_from_en)当主项时按首页结构判无/未抽到 ——
+    ab_val = str(_val("abstract") or "").strip()
+    ab_src = ((m.get("abstract") or {}).get("confidence") or {}) if isinstance(m.get("abstract"), dict) else {}
+    if ab_val and ab_src.get("source") != "abstract_en":
+        st["abstract"] = PRESENT
+    elif _ABS_LABEL.search(text):
+        st["abstract"] = MISSING          # 原文印了摘要标签, 就是没抽出来
+    else:
+        st["abstract"] = _abstract_head_state(scan["p0"], m, lang)
+
+    # —— 参考文献: 无标签且无方括号标记 = 原文无(年会概要集常见) ——
+    if m.get("references"):
+        st["references"] = PRESENT
+    elif _REF_LABEL.search(text) or scan["ref_marks"]:
+        st["references"] = MISSING
+    else:
+        st["references"] = ABSENT
+
+    # —— 引文句/脚注(二存一): 整篇没有引证体系时算原文无 ——
+    if m.get("citation_spans") or m.get("footnote_refs"):
+        st["citation_spans"] = PRESENT
+    elif st["references"] == ABSENT:
+        st["citation_spans"] = ABSENT
+    else:
+        st["citation_spans"] = MISSING
+
+    # —— 三类实体: entity 阶段跑过(键存在)才有资格判"原文无"; 否则未检测 ——
+    fy = ner_lite_file(doc, ner_root)
+    for k, kind in (("funding", "funding"), ("software", "software"), ("datasets", "dataset")):
+        if m.get(k):
+            st[k] = PRESENT
+        elif k in m and not m.get(k):
+            st[k] = ABSENT                # entity 阶段写了空列表 = 查过没有
+        elif fy is not None:
+            st[k] = PRESENT if any(r.get("kind") == kind for r in recs
+                                   if isinstance(r, dict)) else ABSENT
+        else:
+            st[k] = UNKNOWN               # NER 从未跑过, 不能说原文没有
+    return st
+
+
 def qc_of(doc, out_dir=None, ner_root=None):
     """质检: 必抽项是否齐全。返回 issues/level/label，并附仅用于展示的 language。
 
@@ -223,64 +478,39 @@ def qc_of(doc, out_dir=None, ner_root=None):
         return {"issues": ["无 metadata.json"], "level": "bad",
                 "label": "\u2718 无元数据", "language": lang}
 
-    def _empty(v):
-        if isinstance(v, dict):          # 单值字段形如 {"value":..., "confidence":...}
-            v = v.get("value")
-        return v is None or v == "" or v == [] or v == {}
-
-    for key, zh in QC_REQUIRED:
-        if _empty(m.get(key)):
-            miss.append(zh)
-    # 「期」的结构性豁免(2026-11-13, 用户拍板): 只认**出版社自己给的证据**——DOI 期位留空
-    # (年..卷 / 年.卷.文号), 由 issue 阶段写成 confidence.source="volume_only"。
-    # 这类刊物按通卷编号(每期递增一个卷号), 期号在原文结构里就不存在, 报"缺期"是假红;
-    # 证据不足(无 DOI、或 DOI 里期位有值)仍然照常报缺, 不把「期」从必抽清单里删掉。
-    if "期" in miss:
-        it = m.get("issue")
-        if isinstance(it, dict) and (it.get("confidence") or {}).get("source") == "volume_only":
-            miss.remove("期")
+    # 2026-11-26: 判定改由 presence 三态驱动 —— ABSENT(原文无)不再算缺项,
+    # MISSING(未抽到)才是缺项。旧口径的"非空即过"与若干逐项豁免都收进 presence_of。
+    pres = presence_of(doc, dd, m, ner_root, lang)
+    miss = [zh for key, zh in QC_REQUIRED if pres.get(key) == MISSING]
     # 书评没有论文摘要/关键词: 只在首页明确印出书籍四要素时结构性豁免。
     if _book_review(dd):
         for zh in ("关键词", "摘要"):
             if zh in miss:
                 miss.remove(zh)
-    # 关键词有两条通路(keywords 解析结果 / keywords_lines 原始行), 任一有即算有
-    if "关键词" in miss and not _empty(m.get("keywords_lines")):
-        miss.remove("关键词")
-    # 机构与 viewer_compare.html 同口径(viewer.py:1027 的质检清单 + :816 的题录行 + 实体面板):
-    # ①metadata.affiliations ②authors[].affiliation ③ner_lite 的 org 实体, 任一有即算有。
-    # 13563526 实证: 前两处都空, 但实体面板显示 "机构 Gyeongkuk National University",
-    # 质检却报"机构"缺失——就是漏了第③条。
-    if "机构" in miss:
-        in_ner = False
-        nfp = os.path.join(ner_root, "fds_extract", "ner_lite", doc, "ner_lite.json")
-        if os.path.isfile(nfp):
-            try:
-                recs = json.load(io.open(nfp, encoding="utf-8")).get("records") or []
-                in_ner = any(r.get("kind") == "org" for r in recs if isinstance(r, dict))
-            except Exception:
-                in_ner = False
-        if affiliation_present(m, 1 if in_ner else 0):
-            miss.remove("机构")
-    # 正文: 与查看器同口径(见 body_ok)
-    if not body_ok(doc, dd):
+    # 正文 / 引文句与脚注(二存一): 与查看器同口径, 由 presence 给状态
+    if pres.get("body") == MISSING:
         miss.append("正文")
-    # 引文句 / 脚注: 二存一
-    if all(_empty(m.get(k)) for k, _zh in QC_ONE_OF):
+    if pres.get("citation_spans") == MISSING:
         miss.append("引文句/脚注")
 
     if not miss:
-        return {"issues": [], "level": "", "label": "\u2714", "language": lang}
+        # 三类实体"Ner 从未跑过"不算缺项、也不算通过: 单列 warn(待定), 不进准确率分母
+        unk = [k for k in ("funding", "software", "datasets") if pres.get(k) == UNKNOWN]
+        if unk:
+            return {"issues": [], "level": "warn", "presence": pres,
+                    "label": u"? 待定 %d 类实体未检测" % len(unk), "language": lang}
+        return {"issues": [], "level": "", "presence": pres, "label": "\u2714", "language": lang}
     if _non_regular_article(dd, m):
-        return {"issues": miss, "level": "nonregular", "label": "◇ 非正规论文", "language": lang}
+        return {"issues": miss, "level": "nonregular", "presence": pres,
+                "label": "◇ 非正规论文", "language": lang}
     # 免卷期刊第三档(2026-11-17 用户拍板): 「국방과 보안」为国防部杂志型刊物, 按通卷
     # 编号, 原文整批不印卷期(2023-2025 连续区间 ~70 篇 + 页图目检实证, 同族 PDR/세종대
     # 系连投稿历程行也缺)。强结构证据 = 刊名匹配 + 出版年已由投稿历程脚注填出——
     # 证明确系该刊体例而非抽取失败。缺项仅限卷/期时不记 bad, 标 "novol"(GUI 紫标)。
     if set(miss) <= set((u"卷", u"期")) and _journal_value(m) in _NO_VOL_JOURNALS \
             and (m.get("year") or {}).get("value"):
-        return {"issues": miss, "level": "novol",
+        return {"issues": miss, "level": "novol", "presence": pres,
                 "label": u"◆ 免卷期刊(原文不印卷期)", "language": lang}
     head = "/".join(miss[:4]) + ("…" if len(miss) > 4 else "")
-    return {"issues": miss, "level": "bad",
+    return {"issues": miss, "level": "bad", "presence": pres,
             "label": "\u2718 %d 项 %s" % (len(miss), head), "language": lang}

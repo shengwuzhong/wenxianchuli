@@ -1393,11 +1393,12 @@ class LocalUnifiedSafetyTest(unittest.TestCase):
         self.assertEqual(html.count('<rect class="r cite-target"'), 3)
         for uid in ("u0_1", "u0_2", "u0_3"):
             self.assertIn('<rect class="r cite-target" data-u="%s"' % uid, html)
-        self.assertIn(".refs .mf[data-u]", html)
+        self.assertIn(".mf[data-u],.mf[data-bx]", html)   # 2026-11-26: 悬停面从 .refs 扩到全部 metadata 行(含字段级 box)
         self.assertIn("citeHover(mf,true)", html)
         self.assertIn("citeHover(mf,false)", html)
         self.assertIn(".r.cite-target.cite-on", html)
-        self.assertIn("r.classList.add('cite-on')", html)
+        self.assertIn("r.classList.toggle('cite-on',on)", html)
+        self.assertIn("function imgwSvg(sec)", html)        # 字段级定位要按 box 的页号取那一页的 svg
         self.assertIn('id="citepop"', html)
         self.assertIn('id="citesvg"', html)
         self.assertIn("cs.setAttribute('viewBox'", html)

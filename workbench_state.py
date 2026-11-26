@@ -771,15 +771,10 @@ def entity_paths(doc, zone):
 
 
 def entity_statuses(doc, zone):
-    """Return per-kind extraction status plus the evidence path.
-
-    ``absent_confirmed`` is intentionally conservative: it requires an existing
-    ner_lite audit with no network/parse failures. A missing product is
-    ``not_checked``, never "absent".
-    """
+    """三类实体状态；只有完整、当前输入的 LLM 审计才能证明“确认无”。"""
     product_fp, audit_fp = entity_paths(doc, zone)
     out = {k: {"status": "not_checked", "count": 0,
-               "reason": "未找到 ner_lite 产物", "evidence": product_fp}
+               "reason": "未找到实体产物", "evidence": product_fp}
            for k in ENTITY_KINDS}
     if not os.path.isfile(product_fp):
         return out
@@ -790,44 +785,68 @@ def entity_statuses(doc, zone):
     except Exception as e:
         for k in ENTITY_KINDS:
             out[k]["status"] = "extraction_failed"
-            out[k]["reason"] = "ner_lite.json 解析失败: %s" % str(e)[:80]
+            out[k]["reason"] = "实体产物解析失败: %s" % str(e)[:80]
         return out
+    try:
+        with open(audit_fp, encoding="utf-8") as fh:
+            audit = json.load(fh)
+    except Exception:
+        return out
+
+    # 旧产物没有输入指纹，不能用于证明当前 unified 上“无实体”。
+    from metapy.entity import input_fingerprint
+    try:
+        current_hash, pages = input_fingerprint(doc, zone.out)
+    except Exception as e:
+        for k in ENTITY_KINDS:
+            out[k]["reason"] = "无法核对 unified 输入: %s" % str(e)[:80]
+        return out
+    product_hash = (audit.get("provenance") or {}).get("unified_sha256")
+    if not pages or not product_hash or product_hash != current_hash:
+        reason = "unified 输入为空" if not pages else (
+            "产物输入已过期，需重跑实体阶段" if product_hash else "旧产物缺输入指纹，需重跑实体阶段")
+        for k in ENTITY_KINDS:
+            out[k]["reason"] = reason
+            out[k]["evidence"] = audit_fp
+        return out
+
     counts = {k: 0 for k in ENTITY_KINDS}
     for r in records:
-        k = r.get("kind")
-        if k in counts:
-            counts[k] += 1
-    audit = None
-    errors = 0
-    parse_fail = 0
-    if os.path.isfile(audit_fp):
-        try:
-            with open(audit_fp, encoding="utf-8") as fh:
-                audit = json.load(fh)
-            c = audit.get("counts") or {}
-            errors = int(c.get("errors_network") or 0)
-            parse_fail = int(c.get("dropped_parse_fail") or 0)
-        except Exception:
-            audit = None
+        if r.get("kind") in counts:
+            counts[r["kind"]] += 1
+    c = audit.get("counts") or {}
+    blocks = int(c.get("blocks") or 0)
+    errors = int(c.get("errors_network") or 0)
+    parse_fail = int(c.get("dropped_parse_fail") or 0)
+    anchor_miss = int(c.get("dropped_anchor_miss") or 0)
+    partial = bool(errors or parse_fail or anchor_miss or audit.get("kept_previous_product"))
     for k in ENTITY_KINDS:
-        if counts[k]:
+        if counts[k] and partial:
+            out[k] = {"status": "uncertain", "count": counts[k],
+                      "reason": "存在网络/解析/定位丢弃，结果不完整", "evidence": audit_fp}
+        elif counts[k]:
             out[k] = {"status": "present", "count": counts[k],
                       "reason": "已抽取", "evidence": product_fp}
-        elif audit is None:
+        elif not blocks:
             out[k] = {"status": "not_checked", "count": 0,
-                      "reason": "ner_lite 产物存在但缺少审计", "evidence": audit_fp}
-        elif errors or parse_fail:
+                      "reason": "实体输入块为 0，不能确认无", "evidence": audit_fp}
+        elif partial:
             out[k] = {"status": "extraction_failed", "count": 0,
-                      "reason": "网络/解析错误 %d/%d" % (errors, parse_fail),
+                      "reason": "网络/解析/定位丢弃 %d/%d/%d" % (errors, parse_fail, anchor_miss),
                       "evidence": audit_fp}
-        else:
+        elif audit.get("llm_completed") is True:
             out[k] = {"status": "absent_confirmed", "count": 0,
-                      "reason": "已检查，未发现该类实体", "evidence": audit_fp}
+                      "reason": "当前输入已完整检查，未发现该类实体", "evidence": audit_fp}
+        else:
+            out[k] = {"status": "not_checked", "count": 0,
+                      "reason": "仅规则检查或 LLM 未完整运行，不能确认无", "evidence": audit_fp}
     return out
 
 
 def entity_summary(doc, zone):
     st = entity_statuses(doc, zone)
+    if any(v["status"] == "uncertain" for v in st.values()):
+        return "待确认", st
     if any(v["status"] == "present" for v in st.values()):
         return "有", st
     if any(v["status"] == "extraction_failed" for v in st.values()):

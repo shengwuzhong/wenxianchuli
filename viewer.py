@@ -4,6 +4,7 @@
 不读取或改写 OCR 数据；pipeline.py 保留同名 re-export。
 """
 import os, re, io, json, html, hashlib
+import qc   # 公共判据(正文/机构三源)唯一实现处, 2026-11-17 收敛; 实体清单直接复用
 from pipeline_io import _cin, _fold_sym, _gdice, _iou
 
 NS = {"Section-header":"sec","Text":"txt","Footnote":"ftn","Picture":"pic","Caption":"cap",
@@ -172,9 +173,9 @@ def _blk_html(t):
     return e.replace("\n", "<br/>").replace("\ufffd", '<span class="bad">\ufffd</span>')
 
 
-_CMP_DOT = {"mineru": "m", "dots": "d", "paddle": "p", "ndl": "n", "pdf_text": "t"}
+_CMP_DOT = {"mineru": "m", "dots": "d", "paddle": "p", "pdf_text": "t"}
 _CMP_CN = {"mineru": "MinerU", "dots": "dots.ocr", "paddle": "PaddleOCR",
-           "ndl": "NDLOCR-Lite", "pdf_text": "PDF 文本层"}
+           "pdf_text": "PDF 文本层"}
 
 def _cmp_preview(t, limit=240):
     """遮罩内的块文本预览: 表格块渲染清洗后的真表格(深色遮罩样式), 纯文本走 _blk_html(公式/sub/sup)。"""
@@ -374,6 +375,15 @@ section{margin:20px 0}h2{font-size:15px;color:#374151;border-left:4px solid #256
 .mfh{font-size:11px;color:#6b7280;font-weight:bold;margin:6px 0 3px;border-top:1px solid #e5e7eb;padding-top:5px}
 .mfg:first-child .mfh{border-top:none;margin-top:0;padding-top:0}
 .mf{padding:3px 6px;margin:2px 0;border-radius:5px;cursor:pointer;background:#fafafa;border-left:3px solid #e5e7eb}
+.mf .esl{color:#6b7280;font-size:11px}
+.ck{display:inline-block;border-radius:5px;padding:1px 7px;margin:2px 3px 2px 0;font-size:11px;font-weight:600}
+.ck.ok{background:#e4f6ef;color:#087b5c}.ck.no{background:#fdebec;color:#bd353d}
+.ck.abs{background:#fef3c7;color:#92400e}.ck.unk{background:#f1f5f9;color:#64748b}
+.ckl{font-size:10px;color:#9aa6b8;margin-left:8px}
+.mf.supp{background:#fbfbfd;border-left:3px dashed #d8dbe6;font-size:11.5px;color:#4b5563}
+.msup,.mauto{display:inline-block;font-size:10px;border-radius:4px;padding:0 5px;margin-right:4px}
+.msup{background:#eef2ff;color:#4338ca}.mauto{background:#fef3c7;color:#92400e}
+.ckg{font-size:10px;color:#9aa6b8;margin:0 2px 0 10px;font-weight:700}
 .mfdrawer{background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;padding:6px 8px;font-size:11px;line-height:1.55;max-height:300px;overflow:auto}
 .mfdrawer .mfpane{border-bottom:1px dashed #e2e8f0;padding:3px 0}
 .mfdrawer .mfpane:last-child{border-bottom:0}
@@ -596,11 +606,44 @@ function showPinned(){if(!gpin)return;hideAllMasks();var eye=document.querySelec
  if(eye){fillMasks(gpin,eye.closest('section'));eye.classList.add('pin');}}
 function scheduleHide(){if(ghide)clearTimeout(ghide);
  ghide=setTimeout(function(){if(gpin)showPinned();else hideAllMasks();},250);}
+function imgwSvg(sec){var w=sec&&sec.querySelector('.imgw');return w?w.querySelector('svg'):null;}
+function citePop(img,vb,x0,y0,x1,y1,x,y,w,h,label){
+ var cs=document.getElementById('citesvg');
+ cs.setAttribute('viewBox',[x0,y0,x1-x0,y1-y0].join(' '));
+ cs.innerHTML='<image href="'+img.getAttribute('src')+'" x="0" y="0" width="'+vb.width+'" height="'+vb.height+'"/>'
+   +'<rect class="cpbox" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"/>';
+ document.getElementById('citepoptitle').textContent='原图块定位 · '+(label||'');
+ document.getElementById('citepop').style.display='block';
+}
 function citeHover(mf,on){
  var sec=mf.closest('section');
+ var pop=document.getElementById('citepop');
+ var fb=mf.dataset.bx?mf.dataset.bx.split(',').map(Number):null;
+ var fieldBox=(fb&&fb.length===5&&fb.every(function(v){return isFinite(v);}))?fb:null;
+ if(fieldBox){
+  /* 字段级: box 自带页号, 可能不在当前页, 直接去那一页取 */
+  var fsec=document.getElementById('p'+fieldBox[0]);
+  if(!fsec){if(pop)pop.style.display='none';return;}
+  var fsvg=imgwSvg(fsec);if(!fsvg){if(pop)pop.style.display='none';return;}
+  var fvb=fsvg.viewBox.baseVal;
+  var bx=fieldBox[1],by=fieldBox[2];
+  var bw=Math.max(2,fieldBox[3]-fieldBox[1]),bh=Math.max(2,fieldBox[4]-fieldBox[2]);
+  var rr=fsec.querySelector('rect.cite-target[data-bx="'+mf.dataset.bx+'"]');
+  if(!rr){rr=document.createElementNS('http://www.w3.org/2000/svg','rect');
+   rr.setAttribute('class','r cite-target');rr.setAttribute('data-u',mf.dataset.u||'');
+   rr.setAttribute('data-bx',mf.dataset.bx);
+   rr.setAttribute('x',bx);rr.setAttribute('y',by);rr.setAttribute('width',bw);rr.setAttribute('height',bh);
+   fsvg.appendChild(rr);}
+  rr.classList.toggle('cite-on',on);
+  if(!on){if(pop)pop.style.display='none';return;}
+  var fimg=fsec.querySelector('.imgw img');if(!fimg||!pop)return;
+  var fp=60;
+  citePop(fimg,fvb,Math.max(0,bx-fp),Math.max(0,by-fp),
+   Math.min(fvb.width,bx+bw+fp),Math.min(fvb.height,by+bh+fp),bx,by,bw,bh,mf.dataset.u);
+  return;
+ }
  var target=mf.dataset.e ? 'rect.cite-target[data-e="'+mf.dataset.e+'"]' : 'rect.cite-target[data-u="'+mf.dataset.u+'"]';
  sec.querySelectorAll(target).forEach(function(r){r.classList.toggle('cite-on',on);});
- var pop=document.getElementById('citepop');
  if(!on){if(pop)pop.style.display='none';return;}
  var r=sec.querySelector(target);
  if(!r||!pop)return;
@@ -611,20 +654,18 @@ function citeHover(mf,on){
  var x1=Math.min(vb.width,x+w+pad),y1=Math.min(vb.height,y+h+pad);
  var img=sec.querySelector('.imgw img');
  if(!img)return;
- var cs=document.getElementById('citesvg');
- cs.setAttribute('viewBox',[x0,y0,x1-x0,y1-y0].join(' '));
- cs.innerHTML='<image href="'+img.getAttribute('src')+'" x="0" y="0" width="'+vb.width+'" height="'+vb.height+'"/>'
-   +'<rect class="cpbox" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"/>';
- document.getElementById('citepoptitle').textContent='原图块定位 · '+mf.dataset.u;
- pop.style.display='block';
+ citePop(img,vb,x0,y0,x1,y1,x,y,w,h,mf.dataset.u);
 }
+var citeKey=null;   /* 同一行内移动不重复重建原图弹层 */
 document.addEventListener('mouseover',function(e){
- var mf=e.target.closest?e.target.closest('.refs .mf[data-u]'):null;
- if(mf)citeHover(mf,true);
+ var mf=e.target.closest?e.target.closest('.mf[data-u],.mf[data-bx]'):null;
+ if(!mf)return;
+ var k=(mf.dataset.e||mf.dataset.u||'')+'|'+(mf.dataset.bx||'');
+ if(k!==citeKey){citeKey=k;citeHover(mf,true);}
 });
 document.addEventListener('mouseout',function(e){
- var mf=e.target.closest?e.target.closest('.refs .mf[data-u]'):null;
- if(mf&&(!e.relatedTarget||!mf.contains(e.relatedTarget)))citeHover(mf,false);
+ var mf=e.target.closest?e.target.closest('.mf[data-u],.mf[data-bx]'):null;
+ if(mf&&(!e.relatedTarget||!mf.contains(e.relatedTarget))){citeKey=null;citeHover(mf,false);}
 });
 /* refs 导出(2026-11-13 T-20261113-TRAE-REFS-EXPORT): 纯前端，CSV/BibTeX，无后端接口 */
 /* 模板是普通 Python 字符串(非 raw)，反斜杠/换行会被吃掉，故统一用 fromCharCode 常量 */
@@ -727,6 +768,21 @@ function jumpToUid(uid){
 document.addEventListener('click',function(e){
  var mf=e.target.closest?e.target.closest('.mf'):null;if(!mf)return;
  document.querySelectorAll('.mfdrawer').forEach(function(d){d.remove();});
+ if(mf.dataset.bx){/* 字段级定位优先于整块: 合并块里的单条作者/单个机构只框自己那一行 */
+  var fb=mf.dataset.bx.split(',').map(Number);
+  if(fb.length===5&&fb.every(function(v){return isFinite(v);})){
+   var fsec=document.getElementById('p'+fb[0]),fsvg=imgwSvg(fsec);
+   if(fsvg){
+    var fr=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    fr.setAttribute('class','r umb flash');fr.setAttribute('data-bx',mf.dataset.bx);
+    fr.setAttribute('x',fb[1]);fr.setAttribute('y',fb[2]);
+    fr.setAttribute('width',Math.max(2,fb[3]-fb[1]));fr.setAttribute('height',Math.max(2,fb[4]-fb[2]));
+    fsvg.appendChild(fr);
+    fsec.scrollIntoView({block:'center'});
+    var _iw=fsec.querySelector('.imgw');
+    if(_iw)_iw.scrollTop=Math.max(0,(fb[2]+fb[4])/2-_iw.clientHeight/2);
+    setTimeout(function(){if(fr.parentNode)fr.parentNode.removeChild(fr);},1600);
+    return;}}}
  if(mf.dataset.u){var sec=mf.closest('section');
   var eye=sec.querySelector('.eye[data-g="'+mf.dataset.u+'"]');
   if(eye){gpin=(gpin===mf.dataset.u)?null:mf.dataset.u;if(gpin)showPinned();else hideAllMasks();
@@ -1177,6 +1233,79 @@ def _unified_group_panes(u, chs):
 
 
 
+def _meta_evidence_finder(unified_pages):
+    """题录字段 -> 原文块 uid 的回找器(2026-11-26 移植上游 11-18)。
+
+    抽取器给的 uid 只覆盖"字段由某块直接抽出"的情形; 合并块/竖排重排/规范化之后
+    常有字段有值却没 uid(查看器里点了没反应的死行)。这里按文本在 unified 里反查:
+    全角半角与标点先 fold 掉再比, 长值用 12 字滑窗按 85% 命中率判同。
+    返回 find(value, page=None) -> uid; find.span 处理页码这类 "400-404" 的区间值。
+    """
+    import unicodedata
+    blocks = []
+
+    def fold(value):
+        value = unicodedata.normalize("NFKD", str(value or "").lower())
+        value = "".join(c for c in value if not unicodedata.combining(c))
+        return re.sub(r"[\W_]+", "", value, flags=re.UNICODE)
+
+    for pno, units in (unified_pages or {}).items():
+        for u in units or []:
+            text = (u.get("main_text") or "").strip()
+            if u.get("uid") and text:
+                blocks.append({"uid": u["uid"], "page": pno + 1, "text": fold(text),
+                               "raw": text, "type": u.get("type")})
+    if not blocks:
+        return None
+
+    def find(value, page=None):
+        needle = fold(value)
+        if len(needle) < 4:
+            return None
+        ordered = sorted(blocks, key=lambda b: 0 if page and b["page"] == page else 1)
+        needles = [needle]
+        if ":" in str(value or ""):
+            tail = fold(str(value).split(":", 1)[1])
+            if len(tail) >= 4 and tail != needle:
+                needles.append(tail)
+        for b in ordered:
+            if any(n in b["text"] for n in needles):
+                return b["uid"]
+        if len(needle) <= 16:
+            prefix = needle[:12]
+            for b in ordered:
+                if prefix in b["text"]:
+                    return b["uid"]
+            return None
+        width = 12
+        windows = [needle[i:i + width] for i in range(len(needle) - width + 1)]
+        for b in ordered:
+            hits = sum(1 for w in windows if w in b["text"])
+            if hits / float(len(windows)) >= 0.85:
+                return b["uid"]
+        return None
+
+    def span(value):
+        direct = find(value)
+        if direct:
+            return direct
+        m = re.fullmatch(r"\s*(\d+)\s*[-–—]\s*(\d+)\s*", str(value or ""))
+        if not m:
+            return None
+        start = m.group(1)
+        for b in blocks:
+            if b["page"] == 1 and b["text"] == start:
+                return b["uid"]
+        for b in blocks:
+            if b["page"] == 1 and len(b["raw"]) <= 100 \
+                    and re.search(r"(?<!\d)%s(?!\d)" % re.escape(start), b["raw"]):
+                return b["uid"]
+        return None
+
+    find.span = span
+    return find
+
+
 def _evidence_key(kind, item):
     text = item.get("raw") or item.get("sentence") or item.get("title") or ""
     return hashlib.sha256((kind + "\0" + text).encode("utf-8")).hexdigest()[:16]
@@ -1501,9 +1630,145 @@ def _meta_longtext(text, limit, esc):
             '<div class="mft">%s</div></details>' % (esc(text[:limit]), len(text), esc(text)))
 
 
-def _meta_cell(meta, pno, audit=None, choices=None):
+# ==================== ner_lite 实体(2026-11-26 从上游移植) ====================
+
+_NER_KIND_ZH = {"funding": u"基金", "software": u"软件", "dataset": u"数据集", "org": u"机构"}
+_ANN_ZH = {"multi_block": u"多块", "multi_occurrence": u"块内多次", "extended": u"已外延",
+           "cross_block": u"跨块", "mention_in_biblio_footnote": u"著录脚注提及"}
+
+
+def ner_lite_path(doc_dir, out_root=None):
+    """ner_lite 产物路径(唯一实现在 qc.ner_lite_file: 嵌套优先、扁平兜底)。
+    保留本别名以免调用方到处 import qc; 解析规则只有一份。"""
+    return qc.ner_lite_path(doc_dir, out_root)
+
+
+def _load_ner_lite(out_fp):
+    """读 ner_lite 实体, 索引 {页1基: {uid: [条目]}}。文件缺失/损坏 = 无实体(None)。"""
+    doc_dir = os.path.dirname(os.path.abspath(out_fp))
+    recs = qc.ner_lite_records_at(doc_dir)
+    idx = {}
+    for r in recs:
+        for loc in r.get("locations") or []:
+            for s in loc.get("segments") or []:
+                if not s.get("uid"):
+                    continue
+                idx.setdefault(s.get("page"), {}).setdefault(s["uid"], []).append({
+                    "kind": r.get("kind"), "name": r.get("name_model"),
+                    "slice": s.get("slice"), "ann": r.get("annotations") or []})
+    return idx or None
+
+
+def _entity_cell(by_uid):
+    """ner_lite 实体面板: kind 徽标 + 名称 + 原文切片 + 批注; 行点击沿用 .mf[data-u] 定位闪块。"""
+    if not by_uid:
+        return ""
+    esc = lambda s: html.escape(str(s if s is not None else ""), quote=False)
+    rows = []
+    for uid, items in sorted(by_uid.items(), key=lambda kv: str(kv[0])):
+        for it in items:
+            ann = u"".join('<span class="mftag">%s</span>' % esc(_ANN_ZH.get(a, a))
+                           for a in it["ann"])
+            inner = ("<b>%s</b> %s <span class=\"esl\">%s</span>%s"
+                     % (esc(_NER_KIND_ZH.get(it["kind"], it["kind"])),
+                        esc(it["name"]), esc((it["slice"] or u"")[:80]), ann))
+            rows.append('<div class="mf mid" data-u="%s">%s%s</div>'
+                        % (html.escape(str(uid), quote=True), '<i class="md"></i>', inner))
+    if not rows:
+        return ""
+    return (u'<div class="pane meta ent"><div class="ptitle src">ner_lite 实体'
+            u'（本页 · 点击行=定位源块）</div>%s</div>' % u"".join(rows))
+
+
+def _entity_counts(ents):
+    """实体清单用: {kind: 条数}。"""
+    c = {}
+    for _pg in (ents or {}).values():
+        for _items in _pg.values():
+            for _it in _items:
+                c[_it.get("kind")] = c.get(_it.get("kind"), 0) + 1
+    return c
+
+
+def _meta_checklist(meta, ents, body_chars, presence=None):
+    """16 类实体清单(2026-11-26 从上游移植): 分组一眼看全抽出/未抽。
+
+    有 presence(qc.presence_of)时按四态出标记: ✓有 / ○原文献无 / ✗未抽到 / ?未检测;
+    无 presence 时退回旧的 ✓/✗ 二态(兼容旧调用与归档预览)。
+    口径全部取自 qc, 本函数不做第二套判断。
+    """
+    has = lambda v: bool(v and str(v).strip())
+    kinds = _entity_counts(ents)
+
+    if presence:
+        P, A, M, U = qc.PRESENT, qc.ABSENT, qc.MISSING, qc.UNKNOWN
+        # 脚注与引文句是两套引证体系(二存一): 用引文句时, 脚注"原文无"是正常体例
+        foot = P if meta.get("footnote_refs") else (
+            A if presence.get("citation_spans") == P else presence.get("citation_spans", M))
+        items = [
+            ("题录", [("标题", presence.get("title")), ("作者", presence.get("authors")),
+                      ("机构", presence.get("affiliations"))]),
+            ("来源", [("期刊", presence.get("journal")), ("出版年", presence.get("year")),
+                      ("卷", presence.get("volume")), ("期", presence.get("issue")),
+                      ("页码", presence.get("pages"))]),
+            ("内容", [("关键词", presence.get("keywords")), ("摘要", presence.get("abstract")),
+                      ("正文", presence.get("body"))]),
+            ("引证", [("脚注", foot), ("引文句", presence.get("citation_spans"))]),
+            ("文献", [("参考文献", presence.get("references"))]),
+            ("实体", [("基金", presence.get("funding")), ("研究软件", presence.get("software")),
+                      ("科学数据集", presence.get("datasets"))]),
+        ]
+        cells = ""
+        for gname, grp in items:
+            cells += '<span class="ckg">%s</span>' % gname
+            cells += "".join('<span class="ck %s" title="%s">%s %s</span>'
+                             % (viewer_state_cls(st), qc.PRESENCE_ZH.get(st, ""),
+                                qc.PRESENCE_MARK.get(st, u"?"), name)
+                             for name, st in grp)
+        return cells
+
+    groups = [
+        ("题录", [("标题", has((meta.get("title") or {}).get("value"))),
+                  ("作者", bool(meta.get("authors"))),
+                  ("机构", qc.affiliation_present(meta, kinds.get("org", 0)))]),
+        ("来源", [("期刊", has((meta.get("journal") or {}).get("value"))),
+                  ("出版年", has((meta.get("year") or {}).get("value"))),
+                  ("卷", has((meta.get("volume") or {}).get("value"))),
+                  ("期", has((meta.get("issue") or {}).get("value"))),
+                  ("页码", has((meta.get("pages") or {}).get("value")))]),
+        ("内容", [("关键词", bool(meta.get("keywords") or meta.get("keywords_lines"))),
+                  ("摘要", has((meta.get("abstract") or {}).get("value"))),
+                  ("正文", body_chars >= 500)]),
+        ("引证", [("脚注", bool(meta.get("footnote_refs"))),
+                  ("引文句", bool(meta.get("citation_spans")))]),
+        ("文献", [("参考文献", bool(meta.get("references")))]),
+        ("实体", [("基金", kinds.get("funding", 0) > 0),
+                  ("研究软件", kinds.get("software", 0) > 0),
+                  ("科学数据集", kinds.get("dataset", 0) > 0)]),
+    ]
+    cells = ""
+    for gname, items in groups:
+        cells += '<span class="ckg">%s</span>' % gname
+        cells += "".join('<span class="ck %s">%s %s</span>'
+                         % ("ok" if ok else "no", u"✓" if ok else u"✗", name)
+                         for name, ok in items)
+    return cells
+
+
+def viewer_state_cls(state):
+    return {qc.PRESENT: "ok", qc.ABSENT: "abs", qc.MISSING: "no"}.get(state, "unk")
+
+
+def viewer_state_mark(state):
+    return qc.PRESENCE_MARK.get(state, u"?")
+
+
+def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
     """metadata 面板(方案A): 只列落在本页(pno, 1 基)的字段——原图×本页字段对照。
     每行 lv 色条=置信, data-u=unified uid(点击钉住该块的证据遮罩/闪共识框)。
+    evidence=_meta_evidence_finder 的结果: 字段没 uid 时按文本回找块;
+    data-bx=[页0起,x1,y1,x2,y2] 时点击/悬停定位到**该字段自己的行**(如合并块内的单条作者),
+    优先于整块定位。
     组: 题录(标题/作者/机构) → 摘要(折叠全文) → 文献(表格行 + 本页编号连续徽标)。
     §38 双读: review_comment 与编号连续徽标(L1)取自 audit sidecar(按 uid join, 产品 meta 只有 level/source)。
     批次4d: choices(out_llm_trial/_choice.json)=双渠道人工选择, 文献行尾回显徽标; 匹配优先级
@@ -1517,14 +1782,20 @@ def _meta_cell(meta, pno, audit=None, choices=None):
     lab_ftn = u"本页脚注 · 脚注" if ja else u"本页脚注"
     grp = []
 
-    def row(lv, uid, inner):
-        return ('<div class="mf %s" data-u="%s">%s</div>'
-                % (lv, html.escape(str(uid or ""), quote=True), inner))
+    def row(lv, uid, inner, box=None):
+        u = ' data-u="%s"' % html.escape(str(uid or ""), quote=True) if uid else ""
+        b = ' data-bx="%s"' % html.escape(",".join(str(float(x)) for x in box), quote=True) \
+            if box and len(box) == 5 else ""
+        return '<div class="mf %s"%s%s>%s</div>' % (lv, u, b, inner)
 
     def dot(lv):
         return '<i class="md"></i>'
 
     esc = lambda s: html.escape(str(s if s is not None else ""), quote=False)
+
+    def _uid(value, current=None, page=None):
+        """字段 uid 优先; 没有就按文本回找, 让"有值但没锚"的行也能点。"""
+        return current or (evidence(value, page) if evidence else None)
     # 批次4d 双渠道选择映射(raw_head 优先, uid/index 兜底)
     ch_by_rh, ch_by_uid, ch_by_idx = {}, {}, {}
     for c in (choices or []):
@@ -1534,31 +1805,36 @@ def _meta_cell(meta, pno, audit=None, choices=None):
     # —— 题录 ——
     t = meta.get("title") or {}
     if t.get("value") and (t.get("page") or 1) == pno:
-        grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"), t.get("uid"),
+        grp.append(("题录", row((t.get("confidence") or {}).get("level", "mid"),
+                                 _uid(t["value"], t.get("uid"), pno),
                                  dot(0) + "<b>%s</b> " % L["title"] + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value") and (te.get("page") or 1) == pno:
-        grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"), te.get("uid"),
+        grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"),
+                                 _uid(te["value"], te.get("uid"), pno),
                                  dot(0) + "<b>%s</b> " % L["title_en"] + _wbadge(W.get("title_en"))
                                  + esc(te["value"]))))
     aus = [a for a in (meta.get("authors") or []) if (a.get("page") or 1) == pno]
-    if aus:
-        rows = []
-        for a in aus:
-            nm = a.get("name") or ""
-            if a.get("roman"):
-                nm += " (%s)" % a["roman"]
-            if a.get("role"):
-                nm += " [%s]" % a["role"]
-            af = a.get("affiliation") or ""
-            rows.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(af)))
-        grp.append(("题录", row("mid", aus[0].get("uid"),
-                                 dot(0) + "<b>%s</b>" % L["authors"] + _wbadge(W.get("authors"))
-                                 + "<table>%s</table>" % "".join(rows))))
+    for _ai, a in enumerate(aus):
+        nm = a.get("name") or ""
+        if a.get("roman"):
+            nm += " (%s)" % a["roman"]
+        if a.get("role"):
+            nm += " [%s]" % a["role"]
+        af = a.get("affiliation") or ""
+        _ab = a.get("box") or []
+        _abox = [(a.get("page") or pno) - 1] + list(_ab) if len(_ab) == 4 else None
+        # 一人一行: 合并块里每位作者各带自己的 box, 悬停/点击定位到自己那行(而不是整块)
+        grp.append(("题录", row("mid", _uid(a.get("name"), a.get("uid"), pno),
+                                 dot(0) + "<b>%s</b>" % L["authors"]
+                                 + (_wbadge(W.get("authors")) if _ai == 0 else "")
+                                 + "<table><tr><td>%s</td><td>%s</td></tr></table>" % (esc(nm), esc(af)),
+                                 box=_abox)))
     affs = meta.get("affiliations") or []
-    if pno == 1 and affs:
-        grp.append(("题录", row("mid", None, dot(0) + "<b>%s</b> " % L["affiliations"]
-                                 + _meta_longtext(" / ".join(affs), 110, esc))))
+    if pno == 1:
+        for aff in affs:
+            grp.append(("题录", row("mid", _uid(aff),
+                                     dot(0) + "<b>%s</b> " % L["affiliations"] + esc(aff))))
     # 字段有值也不代表抽对: 作者 0 人(本页无行可挂)单独出一行“待复核”
     if pno == 1 and W.get("authors") and not (meta.get("authors") or []):
         grp.append(("题录", row("warn", None, dot(0) + "<b>%s</b> " % L["authors"]
@@ -1568,18 +1844,31 @@ def _meta_cell(meta, pno, audit=None, choices=None):
     if pno == 1 and W.get("abstract") and not str((meta.get("abstract") or {}).get("value") or "").strip():
         grp.append(("摘要", row("warn", None, dot(0) + "<b>%s</b> " % L["abstract"]
                                  + _wbadge(W["abstract"]))))
+    _abm = meta.get("abstract") or {}
+    _ab_fb = bool(_abm.get("fallback")) or \
+        ((_abm.get("confidence") or {}).get("source") == "abstract_en")
     for k, lab in (("abstract", L["abstract"]), ("abstract_en", L["abstract_en"])):
         f = meta.get(k) or {}
         if f.get("value") and (f.get("page") or 1) == pno:
+            if k == "abstract" and _ab_fb:
+                # 英文顶替: 主项写"原文献无", 不把英文摆到原文摘要的位置
+                grp.append(("摘要", row("supp", None,
+                                        dot(0) + "<b>%s</b> " % lab
+                                        + '<span class="mftag">原文献无</span>'
+                                        + '<span class="mfwnote">原文仅提供英文摘要，见下方补充</span>')))
+                continue
             v = f["value"]
-            inner = dot(0) + "<b>%s</b>" % lab + _wbadge(W.get(k)) + " "
+            inner = dot(0) + ("<b>%s</b>" % lab if k != "abstract_en"
+                              else '<span class="msup">补充</span> <b>%s</b>' % lab) \
+                + _wbadge(W.get(k)) + " "
             if len(v) > 140:
                 inner += ('<details class="mfd"><summary>%s…(全文 %d 字)</summary>'
                           '<div class="mft">%s</div></details>' % (_texesc(v[:140]), len(v), _texesc(v)))
             else:
                 inner += _texesc(v)
             grp.append(("摘要", row((f.get("confidence") or {}).get("level", "mid"),
-                                    (f.get("confidence") or {}).get("uid_head"), inner)))
+                                    _uid(v, (f.get("confidence") or {}).get("uid_head"),
+                                         f.get("page") or pno), inner)))
     # —— 文献(本页条目) + 脚注引文(本页, --stage frefs 独立键 footnote_refs) ——
     def _raw_head(s):
         from metapy.common import RAW_HEAD_LEN, _foldv
@@ -1741,10 +2030,15 @@ def _meta_cell(meta, pno, audit=None, choices=None):
            '<div class="mfw">%s</div><div class="pmask"></div></div>' % "".join(out)
 
 
-def _meta_overview(meta, audit=None):
-    """metadata 总览横带(只挂第 1 页 section): 全部抽取字段一览——题录/来源(期刊年卷期页)/关键词/
-    摘要(折叠全文)/三类大列表计数(refs/frefs/cspan 全库分布+徽标, 不展开, 明细在每页横带)。
-    有 uid 的字段行保留 data-u, 点击=钉第 1 页该块证据(与每页横带同一机制)。"""
+def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, presence=None):
+    """metadata 总览横带(只挂第 1 页 section): 16 类实体清单 + 全部抽取字段一览——题录/来源
+    (期刊年卷期页)/关键词/摘要(折叠全文)/三类大列表计数(refs/frefs/cspan 全库分布+徽标,
+    不展开, 明细在每页横带)。
+
+    2026-11-26 移植上游: 首行加「实体清单」(16 类 ✓/✗), ents=ner_lite 索引、body_chars=正文
+    总字符(qc.body_text_chars 同口径)。清单只回答"有没有", 不回答"对不对"——后者归 qc 三态。
+    有 uid 的字段行保留 data-u, 点击=钉第 1 页该块证据(与每页横带同一机制);
+    evidence 在字段没 uid 时按文本回找(卷/期/页这类常由合并块或规范化产出, 原先点了没反应)。"""
     import collections
     if not meta:
         return ""
@@ -1753,12 +2047,19 @@ def _meta_overview(meta, audit=None):
     W = _meta_warnings(meta, ja)
     esc = lambda s: html.escape(str(s if s is not None else ""), quote=False)
 
-    def row(lv, uid, inner):
+    def row(lv, uid, inner, box=None):
         u = ' data-u="%s"' % html.escape(str(uid), quote=True) if uid else ""
-        return '<div class="mf %s"%s>%s</div>' % (lv, u, inner)
+        b = ' data-bx="%s"' % html.escape(",".join(str(float(x)) for x in box), quote=True) \
+            if box and len(box) == 5 else ""
+        return '<div class="mf %s"%s%s>%s</div>' % (lv, u, b, inner)
 
     def dot():
         return '<i class="md"></i>'
+
+    def _uid(value, current=None, page=1):
+        """总览带挂在第 1 页: 字段本来就有 uid 的照旧(跨页也能点, 点击走 jumpToUid 翻页),
+        没有时按文本回找, 优先第 1 页的块。"""
+        return current or (evidence(value, page) if evidence else None)
 
     def dist_text(cnt):
         return " / ".join("%s %d" % (k, cnt[k]) for k in ("high", "mid", "low") if cnt.get(k))
@@ -1768,11 +2069,19 @@ def _meta_overview(meta, audit=None):
         return "第 %d-%d 页" % (ps[0], ps[-1]) if ps else ""
 
     grp = []
+    # —— 16 类实体清单(2026-11-26 移植上游): 一眼看全 抽出/未抽, 口径与 qc 一致 ——
+    grp.append(("实体清单", row("mid", None,
+                                dot() + "<b>实体清单</b> " + _meta_checklist(meta, ents, body_chars,
+                                                                            presence=presence)
+                                + (u'<span class="ckl">✓有 ○原文献无 ✗未抽到 ?未检测'
+                                   u'(不计准确率: ○ 与 ?)</span>' if presence else ""))))
     # —— 题录 ——
     def _p1_uid(f):
-        """字段 evidence 在第 1 页才给 data-u(点击钉证据); 否则 None——跨页 uid 在首页
-        section 里无对应眼/共识框, 点了没反应, 不如不给。"""
-        return f.get("uid") if (f.get("page") or 1) == 1 else None
+        """字段 evidence 在第 1 页才给锚(点击钉证据); 跨页字段维持原口径不给——
+        首页 section 里没有它的眼/共识框, 钉不住, 不如不给。"""
+        if (f.get("page") or 1) == 1:
+            return _uid(f.get("value"), f.get("uid"), 1)
+        return None
 
     def _pg_hint(f):
         return "" if (f.get("page") or 1) == 1 else '<span class="mftag">证据在第 %d 页</span>' % f["page"]
@@ -1783,67 +2092,125 @@ def _meta_overview(meta, audit=None):
                                  dot() + "<b>%s</b> " % L["title"] + _pg_hint(t) + esc(t["value"]))))
     te = meta.get("title_en") or {}
     if te.get("value"):
-        grp.append(("题录", row((te.get("confidence") or {}).get("level", "mid"), _p1_uid(te),
-                                 dot() + "<b>%s</b>" % L["title_en"] + _wbadge(W.get("title_en")) + " "
-                                 + _pg_hint(te) + esc(te["value"]))))
+        # 2026-11-26 用户定: 英文是补充项, 不与被抽语种题名平级 —— 弱化成可折叠补充行
+        grp.append(("题录", row("supp", _p1_uid(te),
+                                 dot() + '<span class="msup">补充</span> <b>%s</b>' % L["title_en"]
+                                 + _wbadge(W.get("title_en")) + " " + _pg_hint(te)
+                                 + _meta_longtext(te["value"], 80, esc))))
     aus = meta.get("authors") or []
-    if aus:
-        trs = []
-        for a in aus:
-            nm = a.get("name") or ""
-            if a.get("roman"):
-                nm += " (%s)" % a["roman"]
-            if a.get("role"):
-                nm += " [%s]" % a["role"]
-            trs.append("<tr><td>%s</td><td>%s</td></tr>" % (esc(nm), esc(a.get("affiliation") or "")))
-        grp.append(("题录", row("mid", aus[0].get("uid"),
-                                 dot() + "<b>%s %d 人</b>" % (L["authors"], len(aus)) + _wbadge(W.get("authors"))
-                                 + "<table>%s</table>" % "".join(trs))))
-    elif W.get("authors"):
+    for _ai, a in enumerate(aus):
+        nm = a.get("name") or ""
+        if a.get("roman"):
+            nm += " (%s)" % a["roman"]
+        if a.get("role"):
+            nm += " [%s]" % a["role"]
+        _ab = a.get("box") or []
+        _abox = [(a.get("page") or 1) - 1] + list(_ab) if len(_ab) == 4 else None
+        # 一人一行(合并块里整块 uid 相同, 只有 box 能区分是谁那行)
+        grp.append(("题录", row("mid", _uid(a.get("name"), a.get("uid"), a.get("page") or 1),
+                                 dot() + "<b>%s</b>" % (L["authors"] if _ai else
+                                                        "%s %d 人" % (L["authors"], len(aus)))
+                                 + (_wbadge(W.get("authors")) if _ai == 0 else "")
+                                 + "<table><tr><td>%s</td><td>%s</td></tr></table>"
+                                 % (esc(nm), esc(a.get("affiliation") or "")), box=_abox)))
+    if not aus and W.get("authors"):
         grp.append(("题录", row("warn", None, dot() + "<b>%s</b> " % L["authors"] + _wbadge(W["authors"]))))
     affs = meta.get("affiliations") or []
-    if affs:
-        grp.append(("题录", row("mid", None, dot() + "<b>%s %d 个</b> " % (L["affiliations"], len(affs))
-                                 + _meta_longtext(" / ".join(affs), 160, esc))))
+    for aff in affs:
+        grp.append(("题录", row("mid", _uid(aff), dot() + "<b>%s</b> " % L["affiliations"] + esc(aff))))
     # —— 来源(--stage issue: 本篇期刊/年/卷/期/页) ——
+    def _source_uid(k, f):
+        if f.get("uid"):
+            return f["uid"]
+        if k == "pages" and evidence is not None and hasattr(evidence, "span"):
+            return evidence.span(f.get("value"))
+        return _uid(f.get("value"), None, f.get("page") or 1)
+
     for k in ("journal", "journal_en", "year", "volume", "issue", "pages"):
         f = meta.get(k) or {}
         if f.get("value") is not None:
-            grp.append(("来源", row((f.get("confidence") or {}).get("level", "mid"), None,
+            grp.append(("来源", row((f.get("confidence") or {}).get("level", "mid"),
+                                     _source_uid(k, f),
                                      dot() + "<b>%s</b> %s" % (L[k], esc(f["value"])))))
     # —— 关键词(韩/英双字段, 2026-11-09 用户拍板: 有双板的都提取) ——
     # 行带 evidence uid(audit.issue.keywords.source*): 点击=跳到原文关键词行所在块并橙框闪烁。
     kw_src = (((audit or {}).get("issue") or {}).get("keywords") or {})
+    kw_lines = meta.get("keywords_lines") or []
+
+    def _kw_raw(english):
+        """keywords_lines 里挑出对应语种那一行, 用它回找块(整串 join 太长, 滑窗命中率反而低)。"""
+        for line in kw_lines:
+            if bool(re.match(r"(?i)\s*key[-\s]*words?\b", line)) == english:
+                return line
+        return kw_lines[0] if kw_lines else ""
+
     kws = meta.get("keywords") or []
-    if kws:
-        grp.append(("关键词", row("mid", (kw_src.get("source") or {}).get("uid"),
+    kws_en = meta.get("keywords_en") or []
+    kw_auto = meta.get("keywords_source") == "auto"
+    kw_state = (presence or {}).get("keywords") or (qc.PRESENT if (kws and not kw_auto)
+                                                    else qc.MISSING)
+    if kw_state == qc.PRESENT and kws:
+        grp.append(("关键词", row("mid", _uid(_kw_raw(False) or ", ".join(kws),
+                                            (kw_src.get("source") or {}).get("uid"), 1),
                                   dot() + "<b>%s %d 个</b> " % (L["keywords"], len(kws))
                                   + esc(", ".join(kws)[:200]))))
-    kws_en = meta.get("keywords_en") or []
+    else:
+        # 主项缺: 显式写"原文献无/未抽到", 不拿推定词或英文行冒充主项
+        grp.append(("关键词", row("supp" if kw_state == qc.ABSENT else "warn", None,
+                                  dot() + "<b>%s</b> " % L["keywords"]
+                                  + '<span class="mftag">%s</span>'
+                                  % qc.PRESENCE_ZH.get(kw_state, u"未抽到"))))
+    if kws and (kw_auto or kw_state != qc.PRESENT):
+        grp.append(("关键词补充", row("supp", None,
+                                     dot() + '<span class="mauto">%s</span> <b>%s %d 个</b> '
+                                     % (u"推定词·非原文" if kw_auto else u"补充",
+                                        L["keywords"], len(kws))
+                                     + esc(", ".join(kws)[:200]))))
     if kws_en:
-        grp.append(("关键词(英)", row("mid", (kw_src.get("source_en") or {}).get("uid"),
-                                      dot() + "<b>%s %d 个</b> " % (L["keywords_en"], len(kws_en))
+        # 级别仍用 mid(保持行可点击定位的既有形态), 层次靠"关键词补充"组 + 补充徽标表达
+        grp.append(("关键词补充", row("mid", _uid(_kw_raw(True) or ", ".join(kws_en),
+                                               (kw_src.get("source_en") or {}).get("uid"), 1),
+                                      dot() + '<span class="msup">补充</span> <b>%s %d 个</b> '
+                                      % (L["keywords_en"], len(kws_en))
                                       + esc(", ".join(kws_en)[:200]))))
     # —— 摘要(折叠全文) ——
     # 摘要为空时没有行可挂: 组首补一行“待复核”(只提示, 不造数据)
-    if W.get("abstract") and not str((meta.get("abstract") or {}).get("value") or "").strip():
-        grp.append(("摘要", row("warn", None, dot() + "<b>%s</b> " % L["abstract"]
-                                 + _wbadge(W["abstract"]))))
-    for k in ("abstract", "abstract_en"):
-        f = meta.get(k) or {}
-        if f.get("value"):
-            v = f["value"]
-            inner = dot() + "<b>%s</b>" % L[k] + _wbadge(W.get(k)) + " "
-            if (f.get("page") or 1) != 1:
-                inner += '<span class="mftag">证据在第 %d 页</span>' % f["page"]
-            if len(v) > 140:
-                inner += ('<details class="mfd"><summary>%s…(全文 %d 字)</summary>'
-                          '<div class="mft">%s</div></details>' % (_texesc(v[:140]), len(v), _texesc(v)))
-            else:
-                inner += _texesc(v)
-            grp.append(("摘要", row((f.get("confidence") or {}).get("level", "mid"),
-                                    (f.get("confidence") or {}).get("uid_head")
-                                    if (f.get("page") or 1) == 1 else None, inner)))
+    ab = meta.get("abstract") or {}
+    ab_conf = ab.get("confidence") or {}
+    ab_val = str(ab.get("value") or "").strip()
+    # 英文顶替(abstract_from_en / fallback): 值虽然是英文, 但它是"补充项", 不能当主项显示
+    ab_fb = bool(ab.get("fallback")) or ab_conf.get("source") == "abstract_en"
+    ab_state = (presence or {}).get("abstract") or (qc.MISSING if not ab_val else qc.PRESENT)
+    if ab_val and not ab_fb:
+        v = ab_val
+        inner = dot() + "<b>%s</b>" % L["abstract"] + _wbadge(W.get("abstract")) + " "
+        if (ab.get("page") or 1) != 1:
+            inner += '<span class="mftag">证据在第 %d 页</span>' % ab["page"]
+        if len(v) > 140:
+            inner += ('<details class="mfd"><summary>%s…(全文 %d 字)</summary>'
+                      '<div class="mft">%s</div></details>' % (_texesc(v[:140]), len(v), _texesc(v)))
+        else:
+            inner += _texesc(v)
+        grp.append(("摘要", row(ab_conf.get("level", "mid"),
+                                _uid(v, ab_conf.get("uid_head")
+                                     if (ab.get("page") or 1) == 1 else None, 1), inner)))
+    else:
+        note = qc.PRESENCE_ZH.get(ab_state, u"未抽到")
+        tail = u"原文仅提供英文摘要，英文见下方补充" if ab_fb else ""
+        grp.append(("摘要", row("supp" if ab_state == qc.ABSENT else "warn", None,
+                                dot() + "<b>%s</b> " % L["abstract"]
+                                + '<span class="mftag">%s</span>' % note
+                                + ('<span class="mfwnote">%s</span>' % tail if tail else "")
+                                + ("" if ab_fb else _wbadge(W.get("abstract"))))))
+    abe = meta.get("abstract_en") or {}
+    if abe.get("value") and (ab_fb or abe.get("value") != ab_val):
+        v = abe["value"]
+        grp.append(("摘要补充", row("supp", None,
+                                   dot() + '<span class="msup">补充</span> <b>%s</b> '
+                                   % L["abstract_en"]
+                                   + ('<details class="mfd"><summary>英文摘要…(全文 %d 字)</summary>'
+                                      '<div class="mft">%s</div></details>'
+                                      % (len(v), _texesc(v)) if len(v) > 80 else _texesc(v)))))
     # —— 三类大列表: 全库计数 + 分布(明细在每页横带) ——
     refs = meta.get("references") or []
     if refs:
@@ -2061,13 +2428,24 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
     两套判据叠加会把归一化层判定无分歧的块又点亮一批, 复检队列被人为放大。"""
     n = len(sizes)
     nav = "".join('<a href="#p%d">%d</a>' % (i, i + 1) for i in range(n))
+    # 字段级证据回找: 题录值在 unified 文本里反查块 uid(抽取器没给 uid 时用它兜底)
+    meta_evidence = _meta_evidence_finder(unified_pages)
+    # 实体(ner_lite)与正文总字符: 只取一次, 供总览「实体清单」与每页实体面板复用
+    ents = _load_ner_lite(out_fp)
+    body_chars = qc.body_text_chars(u for _us in (unified_pages or {}).values()
+                                    for u in _us)
+    # 16 类存在性四态(2026-11-26): 原文献无/未抽到分开, 供清单与质检同口径显示
+    _dd = os.path.dirname(os.path.abspath(out_fp))
+    # 用本次要渲染的那份 meta 判存在性: 归档预览/测试里磁盘 metadata.json 可能缺或旧,
+    # 以磁盘为准会和页面上显示的内容自相矛盾
+    presence = qc.presence_of(os.path.basename(_dd), _dd, meta=meta) if meta is not None else None
     # 缩略图导航(复用 pages/page_N.jpg, 不新增静态资源; lazy load)
     thumbs = "".join(
         '<a href="#p%d" data-p="%d" title="第 %d 页"><img src="pages/page_%d.jpg" loading="lazy"'
         ' decoding="async" alt="第 %d 页"><span class="tn">%d</span></a>'
         % (i, i, i + 1, i, i + 1, i + 1) for i in range(n))
     secs, data, groups_json = [], {}, {}
-    chs = tuple(k for k in ("mineru", "dots", "paddle", "ndl", "pdf_text")
+    chs = tuple(k for k in ("mineru", "dots", "paddle", "pdf_text")
                 if per_ch.get(k) is not None)
     lay_any = False
     for p in range(n):
@@ -2193,8 +2571,13 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
         ov_cell = ""
         if meta is not None:
             if p == 0:
-                ov_cell = _meta_overview(meta, audit) or ""   # 页面开头: 第 1 页网格首行, 先于原图/渠道栏
-            ch_cells += _meta_cell(meta, p + 1, audit, choices) or ""
+                # 实体清单(16 类)并入总览首行, 不另起横带; 正文项判据 = qc.body_text_chars
+                ov_cell = _meta_overview(meta, audit, meta_evidence,
+                                         ents=ents, body_chars=body_chars,
+                                         presence=presence) or ""
+            ch_cells += _meta_cell(meta, p + 1, audit, choices, meta_evidence) or ""
+        # 本页实体面板(ner_lite): 无产物/本页无实体时返回空串, 页面行为不变
+        ch_cells += _entity_cell((ents or {}).get(p + 1)) or ""
         flag = ""
         if nffd:
             flag += ' <a class="bad jump" data-t="ffd_%s" title="跳到本页首个含错误字符的块">FFFD×%d</a>' % (first_ffd, nffd)
@@ -2203,7 +2586,7 @@ def build_compare_viewer(out_fp, title, sizes, per_ch, src_dirs=None, unified_pa
         gcls = "grid onech" if len(chs) == 1 else "grid"
         secs.append('<section id="p%d"><h2>第 %d 页%s <span class="stat" id="st_p%d"></span></h2>%s<div class="%s">%s%s%s</div></section>' % (p, p + 1, flag, p, lay_strip, gcls, ov_cell, img_cell, ch_cells))
     v = COMPARE_TMPL.replace("@@TITLE@@", title).replace("@@NAV@@", nav)
-    # 列数自适应: 左原图 + 每渠道 1 栏。原来写死 4 列(1 图 + 3 渠道), 接 ndl 后会错位。
+    # 列数自适应: 左原图 + 每渠道 1 栏。原来写死 4 列(1 图 + 3 渠道), 渠道数一变就错位。
     v = v.replace("grid-template-columns:1.15fr 1fr 1fr 1fr",
                   "grid-template-columns:1.15fr " + " ".join(["1fr"] * max(1, len(chs))))
     v = v.replace("@@CITEDATA@@", _cite_index_json(meta))

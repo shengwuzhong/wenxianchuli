@@ -1,0 +1,2376 @@
+{
+ "doc": "40_10588",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-B 人工核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "40_10588",
+  "generated": "2026-11-26 09:52",
+  "references": [
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "1) 佐藤 光, 立石博信, 内田俊明: 多枝 spasm により特異な左心室造影像「ツボ型」を示した stunned myocardium. 児玉和久, 土師一夫, 堀 正二 編. 臨床からみた心筋細胞障害 虚血から心不全まで. 東京, 科学評論社, 1990, pp56-64",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "佐藤光",
+     "立石博信",
+     "内田俊明"
+    ],
+    "authors_raw": "佐藤 光, 立石博信, 内田俊明",
+    "et_al": false,
+    "year": "1990",
+    "title": "多枝 spasm により特異な左心室造影像「ツボ型」を示した stunned myocardium. 児玉和久, 土師一夫, 堀 正二 編. 臨床からみた心筋細胞障害 虚血から心不全まで",
+    "source": "東京",
+    "volume": null,
+    "issue": null,
+    "pages": "56-64",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "多枝 spasm により特異な左心室造影像「ツボ型」を示した stunned myocardium. 児玉和久, 土師一夫, 堀 正二 編. 臨床からみた心筋細胞障害 虚血から心不全まで",
+     "authors_raw": "佐藤 光, 立石博信, 内田俊明",
+     "year": "1990",
+     "source": "東京"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "2) Yoshimura S, Toyoda K, Ohara T, et al: Takotsubo cardiomyopathy in acute ischemic stroke. Ann Neurol 64: 547-554, 2008",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "Yoshimura S",
+     "Toyoda K",
+     "Ohara T"
+    ],
+    "authors_raw": "Yoshimura S, Toyoda K, Ohara T, et al",
+    "et_al": true,
+    "year": "2008",
+    "title": "Takotsubo cardiomyopathy in acute ischemic stroke",
+    "source": "Ann Neurol 64: 547-554",
+    "volume": null,
+    "issue": null,
+    "pages": "547-554",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Takotsubo cardiomyopathy in acute ischemic stroke",
+     "authors_raw": "Yoshimura S, Toyoda K, Ohara T, et al",
+     "year": "2008",
+     "source": "Ann Neurol 64: 547-554"
+    }
+   },
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "3) 上野祐司, 井上 剛, 芝崎謙作ら: 塞栓性脳底動脈閉塞によりたこつぼ型心筋症を呈した1例. 脳卒中 28: 297-300, 2006",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "上野祐司",
+     "井上剛",
+     "芝崎謙作"
+    ],
+    "authors_raw": "上野祐司, 井上 剛, 芝崎謙作ら",
+    "et_al": false,
+    "year": "2006",
+    "title": "塞栓性脳底動脈閉塞によりたこつぼ型心筋症を呈した1例",
+    "source": "脳卒中 28: 297-300",
+    "volume": null,
+    "issue": null,
+    "pages": "297-300",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "塞栓性脳底動脈閉塞によりたこつぼ型心筋症を呈した1例",
+     "authors_raw": "上野祐司, 井上 剛, 芝崎謙作ら",
+     "year": "2006",
+     "source": "脳卒中 28: 297-300"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "4) Konstantinos G, El-Battrawy I, Schramm K, et al: Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress. Front Psychol 8: 527, 2017.",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "Konstantinos G",
+     "El-Battrawy I",
+     "Schramm K"
+    ],
+    "authors_raw": "Konstantinos G, El-Battrawy I, Schramm K, et al",
+    "et_al": true,
+    "year": "2017",
+    "title": "Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress",
+    "source": "Front Psychol 8: 527",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress",
+     "authors_raw": "Konstantinos G, El-Battrawy I, Schramm K, et al",
+     "year": "2017",
+     "source": "Front Psychol 8: 527"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "5) Kothavale A, Banki NM, Kopelnik A, et al: Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage. Neurocrit Care 4: 199-205, 2006",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "Kothavale A",
+     "Banki NM",
+     "Kopelnik A"
+    ],
+    "authors_raw": "Kothavale A, Banki NM, Kopelnik A, et al",
+    "et_al": true,
+    "year": "2006",
+    "title": "Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage",
+    "source": "Neurocrit Care 4: 199-205",
+    "volume": null,
+    "issue": null,
+    "pages": "199-205",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage",
+     "authors_raw": "Kothavale A, Banki NM, Kopelnik A, et al",
+     "year": "2006",
+     "source": "Neurocrit Care 4: 199-205"
+    }
+   },
+   {
+    "num": 6,
+    "style": "numbered",
+    "raw": "6) Jain R, Deveikis J, Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129, 2004",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "Jain R",
+     "Deveikis J",
+     "Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage"
+    ],
+    "authors_raw": "Jain R, Deveikis J, Thompson BG",
+    "et_al": false,
+    "year": "2004",
+    "title": "Management of patients with stunned myocardium associated with subarachnoid hemorrhage",
+    "source": null,
+    "volume": "25",
+    "issue": null,
+    "pages": "126-129",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "6) Jain R, Deveikis J, Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129, 2004",
+    "normalized": {
+     "title": "Management of patients with stunned myocardium associated with subarachnoid hemorrhage",
+     "authors_raw": "Jain R, Deveikis J, Thompson BG",
+     "year": "2004"
+    }
+   },
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "7) de Gregorio C, Cento D, Di Bella G, et al: Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus. Int J Cardiol 130: e78-80, 2008",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "de Gregorio C",
+     "Cento D",
+     "Di Bella G"
+    ],
+    "authors_raw": "de Gregorio C, Cento D, Di Bella G, et al",
+    "et_al": true,
+    "year": "2008",
+    "title": "Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus",
+    "source": "Int J Cardiol 130: e78-80",
+    "volume": "130",
+    "issue": null,
+    "pages": "e78-80",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "7) de Gregorio C, Cento D, Di Bella G, et al: Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus. Int J Cardiol 130: e78-80, 2008",
+    "normalized": {
+     "title": "Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus",
+     "authors_raw": "de Gregorio C, Cento D, Di Bella G, et al",
+     "year": "2008",
+     "source": "Int J Cardiol 130: e78-80"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "8) Mitsuma W, Kodama M, Ito M, et al: Thromboembolism in Takotsubo cardiomyopathy. Int J Cardiol 139: 98-100, 2010",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "Mitsuma W",
+     "Kodama M",
+     "Ito M"
+    ],
+    "authors_raw": "Mitsuma W, Kodama M, Ito M, et al",
+    "et_al": true,
+    "year": "2010",
+    "title": "Thromboembolism in Takotsubo cardiomyopathy",
+    "source": "Int J Cardiol 139: 98-100",
+    "volume": null,
+    "issue": null,
+    "pages": "98-100",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Thromboembolism in Takotsubo cardiomyopathy",
+     "authors_raw": "Mitsuma W, Kodama M, Ito M, et al",
+     "year": "2010",
+     "source": "Int J Cardiol 139: 98-100"
+    }
+   },
+   {
+    "num": 9,
+    "style": "numbered",
+    "raw": "9) 加藤裕司: たこつぼ心筋症と脳梗塞. 循環器内科 69: 491-496, 2011",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "加藤裕司"
+    ],
+    "authors_raw": "加藤裕司",
+    "et_al": false,
+    "year": "2011",
+    "title": "たこつぼ心筋症と脳梗塞",
+    "source": "循環器内科 69: 491-496",
+    "volume": null,
+    "issue": null,
+    "pages": "491-496",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "たこつぼ心筋症と脳梗塞",
+     "authors_raw": "加藤裕司",
+     "year": "2011",
+     "source": "循環器内科 69: 491-496"
+    }
+   },
+   {
+    "num": 10,
+    "style": "numbered",
+    "raw": "10) 加藤裕司, 武田英孝, 古谷大典ら: たこつぼ心筋症と脳梗塞. 臨神経 49: 158-166, 2009",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "加藤裕司",
+     "武田英孝",
+     "古谷大典"
+    ],
+    "authors_raw": "加藤裕司, 武田英孝, 古谷大典ら",
+    "et_al": false,
+    "year": "2009",
+    "title": "たこつぼ心筋症と脳梗塞",
+    "source": "臨神経 49: 158-166",
+    "volume": null,
+    "issue": null,
+    "pages": "158-166",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "たこつぼ心筋症と脳梗塞",
+     "authors_raw": "加藤裕司, 武田英孝, 古谷大典ら",
+     "year": "2009",
+     "source": "臨神経 49: 158-166"
+    }
+   },
+   {
+    "num": 11,
+    "style": "numbered",
+    "raw": "11) Cresti A, García-Fernández MA, De Sensi F, et al: Prevalence of auricular thrombosis before atrial flutter cardioversion: a 17-year transoesophageal echocardiographic study. Europace 18: 450-456, 2016",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "Cresti A",
+     "García-Fernández MA",
+     "De Sensi F"
+    ],
+    "authors_raw": "Cresti A, García-Fernández MA, De Sensi F, et al",
+    "et_al": true,
+    "year": "2016",
+    "title": "Prevalence of auricular thrombosis before atrial flutter cardioversion: a 17-year transoesophageal echocardiographic study",
+    "source": "Europace 18: 450-456",
+    "volume": null,
+    "issue": null,
+    "pages": "450-456",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Prevalence of auricular thrombosis before atrial flutter cardioversion: a 17-year transoesophageal echocardiographic study",
+     "authors_raw": "Cresti A, García-Fernández MA, De Sensi F, et al",
+     "year": "2016",
+     "source": "Europace 18: 450-456"
+    }
+   },
+   {
+    "num": 12,
+    "style": "numbered",
+    "raw": "12) 岩木一貴, 伊藤 巧, 北岡治子ら: Churg-Strauss 症候群に合併した多発性脳梗塞の1例. 臨神経 53: 559-562, 2013",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "岩木一貴",
+     "伊藤巧",
+     "北岡治子"
+    ],
+    "authors_raw": "岩木一貴, 伊藤 巧, 北岡治子ら",
+    "et_al": false,
+    "year": "2013",
+    "title": "Churg-Strauss 症候群に合併した多発性脳梗塞の1例",
+    "source": "臨神経 53: 559-562",
+    "volume": null,
+    "issue": null,
+    "pages": "559-562",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Churg-Strauss 症候群に合併した多発性脳梗塞の1例",
+     "authors_raw": "岩木一貴, 伊藤 巧, 北岡治子ら",
+     "year": "2013",
+     "source": "臨神経 53: 559-562"
+    }
+   },
+   {
+    "num": 13,
+    "style": "numbered",
+    "raw": "13) 脇坂佳世, 萩原のり子, 金澤有華ら: くりかえす脳梗塞が診断の契機となった中枢神経限局型 ANCA 関連血管炎の1例. 臨神経 54: 429-433, 2014",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "脇坂佳世",
+     "萩原のり子",
+     "金澤有華"
+    ],
+    "authors_raw": "脇坂佳世, 萩原のり子, 金澤有華ら",
+    "et_al": false,
+    "year": "2014",
+    "title": "くりかえす脳梗塞が診断の契機となった中枢神経限局型 ANCA 関連血管炎の1例",
+    "source": "臨神経 54: 429-433",
+    "volume": null,
+    "issue": null,
+    "pages": "429-433",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "くりかえす脳梗塞が診断の契機となった中枢神経限局型 ANCA 関連血管炎の1例",
+     "authors_raw": "脇坂佳世, 萩原のり子, 金澤有華ら",
+     "year": "2014",
+     "source": "臨神経 54: 429-433"
+    }
+   },
+   {
+    "num": 14,
+    "style": "numbered",
+    "raw": "14) Ghaeni L, Siebert E, Ostendorf F, et al: Multiple cerebral infarctions in a patient with Churg-Strauss syndrome. J Neurol 257: 678-680, 2010",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "Ghaeni L",
+     "Siebert E",
+     "Ostendorf F"
+    ],
+    "authors_raw": "Ghaeni L, Siebert E, Ostendorf F, et al",
+    "et_al": true,
+    "year": "2010",
+    "title": "Multiple cerebral infarctions in a patient with Churg-Strauss syndrome",
+    "source": "J Neurol 257: 678-680",
+    "volume": null,
+    "issue": null,
+    "pages": "678-680",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Multiple cerebral infarctions in a patient with Churg-Strauss syndrome",
+     "authors_raw": "Ghaeni L, Siebert E, Ostendorf F, et al",
+     "year": "2010",
+     "source": "J Neurol 257: 678-680"
+    }
+   },
+   {
+    "num": 15,
+    "style": "numbered",
+    "raw": "15) 栗栖 智: たこつぼ心筋症の病態と治療; 臨床医の立場から. 心臓 42: 451-457, 2010",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "栗栖智"
+    ],
+    "authors_raw": "栗栖 智",
+    "et_al": false,
+    "year": "2010",
+    "title": "たこつぼ心筋症の病態と治療; 臨床医の立場から",
+    "source": "心臓 42: 451-457",
+    "volume": null,
+    "issue": null,
+    "pages": "451-457",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "たこつぼ心筋症の病態と治療; 臨床医の立場から",
+     "authors_raw": "栗栖 智",
+     "year": "2010",
+     "source": "心臓 42: 451-457"
+    }
+   },
+   {
+    "num": 16,
+    "style": "numbered",
+    "raw": "16) 藤井裕樹, 久保智司, 佐藤恒太ら: たこつぼ型心筋症を合併した脳梗塞3症例―心電図所見の意義について. 神経治療 30: 441-447, 2013",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "藤井裕樹",
+     "久保智司",
+     "佐藤恒太"
+    ],
+    "authors_raw": "藤井裕樹, 久保智司, 佐藤恒太ら",
+    "et_al": false,
+    "year": "2013",
+    "title": "たこつぼ型心筋症を合併した脳梗塞3症例―心電図所見の意義について",
+    "source": "神経治療 30: 441-447",
+    "volume": null,
+    "issue": null,
+    "pages": "441-447",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "たこつぼ型心筋症を合併した脳梗塞3症例―心電図所見の意義について",
+     "authors_raw": "藤井裕樹, 久保智司, 佐藤恒太ら",
+     "year": "2013",
+     "source": "神経治療 30: 441-447"
+    }
+   },
+   {
+    "num": 17,
+    "style": "numbered",
+    "raw": "17) 村岡 成, 鎬木 誠, 田中菜穂子ら: たこつぼ型心筋症を合併した限局皮膚硬化型強皮症の一例. 関東リウマチ 44: 158-166, 2011",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "村岡成",
+     "鎬木誠",
+     "田中菜穂子"
+    ],
+    "authors_raw": "村岡 成, 鎬木 誠, 田中菜穂子ら",
+    "et_al": false,
+    "year": "2011",
+    "title": "たこつぼ型心筋症を合併した限局皮膚硬化型強皮症の一例",
+    "source": "関東リウマチ 44: 158-166",
+    "volume": null,
+    "issue": null,
+    "pages": "158-166",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "たこつぼ型心筋症を合併した限局皮膚硬化型強皮症の一例",
+     "authors_raw": "村岡 成, 鎬木 誠, 田中菜穂子ら",
+     "year": "2011",
+     "source": "関東リウマチ 44: 158-166"
+    }
+   },
+   {
+    "num": 18,
+    "style": "numbered",
+    "raw": "18) 吉川 勉: たこつぼ症候群. 心臓 48: 1120-1126, 2016",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "吉川勉"
+    ],
+    "authors_raw": "吉川 勉",
+    "et_al": false,
+    "year": "2016",
+    "title": "たこつぼ症候群",
+    "source": "心臓 48: 1120-1126",
+    "volume": null,
+    "issue": null,
+    "pages": "1120-1126",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "たこつぼ症候群",
+     "authors_raw": "吉川 勉",
+     "year": "2016",
+     "source": "心臓 48: 1120-1126"
+    }
+   },
+   {
+    "num": 19,
+    "style": "numbered",
+    "raw": "19) 小寺厚志, 山口 将, 陶山一彦: 脳梗塞の急性期にたこつぼ型心筋症による心不全を合併した1症例. ICUとCCU 40: 299-303, 2016",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "小寺厚志",
+     "山口将",
+     "陶山一彦"
+    ],
+    "authors_raw": "小寺厚志, 山口 将, 陶山一彦",
+    "et_al": false,
+    "year": "2016",
+    "title": "脳梗塞の急性期にたこつぼ型心筋症による心不全を合併した1症例",
+    "source": "ICUとCCU 40: 299-303",
+    "volume": null,
+    "issue": null,
+    "pages": "299-303",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "脳梗塞の急性期にたこつぼ型心筋症による心不全を合併した1症例",
+     "authors_raw": "小寺厚志, 山口 将, 陶山一彦",
+     "year": "2016",
+     "source": "ICUとCCU 40: 299-303"
+    }
+   },
+   {
+    "num": 20,
+    "style": "numbered",
+    "raw": "20) 杉村勇輔, 関根真悠, 山田 哲ら: 急性期脳梗塞を来し、心室内血栓から脳塞栓症を再発した、たこつぼ型心筋症疑いの1例. 脳卒中 37: 155-160, 2015",
+    "page": 5,
+    "box": [
+     102.1,
+     688.4,
+     1127.0,
+     1234.3
+    ],
+    "uid": "u4_6",
+    "authors": [
+     "杉村勇輔",
+     "関根真悠",
+     "山田哲"
+    ],
+    "authors_raw": "杉村勇輔, 関根真悠, 山田 哲ら",
+    "et_al": false,
+    "year": "2015",
+    "title": "急性期脳梗塞を来し、心室内血栓から脳塞栓症を再発した、たこつぼ型心筋症疑いの1例",
+    "source": "脳卒中 37: 155-160",
+    "volume": null,
+    "issue": null,
+    "pages": "155-160",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "ko_manual",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "急性期脳梗塞を来し、心室内血栓から脳塞栓症を再発した、たこつぼ型心筋症疑いの1例",
+     "authors_raw": "杉村勇輔, 関根真悠, 山田 哲ら",
+     "year": "2015",
+     "source": "脳卒中 37: 155-160"
+    }
+   }
+  ],
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "Footnote 块 1 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+   },
+   "per_page_detail": {}
+  },
+  "title": {
+   "value": "経過中に脳梗塞とたこつぼ型心筋症を併発した3症例",
+   "page": 1,
+   "box": [
+    253.7,
+    262.4,
+    956.7,
+    297.8
+   ],
+   "uid": "u0_3",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "経過中に脳梗塞とたこつぼ型心筋症を併発した3症例",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      24
+     ],
+     "norm_span": [
+      0,
+      24
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "Takotsubo cardiomyopathy around the onset of acute ischemic stroke",
+   "page": 6,
+   "box": [
+    321.9,
+    217.7,
+    943.2,
+    244.7
+   ],
+   "uid": "u5_3",
+   "confidence": {
+    "level": "mid",
+    "source": "tail_matter"
+   },
+   "normalized": "Takotsubo cardiomyopathy around the onset of acute ischemic stroke",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      66
+     ],
+     "norm_span": [
+      0,
+      66
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "谷 裕基",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "谷 裕基",
+    "name_key": "谷裕基",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   },
+   {
+    "name": "中嶋 秀人",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "中嶋 秀人",
+    "name_key": "中嶋秀人",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   },
+   {
+    "name": "垣内 謙佑",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "垣内 謙佑",
+    "name_key": "垣内謙佑",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   },
+   {
+    "name": "元木三記子",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "元木三記子",
+    "name_key": "元木三記子",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   },
+   {
+    "name": "吉本 幸世",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "吉本 幸世",
+    "name_key": "吉本幸世",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   },
+   {
+    "name": "太田 真",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "太田 真",
+    "name_key": "太田真",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   },
+   {
+    "name": "奥村 嘉也",
+    "markers": [
+     "2)"
+    ],
+    "affiliation": "清恵会病院脳神経外科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "奥村 嘉也",
+    "name_key": "奥村嘉也",
+    "affiliation_normalized": "清恵会病院脳神経外科",
+    "affiliation_key": "清恵会病院脳神経外科"
+   },
+   {
+    "name": "北岡 治子",
+    "markers": [
+     "3)"
+    ],
+    "affiliation": "清恵会病院内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "北岡 治子",
+    "name_key": "北岡治子",
+    "affiliation_normalized": "清恵会病院内科",
+    "affiliation_key": "清恵会病院内科"
+   },
+   {
+    "name": "木村 文治",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "木村 文治",
+    "name_key": "木村文治",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   },
+   {
+    "name": "荒若 繁樹",
+    "markers": [
+     "1)"
+    ],
+    "affiliation": "大阪医科大学内科学 IV・神経内科",
+    "role": null,
+    "roman": null,
+    "uid": "u0_4",
+    "page": 1,
+    "box": [
+     253.7,
+     340.6,
+     956.7,
+     404.1
+    ],
+    "normalized": "荒若 繁樹",
+    "name_key": "荒若繁樹",
+    "affiliation_normalized": "大阪医科大学内科学 IV・神経内科",
+    "affiliation_key": "大阪医科大学内科学iv神経内科"
+   }
+  ],
+  "affiliations": [
+   "大阪医科大学内科学 IV・神経内科",
+   "清恵会病院脳神経外科",
+   "清恵会病院内科"
+  ],
+  "abstract": {
+   "value": "経過中に脳梗塞とたこつぼ型心筋症を併発した3症例を経験した．症例1は85歳女性．心原性脳塞栓症の発症翌日にたこつぼ型心筋症を発症し，ニコランジル投与により軽快．症例2は67歳女性．精神的ストレスからたこつぼ型心筋症を発症し，2日後に脳塞栓症を発症．たこつぼ型心筋症に伴う心室内血栓を原因と考えられ保存的治療で軽快．たこつぼ型心筋症も経過観察で軽快した．症例3は68歳男性．好酸球性多発血管炎性肉芽腫症の経過中に脳梗塞とたこつぼ型心筋症をほぼ同時に発症し，ニコランジルとカルペリチド投与により軽快．症例1と3は自覚症状がなく，心電図とバイタルサインの変化により発見された．脳梗塞とたこつぼ型心筋症の因果関係は多様である．脳梗塞に心筋症を併発する場合，症状や所見が軽微なこともあるため，見逃される可能性がある．たこつぼ型心筋症の合併は転帰に影響し得るため，それを念頭に置いた脳梗塞診療が必要である．",
+   "page": 1,
+   "box": [
+    168.0,
+    453.5,
+    1041.4,
+    814.4
+   ],
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_5"
+   },
+   "normalized": "経過中に脳梗塞とたこつぼ型心筋症を併発した3症例を経験した.症例1は85歳女性.心原性脳塞栓症の発症翌日にたこつぼ型心筋症を発症し,ニコランジル投与により軽快.症例2は67歳女性.精神的ストレスからたこつぼ型心筋症を発症し,2日後に脳塞栓症を発症.たこつぼ型心筋症に伴う心室内血栓を原因と考えられ保存的治療で軽快.たこつぼ型心筋症も経過観察で軽快した.症例3は68歳男性.好酸球性多発血管炎性肉芽腫症の経過中に脳梗塞とたこつぼ型心筋症をほぼ同時に発症し,ニコランジルとカルペリチド投与により軽快.症例1と3は自覚症状がなく,心電図とバイタルサインの変化により発見された.脳梗塞とたこつぼ型心筋症の因果関係は多様である.脳梗塞に心筋症を併発する場合,症状や所見が軽微なこともあるため,見逃される可能性がある.たこつぼ型心筋症の合併は転帰に影響し得るため,それを念頭に置いた脳梗塞診療が必要である.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      397
+     ],
+     "norm_span": [
+      0,
+      397
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "abstract_en": {
+   "value": "We report here three patients with cerebral infarction associated with Takotsubo cardiomyopathy. Case 1 was an 85-year-old woman who suffered from Takotsubo cardiomyopathy one day after acute cerebral embolism, and her symptoms were relieved by Nicorandil administration. Case 2 was a 67-year-old woman who developed Takotsubo cardiomyopathy due to psychological stress. Two days later, she developed acute cerebral embolism that was attributed to Takotsubo cardiomyopathy. Clinical symptoms of cerebral embolism and cardiomyopathy were relieved by conservative treatment. Case 3 was a 68-year-old man. Takotsubo cardiomyopathy and cerebral infarction seemed to occur at almost the same time during the course of eosinophilic granulomatosis with polyangiitis. Left ventricular wall motion was improved by the administration of Nicorandil and Carperitide. Although cases 1 and 3 did not show clinical symptoms such as the chest pain, Takotsubo cardiomyopathy was identified from the changes in electrocardiogram and vital signs. The present findings show that cerebral infarction and Takotsubo cardiomyopathy could be associated with other factors. Since Takotsubo cardiomyopathy could potentially influence the outcome of cerebral infarction, more attention should be paid for the presence of Takotsubo cardiomyopathy in acute stroke care.",
+   "page": 6,
+   "box": [
+    591.8,
+    164.5,
+    675.2,
+    188.6
+   ],
+   "from_tail": true,
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u5_2"
+   },
+   "normalized": "We report here three patients with cerebral infarction associated with Takotsubo cardiomyopathy. Case 1 was an 85-year-old woman who suffered from Takotsubo cardiomyopathy one day after acute cerebral embolism, and her symptoms were relieved by Nicorandil administration. Case 2 was a 67-year-old woman who developed Takotsubo cardiomyopathy due to psychological stress. Two days later, she developed acute cerebral embolism that was attributed to Takotsubo cardiomyopathy. Clinical symptoms of cerebral embolism and cardiomyopathy were relieved by conservative treatment. Case 3 was a 68-year-old man. Takotsubo cardiomyopathy and cerebral infarction seemed to occur at almost the same time during the course of eosinophilic granulomatosis with polyangiitis. Left ventricular wall motion was improved by the administration of Nicorandil and Carperitide. Although cases 1 and 3 did not show clinical symptoms such as the chest pain, Takotsubo cardiomyopathy was identified from the changes in electrocardiogram and vital signs. The present findings show that cerebral infarction and Takotsubo cardiomyopathy could be associated with other factors. Since Takotsubo cardiomyopathy could potentially influence the outcome of cerebral infarction, more attention should be paid for the presence of Takotsubo cardiomyopathy in acute stroke care.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1339
+     ],
+     "norm_span": [
+      0,
+      1339
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Key words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis",
+   "Key words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis"
+  ],
+  "journal": {
+   "value": "脳卒中",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "脳卒中",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      3
+     ],
+     "norm_span": [
+      0,
+      3
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "year": {
+   "value": 2018,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2018",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 40,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "40",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "pages": {
+   "value": "382-387",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "382-387",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      7
+     ],
+     "norm_span": [
+      0,
+      7
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "蛸壺",
+   "心筋症",
+   "脳梗塞",
+   "症例",
+   "発症",
+   "心房",
+   "経過",
+   "異常"
+  ],
+  "keywords_en": [
+   "Takotsubo cardiomyopathy",
+   "cerebral infarction",
+   "eosinophilic granulomatosis with polyangiitis"
+  ],
+  "body": "たこつぼ型心筋症(Takotsubo cardiomyopathy)は急性冠症候群類似の胸痛，心電図変化を起こし，冠動脈造影では有意な狭窄所見は認めずに，心尖部の無収縮と心基部の代償性過収縮により左室がたこつぼ型の形状を呈し壁運動異常に至る疾患である．その壁運動異常は1～2週間以内にほぼ正常化するとされている  ^{1)} ．たこつぼ型心筋症を合併する急性脳卒中としてくも膜下出血が多いとされるが，脳梗塞とたこつぼ型心筋症の合併例も報告されている  ^{2)} ．今回，たこつぼ型心筋症と脳梗塞を併発した3例を経験したので，相互の因果関係について文献的考察を加えて報告する．\n\n症例 1\n患者：85 歲，女性\n主訴：右片麻痺，意識障害\n\n要旨：経過中に脳梗塞とたこつぼ型心筋症を併発した3症例を経験した．症例1は85歳女性．心原性脳塞栓症の発症翌日にたこつぼ型心筋症を発症し，ニコランジル投与により軽快．症例2は67歳女性．精神的ストレスからたこつぼ型心筋症を発症し，2日後に脳塞栓症を発症．たこつぼ型心筋症に伴う心室内血栓を原因と考えられ保存的治療で軽快．たこつぼ型心筋症も経過観察で軽快した．症例3は68歳男性．好酸球性多発血管炎性肉芽腫症の経過中に脳梗塞とたこつぼ型心筋症をほぼ同時に発症し，ニコランジルとカルペリチド投与により軽快．症例1と3は自覚症状がなく，心電図とバイタルサインの変化により発見された．脳梗塞とたこつぼ型心筋症の因果関係は多様である．脳梗塞に心筋症を併発する場合，症状や所見が軽微なこともあるため，見逃される可能性がある．たこつぼ型心筋症の合併は転帰に影響し得るため，それを念頭に置いた脳梗塞診療が必要である．\nKey words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis\n\n既往歷：高血圧，糖尿病，脂質異常症\n現病歴：自宅トイレで大きな音がし，家人が様子を見に行ったところ右上下肢の脱力に気づき，意識が混濁していたため救急搬送された。\n\n入院時現症：血圧 220/100 mmHg，脈拍 80/分・整，SpO₂ 95% (room air)．胸腹部に異常所見なし．神経学的所見は，JCS 10，左共同偏視あり．呂律は回らず発語は不明瞭で構音障害を呈していた．徒手筋力検査(MMT)1の筋力低下を伴う右片麻痺を認めた．NIHSS 25.\n\n入院時検査所見：一般血液検査所見に異常所見なし，BNP 870 pg/ml, D-dimer 16.70 μg/ml と高値. HbA1c(NGSP) 8.1%. 胸部 X 線検査では心胸郭比 57.6% と心拡大を認めた．胸水貯留はなし．心電図は不整なく洞調律で，ST 変化も認めなかった．頭部 MRI の拡散強調画像で左放線冠を中心に急性期梗塞を疑う淡い高信号域を認めた．MRA では左内頸動脈から中大脳動脈の描出が見られず内頸動脈閉塞が考えられた(Fig. 1A, B).\n\n入院後経過：Recombinant tissue plasminogen activator (rt-PA) 静注療法を行い(発症後2時間30分)，エダラボンを開始した。rt-PA静注療法後6時間の評価ではNIHSSは8と改善が見られ，MRIの拡散強調画像では左前頭葉から側頭弁蓋部，島皮質，レンズ核を含む中大脳動脈領域において高信号域が明瞭化していた。入院翌日に一過性徐脈(心拍数31/分)と全身冷汗が出現．心電図で陰性T波を認めた(Fig. 1C). 心エコーで，左室心尖部壁運動の低下，たこつぼ様の形態変化，左室駆出分画(ejection fraction: EF)38%の左室収縮機能の低下を認めた．たこつぼ型心筋症と診断し，ニコランジルの投与を開始．第12病日の心エコーでは心尖部壁運動の改善を認めた．脳梗塞の原因としては経過中のモニター心電図にて心房粗動が検出され，心房粗動により形成された心内血栓からの塞栓症と判断した．第45病日にmRS 4でリハビリを目的として転院となった．\n\n日に一過性徐脈(心拍数31/分)と全身冷汗が出現。心電図で陰性T波を認めた(Fig. 1C)。心エコーで、左室心尖部壁運動の低下、たこつぼ様の形態変化、左室駆出分画(ejection fraction: EF) 38%の左室収縮機能の低下を認めた。たこつぼ型心筋症と診断し、ニコランジルの投与を開始。第12病日の心エコーでは心尖部壁運動の改善を認めた。脳梗塞の原因としては経過中のモニター心電図にて心房粗動が検出され、心房粗動により形成された心内血栓からの塞栓症と判断した。第45病日にmRS 4でリハビリを目的として転院となった。\n\n患者：67 歲，女性\n主訴：左上肢脱力感\n\nした。\n\n入院時現症：血圧 133/91 mmHg，脈拍 82/分・整，SpO₂ 98% (room air)．胸腹部に異常所見なし．神経学的所見は JCS 0，脳神経系に異常なし．MMT は四肢で 5 であったが，左上肢 Barré 徵候と左下肢 Mingazzini 徴候が陽性であり，軽度の脱力が考えられた．腱反射は正常で Babinski 反射などの病的反射は陰性であった．NIHSS 2.\n\n入院時検査所見：一般血液検査所見に異常なし，BNP 126.2 pg/ml と上昇，D-dimer は正常範囲。胸部 X 線に異常なし。頸動脈エコーに異常なし。心電図で前胸部誘導に陰性 T 波，QT 延長を認めた (Fig. 2C)。心エコーでは基部の過収縮と心尖部の壁運動低下を認め，EF 53% に低下し，心内膜に左心室内血栓を疑う輝度の上昇を認めた。頭部 MRI で右頭頂葉に急性期脳梗塞像を認めたが，MRA では主幹動脈に狭窄や閉塞は見られなかった (Fig. 2A, B)。\n\nたこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .\n\n症例 1 は突然の意識障害と片麻痺で発症し，先行する胸部症状も見られず搬送時の心電図でも明らかな異常所見は見られなかった。しかし，入院後に全身冷汗とともに一過性徐脈が出現し，心エコーでたこつぼ様形態と心電図で T 波の陰転化が認められた。塞栓源ははっきりしなかったが，経過中に心房粗動が確認された。心房粗動も心房細動ほどではないが血栓形成が起こるとされており（心房内血栓：心房粗動 6.4%，心房細動 9.62%。左心耳血栓：心房粗動 5.9%，心房細動 9.9%）  ^{11} ，経過より心房粗動から形成された心内血栓による脳塞栓症に併発した，たこつぼ型心筋症と考えられた。因果関係は A 群に相当する。\n\nWe report here three patients with cerebral infarction associated with Takotsubo cardiomyopathy. Case 1 was an 85-year-old woman who suffered from Takotsubo cardiomyopathy one day after acute cerebral embolism, and her symptoms were relieved by Nicorandil administration. Case 2 was a 67-year-old woman who developed Takotsubo cardiomyopathy due to psychological stress. Two days later, she developed acute cerebral embolism that was attributed to Takotsubo cardiomyopathy. Clinical symptoms of cerebral embolism and cardiomyopathy were relieved by conservative treatment. Case 3 was a 68-year-old man. Takotsubo cardiomyopathy and cerebral infarction seemed to occur at almost the same time during the course of eosinophilic granulomatosis with polyangiitis. Left ventricular wall motion was improved by the administration of Nicorandil and Carperitide. Although cases 1 and 3 did not show clinical symptoms such as the chest pain, Takotsubo cardiomyopathy was identified from the changes in electrocardiogram and vital signs. The present findings show that cerebral infarction and Takotsubo cardiomyopathy could be associated with other factors. Since Takotsubo cardiomyopathy could potentially influence the outcome of cerebral infarction, more attention should be paid for the presence of Takotsubo cardiomyopathy in acute stroke care.\n\nKey words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis\n(Jpn J Stroke 40: 382–387, 2018)",
+  "funding": [],
+  "software": [],
+  "datasets": [],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     5,
+     14
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     21,
+     30
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     37,
+     46
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     53,
+     62
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     69,
+     78
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     84,
+     93
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     100,
+     109
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{3)} $",
+    "offset": [
+     116,
+     125
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 3,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     132,
+     141
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "raw": "谷 裕基 $ ^{1)} $ 中嶋 秀人 $ ^{1)} $ 垣内 謙佑 $ ^{1)} $ 元木三記子 $ ^{1)} $ 吉本 幸世 $ ^{1)} $\n太田 真 $ ^{1)} $ 奥村 嘉也 $ ^{2)} $ 北岡 治子 $ ^{3)} $ 木村 文治 $ ^{1)} $ 荒若 繁樹 $ ^{1)} $",
+    "citation_text": "$ ^{1)} $",
+    "offset": [
+     148,
+     157
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症(Takotsubo cardiomyopathy)は急性冠症候群類似の胸痛，心電図変化を起こし，冠動脈造影では有意な狭窄所見は認めずに，心尖部の無収縮と心基部の代償性過収縮により左室がたこつぼ型の形状を呈し壁運動異常に至る疾患である．その壁運動異常は1～2週間以内にほぼ正常化するとされている  ^{1)} ．たこつぼ型心筋症を合併する急性脳卒中としてくも膜下出血が多いとされるが，脳梗塞とたこつぼ型心筋症の合併例も報告されている  ^{2)} ．今回，たこつぼ型心筋症と脳梗塞を併発した3例を経験したので，相互の因果関係について文献的考察を加えて報告する．",
+    "raw": "たこつぼ型心筋症(Takotsubo cardiomyopathy)は急性冠症候群類似の胸痛，心電図変化を起こし，冠動脈造影では有意な狭窄所見は認めずに，心尖部の無収縮と心基部の代償性過収縮により左室がたこつぼ型の形状を呈し壁運動異常に至る疾患である．その壁運動異常は1～2週間以内にほぼ正常化するとされている  ^{1)} ．たこつぼ型心筋症を合併する急性脳卒中としてくも膜下出血が多いとされるが，脳梗塞とたこつぼ型心筋症の合併例も報告されている  ^{2)} ．今回，たこつぼ型心筋症と脳梗塞を併発した3例を経験したので，相互の因果関係について文献的考察を加えて報告する．",
+    "citation_text": "^{1)}",
+    "offset": [
+     157,
+     162
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_8",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症(Takotsubo cardiomyopathy)は急性冠症候群類似の胸痛，心電図変化を起こし，冠動脈造影では有意な狭窄所見は認めずに，心尖部の無収縮と心基部の代償性過収縮により左室がたこつぼ型の形状を呈し壁運動異常に至る疾患である．その壁運動異常は1～2週間以内にほぼ正常化するとされている  ^{1)} ．たこつぼ型心筋症を合併する急性脳卒中としてくも膜下出血が多いとされるが，脳梗塞とたこつぼ型心筋症の合併例も報告されている  ^{2)} ．今回，たこつぼ型心筋症と脳梗塞を併発した3例を経験したので，相互の因果関係について文献的考察を加えて報告する．",
+    "raw": "たこつぼ型心筋症(Takotsubo cardiomyopathy)は急性冠症候群類似の胸痛，心電図変化を起こし，冠動脈造影では有意な狭窄所見は認めずに，心尖部の無収縮と心基部の代償性過収縮により左室がたこつぼ型の形状を呈し壁運動異常に至る疾患である．その壁運動異常は1～2週間以内にほぼ正常化するとされている  ^{1)} ．たこつぼ型心筋症を合併する急性脳卒中としてくも膜下出血が多いとされるが，脳梗塞とたこつぼ型心筋症の合併例も報告されている  ^{2)} ．今回，たこつぼ型心筋症と脳梗塞を併発した3例を経験したので，相互の因果関係について文献的考察を加えて報告する．",
+    "citation_text": "^{2)}",
+    "offset": [
+     226,
+     231
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "raw": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "citation_text": "^{3)}",
+    "offset": [
+     68,
+     73
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 3,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "raw": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "citation_text": "^{4)}",
+    "offset": [
+     142,
+     147
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "raw": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "citation_text": "5",
+    "offset": [
+     212,
+     213
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "raw": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "citation_text": "6",
+    "offset": [
+     214,
+     215
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "raw": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "citation_text": "^{2)}",
+    "offset": [
+     259,
+     264
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "raw": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "citation_text": "^{7)}",
+    "offset": [
+     320,
+     325
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "raw": "たこつぼ型心筋症は特に高齢女性に多く，ストレスによって血中に放出されたカテコラミンが心臓交感神経系を興奮させ発症すると考えられている  ^{3)} ．危険因子として精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる  ^{4)} ．肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる  ^{5,6)} ．脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが  ^{2)} ，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている  ^{7)} ．また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある  ^{8)} ．合併頻度に関しては，多数例による解析が待たれる．",
+    "citation_text": "^{8)}",
+    "offset": [
+     388,
+     393
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 8,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "raw": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "citation_text": "$ ^{4)} $",
+    "offset": [
+     60,
+     69
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "raw": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "citation_text": "5",
+    "offset": [
+     134,
+     135
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "raw": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "citation_text": "6",
+    "offset": [
+     136,
+     137
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "raw": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     181,
+     190
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "raw": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "citation_text": "$ ^{7)} $",
+    "offset": [
+     244,
+     253
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_9",
+    "kind": "superscript",
+    "sentence": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "raw": "て精神的ストレス(27%)，肉体的ストレス(38%)，喫煙，飲酒，不安状態，精神疾患，小左心室，脂質異常症が挙げられる $ ^{4)} $。肉体的ストレスとしての脳卒中に関連して起こることがあり，くも膜下出血では3～18%にたこつぼ型心筋症を合併するとされる $ ^{5,6)} $。脳梗塞とたこつぼ型心筋症の合併の報告は1.2%とくも膜下出血より頻度が低いが $ ^{2)} $，たこつぼ型心筋症に心室内血栓が形成される頻度は2.5%，脳塞栓症を発症する頻度は0.8%と報告されている $ ^{7)} $。また，たこつぼ型心筋症21例の検討で2例に脳塞栓症を発症し，心房細動より脳塞栓症の合併が多い可能性を指摘する報告もある $ ^{8)} $。合併頻度に関しては，多数例による解析が待たれる。",
+    "citation_text": "$ ^{8)} $",
+    "offset": [
+     314,
+     323
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 8,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "raw": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "citation_text": "^{9)}",
+    "offset": [
+     121,
+     126
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 9,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "raw": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "citation_text": "^{9)}",
+    "offset": [
+     241,
+     246
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 9,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "raw": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "citation_text": "^{10)}",
+    "offset": [
+     304,
+     310
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "raw": "たこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群)，たこつぼ型心筋症後に脳梗塞を発症した群(B群)，たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} ．A群では，脳梗塞により中枢自律神経線維網の障害，カテコラミン産生の亢進，他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている．梗塞巣は中大脳動脈領域，脳底動脈領域に多いとされる  ^{9)} ．B群では，たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され，心原性脳塞栓を来す機序が推測されており  ^{10)} ，梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .",
+    "citation_text": "^{9)}",
+    "offset": [
+     332,
+     337
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 9,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_5",
+    "kind": "superscript",
+    "sentence": "症例 1 は突然の意識障害と片麻痺で発症し，先行する胸部症状も見られず搬送時の心電図でも明らかな異常所見は見られなかった。しかし，入院後に全身冷汗とともに一過性徐脈が出現し，心エコーでたこつぼ様形態と心電図で T 波の陰転化が認められた。塞栓源ははっきりしなかったが，経過中に心房粗動が確認された。心房粗動も心房細動ほどではないが血栓形成が起こるとされており（心房内血栓：心房粗動 6.4%，心房細動 9.62%。左心耳血栓：心房粗動 5.9%，心房細動 9.9%）  ^{11} ，経過より心房粗動から形成された心内血栓による脳塞栓症に併発した，たこつぼ型心筋症と考えられた。因果関係は A 群に相当する。",
+    "raw": "症例 1 は突然の意識障害と片麻痺で発症し，先行する胸部症状も見られず搬送時の心電図でも明らかな異常所見は見られなかった。しかし，入院後に全身冷汗とともに一過性徐脈が出現し，心エコーでたこつぼ様形態と心電図で T 波の陰転化が認められた。塞栓源ははっきりしなかったが，経過中に心房粗動が確認された。心房粗動も心房細動ほどではないが血栓形成が起こるとされており（心房内血栓：心房粗動 6.4%，心房細動 9.62%。左心耳血栓：心房粗動 5.9%，心房細動 9.9%）  ^{11} ，経過より心房粗動から形成された心内血栓による脳塞栓症に併発した，たこつぼ型心筋症と考えられた。因果関係は A 群に相当する。",
+    "citation_text": "^{11}",
+    "offset": [
+     235,
+     240
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 11,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_6",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症の院内死亡は4.5%とされ，死因の多くはたこつぼ型心筋症を発症させた基礎疾患によることが多い．基礎疾患が重篤な場合の死亡率は12.2%に及ぶことが知られている  ^{18)} ．たこつぼ型心筋症の急性期治療において，年齢，収縮期血圧，肺うっ血所見などの大リスク因子の個数と異常Q波の有無，QTc時間，持続性ST上昇の有無などの小リスク因子の個数に応じて高リスク群と低リスク群に分けた場合，低リスク群では経過観察のみで予後良好とされるが，高リスク群では大動脈内バルーンパンピングや経皮的心肺補助装置を含む集学的治療が必要になる機会が増加することが指摘されている  ^{18)} ．症例1，3はともに高リスク群に相当するため，たこつぼ型心筋症に対する治療を行った．一方，症例2は低リスク群であったため，たこつぼ型心筋症に対しては経過観察として軽快した．低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが，脳梗塞に併発した時点で，たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり  ^{18)} ，高リスク群に入り予後不良となることも想定される．したがって，バイタルサインの変化に十分注意を払い，モニター心電図，採血，必要に応じて各種検査を行って治療にあたり，たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある．",
+    "raw": "たこつぼ型心筋症の院内死亡は4.5%とされ，死因の多くはたこつぼ型心筋症を発症させた基礎疾患によることが多い．基礎疾患が重篤な場合の死亡率は12.2%に及ぶことが知られている  ^{18)} ．たこつぼ型心筋症の急性期治療において，年齢，収縮期血圧，肺うっ血所見などの大リスク因子の個数と異常Q波の有無，QTc時間，持続性ST上昇の有無などの小リスク因子の個数に応じて高リスク群と低リスク群に分けた場合，低リスク群では経過観察のみで予後良好とされるが，高リスク群では大動脈内バルーンパンピングや経皮的心肺補助装置を含む集学的治療が必要になる機会が増加することが指摘されている  ^{18)} ．症例1，3はともに高リスク群に相当するため，たこつぼ型心筋症に対する治療を行った．一方，症例2は低リスク群であったため，たこつぼ型心筋症に対しては経過観察として軽快した．低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが，脳梗塞に併発した時点で，たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり  ^{18)} ，高リスク群に入り予後不良となることも想定される．したがって，バイタルサインの変化に十分注意を払い，モニター心電図，採血，必要に応じて各種検査を行って治療にあたり，たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある．",
+    "citation_text": "^{18)}",
+    "offset": [
+     89,
+     95
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 18,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_6",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症の院内死亡は4.5%とされ，死因の多くはたこつぼ型心筋症を発症させた基礎疾患によることが多い．基礎疾患が重篤な場合の死亡率は12.2%に及ぶことが知られている  ^{18)} ．たこつぼ型心筋症の急性期治療において，年齢，収縮期血圧，肺うっ血所見などの大リスク因子の個数と異常Q波の有無，QTc時間，持続性ST上昇の有無などの小リスク因子の個数に応じて高リスク群と低リスク群に分けた場合，低リスク群では経過観察のみで予後良好とされるが，高リスク群では大動脈内バルーンパンピングや経皮的心肺補助装置を含む集学的治療が必要になる機会が増加することが指摘されている  ^{18)} ．症例1，3はともに高リスク群に相当するため，たこつぼ型心筋症に対する治療を行った．一方，症例2は低リスク群であったため，たこつぼ型心筋症に対しては経過観察として軽快した．低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが，脳梗塞に併発した時点で，たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり  ^{18)} ，高リスク群に入り予後不良となることも想定される．したがって，バイタルサインの変化に十分注意を払い，モニター心電図，採血，必要に応じて各種検査を行って治療にあたり，たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある．",
+    "raw": "たこつぼ型心筋症の院内死亡は4.5%とされ，死因の多くはたこつぼ型心筋症を発症させた基礎疾患によることが多い．基礎疾患が重篤な場合の死亡率は12.2%に及ぶことが知られている  ^{18)} ．たこつぼ型心筋症の急性期治療において，年齢，収縮期血圧，肺うっ血所見などの大リスク因子の個数と異常Q波の有無，QTc時間，持続性ST上昇の有無などの小リスク因子の個数に応じて高リスク群と低リスク群に分けた場合，低リスク群では経過観察のみで予後良好とされるが，高リスク群では大動脈内バルーンパンピングや経皮的心肺補助装置を含む集学的治療が必要になる機会が増加することが指摘されている  ^{18)} ．症例1，3はともに高リスク群に相当するため，たこつぼ型心筋症に対する治療を行った．一方，症例2は低リスク群であったため，たこつぼ型心筋症に対しては経過観察として軽快した．低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが，脳梗塞に併発した時点で，たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり  ^{18)} ，高リスク群に入り予後不良となることも想定される．したがって，バイタルサインの変化に十分注意を払い，モニター心電図，採血，必要に応じて各種検査を行って治療にあたり，たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある．",
+    "citation_text": "^{18)}",
+    "offset": [
+     289,
+     295
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 18,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_6",
+    "kind": "superscript",
+    "sentence": "たこつぼ型心筋症の院内死亡は4.5%とされ，死因の多くはたこつぼ型心筋症を発症させた基礎疾患によることが多い．基礎疾患が重篤な場合の死亡率は12.2%に及ぶことが知られている  ^{18)} ．たこつぼ型心筋症の急性期治療において，年齢，収縮期血圧，肺うっ血所見などの大リスク因子の個数と異常Q波の有無，QTc時間，持続性ST上昇の有無などの小リスク因子の個数に応じて高リスク群と低リスク群に分けた場合，低リスク群では経過観察のみで予後良好とされるが，高リスク群では大動脈内バルーンパンピングや経皮的心肺補助装置を含む集学的治療が必要になる機会が増加することが指摘されている  ^{18)} ．症例1，3はともに高リスク群に相当するため，たこつぼ型心筋症に対する治療を行った．一方，症例2は低リスク群であったため，たこつぼ型心筋症に対しては経過観察として軽快した．低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが，脳梗塞に併発した時点で，たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり  ^{18)} ，高リスク群に入り予後不良となることも想定される．したがって，バイタルサインの変化に十分注意を払い，モニター心電図，採血，必要に応じて各種検査を行って治療にあたり，たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある．",
+    "raw": "たこつぼ型心筋症の院内死亡は4.5%とされ，死因の多くはたこつぼ型心筋症を発症させた基礎疾患によることが多い．基礎疾患が重篤な場合の死亡率は12.2%に及ぶことが知られている  ^{18)} ．たこつぼ型心筋症の急性期治療において，年齢，収縮期血圧，肺うっ血所見などの大リスク因子の個数と異常Q波の有無，QTc時間，持続性ST上昇の有無などの小リスク因子の個数に応じて高リスク群と低リスク群に分けた場合，低リスク群では経過観察のみで予後良好とされるが，高リスク群では大動脈内バルーンパンピングや経皮的心肺補助装置を含む集学的治療が必要になる機会が増加することが指摘されている  ^{18)} ．症例1，3はともに高リスク群に相当するため，たこつぼ型心筋症に対する治療を行った．一方，症例2は低リスク群であったため，たこつぼ型心筋症に対しては経過観察として軽快した．低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが，脳梗塞に併発した時点で，たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり  ^{18)} ，高リスク群に入り予後不良となることも想定される．したがって，バイタルサインの変化に十分注意を払い，モニター心電図，採血，必要に応じて各種検査を行って治療にあたり，たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある．",
+    "citation_text": "^{18)}",
+    "offset": [
+     464,
+     470
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 18,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_6",
+    "kind": "superscript",
+    "sentence": "しては経過観察として軽快した。低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが、脳梗塞に併発した時点で、たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり $ ^{18} $，高リスク群に入り予後不良となることも想定される。したがって、バイタルサインの変化に十分注意を払い、モニター心電図、採血、必要に応じて各種検査を行って治療にあたり、たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある。",
+    "raw": "しては経過観察として軽快した。低リスク群では必ずしもたこつぼ型心筋症に対する治療を必要としないが、脳梗塞に併発した時点で、たこつぼ型心筋症のリスク評価項目の小リスク因子を1つ満たすこととなり $ ^{18} $，高リスク群に入り予後不良となることも想定される。したがって、バイタルサインの変化に十分注意を払い、モニター心電図、採血、必要に応じて各種検査を行って治療にあたり、たこつぼ型心筋症を認めた際には循環器内科医と即座に連携を取って治療にあたる必要がある。",
+    "citation_text": "$ ^{18} $",
+    "offset": [
+     96,
+     105
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 18,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "superscript",
+    "sentence": "症例 2 は精神的ストレスにより発症した，たこつぼ型心筋症により血栓を形成し，その後，脳梗塞を発症したと考えられ，因果関係は B 群に相当する．精神的ストレスから発症した，たこつぼ型心筋症は肉体的ストレスから発症するたこつぼ型心筋症と比べ，症状として胸痛が有意に多いことが報告されており (70.83 vs. 36.66%)  ^{4)} ，本例もその特徴に合致していた．",
+    "raw": "症例 2 は精神的ストレスにより発症した，たこつぼ型心筋症により血栓を形成し，その後，脳梗塞を発症したと考えられ，因果関係は B 群に相当する．精神的ストレスから発症した，たこつぼ型心筋症は肉体的ストレスから発症するたこつぼ型心筋症と比べ，症状として胸痛が有意に多いことが報告されており (70.83 vs. 36.66%)  ^{4)} ，本例もその特徴に合致していた．",
+    "citation_text": "^{4)}",
+    "offset": [
+     164,
+     169
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "superscript",
+    "sentence": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "raw": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "citation_text": "^{12}",
+    "offset": [
+     62,
+     67
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 11,
+      "num": 12,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "superscript",
+    "sentence": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "raw": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "citation_text": "^{13}",
+    "offset": [
+     161,
+     166
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 13,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "superscript",
+    "sentence": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "raw": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "citation_text": "^{14}",
+    "offset": [
+     227,
+     232
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 13,
+      "num": 14,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "superscript",
+    "sentence": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "raw": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "citation_text": "^{15}",
+    "offset": [
+     381,
+     386
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 14,
+      "num": 15,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "superscript",
+    "sentence": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "raw": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "citation_text": "^{16}",
+    "offset": [
+     462,
+     467
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": 16,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "superscript",
+    "sentence": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "raw": "EGPA に合併する神経症状として末梢神経障害の頻度が高いが，脳梗塞を含む中枢神経障害は3～10％と比較的稀ながら生じる  ^{12} ．ANCAの対応抗原であるMPOが発現すると活性酸素の産生が惹起され，小血管の内皮障害やフィブリン壊死が誘発されると考えられており，脳梗塞は穿通枝領域の深部白質の小梗塞が多いとされる  ^{13} ．また，好酸球性心内膜炎に伴う心原性脳塞栓症では，高度な好酸球増加と心筋逸脱酵素上昇を伴う多発性脳梗塞が特徴とされる  ^{14} ．症例3ではたこつぼ型心筋症と脳梗塞がほぼ同時に発症していた．可能性としてEGPAによる脳梗塞後にたこつぼ型心筋症を合併したことが考えられる．しかし，たこつぼ型心筋症では一般的に胸部症状が激烈であることは稀であり，急性期に見過ごされ，後に心電図変化で初めてたこつぼ型心筋症と診断される例がある  ^{15} ．また，たこつぼ型心筋症発症時の心電図所見としてST上昇は71.1%，T波陰転化は61.3％に認められるが，T波陰転化のみの症例もあるとされている  ^{16} ．本例では脳梗塞の発症と考えられる構音障害の出現が，心エコーによるたこつぼ型心筋症の確認より早かったが，脳梗塞発症前にモニター心電図でのT波の陰転化を認めており，両者の因果関係は明確ではないと考えられ，C群に相当する．EGPAでは先行する気管支喘息から発症までの期間が平均3～8年とされているが，本例は気管支喘息から1カ月未満でEGPAを発症しており，短期間での急激な発症が交感神経の過度の緊張をもたらし，その結果，内因性カテコラミンの異常放出を促し，たこつぼ型心筋症を生じた可能性も考えられる．強皮症にたこつぼ型心筋症を合併した1例  ^{17} など，膠原病疾患によるたこつぼ型心筋症の症例報告は散見される．しかし，EGPAにたこつぼ型心筋症を合併した症例報告は検索した範囲では見出されず，貴重な1例と考えられた．",
+    "citation_text": "^{17}",
+    "offset": [
+     737,
+     742
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 17,
+      "uid": "u4_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_6",
+    "kind": "parenthetical",
+    "sentence": "Key words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis\n(Jpn J Stroke 40: 382–387, 2018)",
+    "raw": "Key words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis\n(Jpn J Stroke 40: 382–387, 2018)",
+    "citation_text": "(Jpn J Stroke 40: 382–387, 2018)",
+    "offset": [
+     104,
+     136
+    ],
+    "authors": [
+     "Jpn J Stroke 40: 382–387"
+    ],
+    "year": "2018",
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked",
+    "resolve_note": "no_ref_for_author_year"
+   }
+  ],
+  "keywords_auto": [
+   "蛸壺",
+   "心筋症",
+   "脳梗塞",
+   "症例",
+   "発症",
+   "心房",
+   "経過",
+   "異常"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 42,
+   "unresolved": 1,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "大阪医科大学内科学 IV・神経内科",
+   "清恵会病院脳神経外科",
+   "清恵会病院内科"
+  ],
+  "keywords_normalized": [
+   "蛸壺",
+   "心筋症",
+   "脳梗塞",
+   "症例",
+   "発症",
+   "心房",
+   "経過",
+   "異常"
+  ],
+  "normalized_body": "たこつぼ型心筋症(Takotsubo cardiomyopathy)は急性冠症候群類似の胸痛,心電図変化を起こし,冠動脈造影では有意な狭窄所見は認めずに,心尖部の無収縮と心基部の代償性過収縮により左室がたこつぼ型の形状を呈し壁運動異常に至る疾患である.その壁運動異常は1~2週間以内にほぼ正常化するとされている  ^{1)} .たこつぼ型心筋症を合併する急性脳卒中としてくも膜下出血が多いとされるが,脳梗塞とたこつぼ型心筋症の合併例も報告されている  ^{2)} .今回,たこつぼ型心筋症と脳梗塞を併発した3例を経験したので,相互の因果関係について文献的考察を加えて報告する.\n\n症例 1\n患者:85 歲,女性\n主訴:右片麻痺,意識障害\n\n要旨:経過中に脳梗塞とたこつぼ型心筋症を併発した3症例を経験した.症例1は85歳女性.心原性脳塞栓症の発症翌日にたこつぼ型心筋症を発症し,ニコランジル投与により軽快.症例2は67歳女性.精神的ストレスからたこつぼ型心筋症を発症し,2日後に脳塞栓症を発症.たこつぼ型心筋症に伴う心室内血栓を原因と考えられ保存的治療で軽快.たこつぼ型心筋症も経過観察で軽快した.症例3は68歳男性.好酸球性多発血管炎性肉芽腫症の経過中に脳梗塞とたこつぼ型心筋症をほぼ同時に発症し,ニコランジルとカルペリチド投与により軽快.症例1と3は自覚症状がなく,心電図とバイタルサインの変化により発見された.脳梗塞とたこつぼ型心筋症の因果関係は多様である.脳梗塞に心筋症を併発する場合,症状や所見が軽微なこともあるため,見逃される可能性がある.たこつぼ型心筋症の合併は転帰に影響し得るため,それを念頭に置いた脳梗塞診療が必要である.\nKey words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis\n\n既往歷:高血圧,糖尿病,脂質異常症\n現病歴:自宅トイレで大きな音がし,家人が様子を見に行ったところ右上下肢の脱力に気づき,意識が混濁していたため救急搬送された。\n\n入院時現症:血圧 220/100 mmHg,脈拍 80/分・整,SpO2 95% (room air).胸腹部に異常所見なし.神経学的所見は,JCS 10,左共同偏視あり.呂律は回らず発語は不明瞭で構音障害を呈していた.徒手筋力検査(MMT)1の筋力低下を伴う右片麻痺を認めた.NIHSS 25.\n\n入院時検査所見:一般血液検査所見に異常所見なし,BNP 870 pg/ml, D-dimer 16.70 μg/ml と高値. HbA1c(NGSP) 8.1%. 胸部 X 線検査では心胸郭比 57.6% と心拡大を認めた.胸水貯留はなし.心電図は不整なく洞調律で,ST 変化も認めなかった.頭部 MRI の拡散強調画像で左放線冠を中心に急性期梗塞を疑う淡い高信号域を認めた.MRA では左内頸動脈から中大脳動脈の描出が見られず内頸動脈閉塞が考えられた(Fig. 1A, B).\n\n入院後経過:Recombinant tissue plasminogen activator (rt-PA) 静注療法を行い(発症後2時間30分),エダラボンを開始した。rt-PA静注療法後6時間の評価ではNIHSSは8と改善が見られ,MRIの拡散強調画像では左前頭葉から側頭弁蓋部,島皮質,レンズ核を含む中大脳動脈領域において高信号域が明瞭化していた。入院翌日に一過性徐脈(心拍数31/分)と全身冷汗が出現.心電図で陰性T波を認めた(Fig. 1C). 心エコーで,左室心尖部壁運動の低下,たこつぼ様の形態変化,左室駆出分画(ejection fraction: EF)38%の左室収縮機能の低下を認めた.たこつぼ型心筋症と診断し,ニコランジルの投与を開始.第12病日の心エコーでは心尖部壁運動の改善を認めた.脳梗塞の原因としては経過中のモニター心電図にて心房粗動が検出され,心房粗動により形成された心内血栓からの塞栓症と判断した.第45病日にmRS 4でリハビリを目的として転院となった.\n\n日に一過性徐脈(心拍数31/分)と全身冷汗が出現。心電図で陰性T波を認めた(Fig. 1C)。心エコーで、左室心尖部壁運動の低下、たこつぼ様の形態変化、左室駆出分画(ejection fraction: EF) 38%の左室収縮機能の低下を認めた。たこつぼ型心筋症と診断し、ニコランジルの投与を開始。第12病日の心エコーでは心尖部壁運動の改善を認めた。脳梗塞の原因としては経過中のモニター心電図にて心房粗動が検出され、心房粗動により形成された心内血栓からの塞栓症と判断した。第45病日にmRS 4でリハビリを目的として転院となった。\n\n患者:67 歲,女性\n主訴:左上肢脱力感\n\nした。\n\n入院時現症:血圧 133/91 mmHg,脈拍 82/分・整,SpO2 98% (room air).胸腹部に異常所見なし.神経学的所見は JCS 0,脳神経系に異常なし.MMT は四肢で 5 であったが,左上肢 Barré 徵候と左下肢 Mingazzini 徴候が陽性であり,軽度の脱力が考えられた.腱反射は正常で Babinski 反射などの病的反射は陰性であった.NIHSS 2.\n\n入院時検査所見:一般血液検査所見に異常なし,BNP 126.2 pg/ml と上昇,D-dimer は正常範囲。胸部 X 線に異常なし。頸動脈エコーに異常なし。心電図で前胸部誘導に陰性 T 波,QT 延長を認めた (Fig. 2C)。心エコーでは基部の過収縮と心尖部の壁運動低下を認め,EF 53% に低下し,心内膜に左心室内血栓を疑う輝度の上昇を認めた。頭部 MRI で右頭頂葉に急性期脳梗塞像を認めたが,MRA では主幹動脈に狭窄や閉塞は見られなかった (Fig. 2A, B)。\n\nたこつぼ型心筋症と脳梗塞の合併例においてはそれらの因果関係によって急性期脳梗塞後にたこつぼ型心筋症を発症した群(A群),たこつぼ型心筋症後に脳梗塞を発症した群(B群),たこつぼ型心筋症と脳梗塞の因果関係が不明な群(C群)の3群に分類される  ^{9)} .A群では,脳梗塞により中枢自律神経線維網の障害,カテコラミン産生の亢進,他に入院や身体抑制に伴う精神的・肉体的ストレスなどがたこつぼ型心筋症の発症機序として推測されている.梗塞巣は中大脳動脈領域,脳底動脈領域に多いとされる  ^{9)} .B群では,たこつぼ型心筋症に伴う壁運動異常により左室内血栓が形成され,心原性脳塞栓を来す機序が推測されており  ^{10)} ,梗塞巣は中大脳動脈領域に多いとされる  ^{9)} .\n\n症例 1 は突然の意識障害と片麻痺で発症し,先行する胸部症状も見られず搬送時の心電図でも明らかな異常所見は見られなかった。しかし,入院後に全身冷汗とともに一過性徐脈が出現し,心エコーでたこつぼ様形態と心電図で T 波の陰転化が認められた。塞栓源ははっきりしなかったが,経過中に心房粗動が確認された。心房粗動も心房細動ほどではないが血栓形成が起こるとされており(心房内血栓:心房粗動 6.4%,心房細動 9.62%。左心耳血栓:心房粗動 5.9%,心房細動 9.9%)  ^{11} ,経過より心房粗動から形成された心内血栓による脳塞栓症に併発した,たこつぼ型心筋症と考えられた。因果関係は A 群に相当する。\n\nWe report here three patients with cerebral infarction associated with Takotsubo cardiomyopathy. Case 1 was an 85-year-old woman who suffered from Takotsubo cardiomyopathy one day after acute cerebral embolism, and her symptoms were relieved by Nicorandil administration. Case 2 was a 67-year-old woman who developed Takotsubo cardiomyopathy due to psychological stress. Two days later, she developed acute cerebral embolism that was attributed to Takotsubo cardiomyopathy. Clinical symptoms of cerebral embolism and cardiomyopathy were relieved by conservative treatment. Case 3 was a 68-year-old man. Takotsubo cardiomyopathy and cerebral infarction seemed to occur at almost the same time during the course of eosinophilic granulomatosis with polyangiitis. Left ventricular wall motion was improved by the administration of Nicorandil and Carperitide. Although cases 1 and 3 did not show clinical symptoms such as the chest pain, Takotsubo cardiomyopathy was identified from the changes in electrocardiogram and vital signs. The present findings show that cerebral infarction and Takotsubo cardiomyopathy could be associated with other factors. Since Takotsubo cardiomyopathy could potentially influence the outcome of cerebral infarction, more attention should be paid for the presence of Takotsubo cardiomyopathy in acute stroke care.\n\nKey words: Takotsubo cardiomyopathy, cerebral infarction, eosinophilic granulomatosis with polyangiitis\n(Jpn J Stroke 40: 382–387, 2018)",
+  "document_type": "article",
+  "is_single_article": true,
+  "quality_flags": [
+   "citations_unresolved",
+   "references_incomplete"
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "citations_unresolved",
+    "references_incomplete"
+   ],
+   "checked": true
+  }
+ }
+}

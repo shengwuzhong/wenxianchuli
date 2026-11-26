@@ -6,11 +6,14 @@
   无值即空串, 符合"没有就空着"。
 - 正文字数: unified 页 Text/Footnote 主读法总字符(QC 同口径), 按 summary mtime
   做增量持久缓存(out/.view_body_chars.json)——首次切换全库扫一次, 之后近秒开。
-- 实体列: ner_lite 产物, 去重最多 4 个 ";"连接。"""
+- 实体列: ner_lite 产物, 去重最多 4 个 ";"连接。
+- export_xlsx: 与视图同一份数据落 Excel(需 openpyxl, 惰性导入; 无则抛说明)。"""
 import io
 import json
 import os
 import re
+
+import qc   # ner_lite 产物路径唯一实现(qc.ner_lite_records), 不再各自拼 fds_extract/ner_lite
 
 # (key, 表头, 基准宽) —— 字段列在前, 实体列在后; "机构"字段与 org 实体并存,
 # 实体列表头加 "·实体" 后缀区分。
@@ -79,22 +82,17 @@ def cells_for(doc, out_root, ner_root):
     out["cspan"] = str(len(cs)) if cs else ""
     fr = m.get("footnote_refs") or []
     out["frefs"] = str(len(fr)) if fr else ""
-    # 实体 kind
-    fp = os.path.join(ner_root, "fds_extract", "ner_lite", doc, "ner_lite.json")
-    if os.path.isfile(fp):
-        try:
-            recs = (json.load(io.open(fp, encoding="utf-8")).get("records")) or []
-        except Exception:
-            recs = []
-        seen = {k: [] for k, _h, _w in KINDS}
-        for r in recs:
-            k = r.get("kind")
-            name = (r.get("name_model") or "").strip()
-            if k in seen and name and name not in seen[k]:
-                seen[k].append(name)
-        for k, _h, _w in KINDS:
-            if seen[k]:
-                out[k] = u"；".join(seen[k][:MAX_PER_CELL])
+    # 实体 kind(2026-11-26: 走 qc.ner_lite_records, 嵌套/扁平两套布局都读)
+    recs = qc.ner_lite_records(doc, ner_root)
+    seen = {k: [] for k, _h, _w in KINDS}
+    for r in recs:
+        k = r.get("kind")
+        name = (r.get("name_model") or "").strip()
+        if k in seen and name and name not in seen[k]:
+            seen[k].append(name)
+    for k, _h, _w in KINDS:
+        if seen[k]:
+            out[k] = u"；".join(seen[k][:MAX_PER_CELL])
     return out
 
 
@@ -128,3 +126,39 @@ def matrix(docs, out_root, ner_root):
         except Exception:
             pass
     return out
+
+
+def export_xlsx(fp, docs, out_root, ner_root):
+    """实体矩阵 → xlsx(与实体视图严格同一份数据: 同一 matrix())。
+    首行表头加粗冻结, 列宽按 COLUMNS 基准宽换算。返回导出的篇数。
+    openpyxl 惰性导入: 本仓库其余部分零依赖, 不能因为一个导出键把启动链拖上第三方包。"""
+    try:
+        from openpyxl import Workbook
+        from openpyxl.styles import Alignment, Font, PatternFill
+        from openpyxl.utils import get_column_letter
+        from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
+    except ImportError:
+        raise RuntimeError(u"导出 Excel 需要 openpyxl: pip install openpyxl")
+
+    def _clean(v):
+        # OCR 文本可能混入 XML 1.0 非法控制字符(如 \x0b), openpyxl 会直接拒写
+        return ILLEGAL_CHARACTERS_RE.sub("", v) if isinstance(v, str) else v
+
+    data = matrix(docs, out_root, ner_root)
+    ws = Workbook().active
+    ws.title = u"实体视图"
+    ws.append([u"文档"] + [h for _k, h, _w in COLUMNS])
+    for c in ws[1]:
+        c.font = Font(bold=True)
+        c.fill = PatternFill("solid", fgColor="D9E1F2")
+        c.alignment = Alignment(horizontal="center", vertical="center")
+    for i, (_k, _h, w) in enumerate(COLUMNS, start=2):
+        ws.column_dimensions[get_column_letter(i)].width = max(6, round(w / 10.0))
+    ws.column_dimensions["A"].width = 16
+    for d in docs:
+        cells = data.get(d) or {}
+        ws.append([_clean(d)] + [_clean(cells.get(k, "")) for k, _h, _w in COLUMNS])
+    ws.freeze_panes = "B2"
+    ws.auto_filter.ref = "A1:%s1" % get_column_letter(1 + len(COLUMNS))
+    ws.parent.save(fp)
+    return len(docs)

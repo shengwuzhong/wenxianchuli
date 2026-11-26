@@ -17,7 +17,7 @@ import shutil
 import threading
 import time
 import tkinter as tk
-from tkinter import filedialog, messagebox, scrolledtext, ttk
+from tkinter import filedialog, messagebox, scrolledtext, simpledialog, ttk
 
 import archive
 import pipeline
@@ -92,11 +92,14 @@ def channel_display(d):
     return " ".join("✔" if d["ch"][c] else "—" for c in CH)
 
 
-def timing_display(rec):
-    if not rec or ("ocr_s" not in rec and "llm_s" not in rec):
+def timing_display(recs):
+    """时间分析列 = 该篇累计: OCR 累计(acquire 各次实跑之和, 缓存命中贡献~0) : LLM 累计(ner 等)"""
+    recs = [r for r in (recs or []) if isinstance(r, dict)]
+    if not recs:
         return "-"
-    return "%s : %s" % (fmt_duration(rec.get("ocr_s", 0)),
-                        fmt_duration(rec.get("llm_s", 0)))
+    ocr = sum(int(r.get("ocr_s") or 0) for r in recs)
+    llm = sum(int(r.get("llm_s") or 0) for r in recs)
+    return "%s : %s" % (fmt_duration(ocr), fmt_duration(llm))
 
 
 def _acquire_instance_sock(attempts=15, wait=0.3):
@@ -186,8 +189,9 @@ def _ch_done(doc, ch, out_dir=None):
 
 
 def _ner_done(dd, ner_root=None):
-    return os.path.isfile(os.path.join(ner_root or NER_ROOT, "fds_extract", "ner_lite",
-                                      os.path.basename(dd), "ner_lite.json"))
+    # 2026-11-26: 走 qc.ner_lite_file 统一解析, 嵌套(fds_extract/ner_lite/)与历史扁平
+    # (<zone>/<doc>/)两套布局都算"已跑"——此前只认嵌套, 133 篇跑成功却显示"未跑"。
+    return qc.ner_lite_file(os.path.basename(dd), ner_root or NER_ROOT) is not None
 
 
 def scan_docs(up=None, out_dir=None, ner_root=None, include_archived=True, arch_root=None):
@@ -615,7 +619,7 @@ class App(tk.Tk):
         self.after(50, self.refresh)
         self._log("就绪: 拖 PDF 到 uploads; Ctrl/Shift 多选可批量(默认 %d 篇并发, 顶栏可调)。"
                   "「一键重跑」= 执行勾选的阶段(主区) / 右端箭头选阶段; "
-                  "「快速重跑(跳NER)」不烧 LLM。质检列只查必抽项齐全, 缺项报红。" % self.runner.parallel)
+                  "「快速重跑(收敛链)」不取数/不跑NER。质检列只查必抽项齐全, 缺项报红。" % self.runner.parallel)
 
     def _runner_for(self, workspace):
         key = workspace.root
@@ -676,13 +680,13 @@ class App(tk.Tk):
         viewbar.pack(fill="x", pady=(0, 4))
         ttk.Label(viewbar, text="文档 ID").pack(side="left")
         self.search_var = tk.StringVar()
-        search = ttk.Entry(viewbar, textvariable=self.search_var, width=18)
+        search = ttk.Entry(viewbar, textvariable=self.search_var, width=12)
         search.pack(side="left", padx=(4, 12))
         self.search_var.trace_add("write", lambda *_args: self._apply_view())
         ttk.Label(viewbar, text="状态").pack(side="left")
         self.filter_var = tk.StringVar(value="全部")
         filter_box = ttk.Combobox(viewbar, textvariable=self.filter_var, width=8, state="readonly",
-                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "非正规", "特殊", "未跑", "未跑NER", "完成"))
+                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "待定", "非正规", "特殊", "未跑", "未跑NER", "完成"))
         filter_box.pack(side="left", padx=4)
         filter_box.bind("<<ComboboxSelected>>", lambda _ev: self._apply_view())
         ttk.Label(viewbar, text="语言").pack(side="left", padx=(8, 0))
@@ -694,14 +698,21 @@ class App(tk.Tk):
         self.entity_view = tk.BooleanVar(value=False)
         tk.Checkbutton(lang_box.master, text="实体视图", variable=self.entity_view,
                        command=self._switch_view).pack(side="left", padx=(10, 0))
-        self.count_lbl = ttk.Label(viewbar, text="文档 0 篇", foreground="#4b5563")
-        self.count_lbl.pack(side="right", padx=4)
+        # 实体专属按钮只在实体视图下挂出(平时收起, 不挤"全选"按钮)
+        self._btn_ent_refresh = ttk.Button(lang_box.master, text="更新实体",
+                                           command=self._refresh_entities)
+        self._btn_ent_export = ttk.Button(lang_box.master, text="导出Excel",
+                                          command=self._export_entity_xlsx)
+        # 右侧打包次序 = 被裁时的牺牲次序: 先包者最右且最后被裁。
+        # 全选/已选 是功能件优先保; 文档计数纯展示, 顶栏溢出时先裁它(不再"全选被挤掉")。
         selection_box = ttk.Frame(viewbar)
         selection_box.pack(side="right", padx=8)
         self.sel_lbl = ttk.Label(selection_box, text="未选中")
         self.sel_lbl.pack(side="left", padx=(0, 4))
         self.btn_clear_sel = ttk.Button(selection_box, text="全选", command=self._toggle_select_all)
         self.btn_clear_sel.pack(side="left")
+        self.count_lbl = ttk.Label(viewbar, text="文档 0 篇", foreground="#4b5563")
+        self.count_lbl.pack(side="right", padx=4)
         table = ttk.Frame(wrap)
         table.pack(fill="both", expand=True)
         self.tree = ttk.Treeview(table, columns=(), show="tree headings", height=12,
@@ -718,6 +729,7 @@ class App(tk.Tk):
         self.tree.tag_configure("qc_bad", foreground="#b03030")
         self.tree.tag_configure("qc_nonregular", foreground="#2563eb")
         self.tree.tag_configure("qc_novol", foreground="#7c3aed")   # 免卷期刊: 紫
+        self.tree.tag_configure("qc_warn", foreground="#b45309")    # 待定: 必有项齐但三类实体未检测
         self.tree.tag_configure("state_complete", foreground="#000000")
         self.tree.tag_configure("state_running", foreground="#1d4ed8")
         self.tree.tag_configure("state_unrun", foreground="#6b7280")
@@ -733,6 +745,10 @@ class App(tk.Tk):
         self.tree_vscroll = sb
         self.tree.configure(yscrollcommand=sb.set)
         sb.grid(row=0, column=1, sticky="ns")
+        hsb = ttk.Scrollbar(table, orient="horizontal", command=self.tree.xview)
+        self.tree_hscroll = hsb
+        self.tree.configure(xscrollcommand=hsb.set)
+        hsb.grid(row=1, column=0, sticky="ew")
         self._column_base = {"#0": 150, "state": 64, "qc": 190, "language": 58,
                              "channels": 58, "ner": 54, "timing": 104,
                              "done_at": 100, "runs": 64, "note": 220}
@@ -754,13 +770,13 @@ class App(tk.Tk):
         #   右端小箭头 = 只负责打开菜单改勾选。
         # 必须是同一个控件——拆成两个按钮会变成"两个键", 用 Menubutton 又会让点哪都弹菜单、
         # 逼用户再确认一次。所以用单个 Button + 按下坐标判断落在哪个热区。
-        # 「快速重跑(跳NER)」仍是独立键: 它存在的目的就是不重复调 LLM。
+        # 「快速重跑(收敛链)」仍是独立键: 只跑元数据+呈现, 不重取数、不跑 LLM。
         grp = ttk.Frame(act)
         grp.pack(side="left", padx=(4, 8))
         self.btn_rerun = ttk.Button(grp, text="一键重跑  ▾", command=self._on_rerun_click)
         self.btn_rerun.pack(side="left")
         self.btn_rerun.bind("<ButtonPress-1>", self._note_click_x)
-        self.btn_quick = ttk.Button(grp, text="快速重跑(跳NER)", command=self._rerun_fast)
+        self.btn_quick = ttk.Button(grp, text="快速重跑(收敛链)", command=self._rerun_fast)
         self.btn_quick.pack(side="left", padx=(4, 0))
         self.stage_menu = tk.Menu(self, tearoff=0, postcommand=self._build_stage_menu)
         self.btn_stop = ttk.Button(act, text="停止", command=self._stop_batch, state="disabled")
@@ -962,6 +978,8 @@ class App(tk.Tk):
             return "qc_novol"
         if qr and qr.get("level") == "nonregular":
             return "qc_nonregular"
+        if qr and qr.get("level") == "warn":
+            return "qc_warn"
         state = self._display_state(doc)
         if state in ("运行中", "排队"):
             return "state_running"
@@ -982,8 +1000,11 @@ class App(tk.Tk):
         self._column_base = dict([("#0", 150)] + [(c, w) for c, w, _t, _a in colspec])
 
     def _switch_view(self):
-        """一键切换: 文档视图(状态/质检/…) ↔ 实体视图(机构/基金/软件/数据集)。"""
+        """一键切换: 文档视图(状态/质检/…) ↔ 实体视图(机构/基金/软件/数据集)。
+        实体专属按钮(更新实体/导出Excel)随视图挂出收起, 文档视图下顶栏保持原样。"""
         if self.entity_view.get():
+            self._btn_ent_refresh.pack(side="left", padx=(4, 0))
+            self._btn_ent_export.pack(side="left", padx=(4, 0))
             self._set_columns(self._ent_colspec)
             # 切到实体视图时全量取一次实体矩阵; 之后 refresh 新增的篇目暂显示空格,
             # 再切一次即刷新(NER 产物是 LLM 阶段产出, 不值得每次 refresh 全库重读)。
@@ -991,13 +1012,63 @@ class App(tk.Tk):
             self._ent_cache = entview.matrix(sorted(self.docs), self.workspace.out,
                                              self.workspace.ner_root)
         else:
+            self._btn_ent_refresh.pack_forget()
+            self._btn_ent_export.pack_forget()
             self._set_columns(self._doc_colspec)
         self._fit_tree_columns()
         self._apply_view()
 
+    def _refresh_entities(self):
+        """更新实体视图: 重读题录+NER 产物并重渲(NER 是 LLM 阶段产物,
+        默认只在切换视图时全量取一次; 此键手动强制刷新, 比如 ner 阶段补跑完之后)。
+        全程反馈: 状态栏提示+忙光标, 完成后日志报篇数/实体数/耗时。"""
+        t0 = time.time()
+        self.status_lbl.configure(text="正在更新实体视图…")
+        self.configure(cursor="watch")
+        self.update_idletasks()
+        try:
+            self._ent_cache = entview.matrix(sorted(self.docs), self.workspace.out,
+                                             self.workspace.ner_root)
+        finally:
+            self.configure(cursor="")
+        dt = time.time() - t0
+        n_with_ent = sum(1 for c in self._ent_cache.values()
+                         if any(c.get(k) for k, _h, _w in entview.KINDS))
+        note = "" if self.entity_view.get() else "(未开实体视图, 仅刷新缓存)"
+        self._log("[实体视图] 已重读 %d 篇, 含实体 %d 篇, 用时 %.1fs%s"
+                  % (len(self._ent_cache), n_with_ent, dt, note))
+        if self.entity_view.get():
+            self._fit_tree_columns()
+            self._apply_view()
+
+    def _export_entity_xlsx(self):
+        """实体矩阵导出 Excel: 与实体视图同一份数据(entview.export_xlsx),
+        落盘位置用户自选, 完成后日志留路径。"""
+        name = "实体视图_%s.xlsx" % time.strftime("%Y%m%d_%H%M%S")
+        fp = filedialog.asksaveasfilename(
+            parent=self, title="导出实体视图", initialdir=self.workspace.root,
+            initialfile=name, defaultextension=".xlsx",
+            filetypes=[("Excel", "*.xlsx")])
+        if not fp:
+            return
+        self.status_lbl.configure(text="正在导出 Excel…")
+        self.configure(cursor="watch")
+        self.update_idletasks()
+        try:
+            n = entview.export_xlsx(fp, sorted(self.docs), self.workspace.out,
+                                    self.workspace.ner_root)
+        except Exception as e:
+            messagebox.showerror("导出失败", str(e), parent=self)
+            return
+        finally:
+            self.configure(cursor="")
+        self._log("[实体视图] 已导出 %d 篇 -> %s" % (n, fp))
+
     def _fit_tree_columns(self):
         available = max(240, self.tree.master.winfo_width() - self.tree_vscroll.winfo_reqwidth() - 4)
-        ratio = min(1.0, available / float(sum(self._column_base.values())))
+        # 2026-11-26: 列总宽超出窗口时不再按比例硬挤(字挤到看不清), 保持基准宽交给横向滚动条;
+        # 放得下时才拉伸铺满。
+        ratio = 1.0 if sum(self._column_base.values()) > available else available / float(sum(self._column_base.values()))
         for col, width in self._column_base.items():
             self.tree.column(col, width=max(30, int(width * ratio)))
 
@@ -1022,6 +1093,8 @@ class App(tk.Tk):
                                        or (qr and qr.get("level") == "bad")):
                 continue
             if mode == "未通过" and not (qr and qr.get("level") == "bad"):
+                continue
+            if mode == "待定" and not (qr and qr.get("level") == "warn"):
                 continue
             if mode == "非正规" and not (qr and qr.get("level") == "nonregular"):
                 continue
@@ -1048,7 +1121,7 @@ class App(tk.Tk):
                     "-" if d["state"] == "未跑" else (qr or {}).get("language", "检查中"),
                     channel_display(d),
                     "已跑" if d.get("ner") else "未跑",
-                    timing_display(h[-1] if h else None),
+                    timing_display(h),
                     time.strftime("%m-%d %H:%M", time.localtime(d["done_at"])) if d["done_at"] else "-",
                     runs,
                     self._notes.get(doc, ""))
@@ -1154,7 +1227,7 @@ class App(tk.Tk):
                                 and not self.runner.is_stopping() else "disabled")
         n = len(self._checked_stages()) if hasattr(self, "stage_vars") else 0
         if has:
-            self.sel_lbl.configure(text="已选 %d 篇 ｜ 菜单勾选 %d 段" % (len(docs), n))
+            self.sel_lbl.configure(text="已选 %d ｜ 勾选 %d 段" % (len(docs), n))
         else:
             self.sel_lbl.configure(text="未选中")
 
@@ -1203,13 +1276,14 @@ class App(tk.Tk):
 
 
     def _rerun_fast(self):
-        """快速重跑(跳NER): 全链减实体抽取——这个键存在的唯一目的就是不重复烧 LLM。
+        """快速重跑(收敛链): 只跑会改 metadata/呈现的后段, 不重取数、不跑 NER。
 
         不改动菜单里的勾选状态: 菜单勾选是另一条路(自定义子集), 替用户改勾选
         会让他下一次"执行选中阶段"跑出没预期的集合。
         """
-        ids = [i for i in stages.ORDER if i != "ner"]
-        self._run_stages(ids, "快速重跑(跳NER)")
+        # 收敛链语义 = stages.LEAN_IDS(元数据+竖排+呈现), 不再默认重取数/NER。
+        ids = list(stages.LEAN_IDS)
+        self._run_stages(ids, "快速重跑(收敛链)")
 
     def _retry_missing(self):
         jobs = [(doc, self.docs[doc]) for doc in sorted(self.docs)
@@ -1350,10 +1424,17 @@ class App(tk.Tk):
         msg += "\n\nPDF 与 out/ 产物会移到 archive/，之后可在「已归档…」里恢复。"
         if not messagebox.askokcancel("确认归档", msg, parent=self):
             return
+        # 归档原因: 与备注分离落库——备注是工作台杂项批注, 原因回答"当初为什么归档";
+        # 不填也能归档, 但清单里会一直缺这一列的锚点(回看时定位不到)。
+        reason = simpledialog.askstring(
+            "归档原因",
+            "这批文献为什么归档？\n\n可空。示例：质检红-原文证据缺失 / 重复版本 / 合格入库。\n"
+            "会写进归档清单的「归档原因」列。",
+            parent=self) or ""
         try:
             r = archive.archive_docs(docs, out_root=self.workspace.out,
                                      up_root=self.workspace.uploads, arch_root=self.workspace.archive,
-                                     meta_note=self._notes)
+                                     meta_note=self._notes, reason=reason)
         except Exception as e:
             messagebox.showerror("归档失败", str(e), parent=self)
             return
@@ -1619,8 +1700,9 @@ class ArchiveWindow(tk.Toplevel):
     都与工作台不同, 混在同一张表里会让"归档"看起来只是打了个标(用户 2026-11-13 要求能查看)。
     """
 
-    COLS = (("title", 330, "标题"), ("journal", 130, "刊名"), ("year", 56, "年"),
-            ("qc", 130, "质检"), ("when", 130, "归档时间"), ("note", 180, "备注"))
+    COLS = (("title", 300, "标题"), ("journal", 120, "刊名"), ("year", 50, "年"),
+            ("language", 50, "语言"), ("qc", 130, "质检(归档时)"), ("when", 126, "归档时间"),
+            ("reason", 150, "归档原因"), ("note", 150, "备注"))
 
     def __init__(self, app):
         tk.Toplevel.__init__(self, app)
@@ -1652,7 +1734,7 @@ class ArchiveWindow(tk.Toplevel):
                                  selectmode="extended")
         for cid, w, txt in (("doc", 210, "文档"),) + self.COLS:
             self.tree.heading(cid, text=txt)
-            anchor = "w" if cid in ("doc", "title", "journal", "qc") else "center"
+            anchor = "w" if cid in ("doc", "title", "journal", "qc", "reason") else "center"
             self.tree.column(cid, width=w, anchor=anchor)
         self.tree.tag_configure("qc_bad", foreground="#b03030")
         self._archive_column_base = {"doc": 110}
@@ -1690,12 +1772,20 @@ class ArchiveWindow(tk.Toplevel):
         self.tree.delete(*self.tree.get_children())
         for it in self.items:
             miss = it.get("qc_issues") or []
-            qtxt = "✔ 通过" if not miss else "✘ 缺 " + "/".join(miss)
+            if not miss:
+                qtxt = "✔ 通过"
+            else:
+                # 与工作台质检列同口径(qc.label = "✘ N 项 前四项"): 同一篇两处不再长得不一样
+                head = "/".join(miss[:4]) + ("…" if len(miss) > 4 else "")
+                qtxt = "✘ %d 项 %s" % (len(miss), head)
+            # 老索引无 reason 字段: 退备注, 再退 "—"(加 reason 之前的归档只有 note)
+            reason = it.get("reason") or it.get("note") or "—"
             self.tree.insert("", "end", iid=it["doc"], tags=("qc_bad",) if miss else (),
                              values=(it.get("doc"), it.get("title") or "",
                                      it.get("journal") or "", it.get("year") or "",
+                                     it.get("language") or "",
                                      qtxt, (it.get("archived_at") or "").replace("T", " ")[:16],
-                                     it.get("note") or ""))
+                                     reason, it.get("note") or ""))
         n_bad = sum(1 for it in self.items if it.get("qc_issues"))
         self.cnt.configure(text="共 %d 篇%s" % (
             len(self.items), "，其中 %d 篇有缺项" % n_bad if n_bad else ""))

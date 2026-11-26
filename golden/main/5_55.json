@@ -1,0 +1,2699 @@
+{
+ "doc": "5_55",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-B 人工核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "5_55",
+  "generated": "2026-11-26 09:52",
+  "title": {
+   "value": "アプタマー技術による大規模疾患プロテオミクス",
+   "page": 1,
+   "box": [
+    298.6,
+    224.2,
+    937.8,
+    257.3
+   ],
+   "uid": "u0_2",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "アプタマー技術による大規模疾患プロテオミクス",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      22
+     ],
+     "norm_span": [
+      0,
+      22
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "Large-scale Disease Proteomics by Aptamer Technology",
+   "page": 9,
+   "box": [
+    270.9,
+    183.6,
+    966.4,
+    220.8
+   ],
+   "uid": "u8_1",
+   "confidence": {
+    "level": "mid",
+    "source": "tail_matter"
+   },
+   "normalized": "Large-scale Disease Proteomics by Aptamer Technology",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      52
+     ],
+     "norm_span": [
+      0,
+      52
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "古市真木雄",
+    "markers": [
+     "1,2"
+    ],
+    "affiliation": "フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3",
+    "role": null,
+    "roman": "Makio Furuichi",
+    "uid": "u0_3",
+    "page": 1,
+    "box": [
+     385.7,
+     318.7,
+     853.8,
+     399.9
+    ],
+    "normalized": "古市真木雄",
+    "name_key": "古市真木雄",
+    "roman_normalized": "Makio Furuichi",
+    "roman_key": "makiofuruichi",
+    "affiliation_normalized": "フォーネスライフ株式会社",
+    "affiliation_key": "フォーネスライフ株式会社"
+   },
+   {
+    "name": "和賀巌",
+    "markers": [
+     "*1,2,3"
+    ],
+    "affiliation": "フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3",
+    "role": null,
+    "roman": "Iwao Waga",
+    "uid": "u0_3",
+    "page": 1,
+    "box": [
+     385.7,
+     318.7,
+     853.8,
+     399.9
+    ],
+    "normalized": "和賀巌",
+    "name_key": "和賀巌",
+    "roman_normalized": "Iwao Waga",
+    "roman_key": "iwaowaga",
+    "affiliation_normalized": "フォーネスライフ株式会社",
+    "affiliation_key": "フォーネスライフ株式会社"
+   },
+   {
+    "name": "小田吉哉",
+    "markers": [
+     "4"
+    ],
+    "affiliation": "東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F",
+    "role": null,
+    "roman": "Yoshiya Oda",
+    "uid": "u0_3",
+    "page": 1,
+    "box": [
+     385.7,
+     318.7,
+     853.8,
+     399.9
+    ],
+    "normalized": "小田吉哉",
+    "name_key": "小田吉哉",
+    "roman_normalized": "Yoshiya Oda",
+    "roman_key": "yoshiyaoda",
+    "affiliation_normalized": "東京大学大学院医学系研究科リピドミクス社会連携講座",
+    "affiliation_key": "東京大学大学院医学系研究科リピドミクス社会連携講座"
+   }
+  ],
+  "affiliations": [
+   "フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3",
+   "東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F",
+   "NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7",
+   "東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1"
+  ],
+  "journal": {
+   "value": "Proteome Letters",
+   "confidence": {
+    "level": "mid",
+    "source": "doi"
+   },
+   "normalized": "Proteome Letters",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      16
+     ],
+     "norm_span": [
+      0,
+      16
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": "Proteome Letters",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "Proteome Letters",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      16
+     ],
+     "norm_span": [
+      0,
+      16
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "year": {
+   "value": 2020,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2020",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 5,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "5",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1
+     ],
+     "norm_span": [
+      0,
+      1
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": 2,
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "2",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1
+     ],
+     "norm_span": [
+      0,
+      1
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "pages": {
+   "value": "55-63",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "55-63",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      5
+     ],
+     "norm_span": [
+      0,
+      5
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "蛋白質",
+   "アプタマー",
+   "修飾",
+   "標的",
+   "疾患",
+   "検体",
+   "測定",
+   "結合"
+  ],
+  "keywords_en": [
+   "affinity proteomics",
+   "modified aptamer",
+   "large-scale proteome researches",
+   "prognosis"
+  ],
+  "abstract": {
+   "value": "近年，質量分析技術の発展や新技術の出現により，大規模な疾患プロテオーム研究事例が増えてきた。本報告では，血液中の数千種類のタンパク質を同時に解析できる修飾型人工 DNA 配列（アプタマー）を用いた Affinity Proteomics 技術に焦点を当てて，多数の検体が用いられている最近の大規模研究を中心に幾つかの研究例を報告する。今回紹介する技術の特徴は，まず抗体の代わりに数千種類の修飾型アプタマーを準備し，血液中の各標的タンパク質に特異的に結合させ，洗浄し，標的タンパク質と結合したアプタマーのみを遺伝子チップで捕捉して定量する，つまりタンパク質を遺伝子のようにマイクロアレイ上で測定する技術である。本法は多検体測定と定量性に優れていることから臨床応用例が多い。国内における臨床プロテオーム研究分野の発展と社会実装の一助になると考えて最新動向を総説として記述した。",
+   "page": 1,
+   "box": [
+    163.6,
+    603.0,
+    1127.7,
+    980.8
+   ],
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u0_5"
+   },
+   "normalized": "近年,質量分析技術の発展や新技術の出現により,大規模な疾患プロテオーム研究事例が増えてきた。本報告では,血液中の数千種類のタンパク質を同時に解析できる修飾型人工 DNA 配列(アプタマー)を用いた Affinity Proteomics 技術に焦点を当てて,多数の検体が用いられている最近の大規模研究を中心に幾つかの研究例を報告する。今回紹介する技術の特徴は,まず抗体の代わりに数千種類の修飾型アプタマーを準備し,血液中の各標的タンパク質に特異的に結合させ,洗浄し,標的タンパク質と結合したアプタマーのみを遺伝子チップで捕捉して定量する,つまりタンパク質を遺伝子のようにマイクロアレイ上で測定する技術である。本法は多検体測定と定量性に優れていることから臨床応用例が多い。国内における臨床プロテオーム研究分野の発展と社会実装の一助になると考えて最新動向を総説として記述した。",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      386
+     ],
+     "norm_span": [
+      0,
+      386
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "abstract_en": {
+   "value": "According to the resent progress on the mass spectrometric technologies and the other novel approaches for quantitative protein analysis, the large-scale proteome researches with disease related human specimens have increased. In this report, affinity proteomics are focused on, which could analyze thousands of proteins in blood at the same time. As the technical feature, thousands of artificial DNA aptamers are prepared, then bound to proteins in the blood. The signals on the microarray of each aptamer reflects each target protein amounts. In addition to the technical points, the novel trends and new findings found in more than 200 papers, which might contribute to the future of the proteome research field and social implementation, are also described as our review report.",
+   "page": 9,
+   "box": [
+    270.9,
+    183.6,
+    966.4,
+    220.8
+   ],
+   "from_tail": true,
+   "confidence": {
+    "level": "mid",
+    "source": "regex",
+    "uid_head": "u8_1"
+   },
+   "normalized": "According to the resent progress on the mass spectrometric technologies and the other novel approaches for quantitative protein analysis, the large-scale proteome researches with disease related human specimens have increased. In this report, affinity proteomics are focused on, which could analyze thousands of proteins in blood at the same time. As the technical feature, thousands of artificial DNA aptamers are prepared, then bound to proteins in the blood. The signals on the microarray of each aptamer reflects each target protein amounts. In addition to the technical points, the novel trends and new findings found in more than 200 papers, which might contribute to the future of the proteome research field and social implementation, are also described as our review report.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      783
+     ],
+     "norm_span": [
+      0,
+      783
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [
+   "Keywords: affinity proteomics; modified aptamer; large-scale proteome researches; prognosis."
+  ],
+  "body": "生活習慣を変えることで，避けることのできる病を可能な限り未然に防ぎ，健康に老いて，天寿を全うすることは誰もが望むことではなかろうか？近年，病気の一歩手前，所謂「未病領域」へ人々の関心が高まり，疾患プロテオーム研究が進展し，発症リスクや予後を予測する試みも始まっている。\n人体を構成する三大要素のうち「タンパク質」は水を除くと約半分の質量を占め，体の構造維持や生命活動の中で重要な機能・役割を担っている。また，タンパク質はヒトが生きていくために欠かすことができない三大栄養素の一つでもある。タンパク質は，遺伝子に保存された遺伝情報が，転写，翻訳されることで発現し，ユビキチン・プロテアソーム系などの分解メカニズムにより量的な制御がなされている。ヒトでは，約19,000種の遺伝子でコードされている約3万～5万種ともいわれるタンパク質が生命活動を支えている。このタンパク質は多種多様な機能を持っていることから表現型に近いバイオマーカーとして考えられている。人生に大きな影響を与える「病」と「老い」を理解するためにも，プロテオーム研究が精力的に行われている。\n\n近年，質量分析技術の発展や新技術の出現により，大規模な疾患プロテオーム研究事例が増えてきた。本報告では，血液中の数千種類のタンパク質を同時に解析できる修飾型人工 DNA 配列（アプタマー）を用いた Affinity Proteomics 技術に焦点を当てて，多数の検体が用いられている最近の大規模研究を中心に幾つかの研究例を報告する。今回紹介する技術の特徴は，まず抗体の代わりに数千種類の修飾型アプタマーを準備し，血液中の各標的タンパク質に特異的に結合させ，洗浄し，標的タンパク質と結合したアプタマーのみを遺伝子チップで捕捉して定量する，つまりタンパク質を遺伝子のようにマイクロアレイ上で測定する技術である。本法は多検体測定と定量性に優れていることから臨床応用例が多い。国内における臨床プロテオーム研究分野の発展と社会実装の一助になると考えて最新動向を総説として記述した。\n\n行われてきた．健康成人においては，血液中に含まれるタンパク質は約2,200種類ともいわれる．しかし怪我や病気による細胞のダメージや細胞死により組織・細胞内から流出した成分が血液中に流入することにより数千種類ものタンパク質が血中に含まれているとされる<sup>1)</sup>．\n生活習慣病の多くは，偏った食生活や運動不足などによって引き起こされる身体の異常な状態である．単一のバイオマーカーよりも複数のバイオマーカーを用いて総合的に理解することで，ある疾患と別の疾患との関連や疾患の予兆を把握できると考えられている．昨今では血中バイオマーカーと，がんや心血管疾患などの生活習慣病の関係に着目し，血液を用いて疾病リスクを算定する試みが身近な医療サービスの一つとして提供される時代になってきた．\n\n近年の目覚ましい質量分析装置の改良  ^{2)} ～  ^{4)} や新技術  ^{5)} の出現により，血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら，定量性とスループットを考えると質量分析による血漿・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして，検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan  ^{®} と呼ばれるアプタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し，その特徴を紹介したい。\n\n抗体は，異物を排除するために生物が持つ防御システムの一部として，異物の立体構造を認識することで機能する。その特異的な結合力を活かして標的物質を検出する等，生命科学研究ツールとして欠くことができない生体材料である。抗体はインフルエンザ検査薬や抗がん剤等の医薬品として，産業界で多く活用されている。しかしながら，抗体はロット間差など品質管理が容易ではないことや，化学修飾が困難なこと，生産コストが高いことなど，産業用途の課題も指摘されている。また，現状ではマルチプレックスでの同時検出は数百種類程度に限られている。\n\n1990 年代，多様な核酸配列を保有するプールの中から，標的物質にだけ強く結合する塩基配列を選択する技術（SELEX : Systematic Evolution of Ligands by Exponential enrichment）が報告  ^{6)} された．この手法で取得される核酸リガンド，またはアプタマー（Aptamer）の一般的な取得スキームを Fig. 1 に示す．アプタマーは，ラテン語の aptus（適する，Fit する）に由来する名称である．（1）5'末端と3'末端それぞれに PCR で増幅するための固定長領域を持つランダムライブラリーを準備する．次に（2）緩衝液中でフォールディングさせ，ビーズなどに固定化\n\n(1) DNA random pool was synthesized including PCR primer-regions. N means A, T, G, and C amides mixed reaction process, Black and grey rectangle indicate the primer regions. (2) Each synthesized DNA fragments make 3-dimensional structures depends on their each DNA sequence nature. (3) Target protein (triangle) was immobilized to beads or plates. (4) Synthesized DNA mixture is incubated with target protein. (5) After washing, Aptamer candidate, which potentially bind to the target tightly, is selected. (6) Aptamer candidate molecules are harvested and subject to amplify. (7) Preparation of amplified Aptamer candidates by PCR, then used of further selections.\n\nしたタンパク質等の標的物質 (3) とインキュベートする (4)。標的物質と特異的な相互作用を持つ配列は標的物質に結合するが、相互作用しない配列は遊離の状態で溶液中に漂う。ビーズを洗浄することで標的物質に結合する配列のみ (6) が得られる。この配列を PCR で増幅することでクローンを増やし (7)、次のラウンドのライブラリとして用いる。この 1 連の工程を 1 サイクルとし、通常は 7-12 サイクル繰り返すが、後半の工程では洗浄工程の条件をより厳しくし、標的物質に強く結合する配列を得ることができる。最終的に特定の物質に対して高い親和性を示す核酸が、アプタマーである。抗体と同様に立体構造を認識して機能するなど、アプタマーと抗体の共通点は多く、抗体様核酸とも呼ばれる。このアプタマーは化学合成で製造するため、品質維持が比較的容易で、ロット間差が小さい。化学修飾が容易なことから産業応用が多方面から期待されてきた。実際に実用化されたものは老人性黄斑変性症の治療薬として使われる Macugen® や、筆者らが開発した研究用試薬 Immuno-Aptamer™ などがある。アプタマーは先に挙げた抗体の種々の産業上の課題に対して有利であるが、普及を推進するような応用事例がまだ充分ではないと筆者らは考えている。本稿で紹介する SOMAscan テクノロジーは、アプタマーの化学修飾の容易さとマイクロアレイ技術の強みを組み合わせて実現したハイスループット定量解析テクノロジーである。\n\nタンパク質は、ポリペプチド鎖と呼ばれるアミノ酸が折り畳まれて複雑な立体構造を形成し、20 種のアミノ酸残基の性質により、抗体に代表されるような複雑な相互作用や、酵素において見られるような化学反応の場を提供している。SOMAscan® で利用するアプタマーには、デオキシチミンの代わりにデオキシウラシルの 5 位に必須アミノ酸の側鎖を模倣した 4 種類の修飾塩基を用いている。天然の DNA よりも結合多様性を持ったランダムライブラリーを出発材料 (Fig. 1, (1)) として準備する。Fig. 2 にこの修飾塩基とアミノ酸との化学構造の比較を示す。疎水的な性質を持つアミノ酸の側鎖部分が構造変換されている。この修飾型アプタマーを用いることにより、標的となるタンパク質との特異的な相互作用をもつアプタマーの開発が可能になった。非修飾の天然核酸で得られたアプタマーと比較して、解離が遅いこと⁷) が特徴で、Slow-Off-rate Modified Aptamer を略して SOMAmer® と称する。\nこの修飾型アプタマーはタンパク質の立体構造を敏感に認識し、変性したタンパク質には結合しない。修飾型アプタマーと標的タンパク質への特異的な相互作用は X 線結晶構造によって明らかにされ、複合体構造がタンパク質立体構造データベース (PDB) に数件登録されている。\n\nFig. 3 に立体構造の一例としてサイトカインの1種であるインターロイキン（interleukin-6）と修飾型アプタマーの複合体を  ^{8)} 示す．Fig. 2 に示した修飾塩基をステックモデルで示したが，修飾基の多くは分子境界面に位置し，特異的な分子間相互作用に寄与している．同時に，この修飾塩基はアプタマー自身の立体構造の安定化にも寄与している．血小板由来成長因子BB（Platelet-Derived Growth Factor-BB）に結合する修飾型アプタマーとの結合部位の接触面積の大きさは，抗体と抗原との複合体のその大きさに匹敵することが観察された  ^{9)} ．\n\n生体試料中に存在するタンパク質を修飾型アプタマーで捕捉し，試料中に含まれるタンパク質を定量的に測定する技術が開発された。標的タンパク質の量に応じた修飾型アプタマーをオリゴヌクレオチドとしてマイクロアレイ上でハイブリダイゼーションさせて，試料中に含まれるタンパク質濃度を測定可能な相対的蛍光単位（RFU）に変換することで定量化される。Fig. 4 に SOMAscan  ^{®} の測定プロセスのフローを示す。(1) 測定対象となる生体試料を準備する。ヒトの生体試料の中では，血漿が最も多く解析に用いられている。次いで血清，CSF，尿の測定，喀痰や培養細胞の懸濁液を用いた報告もある。1 回の測定には（約 5,000 種類のタンパク質測定）75 μl が使用される。（2）対象試料が血漿の場合，測定に用いられる検体を 3 段階に希釈する。測定前の操作としては，この希釈のみである。約 5,000 種類の修飾型アプタマーを 5' 側からフルオロフォア，光切断可能なリンカー，およびビオチンで標識し，試料と一緒に混合して一定時間インキュベートする。（3）修飾型アプタマー・標的タンパク質複合体が形成される。（4）ストレプトアビジンビーズ上にアプタマーを固定し洗浄する。遊離のタンパク質を除去し，修飾型アプタマー標的タンパク質複合体のみを得る．光照射によりリンカー部分を切断してビーズを除去する．次に標的タンパク質をビオチンで標識する（上記（2）ではアプタマー部分がビオチン化）．（5）修飾型アプタマー・標的タンパク質複合体は，新たにビオチンで標識された標的タンパク質を介して別途準備されたストレプトアビジンビーズに再補足される．（6）修飾型アプタマーは，タンパク質変性緩衝液中でビーズから溶液中に放出される．ビオチン化されていた標的タンパク質はビーズに残るのでビーズごと除去する．（7）修飾型アプタマーは，マイクロアレイチップ上の相補的な塩基配列にハイブリダイズされ，蛍光プレートリーダによって測定される．蛍光強度は元の試料中の標的タンパク質量に比例して，蛍光強度として定量され，解析される．（8）SOMAscan®のダイナミックレンジは，各修飾型アプタマー試薬の検出範囲と試料の3段階希釈液の組み合わせから10の8乗に達する．希釈されていない測定液では，最も微量に存在するタンパク質（pMオーダーの濃度）が検出されるように設計されており，最も希釈された測定液では，μMの濃度レンジのタンパク質が定量できるように設定されている．本法の特長としては，再現性が優れており，同じ検体を繰り返し測定した場合，CV値は中央値で5％程度であると報告されている  ^{10)} ．\n\nDiluted plasma\n\n修飾核酸を活用したアプタマーを利用したプロテオミクスプラットフォームは，アフニティプロテオミクス（Affinity Proteomics）とも呼ばれ  ^{11} ，本法を活用した研究報告事例は，レビューも含めれば200報以上公表されている．修飾型アプタマー技術を活用した研究はアメリカ合衆国における実用例を中心に，欧州やカナダ，東アジアや中東，アフリカなどからも報告されている．現時点で公表されている論文を俯瞰し，各国の研究者がどのような疾患プロテオーム解析を報告しているか調査した．\n\nその他では、加齢による影響、運動などの介入評価、手術の術後評価、産婦人科系の疾患や、消化器系、耳鼻科、小児系疾患、および皮膚疾患とメジャーな診療科を網羅するように様々な疾患領域で研究がおこなわれている。疾患別に研究の報告例を整理すると、同一研究グループが、同じ症例に注目して繰り返し本技術を活用している事例が散見され、信頼性が高い技術と評価されていることがわかる。\n\nFig. 6 に SOMAscan  ^{®} を用いた研究報告例に対し, どのくらいの数の検体が使用されているかをまとめた. 本法では, 検体数の多少に関わらず一定のコストが必要となり, 検体数が少ない場合, 割高になることから, 小規模の報告例は少ないと考えていた. しかしながら, 我々の予想に反し検体数が少ない研究例も数多く報告されている. 少量で網羅的に測定が可能なことから, 検体入手そのものが困難な希少疾患の研究に用いられていたり, 少量の検体で全体的な傾向を確認したうえで規模を拡大する研究例も散見される．検体数で特筆すべきは一つの報告あたり500検体以上の臨床試料を用いた研究例が22パーセントも占めることである．本法のスループットの高さを反映している．\n\n的な傾向を確認したうえで規模を拡大する研究例も散見される。検体数で特筆すべきは一つの報告あたり 500 検体以上の臨床試料を用いた研究例が 22 パーセントも占めることである。本法のスループットの高さを反映している。\n\n1,000 検体以上を占める研究の報告例を Table 1 にまとめた。先に挙げたように生活習慣病に関して様々なコホートを活用して研究されている点に加え、なかなか効果を一概に見出だすことが難しい食事の効果や老化の影響をゲノムやメタボロームといった他のオミックスを用いて分子レベルで解明する研究がみられ興味深い。\n\nこの中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15} ，初発の脳梗塞や心筋梗塞予測  ^{11} ，脳梗塞や心筋梗塞の再発  ^{20} ，末期腎不全  ^{21} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+  "funding": [],
+  "software": [],
+  "datasets": [
+   {
+    "kind": "dataset",
+    "name": "PDB",
+    "locations": [
+     {
+      "uid": "u1_8",
+      "page": 2,
+      "evidence_span": "PDB"
+     }
+    ]
+   },
+   {
+    "kind": "dataset",
+    "name": "NCBI",
+    "locations": [
+     {
+      "uid": "u5_2",
+      "page": 6,
+      "evidence_span": "NCBI"
+     }
+    ]
+   }
+  ],
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "无 Footnote/带号 Page-footer 块, 本篇不适用编号脚注"
+   },
+   "per_page_detail": {}
+  },
+  "references": [
+   {
+    "num": 1,
+    "style": "numbered",
+    "raw": "1) Lin H, Lee E, Hestir K, et al. Discovery of a cytokine and its receptor by functional screening of the extracellular proteome. Science. 2008;320:807–811.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Lin H",
+     "Lee E",
+     "Hestir K"
+    ],
+    "authors_raw": "Lin H, Lee E, Hestir K, et al. Discovery of a cytokine and its receptor by functional screening of the extracellular proteome",
+    "et_al": true,
+    "year": "2008",
+    "title": null,
+    "source": "Science",
+    "volume": "320",
+    "issue": null,
+    "pages": "807–811",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "1) Lin H, Lee E, Hestir K, et al. Discovery of a cytokine and its receptor by functional screening of the extracellular proteome. Science. 2008;320:807–811.",
+    "normalized": {
+     "authors_raw": "Lin H, Lee E, Hestir K, et al. Discovery of a cytokine and its receptor by functional screening of the extracellular proteome",
+     "year": "2008",
+     "source": "Science"
+    }
+   },
+   {
+    "num": 2,
+    "style": "numbered",
+    "raw": "2) Schwenk JM, Omenn GS, Sun Z, et al. The human plasma proteome draft of 2017: Building on the human plasma peptide atlas from mass spectrometry and complementary assays. J. Proteome Res. 2017;16:4299–4310.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Schwenk JM",
+     "Omenn GS",
+     "Sun Z"
+    ],
+    "authors_raw": "Schwenk JM, Omenn GS, Sun Z, et al. The human plasma proteome draft of 2017: Building on the human plasma peptide atlas from mass spectrometry and complementary assays",
+    "et_al": true,
+    "year": "2017",
+    "title": null,
+    "source": "J. Proteome Res",
+    "volume": "16",
+    "issue": null,
+    "pages": "4299–4310",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "2) Schwenk JM, Omenn GS, Sun Z, et al. The human plasma proteome draft of 2017: Building on the human plasma peptide atlas from mass spectrometry and complementary assays. J. Proteome Res. 2017;16:4299–4310.",
+    "normalized": {
+     "authors_raw": "Schwenk JM, Omenn GS, Sun Z, et al. The human plasma proteome draft of 2017: Building on the human plasma peptide atlas from mass spectrometry and complementary assays",
+     "year": "2017",
+     "source": "J. Proteome Res"
+    }
+   },
+   {
+    "num": 3,
+    "style": "numbered",
+    "raw": "3) Geyer PE, Voytik E, Treit PV, et al. Plasma proteome profiling to detect and avoid sample-related biases in biomarker studies. EMBO Mol Med. 2019;11:e10427.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Geyer PE",
+     "Voytik E",
+     "Treit PV"
+    ],
+    "authors_raw": "Geyer PE, Voytik E, Treit PV, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Plasma proteome profiling to detect and avoid sample-related biases in biomarker studies",
+    "source": "EMBO Mol Med",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Plasma proteome profiling to detect and avoid sample-related biases in biomarker studies",
+     "authors_raw": "Geyer PE, Voytik E, Treit PV, et al",
+     "year": "2019",
+     "source": "EMBO Mol Med"
+    }
+   },
+   {
+    "num": 4,
+    "style": "numbered",
+    "raw": "4) Lin L, Zheng J, Yu Q, et al. High throughput and accurate serum proteome profiling by integrated sample preparation technology and single-run data independent mass spectrometry analysis. J. Proteomics. 2018;174:9–16.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Lin L",
+     "Zheng J",
+     "Yu Q"
+    ],
+    "authors_raw": "Lin L, Zheng J, Yu Q, et al. High throughput and accurate serum proteome profiling by integrated sample preparation technology and single-run data independent mass spectrometry analysis",
+    "et_al": true,
+    "year": "2018",
+    "title": null,
+    "source": "J. Proteomics",
+    "volume": "174",
+    "issue": null,
+    "pages": "9–16",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "4) Lin L, Zheng J, Yu Q, et al. High throughput and accurate serum proteome profiling by integrated sample preparation technology and single-run data independent mass spectrometry analysis. J. Proteomics. 2018;174:9–16.",
+    "normalized": {
+     "authors_raw": "Lin L, Zheng J, Yu Q, et al. High throughput and accurate serum proteome profiling by integrated sample preparation technology and single-run data independent mass spectrometry analysis",
+     "year": "2018",
+     "source": "J. Proteomics"
+    }
+   },
+   {
+    "num": 5,
+    "style": "numbered",
+    "raw": "5) Yang X, Tang Y, Alt RR, et al. Emerging techniques for ultra-sensitive protein analysis. Analyst. 2016;141:3473–3481.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Yang X",
+     "Tang Y",
+     "Alt RR"
+    ],
+    "authors_raw": "Yang X, Tang Y, Alt RR, et al",
+    "et_al": true,
+    "year": "2016",
+    "title": null,
+    "source": "Emerging techniques for ultra-sensitive protein analysis. Analyst",
+    "volume": "141",
+    "issue": null,
+    "pages": "3473–3481",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "5) Yang X, Tang Y, Alt RR, et al. Emerging techniques for ultra-sensitive protein analysis. Analyst. 2016;141:3473–3481.",
+    "normalized": {
+     "authors_raw": "Yang X, Tang Y, Alt RR, et al",
+     "year": "2016",
+     "source": "Emerging techniques for ultra-sensitive protein analysis. Analyst"
+    }
+   },
+   {
+    "num": 6,
+    "style": "numbered",
+    "raw": "6) Tuerk C, Gold L. Systematic evolution of ligands by exponential enrichment: RNA ligands to bacteriophage T4 DNA polymerase. Science. 1990;249:505–510.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Tuerk C",
+     "Gold L"
+    ],
+    "authors_raw": "Tuerk C, Gold L. Systematic evolution of ligands by exponential enrichment: RNA ligands to bacteriophage T4 DNA polymerase",
+    "et_al": false,
+    "year": "1990",
+    "title": null,
+    "source": "Science",
+    "volume": "249",
+    "issue": null,
+    "pages": "505–510",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "6) Tuerk C, Gold L. Systematic evolution of ligands by exponential enrichment: RNA ligands to bacteriophage T4 DNA polymerase. Science. 1990;249:505–510.",
+    "normalized": {
+     "authors_raw": "Tuerk C, Gold L. Systematic evolution of ligands by exponential enrichment: RNA ligands to bacteriophage T4 DNA polymerase",
+     "year": "1990",
+     "source": "Science"
+    }
+   },
+   {
+    "num": 7,
+    "style": "numbered",
+    "raw": "7) Gold L, Ayers D, Bertino J, et al. Aptamer-based multiplexed proteomic technology for biomarker discovery. PLoS One. 2010;5:e15004.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Gold L",
+     "Ayers D",
+     "Bertino J"
+    ],
+    "authors_raw": "Gold L, Ayers D, Bertino J, et al",
+    "et_al": true,
+    "year": "2010",
+    "title": "Aptamer-based multiplexed proteomic technology for biomarker discovery",
+    "source": "PLoS One",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Aptamer-based multiplexed proteomic technology for biomarker discovery",
+     "authors_raw": "Gold L, Ayers D, Bertino J, et al",
+     "year": "2010",
+     "source": "PLoS One"
+    }
+   },
+   {
+    "num": 8,
+    "style": "numbered",
+    "raw": "8) Davies DR, Gelinas AD, Zhang C, et al. Unique motifs and hydrophobic interactions shape the binding of modified DNA ligands to protein targets. Proc. Nat. Acad. Sci. USA. 2012;109:19971–19976.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Davies DR",
+     "Gelinas AD",
+     "Zhang C"
+    ],
+    "authors_raw": "Davies DR, Gelinas AD, Zhang C, et al. Unique motifs and hydrophobic interactions shape the binding of modified DNA ligands to protein targets",
+    "et_al": true,
+    "year": "2012",
+    "title": null,
+    "source": "Proc. Nat. Acad. Sci. USA",
+    "volume": "109",
+    "issue": null,
+    "pages": "19971–19976",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "8) Davies DR, Gelinas AD, Zhang C, et al. Unique motifs and hydrophobic interactions shape the binding of modified DNA ligands to protein targets. Proc. Nat. Acad. Sci. USA. 2012;109:19971–19976.",
+    "normalized": {
+     "authors_raw": "Davies DR, Gelinas AD, Zhang C, et al. Unique motifs and hydrophobic interactions shape the binding of modified DNA ligands to protein targets",
+     "year": "2012",
+     "source": "Proc. Nat. Acad. Sci. USA"
+    }
+   },
+   {
+    "num": 9,
+    "style": "numbered",
+    "raw": "9) Ramaraj T, Angel T, Dratz EA, et al. Antigen-antibody interface properties: Composition, residue interactions, and features of 53 non-redundant structures. Biochim. Biophys. Acta. 2012;1824:520–532.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Ramaraj T",
+     "Angel T",
+     "Dratz EA"
+    ],
+    "authors_raw": "Ramaraj T, Angel T, Dratz EA, et al. Antigen-antibody interface properties: Composition, residue interactions, and features of 53 non-redundant structures",
+    "et_al": true,
+    "year": "2012",
+    "title": null,
+    "source": "Biochim. Biophys. Acta",
+    "volume": "1824",
+    "issue": null,
+    "pages": "520–532",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "9) Ramaraj T, Angel T, Dratz EA, et al. Antigen-antibody interface properties: Composition, residue interactions, and features of 53 non-redundant structures. Biochim. Biophys. Acta. 2012;1824:520–532.",
+    "normalized": {
+     "authors_raw": "Ramaraj T, Angel T, Dratz EA, et al. Antigen-antibody interface properties: Composition, residue interactions, and features of 53 non-redundant structures",
+     "year": "2012",
+     "source": "Biochim. Biophys. Acta"
+    }
+   },
+   {
+    "num": 10,
+    "style": "numbered",
+    "raw": "10) Rohloff JC, Gelinas AD, Jarvis TC, et al. Nucleic acid ligands with protein-like side chains: Modified aptamers and their use as diagnostic and therapeutic agents. Mol. Ther. Nucleic. Acids. 2014;3:e201.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Rohloff JC",
+     "Gelinas AD",
+     "Jarvis TC"
+    ],
+    "authors_raw": "Rohloff JC, Gelinas AD, Jarvis TC, et al. Nucleic acid ligands with protein-like side chains: Modified aptamers and their use as diagnostic and therapeutic agents",
+    "et_al": true,
+    "year": "2014",
+    "title": null,
+    "source": "Mol. Ther. Nucleic. Acids",
+    "volume": "3",
+    "issue": null,
+    "pages": "e201",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "10) Rohloff JC, Gelinas AD, Jarvis TC, et al. Nucleic acid ligands with protein-like side chains: Modified aptamers and their use as diagnostic and therapeutic agents. Mol. Ther. Nucleic. Acids. 2014;3:e201.",
+    "normalized": {
+     "authors_raw": "Rohloff JC, Gelinas AD, Jarvis TC, et al. Nucleic acid ligands with protein-like side chains: Modified aptamers and their use as diagnostic and therapeutic agents",
+     "year": "2014",
+     "source": "Mol. Ther. Nucleic. Acids"
+    }
+   },
+   {
+    "num": 11,
+    "style": "numbered",
+    "raw": "11) Williams SA, Kivimaki M, Langenberg C, et al. Plasma protein patterns as comprehensive indicators of health. Nat. Med. 2019;25:1851–1857.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Williams SA",
+     "Kivimaki M",
+     "Langenberg C"
+    ],
+    "authors_raw": "Williams SA, Kivimaki M, Langenberg C, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": null,
+    "source": "Plasma protein patterns as comprehensive indicators of health. Nat. Med",
+    "volume": "25",
+    "issue": null,
+    "pages": "1851–1857",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "11) Williams SA, Kivimaki M, Langenberg C, et al. Plasma protein patterns as comprehensive indicators of health. Nat. Med. 2019;25:1851–1857.",
+    "normalized": {
+     "authors_raw": "Williams SA, Kivimaki M, Langenberg C, et al",
+     "year": "2019",
+     "source": "Plasma protein patterns as comprehensive indicators of health. Nat. Med"
+    }
+   },
+   {
+    "num": 12,
+    "style": "numbered",
+    "raw": "12) Coombs KM, Simon PE, McLeish NJ, et al. Aptamer profiling of A549 cells infected with low-pathogenicity and high-pathogenicity influenza viruses. Viruses. 2019;11:1028.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Coombs KM",
+     "Simon PE",
+     "McLeish NJ"
+    ],
+    "authors_raw": "Coombs KM, Simon PE, McLeish NJ, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Aptamer profiling of A549 cells infected with low-pathogenicity and high-pathogenicity influenza viruses",
+    "source": "Viruses",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Aptamer profiling of A549 cells infected with low-pathogenicity and high-pathogenicity influenza viruses",
+     "authors_raw": "Coombs KM, Simon PE, McLeish NJ, et al",
+     "year": "2019",
+     "source": "Viruses"
+    }
+   },
+   {
+    "num": 13,
+    "style": "numbered",
+    "raw": "13) Penn-Nicholson A, Hraha T, Thompson EG, et al. Discovery and validation of a prognostic proteomic signature for tuberculosis progression: A prospective cohort study. PLoS Med. 2019;16:e1002781.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Penn-Nicholson A",
+     "Hraha T",
+     "Thompson EG"
+    ],
+    "authors_raw": "Penn-Nicholson A, Hraha T, Thompson EG, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Discovery and validation of a prognostic proteomic signature for tuberculosis progression: A prospective cohort study",
+    "source": "PLoS Med",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Discovery and validation of a prognostic proteomic signature for tuberculosis progression: A prospective cohort study",
+     "authors_raw": "Penn-Nicholson A, Hraha T, Thompson EG, et al",
+     "year": "2019",
+     "source": "PLoS Med"
+    }
+   },
+   {
+    "num": 14,
+    "style": "numbered",
+    "raw": "14) Graumann J, Finkernagel F, Reinartz S, et al. Multi-platform affinity proteomics identify proteins linked to metastasis and immune suppression in ovarian cancer plasma. Front Oncol. 2019;9:1150.",
+    "page": 7,
+    "box": [
+     116.7,
+     476.1,
+     1129.9,
+     1092.1
+    ],
+    "uid": "u6_6",
+    "authors": [
+     "Graumann J",
+     "Finkernagel F",
+     "Reinartz S"
+    ],
+    "authors_raw": "Graumann J, Finkernagel F, Reinartz S, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Multi-platform affinity proteomics identify proteins linked to metastasis and immune suppression in ovarian cancer plasma",
+    "source": "Front Oncol",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Multi-platform affinity proteomics identify proteins linked to metastasis and immune suppression in ovarian cancer plasma",
+     "authors_raw": "Graumann J, Finkernagel F, Reinartz S, et al",
+     "year": "2019",
+     "source": "Front Oncol"
+    }
+   },
+   {
+    "num": 15,
+    "style": "numbered",
+    "raw": "15) Tsim S, Kelly C, Alexander L, et al. Diagnostic and prognostic biomarkers in the rational assessment of mesothelioma (DIAPHRAGM) study: protocol of a prospective, multicentre, observational study. BMJ Open. 2016;6:e013324.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Tsim S",
+     "Kelly C",
+     "Alexander L"
+    ],
+    "authors_raw": "Tsim S, Kelly C, Alexander L, et al",
+    "et_al": true,
+    "year": "2016",
+    "title": "Diagnostic and prognostic biomarkers in the rational assessment of mesothelioma (DIAPHRAGM) study: protocol of a prospective, multicentre, observational study",
+    "source": "BMJ Open",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Diagnostic and prognostic biomarkers in the rational assessment of mesothelioma (DIAPHRAGM) study: protocol of a prospective, multicentre, observational study",
+     "authors_raw": "Tsim S, Kelly C, Alexander L, et al",
+     "year": "2016",
+     "source": "BMJ Open"
+    }
+   },
+   {
+    "num": 16,
+    "style": "numbered",
+    "raw": "16) Hathout Y, Liang C, Ogundele M, et al. Disease-specific and glucocorticoid-responsive serum biomarkers for Duchenne Muscular Dystrophy. Sci Rep. 2019;9:12167.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Hathout Y",
+     "Liang C",
+     "Ogundele M"
+    ],
+    "authors_raw": "Hathout Y, Liang C, Ogundele M, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Disease-specific and glucocorticoid-responsive serum biomarkers for Duchenne Muscular Dystrophy",
+    "source": "Sci Rep",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Disease-specific and glucocorticoid-responsive serum biomarkers for Duchenne Muscular Dystrophy",
+     "authors_raw": "Hathout Y, Liang C, Ogundele M, et al",
+     "year": "2019",
+     "source": "Sci Rep"
+    }
+   },
+   {
+    "num": 17,
+    "style": "numbered",
+    "raw": "17) Tsujikawa LM, Fu L, Das S, et al. Apabetalone (RVX-208) reduces vascular inflammation in vitro and in CVD patients by a BET-dependent epigenetic mechanism. Clin Epigenetics. 2019;11:102.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Tsujikawa LM",
+     "Fu L",
+     "Das S"
+    ],
+    "authors_raw": "Tsujikawa LM, Fu L, Das S, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Apabetalone (RVX-208) reduces vascular inflammation in vitro and in CVD patients by a BET-dependent epigenetic mechanism",
+    "source": "Clin Epigenetics",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Apabetalone (RVX-208) reduces vascular inflammation in vitro and in CVD patients by a BET-dependent epigenetic mechanism",
+     "authors_raw": "Tsujikawa LM, Fu L, Das S, et al",
+     "year": "2019",
+     "source": "Clin Epigenetics"
+    }
+   },
+   {
+    "num": 18,
+    "style": "numbered",
+    "raw": "18) Malekzadeh A, Leurs C, Wieringen WV, et al. Plasma proteome in multiple sclerosis disease progression. Ann. Clin. Trans. Neurol. 2019;6:1582–1594.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Malekzadeh A",
+     "Leurs C",
+     "Wieringen WV"
+    ],
+    "authors_raw": "Malekzadeh A, Leurs C, Wieringen WV, et al. Plasma proteome in multiple sclerosis disease progression",
+    "et_al": true,
+    "year": "2019",
+    "title": null,
+    "source": "Ann. Clin. Trans. Neurol",
+    "volume": "6",
+    "issue": null,
+    "pages": "1582–1594",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "18) Malekzadeh A, Leurs C, Wieringen WV, et al. Plasma proteome in multiple sclerosis disease progression. Ann. Clin. Trans. Neurol. 2019;6:1582–1594.",
+    "normalized": {
+     "authors_raw": "Malekzadeh A, Leurs C, Wieringen WV, et al. Plasma proteome in multiple sclerosis disease progression",
+     "year": "2019",
+     "source": "Ann. Clin. Trans. Neurol"
+    }
+   },
+   {
+    "num": 19,
+    "style": "numbered",
+    "raw": "19) Shi L, Westwood S, Baird AL, et al. Discovery and validation of plasma proteomic biomarkers relating to brain amyloid burden by SOMAscan assay. Alzheimers Dement. 2019;15:1478–1488.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Shi L",
+     "Westwood S",
+     "Baird AL"
+    ],
+    "authors_raw": "Shi L, Westwood S, Baird AL, et al. Discovery and validation of plasma proteomic biomarkers relating to brain amyloid burden by SOMAscan assay",
+    "et_al": true,
+    "year": "2019",
+    "title": null,
+    "source": "Alzheimers Dement",
+    "volume": "15",
+    "issue": null,
+    "pages": "1478–1488",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "19) Shi L, Westwood S, Baird AL, et al. Discovery and validation of plasma proteomic biomarkers relating to brain amyloid burden by SOMAscan assay. Alzheimers Dement. 2019;15:1478–1488.",
+    "normalized": {
+     "authors_raw": "Shi L, Westwood S, Baird AL, et al. Discovery and validation of plasma proteomic biomarkers relating to brain amyloid burden by SOMAscan assay",
+     "year": "2019",
+     "source": "Alzheimers Dement"
+    }
+   },
+   {
+    "num": 20,
+    "style": "numbered",
+    "raw": "20) Ganz P, Heidecker B, Hveem K, et al. Development and validation of a protein-based risk score for cardiovascular outcomes among patients with stable coronary heart disease. JAMA. 2016;315:2532–2541.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Ganz P",
+     "Heidecker B",
+     "Hveem K"
+    ],
+    "authors_raw": "Ganz P, Heidecker B, Hveem K, et al. Development and validation of a protein-based risk score for cardiovascular outcomes among patients with stable coronary heart disease",
+    "et_al": true,
+    "year": "2016",
+    "title": null,
+    "source": "JAMA",
+    "volume": "315",
+    "issue": null,
+    "pages": "2532–2541",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "20) Ganz P, Heidecker B, Hveem K, et al. Development and validation of a protein-based risk score for cardiovascular outcomes among patients with stable coronary heart disease. JAMA. 2016;315:2532–2541.",
+    "normalized": {
+     "authors_raw": "Ganz P, Heidecker B, Hveem K, et al. Development and validation of a protein-based risk score for cardiovascular outcomes among patients with stable coronary heart disease",
+     "year": "2016",
+     "source": "JAMA"
+    }
+   },
+   {
+    "num": 21,
+    "style": "numbered",
+    "raw": "21) Teumer A, Li Y, Ghasemi S, et al. Genome-wide association meta-analyses and fine-mapping elucidate pathways influencing albuminuria. Nat Commun. 2019;10:4130.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Teumer A",
+     "Li Y",
+     "Ghasemi S"
+    ],
+    "authors_raw": "Teumer A, Li Y, Ghasemi S, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Genome-wide association meta-analyses and fine-mapping elucidate pathways influencing albuminuria",
+    "source": "Nat Commun",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Genome-wide association meta-analyses and fine-mapping elucidate pathways influencing albuminuria",
+     "authors_raw": "Teumer A, Li Y, Ghasemi S, et al",
+     "year": "2019",
+     "source": "Nat Commun"
+    }
+   },
+   {
+    "num": 22,
+    "style": "numbered",
+    "raw": "22) Lehallier B, Gate D, Schaum N, et al. Undulating changes in human plasma proteome profiles across the lifespan. Nat Med. 2019;25:1843–1850.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Lehallier B",
+     "Gate D",
+     "Schaum N"
+    ],
+    "authors_raw": "Lehallier B, Gate D, Schaum N, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": null,
+    "source": "Undulating changes in human plasma proteome profiles across the lifespan. Nat Med",
+    "volume": "25",
+    "issue": null,
+    "pages": "1843–1850",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "22) Lehallier B, Gate D, Schaum N, et al. Undulating changes in human plasma proteome profiles across the lifespan. Nat Med. 2019;25:1843–1850.",
+    "normalized": {
+     "authors_raw": "Lehallier B, Gate D, Schaum N, et al",
+     "year": "2019",
+     "source": "Undulating changes in human plasma proteome profiles across the lifespan. Nat Med"
+    }
+   },
+   {
+    "num": 23,
+    "style": "numbered",
+    "raw": "23) Walker ME, Song RJ, Xu X, et al. Proteomic and metabolomic correlates of healthy dietary patterns: The Framingham Heart Study. Nutrients. 2020;12:1476.",
+    "page": 8,
+    "box": [
+     116.7,
+     476.1,
+     601.3,
+     642.7
+    ],
+    "uid": "u7_2",
+    "authors": [
+     "Walker ME",
+     "Song RJ",
+     "Xu X"
+    ],
+    "authors_raw": "Walker ME, Song RJ, Xu X, et al",
+    "et_al": true,
+    "year": "2020",
+    "title": "Proteomic and metabolomic correlates of healthy dietary patterns: The Framingham Heart Study",
+    "source": "Nutrients",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "high",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Proteomic and metabolomic correlates of healthy dietary patterns: The Framingham Heart Study",
+     "authors_raw": "Walker ME, Song RJ, Xu X, et al",
+     "year": "2020",
+     "source": "Nutrients"
+    }
+   },
+   {
+    "num": 24,
+    "style": "numbered",
+    "raw": "24) Tin A, Yu B, Ma J, et al. Reproducibility and variability of protein analytes measured using a multiplexed modified aptamer assay. J. Appl Lab Med. 2019;4:30–39.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Tin A",
+     "Yu B",
+     "Ma J"
+    ],
+    "authors_raw": "Tin A, Yu B, Ma J, et al. Reproducibility and variability of protein analytes measured using a multiplexed modified aptamer assay",
+    "et_al": true,
+    "year": "2019",
+    "title": null,
+    "source": "J. Appl Lab Med",
+    "volume": "4",
+    "issue": null,
+    "pages": "30–39",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "24) Tin A, Yu B, Ma J, et al. Reproducibility and variability of protein analytes measured using a multiplexed modified aptamer assay. J. Appl Lab Med. 2019;4:30–39.",
+    "normalized": {
+     "authors_raw": "Tin A, Yu B, Ma J, et al. Reproducibility and variability of protein analytes measured using a multiplexed modified aptamer assay",
+     "year": "2019",
+     "source": "J. Appl Lab Med"
+    }
+   },
+   {
+    "num": 25,
+    "style": "numbered",
+    "raw": "25) Ko D, Benson MD, Ngo D, et al. Proteomics profiling and risk of new-onset atrial fibrillation: Framingham Heart Study. J. Am. Heart Assoc. 2019;8:e010976.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Ko D",
+     "Benson MD",
+     "Ngo D"
+    ],
+    "authors_raw": "Ko D, Benson MD, Ngo D, et al",
+    "et_al": true,
+    "year": "2019",
+    "title": "Proteomics profiling and risk of new-onset atrial fibrillation: Framingham Heart Study. J. Am",
+    "source": "Heart Assoc",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Proteomics profiling and risk of new-onset atrial fibrillation: Framingham Heart Study. J. Am",
+     "authors_raw": "Ko D, Benson MD, Ngo D, et al",
+     "year": "2019",
+     "source": "Heart Assoc"
+    }
+   },
+   {
+    "num": 26,
+    "style": "numbered",
+    "raw": "26) Liang X, Du Y, Wen Y, et al. Assessing the genetic correlations between blood plasma proteins and osteoporosis: A polygenic risk score analysis. Calcif Tissue Int. 2019;104:171–181.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Liang X",
+     "Du Y",
+     "Wen Y"
+    ],
+    "authors_raw": "Liang X, Du Y, Wen Y, et al. Assessing the genetic correlations between blood plasma proteins and osteoporosis: A polygenic risk score analysis",
+    "et_al": true,
+    "year": "2019",
+    "title": null,
+    "source": "Calcif Tissue Int",
+    "volume": "104",
+    "issue": null,
+    "pages": "171–181",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "26) Liang X, Du Y, Wen Y, et al. Assessing the genetic correlations between blood plasma proteins and osteoporosis: A polygenic risk score analysis. Calcif Tissue Int. 2019;104:171–181.",
+    "normalized": {
+     "authors_raw": "Liang X, Du Y, Wen Y, et al. Assessing the genetic correlations between blood plasma proteins and osteoporosis: A polygenic risk score analysis",
+     "year": "2019",
+     "source": "Calcif Tissue Int"
+    }
+   },
+   {
+    "num": 27,
+    "style": "numbered",
+    "raw": "27) Yao C, Chen G, Song C, et al. Genome-wide mapping of plasma protein QTLs identifies putatively causal genes and pathways for cardiovascular disease. Nat. Commun. 2018;9:3268.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Yao C",
+     "Chen G",
+     "Song C"
+    ],
+    "authors_raw": "Yao C, Chen G, Song C, et al. Genome-wide mapping of plasma protein QTLs identifies putatively causal genes and pathways for cardiovascular disease",
+    "et_al": true,
+    "year": "2018",
+    "title": null,
+    "source": "Nat. Commun",
+    "volume": "9",
+    "issue": null,
+    "pages": "3268",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "27) Yao C, Chen G, Song C, et al. Genome-wide mapping of plasma protein QTLs identifies putatively causal genes and pathways for cardiovascular disease. Nat. Commun. 2018;9:3268.",
+    "normalized": {
+     "authors_raw": "Yao C, Chen G, Song C, et al. Genome-wide mapping of plasma protein QTLs identifies putatively causal genes and pathways for cardiovascular disease",
+     "year": "2018",
+     "source": "Nat. Commun"
+    }
+   },
+   {
+    "num": 28,
+    "style": "numbered",
+    "raw": "28) Han Z, Xiao Z, Kalantar-Zadeh K, et al. Validation of a novel modified aptamer-based array proteomic platform in patients with end-stage renal disease. Renal Disease Diagnostics (Basel). 2018;8:71.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Han Z",
+     "Xiao Z",
+     "Kalantar-Zadeh K"
+    ],
+    "authors_raw": "Han Z, Xiao Z, Kalantar-Zadeh K, et al",
+    "et_al": true,
+    "year": "2018",
+    "title": "Validation of a novel modified aptamer-based array proteomic platform in patients with end-stage renal disease",
+    "source": "Renal Disease Diagnostics (Basel)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Validation of a novel modified aptamer-based array proteomic platform in patients with end-stage renal disease",
+     "authors_raw": "Han Z, Xiao Z, Kalantar-Zadeh K, et al",
+     "year": "2018",
+     "source": "Renal Disease Diagnostics (Basel)"
+    }
+   },
+   {
+    "num": 29,
+    "style": "numbered",
+    "raw": "29) Emilsson V, Ilkov M, Lamb JR, et al. Co-regulatory networks of human serum proteins link genetics to disease. Science. 2018;361:769–773.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Emilsson V",
+     "Ilkov M",
+     "Lamb JR"
+    ],
+    "authors_raw": "Emilsson V, Ilkov M, Lamb JR, et al",
+    "et_al": true,
+    "year": "2018",
+    "title": null,
+    "source": "Co-regulatory networks of human serum proteins link genetics to disease. Science",
+    "volume": "361",
+    "issue": null,
+    "pages": "769–773",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "29) Emilsson V, Ilkov M, Lamb JR, et al. Co-regulatory networks of human serum proteins link genetics to disease. Science. 2018;361:769–773.",
+    "normalized": {
+     "authors_raw": "Emilsson V, Ilkov M, Lamb JR, et al",
+     "year": "2018",
+     "source": "Co-regulatory networks of human serum proteins link genetics to disease. Science"
+    }
+   },
+   {
+    "num": 30,
+    "style": "numbered",
+    "raw": "30) Sun BB, Maranville JC, Peters JE, et al. Genomic atlas of the human plasma proteome. Nature. 2018;558:73–79.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Sun BB",
+     "Maranville JC",
+     "Peters JE"
+    ],
+    "authors_raw": "Sun BB, Maranville JC, Peters JE, et al",
+    "et_al": true,
+    "year": "2018",
+    "title": null,
+    "source": "Genomic atlas of the human plasma proteome. Nature",
+    "volume": "558",
+    "issue": null,
+    "pages": "73–79",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "30) Sun BB, Maranville JC, Peters JE, et al. Genomic atlas of the human plasma proteome. Nature. 2018;558:73–79.",
+    "normalized": {
+     "authors_raw": "Sun BB, Maranville JC, Peters JE, et al",
+     "year": "2018",
+     "source": "Genomic atlas of the human plasma proteome. Nature"
+    }
+   },
+   {
+    "num": 31,
+    "style": "numbered",
+    "raw": "31) Candia J, Cheung F, Kotliarov Y, et al. Assessment of variability in the SOMAscan assay. Sci. Rep. 2017;7:14248.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Candia J",
+     "Cheung F",
+     "Kotliarov Y"
+    ],
+    "authors_raw": "Candia J, Cheung F, Kotliarov Y, et al",
+    "et_al": true,
+    "year": "2017",
+    "title": null,
+    "source": "Assessment of variability in the SOMAscan assay. Sci. Rep",
+    "volume": "7",
+    "issue": null,
+    "pages": "14248",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "31) Candia J, Cheung F, Kotliarov Y, et al. Assessment of variability in the SOMAscan assay. Sci. Rep. 2017;7:14248.",
+    "normalized": {
+     "authors_raw": "Candia J, Cheung F, Kotliarov Y, et al",
+     "year": "2017",
+     "source": "Assessment of variability in the SOMAscan assay. Sci. Rep"
+    }
+   },
+   {
+    "num": 32,
+    "style": "numbered",
+    "raw": "32) Groote MA, Sterling DG, Hraha T, et al. Discovery and validation of a six-marker serum protein signature for the diagnosis of active pulmonary tuberculosis. J. Clin. Microbiol. 2017;55:3057–3071.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Groote MA",
+     "Sterling DG",
+     "Hraha T"
+    ],
+    "authors_raw": "Groote MA, Sterling DG, Hraha T, et al. Discovery and validation of a six-marker serum protein signature for the diagnosis of active pulmonary tuberculosis",
+    "et_al": true,
+    "year": "2017",
+    "title": null,
+    "source": "J. Clin. Microbiol",
+    "volume": "55",
+    "issue": null,
+    "pages": "3057–3071",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "ref_split": true,
+    "ref_split_raw": "32) Groote MA, Sterling DG, Hraha T, et al. Discovery and validation of a six-marker serum protein signature for the diagnosis of active pulmonary tuberculosis. J. Clin. Microbiol. 2017;55:3057–3071.",
+    "normalized": {
+     "authors_raw": "Groote MA, Sterling DG, Hraha T, et al. Discovery and validation of a six-marker serum protein signature for the diagnosis of active pulmonary tuberculosis",
+     "year": "2017",
+     "source": "J. Clin. Microbiol"
+    }
+   },
+   {
+    "num": 33,
+    "style": "numbered",
+    "raw": "33) Ostroff RM, Bigbee WL, Franklin W, et al. Unlocking biomarker discovery: Large scale application of aptamer proteomic technology for early detection of lung cancer. PLoS One. 2010;5:e1500.",
+    "page": 8,
+    "box": [
+     637.8,
+     473.9,
+     1125.9,
+     547.4
+    ],
+    "uid": "u7_1",
+    "authors": [
+     "Ostroff RM",
+     "Bigbee WL",
+     "Franklin W"
+    ],
+    "authors_raw": "Ostroff RM, Bigbee WL, Franklin W, et al",
+    "et_al": true,
+    "year": "2010",
+    "title": "Unlocking biomarker discovery: Large scale application of aptamer proteomic technology for early detection of lung cancer",
+    "source": "PLoS One",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Unlocking biomarker discovery: Large scale application of aptamer proteomic technology for early detection of lung cancer",
+     "authors_raw": "Ostroff RM, Bigbee WL, Franklin W, et al",
+     "year": "2010",
+     "source": "PLoS One"
+    }
+   }
+  ],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_3",
+    "kind": "superscript",
+    "sentence": "古市真木雄 $ ^{1,2} $，和賀巌 $ ^{*1,2,3} $，小田吉哉 $ ^{4} $\n $ ^{*} $E-mail: i-waga@foneslife.com",
+    "raw": "古市真木雄 $ ^{1,2} $，和賀巌 $ ^{*1,2,3} $，小田吉哉 $ ^{4} $\n $ ^{*} $E-mail: i-waga@foneslife.com",
+    "citation_text": "1",
+    "offset": [
+     10,
+     11
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_3",
+    "kind": "superscript",
+    "sentence": "古市真木雄 $ ^{1,2} $，和賀巌 $ ^{*1,2,3} $，小田吉哉 $ ^{4} $\n $ ^{*} $E-mail: i-waga@foneslife.com",
+    "raw": "古市真木雄 $ ^{1,2} $，和賀巌 $ ^{*1,2,3} $，小田吉哉 $ ^{4} $\n $ ^{*} $E-mail: i-waga@foneslife.com",
+    "citation_text": "2",
+    "offset": [
+     12,
+     13
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_3",
+    "kind": "superscript",
+    "sentence": "古市真木雄 $ ^{1,2} $，和賀巌 $ ^{*1,2,3} $，小田吉哉 $ ^{4} $\n $ ^{*} $E-mail: i-waga@foneslife.com",
+    "raw": "古市真木雄 $ ^{1,2} $，和賀巌 $ ^{*1,2,3} $，小田吉哉 $ ^{4} $\n $ ^{*} $E-mail: i-waga@foneslife.com",
+    "citation_text": "$ ^{4} $",
+    "offset": [
+     40,
+     48
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "raw": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "citation_text": "^{1}",
+    "offset": [
+     0,
+     4
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "raw": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "citation_text": "^{2}",
+    "offset": [
+     45,
+     49
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "raw": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "citation_text": "^{3}",
+    "offset": [
+     111,
+     115
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 3,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "superscript",
+    "sentence": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "raw": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "citation_text": "^{4}",
+    "offset": [
+     178,
+     182
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_4",
+    "kind": "parenthetical",
+    "sentence": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "raw": "^{1} フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3\n^{2} NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7\n^{3} 東北大学 革新的イノベーション研究プロジェクト，産学連携機構：980-0845 宮城県仙台市青葉区荒巻字青葉 468-1\n ^{4} 東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F\n(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "citation_text": "(受付 2020 年 9 月 30 日，改訂 2020 年 10 月 17 日，受理 2020 年 10 月 19 日)",
+    "offset": [
+     250,
+     310
+    ],
+    "authors": [
+     "受付"
+    ],
+    "year": "2020",
+    "linked_refs": [
+     {
+      "index": 22,
+      "num": 23,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "partial"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "superscript",
+    "sentence": "近年の目覚ましい質量分析装置の改良 $ ^{2)} $～ $ ^{4)} $や新技術 $ ^{5)} $の出現により，血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら，定量性とスループットを考えると質量分析による血粱・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして，検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan $ ^{®} $と呼ばれるアブタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し，その特徴を紹介したい。",
+    "raw": "近年の目覚ましい質量分析装置の改良 $ ^{2)} $～ $ ^{4)} $や新技術 $ ^{5)} $の出現により，血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら，定量性とスループットを考えると質量分析による血粱・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして，検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan $ ^{®} $と呼ばれるアブタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し，その特徴を紹介したい。",
+    "citation_text": "$ ^{2)} $",
+    "offset": [
+     18,
+     27
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": 2,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "superscript",
+    "sentence": "近年の目覚ましい質量分析装置の改良 $ ^{2)} $～ $ ^{4)} $や新技術 $ ^{5)} $の出現により，血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら，定量性とスループットを考えると質量分析による血粱・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして，検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan $ ^{®} $と呼ばれるアブタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し，その特徴を紹介したい。",
+    "raw": "近年の目覚ましい質量分析装置の改良 $ ^{2)} $～ $ ^{4)} $や新技術 $ ^{5)} $の出現により，血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら，定量性とスループットを考えると質量分析による血粱・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして，検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan $ ^{®} $と呼ばれるアブタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し，その特徴を紹介したい。",
+    "citation_text": "$ ^{4)} $",
+    "offset": [
+     29,
+     38
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": 4,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "kind": "superscript",
+    "sentence": "近年の目覚ましい質量分析装置の改良 $ ^{2)} $～ $ ^{4)} $や新技術 $ ^{5)} $の出現により，血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら，定量性とスループットを考えると質量分析による血粱・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして，検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan $ ^{®} $と呼ばれるアブタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し，その特徴を紹介したい。",
+    "raw": "近年の目覚ましい質量分析装置の改良 $ ^{2)} $～ $ ^{4)} $や新技術 $ ^{5)} $の出現により，血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら，定量性とスループットを考えると質量分析による血粱・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして，検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan $ ^{®} $と呼ばれるアブタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し，その特徴を紹介したい。",
+    "citation_text": "$ ^{5)} $",
+    "offset": [
+     43,
+     52
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 1,
+    "uid": "u0_9",
+    "kind": "superscript",
+    "sentence": "血液は体内をくまなく循環していること，および低侵襲性で繰り返し採取可能なことから，ヒトの血液を用いて，貧血，肝臓や腎臓の異常，高脂血症，糖尿病などの病気を主とした体内の異常を検知するためのプロテオーム解析が行われてきた．健康成人においては，血液中に含まれるタンパク質は約2,200種類ともいわれる．しかし怪我や病気による細胞のダメージや細胞死により組織・細胞内から流出した成分が血液中に流入することにより数千種類ものタンパク質が血中に含まれているとされる  ^{1)} .",
+    "raw": "血液は体内をくまなく循環していること，および低侵襲性で繰り返し採取可能なことから，ヒトの血液を用いて，貧血，肝臓や腎臓の異常，高脂血症，糖尿病などの病気を主とした体内の異常を検知するためのプロテオーム解析が行われてきた．健康成人においては，血液中に含まれるタンパク質は約2,200種類ともいわれる．しかし怪我や病気による細胞のダメージや細胞死により組織・細胞内から流出した成分が血液中に流入することにより数千種類ものタンパク質が血中に含まれているとされる  ^{1)} .",
+    "citation_text": "^{1)}",
+    "offset": [
+     229,
+     234
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "superscript",
+    "sentence": "1990 年代，多様な核酸配列を保有するプールの中から，標的物質にだけ強く結合する塩基配列を選択する技術（SELEX : Systematic Evolution of Ligands by Exponential enrichment）が報告  ^{6)} された．この手法で取得される核酸リガンド，またはアプタマー（Aptamer）の一般的な取得スキームを Fig. 1 に示す．アプタマーは，ラテン語の aptus（適する，Fit する）に由来する名称である．（1）5'末端と3'末端それぞれに PCR で増幅するための固定長領域を持つランダムライブラリーを準備する．次に（2）緩衝液中でフォールディングさせ，ビーズなどに固定化",
+    "raw": "1990 年代，多様な核酸配列を保有するプールの中から，標的物質にだけ強く結合する塩基配列を選択する技術（SELEX : Systematic Evolution of Ligands by Exponential enrichment）が報告  ^{6)} された．この手法で取得される核酸リガンド，またはアプタマー（Aptamer）の一般的な取得スキームを Fig. 1 に示す．アプタマーは，ラテン語の aptus（適する，Fit する）に由来する名称である．（1）5'末端と3'末端それぞれに PCR で増幅するための固定長領域を持つランダムライブラリーを準備する．次に（2）緩衝液中でフォールディングさせ，ビーズなどに固定化",
+    "citation_text": "^{6)}",
+    "offset": [
+     124,
+     129
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": 6,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "superscript",
+    "sentence": "Fig. 3 に立体構造の一例としてサイトカインの1種であるインターロイキン（interleukin-6）と修飾型アプタマーの複合体を  ^{8)} 示す．Fig. 2 に示した修飾塩基をステックモデルで示したが，修飾基の多くは分子境界面に位置し，特異的な分子間相互作用に寄与している．同時に，この修飾塩基はアプタマー自身の立体構造の安定化にも寄与している．血小板由来成長因子BB（Platelet-Derived Growth Factor-BB）に結合する修飾型アプタマーとの結合部位の接触面積の大きさは，抗体と抗原との複合体のその大きさに匹敵することが観察された  ^{9)} ．",
+    "raw": "Fig. 3 に立体構造の一例としてサイトカインの1種であるインターロイキン（interleukin-6）と修飾型アプタマーの複合体を  ^{8)} 示す．Fig. 2 に示した修飾塩基をステックモデルで示したが，修飾基の多くは分子境界面に位置し，特異的な分子間相互作用に寄与している．同時に，この修飾塩基はアプタマー自身の立体構造の安定化にも寄与している．血小板由来成長因子BB（Platelet-Derived Growth Factor-BB）に結合する修飾型アプタマーとの結合部位の接触面積の大きさは，抗体と抗原との複合体のその大きさに匹敵することが観察された  ^{9)} ．",
+    "citation_text": "^{8)}",
+    "offset": [
+     69,
+     74
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 8,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "superscript",
+    "sentence": "Fig. 3 に立体構造の一例としてサイトカインの1種であるインターロイキン（interleukin-6）と修飾型アプタマーの複合体を  ^{8)} 示す．Fig. 2 に示した修飾塩基をステックモデルで示したが，修飾基の多くは分子境界面に位置し，特異的な分子間相互作用に寄与している．同時に，この修飾塩基はアプタマー自身の立体構造の安定化にも寄与している．血小板由来成長因子BB（Platelet-Derived Growth Factor-BB）に結合する修飾型アプタマーとの結合部位の接触面積の大きさは，抗体と抗原との複合体のその大きさに匹敵することが観察された  ^{9)} ．",
+    "raw": "Fig. 3 に立体構造の一例としてサイトカインの1種であるインターロイキン（interleukin-6）と修飾型アプタマーの複合体を  ^{8)} 示す．Fig. 2 に示した修飾塩基をステックモデルで示したが，修飾基の多くは分子境界面に位置し，特異的な分子間相互作用に寄与している．同時に，この修飾塩基はアプタマー自身の立体構造の安定化にも寄与している．血小板由来成長因子BB（Platelet-Derived Growth Factor-BB）に結合する修飾型アプタマーとの結合部位の接触面積の大きさは，抗体と抗原との複合体のその大きさに匹敵することが観察された  ^{9)} ．",
+    "citation_text": "^{9)}",
+    "offset": [
+     286,
+     291
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": 9,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "kind": "superscript",
+    "sentence": "生体試料中に存在するタンパク質を修飾型アプタマーで捕捉し，試料中に含まれるタンパク質を定量的に測定する技術が開発された。標的タンパク質の量に応じた修飾型アプタマーをオリゴヌクレオチドとしてマイクロアレイ上でハイブリダイゼーションさせて，試料中に含まれるタンパク質濃度を測定可能な相対的蛍光単位（RFU）に変換することで定量化される。Fig. 4 に SOMAscan  ^{®} の測定プロセスのフローを示す。(1) 測定対象となる生体試料を準備する。ヒトの生体試料の中では，血漿が最も多く解析に用いられている。次いで血清，CSF，尿の測定，喀痰や培養細胞の懸濁液を用いた報告もある。1 回の測定には（約 5,000 種類のタンパク質測定）75 μl が使用される。（2）対象試料が血漿の場合，測定に用いられる検体を 3 段階に希釈する。測定前の操作としては，この希釈のみである。約 5,000 種類の修飾型アプタマーを 5' 側からフルオロフォア，光切断可能なリンカー，およびビオチンで標識し，試料と一緒に混合して一定時間インキュベートする。（3）修飾型アプタマー・標的タンパク質複合体が形成される。（4）ストレプトアビジンビーズ上にアプタマーを固定し洗浄する。遊離のタンパク質を除去し，修飾型アプタマー標的タンパク質複合体のみを得る．光照射によりリンカー部分を切断してビーズを除去する．次に標的タンパク質をビオチンで標識する（上記（2）ではアプタマー部分がビオチン化）．（5）修飾型アプタマー・標的タンパク質複合体は，新たにビオチンで標識された標的タンパク質を介して別途準備されたストレプトアビジンビーズに再補足される．（6）修飾型アプタマーは，タンパク質変性緩衝液中でビーズから溶液中に放出される．ビオチン化されていた標的タンパク質はビーズに残るのでビーズごと除去する．（7）修飾型アプタマーは，マイクロアレイチップ上の相補的な塩基配列にハイブリダイズされ，蛍光プレートリーダによって測定される．蛍光強度は元の試料中の標的タンパク質量に比例して，蛍光強度として定量され，解析される．（8）SOMAscan®のダイナミックレンジは，各修飾型アプタマー試薬の検出範囲と試料の3段階希釈液の組み合わせから10の8乗に達する．希釈されていない測定液では，最も微量に存在するタンパク質（pMオーダーの濃度）が検出されるように設計されており，最も希釈された測定液では，μMの濃度レンジのタンパク質が定量できるように設定されている．本法の特長としては，再現性が優れており，同じ検体を繰り返し測定した場合，CV値は中央値で5％程度であると報告されている  ^{10)} ．",
+    "raw": "生体試料中に存在するタンパク質を修飾型アプタマーで捕捉し，試料中に含まれるタンパク質を定量的に測定する技術が開発された。標的タンパク質の量に応じた修飾型アプタマーをオリゴヌクレオチドとしてマイクロアレイ上でハイブリダイゼーションさせて，試料中に含まれるタンパク質濃度を測定可能な相対的蛍光単位（RFU）に変換することで定量化される。Fig. 4 に SOMAscan  ^{®} の測定プロセスのフローを示す。(1) 測定対象となる生体試料を準備する。ヒトの生体試料の中では，血漿が最も多く解析に用いられている。次いで血清，CSF，尿の測定，喀痰や培養細胞の懸濁液を用いた報告もある。1 回の測定には（約 5,000 種類のタンパク質測定）75 μl が使用される。（2）対象試料が血漿の場合，測定に用いられる検体を 3 段階に希釈する。測定前の操作としては，この希釈のみである。約 5,000 種類の修飾型アプタマーを 5' 側からフルオロフォア，光切断可能なリンカー，およびビオチンで標識し，試料と一緒に混合して一定時間インキュベートする。（3）修飾型アプタマー・標的タンパク質複合体が形成される。（4）ストレプトアビジンビーズ上にアプタマーを固定し洗浄する。遊離のタンパク質を除去し，修飾型アプタマー標的タンパク質複合体のみを得る．光照射によりリンカー部分を切断してビーズを除去する．次に標的タンパク質をビオチンで標識する（上記（2）ではアプタマー部分がビオチン化）．（5）修飾型アプタマー・標的タンパク質複合体は，新たにビオチンで標識された標的タンパク質を介して別途準備されたストレプトアビジンビーズに再補足される．（6）修飾型アプタマーは，タンパク質変性緩衝液中でビーズから溶液中に放出される．ビオチン化されていた標的タンパク質はビーズに残るのでビーズごと除去する．（7）修飾型アプタマーは，マイクロアレイチップ上の相補的な塩基配列にハイブリダイズされ，蛍光プレートリーダによって測定される．蛍光強度は元の試料中の標的タンパク質量に比例して，蛍光強度として定量され，解析される．（8）SOMAscan®のダイナミックレンジは，各修飾型アプタマー試薬の検出範囲と試料の3段階希釈液の組み合わせから10の8乗に達する．希釈されていない測定液では，最も微量に存在するタンパク質（pMオーダーの濃度）が検出されるように設計されており，最も希釈された測定液では，μMの濃度レンジのタンパク質が定量できるように設定されている．本法の特長としては，再現性が優れており，同じ検体を繰り返し測定した場合，CV値は中央値で5％程度であると報告されている  ^{10)} ．",
+    "citation_text": "^{10)}",
+    "offset": [
+     1123,
+     1129
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "血液中のタンパク質のプロファイルを計測することにより, 1回の検査のみで, エコーや放射線機器, エルゴメータなど検査機器・検査施設の予約から診断結果を得るまで時間のかかる機器分析を不要にする「リキッドヘルスチェック」の提唱に至った報告もある  ^{11} .",
+    "raw": "血液中のタンパク質のプロファイルを計測することにより, 1回の検査のみで, エコーや放射線機器, エルゴメータなど検査機器・検査施設の予約から診断結果を得るまで時間のかかる機器分析を不要にする「リキッドヘルスチェック」の提唱に至った報告もある  ^{11} .",
+    "citation_text": "^{11}",
+    "offset": [
+     123,
+     128
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 11,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "次に報告事例が多いのは、インフルエンザや結核といった感染症分野の研究である．培養細胞を用いて感染するインフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究  ^{12)} や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究  ^{13)} などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えているCovid-19の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "raw": "次に報告事例が多いのは、インフルエンザや結核といった感染症分野の研究である．培養細胞を用いて感染するインフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究  ^{12)} や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究  ^{13)} などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えているCovid-19の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "citation_text": "^{12)}",
+    "offset": [
+     86,
+     92
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 11,
+      "num": 12,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "次に報告事例が多いのは、インフルエンザや結核といった感染症分野の研究である．培養細胞を用いて感染するインフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究  ^{12)} や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究  ^{13)} などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えているCovid-19の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "raw": "次に報告事例が多いのは、インフルエンザや結核といった感染症分野の研究である．培養細胞を用いて感染するインフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究  ^{12)} や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究  ^{13)} などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えているCovid-19の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "citation_text": "^{13)}",
+    "offset": [
+     139,
+     145
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 13,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "ンフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究 $ ^{12} $ や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究 $ ^{13} $ などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えている Covid-19 の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "raw": "ンフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究 $ ^{12} $ や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究 $ ^{13} $ などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えている Covid-19 の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "citation_text": "$ ^{12} $",
+    "offset": [
+     34,
+     43
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 11,
+      "num": 12,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "ンフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究 $ ^{12} $ や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究 $ ^{13} $ などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えている Covid-19 の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "raw": "ンフルエンザ株によって宿主細胞に与える影響の違いを明らかにする研究 $ ^{12} $ や，結核が休眠状態から活動状態に移行する兆候を調べることでより効果的な治療効果を探る研究 $ ^{13} $ などが，大規模プロテオーム解析プラットフォームの成果として報告されている．近年我々の生活に大きな影響を与えている Covid-19 の解析にも威力を発揮することが期待され，現在いくつかのプレプリントも公開されている．",
+    "citation_text": "$ ^{13} $",
+    "offset": [
+     89,
+     98
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 13,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "raw": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "citation_text": "$ ^{14} $",
+    "offset": [
+     27,
+     36
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 13,
+      "num": 14,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "raw": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "citation_text": "$ ^{15} $",
+    "offset": [
+     50,
+     59
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 14,
+      "num": 15,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "raw": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "citation_text": "$ ^{16} $",
+    "offset": [
+     103,
+     112
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": 16,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "raw": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "citation_text": "$ ^{17} $",
+    "offset": [
+     145,
+     154
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 17,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "raw": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "citation_text": "$ ^{18} $",
+    "offset": [
+     173,
+     182
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 18,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "superscript",
+    "sentence": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "raw": "さらに，高悪性度漿液性癌（HGSC）などの婦人科系が $ ^{14} $や悪性胸膜中皮腫（MPM） $ ^{15} $といった悪性新生物（がん）や，デュシェンヌ型筋ジストロフィー（DMD）といった希少疾患 $ ^{16} $，第二相で非常に有望な効果を示した薬剤の効果について評価する研究 $ ^{17} $，多発性硬化症（MS）などの免疫疾患 $ ^{18} $，アルツハイマー型認知症のような認知症 $ ^{19} $など臨床での実用例が疾患プロテオミクスの成果として報告されている。",
+    "citation_text": "$ ^{19} $",
+    "offset": [
+     202,
+     211
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": 19,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_6",
+    "kind": "superscript",
+    "sentence": "修飾核酸を活用したアプタマーを利用したプロテオミクスプラットフォームは，アフニティプロテオミクス（Affinity Proteomics）とも呼ばれ  ^{11} ，本法を活用した研究報告事例は，レビューも含めれば200報以上公表されている．修飾型アプタマー技術を活用した研究はアメリカ合衆国における実用例を中心に，欧州やカナダ，東アジアや中東，アフリカなどからも報告されている．現時点で公表されている論文を俯瞰し，各国の研究者がどのような疾患プロテオーム解析を報告しているか調査した．",
+    "raw": "修飾核酸を活用したアプタマーを利用したプロテオミクスプラットフォームは，アフニティプロテオミクス（Affinity Proteomics）とも呼ばれ  ^{11} ，本法を活用した研究報告事例は，レビューも含めれば200報以上公表されている．修飾型アプタマー技術を活用した研究はアメリカ合衆国における実用例を中心に，欧州やカナダ，東アジアや中東，アフリカなどからも報告されている．現時点で公表されている論文を俯瞰し，各国の研究者がどのような疾患プロテオーム解析を報告しているか調査した．",
+    "citation_text": "^{11}",
+    "offset": [
+     76,
+     81
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 11,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_8",
+    "kind": "superscript",
+    "sentence": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "raw": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "citation_text": "^{15)}",
+    "offset": [
+     146,
+     152
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 14,
+      "num": 15,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_8",
+    "kind": "superscript",
+    "sentence": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "raw": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "citation_text": "^{11)}",
+    "offset": [
+     169,
+     175
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 11,
+      "uid": "u6_6"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_8",
+    "kind": "superscript",
+    "sentence": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "raw": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "citation_text": "^{20)}",
+    "offset": [
+     190,
+     196
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 19,
+      "num": 20,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 5,
+    "uid": "u4_8",
+    "kind": "superscript",
+    "sentence": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "raw": "この中で特記すべきは，大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である．遺伝子解析技術では到達が容易ではない，常に変動している体の現状の解釈と，今後何らかの疾患に罹患，あるいは再発する可能性について，非小細胞性肺がん  ^{15)} ，初発の脳梗塞や心筋梗塞予測  ^{11)} ，脳梗塞や心筋梗塞の再発  ^{20)} ，末期腎不全  ^{21)} をはじめ複数の疾患に対して予後予測が報告されている．現在健康なヒト血液サンプルの中に，未来のリスクを見出す予測技術は，今後多くの人々の行動変容に結び付く可能性にも言及しておきたい．",
+    "citation_text": "^{21)}",
+    "offset": [
+     205,
+     211
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 20,
+      "num": 21,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "affiliations_normalized": [
+   "フォーネスライフ株式会社",
+   "東京大学大学院医学系研究科リピドミクス社会連携講座",
+   "NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室",
+   "東北大学 革新的イノベーション研究プロジェクト,産学連携機構"
+  ],
+  "keywords_normalized": [
+   "蛋白質",
+   "アプタマー",
+   "修飾",
+   "標的",
+   "疾患",
+   "検体",
+   "測定",
+   "結合"
+  ],
+  "normalized_body": "生活習慣を変えることで,避けることのできる病を可能な限り未然に防ぎ,健康に老いて,天寿を全うすることは誰もが望むことではなかろうか?近年,病気の一歩手前,所謂「未病領域」へ人々の関心が高まり,疾患プロテオーム研究が進展し,発症リスクや予後を予測する試みも始まっている。\n人体を構成する三大要素のうち「タンパク質」は水を除くと約半分の質量を占め,体の構造維持や生命活動の中で重要な機能・役割を担っている。また,タンパク質はヒトが生きていくために欠かすことができない三大栄養素の一つでもある。タンパク質は,遺伝子に保存された遺伝情報が,転写,翻訳されることで発現し,ユビキチン・プロテアソーム系などの分解メカニズムにより量的な制御がなされている。ヒトでは,約19,000種の遺伝子でコードされている約3万~5万種ともいわれるタンパク質が生命活動を支えている。このタンパク質は多種多様な機能を持っていることから表現型に近いバイオマーカーとして考えられている。人生に大きな影響を与える「病」と「老い」を理解するためにも,プロテオーム研究が精力的に行われている。\n\n近年,質量分析技術の発展や新技術の出現により,大規模な疾患プロテオーム研究事例が増えてきた。本報告では,血液中の数千種類のタンパク質を同時に解析できる修飾型人工 DNA 配列(アプタマー)を用いた Affinity Proteomics 技術に焦点を当てて,多数の検体が用いられている最近の大規模研究を中心に幾つかの研究例を報告する。今回紹介する技術の特徴は,まず抗体の代わりに数千種類の修飾型アプタマーを準備し,血液中の各標的タンパク質に特異的に結合させ,洗浄し,標的タンパク質と結合したアプタマーのみを遺伝子チップで捕捉して定量する,つまりタンパク質を遺伝子のようにマイクロアレイ上で測定する技術である。本法は多検体測定と定量性に優れていることから臨床応用例が多い。国内における臨床プロテオーム研究分野の発展と社会実装の一助になると考えて最新動向を総説として記述した。\n\n行われてきた.健康成人においては,血液中に含まれるタンパク質は約2,200種類ともいわれる.しかし怪我や病気による細胞のダメージや細胞死により組織・細胞内から流出した成分が血液中に流入することにより数千種類ものタンパク質が血中に含まれているとされる<sup>1)</sup>.\n生活習慣病の多くは,偏った食生活や運動不足などによって引き起こされる身体の異常な状態である.単一のバイオマーカーよりも複数のバイオマーカーを用いて総合的に理解することで,ある疾患と別の疾患との関連や疾患の予兆を把握できると考えられている.昨今では血中バイオマーカーと,がんや心血管疾患などの生活習慣病の関係に着目し,血液を用いて疾病リスクを算定する試みが身近な医療サービスの一つとして提供される時代になってきた.\n\n近年の目覚ましい質量分析装置の改良  ^{2)} ~  ^{4)} や新技術  ^{5)} の出現により,血液中の数百種類のタンパク質を同時に解析できるようになってきた。しかしながら,定量性とスループットを考えると質量分析による血漿・血清プロテオミクスには未だ大きな壁がある。この課題を解決するためにプロテオーム解析技術の一つとして,検体中に含まれる約5,000種のタンパク質を複雑な工程を経ずに同時に解析できるSOMAscan  ^{®} と呼ばれるアプタマーを用いた手法が米国で開発され世界中の研究者によって活用されている。本稿ではこの手法を活用した研究を俯瞰し,その特徴を紹介したい。\n\n抗体は,異物を排除するために生物が持つ防御システムの一部として,異物の立体構造を認識することで機能する。その特異的な結合力を活かして標的物質を検出する等,生命科学研究ツールとして欠くことができない生体材料である。抗体はインフルエンザ検査薬や抗がん剤等の医薬品として,産業界で多く活用されている。しかしながら,抗体はロット間差など品質管理が容易ではないことや,化学修飾が困難なこと,生産コストが高いことなど,産業用途の課題も指摘されている。また,現状ではマルチプレックスでの同時検出は数百種類程度に限られている。\n\n1990 年代,多様な核酸配列を保有するプールの中から,標的物質にだけ強く結合する塩基配列を選択する技術(SELEX : Systematic Evolution of Ligands by Exponential enrichment)が報告  ^{6)} された.この手法で取得される核酸リガンド,またはアプタマー(Aptamer)の一般的な取得スキームを Fig. 1 に示す.アプタマーは,ラテン語の aptus(適する,Fit する)に由来する名称である.(1)5'末端と3'末端それぞれに PCR で増幅するための固定長領域を持つランダムライブラリーを準備する.次に(2)緩衝液中でフォールディングさせ,ビーズなどに固定化\n\n(1) DNA random pool was synthesized including PCR primer-regions. N means A, T, G, and C amides mixed reaction process, Black and grey rectangle indicate the primer regions. (2) Each synthesized DNA fragments make 3-dimensional structures depends on their each DNA sequence nature. (3) Target protein (triangle) was immobilized to beads or plates. (4) Synthesized DNA mixture is incubated with target protein. (5) After washing, Aptamer candidate, which potentially bind to the target tightly, is selected. (6) Aptamer candidate molecules are harvested and subject to amplify. (7) Preparation of amplified Aptamer candidates by PCR, then used of further selections.\n\nしたタンパク質等の標的物質 (3) とインキュベートする (4)。標的物質と特異的な相互作用を持つ配列は標的物質に結合するが、相互作用しない配列は遊離の状態で溶液中に漂う。ビーズを洗浄することで標的物質に結合する配列のみ (6) が得られる。この配列を PCR で増幅することでクローンを増やし (7)、次のラウンドのライブラリとして用いる。この 1 連の工程を 1 サイクルとし、通常は 7-12 サイクル繰り返すが、後半の工程では洗浄工程の条件をより厳しくし、標的物質に強く結合する配列を得ることができる。最終的に特定の物質に対して高い親和性を示す核酸が、アプタマーである。抗体と同様に立体構造を認識して機能するなど、アプタマーと抗体の共通点は多く、抗体様核酸とも呼ばれる。このアプタマーは化学合成で製造するため、品質維持が比較的容易で、ロット間差が小さい。化学修飾が容易なことから産業応用が多方面から期待されてきた。実際に実用化されたものは老人性黄斑変性症の治療薬として使われる Macugen® や、筆者らが開発した研究用試薬 Immuno-AptamerTM などがある。アプタマーは先に挙げた抗体の種々の産業上の課題に対して有利であるが、普及を推進するような応用事例がまだ充分ではないと筆者らは考えている。本稿で紹介する SOMAscan テクノロジーは、アプタマーの化学修飾の容易さとマイクロアレイ技術の強みを組み合わせて実現したハイスループット定量解析テクノロジーである。\n\nタンパク質は、ポリペプチド鎖と呼ばれるアミノ酸が折り畳まれて複雑な立体構造を形成し、20 種のアミノ酸残基の性質により、抗体に代表されるような複雑な相互作用や、酵素において見られるような化学反応の場を提供している。SOMAscan® で利用するアプタマーには、デオキシチミンの代わりにデオキシウラシルの 5 位に必須アミノ酸の側鎖を模倣した 4 種類の修飾塩基を用いている。天然の DNA よりも結合多様性を持ったランダムライブラリーを出発材料 (Fig. 1, (1)) として準備する。Fig. 2 にこの修飾塩基とアミノ酸との化学構造の比較を示す。疎水的な性質を持つアミノ酸の側鎖部分が構造変換されている。この修飾型アプタマーを用いることにより、標的となるタンパク質との特異的な相互作用をもつアプタマーの開発が可能になった。非修飾の天然核酸で得られたアプタマーと比較して、解離が遅いこと7) が特徴で、Slow-Off-rate Modified Aptamer を略して SOMAmer® と称する。\nこの修飾型アプタマーはタンパク質の立体構造を敏感に認識し、変性したタンパク質には結合しない。修飾型アプタマーと標的タンパク質への特異的な相互作用は X 線結晶構造によって明らかにされ、複合体構造がタンパク質立体構造データベース (PDB) に数件登録されている。\n\nFig. 3 に立体構造の一例としてサイトカインの1種であるインターロイキン(interleukin-6)と修飾型アプタマーの複合体を  ^{8)} 示す.Fig. 2 に示した修飾塩基をステックモデルで示したが,修飾基の多くは分子境界面に位置し,特異的な分子間相互作用に寄与している.同時に,この修飾塩基はアプタマー自身の立体構造の安定化にも寄与している.血小板由来成長因子BB(Platelet-Derived Growth Factor-BB)に結合する修飾型アプタマーとの結合部位の接触面積の大きさは,抗体と抗原との複合体のその大きさに匹敵することが観察された  ^{9)} .\n\n生体試料中に存在するタンパク質を修飾型アプタマーで捕捉し,試料中に含まれるタンパク質を定量的に測定する技術が開発された。標的タンパク質の量に応じた修飾型アプタマーをオリゴヌクレオチドとしてマイクロアレイ上でハイブリダイゼーションさせて,試料中に含まれるタンパク質濃度を測定可能な相対的蛍光単位(RFU)に変換することで定量化される。Fig. 4 に SOMAscan  ^{®} の測定プロセスのフローを示す。(1) 測定対象となる生体試料を準備する。ヒトの生体試料の中では,血漿が最も多く解析に用いられている。次いで血清,CSF,尿の測定,喀痰や培養細胞の懸濁液を用いた報告もある。1 回の測定には(約 5,000 種類のタンパク質測定)75 μl が使用される。(2)対象試料が血漿の場合,測定に用いられる検体を 3 段階に希釈する。測定前の操作としては,この希釈のみである。約 5,000 種類の修飾型アプタマーを 5' 側からフルオロフォア,光切断可能なリンカー,およびビオチンで標識し,試料と一緒に混合して一定時間インキュベートする。(3)修飾型アプタマー・標的タンパク質複合体が形成される。(4)ストレプトアビジンビーズ上にアプタマーを固定し洗浄する。遊離のタンパク質を除去し,修飾型アプタマー標的タンパク質複合体のみを得る.光照射によりリンカー部分を切断してビーズを除去する.次に標的タンパク質をビオチンで標識する(上記(2)ではアプタマー部分がビオチン化).(5)修飾型アプタマー・標的タンパク質複合体は,新たにビオチンで標識された標的タンパク質を介して別途準備されたストレプトアビジンビーズに再補足される.(6)修飾型アプタマーは,タンパク質変性緩衝液中でビーズから溶液中に放出される.ビオチン化されていた標的タンパク質はビーズに残るのでビーズごと除去する.(7)修飾型アプタマーは,マイクロアレイチップ上の相補的な塩基配列にハイブリダイズされ,蛍光プレートリーダによって測定される.蛍光強度は元の試料中の標的タンパク質量に比例して,蛍光強度として定量され,解析される.(8)SOMAscan®のダイナミックレンジは,各修飾型アプタマー試薬の検出範囲と試料の3段階希釈液の組み合わせから10の8乗に達する.希釈されていない測定液では,最も微量に存在するタンパク質(pMオーダーの濃度)が検出されるように設計されており,最も希釈された測定液では,μMの濃度レンジのタンパク質が定量できるように設定されている.本法の特長としては,再現性が優れており,同じ検体を繰り返し測定した場合,CV値は中央値で5%程度であると報告されている  ^{10)} .\n\nDiluted plasma\n\n修飾核酸を活用したアプタマーを利用したプロテオミクスプラットフォームは,アフニティプロテオミクス(Affinity Proteomics)とも呼ばれ  ^{11} ,本法を活用した研究報告事例は,レビューも含めれば200報以上公表されている.修飾型アプタマー技術を活用した研究はアメリカ合衆国における実用例を中心に,欧州やカナダ,東アジアや中東,アフリカなどからも報告されている.現時点で公表されている論文を俯瞰し,各国の研究者がどのような疾患プロテオーム解析を報告しているか調査した.\n\nその他では、加齢による影響、運動などの介入評価、手術の術後評価、産婦人科系の疾患や、消化器系、耳鼻科、小児系疾患、および皮膚疾患とメジャーな診療科を網羅するように様々な疾患領域で研究がおこなわれている。疾患別に研究の報告例を整理すると、同一研究グループが、同じ症例に注目して繰り返し本技術を活用している事例が散見され、信頼性が高い技術と評価されていることがわかる。\n\nFig. 6 に SOMAscan  ^{®} を用いた研究報告例に対し, どのくらいの数の検体が使用されているかをまとめた. 本法では, 検体数の多少に関わらず一定のコストが必要となり, 検体数が少ない場合, 割高になることから, 小規模の報告例は少ないと考えていた. しかしながら, 我々の予想に反し検体数が少ない研究例も数多く報告されている. 少量で網羅的に測定が可能なことから, 検体入手そのものが困難な希少疾患の研究に用いられていたり, 少量の検体で全体的な傾向を確認したうえで規模を拡大する研究例も散見される.検体数で特筆すべきは一つの報告あたり500検体以上の臨床試料を用いた研究例が22パーセントも占めることである.本法のスループットの高さを反映している.\n\n的な傾向を確認したうえで規模を拡大する研究例も散見される。検体数で特筆すべきは一つの報告あたり 500 検体以上の臨床試料を用いた研究例が 22 パーセントも占めることである。本法のスループットの高さを反映している。\n\n1,000 検体以上を占める研究の報告例を Table 1 にまとめた。先に挙げたように生活習慣病に関して様々なコホートを活用して研究されている点に加え、なかなか効果を一概に見出だすことが難しい食事の効果や老化の影響をゲノムやメタボロームといった他のオミックスを用いて分子レベルで解明する研究がみられ興味深い。\n\nこの中で特記すべきは,大規模疾患プロテオーム技術とコホート研究の組み合わせで見出された Prognosis と言われる予後予測技術の創生である.遺伝子解析技術では到達が容易ではない,常に変動している体の現状の解釈と,今後何らかの疾患に罹患,あるいは再発する可能性について,非小細胞性肺がん  ^{15} ,初発の脳梗塞や心筋梗塞予測  ^{11} ,脳梗塞や心筋梗塞の再発  ^{20} ,末期腎不全  ^{21} をはじめ複数の疾患に対して予後予測が報告されている.現在健康なヒト血液サンプルの中に,未来のリスクを見出す予測技術は,今後多くの人々の行動変容に結び付く可能性にも言及しておきたい.",
+  "keywords_auto": [
+   "蛋白質",
+   "アプタマー",
+   "修飾",
+   "標的",
+   "疾患",
+   "検体",
+   "測定",
+   "結合"
+  ],
+  "keywords_source": "auto",
+  "citation_resolve": {
+   "total": 32,
+   "unresolved": 0,
+   "ambiguous": 0
+  },
+  "vertical_layout": {
+   "page": 6,
+   "vertical": true,
+   "confidence": 0.96,
+   "title_candidates": [
+    {
+     "uid": "u5_0",
+     "type": "Page-header",
+     "text": "Proteome Letters 2020 ; 5 : 60",
+     "score": 5.68,
+     "box": [
+      107.3,
+      100.5,
+      366.7,
+      126.1
+     ]
+    },
+    {
+     "uid": "u5_3",
+     "type": "Caption",
+     "text": "**Table 1** Affinity proteomics research cases more than thousand human blood samples",
+     "score": 0.34,
+     "box": [
+      233.3,
+      962.9,
+      259.5,
+      1611.2
+     ]
+    }
+   ],
+   "author_candidates": []
+  },
+  "footnote_candidates": [
+   {
+    "page": 6,
+    "uid": "u5_3",
+    "type": "Caption",
+    "text": "**Table 1** Affinity proteomics research cases more than thousand human blood samples",
+    "score": 2.0
+   }
+  ],
+  "footnote_count": 1,
+  "document_type": "article",
+  "is_single_article": true,
+  "quality_flags": [
+   "references_incomplete"
+  ],
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "references_incomplete"
+   ],
+   "checked": true
+  }
+ }
+}

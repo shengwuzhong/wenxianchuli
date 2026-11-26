@@ -1,0 +1,3056 @@
+{
+ "doc": "2025_1",
+ "ws": "main",
+ "frozen_at": "2026-11-26 09:52",
+ "frozen_by": "golden add",
+ "note": "GT tier-A 人工逐条核对; 基线=修复 raw_author_names 误吞要旨行后的收敛链输出",
+ "metadata": {
+  "doc": "2025_1",
+  "generated": "2026-11-26 09:52",
+  "title": {
+   "value": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
+   "page": 1,
+   "box": [
+    427.2,
+    261.7,
+    1075.9,
+    385.4
+   ],
+   "uid": "u0_3",
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      54
+     ],
+     "norm_span": [
+      0,
+      54
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "title_en": {
+   "value": "Shallow subsurface structure of the Obitoke fault in the eastern marginal faults of the Nara basin based on ultra-rapid stacking ground penetrating radar survey and arrayed boring analysis",
+   "page": 1,
+   "box": [
+    410.5,
+    490.6,
+    1091.0,
+    567.6
+   ],
+   "uid": "u0_6",
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   },
+   "normalized": "Shallow subsurface structure of the Obitoke fault in the eastern marginal faults of the Nara basin based on ultra-rapid stacking ground penetrating radar survey and arrayed boring analysis",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      188
+     ],
+     "norm_span": [
+      0,
+      188
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "authors": [
+   {
+    "name": "川嶋涉造",
+    "markers": [
+     "*1"
+    ],
+    "affiliation": "Graduate School of Science and Engineering, Doshisha University",
+    "role": null,
+    "roman": "Shozo Kawashima",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     523.1,
+     399.5,
+     976.3,
+     470.9
+    ],
+    "normalized": "川嶋涉造",
+    "name_key": "川嶋涉造",
+    "roman_normalized": "Shozo Kawashima",
+    "roman_key": "shozokawashima",
+    "affiliation_normalized": "Graduate School of Science and Engineering, Doshisha University",
+    "affiliation_key": "graduateschoolofscienceandengineeringdoshishauniversity"
+   },
+   {
+    "name": "木村治夫",
+    "markers": [
+     "*2"
+    ],
+    "affiliation": "Central Research Institute of Electric Power Industry",
+    "role": null,
+    "roman": "Haruo Kimura",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     523.1,
+     399.5,
+     976.3,
+     470.9
+    ],
+    "normalized": "木村治夫",
+    "name_key": "木村治夫",
+    "roman_normalized": "Haruo Kimura",
+    "roman_key": "haruokimura",
+    "affiliation_normalized": "Central Research Institute of Electric Power Industry",
+    "affiliation_key": "centralresearchinstituteofelectricpowerindustry"
+   },
+   {
+    "name": "谷口 薫",
+    "markers": [
+     "*3"
+    ],
+    "affiliation": "株式会社パスコ",
+    "role": null,
+    "roman": "Kaoru Taniguchi",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     523.1,
+     399.5,
+     976.3,
+     470.9
+    ],
+    "normalized": "谷口 薫",
+    "name_key": "谷口薫",
+    "roman_normalized": "Kaoru Taniguchi",
+    "roman_key": "kaorutaniguchi",
+    "affiliation_normalized": "株式会社パスコ",
+    "affiliation_key": "株式会社パスコ"
+   },
+   {
+    "name": "中西利典",
+    "markers": [
+     "*4"
+    ],
+    "affiliation": "ふじのくに地球環境史ミュージアム",
+    "role": null,
+    "roman": "Toshimichi Nakanishi",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     523.1,
+     399.5,
+     976.3,
+     470.9
+    ],
+    "normalized": "中西利典",
+    "name_key": "中西利典",
+    "roman_normalized": "Toshimichi Nakanishi",
+    "roman_key": "toshimichinakanishi",
+    "affiliation_normalized": "ふじのくに地球環境史ミュージアム",
+    "affiliation_key": "ふじのくに地球環境史ミュージアム"
+   },
+   {
+    "name": "堤 浩之",
+    "markers": [
+     "*5"
+    ],
+    "affiliation": "Faculty of Science and Engineering, Doshisha University",
+    "role": null,
+    "roman": "Hiroyuki Tsutsumi",
+    "uid": "u0_5",
+    "page": 1,
+    "box": [
+     523.1,
+     399.5,
+     976.3,
+     470.9
+    ],
+    "normalized": "堤 浩之",
+    "name_key": "堤浩之",
+    "roman_normalized": "Hiroyuki Tsutsumi",
+    "roman_key": "hiroyukitsutsumi",
+    "affiliation_normalized": "Faculty of Science and Engineering, Doshisha University",
+    "affiliation_key": "facultyofscienceandengineeringdoshishauniversity"
+   }
+  ],
+  "affiliations": [
+   "Graduate School of Science and Engineering, Doshisha University",
+   "Central Research Institute of Electric Power Industry",
+   "株式会社パスコ",
+   "ふじのくに地球環境史ミュージアム",
+   "Faculty of Science and Engineering, Doshisha University",
+   "同志社大学大学院理工学研究科",
+   "一般財団法人電力中央研究所",
+   "同志社大学理工学部"
+  ],
+  "references": [
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "物理探査学会編, 2016, 「物理探査ハンドブック 増補改訂版」, 物理探査学会, 1045p.",
+    "page": 16,
+    "box": [
+     131.3,
+     1354.8,
+     596.1,
+     1448.8
+    ],
+    "uid": "u15_8",
+    "authors": [
+     "物理探査学会編"
+    ],
+    "authors_raw": "物理探査学会編",
+    "et_al": false,
+    "year": "2016",
+    "title": "物理探査ハンドブック 増補改訂版",
+    "source": "物理探査学会, 1045p",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": "物理探査学会, 1045p.",
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "物理探査ハンドブック 増補改訂版",
+     "authors_raw": "物理探査学会編",
+     "year": "2016",
+     "source": "物理探査学会, 1045p",
+     "publisher": "物理探査学会, 1045p."
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Furutani, M., 1989, Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan. *Journal of Geosciences Osaka City University*, **32**, 91-121.",
+    "page": 16,
+    "box": [
+     131.3,
+     1354.8,
+     596.1,
+     1448.8
+    ],
+    "uid": "u15_8",
+    "authors": [
+     "Furutani M"
+    ],
+    "authors_raw": "Furutani, M",
+    "et_al": false,
+    "year": "1989",
+    "title": "Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan",
+    "source": "Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan. Journal of Geosciences Osaka City University, *32*, 91-121",
+    "volume": null,
+    "issue": null,
+    "pages": "91-121",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan",
+     "authors_raw": "Furutani, M",
+     "year": "1989",
+     "source": "Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan. Journal of Geosciences Osaka City University, *32*, 91-121"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Hongo, M., 2007, Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan, *Review. Palaeobotany and Palynology*, **144**, 287-299.",
+    "page": 16,
+    "box": [
+     131.3,
+     1354.8,
+     596.1,
+     1448.8
+    ],
+    "uid": "u15_8",
+    "authors": [
+     "Hongo M"
+    ],
+    "authors_raw": "Hongo, M",
+    "et_al": false,
+    "year": "2007",
+    "title": "Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan",
+    "source": "Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan, Review. Palaeobotany and Palynology, *144*, 287-299",
+    "volume": null,
+    "issue": null,
+    "pages": "287-299",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan",
+     "authors_raw": "Hongo, M",
+     "year": "2007",
+     "source": "Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan, Review. Palaeobotany and Palynology, *144*, 287-299"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "本郷美佐緒, 2009, 大阪堆積盆地における中部更新統の花粉生層序と古環境変遷, 地質学雑誌, **115**, 64-79.",
+    "page": 16,
+    "box": [
+     131.3,
+     1354.8,
+     596.1,
+     1448.8
+    ],
+    "uid": "u15_8",
+    "authors": [
+     "本郷美佐緒"
+    ],
+    "authors_raw": "本郷美佐緒",
+    "et_al": false,
+    "year": "2009",
+    "title": "大阪堆積盆地における中部更新統の花粉生層序と古環境変遷",
+    "source": "地質学雑誌",
+    "volume": null,
+    "issue": null,
+    "pages": "64-79",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "大阪堆積盆地における中部更新統の花粉生層序と古環境変遷",
+     "authors_raw": "本郷美佐緒",
+     "year": "2009",
+     "source": "地質学雑誌"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "堀川晴央, 水野清秀, 佐竹健治, 関口春子, 加瀬祐子, 杉山雄一, 横田 裕, 末廣匡基, Arben Pitarka, 2002, 大阪平野の3次元地盤構造モデルの作成, 活断層・古地震研究報告, **2**, 291-324.",
+    "page": 16,
+    "box": [
+     131.3,
+     1354.8,
+     596.1,
+     1448.8
+    ],
+    "uid": "u15_8",
+    "authors": [
+     "堀川晴央",
+     "水野清秀",
+     "佐竹健治",
+     "関口春子",
+     "加瀬祐子",
+     "杉山雄一",
+     "横田 裕",
+     "末廣匡基",
+     "Arben Pitarka"
+    ],
+    "authors_raw": "堀川晴央, 水野清秀, 佐竹健治, 関口春子, 加瀬祐子, 杉山雄一, 横田 裕, 末廣匡基, Arben Pitarka",
+    "et_al": false,
+    "year": "2002",
+    "title": "大阪平野の3次元地盤構造モデルの作成",
+    "source": "活断層・古地震研究報告",
+    "volume": null,
+    "issue": null,
+    "pages": "291-324",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "大阪平野の3次元地盤構造モデルの作成",
+     "authors_raw": "堀川晴央, 水野清秀, 佐竹健治, 関口春子, 加瀬祐子, 杉山雄一, 横田 裕, 末広匡基, Arben Pitarka",
+     "year": "2002",
+     "source": "活断層・古地震研究報告"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Huzita, K., 1962, Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area, *Journal of Geosciences Osaka City University*, **6**, 103-144.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "Huzita K"
+    ],
+    "authors_raw": "Huzita, K",
+    "et_al": false,
+    "year": "1962",
+    "title": "Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area",
+    "source": "Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area, Journal of Geosciences Osaka City University, *6*, 103-144",
+    "volume": null,
+    "issue": null,
+    "pages": "103-144",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area",
+     "authors_raw": "Huzita, K",
+     "year": "1962",
+     "source": "Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area, Journal of Geosciences Osaka City University, *6*, 103-144"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "石田志朗, 1970, 大阪層群―淡水・内海成互層の下部洪積統―, 第四紀研究, **9**, 101-112.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "石田志朗"
+    ],
+    "authors_raw": "石田志朗",
+    "et_al": false,
+    "year": "1970",
+    "title": "大阪層群―淡水・内海成互層の下部洪積統―",
+    "source": "第四紀研究",
+    "volume": null,
+    "issue": null,
+    "pages": "101-112",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "大阪層群―淡水・内海成互層の下部洪積統―",
+     "authors_raw": "石田志朗",
+     "year": "1970",
+     "source": "第四紀研究"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "地震調査研究推進本部地震調査委員会, 2001, 京都盆地―奈良盆地断層帯南部(奈良盆地東縁断層帯)の評価, 17p. https://www.jishin.go.jp/main/chousa/01jul_keina/index.htm, (最終閲覧日:2022年12月11日).",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "地震調査研究推進本部地震調査委員会"
+    ],
+    "authors_raw": "地震調査研究推進本部地震調査委員会",
+    "et_al": false,
+    "year": "2001",
+    "title": "京都盆地―奈良盆地断層帯南部(奈良盆地東縁断層帯)の評価",
+    "source": "17p. https://www.jishin.go.jp/main/chousa/01jul_keina/index.htm",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": "url",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "京都盆地―奈良盆地断層帯南部(奈良盆地東縁断層帯)の評価",
+     "authors_raw": "地震調査研究推進本部地震調査委員会",
+     "year": "2001",
+     "source": "17p. https://www.jishin.go.jp/main/chousa/01jul_keina/index.htm"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "金原正明, 1984, 花粉分析よりみた奈良盆地の各遺跡における古環境の復元と栽殖について, 天理大学学報, **36**, 157-165.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "金原正明"
+    ],
+    "authors_raw": "金原正明",
+    "et_al": false,
+    "year": "1984",
+    "title": "花粉分析よりみた奈良盆地の各遺跡における古環境の復元と栽殖について",
+    "source": "天理大学学報",
+    "volume": null,
+    "issue": null,
+    "pages": "157-165",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "花粉分析よりみた奈良盆地の各遺跡における古環境の復元と栽殖について",
+     "authors_raw": "金原正明",
+     "year": "1984",
+     "source": "天理大学学報"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Kimura, H., Nakanishi, T., Hosoya, T., Hong, W., 2023, Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc, *Nuclear Instruments and Methods in Physics Research Section B*, **538**, 115-122.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "Kimura H",
+     "Nakanishi T",
+     "Hosoya T",
+     "Hong W"
+    ],
+    "authors_raw": "Kimura, H., Nakanishi, T., Hosoya, T., Hong, W",
+    "et_al": false,
+    "year": "2023",
+    "title": "Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc",
+    "source": "Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc, Nuclear Instruments and Methods in Physics Research Section B, *538*, 115-122",
+    "volume": null,
+    "issue": null,
+    "pages": "115-122",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc",
+     "authors_raw": "Kimura, H., Nakanishi, T., Hosoya, T., Hong, W",
+     "year": "2023",
+     "source": "Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc, Nuclear Instruments and Methods in Physics Research Section B, *538*, 115-122"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Kimura, H., Nakanishi, T., Katsuki, K., Hong, W., Matsuyama, H., Takemura, K., 2019, Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan, *Quaternary International*, **503**, 87-96.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "Kimura H",
+     "Nakanishi T",
+     "Katsuki K",
+     "Hong W",
+     "Matsuyama H",
+     "Takemura K"
+    ],
+    "authors_raw": "Kimura, H., Nakanishi, T., Katsuki, K., Hong, W., Matsuyama, H., Takemura, K",
+    "et_al": false,
+    "year": "2019",
+    "title": "Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan",
+    "source": "Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan, Quaternary International, *503*, 87-96",
+    "volume": null,
+    "issue": null,
+    "pages": "87-96",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan",
+     "authors_raw": "Kimura, H., Nakanishi, T., Katsuki, K., Hong, W., Matsuyama, H., Takemura, K",
+     "year": "2019",
+     "source": "Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan, Quaternary International, *503*, 87-96"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "木村治夫・中西利典・丸山 正・安藤亮輔・堀川晴央, 2013, 糸魚川―静岡構造線活断層系神城断層における地中レーダー探査, 活断層研究, **38**, 1-16.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "木村治夫・中西利典・丸山",
+     "正・安藤亮輔・堀川晴央"
+    ],
+    "authors_raw": "木村治夫・中西利典・丸山 正・安藤亮輔・堀川晴央",
+    "et_al": false,
+    "year": "2013",
+    "title": "糸魚川―静岡構造線活断層系神城断層における地中レーダー探査",
+    "source": "活断層研究",
+    "volume": null,
+    "issue": null,
+    "pages": "1-16",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "糸魚川―静岡構造線活断層系神城断層における地中レーダー探査",
+     "authors_raw": "木村治夫・中西利典・丸山 正・安藤亮輔・堀川晴央",
+     "year": "2013",
+     "source": "活断層研究"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Kimura, H. and Tsutsumi, H., 2023, Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan, *Bulletin of the Seismological Society of America*, **113**, 2492-2504.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "Kimura H",
+     "Tsutsumi H"
+    ],
+    "authors_raw": "Kimura, H. and Tsutsumi, H",
+    "et_al": false,
+    "year": "2023",
+    "title": "Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan",
+    "source": "Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan, Bulletin of the Seismological Society of America, *113*, 2492-2504",
+    "volume": null,
+    "issue": null,
+    "pages": "2492-2504",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan",
+     "authors_raw": "Kimura, H. and Tsutsumi, H",
+     "year": "2023",
+     "source": "Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan, Bulletin of the Seismological Society of America, *113*, 2492-2504"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Lei, X., Ren, J., Xu, X., Qian, R., Zhang J. and Song, B., 2022, Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China), *Journal of Applied Geophysics*, **196**, 104515.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "Lei X",
+     "Ren J",
+     "Xu X",
+     "Qian R",
+     "Zhang J",
+     "Song B"
+    ],
+    "authors_raw": "Lei, X., Ren, J., Xu, X., Qian, R., Zhang J. and Song, B",
+    "et_al": false,
+    "year": "2022",
+    "title": "Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China)",
+    "source": "Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China), Journal of Applied Geophysics, *196*, 104515",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China)",
+     "authors_raw": "Lei, X., Ren, J., Xu, X., Qian, R., Zhang J. and Song, B",
+     "year": "2022",
+     "source": "Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China), Journal of Applied Geophysics, *196*, 104515"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "増田富士雄・伊勢屋ふじこ, 1985, “逆グレーディング構造”：自然堤防帯における氾濫原洪水堆積物の示相堆積構造, 堆積学研究会報, **22/23**, 108-116.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "増田富士雄",
+     "伊勢屋ふじこ",
+     "“逆グレーディング構造”"
+    ],
+    "authors_raw": "増田富士雄・伊勢屋ふじこ, 1985, “逆グレーディング構造”",
+    "et_al": false,
+    "year": "1985",
+    "title": "自然堤防帯における氾濫原洪水堆積物の示相堆積構造",
+    "source": "堆積学研究会報, **22/23**, 108-116",
+    "volume": null,
+    "issue": null,
+    "pages": "108-116",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "自然堤防帯における氾濫原洪水堆積物の示相堆積構造",
+     "authors_raw": "増田富士雄・伊勢屋ふじこ, 1985, “逆グレーディング構造”",
+     "year": "1985",
+     "source": "堆積学研究会報, **22/23**, 108-116"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "増田富士雄, 2019, 「ダイナミック地層学」, 近未来社, 219p.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "増田富士雄"
+    ],
+    "authors_raw": "増田富士雄",
+    "et_al": false,
+    "year": "2019",
+    "title": "ダイナミック地層学",
+    "source": "近未来社, 219p",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": "近未来社, 219p.",
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "ダイナミック地層学",
+     "authors_raw": "増田富士雄",
+     "year": "2019",
+     "source": "近未来社, 219p",
+     "publisher": "近未来社, 219p."
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "三田村宗樹, 吉川周作, 1997, 堆積速度の差異からみた大阪堆積盆地における後期更新世の基盤ブロックの運動, 地球科学, **51**, 8-14.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "三田村宗樹",
+     "吉川周作"
+    ],
+    "authors_raw": "三田村宗樹, 吉川周作",
+    "et_al": false,
+    "year": "1997",
+    "title": "堆積速度の差異からみた大阪堆積盆地における後期更新世の基盤ブロックの運動",
+    "source": "地球科学",
+    "volume": null,
+    "issue": null,
+    "pages": "8-14",
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "堆積速度の差異からみた大阪堆積盆地における後期更新世の基盤ブロックの運動",
+     "authors_raw": "三田村宗樹, 吉川周作",
+     "year": "1997",
+     "source": "地球科学"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所, 2020, 「奈良盆地東縁断層帯における重点的な調査観測 令和元年度成果報告書」, 文部科学省・京都大学防災研究所, 198p.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
+    "et_al": false,
+    "year": "2020",
+    "title": "奈良盆地東縁断層帯における重点的な調査観測 令和元年度成果報告書",
+    "source": "文部科学省・京都大学防災研究所, 198p",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": "文部科学省・京都大学防災研究所, 198p.",
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "奈良盆地東縁断層帯における重点的な調査観測 令和元年度成果報告書",
+     "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
+     "year": "2020",
+     "source": "文部科学省・京都大学防災研究所, 198p",
+     "publisher": "文部科学省・京都大学防災研究所, 198p."
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所, 2021, 「奈良盆地東縁断層帯における重点的な調査観測 令和2年度成果報告書」, 文部科学省・京都大学防災研究所, 234p.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
+    "et_al": false,
+    "year": "2021",
+    "title": "奈良盆地東縁断層帯における重点的な調査観測 令和2年度成果報告書",
+    "source": "文部科学省・京都大学防災研究所, 234p",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": "文部科学省・京都大学防災研究所, 234p.",
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "奈良盆地東縁断層帯における重点的な調査観測 令和2年度成果報告書",
+     "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
+     "year": "2021",
+     "source": "文部科学省・京都大学防災研究所, 234p",
+     "publisher": "文部科学省・京都大学防災研究所, 234p."
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所, 2022, 「奈良盆地東縁断層帯における重点的な調査観測 令和元~3年度成果報告書」, 文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
+    "et_al": false,
+    "year": "2022",
+    "title": "奈良盆地東縁断層帯における重点的な調査観測 令和元~3年度成果報告書",
+    "source": "文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": "文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p.",
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "奈良盆地東縁断層帯における重点的な調査観測 令和元~3年度成果報告書",
+     "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
+     "year": "2022",
+     "source": "文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p",
+     "publisher": "文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p."
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "中田 高・今泉俊文編, 2002, 「活断層詳細デジタルマップ」, 東京大学出版会, DVD2枚+付図+解説書68p.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "中田 高・今泉俊文編"
+    ],
+    "authors_raw": "中田 高・今泉俊文編",
+    "et_al": false,
+    "year": "2002",
+    "title": "活断層詳細デジタルマップ",
+    "source": "東京大学出版会, DVD2枚+付図+解説書68p",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": "東京大学出版会, DVD2枚+付図+解説書68p.",
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "活断層詳細デジタルマップ",
+     "authors_raw": "中田 高・今泉俊文編",
+     "year": "2002",
+     "source": "東京大学出版会, DVD2枚+付図+解説書68p",
+     "publisher": "東京大学出版会, DVD2枚+付図+解説書68p."
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Neal, A., 2004, Ground-penetrating radar and its use in sedimentology: principles, problems and progress, *Earth-Science Reviews*, **66**, 261-330.",
+    "page": 16,
+    "box": [
+     644.9,
+     803.0,
+     1105.1,
+     1032.9
+    ],
+    "uid": "u15_4",
+    "authors": [
+     "Neal A"
+    ],
+    "authors_raw": "Neal, A",
+    "et_al": false,
+    "year": "2004",
+    "title": "Ground-penetrating radar and its use in sedimentology: principles, problems and progress",
+    "source": "Ground-penetrating radar and its use in sedimentology: principles, problems and progress, Earth-Science Reviews, *66*, 261-330",
+    "volume": null,
+    "issue": null,
+    "pages": "261-330",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "italic_journal",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Ground-penetrating radar and its use in sedimentology: principles, problems and progress",
+     "authors_raw": "Neal, A",
+     "year": "2004",
+     "source": "Ground-penetrating radar and its use in sedimentology: principles, problems and progress, Earth-Science Reviews, *66*, 261-330"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "中田 高・今泉俊文編，2002，「活断層詳細デジタルマップ」，東京大学出版会，DVD2枚＋付図＋解説書68p.",
+    "page": 16,
+    "box": [
+     646.3,
+     1486.3,
+     1098.3,
+     1530.0
+    ],
+    "uid": "u15_9",
+    "authors": [
+     "中田 高・今泉俊文編"
+    ],
+    "authors_raw": "中田 高・今泉俊文編",
+    "et_al": false,
+    "year": "2002",
+    "title": "活断層詳細デジタルマップ",
+    "source": "，東京大学出版会，DVD2枚＋付図＋解説書68p",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "en_journal",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "活断層詳細デジタルマップ",
+     "authors_raw": "中田 高・今泉俊文編",
+     "year": "2002",
+     "source": ",東京大学出版会,DVD2枚+付図+解説書68p"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "西岡芳晴，尾崎正紀，寒川旭，山元孝広，宮地良典，2001，「桜井地域の地質」，地域地質研究報告（5万分の1地質図幅），地質調査所，141p.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "西岡芳晴",
+     "尾崎正紀",
+     "寒川旭",
+     "山元孝広",
+     "宮地良典"
+    ],
+    "authors_raw": "西岡芳晴，尾崎正紀，寒川旭，山元孝広，宮地良典",
+    "et_al": false,
+    "year": "2001",
+    "title": "桜井地域の地質",
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "桜井地域の地質",
+     "authors_raw": "西岡芳晴,尾崎正紀,寒川旭,山元孝広,宮地良典",
+     "year": "2001"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "田井昭子，1966a，大阪市におけるボーリング（OD-1）コアの花粉分析（その1）—近畿地方の新期新生代層の研究V—，地球科学，83，25-33.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "田井昭子，"
+    ],
+    "authors_raw": "田井昭子，",
+    "et_al": false,
+    "year": "1966a",
+    "title": "大阪市におけるボーリング（OD-1）コアの花粉分析（その1）—近畿地方の新期新生代層の研究V—",
+    "source": "地球科学",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "大阪市におけるボーリング(OD-1)コアの花粉分析(その1)—近畿地方の新期新生代層の研究V—",
+     "authors_raw": "田井昭子,",
+     "year": "1966",
+     "source": "地球科学"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "尾崎正紀，寒川旭，宮崎一博，西岡芳晴，宮地良典，竹内圭史，田口雄作，2000，「奈良地域の地質」，地域地質研究報告（5万分の1地質図幅），地質調査所，162p.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "尾崎正紀",
+     "寒川旭",
+     "宮崎一博",
+     "西岡芳晴",
+     "宮地良典",
+     "竹内圭史",
+     "田口雄作"
+    ],
+    "authors_raw": "尾崎正紀，寒川旭，宮崎一博，西岡芳晴，宮地良典，竹内圭史，田口雄作",
+    "et_al": false,
+    "year": "2000",
+    "title": "奈良地域の地質",
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "quoted",
+    "layout": "ko_book",
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "奈良地域の地質",
+     "authors_raw": "尾崎正紀,寒川旭,宮崎一博,西岡芳晴,宮地良典,竹内圭史,田口雄作",
+     "year": "2000"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "田井昭子，1966b，大阪市におけるボーリング（OD-1）コアの花粉分析（その2）—近畿地方の新期新生代層の研究V—，地球科学，84，31-38.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "田井昭子，"
+    ],
+    "authors_raw": "田井昭子，",
+    "et_al": false,
+    "year": "1966b",
+    "title": "大阪市におけるボーリング（OD-1）コアの花粉分析（その2）—近畿地方の新期新生代層の研究V—",
+    "source": "地球科学",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "大阪市におけるボーリング(OD-1)コアの花粉分析(その2)—近畿地方の新期新生代層の研究V—",
+     "authors_raw": "田井昭子,",
+     "year": "1966",
+     "source": "地球科学"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Patria, A., Kimura, H., Kitade, Y., Tsutsumi, H., 2022, Right-lateral offset associated with the most recent earthquake on the Ikeda fault of the Median Tectonic Line, southwest Japan, revealed by ground-penetrating radar profiling, Progress in Earth and Planetary Science, 9, Doi: 10.1186/s40645-022-00466-7",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "Patria A",
+     "Kimura H",
+     "Kitade Y",
+     "Tsutsumi H"
+    ],
+    "authors_raw": "Patria, A., Kimura, H., Kitade, Y., Tsutsumi, H",
+    "et_al": false,
+    "year": "2022",
+    "title": "Right-lateral offset associated with the most recent earthquake on the Ikeda fault of the Median Tectonic Line",
+    "source": "southwest Japan",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1186/s40645-022-00466-7",
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Right-lateral offset associated with the most recent earthquake on the Ikeda fault of the Median Tectonic Line",
+     "authors_raw": "Patria, A., Kimura, H., Kitade, Y., Tsutsumi, H",
+     "year": "2022",
+     "source": "southwest Japan",
+     "doi": "10.1186/s40645-022-00466-7"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "谷口 薫・石井一徳・木村治夫・川嶋渉造・堤 浩之，2021，地下30 mまで探査可能な地中レーダ探査機器の導入と活断層調査への適用，日本活断層学会2021年度秋季学術大会，P-4.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "谷口",
+     "薫・石井一徳・木村治夫・川嶋渉造・堤",
+     "浩之，"
+    ],
+    "authors_raw": "谷口 薫・石井一徳・木村治夫・川嶋渉造・堤 浩之，",
+    "et_al": false,
+    "year": "2021",
+    "title": "地下30 mまで探査可能な地中レーダ探査機器の導入と活断層調査への適用",
+    "source": "日本活断層学会2021年度秋季学術大会",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "地下30 mまで探査可能な地中レーダ探査機器の導入と活断層調査への適用",
+     "authors_raw": "谷口 薫・石井一徳・木村治夫・川嶋渉造・堤 浩之,",
+     "year": "2021",
+     "source": "日本活断層学会2021年度秋季学術大会"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Reimer, P. J., and 41 others, 2020, The IntCal20 Northern Hemisphere radiocarbon calibration curve (0–55 kcal BP), Radiocarbon, 62(4), 725–757.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "Reimer P. J",
+     "41 others"
+    ],
+    "authors_raw": "Reimer, P. J., and 41 others",
+    "et_al": false,
+    "year": "2020",
+    "title": "The IntCal20 Northern Hemisphere radiocarbon calibration curve (0–55 kcal BP)",
+    "source": "Radiocarbon",
+    "volume": null,
+    "issue": null,
+    "pages": "0-55",
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "The IntCal20 Northern Hemisphere radiocarbon calibration curve (0–55 kcal BP)",
+     "authors_raw": "Reimer, P. J., and 41 others",
+     "year": "2020",
+     "source": "Radiocarbon"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "堤 浩之・杉戸信彦・木村治夫・川嶋渉造・中西利典・郡谷順英・谷口 薫・小俣雅志，2023，奈良盆地東縁断層帯の帯解断層と天理撓曲の活動履歴と変位速度，活断層研究，58，1-19.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "堤",
+     "浩之・杉戸信彦・木村治夫・川嶋渉造・中西利典・郡谷順英・谷口",
+     "薫・小俣雅志，"
+    ],
+    "authors_raw": "堤 浩之・杉戸信彦・木村治夫・川嶋渉造・中西利典・郡谷順英・谷口 薫・小俣雅志，",
+    "et_al": false,
+    "year": "2023",
+    "title": "奈良盆地東縁断層帯の帯解断層と天理撓曲の活動履歴と変位速度",
+    "source": "活断層研究",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "奈良盆地東縁断層帯の帯解断層と天理撓曲の活動履歴と変位速度",
+     "authors_raw": "堤 浩之・杉戸信彦・木村治夫・川嶋渉造・中西利典・郡谷順英・谷口 薫・小俣雅志,",
+     "year": "2023",
+     "source": "活断層研究"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "寒川 旭・衣笠善博・奥村晃史・八木浩司，1985，奈良盆地東縁の活断層，第四紀研究，24，85-97.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "寒川",
+     "旭・衣笠善博・奥村晃史・八木浩司，"
+    ],
+    "authors_raw": "寒川 旭・衣笠善博・奥村晃史・八木浩司，",
+    "et_al": false,
+    "year": "1985",
+    "title": "奈良盆地東縁の活断層",
+    "source": "第四紀研究",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "奈良盆地東縁の活断層",
+     "authors_raw": "寒川 旭・衣笠善博・奥村晃史・八木浩司,",
+     "year": "1985",
+     "source": "第四紀研究"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "有働恵子，2010，地中レーダ探査データを用いた茨城県波崎海岸の砂浜空間堆積過程の解析，海洋開発論文集，26，1173-1178.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "有働恵子，"
+    ],
+    "authors_raw": "有働恵子，",
+    "et_al": false,
+    "year": "2010",
+    "title": "地中レーダ探査データを用いた茨城県波崎海岸の砂浜空間堆積過程の解析",
+    "source": "海洋開発論文集",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "地中レーダ探査データを用いた茨城県波崎海岸の砂浜空間堆積過程の解析",
+     "authors_raw": "有働恵子,",
+     "year": "2010",
+     "source": "海洋開発論文集"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "千田 稔，1971，奈良盆地弥生式遺跡における花粉分析学的考察，地理学評論，44，707-722.",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "千田",
+     "稔，"
+    ],
+    "authors_raw": "千田 稔，",
+    "et_al": false,
+    "year": "1971",
+    "title": "奈良盆地弥生式遺跡における花粉分析学的考察",
+    "source": "地理学評論",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "奈良盆地弥生式遺跡における花粉分析学的考察",
+     "authors_raw": "千田 稔,",
+     "year": "1971",
+     "source": "地理学評論"
+    }
+   },
+   {
+    "num": null,
+    "style": "authoryear",
+    "raw": "Sumirah, Sumargana, L., Nugroho, D., Dinanta, G. P. and Anantasena, Y., 2018, Identify depth of peat using Ultra GPR in Siak Regency, Riau Province, IEEE Asia-Pacific Conference on Geoscience,",
+    "page": 17,
+    "box": [
+     143.6,
+     446.9,
+     892.8,
+     538.7
+    ],
+    "uid": "u16_3",
+    "authors": [
+     "Sumirah",
+     "Sumargana L",
+     "Nugroho D",
+     "Dinanta G. P",
+     "Anantasena Y"
+    ],
+    "authors_raw": "Sumirah, Sumargana, L., Nugroho, D., Dinanta, G. P. and Anantasena, Y",
+    "et_al": false,
+    "year": "2018",
+    "title": "Identify depth of peat using Ultra GPR in Siak Regency",
+    "source": "Riau Province",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "en",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "mid",
+     "source": "regex"
+    },
+    "normalized": {
+     "title": "Identify depth of peat using Ultra GPR in Siak Regency",
+     "authors_raw": "Sumirah, Sumargana, L., Nugroho, D., Dinanta, G. P. and Anantasena, Y",
+     "year": "2018",
+     "source": "Riau Province"
+    }
+   }
+  ],
+  "footnote_refs": [],
+  "footnote_ref_validation": {
+   "entry_count": 0,
+   "per_page": {},
+   "applicability": {
+    "status": "none",
+    "reason": "Footnote 块 2 个, 无行首编号标记(机构/DOI/受付日期脚注), 非引文"
+   },
+   "per_page_detail": {}
+  },
+  "abstract": {
+   "value": "The eastern marginal fault of the Nara basin consists of east-dipping reverse faults running along the topographic boundaries between the eastern hills and mountains and western basins from the southeastern rim of the Kyoto basin to the southeastern rim of the Nara basin. We conducted an ultra-rapid stacking ground penetrating radar survey across the Obitoke fault, the westernmost active fault in the Nara basin, at Imaichi-cho, Nara City. By combining the GPR data with previous borehole data, we tried to image subsurface deformation by the Obitoke fault. The ultra-rapid stacking ground penetrating radar improves the signal-to-noise ratio and the exploration depth by greatly increasing the number of stacks. The survey allowed us to obtain cross sections down to a depth of about 30 m, and we identified west-dipping monoclonal deformation due to the reverse faulting on the Obitoke fault. The results indicate that the Obitoke fault has been active since the middle or late Pleistocene. One problem with ultra-rapid stacking is that clutter caused by artificial structures on the ground is strongly apparent in the images. In this exploration, some clutters made it impossible to interpret the geological structures. Therefore, the development of methods and techniques to reduce clutter is required to obtain high-quality cross sections of ultra-rapid stacking ground penetrating radar.",
+   "page": 1,
+   "box": [
+    288.9,
+    665.8,
+    363.6,
+    687.4
+   ],
+   "confidence": {
+    "level": "high",
+    "source": "abstract_en"
+   },
+   "lang": "en",
+   "fallback": true
+  },
+  "abstract_en": {
+   "value": "The eastern marginal fault of the Nara basin consists of east-dipping reverse faults running along the topographic boundaries between the eastern hills and mountains and western basins from the southeastern rim of the Kyoto basin to the southeastern rim of the Nara basin. We conducted an ultra-rapid stacking ground penetrating radar survey across the Obitoke fault, the westernmost active fault in the Nara basin, at Imaichi-cho, Nara City. By combining the GPR data with previous borehole data, we tried to image subsurface deformation by the Obitoke fault. The ultra-rapid stacking ground penetrating radar improves the signal-to-noise ratio and the exploration depth by greatly increasing the number of stacks. The survey allowed us to obtain cross sections down to a depth of about 30 m, and we identified west-dipping monoclonal deformation due to the reverse faulting on the Obitoke fault. The results indicate that the Obitoke fault has been active since the middle or late Pleistocene. One problem with ultra-rapid stacking is that clutter caused by artificial structures on the ground is strongly apparent in the images. In this exploration, some clutters made it impossible to interpret the geological structures. Therefore, the development of methods and techniques to reduce clutter is required to obtain high-quality cross sections of ultra-rapid stacking ground penetrating radar.",
+   "page": 1,
+   "box": [
+    288.9,
+    665.8,
+    363.6,
+    687.4
+   ],
+   "from_tail": false,
+   "confidence": {
+    "level": "high",
+    "source": "regex",
+    "uid_head": "u0_8"
+   },
+   "normalized": "The eastern marginal fault of the Nara basin consists of east-dipping reverse faults running along the topographic boundaries between the eastern hills and mountains and western basins from the southeastern rim of the Kyoto basin to the southeastern rim of the Nara basin. We conducted an ultra-rapid stacking ground penetrating radar survey across the Obitoke fault, the westernmost active fault in the Nara basin, at Imaichi-cho, Nara City. By combining the GPR data with previous borehole data, we tried to image subsurface deformation by the Obitoke fault. The ultra-rapid stacking ground penetrating radar improves the signal-to-noise ratio and the exploration depth by greatly increasing the number of stacks. The survey allowed us to obtain cross sections down to a depth of about 30 m, and we identified west-dipping monoclonal deformation due to the reverse faulting on the Obitoke fault. The results indicate that the Obitoke fault has been active since the middle or late Pleistocene. One problem with ultra-rapid stacking is that clutter caused by artificial structures on the ground is strongly apparent in the images. In this exploration, some clutters made it impossible to interpret the geological structures. Therefore, the development of methods and techniques to reduce clutter is required to obtain high-quality cross sections of ultra-rapid stacking ground penetrating radar.",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      1396
+     ],
+     "norm_span": [
+      0,
+      1396
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords_lines": [],
+  "citation_spans": [
+   {
+    "page": 1,
+    "uid": "u0_13",
+    "kind": "parenthetical",
+    "sentence": "奈良盆地は近畿地方中央部に位置する内陸盆地であり、東西を大和高原と生駒山地に限られる。東西は最大約10 kmで南北は約25 kmと南北に長く、近畿三角帯に特徴的な南北配列の地形の代表例として知られる (Huzita, 1962)。奈良盆地東縁断層帯は京都府城陽市から奈良県桜井市までの約35 kmにわたって北北西—南南東走向に延び、全体と",
+    "raw": "奈良盆地は近畿地方中央部に位置する内陸盆地であり、東西を大和高原と生駒山地に限られる。東西は最大約10 kmで南北は約25 kmと南北に長く、近畿三角帯に特徴的な南北配列の地形の代表例として知られる (Huzita, 1962)。奈良盆地東縁断層帯は京都府城陽市から奈良県桜井市までの約35 kmにわたって北北西—南南東走向に延び、全体と",
+    "citation_text": "(Huzita, 1962)",
+    "offset": [
+     100,
+     114
+    ],
+    "authors": [
+     "Huzita"
+    ],
+    "year": "1962",
+    "linked_refs": [
+     {
+      "index": 5,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "narrative",
+    "sentence": "また、文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)で課題として残っていた極浅部地下構造の解明など、一部の探査は通常の地中レーダ探査を実施した.",
+    "raw": "また、文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)で課題として残っていた極浅部地下構造の解明など、一部の探査は通常の地中レーダ探査を実施した.",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)",
+    "offset": [
+     3,
+     35
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_5",
+    "kind": "parenthetical",
+    "sentence": "調査地域では南北に延びる帯解断層や天理撓曲が最低位のL2面を西落ちに撓曲変位させている (第1図b)。低下側の段丘面は沖積層によって埋没していると考えられ (第3図)、大和郡山市井戸野町以南では帯解断層の変動地形は不明瞭であるが、天理市楢町付近では東西に約500 mの幅で礫層が撓曲変形していることがボーリング資料の解析から明らかにされている (文部科学省研究開発局・国立大学法人京都大学防災研究所、2022)。",
+    "raw": "調査地域では南北に延びる帯解断層や天理撓曲が最低位のL2面を西落ちに撓曲変位させている (第1図b)。低下側の段丘面は沖積層によって埋没していると考えられ (第3図)、大和郡山市井戸野町以南では帯解断層の変動地形は不明瞭であるが、天理市楢町付近では東西に約500 mの幅で礫層が撓曲変形していることがボーリング資料の解析から明らかにされている (文部科学省研究開発局・国立大学法人京都大学防災研究所、2022)。",
+    "citation_text": "(文部科学省研究開発局・国立大学法人京都大学防災研究所、2022)",
+    "offset": [
+     172,
+     205
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2022",
+    "linked_refs": [
+     {
+      "index": 19,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_8",
+    "kind": "parenthetical",
+    "sentence": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "raw": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "citation_text": "尾崎ほか、2000",
+    "offset": [
+     217,
+     226
+    ],
+    "authors": [
+     "尾崎ほか"
+    ],
+    "year": "2000",
+    "linked_refs": [
+     {
+      "index": 25,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_8",
+    "kind": "parenthetical",
+    "sentence": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "raw": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "citation_text": "西岡ほか、2001",
+    "offset": [
+     228,
+     237
+    ],
+    "authors": [
+     "西岡ほか"
+    ],
+    "year": "2001",
+    "linked_refs": [
+     {
+      "index": 23,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_8",
+    "kind": "narrative",
+    "sentence": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "raw": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "citation_text": "寒川ほか (1985)",
+    "offset": [
+     258,
+     269
+    ],
+    "authors": [
+     "寒川ほか"
+    ],
+    "year": "1985",
+    "linked_refs": [
+     {
+      "index": 31,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_8",
+    "kind": "parenthetical",
+    "sentence": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "raw": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "citation_text": "尾崎ほか、2000",
+    "offset": [
+     364,
+     373
+    ],
+    "authors": [
+     "尾崎ほか"
+    ],
+    "year": "2000",
+    "linked_refs": [
+     {
+      "index": 25,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_8",
+    "kind": "parenthetical",
+    "sentence": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "raw": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "citation_text": "西岡ほか、2001",
+    "offset": [
+     375,
+     384
+    ],
+    "authors": [
+     "西岡ほか"
+    ],
+    "year": "2001",
+    "linked_refs": [
+     {
+      "index": 23,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_8",
+    "kind": "narrative",
+    "sentence": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "raw": "奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。",
+    "citation_text": "寒川ほか (1985)",
+    "offset": [
+     423,
+     434
+    ],
+    "authors": [
+     "寒川ほか"
+    ],
+    "year": "1985",
+    "linked_refs": [
+     {
+      "index": 31,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_12",
+    "kind": "parenthetical",
+    "sentence": "物理探査手法の一つである地中レーダ探査は，埋没した過去の地形面の可視化が可能で，活断層及びその周辺の地下構造調査への有用性が示されている(例えば,木村ほか, 2013 : Kimura and Tsutsumi, 2023).",
+    "raw": "物理探査手法の一つである地中レーダ探査は，埋没した過去の地形面の可視化が可能で，活断層及びその周辺の地下構造調査への有用性が示されている(例えば,木村ほか, 2013 : Kimura and Tsutsumi, 2023).",
+    "citation_text": "(例えば,木村ほか, 2013 : Kimura and Tsutsumi, 2023)",
+    "offset": [
+     68,
+     112
+    ],
+    "authors": [
+     "木村ほか"
+    ],
+    "year": "2023",
+    "linked_refs": [
+     {
+      "index": 30,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_4",
+    "kind": "parenthetical",
+    "sentence": "測線）では、断層の隆起側の深度0.5～2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが、活構造の一部かどうかは不明であった（第2図c；文部科学省研究開発局・国立大学法人京都大学防災研究所、2021）。そこで、隆起側における詳細な地下構造を明らかにするため、2021年8月31日に低崖の東側（NIM-04）で探査を行った（第4図a, b）。",
+    "raw": "測線）では、断層の隆起側の深度0.5～2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが、活構造の一部かどうかは不明であった（第2図c；文部科学省研究開発局・国立大学法人京都大学防災研究所、2021）。そこで、隆起側における詳細な地下構造を明らかにするため、2021年8月31日に低崖の東側（NIM-04）で探査を行った（第4図a, b）。",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所、2021",
+    "offset": [
+     72,
+     103
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_5",
+    "kind": "parenthetical",
+    "sentence": "しかしながら，地下水位が高いなどの地下浅部の地盤条件によっては電磁波が十分な深度まで透過せずに減衰し，探査深度を十分に得られないことが知られている(例えば, Neal, 2004；有働, 2010).",
+    "raw": "しかしながら，地下水位が高いなどの地下浅部の地盤条件によっては電磁波が十分な深度まで透過せずに減衰し，探査深度を十分に得られないことが知られている(例えば, Neal, 2004；有働, 2010).",
+    "citation_text": "例えば, Neal, 2004",
+    "offset": [
+     74,
+     89
+    ],
+    "authors": [
+     "Neal"
+    ],
+    "year": "2004",
+    "linked_refs": [
+     {
+      "index": 21,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_5",
+    "kind": "parenthetical",
+    "sentence": "しかしながら，地下水位が高いなどの地下浅部の地盤条件によっては電磁波が十分な深度まで透過せずに減衰し，探査深度を十分に得られないことが知られている(例えば, Neal, 2004；有働, 2010).",
+    "raw": "しかしながら，地下水位が高いなどの地下浅部の地盤条件によっては電磁波が十分な深度まで透過せずに減衰し，探査深度を十分に得られないことが知られている(例えば, Neal, 2004；有働, 2010).",
+    "citation_text": "有働, 2010",
+    "offset": [
+     90,
+     98
+    ],
+    "authors": [
+     "有働"
+    ],
+    "year": "2010",
+    "linked_refs": [
+     {
+      "index": 32,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "parenthetical",
+    "sentence": "これらの探査は，地下断面を得るプロファイル測定と，地中電磁波速度を推定するためのワイドアングル測定（例えば，物理探査学会編，2016）を組み合わせて行った。これら2つの測定を組み合わせる手法は，地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし，国内の活断層調査でも成果を上げている（例えば，Patria et al., 2022；Kimura and Tsutsumi, 2023）。ワイドアングル測定による共通中間点（CMP）アンサンブルデータは，NIM-02測線では96トレース，NIM-04測線では99トレースから構成される。プロファイル測定と同様に，NIM-02測線では中心周波数50 MHz，NIM-04測線では中心周波数100 MHzで計測した。さらに，地中レーダ探査断面の地形補正に必要なデータを取得するために，Trimble R10（Trimble社製）を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。",
+    "raw": "これらの探査は，地下断面を得るプロファイル測定と，地中電磁波速度を推定するためのワイドアングル測定（例えば，物理探査学会編，2016）を組み合わせて行った。これら2つの測定を組み合わせる手法は，地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし，国内の活断層調査でも成果を上げている（例えば，Patria et al., 2022；Kimura and Tsutsumi, 2023）。ワイドアングル測定による共通中間点（CMP）アンサンブルデータは，NIM-02測線では96トレース，NIM-04測線では99トレースから構成される。プロファイル測定と同様に，NIM-02測線では中心周波数50 MHz，NIM-04測線では中心周波数100 MHzで計測した。さらに，地中レーダ探査断面の地形補正に必要なデータを取得するために，Trimble R10（Trimble社製）を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。",
+    "citation_text": "（例えば，物理探査学会編，2016）",
+    "offset": [
+     49,
+     67
+    ],
+    "authors": [
+     "物理探査学会編"
+    ],
+    "year": "2016",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "parenthetical",
+    "sentence": "これらの探査は，地下断面を得るプロファイル測定と，地中電磁波速度を推定するためのワイドアングル測定（例えば，物理探査学会編，2016）を組み合わせて行った。これら2つの測定を組み合わせる手法は，地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし，国内の活断層調査でも成果を上げている（例えば，Patria et al., 2022；Kimura and Tsutsumi, 2023）。ワイドアングル測定による共通中間点（CMP）アンサンブルデータは，NIM-02測線では96トレース，NIM-04測線では99トレースから構成される。プロファイル測定と同様に，NIM-02測線では中心周波数50 MHz，NIM-04測線では中心周波数100 MHzで計測した。さらに，地中レーダ探査断面の地形補正に必要なデータを取得するために，Trimble R10（Trimble社製）を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。",
+    "raw": "これらの探査は，地下断面を得るプロファイル測定と，地中電磁波速度を推定するためのワイドアングル測定（例えば，物理探査学会編，2016）を組み合わせて行った。これら2つの測定を組み合わせる手法は，地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし，国内の活断層調査でも成果を上げている（例えば，Patria et al., 2022；Kimura and Tsutsumi, 2023）。ワイドアングル測定による共通中間点（CMP）アンサンブルデータは，NIM-02測線では96トレース，NIM-04測線では99トレースから構成される。プロファイル測定と同様に，NIM-02測線では中心周波数50 MHz，NIM-04測線では中心周波数100 MHzで計測した。さらに，地中レーダ探査断面の地形補正に必要なデータを取得するために，Trimble R10（Trimble社製）を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。",
+    "citation_text": "例えば，Patria et al., 2022",
+    "offset": [
+     150,
+     173
+    ],
+    "authors": [
+     "Patria et al."
+    ],
+    "year": "2022",
+    "linked_refs": [
+     {
+      "index": 27,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_7",
+    "kind": "parenthetical",
+    "sentence": "これらの探査は，地下断面を得るプロファイル測定と，地中電磁波速度を推定するためのワイドアングル測定（例えば，物理探査学会編，2016）を組み合わせて行った。これら2つの測定を組み合わせる手法は，地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし，国内の活断層調査でも成果を上げている（例えば，Patria et al., 2022；Kimura and Tsutsumi, 2023）。ワイドアングル測定による共通中間点（CMP）アンサンブルデータは，NIM-02測線では96トレース，NIM-04測線では99トレースから構成される。プロファイル測定と同様に，NIM-02測線では中心周波数50 MHz，NIM-04測線では中心周波数100 MHzで計測した。さらに，地中レーダ探査断面の地形補正に必要なデータを取得するために，Trimble R10（Trimble社製）を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。",
+    "raw": "これらの探査は，地下断面を得るプロファイル測定と，地中電磁波速度を推定するためのワイドアングル測定（例えば，物理探査学会編，2016）を組み合わせて行った。これら2つの測定を組み合わせる手法は，地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし，国内の活断層調査でも成果を上げている（例えば，Patria et al., 2022；Kimura and Tsutsumi, 2023）。ワイドアングル測定による共通中間点（CMP）アンサンブルデータは，NIM-02測線では96トレース，NIM-04測線では99トレースから構成される。プロファイル測定と同様に，NIM-02測線では中心周波数50 MHz，NIM-04測線では中心周波数100 MHzで計測した。さらに，地中レーダ探査断面の地形補正に必要なデータを取得するために，Trimble R10（Trimble社製）を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。",
+    "citation_text": "Kimura and Tsutsumi, 2023",
+    "offset": [
+     174,
+     199
+    ],
+    "authors": [
+     "Kimura and Tsutsumi"
+    ],
+    "year": "2023",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_11",
+    "kind": "parenthetical",
+    "sentence": "2を用いて，第5図で示されるようにワイドアングル測定から得た地中電磁波速度構造を反映させる処理手順（例えば，Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると，プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い，時間断面を得た。さらに，ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め，時間断面のNormal-moveout処理，マイグレーション処理，深度変換処理を行った。",
+    "raw": "2を用いて，第5図で示されるようにワイドアングル測定から得た地中電磁波速度構造を反映させる処理手順（例えば，Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると，プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い，時間断面を得た。さらに，ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め，時間断面のNormal-moveout処理，マイグレーション処理，深度変換処理を行った。",
+    "citation_text": "例えば，Kimura et al., 2019",
+    "offset": [
+     50,
+     73
+    ],
+    "authors": [
+     "Kimura et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_11",
+    "kind": "parenthetical",
+    "sentence": "2を用いて，第5図で示されるようにワイドアングル測定から得た地中電磁波速度構造を反映させる処理手順（例えば，Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると，プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い，時間断面を得た。さらに，ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め，時間断面のNormal-moveout処理，マイグレーション処理，深度変換処理を行った。",
+    "raw": "2を用いて，第5図で示されるようにワイドアングル測定から得た地中電磁波速度構造を反映させる処理手順（例えば，Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると，プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い，時間断面を得た。さらに，ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め，時間断面のNormal-moveout処理，マイグレーション処理，深度変換処理を行った。",
+    "citation_text": "Kimura et al., 2023",
+    "offset": [
+     75,
+     94
+    ],
+    "authors": [
+     "Kimura et al."
+    ],
+    "year": "2023",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 4,
+    "uid": "u3_12",
+    "kind": "parenthetical",
+    "sentence": "堤ほか（2023）による地中レーダ探査（第4図のNIM-01測線)では，断層の隆起側の深度0.5～2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが，活構造の一部かどうかは不明であった（第2図c；文部科学省研究開発局・国立大学法人京都大学防災研究所，2021）。そこで，隆起側における詳細な地下構造を明らかにするため，2021年8月31日に低崖の東側（NIM-04）で探査を行った（第4図a, b).",
+    "raw": "堤ほか（2023）による地中レーダ探査（第4図のNIM-01測線)では，断層の隆起側の深度0.5～2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが，活構造の一部かどうかは不明であった（第2図c；文部科学省研究開発局・国立大学法人京都大学防災研究所，2021）。そこで，隆起側における詳細な地下構造を明らかにするため，2021年8月31日に低崖の東側（NIM-04）で探査を行った（第4図a, b).",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所，2021",
+    "offset": [
+     102,
+     133
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_9",
+    "kind": "parenthetical",
+    "sentence": "*SP: scan point\n** PM: profile measurement\n*** WM: wide-angle measurement\n**** Tx-Rx: offset between the transmitter and the receiver た地中電磁波速度構造を反映させる処理手順（例えば、Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると、プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い、時間断面を得た。さらに、ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め、時間断面のNormal-moveout処理、マイグレーション処理、深度変換処理を行った。",
+    "raw": "*SP: scan point\n** PM: profile measurement\n*** WM: wide-angle measurement\n**** Tx-Rx: offset between the transmitter and the receiver た地中電磁波速度構造を反映させる処理手順（例えば、Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると、プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い、時間断面を得た。さらに、ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め、時間断面のNormal-moveout処理、マイグレーション処理、深度変換処理を行った。",
+    "citation_text": "例えば、Kimura et al., 2019",
+    "offset": [
+     155,
+     178
+    ],
+    "authors": [
+     "Kimura et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_9",
+    "kind": "parenthetical",
+    "sentence": "*SP: scan point\n** PM: profile measurement\n*** WM: wide-angle measurement\n**** Tx-Rx: offset between the transmitter and the receiver た地中電磁波速度構造を反映させる処理手順（例えば、Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると、プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い、時間断面を得た。さらに、ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め、時間断面のNormal-moveout処理、マイグレーション処理、深度変換処理を行った。",
+    "raw": "*SP: scan point\n** PM: profile measurement\n*** WM: wide-angle measurement\n**** Tx-Rx: offset between the transmitter and the receiver た地中電磁波速度構造を反映させる処理手順（例えば、Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると、プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い、時間断面を得た。さらに、ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め、時間断面のNormal-moveout処理、マイグレーション処理、深度変換処理を行った。",
+    "citation_text": "Kimura et al., 2023",
+    "offset": [
+     180,
+     199
+    ],
+    "authors": [
+     "Kimura et al."
+    ],
+    "year": "2023",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 2,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_8",
+    "kind": "narrative",
+    "sentence": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により第4図に示すNo.",
+    "raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により第4図に示すNo.",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）",
+    "offset": [
+     0,
+     32
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 6,
+    "uid": "u5_8",
+    "kind": "narrative",
+    "sentence": "1～No. 4の位置で掘削された4本のボーリングコアを解析した．文部科学省研究開発局・国立大学法人京都大学防災研究所（2022）では花粉分析の実施と結果報告までがなされ，本研究で層相や地中レーダ探査断面との対比により地下構造を解釈した．帯解断層の地表トレースよりも東側で掘削されたNo.",
+    "raw": "1～No. 4の位置で掘削された4本のボーリングコアを解析した．文部科学省研究開発局・国立大学法人京都大学防災研究所（2022）では花粉分析の実施と結果報告までがなされ，本研究で層相や地中レーダ探査断面との対比により地下構造を解釈した．帯解断層の地表トレースよりも東側で掘削されたNo.",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2022）",
+    "offset": [
+     32,
+     64
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2022",
+    "linked_refs": [
+     {
+      "index": 19,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "narrative",
+    "sentence": "なお, 奈良盆地では千田 (1971) や金原 (1984) によって花粉分析を用いた編年が行われているものの, 花粉層序の確立には及んでいない.",
+    "raw": "なお, 奈良盆地では千田 (1971) や金原 (1984) によって花粉分析を用いた編年が行われているものの, 花粉層序の確立には及んでいない.",
+    "citation_text": "千田 (1971)",
+    "offset": [
+     10,
+     19
+    ],
+    "authors": [
+     "千田"
+    ],
+    "year": "1971",
+    "linked_refs": [
+     {
+      "index": 33,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "narrative",
+    "sentence": "なお, 奈良盆地では千田 (1971) や金原 (1984) によって花粉分析を用いた編年が行われているものの, 花粉層序の確立には及んでいない.",
+    "raw": "なお, 奈良盆地では千田 (1971) や金原 (1984) によって花粉分析を用いた編年が行われているものの, 花粉層序の確立には及んでいない.",
+    "citation_text": "金原 (1984)",
+    "offset": [
+     21,
+     30
+    ],
+    "authors": [
+     "金原"
+    ],
+    "year": "1984",
+    "linked_refs": [
+     {
+      "index": 8,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "parenthetical",
+    "sentence": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "raw": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "citation_text": "例えば, Furutani, 1989",
+    "offset": [
+     44,
+     63
+    ],
+    "authors": [
+     "Furutani"
+    ],
+    "year": "1989",
+    "linked_refs": [
+     {
+      "index": 1,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "parenthetical",
+    "sentence": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "raw": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "citation_text": "Hongo, 2007",
+    "offset": [
+     65,
+     76
+    ],
+    "authors": [
+     "Hongo"
+    ],
+    "year": "2007",
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "parenthetical",
+    "sentence": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "raw": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "citation_text": "本郷, 2009",
+    "offset": [
+     78,
+     86
+    ],
+    "authors": [
+     "本郷"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "parenthetical",
+    "sentence": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "raw": "一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b).",
+    "citation_text": "田井, 1966a, b",
+    "offset": [
+     88,
+     100
+    ],
+    "authors": [
+     "田井"
+    ],
+    "year": "1966a",
+    "linked_refs": [
+     {
+      "index": 24,
+      "num": null,
+      "uid": "u16_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "narrative",
+    "sentence": "特に本郷 (2009) は, 大阪堆積盆地における中期更新世の環境変遷を明らかにするために, 神戸市東灘1,700 mボーリングコアを試料として大阪層群の海成粘土層Ma 2層からMa 12層 (大阪層群上部~中位段丘構成層相当層) までの花粉化石群集の構成を明らかにしている.",
+    "raw": "特に本郷 (2009) は, 大阪堆積盆地における中期更新世の環境変遷を明らかにするために, 神戸市東灘1,700 mボーリングコアを試料として大阪層群の海成粘土層Ma 2層からMa 12層 (大阪層群上部~中位段丘構成層相当層) までの花粉化石群集の構成を明らかにしている.",
+    "citation_text": "本郷 (2009)",
+    "offset": [
+     2,
+     11
+    ],
+    "authors": [
+     "本郷"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "narrative",
+    "sentence": "大阪層群の海成粘土層の堆積年代について, 石田 (1970) はフィッション・トラック法および古地磁気編年から, Ma 7層, Ma 8層, Ma 9層の堆積時期をそれぞれ約40万年前, 約35万年前, 約30万年前と推定している.",
+    "raw": "大阪層群の海成粘土層の堆積年代について, 石田 (1970) はフィッション・トラック法および古地磁気編年から, Ma 7層, Ma 8層, Ma 9層の堆積時期をそれぞれ約40万年前, 約35万年前, 約30万年前と推定している.",
+    "citation_text": "石田 (1970)",
+    "offset": [
+     21,
+     30
+    ],
+    "authors": [
+     "石田"
+    ],
+    "year": "1970",
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "narrative",
+    "sentence": "堀川ほか (2002) はMa 10層上限の年代を約30万年前, 三田村・吉川 (1997) はMa 12層の基底を約13万年前と推定している.",
+    "raw": "堀川ほか (2002) はMa 10層上限の年代を約30万年前, 三田村・吉川 (1997) はMa 12層の基底を約13万年前と推定している.",
+    "citation_text": "堀川ほか (2002)",
+    "offset": [
+     0,
+     11
+    ],
+    "authors": [
+     "堀川"
+    ],
+    "year": "2002",
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 7,
+    "uid": "u6_4",
+    "kind": "narrative",
+    "sentence": "堀川ほか (2002) はMa 10層上限の年代を約30万年前, 三田村・吉川 (1997) はMa 12層の基底を約13万年前と推定している.",
+    "raw": "堀川ほか (2002) はMa 10層上限の年代を約30万年前, 三田村・吉川 (1997) はMa 12層の基底を約13万年前と推定している.",
+    "citation_text": "三田村・吉川 (1997)",
+    "offset": [
+     33,
+     46
+    ],
+    "authors": [
+     "三田村・吉川"
+    ],
+    "year": "1997",
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 8,
+    "uid": "u7_7",
+    "kind": "narrative",
+    "sentence": "文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)において花粉分析のために採取された試料の一覧を第3表に示す。木本植物花粉の分類群の産出組み合わせに基づき、ボーリング地点ごとの花粉試料を分帯した。No. 1コアは下位より1-1帯, 1-2帯の2つに分けられる。同様にNo.",
+    "raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)において花粉分析のために採取された試料の一覧を第3表に示す。木本植物花粉の分類群の産出組み合わせに基づき、ボーリング地点ごとの花粉試料を分帯した。No. 1コアは下位より1-1帯, 1-2帯の2つに分けられる。同様にNo.",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)",
+    "offset": [
+     0,
+     32
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2022",
+    "linked_refs": [
+     {
+      "index": 19,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 8,
+    "uid": "u7_7",
+    "kind": "narrative",
+    "sentence": "2コアは2-1帯～2-3帯, No. 3コアは3-1帯～3-5帯, No. 4コアは4-1～4-5帯に分けられる。以下では地層の堆積年代について検討可能な試料を含む花粉群集帯の特徴について、上位より述べる。産出した個々の花粉種については、文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)で詳細に記載されているため本稿では割愛する。なお、前述の放射性炭素年代測定結果のうち、No. 2コアの43,500 yBP以前は2-2帯, No. 4コアの24,340±",
+    "raw": "2コアは2-1帯～2-3帯, No. 3コアは3-1帯～3-5帯, No. 4コアは4-1～4-5帯に分けられる。以下では地層の堆積年代について検討可能な試料を含む花粉群集帯の特徴について、上位より述べる。産出した個々の花粉種については、文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)で詳細に記載されているため本稿では割愛する。なお、前述の放射性炭素年代測定結果のうち、No. 2コアの43,500 yBP以前は2-2帯, No. 4コアの24,340±",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)",
+    "offset": [
+     119,
+     151
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2022",
+    "linked_refs": [
+     {
+      "index": 19,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 8,
+    "uid": "u7_10",
+    "kind": "parenthetical",
+    "sentence": "砂層は極細粒砂～粗粒砂で構成され，斜交層理や逆級化がみられる箇所がある．黄褐色～暗色の泥層には数mm～10 mmの礫や植物片が含まれる箇所がある．自然堤防带の示相堆積構造である逆級化（増田・伊勢屋，1985；増田，2019）が認められるため，河川流路周辺の自然堤防帯で堆積したと考えられる．",
+    "raw": "砂層は極細粒砂～粗粒砂で構成され，斜交層理や逆級化がみられる箇所がある．黄褐色～暗色の泥層には数mm～10 mmの礫や植物片が含まれる箇所がある．自然堤防带の示相堆積構造である逆級化（増田・伊勢屋，1985；増田，2019）が認められるため，河川流路周辺の自然堤防帯で堆積したと考えられる．",
+    "citation_text": "増田・伊勢屋，1985",
+    "offset": [
+     92,
+     103
+    ],
+    "authors": [
+     "増田・伊勢屋"
+    ],
+    "year": "1985",
+    "linked_refs": [
+     {
+      "index": 14,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 8,
+    "uid": "u7_10",
+    "kind": "parenthetical",
+    "sentence": "砂層は極細粒砂～粗粒砂で構成され，斜交層理や逆級化がみられる箇所がある．黄褐色～暗色の泥層には数mm～10 mmの礫や植物片が含まれる箇所がある．自然堤防带の示相堆積構造である逆級化（増田・伊勢屋，1985；増田，2019）が認められるため，河川流路周辺の自然堤防帯で堆積したと考えられる．",
+    "raw": "砂層は極細粒砂～粗粒砂で構成され，斜交層理や逆級化がみられる箇所がある．黄褐色～暗色の泥層には数mm～10 mmの礫や植物片が含まれる箇所がある．自然堤防带の示相堆積構造である逆級化（増田・伊勢屋，1985；増田，2019）が認められるため，河川流路周辺の自然堤防帯で堆積したと考えられる．",
+    "citation_text": "増田，2019",
+    "offset": [
+     104,
+     111
+    ],
+    "authors": [
+     "増田"
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 9,
+    "uid": "u8_6",
+    "kind": "parenthetical",
+    "sentence": "4-2帯：No. 4コアの深度8.65～8.68 mから採取された試料はPinus（マツ属）およびSciadopitys（コウヤマキ属）が優勢で，神戸市東灘地下での花粉生層序（本郷，2009）との比較からMa 8層（約35万年前）とMa 9層（約30万年前）の間の非海成層付近が対比候補として挙げられる。",
+    "raw": "4-2帯：No. 4コアの深度8.65～8.68 mから採取された試料はPinus（マツ属）およびSciadopitys（コウヤマキ属）が優勢で，神戸市東灘地下での花粉生層序（本郷，2009）との比較からMa 8層（約35万年前）とMa 9層（約30万年前）の間の非海成層付近が対比候補として挙げられる。",
+    "citation_text": "（本郷，2009）",
+    "offset": [
+     87,
+     96
+    ],
+    "authors": [
+     "本郷"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 9,
+    "uid": "u8_8",
+    "kind": "parenthetical",
+    "sentence": "1-1帯：No. 1コアの深度5.90～9.14 mから採取された3試料は，Sciadopitys（コウヤマキ属）が極めて優勢で新第三紀型植物群が極めて低率に産出することから，大阪層群の中部更新統に対比される可能性が高い。Cyclocarya（サイクロカリア属）の産出および神戸市東灘1,700 mボーリングコアでの花粉生層序（本郷, 2009）との比較から，Ma 7層（約40万年前）とMa 8層（約35万年前）の間の非海成層付近が対比候補として挙げられる。",
+    "raw": "1-1帯：No. 1コアの深度5.90～9.14 mから採取された3試料は，Sciadopitys（コウヤマキ属）が極めて優勢で新第三紀型植物群が極めて低率に産出することから，大阪層群の中部更新統に対比される可能性が高い。Cyclocarya（サイクロカリア属）の産出および神戸市東灘1,700 mボーリングコアでの花粉生層序（本郷, 2009）との比較から，Ma 7層（約40万年前）とMa 8層（約35万年前）の間の非海成層付近が対比候補として挙げられる。",
+    "citation_text": "（本郷, 2009）",
+    "offset": [
+     163,
+     173
+    ],
+    "authors": [
+     "本郷"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 9,
+    "uid": "u8_8",
+    "kind": "narrative",
+    "sentence": "2-1帯：No. 2コアの深度9.65～9.68 mから採取された試料はPinus（マツ属）が極めて優勢で，本郷（2009）によるMa 10層（約30万年前）の下部に対比できる。",
+    "raw": "2-1帯：No. 2コアの深度9.65～9.68 mから採取された試料はPinus（マツ属）が極めて優勢で，本郷（2009）によるMa 10層（約30万年前）の下部に対比できる。",
+    "citation_text": "本郷（2009）",
+    "offset": [
+     54,
+     62
+    ],
+    "authors": [
+     "本郷"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 9,
+    "uid": "u8_11",
+    "kind": "parenthetical",
+    "sentence": "3-1帯：No. 3コアの深度13.55～13.58 mから採取された試料はPicea（トウヒ属）が優勢で，神戸市東灘地下での花粉生層序（本郷，2009）との比較から，Ma 8層（約35万年前）とMa 9層（約30万年前）の間の非海成層付近が対比候補と して挙げられる。",
+    "raw": "3-1帯：No. 3コアの深度13.55～13.58 mから採取された試料はPicea（トウヒ属）が優勢で，神戸市東灘地下での花粉生層序（本郷，2009）との比較から，Ma 8層（約35万年前）とMa 9層（約30万年前）の間の非海成層付近が対比候補と して挙げられる。",
+    "citation_text": "（本郷，2009）",
+    "offset": [
+     68,
+     77
+    ],
+    "authors": [
+     "本郷"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 3,
+      "num": null,
+      "uid": "u15_8"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 15,
+    "uid": "u14_3",
+    "kind": "narrative",
+    "sentence": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）によると，帯解断層の変形帯は東西約500 mにわたる可能性があり，本研究の地中レーダ探査では変形の全てを捉えられていない可能性がある．撓曲の基部の詳細位置を特定できなかったため，帯解断層の上下変位量を測定することはできなかったが，第8図cでa-a'面が現地形より大きく西傾斜していることから撓曲変形の低下側が埋没していることが明確となった．同反射面では，No. 2コアとNo.",
+    "raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）によると，帯解断層の変形帯は東西約500 mにわたる可能性があり，本研究の地中レーダ探査では変形の全てを捉えられていない可能性がある．撓曲の基部の詳細位置を特定できなかったため，帯解断層の上下変位量を測定することはできなかったが，第8図cでa-a'面が現地形より大きく西傾斜していることから撓曲変形の低下側が埋没していることが明確となった．同反射面では，No. 2コアとNo.",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）",
+    "offset": [
+     0,
+     32
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 15,
+    "uid": "u14_9",
+    "kind": "narrative",
+    "sentence": "本研究では帯解断層の活動に伴う地下極浅部の変形構造を明らかにすることを目的として，超多重スタック地中レーダ探査を行った．文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により掘削された群列ボーリングコアの試料分析を行い，探査断面と合わせて変形構造や活動開始時期を検討した．",
+    "raw": "本研究では帯解断層の活動に伴う地下極浅部の変形構造を明らかにすることを目的として，超多重スタック地中レーダ探査を行った．文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により掘削された群列ボーリングコアの試料分析を行い，探査断面と合わせて変形構造や活動開始時期を検討した．",
+    "citation_text": "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）",
+    "offset": [
+     60,
+     92
+    ],
+    "authors": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所"
+    ],
+    "year": "2021",
+    "linked_refs": [
+     {
+      "index": 18,
+      "num": null,
+      "uid": "u15_4"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   }
+  ],
+  "journal": {
+   "value": "活断層研究",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "活断層研究",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      5
+     ],
+     "norm_span": [
+      0,
+      5
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "journal_en": {
+   "value": "Active Fault Research",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "Active Fault Research",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      21
+     ],
+     "norm_span": [
+      0,
+      21
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "year": {
+   "value": 2025,
+   "confidence": {
+    "level": "high",
+    "source": "header"
+   },
+   "normalized": "2025",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "volume": {
+   "value": 63,
+   "confidence": {
+    "level": "high",
+    "source": "regex"
+   },
+   "normalized": "63",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      2
+     ],
+     "norm_span": [
+      0,
+      2
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "issue": {
+   "value": null,
+   "confidence": {
+    "level": "low",
+    "source": "regex"
+   }
+  },
+  "pages": {
+   "value": "1-17",
+   "confidence": {
+    "level": "mid",
+    "source": "regex"
+   },
+   "normalized": "1-17",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      4
+     ],
+     "norm_span": [
+      0,
+      4
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
+  },
+  "keywords": [
+   "奈良盆地東縁断層帯",
+   "地中レーダ",
+   "スタッキング処理",
+   "群列ボーリング掘削調査"
+  ],
+  "keywords_en": [],
+  "body": "奈良盆地は近畿地方中央部に位置する内陸盆地であり、東西を大和高原と生駒山地に限られる。東西は最大約10 kmで南北は約25 kmと南北に長く、近畿三角帯に特徴的な南北配列の地形の代表例として知られる (Huzita, 1962)。奈良盆地東縁断層帯は京都府城陽市から奈良県桜井市までの約35 kmにわたって北北西—南南東走向に延び、全体と\n\n川嶋渉造  ^{*1\\dagger} ・木村治夫  ^{*2} ・谷口 薫  ^{*3} ・\n中西利典  ^{*4} ·堤 浩之  ^{*5}\n\nThe eastern marginal fault of the Nara basin consists of east-dipping reverse faults running along the topographic boundaries between the eastern hills and mountains and western basins from the southeastern rim of the Kyoto basin to the southeastern rim of the Nara basin. We conducted an ultra-rapid stacking ground penetrating radar survey across the Obitoke fault, the westernmost active fault in the Nara basin, at Imaichi-cho, Nara City. By combining the GPR data with previous borehole data, we tried to image subsurface deformation by the Obitoke fault. The ultra-rapid stacking ground penetrating radar improves the signal-to-noise ratio and the exploration depth by greatly increasing the number of stacks. The survey allowed us to obtain cross sections down to a depth of about 30 m, and we identified west-dipping monoclonal deformation due to the reverse faulting on the Obitoke fault. The results indicate that the Obitoke fault has been active since the middle or late Pleistocene. One problem with ultra-rapid stacking is that clutter caused by artificial structures on the ground is strongly apparent in the images. In this exploration, some clutters made it impossible to interpret the geological structures. Therefore, the development of methods and techniques to reduce clutter is required to obtain high-quality cross sections of ultra-rapid stacking ground penetrating radar.\n\nして東側が相対的に隆起する逆断層から構成される（地震調査研究推進本部地震調査委員会, 2001).\n\n本断層帯については，文部科学省研究開発局・国立大学法人京都大学防災研究所によって，2019～2021年度に「奈良盆地東縁断層帯における重点的な調査観測」が実施された．そのうち，サブテーマ1では活断層の位置・形状や活動履歴を明らかにするために，トレンチ掘削調査や群列ボーリング掘削調査，地中レーダ探査といった調査研究が進められ，帯解断層や天理断層（第1図）の活動履歴と変位\n\n速度に関する新たな知見が得られた（文部科学省研究開発局・国立大学法人京都大学防災研究所，2022；堤ほか，2023）。例えば，トレンチ掘削調査では帯解断層の最新活動に伴う撓曲変形が認定され，約4.5 ka以降に帯解断層の最新活動があったことが示唆された。一方で，変形構造の全体像を把握するために実施された群列ボーリング掘削調査及び通常の地中レーダ探査（スタック数64回，中心周波数50 MHz）では，変位基準の年代を明らかにするためのコア試料の詳細な分析（放射性炭素年代測定と花粉分析結果に基づく層相の対比）の未実施や，地中レーダ探査の探査深度や分解能の不足により，変形構造の全体像の把握には至っていなかった（第2図）。そこで本研究ではサブテーマ1の研究の一環として，文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）による群列ボーリングコア試料の花粉分析と放射性炭素年代測定結果を用いて変位基準の年代を検討した．それに加えて本研究ではとくに，通常の地中レーダ探査よりも極めて大きなスタック数を実現することによって，より大深度までのイメージングが期待される地中レーダ探査（以下，「超多重スタック地中レーダ探査」）を追加実施し，群列ボーリングコア間の地層対比の補完と変形構造の推定を試みた．また，文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）で課題として残っていた極浅部地下構造の解明など，一部の探査は通常の地中レーダ探査を実施した．これらにより，帯解断層の活動性と地下極浅部の変形構造を明らかにすることを目指すとともに，活断層調査における超多重スタック地中レーダ探査の有効性について検討した．\n\n基準の年代を検討した. それに加えて本研究ではとくに、通常の地中レーダ探査よりも極めて大きなスタック数を実現することによって、より大深度までのイメージングが期待される地中レーダ探査(以下、「超多重スタック地中レーダ探査」)を追加実施し、群列ボーリングコア間の地層対比の補完と変形構造の推定を試みた. また、文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)で課題として残っていた極浅部地下構造の解明など、一部の探査は通常の地中レーダ探査を実施した. これらにより、帯解断層の活動性と地下極浅部の変形構造を明らかにすることを目指すとともに、活断層調査における超多重スタック地中レーダ探査の有効性について検討した.\n\n地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。\n\n調査地域では南北に延びる帯解断層や天理撓曲が最低位のL2面を西落ちに撓曲変位させている (第1図b)。低下側の段丘面は沖積層によって埋没していると考えられ (第3図)、大和郡山市井戸野町以南では帯解断層の変動地形は不明瞭であるが、天理市楢町付近では東西に約500 mの幅で礫層が撓曲変形していることがボーリング資料の解析から明らかにされている (文部科学省研究開発局・国立大学法人京都大学防災研究所、2022)。\n\n奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状\n\n物理探査手法の一つである地中レーダ探査は，埋没した過去の地形面の可視化が可能で，活断層及びその周辺の地下構造調査への有用性が示されている(例えば,木村ほか,\n\n2013 : Kimura and Tsutsumi, 2023). ここで、上述した活断層調査で用いられた地中レーダ探査の分解能は数cm～数十cm程度であり、深度数mまでの極浅部地下構造が得られている。一般にアンテナの中心周波数が高いほど波長が短くなるため分解能は高くなるが、減衰が大きいため可探深度は浅くなることが知られており、探査対象に適した仕様で探査を行うことが不可欠である（物理探査学会編, 2016).\n\nしかしながら，地下水位が高いなどの地下浅部の地盤条件によっては電磁波が十分な深度まで透過せずに減衰し，探査深度を十分に得られないことが知られている(例えば, Neal, 2004；有働, 2010). そこで，本研究では十分な探査深度を確保するために，一般的な地中レーダ探査に加えて超多重スタック地中レーダ探査を行った. 地中レーダ探査では，測線上の個々の測点で波形トレースデータを複数取得し，これらをスタック（垂直重合）することでランダムノイズを低減する. 超多重スタック地中レーダ探査は，従来の探査では一般的に数十～数百回が限度であったスタック数を10,000回以上に増加させた探査手法である. これによりS/N比が向上し，従来の探査手法ではノイズによって識別できなかった深部の微弱な信号を識別可能とすることで可探深度が増大する（谷口ほか, 2021). この手法は土壌学をはじめとする地下構造探査で成果を上げており（例えば, Sumirah et al., 2018), 活構造を対象とした探査への有用性が期待されているものの, 活断層調査に適用された事例は未だ少ない（例えば, Lei et al., 2022).\n\nなお，地上ないし地中の構造物からの反射によるクラッタ（探査対象以外からの意図しない反射）は，ランダムノイズとは異なり同一測点では常に一定の走時に現れることから，超多重スタックによって完全に除去することができない．そこで，本研究では測線周辺の地上構造物とアンテナ間の電磁波伝搬の最短距離を光速で除することによって，測線の5 mごとの地点で空中反射波の到達走時を算出し，探査断面上での出現位置を推定した．\n奈良市今市町では，M1面の西縁を限る帯解断層の撓曲崖が明瞭な変位地形として認められている（第4図a, b）. この撓曲崖の南側延長上の低崖を横切るように，2021年3月20日に地中レーダ探査を行った．水入れ前の水田に2測線（NIM-02, NIM-03）を設定し，NIM-02測線はNIM-03測線の距離130～319.6 m地点で測定した．なお，NIM-02, 03測線の距離約210 m地点から北に約7 mの地点（第4図a, b）では堤ほか（2023）によりトレンチ掘削調査が行われている．\n\n堤ほか（2023）による地中レーダ探査（第4図のNIM-01測線)では，断層の隆起側の深度0.5～2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが，活構造の一部かどうかは不明であった（第2図c；文部科学省研究開発局・国立大学法人京都大学防災研究所，2021）。そこで，隆起側における詳細な地下構造を明らかにするため，2021年8月31日に低崖の東側（NIM-04）で探査を行った（第4図a, b).\n\n測線）では、断層の隆起側の深度0.5～2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが、活構造の一部かどうかは不明であった（第2図c；文部科学省研究開発局・国立大学法人京都大学防災研究所、2021）。そこで、隆起側における詳細な地下構造を明らかにするため、2021年8月31日に低崖の東側（NIM-04）で探査を行った（第4図a, b）。\n\nデータ取得のパラメータを第1表に示す．探査に用いた機器はカナダSensors & Software社製のpulseEKKOである．NIM-02測線およびNIM-03測線では，群列ボーリングコアと地下構造を対比するために大きな探査深度が求められることから，超多重スタック設定が可能な受信機（Sensors & Software社製，Ultra Receiver Model 3200）を使用し，スタック数32,768回で探査を行った．断層周辺の広い範囲ではより大きな探査深度を，断層近傍では中深度程度でより高い分解能を確保するために，NIM-03測線では中心周波数25 MHz，NIM-02測線では中心周波数50 MHzのアンテナを使用して測定を行った．NIM-04測線の探査では，堤ほか（2023）で捉え切れなかった隆起側の深度0.5～2 m地表付近の微小な変形構造の追加調査を目的としたため，堤ほか（2023）の探査（50 MHz）より分解能が高い中心周波数100 MHzのアンテナを使用して探査を行った．本測線では大きな探査深度は必要としないため，従来と同じスタック数（64回）で探査を行った．\nこれらの探査は，地下断面を得るプロファイル測定と，地中電磁波速度を推定するためのワイドアングル測定（例えば，物理探査学会編，2016）を組み合わせて行った。これら2つの測定を組み合わせる手法は，地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし，国内の活断層調査でも成果を上げている（例えば，Patria et al., 2022；Kimura and Tsutsumi, 2023）。ワイドアングル測定による共通中間点（CMP）アンサンブルデータは，NIM-02測線では96トレース，NIM-04測線では99トレースから構成される。プロファイル測定と同様に，NIM-02測線では中心周波数50 MHz，NIM-04測線では中心周波数100 MHzで計測した。さらに，地中レーダ探査断面の地形補正に必要なデータを取得するために，Trimble R10（Trimble社製）を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。\n\n地中レーダ探査のデータ処理は，Parallel Geoscience社製の地震探査データ処理ソフトウェアSPW Ver. 2を用いて，第5図で示されるようにワイドアングル測定から得た地中電磁波速度構造を反映させる処理手順（例えば，Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると，プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い，時間断面を得た。さらに，ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め，時間断面のNormal-moveout処理，マイグレーション処理，深度変換処理を行った。\n\n*SP: scan point\n** PM: profile measurement\n*** WM: wide-angle measurement\n**** Tx-Rx: offset between the transmitter and the receiver\n\nた地中電磁波速度構造を反映させる処理手順（例えば、Kimura et al., 2019; Kimura et al., 2023）によって行った。その手順を概説すると、プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い、時間断面を得た。さらに、ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め、時間断面のNormal-moveout処理、マイグレーション処理、深度変換処理を行った。\n\nなお，NIM-03測線の速度構造はNIM-02測線と同じものを適用した。NIM-03測線はNIM-02測線と同日に探査を行っており，探査地周辺の天候や水理環境には大きな変化が無かったことから，地中電磁波速度に影響を与えるほどの地下の水分率変化は無く，測定時の地中電磁波速度はほぼ同じであると推定されたためである。\n\n文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により第4図に示すNo. 1～No. 4の位置で掘削された4本のボーリングコアを解析した．文部科学省研究開発局・国立大学法人京都大学防災研究所（2022）では花粉分析の実施と結果報告までがなされ，本研究で層相や地中レーダ探査断面との対比により地下構造を解釈した．帯解断層の地表トレースよりも東側で掘削されたNo. 1コア（標高59.29 m）及びNo. 2コア（標高58.87 m）は長さ10 m，西側で掘削されたNo. 3コア（標高58.09 m）及びNo. 4コア（標高56.70 m）は長さ15 mである（第2図，第6図）．\n\nMa 7層, Ma 8層, Ma 9層の堆積時期をそれぞれ約40万年前, 約35万年前, 約30万年前と推定している. 堀川ほか (2002) はMa 10層上限の年代を約30万年前, 三田村・吉川 (1997) はMa 12層の基底を約13万年前と推定している.\n\nなお, 奈良盆地では千田 (1971) や金原 (1984) によって花粉分析を用いた編年が行われているものの, 花粉層序の確立には及んでいない. 一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b). そのため, 本研究では主に大阪地域における花粉層序を参考に, 花粉が産出した地層の層序学的位置を検討した. 特に本郷 (2009) は, 大阪堆積盆地における中期更新世の環境変遷を明らかにするために, 神戸市東灘1,700 mボーリングコアを試料として大阪層群の海成粘土層Ma 2層からMa 12層 (大阪層群上部~中位段丘構成層相当層) までの花粉化石群集の構成を明らかにしている. そのため, 本研究では主に大阪地域における花粉層序を参考に, 花粉が産出した地層の層序学的位置を検討した.\n大阪層群の海成粘土層の堆積年代について, 石田 (1970) はフィッション・トラック法および古地磁気編年から,\n\n群列ボーリングの層相に基づいて地中レーダ探査断面の解釈を行ったため, はじめに群列ボーリングコアの解析結果を述べる. No. 1~4コアで観察された主な層相と堆積環境の解釈を述べた後, 年代分析結果を記載し, 上記を総合して対比可能な地層について記述する.\n\nNo. 1~4コアは, 砂層~砂混じり礫層もしくは礫層と砂\n\n層の互層，砂層と泥層の互層，泥層と礫層の互層，泥層で構成される．なお，以下では類似した層相をまとめて地質記載しているため，必ずしも各層が対比可能ではないことに留意されたい．\nNo. 1コアの深度1.29～2.00 m, 7.20～7.72 m, No. 2コアの深度1.00～7.06 m, 8.00～9.00 m, No. 3コアの深度4.23～6.77 m, 9.00～10.38 m, 11.97～13.25 m, 14.05～15.00 m, No. 4コアの深度1.00～1.85 m, 4.80～6.79 m, 9.00～10.22 m, 12.10～13.33 mで認められ, 上方細粒化がみられる（第6図）. No. 2コアの深度1.00～7.06 mは深度1.00～2.00 m, 2.52～3.04 m, 3.04～7.06 mの上方細粒化する3ユニットに分けられる. 磫は直径2～70 mmの花崗岩や泥岩, 砂岩等の亜円～亜角礫からなる. 砂は細粒砂～極粗粒砂からなり, 斜交層理がみられる箇所がある. 下位は礫がちで厚さ数十cm～170 cmで上方細粒化する傾向が多く認められるため, 河川の側方移動に伴う流速減退によって形成された流路の堆積物であると考えられる.\n\nなお、No. 3コアの深度0.36～3.65 mでも砂礫層が認められたが、地権者への聞き取りによると昭和20年代まで低崖の西の水田で瓦焼きのためのシルトを採取していたとのことであるため、人工的に埋め戻された砂礫であると考えられる。\n\nNo.3コアの深度6.77～9.00 m, No.4コアの深度6.75～9.00 mで認められる（第6図）. 砂層は極細粒砂～粗粒砂で構成され，斜交層理や逆級化がみられる箇所がある．黄褐色～暗色の泥層には数mm～10 mmの礫や植物片が含まれる箇所がある．自然堤防带の示相堆積構造である逆級化（増田・伊勢屋，1985；増田，2019）が認められるため，河川流路周辺の自然堤防帯で堆積したと考えられる．\nNo. 2 コアの深度7.06～8.00 m, 9.00～10.00 m, No. 3 コアの深度0.00～0.36 m, 3.65～4.23 m, 13.25～14.05 m, No. 4 コアの深度10.22～12.10 mの泥層および, No. 1 コアの深度0.00～1.29 m, 2.00～7.20 m, 8.34～10.00 m, No. 2 コアの深度0.00～1.00 m, No. 3 コアの深度10.38～11.97 m, No. 4 コアの深度0.00～1.00 m, 1.85～4.80 m, 13.33～15.00 mの砂泥互層に二分できる（第6図）, 泥層は暗色, 灰色, 褐色, 黄褐色, 橙色, 明緑灰色等を呈し, 植物片や根, 高師小僧, 藍鉄鉱, 有機質土を含む場合がある. No. 1 コアの深度8.34～10.00 mの砂泥互層と No. 2 コアの深度9.00～10.00 mの泥層は指で強く押しても凹まない程度に固結している. 砂層は厚さ20 cm以下の極細粒砂～中粒砂で構成される. 掃流運搬される砂や礫をほとんど含まないため, 河川流路から離れた泥蓋原や沼沢で形成されたと考えられる.\n(c) 泥層および砂泥互層\n\nアの深度0.00～0.36 m, 3.65～4.23 m, 13.25～14.05 m, No. 4コアの深度10.22～12.10 mの泥層および、No. 1コアの深度0.00～1.29 m, 2.00～7.20 m, 8.34～10.00 m, No. 2コアの深度0.00～1.00 m, No. 3コアの深度10.38～11.97 m, No. 4コアの深度0.00～1.00 m, 1.85～4.80 m, 13.33～15.00 mの砂泥互層に二分できる(第6図)。泥層は暗色、灰色、褐色、黄褐色、橙色、明緑灰色等を呈し、植物片や根、高師小僧、藍鉄鉱、有機質土を含む場合がある。No. 1コアの深度8.34～10.00 mの砂泥互層とNo. 2コアの深度9.00～10.00 mの泥層は指で強く押しても凹まない程度に固結している。砂層は厚さ20 cm以下の極細粒砂～中粒砂で構成される。掃流運搬される砂や礫をほとんど含まないため、河川流路から離れた氾濫原や沼沢で形成されたと考えられる。\n\n群列ボーリングコアから採取された試料の放射性炭素年代測定結果を第2表に示す。No. 2コアの深度7.59 mから採取された植物片からは、43,500 yBP以前の値が得られた。No. 4コアの深度2 m付近から採取された有機質土壌からは24,340±90 yBP (26,856～26,331 cal BC), 深度4.60 mから採取された植物片からは30,320±150 yBP (33,226～32,460 cal BC)の値が得られた。\n文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)において花粉分析のために採取された試料の一覧を第3表に示す。木本植物花粉の分類群の産出組み合わせに基づき、ボーリング地点ごとの花粉試料を分帯した。No. 1コアは下位より1-1帯, 1-2帯の2つに分けられる。同様にNo. 2コアは2-1帯～2-3帯, No. 3コアは3-1帯～3-5帯, No. 4コアは4-1～4-5帯に分けられる。以下では地層の堆積年代について検討可能な試料を含む花粉群集帯の特徴について、上位より述べる。産出した個々の花粉種については、文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)で詳細に記載されているため本稿では割愛する。なお、前述の放射性炭素年代測定結果のうち、No. 2コアの43,500 yBP以前は2-2帯, No. 4コアの24,340±\n\n* Probably the same age but the age is uncertain.\n\n90 yBPおよび30,320±150 yBPはいずれも4-4帯で採取した試料から得られた年代値であるため、これらの年代を基準として上下の帯の層序学的位置について検討した.\n\n1-2帯：No. 1コアの深度0.87～4.13 mから採取された3試料は後述の3-3帯とともにRosaceae（バラ科）が優勢に産出する特徴があり，対比できる。\n\n1-1帯：No. 1コアの深度5.90～9.14 mから採取された3試料は，Sciadopitys（コウヤマキ属）が極めて優勢で新第三紀型植物群が極めて低率に産出することから，大阪層群の中部更新統に対比される可能性が高い。Cyclocarya（サイクロカリア属）の産出および神戸市東灘1,700 mボーリングコアでの花粉生層序（本郷, 2009）との比較から，Ma 7層（約40万年前）とMa 8層（約35万年前）の間の非海成層付近が対比候補として挙げられる。\n2-1帯：No. 2コアの深度9.65～9.68 mから採取された試料はPinus（マツ属）が極めて優勢で，本郷（2009）によるMa 10層（約30万年前）の下部に対比できる。\n\n3-3帯：No. 3コアの深度7.75～7.78 mから採取された試料はRosaceae（バラ科）が優勢で，1-2帯と対比できる．ただし，近畿地方の花粉生層序において，Rosaceae（バラ科）が優勢に産出する層準に関する報告例はなく，詳細な編年は不明である．\n3-1帯：No. 3コアの深度13.55～13.58 mから採取された試料はPicea（トウヒ属）が優勢で，神戸市東灘地下での花粉生層序（本郷，2009）との比較から，Ma 8層（約35万年前）とMa 9層（約30万年前）の間の非海成層付近が対比候補と\n\nして挙げられる。\n\n4-2帯：No. 4コアの深度8.65～8.68 mから採取された試料はPinus（マツ属）およびSciadopitys（コウヤマキ属）が優勢で，神戸市東灘地下での花粉生層序（本郷，2009）との比較からMa 8層（約35万年前）とMa 9層（約30万年前）の間の非海成層付近が対比候補として挙げられる。\n\nNo. 2コアの深度2.52～3.04 mで観察された砂礫層（第6図2-A層），No. 3コアの深度3.00～3.65 mで観察された砂礫層（第6図3-A層），No. 4コアの深度5.00～6.79 mで確認された砂礫層（第6図4-A層）は層相が極めて類似しており，対比できる可能性が高い．2-A層は基底付近が暗灰色の砂礫層で最大径約40 mm，平均約10 mmの亜円礫からなり，X線画像から亜角礫を含むことが確認された．本層は細粒砂～粗粒砂を主体とする基質により支持される．3-A層は暗灰色砂礫層で最大径約35 mm，平均約10 mmの亜円礫を含み，細粒砂～細礫を主体とする基質により支持される．4-A層は最大径約50 mm，平均約10～20 mmの亜角礫～亜円礫と粗粒砂～礫の基質からなり，亜円礫を主体とする概ね暗灰色の砂礫層である．\nNo. 2コアの深度4.63～5.71 mで確認された砂礫層（第6図2-B層），No. 3コアの深度4.39～6.22 mで確認された砂礫層（第6図3-B層），No. 4コアの深度9.00～10.23 mで確認された砂礫層（第6図4-B層）は全体として級化構造をなしており，特徴がよく一致することから対比できると判断した．2-B層の基底付近は暗灰色の砂礫層で最大径約25 mm，平均約5 mmの亜円礫からなり，上部は灰色の砂礫層で最大径約20 mm, 平均約10 mmの亜円礫～円礫を含む．3-B層の基底付近は暗灰色の礫支持で最大径約40 mm，平均約15 mmの亜円礫からなり，上部は灰色の砂礫層で最大径約40 mm，平均約10 mmの亜円礫を含む．4-B層の基底付近は暗灰色の礫支持で最大径約60 mm，平均約10 mmの亜角礫～亜円礫からなり，上部は暗灰色の砂礫層で最大径約40 mm，平均約10 mmの亜角礫～亜円礫を含む．\n\n断した．2-B層の基底付近は暗灰色の砂礫層で最大径約25mm．平均約5mmの亜円礫からなり，上部は灰色の砂礫層で最大径約20mm，平均約10mmの亜円礫～円礫を含む．3-B層の基底付近は暗灰色の礫支持で最大径約40mm，平均約15mmの亜円礫からなり，上部は灰色の砂礫層で最大径約40mm，平均約10mmの亜円礫を含む．4-B層の基底付近は暗灰色の礫支持で最大径約60mm，平均約10mmの亜角礫～亜円礫からなり，上部は暗灰色の砂礫層で最大径約40mm，平均約10mmの亜角礫～亜円礫を含む．\nNo. 2コアの深度8.00～9.00 mで確認された砂礫層（第6図2-C層）とNo. 3コアの深度8.93～10.37 mで確認された砂礫層（第6図3-C層）は層相が良く類似し，対比できる可能性が高い。2-C層は灰白～暗灰色で最大径約45 mm，平均約5～10 mmの亜円礫～円礫を含み，細粒砂～細礫を主体とする基質により支持される。3-C層は暗灰白色で最大径約50 mm，平均約5～15 mmの亜円礫～円礫を含み，細粒砂～細礫を主体とする基質により支持される。\n\n上記の2-A層～4-A層，2-B～4-B層，2-C～3-C層は現地形と比べて有意に西傾斜しており，帯解断層による撓曲変形を示すと考えられる。\n\nNIM-02, NIM-03, NIM-04測線のマイグレーション深度変換断面をそれぞれ第7図, 第8図, 第9図に示す. なお, 深度変換に使用した速度構造を第4表, 第5表に示す. 第7図～第9図の探査断面ではそれぞれ深度約23 m, 約31 m, 約1 mまで有意な反射面が確認された. それぞれの図において, 断面上で明瞭に認められる反射面は実線, 不明瞭な反射面は破線で示している.\n\nここで，後述の議論のために，はじめに地中レーダ探査の速度構造の妥当性について，速度構造に基づいて深度変換処理を施した探査断面での反射面の深度と，群列ボーリング掘削調査で得られた実際の地層の深度から検討する。中心周波数50 MHzで行ったNIM-02測線の深度変換断面図（第7図）では，距離145～200 m地点付近にかけて，浅部と比較して反射強度が弱い箇所が認められた（第7図cの黒色点線で囲んだ箇所）。それより浅部では特に明瞭な反射面が繰り返し見られた。反射強度が弱い箇所は，群列ボーリング掘削調査で砂礫層が観察された深さに該当する。礫層内部は均一な反射を生じないため，反射面が不明瞭になったと考えられる。その上位は砂層と礫層の互層になっており，深さ方向に狭い間隔で電磁物性が急変する境界面が繰り返し存在していたために明瞭な反射が生じたと考えられる。このように，反射面の特徴が大きく変化する深さと層相が変化する深さが一致していることから，少なくともNo.3コア付近の深度変換は適切であると判断できる。\n\n*Two-way travel time.\n\n*Two-way travel time.\n\n換処理を施した探査断面での反射面の深度と，群列ボーリング掘削調査で得られた実際の地層の深度から検討する。中心周波数50 MHzで行ったNIM-02測線の深度変換断面図（第7図）では，距離145～200 m地点付近にかけて，浅部と比較して反射強度が弱い箇所が認められた（第7図cの黑色点線で囲んだ箇所）。それより浅部では特に明瞭な反射面が繰り返し見られた。反射強度が弱い箇所は，群列ボーリング掘削調査で砂礫層が観察された深さに該当する。礫層内部は均一な反射を生じないため，反射面が不明瞭になったと考えられる。その上位は砂層と礫層の互層になっており，深さ方向に狭い間隔で電磁物性が急変する境界面が繰り返し存在していたために明瞭な反射が生じたと考えられる。このように，反射面の特徴が大きく変化する深さと層相が変化する深さが一致していることから，少なくともNo. 3コア付近の深度変換は適切であると判断できる。\n\n断面内に見られた反射波列が地下地質構造を正確に反映しているかを検討するため，クラッタについて述べる。NIM-02測線の距離230 m地点付近やNIM-03測線の距離95 m及び230 m地点付近を頂点として，上に凸の双曲線状の反射が見られた（第7図b，第8図bの黄色実線）。これは距離92 m地点と距離228 m地点付近の電柱から南北に延びる電線による回折波クラッタであると解釈した。また，NIM-03測線の距離80～115 m地点付近とNIM-02,03測線の距離210～245 m地点付近で多重反射が見られた（第7図b，第8図bの黄色破線で囲んだ箇所）。これは，距離92 m地点と距離228 m地点付近の電柱や，そこから南北に延びる電線による空中波の多重反射などによる残響応答を示すと考えられる。\n\nNIM-02, 03測線の探査断面では, 水平方向に連続的な\n\n反射面が断面全体にわたって複数箇所で認められた(上記の上に凸の双曲線状の反射以外の第7図b, 第8図bの色付き実線付近). これらは測線周辺のガードレールやコンクリート壁, 低崖などを反射体として, 電磁波伝搬の最短経路から算出した空中反射波の推定結果(第7図b, 第8図b\n\nの色付き実線)を上端として深部側に繰り返し出現することから, これらの構造物からのクラッタとその残響応答であると考えられる.\n\nNIM-04測線の距離12~55 m地点付近, 標高約58.2~58.7 mでは, 幅約6 m未満の凹状の反射面が複数見られた(第9図cの青色線)。また, 凹部を埋めるように細かく途切れた不連続な反射面が認められた(水色線)。凹状の反射面はチャネル構造を, 細かく途切れた反射面は礫を多く含む流路堆積物を示していると解釈した。なお, NIM-03測線の同地点では電柱や電線からのクラッタと重なっていたために凹状の反射面が不明瞭であった(第8図c)。また, NIM-04測線のチャネル構造と異なる特徴として, NIM-02測線とNIM-03測線では反射面が一つの大きな凹部として認められる点が挙げられ, NIM-04の方が高分解能な中心周波数であるためより細かな構造を捉えている。\n\nNIM-02測線（第7図c）の距離約195～210 m，標高55～56 mと距離270～300 m地点付近，標高55～57 mでは凹状の反射面（青色線）とその上位での反射面の乱れ（水色線）が確認され，NIM-03測線（第8図c）の距離270～300 m地点付近でも凹状の反射面が見られた．群列ポーリング掘削調査では，この凹状の反射面の直上にあたる深度に砂礫層が観察されている（第6図の1-G層）．これらの特徴から，凹状の反射面はチャネル構造を，乱れた反射面は礫を多く含む流路堆積物を示すと解釈した．\nNIM-02測線の距離245～265 m地点，標高57 m付近でも凹状の反射面が認められ，凹部では反射面が乱れていた（第7図c）. NIM-02測線の距離230～270 mにほぼ相当する，NIM-04測線の距離12～55 m地点付近，標高約58.2～58.7 mでは，幅約6 m未満の凹状の反射面が複数見られた（第9図cの青色線）. また，凹部を埋めるように細かく途切れた不連続な反射面が認められた（水色線）. 凹状の反射面はチャネル構造を，細かく途切れた反射面は礫を多く含む流路堆積物を示していると解釈した. なお，NIM-03測線の同地点では電柱や電線からのクラッタと重なっていたために凹状の反射面が不明瞭であった（第8図c）. また，NIM-04測線のチャネル構造と異なる特徴として，NIM-02測線とNIM-03測線では反射面が一つの大きな凹部として認められる点が挙げられ，NIM-04の方が高分解能な中心周波数であるためより細かな構造を捉えている.\n\nNIM-03測線の距離約245~290 m地点では, 探査断面下\n\n端付近の深度に凹状の反射面が推定され，チャネル構造と解釈した（第8図cの青色破線）．この上位を水平に近い反射面（第8図cの橙色破線h-h）が覆っていることから，このチャネル構造は搖曲変形を受けていないと考えられる．奈良盆地全体としては大和川へ合流して大阪平野へ流入する南北性の河川が発達しているが，調査地域では東部の大和高原から流下する扇状地河川が分布している．本探査で確認されるチャネル構造は，このような東西性のチャネルの蛇行部の断面を捉えたものと推定される．\n上記のクラッタやチャネル構造を除くと，NIM-02測線の距離約130～180 m, 標高38～44 m付近（第7図cの赤色線）とNIM-03測線の距離約120～230 m地点，標高52～55 m付近（第8図cの赤色線a-a’），NIM-04測線の距離0～12 m地点，標高58.5～58.7m（第9図cの赤色線）で西傾斜した反射面が認められる．第8図cのa-a’の反射面は第6図の3-A層下面の深度に対応し，その下位の泥層上面からの反射を示すと推定される．a-a’の東西両側はクラッタにより地下構造を読み取れないものの，第6図2-A～4-A層の対比に基づくと，第8図cの赤色点線で示すような撓曲構造となっている可能性がある．第8図cでa-a’の反射面の直下にあたる標高26～34 mには，同様に西に撓み下がるb-b’とc-c’の反射面が見られる．a-a’の反射面の傾斜が約3°で，b-b’とc-c’の反射面の傾斜が約7°であり，a-a’より大きい．なお，NIM-02測線では標高35 mまでの断面しか得られなかったためb-b’とc-c’の反射面は見られなかった．\n\nNIM-02測線の距離210～220 m付近，標高57～58 mでは傾斜の大きい西落ちの反射面が確認できる（第7図dの紫色線）。紫色線の反射面は堤ほか（2023）によるトレンチの南壁面で観察されたシルト質極細粒砂～中礫層（図中で黄色に着色された層）の上面と深さや形状がよく一致することから，この層理面からの反射を示すと考えられる。堤ほか（2023）では初生的には水平に堆積したとみられる直上のシルト層が西傾斜していることから，これらの地層は帯解断層による撓曲変形を受けていると解釈されている。第7図dの距離195～208 m，標高55～57 m付近に示すチャネル構造による侵食を受けたことで，紫色線の西傾斜が強調されている可能性がある。なお，NIM-03測線の同じ地点でも西傾斜する反射面が見られたものの，NIM-02測線のように西に向かって撓曲する構造としては捉えられなかった（第8図c）。\n\nNIM-02測線の距離170～210 m地点付近，標高約54～56 mでは，複数の凹状の反射面（第7図c, dの緑色実線）と凹部を埋めるような細かく途切れた反射面（第7図c, dの水色線）が確認された．また，NIM-02, 03測線の距離150～170m地点付近，標高54～57 mでは明瞭な反射が認められず白く抜けており，わずかに凹状の反射面が見られた（第7図c, 第8図cの緑色破線）．No. 3コアでは人工的に埋め戻した砂礫が表層付近から深さ3.0 mまで観察され（第6図の3-A層直上），凹状の反射面はこれとほぼ同じ深度に認められる．現地での聞き取りによると，昭和20年代頃に低崖の西側でシルトの採掘がなされていたとのことである．このことから，凹状の反射面は人工的な掘削の底部を示し，細かく途切れた反射面は埋め戻した砂礫層を示すと解釈した．なお，NIM-03測線では分解能が低いために細かく途切れた反射面は認められなかった．\n\n部を埋めるような細かく途切れた反射面(第7図c, dの水色線)が確認された。また、NIM-02, 03測線の距離150~170 m地点付近、標高54~57 mでは明瞭な反射が認められず白く抜けており、わずかに凹状の反射面が見られた(第7図c, 第8図cの緑色破線)。No. 3コアでは人工的に埋め戻した砂礫が表層付近から深さ3.0 mまで観察され(第6図の3-A層直上), 凹状の反射面はこれとほぼ同じ深度に認められる。現地での聞き取りによると、昭和20年代頃に低崖の西側でシルトの採掘がなされていたということである。このことから、凹状の反射面は人工的な掘削の底部を示し、細かく途切れた反射面は埋め戻した砂礫層を示すと解釈した。なお、NIM-03測線では分解能が低いために細かく途切れた反射面は認められなかった。\n\nボーリング地質断面および地中レーダ探査断面から、深部の地層ほど大きく西傾斜する傾向が認められる。例えば、第8図cのb-b'とc-c'の反射面はa-a'の反射面の直下に位置し、a-a'より大きく西に撓んでいることから、a-a'と同様の撓曲変形が累積した構造を示すと考える。このような撓曲変形を生じる逆断層として第8図のFault Iのような断層面の存在が推定されるが、詳細な位置や傾斜は不明である。\n\nNo. 1コアから得られた1-2帯の花粉試料は，中部更新続のMa 7～Ma 8層の間の非海成層付近（約40～35万年前）と推定され，本研究で得られた年代試料の中で最も古い．同様の年代を示す試料は他のコアからは得られていないことから，本層がNo. 2コア以西では大きく西に傾斜し，深度10 mより深い箇所に埋没していると考えられる（第6図）．また，第6図3-B～4-B層上位の泥層は，低下側を埋めるようにNo. 4コアで厚く堆積しており，2-B～4-B層の変位から2-A～4-A層の変位までの時間的間隙を示唆している．これらは帯解断層の中期更新世から完新世の変位の累積性を示していると考えられる．\n地中レーダ探査により，NIM-03測線の距離約250～300m地点で見られたh-h'反射面（第8図cの橙色破線）は撓曲変形を受けていないと推定された．ここで，No.1コアで認められた中部更新統はNo.2コア掘削地点では深度10mより深い箇所に沈降していると考えられる（第6図）．第8図のFault IIのように，No.1コアとNo.2コアの間に変位を生じさせるような東に傾き下がる逆断層が存在していると仮定すると，h-h'面は下盤に位置するため変形を受けていない可能性がある．この仮説に基づくと，中位段丘面を変位させる帯解断層の撓曲崖はこの逆断層によって形成された可能性が高く，a-a',b-b',c-c'面を変位させる逆断層（第8図のFault I)と合わせて2つの断層面による変位が示唆される．この仮説は本研究における群列ボーリング調査と地中レーダ探査の結果を支持するが，東側の断層の深部延長は本調査範囲の東端付近に位置しており，その周辺の地下層序情報が不足していることから，実際の構造を明らかにするにはNo.1コア周辺でのさらなる調査が必要である．\n\n図のFault I)と合わせて2つの断層面による変位が示唆される．この仮説は本研究における群列ポーリング調査と地中レーダ探査の結果を支持するが，東側の断層の深部延長は本調査範囲の東端付近に位置しており，その周辺の地下層序情報が不足していることから，実際の構造を明らかにするにはNo.1コア周辺でのさらなる調査が必要である．\n文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）によると，帯解断層の変形帯は東西約500 mにわたる可能性があり，本研究の地中レーダ探査では変形の全てを捉えられていない可能性がある．撓曲の基部の詳細位置を特定できなかったため，帯解断層の上下変位量を測定することはできなかったが，第8図cでa-a'面が現地形より大きく西傾斜していることから撓曲変形の低下側が埋没していることが明確となった．同反射面では，No. 2コアとNo. 4コアの礫層下面の深度差から少なくとも4 mの上下変位が認められた．また，a-a'面が約125～225 m地点にかけて有意に西傾斜していることから，少なくとも東西に約100 mの範囲で撓曲変形しており，同様の傾斜が幅約500 mにわたるとは考え難いことから，a-a', b-b', c-c'面が示す構造は広範囲の変形帯の頂部付近における寄生褶曲のような局所的な変形，または幅約500 mの変形帯を構成する複数の撓曲崖の1つを示す可能性がある．\n\n超多重スタックにより，従来の探査（アンテナ周波数50 MHz）では深度約2 mまでしか地下構造を捉えられなかった地点において，アンテナ周波数50 MHzで深度約23 m，アンテナ周波数25 MHzで深度約30 mまで探査が可能となり，より深部の地下構造を捉えることができた．一方で，4.2.1で述べたように，超多重スタック地中レーダ探査の深度変換断面では地上の人工構造物によるクラッタが強く現れ，地質構造の解釈が困難な箇所が認められた．超多重スタック地中レーダ探査でクラッタがより顕在化した理由は2つ挙げられる．一つ目に，スタッキング処理はランダムノイズを相殺しS/N比を向上させるものの，常に同じ走時で測定される空中反射波は重合により強調されるためである．二つ目に，より深部からの反射を捉えるために従来のスタック数の探査より長い走時まで記録することから，より広範囲の地上構造物からの空中反射波が記録されるためである．これらの理由から，超多重スタック地中レーダ探査では周辺のクラッタ源に対して従来の探査より注意を払い，慎重に探査地点を選定する必要がある．本研究の探査地域において帯解断層の変形構造全体を捉え，正確な上下変位量を測定するには，撓曲の低下側を含むようにさらに西に200 m以上の範囲まで地下構造調査が必要と考えられる．今回の探査地域より西側には家屋等のクラッタ源が多いため，今回の調査では西に十分な範囲まで探査を行うことができなかった。今後，アンテナにシールドを施すなどのクラッタを低減するデータ取得技術や信号処理方法が確立されれば，超多重スタック地中レーダ探査はより広範囲で地下数十mまでの活構造を捉えるための極めて有効な手段になることが期待される。\n\nいため、今回の調査では西に十分な範囲まで探査を行うことができなかった。今後、アンテナにシールドを施すなどのクラッタを低減するデータ取得技術や信号処理方法が確立されれば、超多重スタック地中レーダ探査はより広範囲で地下数十mまでの活構造を捉えるための極めて有効な手段になることが期待される。\n\nアンテナ周波数による探査断面の違いに着目すると，50 MHzのNIM-02測線ではトレンチ掘削地点で西に撓み落ちる構造が確認できたが（第7図d），25 MHzのNIM-03測線では撓んだ構造を捉えられず，単純な西傾斜として見られた（第8図c）。加えて，50 MHzの探査ではチャネルを埋める流路堆積物のような細かく途切れた反射面を捉えられたが（第7図d），25 MHzの探査では捉えられなかった（第8図c）。この理由として，50 MHzの探査の方が分解能が高いため，より詳細に変形形状や堆積構造を捉えられたと考えられる。また，従来のスタック数で行った100 MHzの探査では，規模の小さなチャネル構造を内部反射も含めて詳細に捉えることができた（第9図）。一方，50 MHzや25 MHzでは分解能が低いことによりチャネル構造内部の流路堆積物からの反射が捉えにくく，小規模なチャネル構造の最深部付近を連ねるような形でチャネルが集中する領域が捉えられた（例えば，NIM-03測線の270～300 m付近のチャネル構造；第7図）。堤ほか（2023）による地中レーダ探査（50 MHz）では分解能が不十分であったために，これらのチャネル構造の最深部付近を連続した反射面と捉え，逆傾斜する反射面のように見えていたものと考えられる。\n\n本研究では帯解断層の活動に伴う地下極浅部の変形構造を明らかにすることを目的として，超多重スタック地中レーダ探査を行った．文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により掘削された群列ボーリングコアの試料分析を行い，探査断面と合わせて変形構造や活動開始時期を検討した．\n地中レーダ探査の可探深度に関して，堤ほか（2023）の地中レーダ探査では深度2 mまでの地下構造を可視化したのに対して，本研究で行った超多重スタック地中レーダ探査では同じ周波数で深度約23 mまでの探査を行うことができ，可探深度が飛躍的に向上した。これに伴い，群列ボーリングコアとの対比を通してより詳細かつ確度の高い変形構造の検討が可能となった。また，堤ほか（2023）のトレンチ調査で最新活動について検討されたが，本研究ではより深い地下約30 mまでの地質構造を解釈できた。その結果，本断層は中期更新世～後期更新世には活動を開始し，最近の地質年代に至るまで繰り返し活動していることが推察された．本地域の断層変位地形は，幅広い変形帯の頂部付近における寄生褶曲のような局所的な変形もしくは変形帯を構成する複数の撓曲崖の1つを反映していると考えられ，撓曲の低下側が埋没しているため実際の断層変位は断層崖の高さ以上の上下変位を伴うことが明らかになった．\n\n察された．本地域の断層変位地形は，幅広い変形帯の頂部付近における寄生褶曲のような局所的な変形もしくは変形帯を構成する複数の撓曲崖の1つを反映していると考えられ，撓曲の低下側が埋没しているため実際の断層変位は断層崖の高さ以上の上下変位を伴うことが明らかになった．\n一方，超多重スタック地中レーダ探査の問題点として地上の人工構造物によるクラッタが強く現れ，地質構造を読み取ることができない箇所がある点が挙げられる．今後，クラッタを低減するデータ取得技術や信号処理手法が確立されれば，超多重スタック地中レーダ探査はより広範囲に地下数十mまでの活構造を捉えるための極めて有効な手法になると期待される．\n\n本研究で実施した地中レーダ探査・群列ボーリング掘削調査にあたっては, 地権者の方々に土地の使用許可を頂き, 自治会長には地元への周知等でお世話になった. 地中レーダ探査のデータ取得に際しては, 株式会社パスコの石井一徳さんにご協力頂いた. 「奈良盆地東縁断層帯における重点的な調査観測」の担当者の皆様には, 調査結果の解釈について有益な議論をして頂いた. 京都大学防災研究所の岩田知孝教授・浅野公之准教授にはゼミに参加させていただき, 参加者の皆様には有益な議論をして頂くと同時に多くのアドバイスを頂いた. 調査の遂行にあたっては, 同志社大学の土井有紀さんにお世話になった. 現地調査にあたっては, 同志社大学の一箭志津香さん・川嶋孝典さんにお手伝いいただいた. 査読者の楮原京子准教授と1名の匿名査読者, 編集委員の中埜貴元氏には原稿の改善につながる多くの有益なコメントを頂いた. 上記の皆様・機関に厚く御礼申し上げます.\n\n物理探査学会編, 2016, 「物理探査ハンドブック 増補改訂版」, 物理探査学会, 1045p.\nFurutani, M., 1989, Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan. *Journal of Geosciences Osaka City University*, **32**, 91-121.\nHongo, M., 2007, Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan, *Review. Palaeobotany and Palynology*, **144**, 287-299.\n本郷美佐緒, 2009, 大阪堆積盆地における中部更新統の花粉生層序と古環境変遷, 地質学雑誌, **115**, 64-79.\n堀川晴央, 水野清秀, 佐竹健治, 関口春子, 加瀬祐子, 杉山雄一, 横田 裕, 末廣匡基, Arben Pitarka, 2002, 大阪平野の3次元地盤構造モデルの作成, 活断層・古地震研究報告, **2**, 291-324.\n\nHuzita, K., 1962, Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area, *Journal of Geosciences Osaka City University*, **6**, 103-144.\n石田志朗, 1970, 大阪層群―淡水・内海成互層の下部洪積統―, 第四紀研究, **9**, 101-112.\n地震調査研究推進本部地震調査委員会, 2001, 京都盆地―奈良盆地断層帯南部(奈良盆地東縁断層帯)の評価, 17p. https://www.jishin.go.jp/main/chousa/01jul_keina/index.htm, (最終閲覧日:2022年12月11日).\n金原正明, 1984, 花粉分析よりみた奈良盆地の各遺跡における古環境の復元と栽殖について, 天理大学学報, **36**, 157-165.\nKimura, H., Nakanishi, T., Hosoya, T., Hong, W., 2023, Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc, *Nuclear Instruments and Methods in Physics Research Section B*, **538**, 115-122.\nKimura, H., Nakanishi, T., Katsuki, K., Hong, W., Matsuyama, H., Takemura, K., 2019, Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan, *Quaternary International*, **503**, 87-96.\n木村治夫・中西利典・丸山 正・安藤亮輔・堀川晴央, 2013, 糸魚川―静岡構造線活断層系神城断層における地中レーダー探査, 活断層研究, **38**, 1-16.\nKimura, H. and Tsutsumi, H., 2023, Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan, *Bulletin of the Seismological Society of America*, **113**, 2492-2504.\nLei, X., Ren, J., Xu, X., Qian, R., Zhang J. and Song, B., 2022, Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China), *Journal of Applied Geophysics*, **196**, 104515.\n増田富士雄・伊勢屋ふじこ, 1985, “逆グレーディング構造”：自然堤防帯における氾濫原洪水堆積物の示相堆積構造, 堆積学研究会報, **22/23**, 108-116.\n増田富士雄, 2019, 「ダイナミック地層学」, 近未来社, 219p.\n三田村宗樹, 吉川周作, 1997, 堆積速度の差異からみた大阪堆積盆地における後期更新世の基盤ブロックの運動, 地球科学, **51**, 8-14.\n文部科学省研究開発局・国立大学法人京都大学防災研究所, 2020, 「奈良盆地東縁断層帯における重点的な調査観測 令和元年度成果報告書」, 文部科学省・京都大学防災研究所, 198p.\n文部科学省研究開発局・国立大学法人京都大学防災研究所, 2021, 「奈良盆地東縁断層帯における重点的な調査観測 令和2年度成果報告書」, 文部科学省・京都大学防災研究所, 234p.\n文部科学省研究開発局・国立大学法人京都大学防災研究所, 2022, 「奈良盆地東縁断層帯における重点的な調査観測 令和元~3年度成果報告書」, 文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p.\n中田 高・今泉俊文編, 2002, 「活断層詳細デジタルマップ」, 東京大学出版会, DVD2枚+付図+解説書68p.\nNeal, A., 2004, Ground-penetrating radar and its use in sedimentology: principles, problems and progress, *Earth-Science Reviews*, **66**, 261-330.\n\n中田 高・今泉俊文編，2002，「活断層詳細デジタルマップ」，東京大学出版会，DVD2枚＋付図＋解説書68p.\n\n西岡芳晴，尾崎正紀，寒川旭，山元孝広，宮地良典，2001，「桜井地域の地質」，地域地質研究報告（5万分の1地質図幅），地質調査所，141p.\nElectronics and Remote Sensing Technology (AGERS), Doi:10.1109/AGERS.2018.8554095\n田井昭子，1966a，大阪市におけるボーリング（OD-1）コアの花粉分析（その1）—近畿地方の新期新生代層の研究V—，地球科学，83，25-33.\n尾崎正紀，寒川旭，宮崎一博，西岡芳晴，宮地良典，竹内圭史，田口雄作，2000，「奈良地域の地質」，地域地質研究報告（5万分の1地質図幅），地質調査所，162p.\n田井昭子，1966b，大阪市におけるボーリング（OD-1）コアの花粉分析（その2）—近畿地方の新期新生代層の研究V—，地球科学，84，31-38.\nPatria, A., Kimura, H., Kitade, Y., Tsutsumi, H., 2022, Right-lateral offset associated with the most recent earthquake on the Ikeda fault of the Median Tectonic Line, southwest Japan, revealed by ground-penetrating radar profiling, Progress in Earth and Planetary Science, 9, Doi: 10.1186/s40645-022-00466-7\n谷口 薫・石井一徳・木村治夫・川嶋渉造・堤 浩之，2021，地下30 mまで探査可能な地中レーダ探査機器の導入と活断層調査への適用，日本活断層学会2021年度秋季学術大会，P-4.\nReimer, P. J., and 41 others, 2020, The IntCal20 Northern Hemisphere radiocarbon calibration curve (0–55 kcal BP), Radiocarbon, 62(4), 725–757.\n堤 浩之・杉戸信彦・木村治夫・川嶋渉造・中西利典・郡谷順英・谷口 薫・小俣雅志，2023，奈良盆地東縁断層帯の帯解断層と天理撓曲の活動履歴と変位速度，活断層研究，58，1-19.\n寒川 旭・衣笠善博・奥村晃史・八木浩司，1985，奈良盆地東縁の活断層，第四紀研究，24，85-97.\n有働恵子，2010，地中レーダ探査データを用いた茨城県波崎海岸の砂浜空間堆積過程の解析，海洋開発論文集，26，1173-1178.\n千田 稔，1971，奈良盆地弥生式遺跡における花粉分析学的考察，地理学評論，44，707-722.\nSumirah, Sumargana, L., Nugroho, D., Dinanta, G. P. and Anantasena, Y., 2018, Identify depth of peat using Ultra GPR in Siak Regency, Riau Province, IEEE Asia-Pacific Conference on Geoscience,\nキーワード\n奈良盆地東縁断層帯，地中レーダ，スタッキング処理，群列ボーリング掘削調査\nThe eastern marginal faults of the Nara basin, Ground penetrating radar (GPR), Stacking, Arrayed boring\n\n(2024年6月17日受付)\n(2025年10月31日受理)",
+  "funding": [
+   {
+    "kind": "funding",
+    "name": "文部科学省",
+    "locations": [
+     {
+      "uid": "u1_4",
+      "page": 2,
+      "evidence_span": "そこで本研究ではサブテーマ1の研究の一環として，文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）による群列ボーリングコア試料の花粉分析と放射性炭素年代測定結果を用いて変位基準の年代を検討した．それに加えて本研究ではとくに，通常の地中レーダ探査よりも極めて大きなスタック数を実現することによって，より大深度までのイメージングが期待される地中レーダ探査（以下，「超多重スタック地中レーダ探査」）を追加実施し，群列ボーリングコア間の地層対比の補完と変形構造の推定を試みた．また，文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）で課題として残っていた極浅部地下構造の解明など，一部の探査は通常の地中レーダ探査を実施した．これらにより，帯解断層の活動性と地下極浅部の変形構造を明らかにすることを目指すとともに，活断層調査における超多重スタック地中レーダ探査の有効性について検討した．"
+     },
+     {
+      "uid": "u14_9",
+      "page": 15,
+      "evidence_span": "本研究では帯解断層の活動に伴う地下極浅部の変形構造を明らかにすることを目的として，超多重スタック地中レーダ探査を行った．文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により掘削された群列ボーリングコアの試料分析を行い，探査断面と合わせて変形構造や活動開始時期を検討した．\n地中レーダ探査の可探深度に関して，堤ほか（2023）の地中レーダ探査では深度2 mまでの地下構造を可視化したのに対して，本研究で行った超多重スタック地中レーダ探査では同じ周波数で深度約23 mまでの探査を行うことができ，可探深度が飛躍的に向上した。"
+     }
+    ],
+    "agency": "文部科学省"
+   }
+  ],
+  "software": [
+   {
+    "kind": "software",
+    "name": "SPW",
+    "locations": [
+     {
+      "uid": "u3_11",
+      "page": 4,
+      "evidence_span": "SPW"
+     }
+    ]
+   }
+  ],
+  "datasets": [],
+  "citation_resolve": {
+   "total": 43,
+   "unresolved": 0,
+   "ambiguous": 0
+  },
+  "affiliations_normalized": [
+   "Graduate School of Science and Engineering, Doshisha University",
+   "Central Research Institute of Electric Power Industry",
+   "株式会社パスコ",
+   "ふじのくに地球環境史ミュージアム",
+   "Faculty of Science and Engineering, Doshisha University",
+   "同志社大学大学院理工学研究科",
+   "一般財団法人電力中央研究所",
+   "同志社大学理工学部"
+  ],
+  "keywords_normalized": [
+   "奈良盆地東縁断層帯",
+   "地中レーダ",
+   "スタッキング処理",
+   "群列ボーリング掘削調査"
+  ],
+  "normalized_body": "奈良盆地は近畿地方中央部に位置する内陸盆地であり、東西を大和高原と生駒山地に限られる。東西は最大約10 kmで南北は約25 kmと南北に長く、近畿三角帯に特徴的な南北配列の地形の代表例として知られる (Huzita, 1962)。奈良盆地東縁断層帯は京都府城陽市から奈良県桜井市までの約35 kmにわたって北北西—南南東走向に延び、全体と\n\n川嶋渉造  ^{*1\\dagger} ・木村治夫  ^{*2} ・谷口 薫  ^{*3} ・\n中西利典  ^{*4} ·堤 浩之  ^{*5}\n\nThe eastern marginal fault of the Nara basin consists of east-dipping reverse faults running along the topographic boundaries between the eastern hills and mountains and western basins from the southeastern rim of the Kyoto basin to the southeastern rim of the Nara basin. We conducted an ultra-rapid stacking ground penetrating radar survey across the Obitoke fault, the westernmost active fault in the Nara basin, at Imaichi-cho, Nara City. By combining the GPR data with previous borehole data, we tried to image subsurface deformation by the Obitoke fault. The ultra-rapid stacking ground penetrating radar improves the signal-to-noise ratio and the exploration depth by greatly increasing the number of stacks. The survey allowed us to obtain cross sections down to a depth of about 30 m, and we identified west-dipping monoclonal deformation due to the reverse faulting on the Obitoke fault. The results indicate that the Obitoke fault has been active since the middle or late Pleistocene. One problem with ultra-rapid stacking is that clutter caused by artificial structures on the ground is strongly apparent in the images. In this exploration, some clutters made it impossible to interpret the geological structures. Therefore, the development of methods and techniques to reduce clutter is required to obtain high-quality cross sections of ultra-rapid stacking ground penetrating radar.\n\nして東側が相対的に隆起する逆断層から構成される(地震調査研究推進本部地震調査委員会, 2001).\n\n本断層帯については,文部科学省研究開発局・国立大学法人京都大学防災研究所によって,2019~2021年度に「奈良盆地東縁断層帯における重点的な調査観測」が実施された.そのうち,サブテーマ1では活断層の位置・形状や活動履歴を明らかにするために,トレンチ掘削調査や群列ボーリング掘削調査,地中レーダ探査といった調査研究が進められ,帯解断層や天理断層(第1図)の活動履歴と変位\n\n速度に関する新たな知見が得られた(文部科学省研究開発局・国立大学法人京都大学防災研究所,2022;堤ほか,2023)。例えば,トレンチ掘削調査では帯解断層の最新活動に伴う撓曲変形が認定され,約4.5 ka以降に帯解断層の最新活動があったことが示唆された。一方で,変形構造の全体像を把握するために実施された群列ボーリング掘削調査及び通常の地中レーダ探査(スタック数64回,中心周波数50 MHz)では,変位基準の年代を明らかにするためのコア試料の詳細な分析(放射性炭素年代測定と花粉分析結果に基づく層相の対比)の未実施や,地中レーダ探査の探査深度や分解能の不足により,変形構造の全体像の把握には至っていなかった(第2図)。そこで本研究ではサブテーマ1の研究の一環として,文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)による群列ボーリングコア試料の花粉分析と放射性炭素年代測定結果を用いて変位基準の年代を検討した.それに加えて本研究ではとくに,通常の地中レーダ探査よりも極めて大きなスタック数を実現することによって,より大深度までのイメージングが期待される地中レーダ探査(以下,「超多重スタック地中レーダ探査」)を追加実施し,群列ボーリングコア間の地層対比の補完と変形構造の推定を試みた.また,文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)で課題として残っていた極浅部地下構造の解明など,一部の探査は通常の地中レーダ探査を実施した.これらにより,帯解断層の活動性と地下極浅部の変形構造を明らかにすることを目指すとともに,活断層調査における超多重スタック地中レーダ探査の有効性について検討した.\n\n基準の年代を検討した. それに加えて本研究ではとくに、通常の地中レーダ探査よりも極めて大きなスタック数を実現することによって、より大深度までのイメージングが期待される地中レーダ探査(以下、「超多重スタック地中レーダ探査」)を追加実施し、群列ボーリングコア間の地層対比の補完と変形構造の推定を試みた. また、文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)で課題として残っていた極浅部地下構造の解明など、一部の探査は通常の地中レーダ探査を実施した. これらにより、帯解断層の活動性と地下極浅部の変形構造を明らかにすることを目指すとともに、活断層調査における超多重スタック地中レーダ探査の有効性について検討した.\n\n地面である。寒川ほか (1985) による段丘面区分ではM1面は鹿野園面 (100-150 ka) に、M2面は和邇面 (50-80 ka) に相当する。低位段丘面は主に礫・砂・シルト・粘土および褐炭からなる氾濫原堆積物 (尾崎ほか、2000; 西岡ほか、2001) によって構成され、開析度が低く沖積面との境界は不明瞭である (第1図b)。寒川ほか (1985) による段丘面区分ではL1面は樋本面 (15-20 ka) に相当する。\n\n調査地域では南北に延びる帯解断層や天理撓曲が最低位のL2面を西落ちに撓曲変位させている (第1図b)。低下側の段丘面は沖積層によって埋没していると考えられ (第3図)、大和郡山市井戸野町以南では帯解断層の変動地形は不明瞭であるが、天理市楢町付近では東西に約500 mの幅で礫層が撓曲変形していることがボーリング資料の解析から明らかにされている (文部科学省研究開発局・国立大学法人京都大学防災研究所、2022)。\n\n奈良盆地では佐保川・岩井川・菩提仙川・高瀬川・布留川・初瀬川といった複数の河川が東部の大和高原から盆地内に流入し、扇状地性の段丘面が発達する。盆地内の地形面は開析度や現河床からの比高によって、高位段丘面 (H1面・H2面)、中位段丘面 (M1面・M2面)、低位段丘面 (L1面・L2面) に区分できる。本調査地域周辺では東側に低位段丘面と中位段丘面が発達し、西側に沖積面が広がる (第1図b)。中位段丘面は主に砂やシルトを挟む礫層 (尾崎ほか、2000; 西岡ほか、2001) によって構成される開析扇状\n\n物理探査手法の一つである地中レーダ探査は,埋没した過去の地形面の可視化が可能で,活断層及びその周辺の地下構造調査への有用性が示されている(例えば,木村ほか,\n\n2013 : Kimura and Tsutsumi, 2023). ここで、上述した活断層調査で用いられた地中レーダ探査の分解能は数cm~数十cm程度であり、深度数mまでの極浅部地下構造が得られている。一般にアンテナの中心周波数が高いほど波長が短くなるため分解能は高くなるが、減衰が大きいため可探深度は浅くなることが知られており、探査対象に適した仕様で探査を行うことが不可欠である(物理探査学会編, 2016).\n\nしかしながら,地下水位が高いなどの地下浅部の地盤条件によっては電磁波が十分な深度まで透過せずに減衰し,探査深度を十分に得られないことが知られている(例えば, Neal, 2004;有働, 2010). そこで,本研究では十分な探査深度を確保するために,一般的な地中レーダ探査に加えて超多重スタック地中レーダ探査を行った. 地中レーダ探査では,測線上の個々の測点で波形トレースデータを複数取得し,これらをスタック(垂直重合)することでランダムノイズを低減する. 超多重スタック地中レーダ探査は,従来の探査では一般的に数十~数百回が限度であったスタック数を10,000回以上に増加させた探査手法である. これによりS/N比が向上し,従来の探査手法ではノイズによって識別できなかった深部の微弱な信号を識別可能とすることで可探深度が増大する(谷口ほか, 2021). この手法は土壌学をはじめとする地下構造探査で成果を上げており(例えば, Sumirah et al., 2018), 活構造を対象とした探査への有用性が期待されているものの, 活断層調査に適用された事例は未だ少ない(例えば, Lei et al., 2022).\n\nなお,地上ないし地中の構造物からの反射によるクラッタ(探査対象以外からの意図しない反射)は,ランダムノイズとは異なり同一測点では常に一定の走時に現れることから,超多重スタックによって完全に除去することができない.そこで,本研究では測線周辺の地上構造物とアンテナ間の電磁波伝搬の最短距離を光速で除することによって,測線の5 mごとの地点で空中反射波の到達走時を算出し,探査断面上での出現位置を推定した.\n奈良市今市町では,M1面の西縁を限る帯解断層の撓曲崖が明瞭な変位地形として認められている(第4図a, b). この撓曲崖の南側延長上の低崖を横切るように,2021年3月20日に地中レーダ探査を行った.水入れ前の水田に2測線(NIM-02, NIM-03)を設定し,NIM-02測線はNIM-03測線の距離130~319.6 m地点で測定した.なお,NIM-02, 03測線の距離約210 m地点から北に約7 mの地点(第4図a, b)では堤ほか(2023)によりトレンチ掘削調査が行われている.\n\n堤ほか(2023)による地中レーダ探査(第4図のNIM-01測線)では,断層の隆起側の深度0.5~2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが,活構造の一部かどうかは不明であった(第2図c;文部科学省研究開発局・国立大学法人京都大学防災研究所,2021)。そこで,隆起側における詳細な地下構造を明らかにするため,2021年8月31日に低崖の東側(NIM-04)で探査を行った(第4図a, b).\n\n測線)では、断層の隆起側の深度0.5~2 mで初生的な傾斜と逆向きに傾斜する反射面が捉えられたが、活構造の一部かどうかは不明であった(第2図c;文部科学省研究開発局・国立大学法人京都大学防災研究所、2021)。そこで、隆起側における詳細な地下構造を明らかにするため、2021年8月31日に低崖の東側(NIM-04)で探査を行った(第4図a, b)。\n\nデータ取得のパラメータを第1表に示す.探査に用いた機器はカナダSensors & Software社製のpulseEKKOである.NIM-02測線およびNIM-03測線では,群列ボーリングコアと地下構造を対比するために大きな探査深度が求められることから,超多重スタック設定が可能な受信機(Sensors & Software社製,Ultra Receiver Model 3200)を使用し,スタック数32,768回で探査を行った.断層周辺の広い範囲ではより大きな探査深度を,断層近傍では中深度程度でより高い分解能を確保するために,NIM-03測線では中心周波数25 MHz,NIM-02測線では中心周波数50 MHzのアンテナを使用して測定を行った.NIM-04測線の探査では,堤ほか(2023)で捉え切れなかった隆起側の深度0.5~2 m地表付近の微小な変形構造の追加調査を目的としたため,堤ほか(2023)の探査(50 MHz)より分解能が高い中心周波数100 MHzのアンテナを使用して探査を行った.本測線では大きな探査深度は必要としないため,従来と同じスタック数(64回)で探査を行った.\nこれらの探査は,地下断面を得るプロファイル測定と,地中電磁波速度を推定するためのワイドアングル測定(例えば,物理探査学会編,2016)を組み合わせて行った。これら2つの測定を組み合わせる手法は,地中電磁波速度の不均質性を反映した深度変換断面を得ることを可能にし,国内の活断層調査でも成果を上げている(例えば,Patria et al., 2022;Kimura and Tsutsumi, 2023)。ワイドアングル測定による共通中間点(CMP)アンサンブルデータは,NIM-02測線では96トレース,NIM-04測線では99トレースから構成される。プロファイル測定と同様に,NIM-02測線では中心周波数50 MHz,NIM-04測線では中心周波数100 MHzで計測した。さらに,地中レーダ探査断面の地形補正に必要なデータを取得するために,Trimble R10(Trimble社製)を用いて地中レーダ探査測線に沿って概ね4 m間隔でVRS-GNSS測量を行った。\n\n地中レーダ探査のデータ処理は,Parallel Geoscience社製の地震探査データ処理ソフトウェアSPW Ver. 2を用いて,第5図で示されるようにワイドアングル測定から得た地中電磁波速度構造を反映させる処理手順(例えば,Kimura et al., 2019; Kimura et al., 2023)によって行った。その手順を概説すると,プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い,時間断面を得た。さらに,ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め,時間断面のNormal-moveout処理,マイグレーション処理,深度変換処理を行った。\n\n*SP: scan point\n** PM: profile measurement\n*** WM: wide-angle measurement\n**** Tx-Rx: offset between the transmitter and the receiver\n\nた地中電磁波速度構造を反映させる処理手順(例えば、Kimura et al., 2019; Kimura et al., 2023)によって行った。その手順を概説すると、プロファイル測定の探査データに各種フィルター処理や振幅回復・調整処理を行い、時間断面を得た。さらに、ワイドアングル測定のCMPアンサンブルデータを解析することで地中電磁波速度を求め、時間断面のNormal-moveout処理、マイグレーション処理、深度変換処理を行った。\n\nなお,NIM-03測線の速度構造はNIM-02測線と同じものを適用した。NIM-03測線はNIM-02測線と同日に探査を行っており,探査地周辺の天候や水理環境には大きな変化が無かったことから,地中電磁波速度に影響を与えるほどの地下の水分率変化は無く,測定時の地中電磁波速度はほぼ同じであると推定されたためである。\n\n文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)により第4図に示すNo. 1~No. 4の位置で掘削された4本のボーリングコアを解析した.文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)では花粉分析の実施と結果報告までがなされ,本研究で層相や地中レーダ探査断面との対比により地下構造を解釈した.帯解断層の地表トレースよりも東側で掘削されたNo. 1コア(標高59.29 m)及びNo. 2コア(標高58.87 m)は長さ10 m,西側で掘削されたNo. 3コア(標高58.09 m)及びNo. 4コア(標高56.70 m)は長さ15 mである(第2図,第6図).\n\nMa 7層, Ma 8層, Ma 9層の堆積時期をそれぞれ約40万年前, 約35万年前, 約30万年前と推定している. 堀川ほか (2002) はMa 10層上限の年代を約30万年前, 三田村・吉川 (1997) はMa 12層の基底を約13万年前と推定している.\n\nなお, 奈良盆地では千田 (1971) や金原 (1984) によって花粉分析を用いた編年が行われているものの, 花粉層序の確立には及んでいない. 一方で, 大阪湾から大阪平野にかけての地域では花粉分析による編年が数多く行われている (例えば, Furutani, 1989; Hongo, 2007; 本郷, 2009; 田井, 1966a, b). そのため, 本研究では主に大阪地域における花粉層序を参考に, 花粉が産出した地層の層序学的位置を検討した. 特に本郷 (2009) は, 大阪堆積盆地における中期更新世の環境変遷を明らかにするために, 神戸市東灘1,700 mボーリングコアを試料として大阪層群の海成粘土層Ma 2層からMa 12層 (大阪層群上部~中位段丘構成層相当層) までの花粉化石群集の構成を明らかにしている. そのため, 本研究では主に大阪地域における花粉層序を参考に, 花粉が産出した地層の層序学的位置を検討した.\n大阪層群の海成粘土層の堆積年代について, 石田 (1970) はフィッション・トラック法および古地磁気編年から,\n\n群列ボーリングの層相に基づいて地中レーダ探査断面の解釈を行ったため, はじめに群列ボーリングコアの解析結果を述べる. No. 1~4コアで観察された主な層相と堆積環境の解釈を述べた後, 年代分析結果を記載し, 上記を総合して対比可能な地層について記述する.\n\nNo. 1~4コアは, 砂層~砂混じり礫層もしくは礫層と砂\n\n層の互層,砂層と泥層の互層,泥層と礫層の互層,泥層で構成される.なお,以下では類似した層相をまとめて地質記載しているため,必ずしも各層が対比可能ではないことに留意されたい.\nNo. 1コアの深度1.29~2.00 m, 7.20~7.72 m, No. 2コアの深度1.00~7.06 m, 8.00~9.00 m, No. 3コアの深度4.23~6.77 m, 9.00~10.38 m, 11.97~13.25 m, 14.05~15.00 m, No. 4コアの深度1.00~1.85 m, 4.80~6.79 m, 9.00~10.22 m, 12.10~13.33 mで認められ, 上方細粒化がみられる(第6図). No. 2コアの深度1.00~7.06 mは深度1.00~2.00 m, 2.52~3.04 m, 3.04~7.06 mの上方細粒化する3ユニットに分けられる. 磫は直径2~70 mmの花崗岩や泥岩, 砂岩等の亜円~亜角礫からなる. 砂は細粒砂~極粗粒砂からなり, 斜交層理がみられる箇所がある. 下位は礫がちで厚さ数十cm~170 cmで上方細粒化する傾向が多く認められるため, 河川の側方移動に伴う流速減退によって形成された流路の堆積物であると考えられる.\n\nなお、No. 3コアの深度0.36~3.65 mでも砂礫層が認められたが、地権者への聞き取りによると昭和20年代まで低崖の西の水田で瓦焼きのためのシルトを採取していたとのことであるため、人工的に埋め戻された砂礫であると考えられる。\n\nNo.3コアの深度6.77~9.00 m, No.4コアの深度6.75~9.00 mで認められる(第6図). 砂層は極細粒砂~粗粒砂で構成され,斜交層理や逆級化がみられる箇所がある.黄褐色~暗色の泥層には数mm~10 mmの礫や植物片が含まれる箇所がある.自然堤防带の示相堆積構造である逆級化(増田・伊勢屋,1985;増田,2019)が認められるため,河川流路周辺の自然堤防帯で堆積したと考えられる.\nNo. 2 コアの深度7.06~8.00 m, 9.00~10.00 m, No. 3 コアの深度0.00~0.36 m, 3.65~4.23 m, 13.25~14.05 m, No. 4 コアの深度10.22~12.10 mの泥層および, No. 1 コアの深度0.00~1.29 m, 2.00~7.20 m, 8.34~10.00 m, No. 2 コアの深度0.00~1.00 m, No. 3 コアの深度10.38~11.97 m, No. 4 コアの深度0.00~1.00 m, 1.85~4.80 m, 13.33~15.00 mの砂泥互層に二分できる(第6図), 泥層は暗色, 灰色, 褐色, 黄褐色, 橙色, 明緑灰色等を呈し, 植物片や根, 高師小僧, 藍鉄鉱, 有機質土を含む場合がある. No. 1 コアの深度8.34~10.00 mの砂泥互層と No. 2 コアの深度9.00~10.00 mの泥層は指で強く押しても凹まない程度に固結している. 砂層は厚さ20 cm以下の極細粒砂~中粒砂で構成される. 掃流運搬される砂や礫をほとんど含まないため, 河川流路から離れた泥蓋原や沼沢で形成されたと考えられる.\n(c) 泥層および砂泥互層\n\nアの深度0.00~0.36 m, 3.65~4.23 m, 13.25~14.05 m, No. 4コアの深度10.22~12.10 mの泥層および、No. 1コアの深度0.00~1.29 m, 2.00~7.20 m, 8.34~10.00 m, No. 2コアの深度0.00~1.00 m, No. 3コアの深度10.38~11.97 m, No. 4コアの深度0.00~1.00 m, 1.85~4.80 m, 13.33~15.00 mの砂泥互層に二分できる(第6図)。泥層は暗色、灰色、褐色、黄褐色、橙色、明緑灰色等を呈し、植物片や根、高師小僧、藍鉄鉱、有機質土を含む場合がある。No. 1コアの深度8.34~10.00 mの砂泥互層とNo. 2コアの深度9.00~10.00 mの泥層は指で強く押しても凹まない程度に固結している。砂層は厚さ20 cm以下の極細粒砂~中粒砂で構成される。掃流運搬される砂や礫をほとんど含まないため、河川流路から離れた氾濫原や沼沢で形成されたと考えられる。\n\n群列ボーリングコアから採取された試料の放射性炭素年代測定結果を第2表に示す。No. 2コアの深度7.59 mから採取された植物片からは、43,500 yBP以前の値が得られた。No. 4コアの深度2 m付近から採取された有機質土壌からは24,340±90 yBP (26,856~26,331 cal BC), 深度4.60 mから採取された植物片からは30,320±150 yBP (33,226~32,460 cal BC)の値が得られた。\n文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)において花粉分析のために採取された試料の一覧を第3表に示す。木本植物花粉の分類群の産出組み合わせに基づき、ボーリング地点ごとの花粉試料を分帯した。No. 1コアは下位より1-1帯, 1-2帯の2つに分けられる。同様にNo. 2コアは2-1帯~2-3帯, No. 3コアは3-1帯~3-5帯, No. 4コアは4-1~4-5帯に分けられる。以下では地層の堆積年代について検討可能な試料を含む花粉群集帯の特徴について、上位より述べる。産出した個々の花粉種については、文部科学省研究開発局・国立大学法人京都大学防災研究所(2022)で詳細に記載されているため本稿では割愛する。なお、前述の放射性炭素年代測定結果のうち、No. 2コアの43,500 yBP以前は2-2帯, No. 4コアの24,340±\n\n* Probably the same age but the age is uncertain.\n\n90 yBPおよび30,320±150 yBPはいずれも4-4帯で採取した試料から得られた年代値であるため、これらの年代を基準として上下の帯の層序学的位置について検討した.\n\n1-2帯:No. 1コアの深度0.87~4.13 mから採取された3試料は後述の3-3帯とともにRosaceae(バラ科)が優勢に産出する特徴があり,対比できる。\n\n1-1帯:No. 1コアの深度5.90~9.14 mから採取された3試料は,Sciadopitys(コウヤマキ属)が極めて優勢で新第三紀型植物群が極めて低率に産出することから,大阪層群の中部更新統に対比される可能性が高い。Cyclocarya(サイクロカリア属)の産出および神戸市東灘1,700 mボーリングコアでの花粉生層序(本郷, 2009)との比較から,Ma 7層(約40万年前)とMa 8層(約35万年前)の間の非海成層付近が対比候補として挙げられる。\n2-1帯:No. 2コアの深度9.65~9.68 mから採取された試料はPinus(マツ属)が極めて優勢で,本郷(2009)によるMa 10層(約30万年前)の下部に対比できる。\n\n3-3帯:No. 3コアの深度7.75~7.78 mから採取された試料はRosaceae(バラ科)が優勢で,1-2帯と対比できる.ただし,近畿地方の花粉生層序において,Rosaceae(バラ科)が優勢に産出する層準に関する報告例はなく,詳細な編年は不明である.\n3-1帯:No. 3コアの深度13.55~13.58 mから採取された試料はPicea(トウヒ属)が優勢で,神戸市東灘地下での花粉生層序(本郷,2009)との比較から,Ma 8層(約35万年前)とMa 9層(約30万年前)の間の非海成層付近が対比候補と\n\nして挙げられる。\n\n4-2帯:No. 4コアの深度8.65~8.68 mから採取された試料はPinus(マツ属)およびSciadopitys(コウヤマキ属)が優勢で,神戸市東灘地下での花粉生層序(本郷,2009)との比較からMa 8層(約35万年前)とMa 9層(約30万年前)の間の非海成層付近が対比候補として挙げられる。\n\nNo. 2コアの深度2.52~3.04 mで観察された砂礫層(第6図2-A層),No. 3コアの深度3.00~3.65 mで観察された砂礫層(第6図3-A層),No. 4コアの深度5.00~6.79 mで確認された砂礫層(第6図4-A層)は層相が極めて類似しており,対比できる可能性が高い.2-A層は基底付近が暗灰色の砂礫層で最大径約40 mm,平均約10 mmの亜円礫からなり,X線画像から亜角礫を含むことが確認された.本層は細粒砂~粗粒砂を主体とする基質により支持される.3-A層は暗灰色砂礫層で最大径約35 mm,平均約10 mmの亜円礫を含み,細粒砂~細礫を主体とする基質により支持される.4-A層は最大径約50 mm,平均約10~20 mmの亜角礫~亜円礫と粗粒砂~礫の基質からなり,亜円礫を主体とする概ね暗灰色の砂礫層である.\nNo. 2コアの深度4.63~5.71 mで確認された砂礫層(第6図2-B層),No. 3コアの深度4.39~6.22 mで確認された砂礫層(第6図3-B層),No. 4コアの深度9.00~10.23 mで確認された砂礫層(第6図4-B層)は全体として級化構造をなしており,特徴がよく一致することから対比できると判断した.2-B層の基底付近は暗灰色の砂礫層で最大径約25 mm,平均約5 mmの亜円礫からなり,上部は灰色の砂礫層で最大径約20 mm, 平均約10 mmの亜円礫~円礫を含む.3-B層の基底付近は暗灰色の礫支持で最大径約40 mm,平均約15 mmの亜円礫からなり,上部は灰色の砂礫層で最大径約40 mm,平均約10 mmの亜円礫を含む.4-B層の基底付近は暗灰色の礫支持で最大径約60 mm,平均約10 mmの亜角礫~亜円礫からなり,上部は暗灰色の砂礫層で最大径約40 mm,平均約10 mmの亜角礫~亜円礫を含む.\n\n断した.2-B層の基底付近は暗灰色の砂礫層で最大径約25mm.平均約5mmの亜円礫からなり,上部は灰色の砂礫層で最大径約20mm,平均約10mmの亜円礫~円礫を含む.3-B層の基底付近は暗灰色の礫支持で最大径約40mm,平均約15mmの亜円礫からなり,上部は灰色の砂礫層で最大径約40mm,平均約10mmの亜円礫を含む.4-B層の基底付近は暗灰色の礫支持で最大径約60mm,平均約10mmの亜角礫~亜円礫からなり,上部は暗灰色の砂礫層で最大径約40mm,平均約10mmの亜角礫~亜円礫を含む.\nNo. 2コアの深度8.00~9.00 mで確認された砂礫層(第6図2-C層)とNo. 3コアの深度8.93~10.37 mで確認された砂礫層(第6図3-C層)は層相が良く類似し,対比できる可能性が高い。2-C層は灰白~暗灰色で最大径約45 mm,平均約5~10 mmの亜円礫~円礫を含み,細粒砂~細礫を主体とする基質により支持される。3-C層は暗灰白色で最大径約50 mm,平均約5~15 mmの亜円礫~円礫を含み,細粒砂~細礫を主体とする基質により支持される。\n\n上記の2-A層~4-A層,2-B~4-B層,2-C~3-C層は現地形と比べて有意に西傾斜しており,帯解断層による撓曲変形を示すと考えられる。\n\nNIM-02, NIM-03, NIM-04測線のマイグレーション深度変換断面をそれぞれ第7図, 第8図, 第9図に示す. なお, 深度変換に使用した速度構造を第4表, 第5表に示す. 第7図~第9図の探査断面ではそれぞれ深度約23 m, 約31 m, 約1 mまで有意な反射面が確認された. それぞれの図において, 断面上で明瞭に認められる反射面は実線, 不明瞭な反射面は破線で示している.\n\nここで,後述の議論のために,はじめに地中レーダ探査の速度構造の妥当性について,速度構造に基づいて深度変換処理を施した探査断面での反射面の深度と,群列ボーリング掘削調査で得られた実際の地層の深度から検討する。中心周波数50 MHzで行ったNIM-02測線の深度変換断面図(第7図)では,距離145~200 m地点付近にかけて,浅部と比較して反射強度が弱い箇所が認められた(第7図cの黒色点線で囲んだ箇所)。それより浅部では特に明瞭な反射面が繰り返し見られた。反射強度が弱い箇所は,群列ボーリング掘削調査で砂礫層が観察された深さに該当する。礫層内部は均一な反射を生じないため,反射面が不明瞭になったと考えられる。その上位は砂層と礫層の互層になっており,深さ方向に狭い間隔で電磁物性が急変する境界面が繰り返し存在していたために明瞭な反射が生じたと考えられる。このように,反射面の特徴が大きく変化する深さと層相が変化する深さが一致していることから,少なくともNo.3コア付近の深度変換は適切であると判断できる。\n\n*Two-way travel time.\n\n*Two-way travel time.\n\n換処理を施した探査断面での反射面の深度と,群列ボーリング掘削調査で得られた実際の地層の深度から検討する。中心周波数50 MHzで行ったNIM-02測線の深度変換断面図(第7図)では,距離145~200 m地点付近にかけて,浅部と比較して反射強度が弱い箇所が認められた(第7図cの黑色点線で囲んだ箇所)。それより浅部では特に明瞭な反射面が繰り返し見られた。反射強度が弱い箇所は,群列ボーリング掘削調査で砂礫層が観察された深さに該当する。礫層内部は均一な反射を生じないため,反射面が不明瞭になったと考えられる。その上位は砂層と礫層の互層になっており,深さ方向に狭い間隔で電磁物性が急変する境界面が繰り返し存在していたために明瞭な反射が生じたと考えられる。このように,反射面の特徴が大きく変化する深さと層相が変化する深さが一致していることから,少なくともNo. 3コア付近の深度変換は適切であると判断できる。\n\n断面内に見られた反射波列が地下地質構造を正確に反映しているかを検討するため,クラッタについて述べる。NIM-02測線の距離230 m地点付近やNIM-03測線の距離95 m及び230 m地点付近を頂点として,上に凸の双曲線状の反射が見られた(第7図b,第8図bの黄色実線)。これは距離92 m地点と距離228 m地点付近の電柱から南北に延びる電線による回折波クラッタであると解釈した。また,NIM-03測線の距離80~115 m地点付近とNIM-02,03測線の距離210~245 m地点付近で多重反射が見られた(第7図b,第8図bの黄色破線で囲んだ箇所)。これは,距離92 m地点と距離228 m地点付近の電柱や,そこから南北に延びる電線による空中波の多重反射などによる残響応答を示すと考えられる。\n\nNIM-02, 03測線の探査断面では, 水平方向に連続的な\n\n反射面が断面全体にわたって複数箇所で認められた(上記の上に凸の双曲線状の反射以外の第7図b, 第8図bの色付き実線付近). これらは測線周辺のガードレールやコンクリート壁, 低崖などを反射体として, 電磁波伝搬の最短経路から算出した空中反射波の推定結果(第7図b, 第8図b\n\nの色付き実線)を上端として深部側に繰り返し出現することから, これらの構造物からのクラッタとその残響応答であると考えられる.\n\nNIM-04測線の距離12~55 m地点付近, 標高約58.2~58.7 mでは, 幅約6 m未満の凹状の反射面が複数見られた(第9図cの青色線)。また, 凹部を埋めるように細かく途切れた不連続な反射面が認められた(水色線)。凹状の反射面はチャネル構造を, 細かく途切れた反射面は礫を多く含む流路堆積物を示していると解釈した。なお, NIM-03測線の同地点では電柱や電線からのクラッタと重なっていたために凹状の反射面が不明瞭であった(第8図c)。また, NIM-04測線のチャネル構造と異なる特徴として, NIM-02測線とNIM-03測線では反射面が一つの大きな凹部として認められる点が挙げられ, NIM-04の方が高分解能な中心周波数であるためより細かな構造を捉えている。\n\nNIM-02測線(第7図c)の距離約195~210 m,標高55~56 mと距離270~300 m地点付近,標高55~57 mでは凹状の反射面(青色線)とその上位での反射面の乱れ(水色線)が確認され,NIM-03測線(第8図c)の距離270~300 m地点付近でも凹状の反射面が見られた.群列ポーリング掘削調査では,この凹状の反射面の直上にあたる深度に砂礫層が観察されている(第6図の1-G層).これらの特徴から,凹状の反射面はチャネル構造を,乱れた反射面は礫を多く含む流路堆積物を示すと解釈した.\nNIM-02測線の距離245~265 m地点,標高57 m付近でも凹状の反射面が認められ,凹部では反射面が乱れていた(第7図c). NIM-02測線の距離230~270 mにほぼ相当する,NIM-04測線の距離12~55 m地点付近,標高約58.2~58.7 mでは,幅約6 m未満の凹状の反射面が複数見られた(第9図cの青色線). また,凹部を埋めるように細かく途切れた不連続な反射面が認められた(水色線). 凹状の反射面はチャネル構造を,細かく途切れた反射面は礫を多く含む流路堆積物を示していると解釈した. なお,NIM-03測線の同地点では電柱や電線からのクラッタと重なっていたために凹状の反射面が不明瞭であった(第8図c). また,NIM-04測線のチャネル構造と異なる特徴として,NIM-02測線とNIM-03測線では反射面が一つの大きな凹部として認められる点が挙げられ,NIM-04の方が高分解能な中心周波数であるためより細かな構造を捉えている.\n\nNIM-03測線の距離約245~290 m地点では, 探査断面下\n\n端付近の深度に凹状の反射面が推定され,チャネル構造と解釈した(第8図cの青色破線).この上位を水平に近い反射面(第8図cの橙色破線h-h)が覆っていることから,このチャネル構造は搖曲変形を受けていないと考えられる.奈良盆地全体としては大和川へ合流して大阪平野へ流入する南北性の河川が発達しているが,調査地域では東部の大和高原から流下する扇状地河川が分布している.本探査で確認されるチャネル構造は,このような東西性のチャネルの蛇行部の断面を捉えたものと推定される.\n上記のクラッタやチャネル構造を除くと,NIM-02測線の距離約130~180 m, 標高38~44 m付近(第7図cの赤色線)とNIM-03測線の距離約120~230 m地点,標高52~55 m付近(第8図cの赤色線a-a’),NIM-04測線の距離0~12 m地点,標高58.5~58.7m(第9図cの赤色線)で西傾斜した反射面が認められる.第8図cのa-a’の反射面は第6図の3-A層下面の深度に対応し,その下位の泥層上面からの反射を示すと推定される.a-a’の東西両側はクラッタにより地下構造を読み取れないものの,第6図2-A~4-A層の対比に基づくと,第8図cの赤色点線で示すような撓曲構造となっている可能性がある.第8図cでa-a’の反射面の直下にあたる標高26~34 mには,同様に西に撓み下がるb-b’とc-c’の反射面が見られる.a-a’の反射面の傾斜が約3°で,b-b’とc-c’の反射面の傾斜が約7°であり,a-a’より大きい.なお,NIM-02測線では標高35 mまでの断面しか得られなかったためb-b’とc-c’の反射面は見られなかった.\n\nNIM-02測線の距離210~220 m付近,標高57~58 mでは傾斜の大きい西落ちの反射面が確認できる(第7図dの紫色線)。紫色線の反射面は堤ほか(2023)によるトレンチの南壁面で観察されたシルト質極細粒砂~中礫層(図中で黄色に着色された層)の上面と深さや形状がよく一致することから,この層理面からの反射を示すと考えられる。堤ほか(2023)では初生的には水平に堆積したとみられる直上のシルト層が西傾斜していることから,これらの地層は帯解断層による撓曲変形を受けていると解釈されている。第7図dの距離195~208 m,標高55~57 m付近に示すチャネル構造による侵食を受けたことで,紫色線の西傾斜が強調されている可能性がある。なお,NIM-03測線の同じ地点でも西傾斜する反射面が見られたものの,NIM-02測線のように西に向かって撓曲する構造としては捉えられなかった(第8図c)。\n\nNIM-02測線の距離170~210 m地点付近,標高約54~56 mでは,複数の凹状の反射面(第7図c, dの緑色実線)と凹部を埋めるような細かく途切れた反射面(第7図c, dの水色線)が確認された.また,NIM-02, 03測線の距離150~170m地点付近,標高54~57 mでは明瞭な反射が認められず白く抜けており,わずかに凹状の反射面が見られた(第7図c, 第8図cの緑色破線).No. 3コアでは人工的に埋め戻した砂礫が表層付近から深さ3.0 mまで観察され(第6図の3-A層直上),凹状の反射面はこれとほぼ同じ深度に認められる.現地での聞き取りによると,昭和20年代頃に低崖の西側でシルトの採掘がなされていたとのことである.このことから,凹状の反射面は人工的な掘削の底部を示し,細かく途切れた反射面は埋め戻した砂礫層を示すと解釈した.なお,NIM-03測線では分解能が低いために細かく途切れた反射面は認められなかった.\n\n部を埋めるような細かく途切れた反射面(第7図c, dの水色線)が確認された。また、NIM-02, 03測線の距離150~170 m地点付近、標高54~57 mでは明瞭な反射が認められず白く抜けており、わずかに凹状の反射面が見られた(第7図c, 第8図cの緑色破線)。No. 3コアでは人工的に埋め戻した砂礫が表層付近から深さ3.0 mまで観察され(第6図の3-A層直上), 凹状の反射面はこれとほぼ同じ深度に認められる。現地での聞き取りによると、昭和20年代頃に低崖の西側でシルトの採掘がなされていたということである。このことから、凹状の反射面は人工的な掘削の底部を示し、細かく途切れた反射面は埋め戻した砂礫層を示すと解釈した。なお、NIM-03測線では分解能が低いために細かく途切れた反射面は認められなかった。\n\nボーリング地質断面および地中レーダ探査断面から、深部の地層ほど大きく西傾斜する傾向が認められる。例えば、第8図cのb-b'とc-c'の反射面はa-a'の反射面の直下に位置し、a-a'より大きく西に撓んでいることから、a-a'と同様の撓曲変形が累積した構造を示すと考える。このような撓曲変形を生じる逆断層として第8図のFault Iのような断層面の存在が推定されるが、詳細な位置や傾斜は不明である。\n\nNo. 1コアから得られた1-2帯の花粉試料は,中部更新続のMa 7~Ma 8層の間の非海成層付近(約40~35万年前)と推定され,本研究で得られた年代試料の中で最も古い.同様の年代を示す試料は他のコアからは得られていないことから,本層がNo. 2コア以西では大きく西に傾斜し,深度10 mより深い箇所に埋没していると考えられる(第6図).また,第6図3-B~4-B層上位の泥層は,低下側を埋めるようにNo. 4コアで厚く堆積しており,2-B~4-B層の変位から2-A~4-A層の変位までの時間的間隙を示唆している.これらは帯解断層の中期更新世から完新世の変位の累積性を示していると考えられる.\n地中レーダ探査により,NIM-03測線の距離約250~300m地点で見られたh-h'反射面(第8図cの橙色破線)は撓曲変形を受けていないと推定された.ここで,No.1コアで認められた中部更新統はNo.2コア掘削地点では深度10mより深い箇所に沈降していると考えられる(第6図).第8図のFault IIのように,No.1コアとNo.2コアの間に変位を生じさせるような東に傾き下がる逆断層が存在していると仮定すると,h-h'面は下盤に位置するため変形を受けていない可能性がある.この仮説に基づくと,中位段丘面を変位させる帯解断層の撓曲崖はこの逆断層によって形成された可能性が高く,a-a',b-b',c-c'面を変位させる逆断層(第8図のFault I)と合わせて2つの断層面による変位が示唆される.この仮説は本研究における群列ボーリング調査と地中レーダ探査の結果を支持するが,東側の断層の深部延長は本調査範囲の東端付近に位置しており,その周辺の地下層序情報が不足していることから,実際の構造を明らかにするにはNo.1コア周辺でのさらなる調査が必要である.\n\n図のFault I)と合わせて2つの断層面による変位が示唆される.この仮説は本研究における群列ポーリング調査と地中レーダ探査の結果を支持するが,東側の断層の深部延長は本調査範囲の東端付近に位置しており,その周辺の地下層序情報が不足していることから,実際の構造を明らかにするにはNo.1コア周辺でのさらなる調査が必要である.\n文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)によると,帯解断層の変形帯は東西約500 mにわたる可能性があり,本研究の地中レーダ探査では変形の全てを捉えられていない可能性がある.撓曲の基部の詳細位置を特定できなかったため,帯解断層の上下変位量を測定することはできなかったが,第8図cでa-a'面が現地形より大きく西傾斜していることから撓曲変形の低下側が埋没していることが明確となった.同反射面では,No. 2コアとNo. 4コアの礫層下面の深度差から少なくとも4 mの上下変位が認められた.また,a-a'面が約125~225 m地点にかけて有意に西傾斜していることから,少なくとも東西に約100 mの範囲で撓曲変形しており,同様の傾斜が幅約500 mにわたるとは考え難いことから,a-a', b-b', c-c'面が示す構造は広範囲の変形帯の頂部付近における寄生褶曲のような局所的な変形,または幅約500 mの変形帯を構成する複数の撓曲崖の1つを示す可能性がある.\n\n超多重スタックにより,従来の探査(アンテナ周波数50 MHz)では深度約2 mまでしか地下構造を捉えられなかった地点において,アンテナ周波数50 MHzで深度約23 m,アンテナ周波数25 MHzで深度約30 mまで探査が可能となり,より深部の地下構造を捉えることができた.一方で,4.2.1で述べたように,超多重スタック地中レーダ探査の深度変換断面では地上の人工構造物によるクラッタが強く現れ,地質構造の解釈が困難な箇所が認められた.超多重スタック地中レーダ探査でクラッタがより顕在化した理由は2つ挙げられる.一つ目に,スタッキング処理はランダムノイズを相殺しS/N比を向上させるものの,常に同じ走時で測定される空中反射波は重合により強調されるためである.二つ目に,より深部からの反射を捉えるために従来のスタック数の探査より長い走時まで記録することから,より広範囲の地上構造物からの空中反射波が記録されるためである.これらの理由から,超多重スタック地中レーダ探査では周辺のクラッタ源に対して従来の探査より注意を払い,慎重に探査地点を選定する必要がある.本研究の探査地域において帯解断層の変形構造全体を捉え,正確な上下変位量を測定するには,撓曲の低下側を含むようにさらに西に200 m以上の範囲まで地下構造調査が必要と考えられる.今回の探査地域より西側には家屋等のクラッタ源が多いため,今回の調査では西に十分な範囲まで探査を行うことができなかった。今後,アンテナにシールドを施すなどのクラッタを低減するデータ取得技術や信号処理方法が確立されれば,超多重スタック地中レーダ探査はより広範囲で地下数十mまでの活構造を捉えるための極めて有効な手段になることが期待される。\n\nいため、今回の調査では西に十分な範囲まで探査を行うことができなかった。今後、アンテナにシールドを施すなどのクラッタを低減するデータ取得技術や信号処理方法が確立されれば、超多重スタック地中レーダ探査はより広範囲で地下数十mまでの活構造を捉えるための極めて有効な手段になることが期待される。\n\nアンテナ周波数による探査断面の違いに着目すると,50 MHzのNIM-02測線ではトレンチ掘削地点で西に撓み落ちる構造が確認できたが(第7図d),25 MHzのNIM-03測線では撓んだ構造を捉えられず,単純な西傾斜として見られた(第8図c)。加えて,50 MHzの探査ではチャネルを埋める流路堆積物のような細かく途切れた反射面を捉えられたが(第7図d),25 MHzの探査では捉えられなかった(第8図c)。この理由として,50 MHzの探査の方が分解能が高いため,より詳細に変形形状や堆積構造を捉えられたと考えられる。また,従来のスタック数で行った100 MHzの探査では,規模の小さなチャネル構造を内部反射も含めて詳細に捉えることができた(第9図)。一方,50 MHzや25 MHzでは分解能が低いことによりチャネル構造内部の流路堆積物からの反射が捉えにくく,小規模なチャネル構造の最深部付近を連ねるような形でチャネルが集中する領域が捉えられた(例えば,NIM-03測線の270~300 m付近のチャネル構造;第7図)。堤ほか(2023)による地中レーダ探査(50 MHz)では分解能が不十分であったために,これらのチャネル構造の最深部付近を連続した反射面と捉え,逆傾斜する反射面のように見えていたものと考えられる。\n\n本研究では帯解断層の活動に伴う地下極浅部の変形構造を明らかにすることを目的として,超多重スタック地中レーダ探査を行った.文部科学省研究開発局・国立大学法人京都大学防災研究所(2021)により掘削された群列ボーリングコアの試料分析を行い,探査断面と合わせて変形構造や活動開始時期を検討した.\n地中レーダ探査の可探深度に関して,堤ほか(2023)の地中レーダ探査では深度2 mまでの地下構造を可視化したのに対して,本研究で行った超多重スタック地中レーダ探査では同じ周波数で深度約23 mまでの探査を行うことができ,可探深度が飛躍的に向上した。これに伴い,群列ボーリングコアとの対比を通してより詳細かつ確度の高い変形構造の検討が可能となった。また,堤ほか(2023)のトレンチ調査で最新活動について検討されたが,本研究ではより深い地下約30 mまでの地質構造を解釈できた。その結果,本断層は中期更新世~後期更新世には活動を開始し,最近の地質年代に至るまで繰り返し活動していることが推察された.本地域の断層変位地形は,幅広い変形帯の頂部付近における寄生褶曲のような局所的な変形もしくは変形帯を構成する複数の撓曲崖の1つを反映していると考えられ,撓曲の低下側が埋没しているため実際の断層変位は断層崖の高さ以上の上下変位を伴うことが明らかになった.\n\n察された.本地域の断層変位地形は,幅広い変形帯の頂部付近における寄生褶曲のような局所的な変形もしくは変形帯を構成する複数の撓曲崖の1つを反映していると考えられ,撓曲の低下側が埋没しているため実際の断層変位は断層崖の高さ以上の上下変位を伴うことが明らかになった.\n一方,超多重スタック地中レーダ探査の問題点として地上の人工構造物によるクラッタが強く現れ,地質構造を読み取ることができない箇所がある点が挙げられる.今後,クラッタを低減するデータ取得技術や信号処理手法が確立されれば,超多重スタック地中レーダ探査はより広範囲に地下数十mまでの活構造を捉えるための極めて有効な手法になると期待される.\n\n本研究で実施した地中レーダ探査・群列ボーリング掘削調査にあたっては, 地権者の方々に土地の使用許可を頂き, 自治会長には地元への周知等でお世話になった. 地中レーダ探査のデータ取得に際しては, 株式会社パスコの石井一徳さんにご協力頂いた. 「奈良盆地東縁断層帯における重点的な調査観測」の担当者の皆様には, 調査結果の解釈について有益な議論をして頂いた. 京都大学防災研究所の岩田知孝教授・浅野公之准教授にはゼミに参加させていただき, 参加者の皆様には有益な議論をして頂くと同時に多くのアドバイスを頂いた. 調査の遂行にあたっては, 同志社大学の土井有紀さんにお世話になった. 現地調査にあたっては, 同志社大学の一箭志津香さん・川嶋孝典さんにお手伝いいただいた. 査読者の楮原京子准教授と1名の匿名査読者, 編集委員の中埜貴元氏には原稿の改善につながる多くの有益なコメントを頂いた. 上記の皆様・機関に厚く御礼申し上げます.\n\n物理探査学会編, 2016, 「物理探査ハンドブック 増補改訂版」, 物理探査学会, 1045p.\nFurutani, M., 1989, Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan. *Journal of Geosciences Osaka City University*, **32**, 91-121.\nHongo, M., 2007, Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan, *Review. Palaeobotany and Palynology*, **144**, 287-299.\n本郷美佐緒, 2009, 大阪堆積盆地における中部更新統の花粉生層序と古環境変遷, 地質学雑誌, **115**, 64-79.\n堀川晴央, 水野清秀, 佐竹健治, 関口春子, 加瀬祐子, 杉山雄一, 横田 裕, 末広匡基, Arben Pitarka, 2002, 大阪平野の3次元地盤構造モデルの作成, 活断層・古地震研究報告, **2**, 291-324.\n\nHuzita, K., 1962, Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area, *Journal of Geosciences Osaka City University*, **6**, 103-144.\n石田志朗, 1970, 大阪層群―淡水・内海成互層の下部洪積統―, 第四紀研究, **9**, 101-112.\n地震調査研究推進本部地震調査委員会, 2001, 京都盆地―奈良盆地断層帯南部(奈良盆地東縁断層帯)の評価, 17p. https://www.jishin.go.jp/main/chousa/01jul_keina/index.htm, (最終閲覧日:2022年12月11日).\n金原正明, 1984, 花粉分析よりみた奈良盆地の各遺跡における古環境の復元と栽殖について, 天理大学学報, **36**, 157-165.\nKimura, H., Nakanishi, T., Hosoya, T., Hong, W., 2023, Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc, *Nuclear Instruments and Methods in Physics Research Section B*, **538**, 115-122.\nKimura, H., Nakanishi, T., Katsuki, K., Hong, W., Matsuyama, H., Takemura, K., 2019, Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan, *Quaternary International*, **503**, 87-96.\n木村治夫・中西利典・丸山 正・安藤亮輔・堀川晴央, 2013, 糸魚川―静岡構造線活断層系神城断層における地中レーダー探査, 活断層研究, **38**, 1-16.\nKimura, H. and Tsutsumi, H., 2023, Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan, *Bulletin of the Seismological Society of America*, **113**, 2492-2504.\nLei, X., Ren, J., Xu, X., Qian, R., Zhang J. and Song, B., 2022, Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China), *Journal of Applied Geophysics*, **196**, 104515.\n増田富士雄・伊勢屋ふじこ, 1985, “逆グレーディング構造”:自然堤防帯における氾濫原洪水堆積物の示相堆積構造, 堆積学研究会報, **22/23**, 108-116.\n増田富士雄, 2019, 「ダイナミック地層学」, 近未来社, 219p.\n三田村宗樹, 吉川周作, 1997, 堆積速度の差異からみた大阪堆積盆地における後期更新世の基盤ブロックの運動, 地球科学, **51**, 8-14.\n文部科学省研究開発局・国立大学法人京都大学防災研究所, 2020, 「奈良盆地東縁断層帯における重点的な調査観測 令和元年度成果報告書」, 文部科学省・京都大学防災研究所, 198p.\n文部科学省研究開発局・国立大学法人京都大学防災研究所, 2021, 「奈良盆地東縁断層帯における重点的な調査観測 令和2年度成果報告書」, 文部科学省・京都大学防災研究所, 234p.\n文部科学省研究開発局・国立大学法人京都大学防災研究所, 2022, 「奈良盆地東縁断層帯における重点的な調査観測 令和元~3年度成果報告書」, 文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p.\n中田 高・今泉俊文編, 2002, 「活断層詳細デジタルマップ」, 東京大学出版会, DVD2枚+付図+解説書68p.\nNeal, A., 2004, Ground-penetrating radar and its use in sedimentology: principles, problems and progress, *Earth-Science Reviews*, **66**, 261-330.\n\n中田 高・今泉俊文編,2002,「活断層詳細デジタルマップ」,東京大学出版会,DVD2枚+付図+解説書68p.\n\n西岡芳晴,尾崎正紀,寒川旭,山元孝広,宮地良典,2001,「桜井地域の地質」,地域地質研究報告(5万分の1地質図幅),地質調査所,141p.\nElectronics and Remote Sensing Technology (AGERS), Doi:10.1109/AGERS.2018.8554095\n田井昭子,1966a,大阪市におけるボーリング(OD-1)コアの花粉分析(その1)—近畿地方の新期新生代層の研究V—,地球科学,83,25-33.\n尾崎正紀,寒川旭,宮崎一博,西岡芳晴,宮地良典,竹内圭史,田口雄作,2000,「奈良地域の地質」,地域地質研究報告(5万分の1地質図幅),地質調査所,162p.\n田井昭子,1966b,大阪市におけるボーリング(OD-1)コアの花粉分析(その2)—近畿地方の新期新生代層の研究V—,地球科学,84,31-38.\nPatria, A., Kimura, H., Kitade, Y., Tsutsumi, H., 2022, Right-lateral offset associated with the most recent earthquake on the Ikeda fault of the Median Tectonic Line, southwest Japan, revealed by ground-penetrating radar profiling, Progress in Earth and Planetary Science, 9, Doi: 10.1186/s40645-022-00466-7\n谷口 薫・石井一徳・木村治夫・川嶋渉造・堤 浩之,2021,地下30 mまで探査可能な地中レーダ探査機器の導入と活断層調査への適用,日本活断層学会2021年度秋季学術大会,P-4.\nReimer, P. J., and 41 others, 2020, The IntCal20 Northern Hemisphere radiocarbon calibration curve (0–55 kcal BP), Radiocarbon, 62(4), 725–757.\n堤 浩之・杉戸信彦・木村治夫・川嶋渉造・中西利典・郡谷順英・谷口 薫・小俣雅志,2023,奈良盆地東縁断層帯の帯解断層と天理撓曲の活動履歴と変位速度,活断層研究,58,1-19.\n寒川 旭・衣笠善博・奥村晃史・八木浩司,1985,奈良盆地東縁の活断層,第四紀研究,24,85-97.\n有働恵子,2010,地中レーダ探査データを用いた茨城県波崎海岸の砂浜空間堆積過程の解析,海洋開発論文集,26,1173-1178.\n千田 稔,1971,奈良盆地弥生式遺跡における花粉分析学的考察,地理学評論,44,707-722.\nSumirah, Sumargana, L., Nugroho, D., Dinanta, G. P. and Anantasena, Y., 2018, Identify depth of peat using Ultra GPR in Siak Regency, Riau Province, IEEE Asia-Pacific Conference on Geoscience,\nキーワード\n奈良盆地東縁断層帯,地中レーダ,スタッキング処理,群列ボーリング掘削調査\nThe eastern marginal faults of the Nara basin, Ground penetrating radar (GPR), Stacking, Arrayed boring\n\n(2024年6月17日受付)\n(2025年10月31日受理)",
+  "quality": {
+   "version": 1,
+   "document_type": "article",
+   "is_single_article": true,
+   "flags": [
+    "abstract_from_en",
+    "references_incomplete"
+   ],
+   "checked": true
+  },
+  "quality_flags": [
+   "abstract_from_en",
+   "references_incomplete"
+  ],
+  "document_type": "article",
+  "is_single_article": true
+ }
+}

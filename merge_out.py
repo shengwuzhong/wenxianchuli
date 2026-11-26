@@ -11,20 +11,6 @@ import pipeline
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CH = ("mineru", "dots", "paddle")
 
-# NDLOCR-Lite 作为"渲染侧第 4 渠道": 它的块只进 merged/ 与查看器, 不进 unify(冻结)的视野。
-# unify 按自己的 CH 三元组取块(unify.py:207), 所以这里追加 ndl 不会让已有 unified/ 重算或改写。
-# 关掉: 环境变量 KCI_NDL=0。
-NDL = "ndl"
-
-
-def render_channels(doc_dir):
-    """合并渲染用的渠道序列。仅当 raw/ndl 有产物时才追加, 老文档行为完全不变。"""
-    if os.environ.get("KCI_NDL", "1") == "0":
-        return CH
-    if os.path.isdir(os.path.join(doc_dir, "raw", NDL)):
-        return CH + (NDL,)
-    return CH
-
 
 def _box(b):
     bb = b.get("box") or [0, 0, 0, 0]
@@ -138,10 +124,6 @@ def adapt_channel(doc_dir, ch, sizes):
         return pipeline.adapt_mineru(src, sizes, pipeline.mineru_calib_key(src), (rel,)), None, src
     if ch == "dots":
         return pipeline.adapt_dots(src, sizes), None, src
-    if ch == NDL:
-        # NDLOCR-Lite -> raw/ndl/page_N.json: 归一化坐标(0-1)列表, adapt_page_jsons 走免标定分支;
-        # channels.json 里没有 ndl 标定也无害(cal() 退回 identity, 归一化页用不到)
-        return pipeline.adapt_page_jsons(src, sizes, NDL), None, src
     if ch != "paddle":
         # 不再静默兜底成 paddle(旧行为会把拼错的渠道名解析出"看起来正常"的错结果)
         sys.stderr.write("merge_out: 未知渠道 %r, 已跳过(不兜底为 paddle)\n" % ch)
@@ -161,9 +143,7 @@ def merge_doc(doc, doc_dir, sizes=None, in_memory=None):
                 if re.match(r"page_\d+\.jpg$", x):
                     sizes.append(Image.open(os.path.join(pages_dir, x)).size)
     n = len(sizes)
-    render_chs = render_channels(doc_dir)
-    if in_memory is not None and isinstance(in_memory.get(NDL), dict) and NDL not in render_chs:
-        render_chs = render_chs + (NDL,)  # 流水线内存直传: raw/ndl 还没落盘也照样渲染
+    render_chs = CH
     ch_data, ch_md, ch_src = {}, {}, {}
     if in_memory is not None:
         for ch in render_chs:
@@ -198,9 +178,9 @@ def merge_doc(doc, doc_dir, sizes=None, in_memory=None):
                 os.remove(stale)
         except OSError:
             pass
-    # 作证范围严格锁在 CH 三元组: ndl 只做渲染, 不作证。
-    # 原因: mark_crosspage_merge 会遍历传入的全部渠道互相作证, 让 ndl 参与可能新增 xmerge 标记;
-    # 而 unify 会读这些标记 -> 已有 unified/ 就会与"按新代码重算"的结果不一致(隐性回归)。
+    # 作证范围严格锁在 CH 三元组。将来若再接本地渲染渠道, 它只能进 merged/ 的 channels 字段,
+    # 不能进这里: mark_crosspage_merge 会遍历传入的全部渠道互相作证, 多一路就可能新增 xmerge 标记,
+    # 而 unify 会读这些标记 -> 已有 unified/ 与"按新代码重算"的结果不一致(隐性回归)。
     core = {c: v for c, v in ch_data.items() if c in CH}
     pipeline.mark_crosspage_merge(core, sizes)  # 跨页并入标记(跨渠道证据版, 需全渠道在场)
     pipeline.backfill_empty_blocks(core, CH)  # 空块借其他渠道同区域文本回填, 记 text_from
@@ -226,10 +206,9 @@ def merge_doc(doc, doc_dir, sizes=None, in_memory=None):
                 blocks.append(blk)
         blocks = order_blocks(blocks, W)  # 双栏: 栏内 y 序; 单栏: (y,x)
         # merged 数组是 unify(冻结)的唯一输入: 它用这里的块统计行高(line_h)并做渠道分组。
-        # ndl 是行级窄框, 混进来会把行高分布整体拉小、改变段落切分 -> unified 块数变化。
-        # order_blocks 的栏聚类也会被 ndl 的 x 分布带偏(实测 parts 索引整体偏移)。
-        # 因此 merged 只放 CH 三家, 且对这三家**独立排一次序**, 保证与"没有 ndl"时逐字节同序;
-        # ndl 只写进 channels 字段(渲染/查看器用), unify 看不见它。
+        # 所以 merged 只放 CH 三家, 并对这三家**独立排一次序**——行级/窄框渠道混进来会把行高
+        # 分布整体拉小、带偏 order_blocks 的栏聚类, 段落切分与 parts 索引随之变化(隐性回归)。
+        # 其余渠道只写进 channels 字段(渲染/查看器用), unify 看不见。
         core_blocks = order_blocks([b for b in blocks if b["ch"] in CH], W)
         io.open(os.path.join(merged_dir, "page_%d.json" % p), "w", encoding="utf-8").write(json.dumps({
             "doc": doc, "page": p + 1, "w": W, "h": H,

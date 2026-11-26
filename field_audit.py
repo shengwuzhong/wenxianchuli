@@ -293,11 +293,11 @@ def field_statuses(doc, zone):
         s = st.get(kind) or {}
         status = s.get("status") or "not_checked"
         vals = []
-        if prod:
-            vals = [_text(r.get("name") or r.get("text"))
+        if prod and status in ("present", "uncertain"):
+            vals = [_text(r.get("name_model") or r.get("name") or r.get("text"))
                     for r in (prod.get("records") or [])
                     if isinstance(r, dict) and r.get("kind") == kind
-                    and _text(r.get("name") or r.get("text"))]
+                    and _text(r.get("name_model") or r.get("name") or r.get("text"))]
         negative = {}
         if status == "absent_confirmed":
             negative = {
