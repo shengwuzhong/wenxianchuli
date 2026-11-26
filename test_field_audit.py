@@ -4,6 +4,7 @@ import os
 import shutil
 import tempfile
 import unittest
+from unittest import mock
 
 import field_audit as fa
 import workbench_state as wb
@@ -94,18 +95,32 @@ class FieldAuditTest(unittest.TestCase):
         nd = os.path.join(self.z.ner, "fds_extract", "ner_lite", self.doc)
         os.makedirs(nd)
         with open(os.path.join(nd, "ner_lite.json"), "w", encoding="utf-8") as fh:
-            json.dump({"records": [{"kind": "dataset", "name": "数据集A"}]}, fh,
+            json.dump({"records": [{"kind": "dataset", "name_model": "数据集A"}]}, fh,
                       ensure_ascii=False)
+        udir = os.path.join(self.dd, "unified")
+        os.makedirs(udir, exist_ok=True)
+        with open(os.path.join(udir, "page_1.json"), "w", encoding="utf-8") as fh:
+            json.dump({"unified": []}, fh)
+        from metapy.entity import input_fingerprint
+        fingerprint, pages = input_fingerprint(self.doc, self.z.out)
         with open(os.path.join(nd, "ner_lite_audit.json"), "w", encoding="utf-8") as fh:
-            json.dump({"counts": {"errors_network": 0, "dropped_parse_fail": 0}}, fh)
+            json.dump({"counts": {"blocks": 1, "batches": 1, "errors_network": 0,
+                                  "dropped_parse_fail": 0, "dropped_anchor_miss": 0},
+                       "llm_completed": True, "extraction_mode": "rules+llm",
+                       "provenance": {"unified_sha256": fingerprint,
+                                      "unified_pages": pages}}, fh)
         by = {r["id"]: r for r in fa.field_statuses(self.doc, self.z)}
         self.assertEqual("present", by["datasets"]["status"])
         self.assertEqual("数据集A", by["datasets"]["value"])
         self.assertEqual("absent_confirmed", by["funding"]["status"])
         self.assertTrue(by["funding"]["negative"]["method"])
 
+        with open(os.path.join(nd, "ner_lite_audit.json"), encoding="utf-8") as fh:
+            failed_audit = json.load(fh)
+        failed_audit["counts"]["errors_network"] = 2
+        failed_audit["llm_completed"] = False
         with open(os.path.join(nd, "ner_lite_audit.json"), "w", encoding="utf-8") as fh:
-            json.dump({"counts": {"errors_network": 2, "dropped_parse_fail": 0}}, fh)
+            json.dump(failed_audit, fh)
         by = {r["id"]: r for r in fa.field_statuses(self.doc, self.z)}
         self.assertEqual("extraction_failed", by["funding"]["status"])
 
@@ -115,6 +130,57 @@ class FieldAuditTest(unittest.TestCase):
         self.assertEqual(16, s["total"])
         self.assertEqual(5, s["core_total"])
         self.assertGreaterEqual(s["needs_audit"], 1)
+
+    def test_entity_stage_merges_rule_and_llm_to_one_product(self):
+        import stages
+        from metapy import entity
+        self.assertIn("entity", stages.META_IDS)
+        self.assertLess(stages.ORDER.index("entity"), stages.ORDER.index("normalize"))
+        self._write("metadata.json", self._meta())
+        udir = os.path.join(self.dd, "unified")
+        os.makedirs(udir, exist_ok=True)
+        with open(os.path.join(udir, "page_1.json"), "w", encoding="utf-8") as fh:
+            json.dump({"unified": []}, fh)
+        block = {"uid": "u1", "page": 1, "type": "Text", "box": [0, 0, 100, 20],
+                 "text": "統計解析にはSPSS 26.0を用いた。"}
+        with mock.patch.object(entity, "load_body_blocks", return_value=[block]), \
+                mock.patch.object(entity, "_build_body", return_value="本文"):
+            entity.entity_doc(self.doc, self.z.out, ner_root=self.z.ner)
+            st = wb.entity_statuses(self.doc, self.z)
+            self.assertEqual("present", st["software"]["status"])
+            self.assertEqual("not_checked", st["funding"]["status"])
+            llm_product = {"doc": self.doc, "records": [
+                {"kind": "dataset", "name_model": "GenBank", "locations": []}]}
+            llm_audit = {"doc": self.doc, "model": "mock", "nominations": [],
+                         "counts": {"blocks": 1, "batches": 1, "nominations": 0,
+                                    "admitted": 0, "dropped_anchor_miss": 0,
+                                    "dropped_parse_fail": 0, "errors_network": 0}}
+            entity.entity_doc(self.doc, self.z.out, ner_root=self.z.ner,
+                              llm_product=llm_product, llm_audit=llm_audit)
+        product_fp, audit_fp = wb.entity_paths(self.doc, self.z)
+        with open(product_fp, encoding="utf-8") as fh:
+            product = json.load(fh)
+        with open(audit_fp, encoding="utf-8") as fh:
+            audit = json.load(fh)
+        with open(os.path.join(self.dd, "metadata.json"), encoding="utf-8") as fh:
+            metadata = json.load(fh)
+        names = {(r["kind"], r["name_model"]) for r in product["records"]}
+        self.assertEqual({("software", "SPSS"), ("dataset", "GenBank")}, names)
+        self.assertEqual({("software", "SPSS"), ("dataset", "GenBank")},
+                         {(r["kind"], r["name_model"]) for k in ("software", "datasets")
+                          for r in metadata[k]})
+        self.assertTrue(audit["llm_completed"])
+        self.assertEqual("mock", audit["provenance"]["model"])
+        self.assertTrue(audit["provenance"]["unified_sha256"])
+        self.assertTrue(audit["provenance"]["source_commit"])
+        rows = {r["id"]: r for r in fa.field_statuses(self.doc, self.z)}
+        self.assertEqual("GenBank", rows["datasets"]["value"])
+        self.assertEqual("SPSS", rows["software"]["value"])
+        self.assertEqual("absent_confirmed", rows["funding"]["status"])
+        with mock.patch.dict(os.environ, {"KCI_LLM_KEY": "", "KCI_ZJLAB_KEY": ""}):
+            ctx = {"doc": self.doc, "out_root": self.z.out, "log": lambda _s: None}
+            stages._st_ner(ctx)
+        self.assertEqual("not_checked", ctx["ner_status"])
 
 
 if __name__ == "__main__":

@@ -2,9 +2,9 @@
 r"""M6 实体补全层 (--stage entity): 正文(body) + 基金/软件/数据集(规则词典降级, 可空)。
 
 职责(与 ner_lite.py 分工):
-  - ner_lite.py = LLM 提名 + 程序定位(开放词表, 需 KCI_LLM_KEY; 产物落 out_llm_trial/ 侧目录)。
-  - 本模块 = 纯规则 + 闭合词典降级, **不依赖 LLM**, 回灌 metadata.json 的 funding/software/datasets 三键;
-    与 ner_lite 的 LLM 结果互补: LLM 有钥匙时优先, 无钥匙时本模块兜底高置信部分。
+  - ner_lite.py = LLM 提名 + 程序定位(开放词表, 需 KCI_LLM_KEY)。
+  - 本模块 = 纯规则兜底 + 规则/LLM 合并；唯一实体产物仍为 ner_lite.json，并同步 metadata 三键。
+  - 审计记录 unified/commit/prompt/model/时间；旧输入、空输入或部分失败不得据此判“确认无”。
 
 契约:
   ① body: unified 层非 in_ref 页 Text 块按阅读序拼接(剔跨页头/栏外竖条/页眉页脚/页码), 干净纯文本。
@@ -12,11 +12,12 @@ r"""M6 实体补全层 (--stage entity): 正文(body) + 基金/软件/数据集(
      证据闸门同 ner_lite: 每条 entity 带 evidence_span(原文切片), 折叠核对在源块内才收。
   ③ software: 闭合词典(SPSS/R/Stata/Python/AMOS/SAS/MATLAB 等) + 版本号右向外延。
   ④ datasets: 闭合词典(GenBank/PDB/UniProt/NCBI/TCGA/GBIF/Protein Data Bank 等) + 链接外延。
-  ⑤ 三键均可能为空列表; 不碰 unify/m3; 只读 unified, 只写 metadata.json + metadata_audit.json 的 entity 段。
+  ⑤ 三键均可能为空列表; 不碰 unify/m3; 只读 unified, 写唯一实体产物、metadata.json 与审计。
 
 用法: python metadata.py <doc> --stage entity
 """
 import os, re, io, json, datetime, collections, unicodedata
+import glob, hashlib, subprocess
 
 from .common import (_fold, _foldv, load_audit, save_audit, CONTENT_TYPES, STRUCT_TYPES,
                      _is_margin, _content_blocks, _col_of, _col_blocks, _line_h,
@@ -412,39 +413,186 @@ def _dedup(entities):
 
 # ================= 主流程 =================
 
-def entity_doc(doc, out_root):
-    """单篇: body + funding/software/datasets(规则词典) 回灌 metadata.json。"""
+def input_fingerprint(doc, out_root):
+    """当前 unified 的确定性指纹；状态层据此拒绝把旧产物当成本轮结果。"""
+    paths = sorted(glob.glob(os.path.join(out_root, doc, "unified", "page_*.json")))
+    h = hashlib.sha256()
+    for fp in paths:
+        h.update(os.path.basename(fp).encode("utf-8"))
+        with open(fp, "rb") as fh:
+            h.update(fh.read())
+    return h.hexdigest(), len(paths)
+
+
+def entity_product_paths(doc, out_root, ner_root=None):
+    root = ner_root or os.path.join(os.path.dirname(os.path.abspath(out_root)), "out_llm_trial")
+    base = os.path.join(root, "fds_extract", "ner_lite", doc)
+    return os.path.join(base, "ner_lite.json"), os.path.join(base, "ner_lite_audit.json")
+
+
+def _read_json(fp, default=None):
+    try:
+        with io.open(fp, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (IOError, OSError, ValueError):
+        return default
+
+
+def _write_json(fp, obj):
+    tmp = fp + ".tmp"
+    with io.open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(json.dumps(obj, ensure_ascii=False, indent=1))
+    os.replace(tmp, fp)
+
+
+def _source_commit():
+    fallback = r"D:\workbuddy\resources\vendor\PortableGit\cmd\git.exe"
+    git_exe = os.environ.get("GIT_EXE") or (fallback if os.path.isfile(fallback) else "git")
+    try:
+        return subprocess.check_output([git_exe, "rev-parse", "HEAD"], cwd=ROOT,
+                                       stderr=subprocess.DEVNULL, text=True).strip()
+    except Exception:
+        return os.environ.get("SOURCE_COMMIT") or "unknown"
+
+
+def _rule_records(groups):
+    out = []
+    for kind, items in (("funding", groups[0]), ("software", groups[1]),
+                        ("dataset", groups[2])):
+        for e in items:
+            rec = {"kind": kind, "name_model": e["name"], "source": "rule",
+                   "locations": [{"segments": [{"uid": loc.get("uid"), "page": loc.get("page"),
+                                                "slice": loc.get("evidence_span") or ""}]}
+                                 for loc in e.get("locations") or []]}
+            for key in ("agency", "grant_no", "version"):
+                if e.get(key) is not None:
+                    rec[key] = e[key]
+            out.append(rec)
+    return out
+
+
+def _merge_records(rule_records, llm_records):
+    """唯一 Schema: kind/name_model/locations/source；同一名称保留双方证据。"""
+    merged, order = {}, []
+    for original in list(rule_records) + list(llm_records or []):
+        rec = json.loads(json.dumps(original, ensure_ascii=False))
+        rec["name_model"] = rec.get("name_model") or rec.get("name") or rec.get("text") or ""
+        rec.pop("name", None)
+        rec.pop("text", None)
+        rec.setdefault("source", "llm")
+        rec.setdefault("locations", [])
+        key = (rec.get("kind"), rec["name_model"])
+        if key not in merged:
+            rec["sources"] = [rec["source"]]
+            merged[key] = rec
+            order.append(key)
+            continue
+        dst = merged[key]
+        dst["sources"] = sorted(set(dst.get("sources") or [dst.get("source")]) |
+                                {rec["source"]})
+        dst["source"] = "+".join(dst["sources"])
+        seen = {json.dumps(x, ensure_ascii=False, sort_keys=True) for x in dst["locations"]}
+        for loc in rec["locations"]:
+            marker = json.dumps(loc, ensure_ascii=False, sort_keys=True)
+            if marker not in seen:
+                dst["locations"].append(loc)
+                seen.add(marker)
+        for key2 in ("agency", "grant_no", "version"):
+            if dst.get(key2) is None and rec.get(key2) is not None:
+                dst[key2] = rec[key2]
+    return [merged[k] for k in order]
+
+
+def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
+    """生成 body，合并规则与 LLM 到唯一 ner_lite 产物，并同步 metadata。"""
     doc_dir = os.path.join(out_root, doc)
     meta_fp = os.path.join(doc_dir, "metadata.json")
     udir = os.path.join(doc_dir, "unified")
     if not os.path.exists(meta_fp) or not os.path.isdir(udir):
         print("跳过 entity %s: 缺 metadata/unified" % doc)
         return None
-    meta = json.load(io.open(meta_fp, encoding="utf-8"))
+    with io.open(meta_fp, encoding="utf-8") as fh:
+        meta = json.load(fh)
     blocks = load_body_blocks(doc, out_root, types=CONTENT_TYPES | {"Caption"})
-    fblocks = load_body_blocks(doc, out_root, include_ref=True)   # 基金: 谢辞常与文献同页
+    fblocks = load_body_blocks(doc, out_root, include_ref=True)
     body = _build_body(blocks, None, doc, out_root)
     funding = _dedup(_extract_funding(fblocks))
     software = _dedup(_extract_software(blocks))
     datasets = _dedup(_extract_datasets(blocks))
-    meta.update({
-        "doc": doc,
-        "generated": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
-        "body": body,
-        "funding": funding,
-        "software": software,
-        "datasets": datasets,
-    })
-    io.open(meta_fp, "w", encoding="utf-8").write(json.dumps(meta, ensure_ascii=False, indent=1))
-    audit = load_audit(doc_dir)
-    audit["entity"] = {
-        "body_chars": len(body),
-        "funding": len(funding), "software": len(software), "datasets": len(datasets),
-        "source": "regex+dictionary",
-    }
-    save_audit(doc_dir, audit)
-    print("== entity %s == body=%d字 funding=%d software=%d datasets=%d" % (
-        doc, len(body), len(funding), len(software), len(datasets)))
+    product_fp, audit_fp = entity_product_paths(doc, out_root, ner_root)
+    fingerprint, page_count = input_fingerprint(doc, out_root)
+
+    if llm_product is None:
+        old_product = _read_json(product_fp, {})
+        old_audit = _read_json(audit_fp, {})
+        old_hash = (old_audit.get("provenance") or {}).get("unified_sha256")
+        if old_audit.get("extraction_mode") == "rules+llm" and old_hash == fingerprint:
+            # 只回用 LLM 证据；旧规则记录必须随本轮规则结果增删。
+            llm_records = [r for r in old_product.get("records") or []
+                           if "llm" in (r.get("sources") or [r.get("source") or "llm"])]
+            llm_product = dict(old_product, records=llm_records)
+            llm_audit = old_audit
+
+    if llm_audit is None:
+        audit = {"doc": doc, "model": None, "counts": {
+            "blocks": len(blocks), "batches": 0, "nominations": 0, "admitted": 0,
+            "dropped_anchor_miss": 0, "dropped_parse_fail": 0, "errors_network": 0,
+        }, "nominations": [], "extraction_mode": "rules_only"}
+    else:
+        audit = dict(llm_audit)
+        audit["counts"] = dict(llm_audit.get("counts") or {})
+        audit["extraction_mode"] = "rules+llm"
+    c = audit["counts"]
+    for key in ("blocks", "batches", "nominations", "admitted", "dropped_anchor_miss",
+                "dropped_parse_fail", "errors_network"):
+        c[key] = int(c.get(key) or 0)
+    records = _merge_records(_rule_records((funding, software, datasets)),
+                             (llm_product or {}).get("records") or [])
+    c["records"] = len(records)
+    c["locations"] = sum(len(r.get("locations") or []) for r in records)
+    audit["llm_completed"] = bool(llm_audit is not None and c["blocks"] > 0 and c["batches"] > 0
+                                  and not (c["errors_network"] or c["dropped_parse_fail"]
+                                           or c["dropped_anchor_miss"])
+                                  and not audit.get("kept_previous_product"))
+    try:
+        import ner_lite
+        prompt_hash = hashlib.sha256((ner_lite.PROMPT_SYS + ner_lite.PROMPT_BODY).encode("utf-8")).hexdigest()
+    except Exception:
+        prompt_hash = "unavailable"
+    generated = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    audit["provenance"] = {"unified_sha256": fingerprint, "unified_pages": page_count,
+                           "source_commit": _source_commit(), "prompt_sha256": prompt_hash,
+                           "model": audit.get("model"), "generated_utc": generated}
+    product = {"doc": doc, "generated": generated, "input_sha256": fingerprint,
+               "records": records}
+    os.makedirs(os.path.dirname(product_fp), exist_ok=True)
+    _write_json(product_fp, product)
+    _write_json(audit_fp, audit)
+    try:
+        import ner_lite
+        with io.open(os.path.join(os.path.dirname(product_fp), "_audit.html"), "w",
+                     encoding="utf-8") as fh:
+            fh.write(ner_lite.render_html(audit))
+    except Exception:
+        pass
+
+    by_kind = {"funding": [], "software": [], "datasets": []}
+    for rec in records:
+        key = "datasets" if rec["kind"] == "dataset" else rec["kind"]
+        if key in by_kind:
+            by_kind[key].append(rec)
+    meta.update({"doc": doc, "generated": generated, "body": body,
+                 "funding": by_kind["funding"], "software": by_kind["software"],
+                 "datasets": by_kind["datasets"]})
+    _write_json(meta_fp, meta)
+    audit_meta = load_audit(doc_dir)
+    audit_meta["entity"] = {"body_chars": len(body), "funding": len(by_kind["funding"]),
+                            "software": len(by_kind["software"]), "datasets": len(by_kind["datasets"]),
+                            "source": audit["extraction_mode"],
+                            "unified_sha256": fingerprint, "source_commit": audit["provenance"]["source_commit"]}
+    save_audit(doc_dir, audit_meta)
+    print("== entity %s == body=%d字 funding=%d software=%d datasets=%d mode=%s" % (
+        doc, len(body), len(funding), len(software), len(datasets), audit["extraction_mode"]))
     return meta
 
 

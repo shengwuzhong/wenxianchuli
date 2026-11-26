@@ -116,29 +116,66 @@ class EntityStatusTest(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def _write(self, doc, records, counts=None):
+    def _write(self, doc, records, counts=None, llm_completed=True):
         d = os.path.join(self.zone.ner, "fds_extract", "ner_lite", doc)
         os.makedirs(d, exist_ok=True)
+        udir = os.path.join(self.zone.out, doc, "unified")
+        os.makedirs(udir, exist_ok=True)
+        page = os.path.join(udir, "page_1.json")
+        with open(page, "w", encoding="utf-8") as fh:
+            json.dump({"unified": []}, fh)
         with open(os.path.join(d, "ner_lite.json"), "w", encoding="utf-8") as fh:
             json.dump({"doc": doc, "records": records}, fh, ensure_ascii=False)
+        from metapy.entity import input_fingerprint
+        fingerprint, pages = input_fingerprint(doc, self.zone.out)
+        c = {"blocks": 1, "batches": 1, "errors_network": 0,
+             "dropped_parse_fail": 0, "dropped_anchor_miss": 0}
+        c.update(counts or {})
         with open(os.path.join(d, "ner_lite_audit.json"), "w", encoding="utf-8") as fh:
-            json.dump({"doc": doc, "counts": counts or {}}, fh, ensure_ascii=False)
+            json.dump({"doc": doc, "counts": c, "llm_completed": llm_completed,
+                       "extraction_mode": "rules+llm" if llm_completed else "rules_only",
+                       "provenance": {"unified_sha256": fingerprint,
+                                      "unified_pages": pages}}, fh, ensure_ascii=False)
 
     def test_missing_product_is_not_checked(self):
         st = ws.entity_statuses("none", self.zone)
         self.assertTrue(all(v["status"] == "not_checked" for v in st.values()))
 
     def test_present_and_absent(self):
-        self._write("d1", [{"kind": "software", "name": "SPSS"}],
+        self._write("d1", [{"kind": "software", "name_model": "SPSS"}],
                     {"errors_network": 0, "dropped_parse_fail": 0})
         st = ws.entity_statuses("d1", self.zone)
         self.assertEqual(st["software"]["status"], "present")
         self.assertEqual(st["dataset"]["status"], "absent_confirmed")
 
     def test_network_error_is_failed(self):
-        self._write("d2", [], {"errors_network": 1, "dropped_parse_fail": 0})
+        self._write("d2", [], {"errors_network": 1, "dropped_parse_fail": 0},
+                    llm_completed=False)
         st = ws.entity_statuses("d2", self.zone)
         self.assertEqual(st["funding"]["status"], "extraction_failed")
+
+    def test_empty_stale_and_dropped_are_not_absent(self):
+        self._write("empty", [], {"blocks": 0}, llm_completed=False)
+        self.assertEqual(ws.entity_statuses("empty", self.zone)["funding"]["status"],
+                         "not_checked")
+        self._write("stale", [])
+        page = os.path.join(self.zone.out, "stale", "unified", "page_1.json")
+        with open(page, "a", encoding="utf-8") as fh:
+            fh.write(" ")
+        self.assertEqual(ws.entity_statuses("stale", self.zone)["funding"]["status"],
+                         "not_checked")
+        self._write("dropped", [], {"dropped_anchor_miss": 1}, llm_completed=False)
+        self.assertEqual(ws.entity_statuses("dropped", self.zone)["funding"]["status"],
+                         "extraction_failed")
+
+    def test_partial_record_is_uncertain_and_rule_empty_is_not_checked(self):
+        self._write("partial", [{"kind": "software", "name_model": "SPSS"}],
+                    {"errors_network": 1}, llm_completed=False)
+        self.assertEqual(ws.entity_statuses("partial", self.zone)["software"]["status"],
+                         "uncertain")
+        self._write("rules", [], llm_completed=False)
+        self.assertEqual(ws.entity_statuses("rules", self.zone)["funding"]["status"],
+                         "not_checked")
 
 
 if __name__ == "__main__":
