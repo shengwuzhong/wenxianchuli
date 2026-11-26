@@ -557,9 +557,18 @@ def front_doc(doc, out_root):
         # 含强机构词(Department/University/School/Center 等)即归机构, 不再要求无逗号。
         _en_affil_strong = (_hangul_ratio(s) < 0.2 and _japanese_ratio(s) < 0.1
                             and bool(EN_AFFIL_STRONG.search(s)))
+        # (2026-11-26 T-20261126-AFFIL-MAP) 土木学会式机构行: '^{1} 正会員 工修 東京電力(株) 工務部（〒…）'
+        # —— 公司名不含大学/研究所等头词(旧 _jp_affil 判否), 但"上标 + 会员身份"是明确机构行标志;
+        # 5 行里只有含"大学"的第 5 行入区, 其余 4 位作者全被挂到第 5 作者单位(01277 实证)。
+        _sup_affil = False
+        if re.match(u"^\\$?\\s*\\^\\{", s) or re.match(u"^<sup>", s):
+            _ap = _affil_pieces(s)
+            _sup_affil = bool(_ap) and bool(_ap[0][0]) and bool(
+                re.match(u"^(?:正会員|学生会員|学生員|非会員|会員|名誉会員|特別会員|工博|工修|博（|修（)", _ap[0][1]))
         if (re.fullmatch(u"[\\(（].+[\\)）]", s) and (AFFIL_HEAD.search(s) or JP_AFFIL_HEAD.search(s))) or \
            _jp_affil or \
            _en_affil_strong or \
+           _sup_affil or \
            ((_hangul_ratio(s) < 0.2 and _japanese_ratio(s) < 0.1) and (AFFIL_HEAD.search(s) or JP_AFFIL_HEAD.search(s)) and "," not in s):
             _push_affil_line(s)
             continue
