@@ -1,0 +1,27 @@
+diff --git a/pipeline.py b/pipeline.py
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -503,10 +503,11 @@
+     _chain_fails = []
+     try:
+         from metapy import (m3_doc, refs_doc, frefs_doc, front_doc,
+-                            abstract_doc, issue_doc, cspan_doc)
++                            abstract_doc, issue_doc, cspan_doc, entity_doc)
+         for _name, _fn in ((u"m3", m3_doc), (u"refs", refs_doc), (u"frefs", frefs_doc),
+                            (u"front", front_doc), (u"abs", abstract_doc),
+-                           (u"issue", issue_doc), (u"cspan", cspan_doc)):
++                           (u"issue", issue_doc), (u"cspan", cspan_doc),
++                           (u"entity", entity_doc)):
+             try:
+                 _fn(doc, _out_root)
+                 log(u"⑥ 元数据 %s 完成" % _name)
+@@ -541,7 +542,8 @@
+             _model = _nl.make_model(_llm_cfg)
+             _product, _audit = _nl.run_doc(doc, _model, echo=lambda s: log(u"  ner_lite| %s" % s),
+                                            out_root=_out_root)
+-            _nl.write_outputs(doc, _product, _audit, dst=_ner_root)
++            entity_doc(doc, _out_root, ner_root=_ner_root,
++                       llm_product=_product, llm_audit=_audit)
+             log(u"⑥ ner_lite: 提名 %d 准入 %d 记录 %d" % (
+                 _audit["counts"]["nominations"], _audit["counts"]["admitted"],
+                 _audit["counts"]["records"]))

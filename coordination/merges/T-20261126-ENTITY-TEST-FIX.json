@@ -1,0 +1,13 @@
+{
+ "task": "T-20261126-ENTITY-TEST-FIX",
+ "tool": "workbuddy",
+ "merge_commit": "a82a10e",
+ "tag": "entity-chain-2026-11-26",
+ "merged_at": "2026-11-26T13:20:00+08:00",
+ "feature_commits": [
+  "bc29d49",
+  "57948e4"
+ ],
+ "review": "Integrator 复核: 提交存在、测试复跑、补丁可应用",
+ "verification": "14 模块 unittest: Ran 196, OK (skipped=30), 0 失败 0 错误; 含 test_accounts_are_assignable 的本地状态依赖修复; 含 P0 自动链补丁 smoke(52_230725)"
+}

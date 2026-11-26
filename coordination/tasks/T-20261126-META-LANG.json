@@ -1,0 +1,43 @@
+{
+ "id": "T-20261126-META-LANG",
+ "title": "抽取层主项/补充分离: 英文不顶替 abstract/title_en, 推定词不占 keywords, 摘要起点排除地址",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "review",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/common.py",
+  "metapy/front.py",
+  "metapy/abs.py",
+  "metapy/doc_quality.py",
+  "metapy/ja_keywords.py",
+  "qc.py",
+  "viewer.py",
+  "test_meta_language.py",
+  "test_viewer_entity.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-NER-P2",
+ "base_commit": "bc29d49",
+ "acceptance": [
+  "英文摘要不写进 abstract",
+  "auto 推定词不进 keywords",
+  "title_en 不收作者行/地址/公式/引文",
+  "abstract_en 起点不收地址/通讯行",
+  "单测全绿"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-11-26T04:53:16+00:00",
+ "updated_at": "2026-11-26T04:53:46+00:00"
+}

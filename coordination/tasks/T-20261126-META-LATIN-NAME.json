@@ -1,0 +1,40 @@
+{
+ "id": "T-20261126-META-LATIN-NAME",
+ "title": "修拉丁长姓名被拆名(20字上限) + 首页正文目次误判目录页 + 机构上标LaTeX残留",
+ "priority": "P2",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/doc_quality.py",
+  "metapy/front.py",
+  "golden/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-UPSTREAM-PORT",
+ "base_commit": "main",
+ "acceptance": [
+  "00170 作者合成一位 Apichaya Lilavanichakul",
+  "全库 873 篇作者回退扫描无机构粘连(仅两段式放宽)",
+  "golden 15 篇零差异",
+  "unittest 168 通过",
+  "47 篇回刷 QC 红单 41->39"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-26T02:32:25+00:00",
+ "updated_at": "2026-11-26T13:20:00+08:00",
+ "merged_in": "a82a10e",
+ "merged_at": "2026-11-26T13:20:00+08:00",
+ "note": "2026-11-26 经 Integrator 合并进实体链(a82a10e)。"
+}

@@ -1,0 +1,119 @@
+--- a/ner_lite.py
++++ b/ner_lite.py
+@@ -49,12 +49,31 @@
+ BATCH_CHARS = 8000
+ KINDS = ("funding", "software", "dataset")
+ 
+-PROMPT_SYS = u"你是文献实体提名器。只输出 JSON。"
+-PROMPT_BODY = (u"아래 텍스트에서 연구 지원(펀딩)의 기관·사업·과제명, 연구에 사용된 소프트웨어명, "
+-               u"과학 데이터셋·자료집명을 모두 찾아라.\n"
+-               u"규칙: 원문에 있는 명칭만; 원문을 그대로 복사(한 글자도 바꾸거나 고치지 말 것); "
+-               u"없으면 빈 배열; 설명·번호·코드블록 금지.\n"
+-               u"출력 형식: [{\"kind\":\"funding|software|dataset\",\"name\":\"...\"}]\n\n[텍스트]\n")
++PROMPT_SYS = u"あなたは日本語文献の実体抽出器です。JSON だけを出力してください。"
++PROMPT_BODY = (u"以下の本文から、本研究で実際に使用された研究資金・ソフトウェア・科学データセットを抽出してください。\n"
++               u"種別: funding=助成機関・事業・課題, software=研究用ソフトウェア/ライブラリ, "
++               u"dataset=科学データセット/データリポジトリ。\n"
++               u"原文の名称を一字も変えずにコピーし、参考文献の言及・ICD/DSM 等の分類・"
++               u"CiNii/NDL Search 等の文献検索サービスは除いてください。なければ []。\n"
++               u"正例: 『統計解析には SPSS 26 を用いた』→ "
++               u"[{\"kind\":\"software\",\"name\":\"SPSS\"}]\n"
++               u"負例: 『先行研究（田中 2020）では SPSS を使用』→ []\n"
++               u"出力スキーマ: [{\"kind\":\"funding|software|dataset\",\"name\":\"...\"}]。"
++               u"説明・Markdown・追加キーは禁止。\n\n[本文]\n")
++NOMINATION_SCHEMA = {
++    "type": "array",
++    "items": {"type": "object", "additionalProperties": False,
++              "required": ["kind", "name"],
++              "properties": {"kind": {"enum": list(KINDS)},
++                             "name": {"type": "string", "minLength": 1}}},
++}
++
++
++def valid_nomination(item):
++    """供应商无关的 JSON Schema 最小校验；额外键与模板占位值一并拒绝。"""
++    return (isinstance(item, dict) and set(item) == {"kind", "name"}
++            and item.get("kind") in KINDS and isinstance(item.get("name"), str)
++            and bool(item["name"].strip()))
+ 
+ # 批注词典 v1(闭合, 追加制): lint 断言产物中的批注/枚举值全部来自本表
+ GLOSSARY = {
+@@ -207,12 +226,27 @@
+         i = txt.find("[")
+         if i >= 0:
+             arr, _ = dec.raw_decode(txt, i)
+-            if isinstance(arr, list):
+-                return [x for x in arr if isinstance(x, dict)], True
++            if isinstance(arr, list) and all(valid_nomination(x) for x in arr):
++                return arr, True
+     except Exception:
+         pass
+     objs = _json_objs(txt)
+-    return objs, bool(objs)
++    return objs, bool(objs) and all(valid_nomination(x) for x in objs)
++
++
++def _call_batch(model, prompt, cfg):
++    """网络或 Schema 失败时每批最多重试一次；返回 items/error/额外调用次数。"""
++    error = None
++    for attempt in range(2):
++        try:
++            resp = model(prompt, cfg)
++            items, ok = parse_nominations(resp)
++            if ok:
++                return items, None, attempt
++            error = ("parse", resp)
++        except Exception as e:
++            error = ("network", e)
++    return [], error, 1
+ 
+ 
+ def _ssl_ctx():
+@@ -305,23 +339,24 @@
+         batches.append(cur)
+ 
+     nominations = []
+-    n_err_net = 0
++    n_err_net = n_retries = succeeded_blocks = failed_batches = 0
+     for bi, idxs in enumerate(batches):
+         btxt = "\n\n".join(blocks[i]["text"] for i in idxs)
+         bf_start = tbl.ranges[idxs[0]][0]
+         bf_end = tbl.ranges[idxs[-1]][1]
+         batch_folded = tbl.folded[bf_start:bf_end]
+-        try:
+-            resp = model(PROMPT_BODY + btxt, cfg)
+-        except Exception as e:
+-            n_err_net += 1
+-            echo(u"  batch %d 网络错误: %s" % (bi, str(e)[:100]))
++        items, error, retries = _call_batch(model, PROMPT_BODY + btxt, cfg)
++        n_retries += retries
++        if error:
++            failed_batches += 1
++            if error[0] == "network":
++                n_err_net += 1
++                echo(u"  batch %d 网络错误(重试后): %s" % (bi, str(error[1])[:100]))
++            else:
++                nominations.append({"batch": bi, "raw": (error[1] or "")[:200],
++                                    "verdict": "dropped", "drop_reason": "parse_fail"})
+             continue
+-        items, ok = parse_nominations(resp)
+-        if not ok:
+-            nominations.append({"batch": bi, "raw": (resp or "")[:200],
+-                                "verdict": "dropped", "drop_reason": "parse_fail"})
+-            continue
++        succeeded_blocks += len(idxs)
+         for it in items:
+             k = str(it.get("kind") or "").strip()
+             n = str(it.get("name") or "").strip()
+@@ -403,6 +438,11 @@
+     audit = {"doc": doc, "model": getattr(model, "model_name", None),
+              "generated": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
+              "counts": {"blocks": len(blocks), "batches": len(batches),
++                        "blocks_succeeded": succeeded_blocks,
++                        "batches_succeeded": len(batches) - failed_batches,
++                        "batches_failed": failed_batches, "batch_retries": n_retries,
++                        "input_chars": sum(len(b["text"]) for b in blocks),
++                        "input_coverage": round(succeeded_blocks / float(len(blocks)), 4) if blocks else 0.0,
+                         "nominations": len(nominations), "admitted": n_admit,
+                         "dropped_anchor_miss": sum(1 for n in nominations if n.get("drop_reason") == "anchor_miss"),
+                         "dropped_parse_fail": sum(1 for n in nominations if n.get("drop_reason") == "parse_fail"),

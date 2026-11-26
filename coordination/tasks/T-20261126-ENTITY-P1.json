@@ -1,0 +1,39 @@
+{
+ "id": "T-20261126-ENTITY-P1",
+ "title": "P1 三类实体确定性边界与归并修复",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/entity.py",
+  "test_field_audit.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-ENTITY-P1",
+ "base_commit": "main",
+ "acceptance": [
+  "同句全部课题号保留",
+  "整数及多版本软件保留",
+  "分类标准和文献检索平台不误作数据集",
+  "大小写空白变体归并",
+  "定向及标准回归通过"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-26T04:12:10+00:00",
+ "updated_at": "2026-11-26T13:20:00+08:00",
+ "merged_in": "a82a10e",
+ "merged_at": "2026-11-26T13:20:00+08:00",
+ "note": "2026-11-26 经 Integrator 合并进实体链(a82a10e)。"
+}

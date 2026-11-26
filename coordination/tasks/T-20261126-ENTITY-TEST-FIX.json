@@ -1,0 +1,37 @@
+{
+ "id": "T-20261126-ENTITY-TEST-FIX",
+ "title": "P0/P1 实体重构回归测试修复",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "test_stages_optional.py",
+  "test_ner_paths.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-ENTITY-TEST-FIX",
+ "base_commit": "main",
+ "acceptance": [
+  "缺key断言not_checked并注明与失败区别",
+  "entity_doc收到ctx.ner_root",
+  "指定14个测试模块0失败"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-26T04:32:00+00:00",
+ "updated_at": "2026-11-26T13:20:00+08:00",
+ "merged_in": "a82a10e",
+ "merged_at": "2026-11-26T13:20:00+08:00",
+ "note": "2026-11-26 经 Integrator 合并进实体链(a82a10e)。"
+}

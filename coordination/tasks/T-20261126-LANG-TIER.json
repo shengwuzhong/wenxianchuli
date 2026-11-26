@@ -1,0 +1,37 @@
+{
+ "id": "T-20261126-LANG-TIER",
+ "title": "查看器主项/补充分离: 英文不再顶替日文摘要与关键词",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "viewer.py",
+  "test_viewer_entity.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-VIEWER-ENTITY",
+ "base_commit": "a511f5f",
+ "acceptance": [
+  "英文摘要只出现在补充组",
+  "auto 关键词标推定词不进主行",
+  "英文题名降为补充行"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-26T03:13:04+00:00",
+ "updated_at": "2026-11-26T13:20:00+08:00",
+ "merged_in": "a82a10e",
+ "merged_at": "2026-11-26T13:20:00+08:00",
+ "note": "2026-11-26 经 Integrator 合并进实体链(a82a10e)。"
+}

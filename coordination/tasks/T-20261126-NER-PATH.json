@@ -1,0 +1,40 @@
+{
+ "id": "T-20261126-NER-PATH",
+ "title": "ner_lite 产物路径统一: qc/gui/entview/viewer 四处硬编码收口",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "qc.py",
+  "gui.py",
+  "entview.py",
+  "viewer.py",
+  "test_viewer_entity.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-VIEWER-ENTITY",
+ "base_commit": "8316680",
+ "acceptance": [
+  "嵌套/扁平两布局四处一致",
+  "GUI不再误报未跑",
+  "实体矩阵显示扁平布局产物"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-26T02:47:58+00:00",
+ "updated_at": "2026-11-26T13:20:00+08:00",
+ "merged_in": "a82a10e",
+ "merged_at": "2026-11-26T13:20:00+08:00",
+ "note": "2026-11-26 经 Integrator 合并进实体链(a82a10e)。"
+}
