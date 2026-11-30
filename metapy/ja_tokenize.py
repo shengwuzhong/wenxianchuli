@@ -22,6 +22,11 @@ _WARNED = set()
 _FAILURE = None
 _MAX_INPUT_BYTES = 40000  # Safely below Sudachi's UTF-8 input limit.
 
+# 熔断器: 单次失败只在「本次调用」降级, 首选后端仍保持首选;
+# 连续失败达到上限才永久降级整进程。否则一篇异常文档会静默拖垮其后全部文档。
+_BREAKER_LIMIT = 3
+_CONSECUTIVE_FAILURES = 0
+
 
 class TokenizerUnavailable(RuntimeError):
     """A requested morphology backend cannot be used."""
@@ -34,7 +39,7 @@ def configure(backend="auto", mode="C", require_morphology=False):
     diagnostics reports requested and effective modes separately.
     """
     global _TOKENIZER, _DICTIONARY, _BACKEND, _REQUESTED, _DEFAULT_MODE
-    global _REQUIRE_MORPHOLOGY, _ERRORS, _WARNED, _FAILURE
+    global _REQUIRE_MORPHOLOGY, _ERRORS, _WARNED, _FAILURE, _CONSECUTIVE_FAILURES
     if backend not in ("auto", "sudachi", "janome", "regex"):
         raise ValueError("backend must be auto, sudachi, janome or regex")
     mode = _validate_mode(mode)
@@ -42,6 +47,7 @@ def configure(backend="auto", mode="C", require_morphology=False):
     _REQUESTED, _DEFAULT_MODE = backend, mode
     _REQUIRE_MORPHOLOGY = bool(require_morphology)
     _ERRORS, _WARNED, _FAILURE = [], set(), None
+    _CONSECUTIVE_FAILURES = 0
 
 
 def _validate_mode(mode):
@@ -244,8 +250,34 @@ def _aligned(rows, text):
         raise ValueError("Tokenizer did not preserve all original input")
 
 
+def _tokenize_once(b, text, mode):
+    """One backend over the whole input; a result never mixes backends."""
+    out, previous_forced = [], False
+    for start, end, forced in _chunk_spans(text):
+        chunk = text[start:end]
+        rows = (_tokenize_sudachi(chunk, mode) if b == "sudachi" else
+                _tokenize_janome(chunk) if b == "janome" else _tokenize_regex(chunk))
+        _aligned(rows, chunk)
+        for t in rows:
+            t["boundary_forced"] = bool((previous_forced and t["start"] == 0)
+                                        or (forced and t["end"] == len(chunk)))
+            t["start"] += start
+            t["end"] += start
+        out.extend(rows)
+        previous_forced = forced
+    _aligned(out, text)
+    return out
+
+
 def tokenize(text, mode=None):
-    """Token list with identical schema on every backend; supports long input."""
+    """Token list with identical schema on every backend; supports long input.
+
+    A backend failure is contained to the current call: it retries once on the
+    next available backend (a single result still never mixes backends), but the
+    preferred backend remains preferred for the next call. Only after
+    _BREAKER_LIMIT consecutive failures is the process permanently demoted.
+    """
+    global _CONSECUTIVE_FAILURES, _TOKENIZER, _DICTIONARY, _BACKEND, _FAILURE
     text = "" if text is None else text
     if not isinstance(text, str):
         raise TypeError("text must be str or None")
@@ -255,28 +287,25 @@ def tokenize(text, mode=None):
     while True:
         b = backend()
         try:
-            out, previous_forced = [], False
-            for start, end, forced in _chunk_spans(text):
-                chunk = text[start:end]
-                rows = (_tokenize_sudachi(chunk, mode) if b == "sudachi" else
-                        _tokenize_janome(chunk) if b == "janome" else _tokenize_regex(chunk))
-                _aligned(rows, chunk)
-                for t in rows:
-                    t["boundary_forced"] = bool((previous_forced and t["start"] == 0)
-                                                or (forced and t["end"] == len(chunk)))
-                    t["start"] += start
-                    t["end"] += start
-                out.extend(rows)
-                previous_forced = forced
-            _aligned(out, text)
+            out = _tokenize_once(b, text, mode)
+            _CONSECUTIVE_FAILURES = 0
             return out
         except Exception as exc:
             _ERRORS.append({"backend": b, "phase": "tokenize",
                             "type": type(exc).__name__, "message": str(exc)})
             if _REQUESTED != "auto" or b == "regex":
                 raise TokenizerUnavailable("%s tokenization failed: %s" % (b, exc)) from exc
-            # Retry the entire input, so one result never mixes morphology backends.
-            _initialize(["janome", "regex"] if b == "sudachi" else ["regex"])
+            _CONSECUTIVE_FAILURES += 1
+            fallbacks = ["janome", "regex"] if b == "sudachi" else ["regex"]
+            if _CONSECUTIVE_FAILURES >= _BREAKER_LIMIT:
+                _initialize(fallbacks)          # 熔断: 永久降级整进程
+                continue
+            saved = (_TOKENIZER, _DICTIONARY, _BACKEND, _FAILURE)
+            try:
+                _initialize(fallbacks)          # 仅本次调用降级
+                return _tokenize_once(backend(), text, mode)
+            finally:
+                _TOKENIZER, _DICTIONARY, _BACKEND, _FAILURE = saved
 
 
 def split_sentences(text):

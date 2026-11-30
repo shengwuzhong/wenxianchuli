@@ -220,5 +220,52 @@ class ZeroWidthTokenTest(unittest.TestCase):
         ja._aligned(ok[:1] + [zero] + ok[1:], "文献。")
 
 
+class BreakerTest(unittest.TestCase):
+    """熔断: 单次失败不得永久拖垮进程, 连续失败才降级。"""
+
+    def setUp(self):
+        ja.configure()
+
+    def tearDown(self):
+        ja.configure()
+
+    def _requires_sudachi(self):
+        try:
+            if ja.backend() != "sudachi":
+                self.skipTest("sudachi unavailable")
+        except ja.TokenizerUnavailable as exc:
+            self.skipTest(str(exc))
+
+    def test_single_failure_keeps_preferred_backend(self):
+        self._requires_sudachi()
+        with mock.patch.object(ja, "_tokenize_sudachi",
+                               side_effect=RuntimeError("transient")), \
+                mock.patch("warnings.warn"):
+            tokens = ja.tokenize("日本語の文献。")
+        self.assertTrue(tokens)                       # 本次调用仍拿到结果
+        self.assertNotEqual({t["backend"] for t in tokens}, {"sudachi"})
+        self.assertEqual(ja.backend(), "sudachi")      # 首选后端未被永久降级
+        self.assertEqual(ja._CONSECUTIVE_FAILURES, 1)
+
+    def test_consecutive_failures_demote_process(self):
+        self._requires_sudachi()
+        with mock.patch.object(ja, "_tokenize_sudachi",
+                               side_effect=RuntimeError("persistent")), \
+                mock.patch("warnings.warn"):
+            for _ in range(ja._BREAKER_LIMIT):
+                ja.tokenize("日本語の文献。")
+        self.assertNotEqual(ja.backend(), "sudachi")   # 达到上限后才永久降级
+
+    def test_success_resets_failure_counter(self):
+        self._requires_sudachi()
+        with mock.patch.object(ja, "_tokenize_sudachi",
+                               side_effect=RuntimeError("transient")), \
+                mock.patch("warnings.warn"):
+            ja.tokenize("日本語の文献。")
+        self.assertEqual(ja._CONSECUTIVE_FAILURES, 1)
+        ja.tokenize("日本語の文献。")                   # 正常一次
+        self.assertEqual(ja._CONSECUTIVE_FAILURES, 0)
+
+
 if __name__ == "__main__":
     unittest.main()

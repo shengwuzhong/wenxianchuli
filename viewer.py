@@ -2196,6 +2196,19 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
                                      dot() + '<span class="mauto">%s</span> <b>%s %d 个</b> '
                                      % (u"补充", L["keywords"], len(kws))
                                      + esc(", ".join(kws)[:200]))))
+    # 2026-11-30: 降级后端下推定词会为空(旧正则曾把整句当名词), 显式说明原因,
+    # 避免页面看起来像"抽取失败"。仅在本机无形态素后端时出现。
+    if kw_auto and not kw_auto_list:
+        try:
+            from metapy import ja_tokenize as _jt
+            _degraded = bool(_jt.diagnostics().get("degraded"))
+        except Exception:
+            _degraded = False
+        if _degraded:
+            grp.append(("关键词补充", row("supp", None,
+                                         dot() + '<span class="mauto">%s</span> <b>%s</b> '
+                                         % (u"未安装日文分词库", L["keywords"])
+                                         + esc(u"推定词已关闭; 安装 sudachipy 后自动恢复"))))
     if kws_en:
         # 级别仍用 mid(保持行可点击定位的既有形态), 层次靠"关键词补充"组 + 补充徽标表达
         grp.append(("关键词补充", row("mid", _uid(_kw_raw(True) or ", ".join(kws_en),
