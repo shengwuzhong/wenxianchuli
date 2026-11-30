@@ -1628,6 +1628,61 @@ class JapaneseMetadataTest(unittest.TestCase):
         self.assertEqual(r["pages"], "547-554")
 
 
+class VolumeSourceAuditTest(unittest.TestCase):
+    """T-20261130-JP-AUDIT: 卷号必须可追溯 —— volume_source / volume_conflict。
+
+    没有这两个键时, 卷号错了也无从判断「证据被清洗」还是「规则没命中」;
+    132 篇把期当卷里有 52 篇 journal 已净、只剩一个错值, 就是这种静默状态。
+    """
+
+    @staticmethod
+    def _audit(src, npages=1):
+        from metapy import issue
+        res = issue.extract(src, npages, set())
+        return res, res["_audit"]
+
+    def test_every_result_carries_the_two_keys(self):
+        # 下游(field_audit/review_today)按固定键读, 缺键会让报表静默变空
+        for src in ([(0, "h", u"化学と教育 49巻10号", "header")],
+                    [(0, "t", u"本文だけ。", "text")]):
+            _res, a = self._audit(src)
+            self.assertIn("volume_source", a)
+            self.assertIn("volume_conflict", a)
+
+    def test_kanji_volume_is_header_kugou(self):
+        _res, a = self._audit([(0, "h", u"化学と教育 49巻10号 (2001年)", "header")])
+        self.assertEqual(a["volume_source"], "header_kugou")
+        self.assertIsNone(a["volume_conflict"])
+
+    def test_tongkwan_number_is_header_kugou(self):
+        # 通巻号当卷是合法的卷号来源, 不能算 issue_fallback(活断層研究 63号)
+        _res, a = self._audit([(0, "h", u"活断層研究 63号 1~17 2025", "header")])
+        self.assertEqual(a["volume_source"], "header_kugou")
+
+    def test_body_bare_number_is_issue_fallback(self):
+        # 正文裸「2号」投进卷 = 用期号顶替, 必须标出来(见 00525 一族)
+        _res, a = self._audit([(0, "t", u"本法令は2号に基づく。", "text")])
+        self.assertEqual(a["volume_source"], "issue_fallback")
+
+    def test_doi_only_volume_is_doi(self):
+        _res, a = self._audit([(0, "t", "Doi:10.14889/jpros.5.2_55", "text")])
+        self.assertEqual(a["volume_source"], "doi")
+
+    def test_no_volume_is_none(self):
+        _res, a = self._audit([(0, "t", u"本文だけ。", "text")])
+        self.assertEqual(a["volume_source"], "none")
+        self.assertIsNone(a["volume_conflict"])
+
+    def test_conflict_records_the_printed_volume(self):
+        # 页眉 3 页印 Vol.42, 末页印「40巻」: 写出 42, 冲突要记原文的 40
+        src = [(0, "h", "Vol. 42 No. 2", "header"),
+               (1, "h", "Vol. 42 No. 2", "header"),
+               (2, "h", u"40巻 2号", "header")]
+        res, a = self._audit(src, 3)
+        self.assertEqual(res["volume"]["value"], 42)
+        self.assertEqual(a["volume_conflict"], 40)
+
+
 class JapaneseCitationResolveTest(unittest.TestCase):
     def test_ibid_and_author_year(self):
         from metapy.cite_resolve import resolve_citations

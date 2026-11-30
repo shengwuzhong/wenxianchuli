@@ -435,11 +435,20 @@ def extract(source, n_pages, excluded_folds):
     year_hdr = {}
     year_txt = {}
     tongkwan, bmc_art = [], []
+    # 2026-11-30[JP-AUDIT] 卷号可追溯性: 按「证据形态」记账, 不按块 kind —— 结构标注会把
+    # 刊头线标成 text, 用 kind 记会把真刊头记成正文。三类证据互斥优先:
+    #   vol_shape = 卷号形态(「N巻」「Vol.N」「권/집」「卷.期:」「卷(年)」)  → header_kugou
+    #   vol_go    = 只由「N号」投进卷(通巻号)                          → header_kugou / issue_fallback
+    #   vol_doi   = 只由 DOI 派生                                       → doi
+    vol_shape, vol_go, vol_doi, vol_on_hdr, vol_juan = set(), set(), set(), set(), {}
     for row in source:
         page, uid, s = row[0], row[1], row[2]
         kind = row[3] if len(row) > 3 else ""
         if len(_fold(s)) > 130:
             continue   # 正文粘入的误标长行
+        # 刊头行判定提前: 下面各条卷号正则都要按它记账(原来在 500 行后才算)
+        hdr_line = kind != "text" or _looks_like_hdr(s)
+        has_kanji_vol = hdr_line and bool(_JP_VOL_BARE.search(s))
         for y in _header_year(s, kind):
             _add(year_hdr, y, page)
         if page <= 1 and kind == "text":
@@ -468,10 +477,15 @@ def extract(source, n_pages, excluded_folds):
         # 卷(三组)/期(통권 旁路)
         for m in _KWAN.finditer(s):
             _add(vol_kwan, int(m.group(1)), page)
+            vol_shape.add(int(m.group(1)))
         for m in _JIP.finditer(s):
             _add(vol_jip, int(m.group(1)), page)
+            vol_shape.add(int(m.group(1)))
         for m in _VOLEN.finditer(s):
             _add(vol_vol, int(m.group(1)), page)
+            vol_shape.add(int(m.group(1)))
+            if hdr_line:
+                vol_on_hdr.add(int(m.group(1)))
         for m in _HO.finditer(s):
             if "통권" in s[max(0, m.start() - 3):m.start()]:
                 continue
@@ -486,6 +500,7 @@ def extract(source, n_pages, excluded_folds):
         for m in _BMC.finditer(s):
             if int(m.group(2)) < 999:
                 _add(vol_vol, int(m.group(2)), page)
+                vol_shape.add(int(m.group(2)))
             _add(year, int(m.group(1)), page)
             bmc_art.append({"value": int(m.group(3)), "page": page})
         # 日文/国际期刊裸卷号: 括号年后紧跟的裸数字(「(2023) 52, gkk.230302」的 52)
@@ -493,35 +508,40 @@ def extract(source, n_pages, excluded_folds):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
         # 日文页眉「刊名 卷: 页区间」卷号(「脳卒中 40: 343-349」的 40)
         for m in _COLON_VOL.finditer(s):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
         # 日文页眉「刊名 年, 卷 (期)」卷号+期号(「診断病理 2025, 42 (2)」)
         for m in _COMMA_VOL.finditer(s):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
         # 英文页脚「24.4: 257-264」= 卷24 期4
         for m in _VOL_DOT_ISSUE.finditer(s):
             v, iss = int(m.group(1)), int(m.group(2))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
             if 1 <= iss <= 999:
                 _add(issue, iss, page)
         # 「刊名 63 (2019)」= 卷63。守卫: 前面是 No./号/期/第 时那是期号
         # (「Vol. 92 No. 1 (2018)」的 1 曾被当成卷, 00122 实证)。
         for m in _VOL_PAREN_YEAR.finditer(s):
             pre = s[:m.start()]
-            if re.search(u"(?:[Nn]o\.?|号|期|第)\s*$", pre):
+            if re.search(u"(?:[Nn]o\\.?|号|期|第)\\s*$", pre):
                 continue
             # 页区间尾巴「308–311 (2011)」「1-6 (2018)」: 311/6 是页码不是卷
-            if re.search(u"[-–—~～,，]\s*$", pre):
+            if re.search(u"[-–—~～,，]\\s*$", pre):
                 continue
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
         for m in _PAREN_ISSUE.finditer(s):
             v = int(m.group(1))
             if 1 <= v <= 999:
@@ -534,13 +554,14 @@ def extract(source, n_pages, excluded_folds):
         # 页脚缺的篇会因此和真卷号抢票。用 kind != "text" 而不是 kind in ("header",
         # "footer"): 首页刊头行标的是 "top"(issue_doc 对 p==0 上方 12% 的 STRUCT 块),
         # 排掉它会丢掉大量真刊头; kind 为空的老 source(3 元组调用方) 保持旧行为。
-        hdr_line = kind != "text" or _looks_like_hdr(s)
-        has_kanji_vol = hdr_line and bool(_JP_VOL_BARE.search(s))
         if hdr_line:
             for m in _JP_VOL_BARE.finditer(s):      # 含「第N巻」与裸「N巻」
                 v = int(m.group(1))
                 if 1 <= v <= 999:
                     _add(vol_vol, v, page)
+                    _add(vol_juan, v, page)        # 最强证据: 原文写的是「N巻」
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
         if has_kanji_vol:
             for m in _JP_ISSUE_RANGE.finditer(s):     # 合期「第1・2 号」取首号
                 v = int(m.group(1))
@@ -574,6 +595,9 @@ def extract(source, n_pages, excluded_folds):
                     _add(issue, v, page)
                 else:
                     _add(vol_vol, v, page)
+                    vol_go.add(v)               # 只由「N号」得到的卷号, 审计要标出来
+                    if hdr_line:
+                        vol_on_hdr.add(v)
         # 页
         for m in _PP.finditer(s):
             a, b = int(m.group(1)), int(m.group(2))
@@ -588,8 +612,10 @@ def extract(source, n_pages, excluded_folds):
             for m in _DOI_YV.finditer(s):
                 _add(year, int(m.group(1)), page)
                 _add(vol_vol, int(m.group(2)), page)
+                vol_doi.add(int(m.group(2)))
             for m in _DOI_VIY.finditer(s):
                 _add(vol_vol, int(m.group(1)), page)
+                vol_doi.add(int(m.group(1)))
                 _add(issue, int(m.group(2)), page)
                 _add(year, int(m.group(3)), page)
             # J-STAGE 型 DOI(刊名缩写.卷.期_首页) 与 DOI 前缀→刊名(日文期刊页眉只有拉丁名时兜底)
@@ -602,6 +628,7 @@ def extract(source, n_pages, excluded_folds):
                     v, iss = int(m.group(1)), int(m.group(2))
                     if 1 <= v <= 999:
                         _add(vol_vol, v, page)
+                        vol_doi.add(v)
                     if 1 <= iss <= 999:
                         _add(issue, iss, page)
     # —— 定 winners ——
@@ -650,6 +677,24 @@ def extract(source, n_pages, excluded_folds):
     if i_w is not None and vol_w is not None and i_w == vol_w and len(i_sup) < len(vol_sup):
         i_dropped = i_w
         i_w, i_sup = None, []
+    # —— 卷号可追溯性(J P-AUDIT): 写出值的证据形态 + 与原文「N巻」的冲突 ——
+    vol_source = "none"
+    if vol_w is not None:
+        if vol_w in vol_shape:
+            vol_source = "header_kugou"      # 「N巻」/Vol.N/권/집/卷.期: /卷(年) 形态
+        elif vol_w in vol_doi:
+            vol_source = "doi"
+        elif vol_w in vol_go:
+            # 只由「N号」得到: 刊头行的通巻号是合法卷(活断層研究 63号);
+            # 正文行上的、或与期号同值被顶替的, 才是「把期当卷」
+            vol_source = ("header_kugou"
+                          if (vol_w in vol_on_hdr and i_dropped != vol_w)
+                          else "issue_fallback")
+    vol_conflict = None
+    if vol_juan:
+        jw, _jsup = _vote(vol_juan, 0)
+        if jw is not None and jw != vol_w:
+            vol_conflict = jw               # 原文印的是 jw, 写出的却是 vol_w
     pg_w, pg_sup = None, []
     if pages_pp:
         pg_w, pg_sup = _vote(pages_pp, 0)
@@ -676,6 +721,8 @@ def extract(source, n_pages, excluded_folds):
                  + [("vol:%d" % k, sorted(v)) for k, v in vol_vol.items()]
                  + [("jip:%d" % k, sorted(v)) for k, v in vol_jip.items()]),
              "issue_candidates": {str(k): sorted(v) for k, v in issue.items()},
+             "volume_source": vol_source,
+             "volume_conflict": vol_conflict,
              "pages_candidates": {"%d-%d" % k: sorted(v) for k, v in
                                   dict(list(pages_pp.items()) + list(pages_bare.items())).items()},
              "tongkwan": tongkwan, "bmc_article_no": bmc_art}
