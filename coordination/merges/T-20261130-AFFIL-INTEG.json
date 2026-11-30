@@ -1,0 +1,45 @@
+{
+ "merge_commit": "a28163b",
+ "feature_commits": [
+  "8ce108f",
+  "20a1fe8",
+  "e591fba",
+  "e24fca2",
+  "199d27d",
+  "94652f7",
+  "601725b",
+  "2b87726"
+ ],
+ "source_branch": "agent/deepseek/T-20261126-AFFIL-INTEG",
+ "source_head": "2736904",
+ "upstream_branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+ "upstream_head": "da130cb",
+ "base": "e302136",
+ "files_changed": 24,
+ "insertions": 1270,
+ "deletions": 539,
+ "conflicts": "无",
+ "verification": "discover 252 OK / 30 skipped; ner_lite selfcheck OK; affil_map_audit 1775 篇 docs_error 0, E 6 篇/10 人, F 19 篇/44 人(与 rebase 前逐位相同); merge_check T-20261130-AFFIL-INTEG => MERGE CHECK OK; main 与集成分支树一致(仅多本记录所在的 coordination 元数据)",
+ "excluded_in_flight": [
+  "coordination/tasks/T-20261126-NERP2-TESTS/handoff.md (M)",
+  "coordination/tasks/T-20261130-ISSUE-KANJI.json (??)",
+  "coordination/tasks/T-20261130-ISSUE-KANJI/ (??)",
+  "coordination/tasks/T-20261126-BODY-GOLDEN/ (??)",
+  "coordination/backups/T-20261126-META-LATIN-NAME/ (??)",
+  "coordination/backups/T-20261130-ISSUE-KANJI/ (??)"
+ ],
+ "tasks": [
+  "T-20261126-TITLE-CONTACT",
+  "T-20261126-BODY-GOLDEN",
+  "T-20261126-AFFIL-CLEAN",
+  "T-20261126-AFFIL-MAP",
+  "T-20261126-RERUN-META",
+  "T-20261126-NERP2-TESTS"
+ ],
+ "task": "T-20261130-AFFIL-INTEG",
+ "tool": "deepseek",
+ "tag": "",
+ "merged_at": "2026-11-30T10:05:00+08:00",
+ "review": "Integrator 复核并合并; 人类 2026-11-30 明确指示只合并已就绪的集成分支, WorkBuddy 在途内容不并入、不 stash、不 push",
+ "pushed": false
+}
