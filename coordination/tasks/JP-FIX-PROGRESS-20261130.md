@@ -97,9 +97,11 @@ a2dd177 fix(issue): 卷号取刊头裸 N巻, 同行 N号 归期, 不再用期号
 （另：METRICS 快照、审计台账、任务单补入等 4 个 chore/docs 提交）
 ```
 
-叠加 NER-COVERAGE 的提交后，本分支 `06ababc..HEAD` 共 **18 个提交** = 12 个任务提交
-（含 5 条状态回写）+ 6 个 chore/docs/merge。无 push、无改写历史、无 force、未删文件、
-未碰 `layoutx/` / `webfill` / `langid.py` / `metapy/m3.py` / `unify.py`。
+叠加 NER-COVERAGE 的提交后，本分支 `06ababc..HEAD` 的权威清单见
+`git log --oneline 06ababc..HEAD`。构成：**12 个任务提交**（每个任务 1 个实现提交，
+另有 5 条纯状态回写）+ 若干 chore/docs/merge 提交（含本报告自身的修正，随文档改动滚动增加）。
+无 push、无改写历史、无 force、未删文件、未碰 `layoutx/` / `webfill` / `langid.py` /
+`metapy/m3.py` / `unify.py`。
 
 ---
 
