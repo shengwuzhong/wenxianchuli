@@ -1,0 +1,30 @@
+{
+  "task": "T-20261130-JATOKENIZE-ZW",
+  "reviewer": "deepseek (Integrator 自审)",
+  "branch": "agent/deepseek/T-20261130-JATOKENIZE-ZW",
+  "head": "d320a8b",
+  "base": "main@3e22e47",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "scope": "2 files: metapy/ja_tokenize.py, test_ja_tokenize.py (+62/-3)",
+    "root_cause": "SudachiPy 零宽 token(begin==end, surface 空) 被 _aligned 判违约; auto 模式整进程降级 regex",
+    "impact_before": "1131 篇真实产物中 38 篇(3.4%)触发, 关键词整段丢失",
+    "after_scan": "1131 篇 / 341,831 字符串 -> 0 失败",
+    "tests": "test_ja_tokenize 18 OK(skip 3); test_pipeline 109 OK(skip 30); ZeroWidthTokenTest 2 OK",
+    "real_output_diff": "关键词 92.8% 完全一致; 引文解析 0 处变化"
+  },
+  "review_notes": {
+    "self_review": "Integrator 自审, 非独立评审",
+    "residual_risk": "auto 模式一次失败即整进程永久降级的设计未改, 仅消除已知触发源"
+  },
+  "notes": "在真实产物回归中发现的合并回归, 已修复并加测试锁住。"
+}

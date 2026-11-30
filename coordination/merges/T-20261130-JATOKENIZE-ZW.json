@@ -1,0 +1,18 @@
+{
+  "task": "T-20261130-JATOKENIZE-ZW",
+  "merge_commit": "d320a8b",
+  "merged_into": "main",
+  "main_before": "575dd4d",
+  "source_branch": "agent/deepseek/T-20261130-JATOKENIZE-ZW",
+  "source_head": "d320a8b",
+  "review": "coordination/reviews/T-20261130-JATOKENIZE-ZW.json (approve, Integrator 自审)",
+  "merge_check": "MERGE CHECK OK (T-20261130-JATOKENIZE-ZW -> main), exit 0",
+  "files_changed": 2,
+  "files": ["metapy/ja_tokenize.py", "test_ja_tokenize.py"],
+  "tests": "test_ja_tokenize 18 OK (skip 3); test_pipeline 109 OK (skip 30); ner_lite selfcheck 0",
+  "tasks_closed": ["T-20261130-JATOKENIZE-ZW"],
+  "merged_at": "2026-11-30T15:40:00+08:00",
+  "trigger": "在 out/ 的 1131 篇真实产物上回归时发现合并回归",
+  "impact": "修前 38/1131 篇(3.4%)触发 offset 契约误判 -> auto 模式整进程降级 regex -> 关键词整段丢失",
+  "notes": "修复为丢弃 Sudachi 零宽 token + _aligned 容忍零宽行; 新增 ZeroWidthTokenTest 回归测试。"
+}
