@@ -1,0 +1,39 @@
+{
+ "id": "T-20261130-JP-CITE",
+ "title": "引文句与脚注同时为空(944 篇/47.4%): 先 60 篇定性, 再补规则",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [
+  "T-20261130-JP-METRICS"
+ ],
+ "allowed_files": [
+  "metapy/cspan.py",
+  "metapy/refs.py",
+  "test_pipeline.py",
+  "golden/main/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "",
+ "base_commit": "9344df9",
+ "acceptance": [
+  "两阶段: 先交 60 篇四类归因表",
+  "双空率 47.4% -> <=35%(同分母约消 250 篇)",
+  "参考文献条目准确率不回退"
+ ],
+ "handoff_to": "deepseek",
+ "notes": "ja_tokenize 合并对引文实测 0 变化, 不能指望分词器; 现基线: 引文 48.7%/脚注 8.9%",
+ "created_at": "2026-11-30T08:34:34+00:00",
+ "updated_at": "2026-11-30T08:34:34+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "T-20261130-JP-JSTAGE-CHK",
+ "title": "JSTAGE-FILL 正确率抽检(非空率 62.3%->93.3% 未验真), 错值回退",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/doc_quality.py",
+  "tools/jstage_backfill.py",
+  "test_jstage_fallback.py",
+  "coordination/tasks/T-20261130-JP-JSTAGE-CHK/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "",
+ "base_commit": "9344df9",
+ "acceptance": [
+  "抽 60 篇正确率 >=90%",
+  "不达标项回退并把失败模式写进 handoff",
+  "固定随机种子写入 handoff 以便复现"
+ ],
+ "handoff_to": "deepseek",
+ "notes": "只验正确率, 不看非空率; 分母 1990 篇(2026-11-30 16:32)",
+ "created_at": "2026-11-30T08:34:34+00:00",
+ "updated_at": "2026-11-30T08:34:34+00:00"
+}
