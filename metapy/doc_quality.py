@@ -556,6 +556,50 @@ _JOURNAL_HINT = re.compile(
     r"研究|論集|学会|學會|学会誌|会誌|誌|報|ジャーナル|紀要|"
     r"Journal|Review|Bulletin|Proceedings|Studies|Letters|Quarterly|Annals", re.I)
 
+# J-STAGE 刊代码: 文件名第二段 <seq>_<code>_... 里的 code。小写字母开头, 可带数字与点
+# (ieejjournal1994 / jjsidre / pscjspe)。不含下划线 —— 目录名本来就以 _ 分段。
+_JCODE = re.compile(r"^[a-z][a-z0-9.]{1,40}$")
+_JSTAGE_DICT = None
+
+
+def _load_jstage_dict():
+    """懒加载官方刊名表(metapy/data/jstage_journals.json), 缺文件时退化为空表。
+
+    表由 tools/jstage_dict.py 从 J-STAGE Web API 抓取:
+    code -> {ja, en, issn, eissn, articles, fetched}。缺表不能让整条流水线失败,
+    兜底来源本来就该"有则用, 无则跳过"。
+    """
+    global _JSTAGE_DICT
+    if _JSTAGE_DICT is None:
+        fp = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                          "data", "jstage_journals.json")
+        try:
+            with io.open(fp, encoding="utf-8") as fh:
+                _JSTAGE_DICT = json.load(fh)
+        except (IOError, OSError, ValueError):
+            _JSTAGE_DICT = {}
+    return _JSTAGE_DICT
+
+
+def jstage_code(doc_dir):
+    """目录名里的 J-STAGE 刊代码; 不是 J-STAGE 命名(<seq>_<code>_<...>) 则 None。"""
+    name = os.path.basename(os.path.normpath(doc_dir))
+    parts = name.split("_")
+    if len(parts) < 3 or not _JCODE.match(parts[1]):
+        return None
+    return parts[1]
+
+
+def jstage_journal(doc_dir):
+    """按刊代码取官方登记名 {ja,en,...}; 查不到返回 None。
+
+    2026-11-30 起用于「journal 为空」的兜底: 页眉只印缩写(日消誌)或整刊不出刊名时,
+    文件名里的刊代码是唯一稳定键(全库 874 篇空刊名, 764 篇由此可补)。
+    """
+    code = jstage_code(doc_dir)
+    return _load_jstage_dict().get(code) if code else None
+
+
 
 def filename_meta(doc_dir):
     """Weak bibliographic hints from an import name.
@@ -858,6 +902,31 @@ def repair_metadata(meta, doc_dir):
             flags.discard("year_missing")
             flags.add("year_from_filename")
             info["changed"] = True
+    # (2026-11-30) 刊名空值时按刊代码查 J-STAGE 官方登记名。
+    # 全库 874 篇 journal 为空, 其中 764 篇的刊代码能查到官方名(集会予稿集为主,
+    # 这类文献页眉往往只有会议名/缩写, 规则层抽不出刊名)。
+    # 只填空值, 绝不覆盖已有值: 官方表给的是"登记名", 不随年份变 ——
+    # jjsidre 登记 農業農村工学会誌, 而 2016 年后纸面誌名是 水土の知;
+    # 覆盖会把"年代错配"灌进已抽对的篇。置信度取 mid: 来源权威但可能不是当年誌名。
+    if not _value(out.get("journal")):
+        rec = jstage_journal(doc_dir)
+        jv = (rec or {}).get("ja") or (rec or {}).get("en") or ""
+        if jv:
+            out["journal"] = {
+                "value": jv,
+                "confidence": {"level": "mid", "source": "jstage_code"},
+                "fallback": True,
+            }
+            flags.discard("journal_missing")
+            flags.discard("journal_suspect")
+            flags.add("journal_from_code")
+            info["changed"] = True
+            if not _value(out.get("journal_en")) and (rec.get("en") or ""):
+                out["journal_en"] = {
+                    "value": rec["en"],
+                    "confidence": {"level": "mid", "source": "jstage_code"},
+                    "fallback": True,
+                }
     p = _value(out.get("pages"))
     if p and _bad_pages(p):
         flags.add("pages_suspect")
