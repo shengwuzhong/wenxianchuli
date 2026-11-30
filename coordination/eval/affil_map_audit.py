@@ -316,7 +316,11 @@ def main():
     }
     out = {"summary": summary, "rows": rows}
     d = os.path.join(ROOT, "coordination", "eval")
-    with io.open(os.path.join(d, "affil_map_audit.json"), "w", encoding="utf-8") as f:
+    # newline="\n": .gitattributes 是 `* text=auto eol=lf`, 而 Windows 上 Python 默认
+    # 换行转换会把报告写成 CRLF —— 内容与 blob 一致, 但 git 判脏, 随后 merge_check 的
+    # "working tree is not clean" 会把闸门挡在门外(2026-11-30 实测踩到)。
+    with io.open(os.path.join(d, "affil_map_audit.json"), "w", encoding="utf-8",
+                 newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
     lines = [u"# 作者-机构映射诊断 (T-20261126-AFFIL-MAP)", u"",
@@ -338,7 +342,8 @@ def main():
         lines.append(u"| %s | %s | %d | %d | %s | %s | %d |" % (
             r["zone"], r["doc"], r["n_authors"], r["n_distinct_affil"],
             ",".join(map(str, r["author_nums"])), ",".join(map(str, r["loose_nums"])), r["n_text_sup"]))
-    with io.open(os.path.join(d, "affil_map_audit.md"), "w", encoding="utf-8") as f:
+    with io.open(os.path.join(d, "affil_map_audit.md"), "w", encoding="utf-8",
+                 newline="\n") as f:
         f.write(u"\n".join(lines) + u"\n")
     print(json.dumps(summary, ensure_ascii=False, indent=1))
 

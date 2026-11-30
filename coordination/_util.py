@@ -29,7 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 COORD = os.path.abspath(os.environ.get("COORD_ROOT") or HERE)
 REPO = os.path.abspath(os.environ.get("REPO_ROOT") or os.path.dirname(COORD))
 
-DEFAULT_GIT = r"D:\workbuddy\resources\vendor\PortableGit\cmd\git.exe"
+DEFAULT_GIT = r"D:\wb\WorkBuddy\resources\vendor\PortableGit\cmd\git.exe"
 
 
 def now():
