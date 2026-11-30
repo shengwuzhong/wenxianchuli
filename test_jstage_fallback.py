@@ -89,6 +89,62 @@ class JstageFillTest(unittest.TestCase):
             doc_quality._JSTAGE_DICT = saved
 
 
+class JnameRerunMergeTest(unittest.TestCase):
+    """tools/jname_rerun 的「只留刊名」合并: 三处质检结论必须同一份(P0-5 回归)。"""
+
+    def _mk(self, tmp, name, payload):
+        fp = os.path.join(tmp, name)
+        with open(fp, "w", encoding="utf-8") as fh:
+            json.dump(payload, fh, ensure_ascii=False, indent=1)
+        return fp
+
+    def test_quality_flags_synced_to_quality_and_sidecar(self):
+        import sys
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+        import jname_rerun
+
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = os.path.join(tmp, "doc")
+            bk = os.path.join(tmp, "bk")
+            os.makedirs(dd)
+            os.makedirs(bk)
+            before = {"journal": {"value": None}, "title": {"value": u"原题"},
+                      "quality_flags": ["authors_from_raw", "journal_missing"],
+                      "quality": {"flags": ["authors_from_raw", "journal_missing"]}}
+            after = {"journal": {"value": u"物語研究"}, "title": {"value": u"被顺手改的题"},
+                     "quality_flags": ["authors_from_raw", "journal_from_code"],
+                     "quality": {"flags": ["authors_from_raw", "journal_from_code"]}}
+            side_b = {"fields": {"journal": {"value": None}, "title": {"value": u"原题"}},
+                      "quality_flags": ["journal_missing"]}
+            side_a = {"fields": {"journal": {"value": u"物語研究"}, "title": {"value": u"被顺手改的题"}},
+                      "quality_flags": ["journal_from_code"]}
+            audit_b = {"quality": {"flags": ["journal_missing"]}, "issue": {"n": 1}}
+            audit_a = {"quality": {"flags": ["journal_from_code"]}, "issue": {"n": 2}}
+            self._mk(dd, "metadata.json", after)     # dd = 重跑后的新产物
+            self._mk(bk, "metadata.json", before)    # bk = 备份(改动前)
+            for sub, p in ((dd, side_a), (bk, side_b)):
+                self._mk(sub, "metadata_normalized.json", p)
+            for sub, p in ((dd, audit_a), (bk, audit_b)):
+                self._mk(sub, "metadata_audit.json", p)
+
+            jname_rerun._merge_journal_only(dd, bk)
+
+            with open(os.path.join(dd, "metadata.json"), encoding="utf-8") as fh:
+                got = json.load(fh)
+            flags = ["authors_from_raw", "journal_from_code"]
+            self.assertEqual(got["quality_flags"], flags)
+            self.assertEqual(got["quality"]["flags"], flags)   # P0-5: 曾只改顶层
+            self.assertEqual(got["title"]["value"], u"原题")    # 非刊名字段回滚
+            with open(os.path.join(dd, "metadata_normalized.json"), encoding="utf-8") as fh:
+                side = json.load(fh)
+            self.assertEqual(side["quality_flags"], flags)
+            with open(os.path.join(dd, "metadata_audit.json"), encoding="utf-8") as fh:
+                audit = json.load(fh)
+            self.assertEqual(audit["quality"]["flags"], flags)
+            self.assertEqual(audit["issue"]["n"], 1)            # audit 其它段整份恢复
+            self.assertEqual(jname_rerun._flag_mismatch(dd, got), [])
+
+
 class JstageDictIntegrityTest(unittest.TestCase):
     """字典本体: 至少得有全库用得到的刊代码, 且字段齐全。"""
 

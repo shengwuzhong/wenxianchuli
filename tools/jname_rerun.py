@@ -7,8 +7,11 @@ normalize 里。
 
 安全措施:
   * 逐篇备份 metadata*.json 三个文件;
-  * 记录 before/after 全部顶层字段差异, 输出 csv 供审阅(不自动回滚, 因为
-    issue 字段变化是本任务的目的);
+  * 记录 before/after 全部顶层字段差异, 输出 csv 供审阅;
+  * **副作用守卫**(对齐 tools/jstage_backfill.py): `_merge_journal_only` 本应把非刊名
+    字段全部换回备份值, 这里再逐字段复核一遍 —— 出现 ALLOW 之外的字段变化, 或
+    quality_flags / quality.flags / sidecar 三处结论不一致, 整篇从备份回滚并记
+    `side_effect`(2026-11-30 P1-10: P0-5 那类问题本该被工具自己抓出来);
   * 单篇异常隔离, 不中断整批。
 
 用法:
@@ -88,7 +91,14 @@ def _merge_journal_only(doc_dir, bk):
     # flags: 非 journal 类一律取回备份值
     fb = set(before.get("quality_flags") or [])
     fa = set(after.get("quality_flags") or [])
-    after["quality_flags"] = sorted((fb - JFLAGS) | (fa & JFLAGS))
+    flags = sorted((fb - JFLAGS) | (fa & JFLAGS))
+    after["quality_flags"] = flags
+    # 2026-11-30(c) P0-5: 顶层 quality_flags 与 quality.flags 必须是同一份结论。
+    # 旧实现只重算了顶层, 留下「顶层有 authors_from_raw、quality.flags 没有」的自相矛盾
+    # (全库 52 篇实测), 下游按哪个键读就会得到不同结论。
+    q = dict(after.get("quality") or {})
+    q["flags"] = flags
+    after["quality"] = q
     _dump(mp, after)
 
     sn = "metadata_normalized.json"
@@ -105,11 +115,38 @@ def _merge_journal_only(doc_dir, bk):
             else:
                 nf.pop(k, None)
         new_side["fields"] = nf
+        new_side["quality_flags"] = flags      # 三份文件同一份 flag
         _dump(sp, new_side)
 
     ab = os.path.join(bk, "metadata_audit.json")
     if os.path.isfile(ab):
-        shutil.copy2(ab, os.path.join(doc_dir, "metadata_audit.json"))
+        ap = os.path.join(doc_dir, "metadata_audit.json")
+        shutil.copy2(ab, ap)                   # 先整份恢复, 只改 quality.flags
+        try:
+            audit = _load(ap)
+            audit.setdefault("quality", {})["flags"] = flags
+            _dump(ap, audit)
+        except ValueError:
+            pass
+    return flags
+
+
+def _flag_mismatch(doc_dir, meta):
+    """三处质检结论是否一致(quality_flags / quality.flags / sidecar); 返回不一致的键名。"""
+    flags = meta.get("quality_flags")
+    bad = []
+    if flags != (meta.get("quality") or {}).get("flags"):
+        bad.append("quality.flags")
+    sp = os.path.join(doc_dir, "metadata_normalized.json")
+    if os.path.isfile(sp):
+        try:
+            side = _load(sp)
+        except ValueError:
+            side = None
+        if side is not None and "quality_flags" in side \
+                and side.get("quality_flags") != flags:
+            bad.append("sidecar.quality_flags")
+    return bad
 
 
 def main():
@@ -117,6 +154,8 @@ def main():
     ap.add_argument("--root", required=True)
     ap.add_argument("--docs-file", required=True)
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--no-guard", action="store_true",
+                    help="关闭副作用回滚(不建议)")
     ap.add_argument("--backup", default=os.path.join(
         ROOT, "coordination", "backups", "T-JNAME-RERUN"))
     ap.add_argument("--csv", default=None)
@@ -168,6 +207,19 @@ def main():
         _merge_journal_only(doc_dir, bk)
         after = _load(mp)
         changed = _diff(before, after)
+        extra = [k for k in changed if k not in ALLOW]
+        bad_flags = _flag_mismatch(doc_dir, after)
+        if (extra or bad_flags) and not args.no_guard:
+            for fn in BACKUP_FILES:                  # 副作用: 整篇回滚
+                s = os.path.join(bk, fn)
+                if os.path.isfile(s):
+                    shutil.copy2(s, os.path.join(doc_dir, fn))
+            rows.append({"zone": zid, "doc": name, "status": "side_effect",
+                         "changed": ",".join(changed),
+                         "journal_old": _val(before.get("journal")) or "",
+                         "journal_new": "",
+                         "detail": ",".join(extra + bad_flags)})
+            continue
         rows.append({"zone": zid, "doc": name, "status": "ok" if changed else "nochange",
                      "changed": ",".join(changed),
                      "journal_old": _val(before.get("journal")) or "",
