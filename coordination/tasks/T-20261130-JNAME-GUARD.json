@@ -1,0 +1,35 @@
+{
+ "id": "T-20261130-JNAME-GUARD",
+ "title": "刊名字段假值收敛: 裸N巻边界/大会名/版权行/机构行/纯卷号",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/issue.py",
+  "test_issue_header_year.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261130-JNAME-GUARD",
+ "base_commit": "main",
+ "acceptance": [
+  "50篇可疑刊名收敛",
+  "无新增丢失",
+  "golden 15/15",
+  "单测全过"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-11-30T02:22:47+00:00",
+ "updated_at": "2026-11-30T13:31:00+08:00"
+}

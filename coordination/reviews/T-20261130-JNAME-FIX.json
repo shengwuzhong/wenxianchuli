@@ -1,0 +1,50 @@
+{
+  "task": "T-20261130-JNAME-FIX",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261130-JNAME-FIX",
+  "head": "7d712e9",
+  "base": "main@9e21d51 (经 agent/deepseek/T-20261130-JNAME-INTEG@2388a08)",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "unittest_discover": "Ran 303 tests - OK (skipped 30)",
+    "test_issue_header_year": "Ran 47 tests - OK",
+    "test_jstage_fallback": "Ran 10 tests - OK",
+    "golden": "golden.py run --ws main: 15/15 通过(本次复跑)",
+    "compileall": "exit 0",
+    "ner_selfcheck": "0",
+    "merge_tree": "git merge-tree --write-tree main 7d712e9 -> exit 0, 无冲突",
+    "dict_sha256": "9a535ee653a7eda0ef1d10020b20e1b3957238641f31a01ff0555e069af1a132 与 manifest/README 一致, 条目 2116",
+    "flags_consistency": "主库 out/ + zones/zone_b/out/ 共 1886 篇: metadata.quality_flags==quality.flags 0 处不一致; sidecar.quality_flags 0 处; audit.quality.flags 1878 篇 0 处",
+    "rerun": "rerun_detail_fixed.csv 70/70 status=ok",
+    "golden_content": "00170 農林業問題研究 56/3; 00580 物語研究; 00619 水土の知 87/12; keywords 均 null; rebased_at 保留",
+    "diff_vs_main": "16 个文件, 全部落在 allowed_files; 无 m3.py / unify.py / out/ / uploads/ / channels.local.json"
+  },
+  "review_notes": {
+    "p0_5": "已修: 同一份 flags 写入 metadata.quality_flags / metadata.quality.flags / sidecar / audit; 独立复扫 0 处不一致(WorkBuddy 复核后口径为 52 篇, 比评审时点的 25 篇更全, 已认)。",
+    "p1_9": "kind != 'text' 门比白名单更稳妥(top/空 kind 保持旧行为); handoff 如实说明对存量影响为 0, 属防将来放宽。",
+    "p1_10": "已对齐 jstage_backfill 的 ALLOW 守卫 + 三处 flag 一致性检查 + 整篇回滚。",
+    "p1_11": "三条反例到位; 英文闸门那条实际查出 24 个官名被误杀并改为二段判据, 是本次额外收获。",
+    "p1_6": "golden 拆成 c96c686(仅 journal/vol/issue) + f8ca667(schema 漂移), 两个中间态各跑过 15/15, keywords 仍 null, rebased_at/n_note 保留。",
+    "p1_7": "README + manifest 入库, sha256 实算一致(9a535ee6…a132), 缺口 3 个 body/metadata/supplement2 有解释。",
+    "p1_8": "回刷 25 篇, 副作用 0; 统一口径 1855 篇/1743 有刊名(94.0%)/可解析仍为空 0。"
+  },
+  "environment_issues": [
+    ".worktrees/workbuddy/out 已不是 junction(11-27 重建为实体目录, 1027 篇, 无 zones/zone_b); channels.local.json 也不是硬链接。本次数据操作均显式 --root 指主库, 未污染主库; 但需 Integrator 重建链接, 否则该 worktree 里跑 GUI/pipeline 会写私货。"
+  ],
+  "leftovers": [
+    "P2-12 宽判据误杀面 / P2-13 兜底 journal 无 normalized / P2-14 刊代码形似即认 —— 未做, 不阻塞",
+    "P2-16 .gitignore 与 merge_check STATUS_IGNORE 属 Integrator 侧, 本次未改",
+    "全库 1855 篇未重跑(仅 70+25), 存量与当前代码的漂移仍在, 属 RERUN-META"
+  ],
+  "notes": "五项整改(P0-5 / P1-6 / P1-7 / P1-9 / P1-10 / P1-11 / P1-8)全部落地并经独立复跑验证; 合并预演无冲突。建议合并。是否合 main 由人类决定。",
+  "merge_check": "MERGE CHECK OK: T-20261130-JNAME-FIX (agent/workbuddy/T-20261130-JNAME-FIX -> main), exit 0; test_pipeline 109 OK(skipped 30) + ner_lite selfcheck 0"
+}

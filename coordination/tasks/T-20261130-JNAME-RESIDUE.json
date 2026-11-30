@@ -1,0 +1,36 @@
+{
+ "id": "T-20261130-JNAME-RESIDUE",
+ "title": "刊名清洗残留: 缩写下带卷期页码 + 栏目标签/日期占位",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/issue.py",
+  "test_issue_header_year.py",
+  "golden/main/",
+  "coordination/tasks/T-20261130-JNAME-RESIDUE/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261130-JNAME-RESIDUE",
+ "base_commit": "main",
+ "acceptance": [
+  "两类残留清零或显著下降",
+  "无新增误伤(用字典对照)",
+  "golden+单测通过"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-30T03:19:27+00:00",
+ "updated_at": "2026-11-30T13:31:00+08:00"
+}

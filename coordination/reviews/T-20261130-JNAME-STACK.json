@@ -1,0 +1,55 @@
+{
+  "task": "T-20261130-JNAME-STACK",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+  "head": "2a1a836",
+  "review_range": "da130cb..2a1a836",
+  "base": "main@9e21d51",
+  "source_head_prev_review": "da130cb (T-20261130-AFFIL-INTEG, 已合 main)",
+  "tasks_covered": [
+    "T-20261130-ISSUE-KANJI",
+    "T-20261130-JNAME-GUARD",
+    "T-20261130-JSTAGE-DICT",
+    "T-20261130-JSTAGE-FILL",
+    "T-20261130-JNAME-RESIDUE"
+  ],
+  "verdict": "request_changes",
+  "checks": {
+    "scope_match": false,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": false,
+    "reviews_present": false,
+    "data_consistency": false
+  },
+  "verified": {
+    "unittest_discover": "Ran 289 tests - OK (skipped 30), 于 worktree HEAD 2a1a836 实跑",
+    "test_issue_header_year": "Ran 41 tests - OK",
+    "golden": "golden.py run --ws main: 15/15 全通过(本次复跑, 非引用 WorkBuddy 结论)",
+    "compileall": "metapy/ tools/ 两个新测试文件 exit 0",
+    "ner_selfcheck": "ner_lite selfcheck 0",
+    "merge_tree": "git merge-tree --write-tree main 2a1a836 -> exit 1, 4 处冲突",
+    "quality_flags_mismatch": "out/ 1059 篇中 25 篇 quality_flags != quality.flags, 与 jname_rerun 70 篇回刷清单交集 25/25、清单外 0",
+    "empty_but_resolvable": "全库 1835 篇中 127 篇 journal 为空, 其中 15 篇刊代码在字典内可解析",
+    "dict": "2116 条, 0 条缺 ja, 5 条缺 en; A 区 1059 篇(空 89) + B 区 776 篇(空 38), jstage_code 来源 790 篇"
+  },
+  "blocking": [
+    "与 main 冲突 4 处; 若按分支侧解决会回退 main 9e21d51 对 coordination/eval/affil_map_audit.py 的 --no-write 与 newline=\\n 修复",
+    "分支实际 merge-base 为 29ad9de, 落后 main 21 个提交; 提交信息 Base: 2becf60 与事实不符, 三-dot diff 列出 35 个文件, merge_check 的 allowed_files 必然失败",
+    "5 个任务均无 review JSON; JSTAGE-DICT / JSTAGE-FILL 状态仍为 claimed; task.branch 指向不存在的分支",
+    "越界文件: JNAME-RESIDUE 新增 tools/jname_diag.py / jname_impact.py / jname_rerun.py 并改 tools/jstage_backfill.py; JSTAGE-DICT 新增 tools/jstage_dict_check.py, 均不在 allowed_files",
+    "tools/jname_rerun.py 使 25 篇 quality_flags 与 quality.flags 不一致"
+  ],
+  "notes": "堆叠分支按一个 PR 审。前 8 个提交(<=da130cb)已由 T-20261130-AFFIL-INTEG 合入 main, 本次只审新增 5 个提交(b5c6a00..2a1a836)。逻辑主体(issue.py 卷期/刊名规则、J-STAGE 字典与兜底)方向正确, 单测与 golden 全绿; 未通过的原因是合并面、流程面与一处数据一致性缺陷, 不是核心规则错误。合并权在人类。详见同目录 T-20261130-JNAME-STACK.md。",
+  "followup": {
+    "integration_task": "T-20261130-JNAME-INTEG",
+    "fix_task": "T-20261130-JNAME-FIX",
+    "integration_branch": "agent/deepseek/T-20261130-JNAME-INTEG",
+    "integration_head": "2388a08",
+    "rebase_result": "cherry-pick da130cb..2a1a836 零冲突; affil_map_audit.py 保持 main 版; diff vs main 14 文件",
+    "gates": "unittest discover 296 OK; test_issue_header_year 41 OK; golden 15/15; compileall 0; ner selfcheck 0",
+    "open": "P0-5 等修复由 T-20261130-JNAME-FIX 承接; rebased_at/rebased_note 丢失归入 P1-6"
+  }
+}

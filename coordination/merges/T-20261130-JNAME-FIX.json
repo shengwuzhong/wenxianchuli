@@ -1,0 +1,27 @@
+{
+ "task": "T-20261130-JNAME-FIX",
+ "merge_commit": "8f01ac2",
+ "merged_into": "main",
+ "main_before": "9e21d51",
+ "source_branch": "agent/workbuddy/T-20261130-JNAME-FIX",
+ "source_head": "7d712e9",
+ "integration_branch": "agent/deepseek/T-20261130-JNAME-INTEG",
+ "integration_head": "2388a08",
+ "review": "coordination/reviews/T-20261130-JNAME-FIX.json (approve)",
+ "stack_review": "coordination/reviews/T-20261130-JNAME-STACK.md (request_changes -> 整改后通过)",
+ "merge_check": "MERGE CHECK OK (agent/workbuddy/T-20261130-JNAME-FIX -> main), exit 0",
+ "files_changed": 16,
+ "tests": "unittest discover 303 OK (skipped 30); test_issue_header_year 47; test_jstage_fallback 10; golden 15/15; compileall 0; ner_lite selfcheck 0",
+ "tasks_closed": [
+  "T-20261130-ISSUE-KANJI",
+  "T-20261130-JNAME-GUARD",
+  "T-20261130-JSTAGE-DICT",
+  "T-20261130-JSTAGE-FILL",
+  "T-20261130-JNAME-RESIDUE",
+  "T-20261130-JNAME-FIX",
+  "T-20261130-JNAME-INTEG"
+ ],
+ "merged_at": "2026-11-30T13:26:00+08:00",
+ "tag": "jname-stack-20261130",
+ "notes": "合并前一晚 GUI 批处理已停在 02315；合并时 GUI 已停(13:25:37)，合完重启(13:26:19, pid 27532)。02317/02318 等 5 篇未完成待重跑。"
+}
