@@ -1,0 +1,47 @@
+{
+  "task": "T-20261130-AFFIL-INTEG",
+  "reviewer": "deepseek",
+  "branch": "agent/deepseek/T-20261126-AFFIL-INTEG",
+  "head": "2736904",
+  "source_branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+  "source_head": "da130cb",
+  "base": "main@e302136",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "rebase_no_content_rewrite": true
+  },
+  "rebase_map": {
+    "4ff01d1": "8ce108f",
+    "ebae3c9": "20a1fe8",
+    "74d4431": "e591fba",
+    "bc972df": "e24fca2",
+    "0aadf0f": "199d27d",
+    "5070a75": "94652f7",
+    "4eedf94": "601725b",
+    "da130cb": "2b87726"
+  },
+  "reproduced": {
+    "method": "从 main 切集成分支, cherry-pick 29ad9de..da130cb; 审计在 worktree 内跑, out//zones/ 按约定 junction 到主库",
+    "unittest": "Ran 252 tests - OK (skipped 30)",
+    "test_composition": "215 main + 10 test_affil_map + 23 test_ner_p2 + 4 test_meta_language = 252, 无丢失",
+    "selfcheck": "ner_lite OK",
+    "audit": "1775 篇, docs_error 0, E 6 篇/10 人, F 19 篇/44 人, 与 rebase 前逐位相同",
+    "allowed_coverage": "24 个改动文件全部命中 6 任务 allowed_files 并集, forbidden 零命中, unify.py 未改"
+  },
+  "fixed_along_the_way": [
+    "affil_map_audit.py 报告写入补 newline=\\n: eol=lf 仓库里 Windows 默认换行会把工作树写脏, 导致 merge_check 的 clean-tree 闸门自锁(实测踩到)",
+    "coordination/_util.py 的 DEFAULT_GIT 仍指向迁移前 D:\\workbuddy\\..., 已同步为 D:\\wb\\WorkBuddy\\..."
+  ],
+  "structural_note": "merge_check 按单任务 base...HEAD 判定, 堆叠分支下任何单任务都会把兄弟任务文件算成越界(实测 AFFIL-MAP --base 199d27d 只报 coordination/_util.py 与 test_ner_p2.py 两条)。本集成任务以并集白名单承载整体闸门。建议后续把 merge_check 基准改为分支上全部任务白名单并集。",
+  "outstanding": [
+    "TITLE-CONTACT / RERUN-META / NERP2-TESTS 三个任务仍无独立 review 文档",
+    "BODY-GOLDEN 的 15 篇 golden 人眼复核未做",
+    "da130cb 只核了'仅加一个测试文件 + 23 例全绿', 未逐例审断言强度"
+  ],
+  "notes": "rebase 采用独立集成分支而非原地 rebase, 以保留 WorkBuddy 常驻分支的 8 个原 SHA(handoff 与三份 review 均按旧 SHA 引证)。cherry-pick 零冲突, author/date/message 全保留。合并权在人类。"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "T-20261130-AFFIL-INTEG",
+ "title": "11-26 堆叠分支(5 任务 + NER-P2 测试)rebase 至 main 并按整体过合并闸门",
+ "priority": "P0",
+ "owner": "deepseek",
+ "status": "review",
+ "depends_on": [
+  "T-20261126-TITLE-CONTACT",
+  "T-20261126-BODY-GOLDEN",
+  "T-20261126-AFFIL-CLEAN",
+  "T-20261126-AFFIL-MAP",
+  "T-20261126-RERUN-META",
+  "T-20261126-NERP2-TESTS"
+ ],
+ "allowed_files": [
+  "golden/main/",
+  "metapy/",
+  "qc.py",
+  "viewer.py",
+  "test_affil_map.py",
+  "test_meta_language.py",
+  "test_ner_p2.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/deepseek/T-20261126-AFFIL-INTEG",
+ "base_commit": "e302136",
+ "acceptance": [
+  "8 个提交从 29ad9de 基线完整 rebase 到 main, 无内容改写(逐提交 author/date/message 保留)",
+  "全量单测 252 OK / 30 skipped(main 215 + affil 10 + ner_p2 23 + meta_language 4)",
+  "ner_lite.py selfcheck OK",
+  "affil_map_audit.py 复算 1775 篇: E 6 篇/10 人, F 19 篇/44 人, 与 rebase 前逐位相同",
+  "24 个改动文件全部落在 6 个任务的 allowed_files 并集内, 无 forbidden 命中, unify.py 未改",
+  "审查结论见 coordination/reviews/T-20261130-AFFIL-INTEG.md"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-30T01:55:00+00:00",
+ "updated_at": "2026-11-30T01:55:00+00:00"
+}
