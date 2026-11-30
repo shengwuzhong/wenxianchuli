@@ -225,16 +225,7 @@
     }
    ]
   },
-  "keywords": [
-   "機構",
-   "水資源",
-   "事業",
-   "独立行政法人",
-   "今後",
-   "供給",
-   "展開",
-   "年間"
-  ],
+  "keywords": null,
   "keywords_en": [],
   "keywords_auto": [
    "機構",
@@ -254,16 +245,7 @@
    "ambiguous": 0
   },
   "affiliations_normalized": [],
-  "keywords_normalized": [
-   "機構",
-   "水資源",
-   "事業",
-   "独立行政法人",
-   "今後",
-   "供給",
-   "展開",
-   "年間"
-  ],
+  "keywords_normalized": [],
   "document_type": "article",
   "is_single_article": true,
   "quality_flags": [
@@ -280,5 +262,7 @@
    ],
    "checked": true
   }
- }
+ },
+ "rebased_at": "2026-11-26",
+ "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,keywords_normalized"
 }

@@ -1073,7 +1073,7 @@
    }
   ],
   "affiliations": [
-   "Department of Agro-Industrial Technology, Faculty of Agro-industry, Kasetsart University;"
+   "Department of Agro-Industrial Technology, Faculty of Agro-industry, Kasetsart University"
   ],
   "title_fallback_from_en": true,
   "abstract": {
@@ -1226,7 +1226,7 @@
     }
    ]
   },
-  "keywords": [],
+  "keywords": null,
   "keywords_en": [],
   "citation_spans": [
    {
@@ -1908,7 +1908,6 @@
   "document_type": "article",
   "is_single_article": true,
   "quality_flags": [
-   "abstract_from_en",
    "authors_from_raw",
    "citations_unresolved",
    "references_incomplete"
@@ -1918,12 +1917,13 @@
    "document_type": "article",
    "is_single_article": true,
    "flags": [
-    "abstract_from_en",
     "authors_from_raw",
     "citations_unresolved",
     "references_incomplete"
    ],
    "checked": true
   }
- }
+ },
+ "rebased_at": "2026-11-26",
+ "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,quality_flags,quality | affil-clean: affiliations"
 }

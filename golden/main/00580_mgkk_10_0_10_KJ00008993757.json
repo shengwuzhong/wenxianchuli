@@ -159,16 +159,7 @@
     }
    ]
   },
-  "keywords": [
-   "働き",
-   "古典",
-   "天皇",
-   "学問",
-   "日記",
-   "末期",
-   "花園",
-   "鎌倉"
-  ],
+  "keywords": null,
   "keywords_en": [],
   "vertical_layout": {
    "page": 1,
@@ -304,16 +295,7 @@
    "ambiguous": 0
   },
   "affiliations_normalized": [],
-  "keywords_normalized": [
-   "働き",
-   "古典",
-   "天皇",
-   "学問",
-   "日記",
-   "末期",
-   "花園",
-   "鎌倉"
-  ],
+  "keywords_normalized": [],
   "document_type": "article",
   "is_single_article": true,
   "quality_flags": [
@@ -336,5 +318,7 @@
    ],
    "checked": true
   }
- }
+ },
+ "rebased_at": "2026-11-26",
+ "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,keywords_normalized"
 }

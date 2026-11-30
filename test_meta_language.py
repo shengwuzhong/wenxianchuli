@@ -156,5 +156,93 @@ class TitleEnglishTest(unittest.TestCase):
                          "Experimental Study of Sodium/Carbon Dioxide Reaction")
 
 
+class TitlePickContactLineTest(unittest.TestCase):
+    """front._pick_title 的英文分支不许把通讯行当题名(2026-11-26 回归).
+
+    9_1 / 5_55 实证: 首页作者块第 2 行是 '$ ^{*} $E-mail: …', 纯拉丁、长度够、
+    不含 CJK/仮名 —— 逐行试选时会顶掉尾页真英文题名。后果不止 title_en:
+    abs 以 t_en 为锚点, 锚错了就把正文列表当英文摘要, keywords_lines 也整段丢失。
+    """
+
+    def _page(self, blocks):
+        return {"h": 1800.0, "w": 1200.0, "unified": blocks}
+
+    @staticmethod
+    def _blk(typ, text, uid, y, h=30.0):
+        return {"uid": uid, "type": typ, "main_text": text,
+                "box": [80.0, y, 1100.0, y + h], "readings": []}
+
+    def test_email_line_in_author_block_is_not_title(self):
+        from metapy import front
+        j = self._page([
+            self._blk("Page-header", "Proteome Letters 2024 ; 9 : 1-11", "u0_0", 100.0),
+            self._blk("Section-header", u"LC-MS/MS によるがん主要メタボローム絶対定量系の構築", "u0_2", 226.0),
+            self._blk("Text", u"金光祥臣 $ ^{*1,3} $，小林大樹 $ ^{1} $", "u0_3", 355.0),
+            self._blk("Text", "$ ^{*} $E-mail: ykanemitsu@med.niigata-u.ac.jp, masakim@med.niigata-u.ac.jp", "u0_4", 420.0),
+        ])
+        got = front._pick_title(j, False)
+        picked = (got or {}).get("main_text") or ""
+        self.assertNotIn("E-mail", picked)
+        self.assertNotIn("@", picked)
+
+    def test_real_english_title_after_author_line_is_picked(self):
+        from metapy import front
+        j = self._page([
+            self._blk("Text", u"金光祥臣 $ ^{*1,3} $，小林大樹 $ ^{1} $", "u0_3", 355.0, 80.0),
+            self._blk("Text", "Experimental Study of Sodium/Carbon Dioxide Reaction", "u0_4", 440.0),
+        ])
+        got = front._pick_title(j, False)
+        self.assertEqual((got or {}).get("main_text"),
+                         "Experimental Study of Sodium/Carbon Dioxide Reaction")
+
+
+class SourceLanguageAbstractTest(unittest.TestCase):
+    """原文语种为主线(2026-11-26): 英文文献的主摘要就该是英文, 不能被"英文顶替"规则清空.
+
+    00170_arfe(農林業問題研究 的英文论文) 实证: 一律清空会把对的改成错的。
+    """
+
+    def setUp(self):
+        self.dd = tempfile.mkdtemp(prefix="meta_srclang_")
+        os.makedirs(os.path.join(self.dd, "unified"))
+        self._page("en_article", "The use of geographical indication has been applied to many "
+                                 "coffee producing countries. This study estimates the economic "
+                                 "impact of participation in the scheme among Japanese farmers.")
+
+    def tearDown(self):
+        shutil.rmtree(self.dd, ignore_errors=True)
+
+    def _page(self, doc, text):
+        j = {"h": 1800, "w": 1200, "unified": [
+            {"uid": "u0_0", "type": "Text", "main_text": text * 6,
+             "box": [80, 300, 1100, 900]}]}
+        io.open(os.path.join(self.dd, "unified", "page_0.json"), "w", encoding="utf-8").write(
+            json.dumps(j, ensure_ascii=False))
+
+    def _meta(self, title, abs_en):
+        return {"title": {"value": title},
+                "abstract": {"value": None, "page": None, "box": None,
+                             "confidence": {"level": "empty", "source": "abstract_en"},
+                             "lang": None, "fallback": True},
+                "abstract_en": {"value": abs_en, "page": 1, "box": [80, 600, 1100, 900],
+                                "confidence": {"level": "mid", "source": "regex"}}}
+
+    def test_english_article_keeps_english_abstract_as_main(self):
+        en = "The use of geographical indication has been applied to many coffee producing countries."
+        out, _ = repair_metadata(self._meta("The Economic Impact of Arabica Coffee Farmers", en), self.dd)
+        self.assertEqual((out.get("abstract") or {}).get("value"), en)
+        self.assertEqual(((out.get("abstract") or {}).get("confidence") or {}).get("source"),
+                         "source_lang_en")
+        self.assertNotIn("abstract_from_en", out.get("quality_flags") or [])
+
+    def test_japanese_article_still_refuses_english_abstract(self):
+        jp = u"奈良盆地は近畿地方中央部に位置する内陸盆地であり、東西を大和高原と生駒山地に限られる。" * 8
+        self._page("jp_article", jp)
+        en = "The eastern marginal fault of the Nara basin consists of east-dipping faults."
+        out, _ = repair_metadata(self._meta(u"奈良盆地 東縁断層帯の極浅部変形構造", en), self.dd)
+        self.assertFalse(str((out.get("abstract") or {}).get("value") or "").strip())
+        self.assertIn("abstract_from_en", out.get("quality_flags") or [])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

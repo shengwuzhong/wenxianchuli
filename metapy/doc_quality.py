@@ -16,7 +16,7 @@ import re
 import unicodedata
 
 from .ja_names import enrich_author, name_key, normalize_person_name
-from .common import looks_like_author_line
+from .common import looks_like_author_line, clean_affiliations
 
 JP = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
 _WS = re.compile(r"[\s\u3000]+")
@@ -752,11 +752,35 @@ def repair_metadata(meta, doc_dir):
     abstract_en = str(_value(out.get("abstract_en")) or "")
     # (2026-11-26 用户定) 原文语种才是主项: 英文摘要只能作补充, 不得写进 abstract。
     # 旧口径把英文摘要直接写进主字段, qc 只看"非空"就判通过, 全库 325 篇的「日文摘要」
-    # 实际是英文(00256 实证: 值是机构地址+英文摘要)。这里两件事:
+    # 实际是英文(00256 实证: 值是机构地址+英文摘要)。这里三件事:
     #   ① 存量产物里由英文顶替的主项(fallback=True / source=abstract_en)先清空;
-    #   ② 新跑时只记 fallback 标记, 供查看器写「原文献无 · 原文仅提供英文摘要」。
+    #   ② 新跑时只记 fallback 标记, 供查看器写「原文献无 · 原文仅提供英文摘要」;
+    #   ③ 例外 —— 原文本身就是英文的文献(00170 農林業問題研究 的英文论文): 英文摘要
+    #      就是原文语种的主项, 必须留在 abstract, 否则把对的清成错的。
+    #      语种按正文主导文字判(qc.language_of), 不按刊名: 日文刊里的英文论文很常见。
+    src_en = False
+    try:
+        import qc                                   # 根目录模块, 不反向依赖 metapy
+        src_en = qc.language_of(os.path.basename(doc_dir), doc_dir) == u"英文"
+    except Exception:
+        src_en = False
     _ab = out.get("abstract") if isinstance(out.get("abstract"), dict) else {}
-    if _ab.get("fallback") or (_ab.get("confidence") or {}).get("source") == "abstract_en":
+    _ab_is_en = bool(_ab.get("fallback")) or \
+        (_ab.get("confidence") or {}).get("source") == "abstract_en"
+    if src_en and abstract_en:
+        # 英文文献: 主项就是英文摘要(存量被清空的也回填), 用独立 source 与"顶替"区分开
+        cur_src = (_ab.get("confidence") or {}).get("source")
+        if _ab.get("value") != abstract_en or cur_src != "source_lang_en":
+            info["changed"] = True
+        _ae = out.get("abstract_en") if isinstance(out.get("abstract_en"), dict) else {}
+        out["abstract"] = {"value": abstract_en, "page": _ae.get("page"),
+                           "box": _ae.get("box"),
+                           "confidence": {"level": (_ae.get("confidence") or {}).get("level", "mid")
+                                          if isinstance(_ae.get("confidence"), dict) else "mid",
+                                          "source": "source_lang_en"},
+                           "lang": "en", "fallback": False}
+        abstract = abstract_en
+    elif _ab_is_en:
         if not _ab.get("fallback") or _ab.get("value"):
             info["changed"] = True
         out["abstract"] = {"value": None, "page": None, "box": None,
@@ -775,6 +799,21 @@ def repair_metadata(meta, doc_dir):
             flags.add("abstract_missing")
     if isinstance(out.get("abstract"), dict) and out["abstract"].get("fallback"):
         flags.add("abstract_from_en")
+
+    # (2026-11-26) 机构串清洗: LaTeX 上标前缀/投稿历程尾巴/假机构(摘要或引文被当机构)。
+    # 存量 334 篇带这类脏值, 重跑即修; 展示层另有兜底(旧产物不重跑也能看)。
+    if out.get("affiliations"):
+        _aff = clean_affiliations(out["affiliations"])
+        if _aff != out["affiliations"]:
+            out["affiliations"] = _aff
+            info["changed"] = True
+    for _a in (out.get("authors") or []):
+        if isinstance(_a, dict) and _a.get("affiliation"):
+            _c = clean_affiliations([_a["affiliation"]])
+            _v = _c[0] if _c else None
+            if _v != _a["affiliation"]:
+                _a["affiliation"] = _v
+                info["changed"] = True
 
     j = _value(out.get("journal"))
     if j and _bad_journal(j):

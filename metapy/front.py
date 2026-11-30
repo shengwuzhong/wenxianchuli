@@ -35,6 +35,82 @@ def _marker_key(mk):
     return (mk or "").strip().rstrip(")").lstrip("*")
 
 
+# (2026-11-26 T-20261126-AFFIL-MAP) 行首上标标记的三种写法: LaTeX '$ ^{1,*} $'、裸 '^{1)}'、
+# HTML '<sup>1</sup>'。机构行常带其一, 旧代码只在中脚注分支做了归一, 进 affils_zone 时把
+# '$ ^{1} $' 原样留在文本里 → 兜底匹配 '^\^\{?(\d+)' 永远不中, 全体作者落到 affils_zone[0]
+# (01026/01432/02145 实证: 9 位作者全挂到第 1 作者的科室)。
+_SUP_TOKEN = re.compile(u"(\\$\\s*\\^\\{[^}$]*?\\}\\s*\\$|\\^\\{[^}]*\\}|<sup>[^<]*</sup>)")
+_NUM_SPLIT = re.compile(u"[,，、;；\\s]+")
+
+
+def _markers_of(token):
+    """上标 token → 数字标记列表 ['1','2'] (星号/匕首/字母标记丢弃, 只留编号)。"""
+    body = token
+    m = re.match(u"\\$\\s*\\^\\{([^}$]*?)\\}", token)
+    if m:
+        body = m.group(1)
+    else:
+        m = re.match(u"\\^\\{([^}]*)\\}", token) or re.match(u"<sup>([^<]*)</sup>", token)
+        if m:
+            body = m.group(1)
+    out = []
+    for part in _NUM_SPLIT.split(body or ""):
+        part = part.strip().rstrip(")").lstrip("*").replace("†", "").replace("‡", "")
+        if part.isdigit():
+            out.append(part)
+    return out
+
+
+_SUP_DIGITS = u"⁰¹²³⁴⁵⁶⁷⁸⁹"
+# 行首裸编号: '1) ' / '1. ' / '1 ' / '7正会員…'(无分隔符, 只认会员角色词, 避免把 '2015年…' 当编号)
+_LEAD_MARK = re.compile(u"^(\\d{1,2})\\s*(?:[).、．]\\s*|\\s+|(?=正会員|学生会員|学生員|非会員|会員))(.+)$", re.S)
+_INLINE_MARK = re.compile(u"[、,，;；]\\s*(?=\\d{1,2}\\))")
+
+
+def _affil_pieces(s):
+    """机构行 → [(markers, text)]。一行里可能并列多个机构:
+    '$ ^{1} $東大、$ ^{2} $阪大' / '株式会社図研、$ ^{2} $図研テック株式会社'(01529 实证) /
+    '2) 長崎大学…, 3) 社会医療法人…'(01026 实证) / '⁴正会員 …'(01543 Unicode 上标) /
+    '7正会員 博（工）福岡大学…'(00856 无分隔符)。
+    无标记的行返回 [([], 原文)]。"""
+    # Unicode 上标编号 '⁴正会員…' → '4) 正会員…'(01543 实证: 4-6 号机构全是这种写法)
+    m = re.match(u"^([%s]+)" % _SUP_DIGITS, s)
+    if m:
+        num = "".join(str(_SUP_DIGITS.index(ch)) for ch in m.group(1))
+        s = num + ") " + s[m.end():].lstrip()
+    segs = _SUP_TOKEN.split(s)
+    out = []
+    cur, buf = [], segs[0].strip(" ,，、;；·•")
+    for i in range(1, len(segs), 2):
+        if buf:
+            out.append((cur, buf))
+        cur = _markers_of(segs[i])
+        buf = segs[i + 1].strip(" ,，、;；·•") if i + 1 < len(segs) else ""
+    if buf:
+        out.append((cur, buf))
+    # 行内/行首的裸编号('2) 長崎大学…'、'7正会員 …')再切一刀
+    pieces = []
+    for mks, txt in out:
+        if not mks:
+            lm = _LEAD_MARK.match(txt)
+            if lm:
+                mks, txt = [lm.group(1)], lm.group(2).strip(" ,，、;；·•")
+        if not mks:
+            pieces.append((mks, txt))
+            continue
+        parts = _INLINE_MARK.split(txt)
+        if len(parts) == 1:
+            pieces.append((mks, txt))
+            continue
+        pieces.append((mks, parts[0].strip(" ,，、;；·•")))
+        for part in parts[1:]:
+            pm = _LEAD_MARK.match(part)
+            if pm:
+                pieces.append(([pm.group(1)], pm.group(2).strip(" ,，、;；·•")))
+    return [(mk, tx) for mk, tx in pieces if tx]
+
+
+
 def _clean_marker(mk):
     """上标标记清洗: 去 LaTeX 匕首(\\dagger/\\ddagger)、†‡、$ 与花括号残留, 保留 '*1'/'1,2' 语义。"""
     s = _DAGGER.sub("", mk or "")
@@ -133,8 +209,13 @@ def _pick_title(j, want_hangul, want_japanese=False):
                 # 英文作者行不是题名(全拉丁、位于题名区, 按字号/位置打分会胜出)
                 if looks_like_author_line(ln):
                     continue
-                # 机构地址 / 公式 / 参考文献条目同样不是题名
-                if is_address_line(ln) or is_formula_line(ln) or is_reference_line(ln):
+                # 机构地址 / 公式 / 参考文献条目 / 通讯信息行同样不是题名
+                # (2026-11-26) is_contact_line 漏加会出事: 首页作者块第 2 行常是
+                # '$ ^{*} $E-mail: …', 纯拉丁、长度够、无 CJK, 逐行试选时会顶掉英文题名
+                # (9_1/5_55 golden 实证: title_en 变成 E-mail, 并连带把 abs 的英文摘要
+                #  锚点拉到该块, abstract_en 收进正文列表、keywords_lines 整段丢失)。
+                if is_address_line(ln) or is_formula_line(ln) or is_reference_line(ln) \
+                        or is_contact_line(ln):
                     continue
                 cand = ln
                 break
@@ -409,6 +490,12 @@ def front_doc(doc, out_root):
         m = MARKER_LINE.match(s)
         if m:
             return m.group(1).strip(), m.group(2)
+        # (2026-11-26 T-20261126-AFFIL-MAP) 无右括号的编号行: '1 独日本原子力研究開発機構 … 大洗駐在'
+        # (00256 实证: MARKER_LINE 只认 '1)', 两条 JAEA 机构线整条漏收, 3 位作者全落到第 3 作者的东工大)。
+        # 仅接受"1-2 位数字 + 空白/顿号"开头, 且调用方仍会要求机构头词, 正文编号列表不会误入。
+        m3 = re.match(u"^(\\d{1,2})\\s*[.．、]?\\s+(.+)$", s, re.S)
+        if m3:
+            return m3.group(1), m3.group(2).strip()
         return None
 
     # 机构脚注收集: 保留对「普通 Footnote」的跨页过滤, 但机构标记行('* 東京大学…' / '$ ^{1)} $熊本…')即使在
@@ -424,9 +511,16 @@ def front_doc(doc, out_root):
         for ln in (u["main_text"] or "").split("\n"):
             s = ln.strip()
             hit = _affil_marker_line(s)
-            if hit and (AFFIL_HEAD.search(hit[1]) or JP_AFFIL_HEAD.search(hit[1])
-                        or _JP_AFFIL_EXTRA.search(hit[1]) or ROLE_WORDS.search(hit[1])):
-                val = hit[1].strip()
+            if not hit:
+                continue
+            # (2026-11-26 T-20261126-AFFIL-MAP) 一行并列多机构('…薬剤部、$ ^{2} $ネットワーク管理室')
+            # 时按行内标记拆开, 各自入库; 否则第 2 个机构会被当成第 1 个的尾巴(02145/01529 实证)。
+            _pieces = _affil_pieces(hit[1]) if _SUP_TOKEN.search(hit[1]) else [([hit[0]], hit[1])]
+            for _mks, _raw in _pieces:
+                val = (_raw or "").strip(" ,，、·•")
+                if not val or not (AFFIL_HEAD.search(val) or JP_AFFIL_HEAD.search(val)
+                                   or _JP_AFFIL_EXTRA.search(val) or ROLE_WORDS.search(val)):
+                    continue
                 # (2026-11-11 精确性) 机构行截断: 'Corresponding author' 之后常粘入正文
                 # (unify 把正文误并入 Footnote 块, 52_230302 实证: '...E-mail: xxx, Corresponding
                 #  author は，鉄一水素二元系に…'), 机构信息到 Corresponding author 即止。
@@ -434,13 +528,23 @@ def front_doc(doc, out_root):
                 if cut:
                     # 保留 'Corresponding author' 前的机构主体; 若含 E-mail 则截到 E-mail
                     val = val[:cut.start()].rstrip(" ,·•")
-                affil_notes[hit[0]] = val
-                affil_notes_all.append((hit[0], val))
+                key = (_mks[0] if _mks else hit[0])
+                affil_notes[key] = val
+                affil_notes_all.append((key, val))
                 if val not in affil_foot_all:
                     affil_foot_all.append(val)
     # 解析作者行(行内有 2-4 音节韩文名/日文名/罗马锚/上标残留 才算)
     authors = []
-    affils_zone = []
+    affils_zone = []   # [{"markers": ["1"], "text": "東京大学…"}]  (2026-11-26: 由纯字符串改为带标记)
+    affil_ambiguous = []   # 无法按编号定位、且区内机构不唯一的作者名(留空并留痕, 不瞎猜)
+
+    def _push_affil_line(s):
+        """机构行入区: 先剥行首上标并拆行内多编号, 再逐段入库(带编号)。"""
+        for mks, txt in _affil_pieces(s):
+            txt = re.sub(ROLE_WORDS, "", txt).strip("() （）").strip()
+            if txt:
+                affils_zone.append({"markers": mks, "text": txt})
+
     for s, u in zone_lines:
         # (2026-11-11 修复日文) 机构行判定: 命中日文机构头(株式会社/大学/研究科等)即归 affils_zone,
         # 不再要求低仮名比例——片假名公司名(フォーネスライフ株式会社)仮名比例高, 旧条件会漏判,
@@ -453,11 +557,20 @@ def front_doc(doc, out_root):
         # 含强机构词(Department/University/School/Center 等)即归机构, 不再要求无逗号。
         _en_affil_strong = (_hangul_ratio(s) < 0.2 and _japanese_ratio(s) < 0.1
                             and bool(EN_AFFIL_STRONG.search(s)))
+        # (2026-11-26 T-20261126-AFFIL-MAP) 土木学会式机构行: '^{1} 正会員 工修 東京電力(株) 工務部（〒…）'
+        # —— 公司名不含大学/研究所等头词(旧 _jp_affil 判否), 但"上标 + 会员身份"是明确机构行标志;
+        # 5 行里只有含"大学"的第 5 行入区, 其余 4 位作者全被挂到第 5 作者单位(01277 实证)。
+        _sup_affil = False
+        if re.match(u"^\\$?\\s*\\^\\{", s) or re.match(u"^<sup>", s):
+            _ap = _affil_pieces(s)
+            _sup_affil = bool(_ap) and bool(_ap[0][0]) and bool(
+                re.match(u"^(?:正会員|学生会員|学生員|非会員|会員|名誉会員|特別会員|工博|工修|博（|修（)", _ap[0][1]))
         if (re.fullmatch(u"[\\(（].+[\\)）]", s) and (AFFIL_HEAD.search(s) or JP_AFFIL_HEAD.search(s))) or \
            _jp_affil or \
            _en_affil_strong or \
+           _sup_affil or \
            ((_hangul_ratio(s) < 0.2 and _japanese_ratio(s) < 0.1) and (AFFIL_HEAD.search(s) or JP_AFFIL_HEAD.search(s)) and "," not in s):
-            affils_zone.append(re.sub(ROLE_WORDS, "", s).strip("() ").strip())
+            _push_affil_line(s)
             continue
         # (2026-11-26) 非机构行里的表格说明/图注排除: 含冒号, 或以 凡例/図/表/注 起头, 或整行
         # 是无分隔符的长 CJK 短语(00619_jjsidre 实证: '凡例：新築'、
@@ -493,46 +606,78 @@ def front_doc(doc, out_root):
                 p["roman_source"] = True   # 英题下作者区=罗马拼音来源, 事后链接到韩文作者
         authors.extend(parsed)
         if not parsed and (AFFIL_HEAD.search(s) or JP_AFFIL_HEAD.search(s)):
-            affils_zone.append(re.sub(ROLE_WORDS, "", s).strip("() ").strip())
+            _push_affil_line(s)
+    # (2026-11-26 T-20261126-AFFIL-MAP) 首条机构行无编号、后面几条有编号时, 首条按惯例就是 1 号
+    # (01398_proee2005a 实证: 作者行下方紧跟 '独立行政法人土木研究所…交流研究員（〒…）' 无编号,
+    # 后两条为 '²…上席研究員' / '$ ^{3} $…主任研究員')。仅当 1 号未被占用时补。
+    if affils_zone and not affils_zone[0]["markers"]:
+        _used = set(m for z in affils_zone[1:] for m in z["markers"])
+        if "1" not in _used:
+            affils_zone[0]["markers"] = ["1"]
     # 机构脚注配对(上标集合→机构) + 罗马拼音锚/序链接
     def _norm_roman(s):
         return re.sub(r"[^a-z]", "", (s or "").lower())
 
+    def _nums_of_key(k):
+        """标记键 → 数字列表: '1,*'→['1'], '2,3)'→['2','3'], '*1'→['1'], '1*'→['1']。"""
+        out = []
+        for part in re.split(u"[,，、;；\\s]+", (k or "").strip()):
+            # (2026-11-26) 逐段找数字: '$ ^{1*} $'(通讯作者星号后置) 的 '1*' 也要能对上 1 号
+            for n in re.findall(r"\d+", part):
+                if n not in out:
+                    out.append(n)
+        return out
+
     for a in authors:
         _marker_nums = []
-        _seen = {}
         for mk in a["markers"]:
             # (2026-11-13) 星号前缀归一: 日文作者上标 '*1' 与机构脚注 '1) 同志社…' 是同一编号体系
             # (2025_1 实证: 作者 '*1..*5' vs 脚注 '1)..5)' 直接全等比较不命中, 5 人 affiliation 全空)。
-            raw_mk = mk.strip()
-            key = _marker_key(raw_mk)
-            _marker_nums += [int(x) for x in re.findall(r"\d+", key)]
-            for _i, (nk, nv) in enumerate(affil_notes_all):
-                nk1 = nk.strip()
-                nk0 = _marker_key(nk1)
-                # 第三项用原始 '*' 判定: lstrip 后裸 '*' 会变成空串, 与只写 '*' 的脚注('* 東京大学…')失配
-                if (key and nk0 == key) or (key.isdigit() and nk0 == key) \
-                        or (nk1 == "*" and raw_mk == "*"):
-                    _seen[nv] = _i     # 同值取最后一次出现(与旧 dict 覆盖语义一致)
-        if _seen:
+            # (2026-11-26 T-20261126-AFFIL-MAP) 逐编号配对: '$ ^{1,*} $'(通讯作者星号) 与 '2,3)'
+            # 旧代码整串比对, '1,*' 既不是 '1' 也不是 '*', 一个脚注都配不上 → 全体落到 affils_zone[0]
+            # (00256/01026/01398 实证)。按编号顺序取第一个能配上的, 即第一单位(=署名顺序主单位)。
+            for n in _nums_of_key(_marker_key(str(mk).strip())):
+                if int(n) not in _marker_nums:
+                    _marker_nums.append(int(n))
+        for n in _marker_nums:
+            vals = [nv for (nk, nv) in affil_notes_all
+                    if str(n) in _nums_of_key(_marker_key(nk.strip()))]
+            if not vals:
+                continue
             # 同一编号常有日/英两套脚注('*1 同志社…' 与 '*1 Graduate School…'), 取文档中后出现者
             # (2025_1 的日文脚注在后 → 得日文机构; 52_230302 的英文脚注在后 → 保持原英文结果不变)。
-            _pick = sorted(_seen.items(), key=lambda t: -t[1])[0][0]
+            _pick = vals[-1]
             mrole = ROLE_WORDS.search(_pick)
             a["affiliation"] = a["affiliation"] or ROLE_WORDS.sub("", _pick).strip(" ,·•")
             a["role"] = a["role"] or (mrole.group(1) if mrole else None)
+            break
+        if a["affiliation"] is None and any(str(mk).strip() == "*" for mk in a["markers"]):
+            # 只写 '*' 的刊物('* 東京大学…'): 作者标记也是裸星号。
+            # 注意: 无标记作者不走这条(页眉作者会被误挂到通讯作者单位, 52_230302 golden 实证)。
+            _star = [nv for (nk, nv) in affil_notes_all if nk.strip() == "*"]
+            if _star:
+                a["affiliation"] = ROLE_WORDS.sub("", _star[-1]).strip(" ,·•")
         if a["affiliation"] is None and affils_zone:
-            # (2026-11-11 扩展日文) 机构在正文而非脚注时(5_55 实证), 从 affils_zone 按上标前缀匹配:
-            # 作者 marker '1'/'1,2'/'*1,2,3' 的每个数字 → 机构行 '^{n} ' 前缀。
-            _hits = []
-            for v in affils_zone:
-                msup = re.match(u"\\^\\{?(\\d+)", v)
-                if msup and int(msup.group(1)) in _marker_nums:
-                    _hits.append(re.sub(u"^\\^\\{?\\d+\\}?\\s*", "", v).strip())
+            # (2026-11-11 扩展日文) 机构在正文而非脚注时(5_55 实证), 从 affils_zone 按编号匹配。
+            # (2026-11-26) 区条目已带编号; 匹配不到时只在"全篇唯一机构"时兜底, 多机构一律留空留痕 ——
+            # 旧行为 affils_zone[0] 会把第 1 作者的机构发给所有人(00856/01543/00167 实证)。
+            _hits = [z["text"] for z in affils_zone
+                     if set(z["markers"]) & set(str(n) for n in _marker_nums)]
             if _hits:
                 a["affiliation"] = _hits[0]
             else:
-                a["affiliation"] = affils_zone[0]
+                _uniq = []
+                for z in affils_zone:
+                    if z["text"] not in _uniq:
+                        _uniq.append(z["text"])
+                if len(_uniq) == 1:
+                    a["affiliation"] = _uniq[0]
+                elif not _marker_nums:
+                    # 作者本身没有任何上标(页眉/连写作者): 无从核对, 沿用"首个机构"兜底
+                    # (42_103/42_185/42_93 golden 实证: 这 3 篇的作者只在 running head 出现)
+                    a["affiliation"] = affils_zone[0]["text"]
+                else:
+                    affil_ambiguous.append(a.get("name") or "")
     roman_pool = [a for a in authors if a.get("roman_source")]
     ko_authors = [a for a in authors if not a.get("roman_source")]
     # (2026-11-12 T-20261112-WB-META2) 连写姓名切分: 日文作者被 OCR 连写成一个 name
@@ -566,6 +711,10 @@ def front_doc(doc, out_root):
                         ka["roman"] = ra["name"]
                         break
     authors = ko_authors
+    if affil_ambiguous:
+        # 只留最终作者(解析期会有地址行/正文行被切成的候选作者, 后续被过滤掉, 不该留在留痕里)
+        _names = set(a.get("name") or "" for a in authors)
+        affil_ambiguous = [n for n in affil_ambiguous if n in _names]
     # (2026-11-11 扩展日文) 兜底: 首页无作者区时, 从全文档页眉 running head 识别
     # 「姓名・姓名」形态作者(日文综述「解説・資料」栏目: 作者在奇数页页眉, 如 '森 悠一郎・鍵 裕之')。
     # 保守约束: 仅当 authors 为空; 行由「・」分隔的 2-4 段 CJK 名组成; 且与标题/期刊名折叠值不同。
@@ -608,10 +757,10 @@ def front_doc(doc, out_root):
     for a in authors:
         if a["affiliation"] and a["affiliation"] not in affils:
             affils.append(a["affiliation"])
-    for v in affils_zone:
+    for _z in affils_zone:
         # (2026-11-11) 去上标前缀(^{1})再收录, 与作者关联的去前缀机构对齐去重
-        # (2026-11-26) 同一标记在 LaTeX 读数里是 '$ ^{2} $机构'(01241_trol 实证), 一并去
-        v = re.sub(u"^(?:\\$\\s*)?\\^\\{?\\d+\\}?\\s*(?:\\$)?\\s*", "", v).strip()
+        # (2026-11-26) 入区时已剥前缀; 此处保留一道兜底(旧审计/外部调用可能仍传带前缀的串)
+        v = re.sub(u"^(?:\\$\\s*)?\\^\\{?\\d+\\}?\\s*(?:\\$)?\\s*", "", _z["text"]).strip()
         if v and v not in affils:
             affils.append(v)
     # (2026-11-11 扩展日文) 机构兜底: 首页脚注里 '标记) 机构' 行(如 '* 東京大学大学院理学系研究科…')
@@ -619,6 +768,9 @@ def front_doc(doc, out_root):
     for v in affil_foot_all:
         if v and v not in affils:
             affils.append(v)
+    # (2026-11-26) 剥 LaTeX 上标前缀/投稿历程尾巴, 并剔掉整条其实是摘要/正文/参考文献的
+    # 假机构(首页脚注区解析错位: 'あらまし …' / '[1] H. Amitsuka…' 被当成机构)
+    affils = clean_affiliations(affils)
 
     def _best_text(u):
         """题名取值: 主读法之外, 若各渠道 dice 与主读法≥0.8, 取断行/空格最多者(dots 断行='\n' 版
@@ -692,7 +844,8 @@ def front_doc(doc, out_root):
                   "title": {"basis": t_ko_c["basis"]},
                   "title_en": {"basis": t_en_c["basis"]},
                   "front_notes": {"author_zone_lines": [s for s, _ in zone_lines],
-                                  "affil_footnotes": affil_notes}})
+                                  "affil_footnotes": affil_notes,
+                                  "affil_ambiguous": affil_ambiguous}})
     save_audit(doc_dir, audit)
     print("== ② %s ==" % doc)
     print("  title    : %s" % ((meta["title"]["value"] or "")[:56]))

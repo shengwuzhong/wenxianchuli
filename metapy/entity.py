@@ -21,7 +21,7 @@ import glob, hashlib, subprocess
 
 from .common import (_fold, _foldv, load_audit, save_audit, CONTENT_TYPES, STRUCT_TYPES,
                      _is_margin, _content_blocks, _col_of, _col_blocks, _line_h,
-                     ROOT, YEAR_RE, YEAR_OK)
+                     ROOT, YEAR_RE, YEAR_OK, KW_LINE)
 
 # ================= 闭合词典(追加制) =================
 
@@ -169,7 +169,10 @@ def load_body_blocks(doc, out_root, include_ref=False, types=None):
         for u in j.get("unified") or []:
             if u.get("type") not in types:
                 continue
-            if u.get("cross_page", {}).get("role"):
+            # role 只有 head/tail 两种(全库 550/472): head 是被合并走的碎片(内容已并入
+            # merged_into 指向的块), tail 是缝合后的成品块。原先"有 role 就跳过"会把
+            # tail 一起丢掉 —— 全库 472 个成品块、2025_1 单篇丢 21 段 9607 字正文。
+            if (u.get("cross_page") or {}).get("role") == "head":
                 continue
             if _is_margin(u, W):
                 continue
@@ -186,6 +189,27 @@ def load_body_blocks(doc, out_root, include_ref=False, types=None):
 # 作者区带 '$ ^{1,2} $' LaTeX 上标; 机构区带 '^{1} ' 前缀(作者-机构对应脚注)
 _FRONT_NOISE = re.compile(r"^\s*(\\^\\{\\d|\^{2,}\d|E-mail|\\$\\s*\\^\\{|\\*\\s*E-mail)", re.I)
 _AUTHOR_ZONE = re.compile(r"\$\s*\^\{")
+
+
+
+_MASTHEAD_YEAR = re.compile(r"\b(?:19|20)\d{2}\b")
+
+
+def _is_masthead(line, journal):
+    """行是否为刊头/页脚(刊名 + 年份 + 卷期): '診断病理 2025, 42 (2)'。
+
+    只在已知刊名(journal)时生效, 且整行必须很短 —— 正文引用里出现刊名不会命中。
+    _doc_heads 的 running 头检测按"跨页重复"工作, 单页文档或每页刊期相同的刊物
+    检测不出来(42_185/42_93 实证), 这里用刊名兜底。
+    """
+    line = (line or "").strip()
+    j = (journal or "").strip()
+    if not j or len(line) > 40:
+        return False
+    # 允许页码前缀: '106 診断病理 2025, 42 (2)' 也是刊头行
+    if not re.match(r"^\s*(?:\d{1,4}\s+)?%s" % re.escape(j[:max(2, min(len(j), 8))]), line):
+        return False
+    return bool(_MASTHEAD_YEAR.search(line)) and bool(re.search(r"\d+\s*[（(]\s*\d+", line))
 
 
 def _is_front_matter(t):
@@ -208,6 +232,14 @@ def _build_body(blocks, pdata, doc, out_root):
                                   encoding="utf-8")) for p in pages}
     from .common import _doc_heads, _clean_lines
     doc_heads = _doc_heads(pdata, pages)
+    journal = ""
+    _mfp = os.path.join(doc_dir, "metadata.json")
+    if os.path.isfile(_mfp):
+        try:
+            journal = ((json.load(io.open(_mfp, encoding="utf-8")).get("journal") or {})
+                       .get("value") or "")
+        except Exception:
+            journal = ""
     paras = []
     for p in pages:
         j = pdata[p]
@@ -215,16 +247,24 @@ def _build_body(blocks, pdata, doc, out_root):
             continue
         W = j.get("w") or 0
         boundary = _page_col_boundary_local(j, W)
+        # 关键词行不进正文(2026-11-26)。52_230725 的关键词块版面 y 排在「I. はじめに」
+        # 之后、42_103/42_93 的关键词行夹在题录区, 都会混进 body。这条判据只看行文本,
+        # 与版面无关, 零误删风险。
+        # 注: 「首页正文起点之前一律跳过」的 cut-off 规则试过, 但双栏/通栏混排时会误删
+        # 正文(2025_1 右栏首段、00074 两段), 已回退, 摘要/题名混入 body 仍待单独处理。
         ordered = []
         for u in j.get("unified") or []:
             if u.get("type") != "Text":      # 正文只取 Text, 脚注/图/表/题注不混入
                 continue
-            if u.get("cross_page", {}).get("role"):
+            # 只跳 head(碎片), 保留 tail(缝合成品) —— 见 load_body_blocks 的说明
+            if (u.get("cross_page") or {}).get("role") == "head":
                 continue
             if _is_margin(u, W):
                 continue
             t = (u.get("main_text") or "").strip()
             if not t:
+                continue
+            if p == 0 and KW_LINE.match(t.split("\n")[0].strip()):
                 continue
             col = _col_of_b_local(u, boundary, W)
             ordered.append((col, u["box"][1], u["box"][0], t))
@@ -234,7 +274,10 @@ def _build_body(blocks, pdata, doc, out_root):
                 continue
             cleaned, _ = _clean_lines(t, set(), doc_heads)
             if cleaned:
-                paras.append(cleaned)
+                lines = [ln for ln in cleaned.split("\n")
+                         if ln.strip() and not _is_masthead(ln, journal)]
+                if lines:
+                    paras.append("\n".join(lines))
     return "\n\n".join(paras).strip()
 
 
@@ -280,7 +323,10 @@ def _extract_funding(blocks):
             matches = list(_FUNDING_NO_STRICT.finditer(sent)) or list(_FUNDING_NO.finditer(sent))
             grants = []
             for m in matches:
-                value = (m.group(1) or m.group(0)).strip()
+                # _FUNDING_NO_STRICT 带捕获组, _FUNDING_NO 没有 —— 一律取 group(1) 会
+                # IndexError: no such group(00009_use 实证, 全库重跑首篇即炸)。
+                # 有捕获组也可能没匹配(可选组), 取到 None 要能回落到 group(0)
+                value = ((m.group(1) if m.re.groups else None) or m.group(0) or "").strip()
                 if value and value not in grants:
                     grants.append(value)
             agency = agencies[0] if agencies else None
