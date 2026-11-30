@@ -131,6 +131,62 @@ class KeywordMainFieldTest(unittest.TestCase):
         self.assertEqual(len(out.get("keywords_auto") or []), 2)
 
 
+class KeywordHeadVariantTest(unittest.TestCase):
+    """T-20261130-JP-KW: 关键词头词的变体与包裹形态（全库 120 篇实证）。"""
+
+    @staticmethod
+    def _parse(s, lines=None):
+        from metapy import issue
+        lines = lines or [s]
+        got = issue._kw_parse(s, lines, 0)
+        return got
+
+    def test_sakuin_yougo_head(self):
+        # 日本医学会誌的标准写法, 旧 KW_LINE 完全没有这个头词
+        got = self._parse(u"索引用語：早期胃癌，画像強調内視鏡，NBI 拡大内視鏡")
+        self.assertIsNotNone(got)
+        self.assertFalse(got[0])                       # 日文组
+        self.assertEqual(got[1][0], u"早期胃癌")
+        self.assertEqual(len(got[1]), 3)
+
+    def test_sakuin_yougo_with_em_dash(self):
+        got = self._parse(u"索引用語——剝離性間質性肺炎，気管支肺胞洗浄，外科的肺生検")
+        self.assertEqual(got[1][0], u"剝離性間質性肺炎")
+        self.assertEqual(len(got[1]), 3)
+
+    def test_bracket_and_bold_wrappers(self):
+        # **Key words:** / 〔Key Words〕 / [キーワード] / ● Key words: / ▶ キーワード
+        for s, first in ((u"**Key words:** stringhalt, baclofen", "stringhalt"),
+                         (u"〔Key Words〕 内視鏡的胆管ステント，大腸ステント", u"内視鏡的胆管ステント"),
+                         (u"[キーワード] GIS, 情報リテラシー", "GIS"),
+                         (u"● Key words: Design Value, Sensory Intensity", "Design Value"),
+                         (u"▶ キーワード 中性子回折, 高圧", u"中性子回折")):
+            got = self._parse(s)
+            self.assertIsNotNone(got, s)
+            self.assertEqual(got[1][0], first, s)
+
+    def test_wabun_prefixed_head(self):
+        # 「和文キーワード」是「和文」+头词, 旧规则整行不认
+        got = self._parse(u"和文キーワード")
+        self.assertIsNotNone(got)
+
+    def test_head_alone_takes_terms_from_next_line(self):
+        # 标记独占一行、词条在下一行(00120/00212/00528 实证)
+        lines = [u"キーワード", u"奈良盆地東縁断層帯，地中レーダ，スタッキング処理"]
+        got = self._parse(lines[0], lines)
+        self.assertEqual(got[1], [u"奈良盆地東縁断層帯", u"地中レーダ", u"スタッキング処理"])
+
+    def test_decor_residue_is_not_a_term(self):
+        # '$' '**' 之类装饰残渣不能变成词条
+        got = self._parse(u"$$ < キーワード> $$ 中性子回折, 高圧")
+        self.assertEqual(got[1], [u"中性子回折", u"高圧"])
+
+    def test_plain_line_still_not_keywords(self):
+        # 反例: 没有头词的正文行不得被当关键词行
+        from metapy import issue
+        self.assertIsNone(issue._kw_parse(u"本研究では土壌浸透とリン吸着を扱う。", [], 0))
+
+
 class TitleEnglishTest(unittest.TestCase):
     def setUp(self):
         self.dd = tempfile.mkdtemp(prefix="meta_title_")

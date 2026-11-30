@@ -746,12 +746,30 @@ def _derive_pages(page_values):
     return offset, offset + last_p, support, offset
 
 
+# 2026-11-30[JP-KW] 共通 KW_LINE 只认「行首紧贴标记」, 但日文语料两种高频写法都漏:
+#   ① 变体头词「索引用語：」(日本消化器病学会雑誌等医学会誌的标准写法, 全库 60+ 篇);
+#   ② 包裹/装饰形态「**Key words:**」「〔Key Words〕」「[キーワード]」「<キーワード>」
+#      「● Key words:」「▶ キーワード」「$$ < キーワード> $$」「和文キーワード」。
+# 只在 issue.py 里扩, 不动 common.KW_LINE(abs.py 的摘要边界判定仍按原口径,
+# 扩头词会让「索引用語」被当成摘要结束标记, 属另一条链, 需单独评估)。
+KW_EXT = re.compile(
+    u"^[\\s\\u3000$*\\-–—•·■◆★●○▶►▪□◇※#]*"
+    u"(?:【|\\[|〔|<|（|\\()?\\s*"
+    u"(?:和\\s*文|英\\s*文)?\\s*"
+    u"(キー\\s*ワード|キー\\s*ワーズ|キイ\\s*ワード|鍵\\s*語|"
+    u"Key\\s*words?|Keywords?|KEY\\s*WORDS?|"
+    u"索引用語|索引語|"
+    u"키\\s*워드|중심\\s*어|핵심\\s*어|주요\\s*어|주제\\s*어)\\s*"
+    u"(?:】|\\]|〕|>|\\)|）|\\*\\*)?"
+    u"(?:[:：\\-—–$*]|\\s)*", re.I)
+
+
 def _kw_parse(s, lines, i):
-    """单条 KW_LINE 行 → (en, items, raw) 或 None。en=头词含 ASCII 字母(英文组);
+    """单条关键词行 → (en, items, raw) 或 None。en=头词含 ASCII 字母(英文组);
     有冒号取冒号后, 无冒号剥头词尾部/空白; 剥 '(Key Words)' 式标签残留(B3);
-    同块续行(行尾逗/分号/· 未完结, ≤4 行, 遇头词/摘要头/목차行停); 逗号/分号切分。
+    续行(行尾逗/分号/· 未完结, ≤4 行, 遇头词/摘要头/목차行停); 逗号/分号切分。
     items 长度>1、≤15; raw=命中行+续行原文(审计留痕)。"""
-    m = KW_LINE.match(s)
+    m = KW_EXT.match(s)
     if not m:
         return None
     en = bool(re.search(r"[A-Za-z]", m.group(1) or ""))
@@ -764,14 +782,17 @@ def _kw_parse(s, lines, i):
     while (not acc or acc.endswith((",", u"，", ";", u"；", u"·"))) and \
             jj < len(lines) and jj <= i + 4:
         nxt = lines[jj].strip()
-        if KW_LINE.match(nxt) or ABS_HEAD_KO.match(nxt) or ABS_HEAD_EN.match(nxt) \
+        if KW_LINE.match(nxt) or KW_EXT.match(nxt) \
+                or ABS_HEAD_KO.match(nxt) or ABS_HEAD_EN.match(nxt) \
                 or re.match(r"^(요\s*약|서\s*론|Ⅰ\.|Abstract$)", nxt):
             break
         acc += " " + nxt
         jj += 1
     raw = [s] + [lines[k].strip() for k in range(i + 1, jj) if lines[k].strip()]
     items = [x.strip().strip(".").strip() for x in _KW_SPLIT.split(acc)]
-    items = [x for x in items if x and len(x) > 1][:15]
+    # 装饰残渣('$$' '<' '**') 不是词条: 至少要有一个字母/数字/假名
+    items = [x for x in items
+             if x and len(x) > 1 and re.search(u"[0-9A-Za-z\\u3040-\\u30ff\\u4e00-\\u9fff가-힣]", x)][:15]
     return en, items, raw
 
 
@@ -873,25 +894,31 @@ def issue_doc(doc, out_root):
         j = pdata[p]
         blocks = [u for u in j["unified"] if (u["main_text"] or "").strip()]
         blocks.sort(key=lambda u: (u["box"][1], u["box"][0]))
+        # 2026-11-30[JP-KW] 续行范围从「同块」放宽到「同页」: 标记独占一块、词条在下一块
+        # 是常态(00120 'Key words:' / 00212 'Keywords' / 00528 'キーワード：' 实证),
+        # 只认同块续行时这些篇的 items 恒为空, 27 篇被记为「原文有但未抽」。
+        plines = []
         for u in blocks:
+            for ln in (u["main_text"] or "").split("\n"):
+                if ln.strip():
+                    plines.append(ln.strip())
+        for i, ln in enumerate(plines):
             if kws and kws_en:
                 break
-            lines = (u["main_text"] or "").split("\n")
-            for i, ln in enumerate(lines):
-                got = _kw_parse(ln.strip(), lines, i)
-                if not got:
+            got = _kw_parse(ln, plines, i)
+            if not got:
+                continue
+            en, items, raw = got
+            if not items:
+                continue
+            if en:
+                if kws_en:
                     continue
-                en, items, raw = got
-                if not items:
+                kws_en, kw_raw_en, kw_loc_en = items, raw, {"page": p + 1}
+            else:
+                if kws:
                     continue
-                if en:
-                    if kws_en:
-                        continue
-                    kws_en, kw_raw_en, kw_loc_en = items, raw, {"page": p + 1, "uid": u["uid"]}
-                else:
-                    if kws:
-                        continue
-                    kws, kw_raw, kw_loc = items, raw, {"page": p + 1, "uid": u["uid"]}
+                kws, kw_raw, kw_loc = items, raw, {"page": p + 1}
     # (2026-11-24) 日文期刊页眉有时只有英/拉丁刊名（如 IEEJ Trans. PE）：
     # journal 为空而 journal_en 有高置信值，不能把 journal 留空；回填空字段并标注 provenance。
     # 但页眉也常是学会/机构名（Japanese Educational Research Association 等），

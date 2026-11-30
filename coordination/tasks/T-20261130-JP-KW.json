@@ -3,7 +3,7 @@
  "title": "原文关键词行未抽出(keywords 仅 13.7%), 与 keywords_auto 严格区分",
  "priority": "P2",
  "owner": "workbuddy",
- "status": "claimed",
+ "status": "review",
  "depends_on": [
   "T-20261130-JP-METRICS"
  ],
@@ -33,5 +33,5 @@
  "handoff_to": "deepseek",
  "notes": "JATOKENIZE 三任务已合并且只影响 keywords_auto(92.8% 一致, 收益在边缘情形); 不得当作本任务成绩",
  "created_at": "2026-11-30T08:34:34+00:00",
- "updated_at": "2026-11-30T08:34:34+00:00"
+ "updated_at": "2026-11-30T09:34:29+00:00"
 }
