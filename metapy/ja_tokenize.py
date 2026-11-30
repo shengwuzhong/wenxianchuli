@@ -1,48 +1,104 @@
 # -*- coding: utf-8 -*-
-"""日文分词/形态素分析（可选依赖，带降级）。
+"""Japanese morphology with explicit, auditable fallback.
 
-用途：
-  - 给字段抽取提供可靠的日文词边界；
-  - 给关键词候选、作者/机构、全文检索提供 token；
-  - 输出 raw surface + normalized form + POS + 原文 offset。
-
-优先 SudachiPy + sudachidict_core；未安装时使用正则降级，不阻断主流程。
+Offsets always refer to the unchanged input, in Python characters (end exclusive).
+Sudachi is preferred; Janome is optional. Regex provides coarse spans only and
+must not supply semantic content words to keywords or citation resolution.
 """
+import importlib.metadata
 import json
 import re
 import sys
+import warnings
 
 _TOKENIZER = None
+_DICTIONARY = None
 _BACKEND = "regex"
+_REQUESTED = "auto"
+_DEFAULT_MODE = "C"
+_REQUIRE_MORPHOLOGY = False
+_ERRORS = []
+_WARNED = set()
+_FAILURE = None
+_MAX_INPUT_BYTES = 40000  # Safely below Sudachi's UTF-8 input limit.
+
+
+class TokenizerUnavailable(RuntimeError):
+    """A requested morphology backend cannot be used."""
+
+
+def configure(backend="auto", mode="C", require_morphology=False):
+    """Configure a process before use; auto falls back, named backends fail closed.
+
+    A/B/C are Sudachi granularity policies. Janome and regex have fixed granularity;
+    diagnostics reports requested and effective modes separately.
+    """
+    global _TOKENIZER, _DICTIONARY, _BACKEND, _REQUESTED, _DEFAULT_MODE
+    global _REQUIRE_MORPHOLOGY, _ERRORS, _WARNED, _FAILURE
+    if backend not in ("auto", "sudachi", "janome", "regex"):
+        raise ValueError("backend must be auto, sudachi, janome or regex")
+    mode = _validate_mode(mode)
+    _TOKENIZER, _DICTIONARY, _BACKEND = None, None, "regex"
+    _REQUESTED, _DEFAULT_MODE = backend, mode
+    _REQUIRE_MORPHOLOGY = bool(require_morphology)
+    _ERRORS, _WARNED, _FAILURE = [], set(), None
+
+
+def _validate_mode(mode):
+    mode = str(mode).upper()
+    if mode not in ("A", "B", "C"):
+        raise ValueError("mode must be A, B or C")
+    return mode
+
+
+def _warn_fallback():
+    global _WARNED
+    if _BACKEND not in _WARNED:
+        warnings.warn("Japanese tokenizer uses %s; %s. See diagnostics()." % (
+            _BACKEND, "coarse spans only, semantic candidates disabled"
+            if _BACKEND == "regex" else "Sudachi unavailable, fixed Janome granularity"),
+            RuntimeWarning, stacklevel=3)
+        _WARNED.add(_BACKEND)
+
+
+def _initialize(candidates):
+    global _TOKENIZER, _DICTIONARY, _BACKEND, _FAILURE
+    for name in candidates:
+        try:
+            if name == "sudachi":
+                from sudachipy import dictionary
+                try:
+                    d = dictionary.Dictionary(dict="core")
+                except TypeError:
+                    d = dictionary.Dictionary(dict_type="core")
+                _TOKENIZER = d.tokenizer() if hasattr(d, "tokenizer") else d.create()
+                _DICTIONARY = d  # Keep the dictionary alive with its tokenizer.
+            elif name == "janome":
+                from janome.tokenizer import Tokenizer
+                _TOKENIZER, _DICTIONARY = Tokenizer(), None
+            else:
+                if _REQUIRE_MORPHOLOGY:
+                    raise TokenizerUnavailable("morphology required; regex is coarse only")
+                _TOKENIZER, _DICTIONARY = False, None
+            _BACKEND = name
+            if _REQUESTED == "auto" and name != "sudachi":
+                _warn_fallback()
+            return _TOKENIZER
+        except Exception as exc:
+            _ERRORS.append({"backend": name, "phase": "initialize",
+                            "type": type(exc).__name__, "message": str(exc)})
+    _FAILURE = "Japanese tokenizer unavailable: " + "; ".join(
+        "%s: %s" % (e["backend"], e["message"]) for e in _ERRORS)
+    raise TokenizerUnavailable(_FAILURE)
 
 
 def _get_tokenizer():
-    global _TOKENIZER, _BACKEND
-    if _TOKENIZER is not None:
-        return _TOKENIZER
-    try:
-        from sudachipy import dictionary
-        try:
-            d = dictionary.Dictionary(dict="core")
-        except TypeError:
-            d = dictionary.Dictionary(dict_type="core")
-        try:
-            _TOKENIZER = d.tokenizer()
-        except AttributeError:
-            _TOKENIZER = d.create()
-        _BACKEND = "sudachi"
-        return _TOKENIZER
-    except Exception:
-        pass
-    try:
-        from janome.tokenizer import Tokenizer as JanomeTokenizer
-        _TOKENIZER = JanomeTokenizer()
-        _BACKEND = "janome"
-        return _TOKENIZER
-    except Exception:
-        _TOKENIZER = False
-        _BACKEND = "regex"
-        return _TOKENIZER
+    if _FAILURE:
+        raise TokenizerUnavailable(_FAILURE)
+    if _TOKENIZER is None:
+        return _initialize(["sudachi", "janome", "regex"]
+                           if _REQUESTED == "auto" else [_REQUESTED])
+    return _TOKENIZER
 
 
 def backend():
@@ -50,43 +106,81 @@ def backend():
     return _BACKEND
 
 
-def _sudachi_mode(mode):
+def _versions():
+    versions = {}
+    for name in ("SudachiPy", "sudachidict_core", "Janome"):
+        try:
+            versions[name] = importlib.metadata.version(name)
+        except importlib.metadata.PackageNotFoundError:
+            versions[name] = None
+    return versions
+
+
+def diagnostics(mode=None):
+    """JSON-serializable provenance; never changes or normalizes the input."""
+    mode = _validate_mode(_DEFAULT_MODE if mode is None else mode)
     try:
-        from sudachipy import tokenizer as st
-        return {"A": st.Tokenizer.SplitMode.A,
-                "B": st.Tokenizer.SplitMode.B,
-                "C": st.Tokenizer.SplitMode.C}.get((mode or "C").upper(), st.Tokenizer.SplitMode.C)
-    except Exception:
-        return None
+        b, error = backend(), None
+    except TokenizerUnavailable as exc:
+        b, error = "unavailable", str(exc)
+    morphology = b in ("sudachi", "janome")
+    return {"schema_version": 1, "backend": b, "requested_backend": _REQUESTED,
+            "mode": mode, "effective_mode": mode if b == "sudachi" else None,
+            "dictionary": "core" if b == "sudachi" else ("ipadic" if b == "janome" else None),
+            "package_versions": _versions(), "degraded": not morphology,
+            "capabilities": {"offsets": b != "unavailable", "morphology": morphology,
+                             "content_words": morphology},
+            "normalized_kind": {"sudachi": "dictionary_normalized_form",
+                                "janome": "base_form", "regex": "surface"}.get(b),
+            "offset_unit": "python_character", "max_input_bytes": _MAX_INPUT_BYTES,
+            "errors": [dict(e) for e in _ERRORS], "error": error}
+
+
+def _token(surface, normalized, reading, pos, start, end, b):
+    raw_pos = list(pos or ["*"])
+    major = raw_pos[0]
+    if major in ("記号", "空白"):
+        major = "補助記号"
+    elif major == "形状詞" or (major == "名詞" and len(raw_pos) > 1
+                               and raw_pos[1] == "形容動詞語幹"):
+        major = "形容詞"
+    return {"surface": surface, "normalized": normalized if normalized not in (None, "", "*") else surface,
+            "reading": reading if reading not in (None, "*") else "",
+            "pos": (raw_pos + ["*"] * 6)[:6], "pos_raw": raw_pos,
+            "pos_major": major, "start": start, "end": end,
+            "backend": b, "degraded": b == "regex", "boundary_forced": False}
+
+
+def _sudachi_mode(mode):
+    from sudachipy import tokenizer as st
+    return {"A": st.Tokenizer.SplitMode.A, "B": st.Tokenizer.SplitMode.B,
+            "C": st.Tokenizer.SplitMode.C}[mode]
 
 
 def _tokenize_sudachi(text, mode="C"):
-    tok = _get_tokenizer()
-    out = []
-    for m in tok.tokenize(text, _sudachi_mode(mode)):
-        pos = m.part_of_speech()
-        out.append({
-            "surface": m.surface(),
-            "normalized": m.normalized_form(),
-            "reading": m.reading_form(),
-            "pos": list(pos),
-            "start": m.begin(),
-            "end": m.end(),
-        })
-    return out
+    return [_token(m.surface(), m.normalized_form(), m.reading_form(),
+                   m.part_of_speech(), m.begin(), m.end(), "sudachi")
+            for m in _get_tokenizer().tokenize(text, _sudachi_mode(mode))]
 
 
 def _tokenize_janome(text):
-    tok = _get_tokenizer()
-    out = []
-    for m in tok.tokenize(text):
+    out, cursor = [], 0
+    for m in _get_tokenizer().tokenize(text):
         s = m.surface
-        base = m.base_form or s
-        pos = (m.part_of_speech or "").split(",")
-        out.append({
-            "surface": s, "normalized": base, "reading": m.reading or "",
-            "pos": pos, "start": None, "end": None,
-        })
+        start = text.find(s, cursor)
+        if not s or start < 0 or text[cursor:start].strip():
+            raise ValueError("Janome surface cannot be aligned to original input at %d" % cursor)
+        if start > cursor:
+            gap = text[cursor:start]
+            out.append(_token(gap, gap, "", ["空白"], cursor, start, "janome"))
+        end = start + len(s)
+        out.append(_token(s, m.base_form, m.reading, (m.part_of_speech or "*").split(","),
+                          start, end, "janome"))
+        cursor = end
+    if cursor < len(text):
+        if text[cursor:].strip():
+            raise ValueError("Janome dropped non-whitespace input at %d" % cursor)
+        out.append(_token(text[cursor:], text[cursor:], "", ["空白"], cursor, len(text), "janome"))
     return out
 
 
@@ -96,29 +190,90 @@ _RE_FALLBACK = re.compile(
 
 
 def _tokenize_regex(text):
-    return [{"surface": m.group(0), "normalized": m.group(0), "reading": "",
-             "pos": ["名詞" if re.match(r"[\u3040-\u30ff\u4e00-\u9fff]", m.group(0)) else "*"],
-             "start": m.start(), "end": m.end()} for m in _RE_FALLBACK.finditer(text)]
+    return [_token(m.group(0), m.group(0), "", ["*"], m.start(), m.end(), "regex")
+            for m in _RE_FALLBACK.finditer(text)]
 
 
-def tokenize(text, mode="C"):
-    """返回 token 列表；每个 token 含 surface/normalized/reading/pos/start/end。"""
-    text = text or ""
+def _chunk_spans(text, max_bytes=None):
+    """Yield (start, end, forced_end); retain every character, prefer sentences.
+
+    A sentence longer than the byte budget must be cut. Such seams are marked;
+    no claim is made that morphological boundaries there match an uncut input.
+    """
+    max_bytes = _MAX_INPUT_BYTES if max_bytes is None else max_bytes
+    if max_bytes < 4:
+        raise ValueError("max_bytes must allow any UTF-8 character (>=4)")
+    start = 0
+    while start < len(text):
+        end, size, sentence_end, space_end = start, 0, None, None
+        while end < len(text):
+            n = len(text[end].encode("utf-8"))
+            if size + n > max_bytes:
+                break
+            size += n
+            end += 1
+            if text[end - 1] in "。！？!?\r\n":
+                sentence_end = end
+            elif text[end - 1].isspace():
+                space_end = end
+        if end == len(text):
+            yield start, end, False
+            return
+        boundary = sentence_end or space_end
+        cut = boundary or end
+        yield start, cut, boundary is None
+        start = cut
+
+
+def _aligned(rows, text):
+    cursor = 0
+    for t in rows:
+        if t["start"] != cursor or t["end"] <= cursor or text[t["start"]:t["end"]] != t["surface"]:
+            raise ValueError("Tokenizer offset contract violated at %d" % cursor)
+        cursor = t["end"]
+    if cursor != len(text):
+        raise ValueError("Tokenizer did not preserve all original input")
+
+
+def tokenize(text, mode=None):
+    """Token list with identical schema on every backend; supports long input."""
+    text = "" if text is None else text
+    if not isinstance(text, str):
+        raise TypeError("text must be str or None")
+    mode = _validate_mode(_DEFAULT_MODE if mode is None else mode)
     if not text:
         return []
-    b = backend()
-    if b == "sudachi":
-        return _tokenize_sudachi(text, mode)
-    if b == "janome":
-        return _tokenize_janome(text)
-    return _tokenize_regex(text)
+    while True:
+        b = backend()
+        try:
+            out, previous_forced = [], False
+            for start, end, forced in _chunk_spans(text):
+                chunk = text[start:end]
+                rows = (_tokenize_sudachi(chunk, mode) if b == "sudachi" else
+                        _tokenize_janome(chunk) if b == "janome" else _tokenize_regex(chunk))
+                _aligned(rows, chunk)
+                for t in rows:
+                    t["boundary_forced"] = bool((previous_forced and t["start"] == 0)
+                                                or (forced and t["end"] == len(chunk)))
+                    t["start"] += start
+                    t["end"] += start
+                out.extend(rows)
+                previous_forced = forced
+            _aligned(out, text)
+            return out
+        except Exception as exc:
+            _ERRORS.append({"backend": b, "phase": "tokenize",
+                            "type": type(exc).__name__, "message": str(exc)})
+            if _REQUESTED != "auto" or b == "regex":
+                raise TokenizerUnavailable("%s tokenization failed: %s" % (b, exc)) from exc
+            # Retry the entire input, so one result never mixes morphology backends.
+            _initialize(["janome", "regex"] if b == "sudachi" else ["regex"])
 
 
 def split_sentences(text):
-    """日文句子切分；保留句末标点，不依赖分词器。"""
+    """Simple punctuation/newline sentence splitting; not linguistic gold."""
     text = (text or "").replace("\r\n", "\n").replace("\r", "\n")
-    parts = re.split(r"(?<=[。！？!?])\s*|\n+", text)
-    return [p.strip() for p in parts if p and p.strip()]
+    return [p.strip() for p in re.split(r"(?<=[。！？!?])\s*|\n+", text) if p and p.strip()]
 
 
 _STOP = {
@@ -130,60 +285,61 @@ _STOP = {
 
 
 def _chunks(text, max_chars=12000):
-    text = text or ""
-    for i in range(0, len(text), max_chars):
-        yield text[i:i + max_chars]
+    """Compatibility helper; new tokenization uses UTF-8 byte-budgeted spans."""
+    for start, end, _ in _chunk_spans(text or "", min(_MAX_INPUT_BYTES, max_chars * 3)):
+        yield text[start:end]
 
 
-def content_words(text, limit=None, min_len=2):
-    """抽取内容词（名词/专名/动词/形容词），按频次与长度排序；用于关键词候选。"""
-    # SudachiPy 单次输入上限约 49KB；长文按句/段切块后合并计数
-    if len(str(text).encode("utf-8")) > 40000:
-        merged = {}
-        for chunk in _chunks(text):
-            for row in content_words(chunk, None, min_len):
-                key = row["word"]
-                d = merged.setdefault(key, dict(row))
-                d["count"] = d.get("count", 0) + row.get("count", 0)
-        rows = sorted(merged.values(), key=lambda x: (-x["count"], -len(x["word"]), x["word"]))
-        return rows[:limit] if limit else rows
+def content_words(text, limit=None, min_len=2, mode=None):
+    """Morphological content words only; regex returns [] rather than sentences."""
+    if limit is not None and (not isinstance(limit, int) or limit < 0):
+        raise ValueError("limit must be a non-negative integer or None")
+    if limit == 0:
+        return []
     counts = {}
-    for t in tokenize(text, "C"):
-        pos = t.get("pos") or []
-        if not pos:
+    for t in tokenize(text, mode):
+        if t["degraded"] or t["boundary_forced"]:
             continue
-        top = pos[0]
+        top = t["pos_major"]
         if top not in ("名詞", "固有名詞", "動詞", "形容詞", "副詞"):
             continue
-        w = (t.get("normalized") or t.get("surface") or "").strip()
+        w = t["normalized"].strip()
         if len(w) < min_len or w in _STOP or re.fullmatch(r"[\d\W_]+", w):
             continue
-        key = w
-        d = counts.setdefault(key, {"word": w, "surface": t.get("surface") or w,
-                                    "pos": top, "count": 0})
+        d = counts.setdefault(w, {"word": w, "surface": t["surface"], "pos": top,
+                                  "count": 0, "backend": t["backend"], "degraded": False})
         d["count"] += 1
     rows = sorted(counts.values(), key=lambda x: (-x["count"], -len(x["word"]), x["word"]))
-    return rows[:limit] if limit else rows
+    return rows if limit is None else rows[:limit]
 
 
 def _selftest():
     s = "日本語の文献を処理する。次に引用を確認する。"
     toks = tokenize(s)
-    assert toks and "".join(t["surface"] for t in toks) == s, toks
-    assert any(t["surface"] == "日本語" for t in toks), toks
-    assert split_sentences(s) == ["日本語の文献を処理する。", "次に引用を確認する。"], split_sentences(s)
-    words = content_words(s)
-    assert any(w["word"] == "文献" for w in words), words
-    assert all(len(w["word"]) >= 2 for w in words), words
-    print("ja_tokenize selftest: PASS (%s, %d tokens)" % (backend(), len(toks)))
+    _aligned(toks, s)
+    assert split_sentences(s) == ["日本語の文献を処理する。", "次に引用を確認する。"]
+    if backend() == "regex":
+        assert content_words(s) == []
+        print("ja_tokenize selftest: PASS (regex, DEGRADED: coarse spans; morphology unavailable)")
+    else:
+        assert any(t["surface"] == "日本語" for t in toks), toks
+        assert any(w["word"] == "文献" for w in content_words(s))
+        print("ja_tokenize selftest: PASS (%s, morphology and offsets)" % backend())
     return 0
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] == "selfcheck":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("text", nargs="*")
+    ap.add_argument("--backend", choices=("auto", "sudachi", "janome", "regex"), default="auto")
+    ap.add_argument("--mode", choices=("A", "B", "C"), default="C")
+    ap.add_argument("--require-morphology", action="store_true")
+    a = ap.parse_args()
+    configure(a.backend, a.mode, a.require_morphology)
+    if a.text == ["selfcheck"]:
         sys.exit(_selftest())
-    text = " ".join(sys.argv[1:]) if len(sys.argv) > 1 else "日本語の文献を処理する。"
-    print(json.dumps({"backend": backend(), "tokens": tokenize(text),
-                      "sentences": split_sentences(text),
-                      "content_words": content_words(text, 20)},
-                     ensure_ascii=False, indent=1))
+    text = " ".join(a.text) if a.text else "日本語の文献を処理する。"
+    print(json.dumps({"backend": backend(), "diagnostics": diagnostics(),
+                      "tokens": tokenize(text), "sentences": split_sentences(text),
+                      "content_words": content_words(text, 20)}, ensure_ascii=False, indent=1))
