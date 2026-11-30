@@ -196,5 +196,106 @@ class KanjiVolumeIssueTest(unittest.TestCase):
         self.assertEqual(res2["issue"]["value"], 2)
 
 
+class JournalResidueTest(unittest.TestCase):
+    """2026-11-30 刊名残留清洗: 卷期页码残留 / 栏目标签 / 会期日付 / 机构与作者行。"""
+
+    @staticmethod
+    def _jname(res):
+        """刊名取值: 纯拉丁刊名按既有设计落 journal_en(journal 留给本地语种,
+        空时由 J-STAGE 刊代码兜底), 所以两侧都要看。"""
+        return res["journal"]["value"] or res["journal_en"]["value"]
+
+    # —— A 卷期页码残留: 刊名必须止于卷号前 ——
+    def test_volume_comma_pages_cut(self):
+        # 'Biol. Pharm. Bull. 43, 1481–1489' 整行曾原样进刊名(全库 13 篇 bpb/cpb/jphs)
+        res = issue.extract(
+            [(0, "h", u"Biol. Pharm. Bull. 43, 1481–1489", "header")], 1, set())
+        self.assertEqual(self._jname(res), u"Biol. Pharm. Bull")   # 尾点由 _clean_jname 剥掉
+
+    def test_volume_comma_single_page_cut(self):
+        # 'Acoust. Sci. & Tech. 32, 5' 卷+单页, 无页区间
+        res = issue.extract(
+            [(0, "h", u"Acoust. Sci. & Tech. 32, 5", "header")], 1, set())
+        self.assertEqual(self._jname(res), u"Acoust. Sci. & Tech")
+
+    def test_ieice_letter_volume_cut(self):
+        # 'VOL.E105–B' 的卷次带字母前缀, 旧 _VOLEN 只认纯数字, 整行进刊名(5 篇)
+        res = issue.extract(
+            [(0, "h", u"IEICE TRANS. COMMUN., VOL.E105–B", "header")], 1, set())
+        self.assertNotIn(u"VOL", res["journal"]["value"] or u"")
+        self.assertNotIn(u"E105", res["journal"]["value"] or u"")
+
+    def test_volume_glued_to_name_cut(self):
+        # 'Steel Construction EngineeringVol.32' 刊名与 Vol 紧贴无空格
+        res = issue.extract(
+            [(0, "h", u"Steel Construction EngineeringVol.32", "header")], 1, set())
+        self.assertEqual(self._jname(res), u"Steel Construction Engineering")
+
+    def test_dot_pages_cut(self):
+        # 'Tiss. Cult. Res. Commun. 23. 81–90' 是「卷. 页-页」
+        res = issue.extract(
+            [(0, "h", u"Tiss. Cult. Res. Commun. 23. 81–90", "header")], 1, set())
+        self.assertEqual(self._jname(res), u"Tiss. Cult. Res. Commun")
+
+    def test_uppercase_name_with_and_not_rejected(self):
+        # 反例: 全大写刊名含 AND 不能被当作者行拒掉。
+        # 只测闸门本身 —— 全大写无 boundary 的行走不进候选是既有缺陷, 与本规则无关。
+        self.assertFalse(issue._jname_reject(u"SCIENCE AND ENGINEERING REVIEWS"))
+        self.assertTrue(issue._jname_reject(u"J. SCHMELING AND B. O. STRATMANN"))
+
+    # —— B 栏目标签 / 投稿历程 / 会期日付 / 卷次表头 ——
+    def test_received_line_rejected(self):
+        res = issue.extract(
+            [(0, "h", u"Received November 22", "header")], 1, set())
+        self.assertIsNone(res["journal"]["value"])
+
+    def test_session_date_rejected(self):
+        # 予稿集页眉把会期印在刊名位('6月6日(土)' '第1体育館 8月28日')
+        for ln in (u"6月6日(土)", u"9月9日(土)", u"第1体育館 8月28日",
+                   u"ショートプレゼンテーション】9月11日(水)"):
+            res = issue.extract([(0, "h", ln, "header")], 1, set())
+            self.assertIsNone(res["journal"]["value"], ln)
+
+    def test_bare_kanji_volume_rejected(self):
+        # '第26巻' '第64卷' 只有卷号, 不是刊名(旧规则只挡了不带第的 '26巻')
+        for ln in (u"第26巻", u"第64卷", u"第 55 巻　第"):
+            res = issue.extract([(0, "h", ln, "header")], 1, set())
+            self.assertIsNone(res["journal"]["value"], ln)
+
+    def test_volume_header_and_index_rejected(self):
+        for ln in (u"Volume 7, 2405074", u"Cumulative Article Index of Volume 32"):
+            res = issue.extract([(0, "h", ln, "header")], 1, set())
+            self.assertIsNone(res["journal"]["value"], ln)
+
+    def test_meeting_name_rejected(self):
+        # 会议名不是刊名('SCEJ 39th Autumn Meeting'); 正解靠刊代码兜底出官名
+        for ln in (u"SCEJ 39th Autumn Meeting", u"ATEM'07, JSME-MMD, Se"):
+            res = issue.extract([(0, "h", ln, "header")], 1, set())
+            self.assertIsNone(res["journal"]["value"], ln)
+
+    def test_latex_superscript_affiliation_rejected(self):
+        res = issue.extract(
+            [(0, "h", u"^{1} Dept. of Mat. Sci. and Eng., Muroran Inst. of Tech.",
+              "header")], 1, set())
+        self.assertIsNone(res["journal"]["value"])
+
+    def test_uppercase_author_line_rejected(self):
+        # 'J. SCHMELING AND B. O. STRATMANN KODAI' 是作者行, 不是刊名
+        res = issue.extract(
+            [(0, "h", u"J. SCHMELING AND B. O. STRATMANN KODAI", "header")], 1, set())
+        self.assertIsNone(res["journal"]["value"])
+
+    def test_masthead_boilerplate_rejected(self):
+        res = issue.extract(
+            [(0, "h", u"毎月1回1日発行", "header")], 1, set())
+        self.assertIsNone(res["journal"]["value"])
+
+    def test_real_journal_with_number_kept(self):
+        # 反例: 正常刊名带年份/系列号不能被新规则吃掉
+        res = issue.extract(
+            [(0, "h", u"J. Appl. Glycosci., 51, 315–320", "header")], 1, set())
+        self.assertEqual(self._jname(res), u"J. Appl. Glycosci")
+
+
 if __name__ == "__main__":
     unittest.main()
