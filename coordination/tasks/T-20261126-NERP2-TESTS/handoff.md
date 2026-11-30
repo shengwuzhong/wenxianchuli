@@ -42,3 +42,28 @@ OK (skipped=30)
   若将来改成"失败也计 2"，需同步改 `RetryTest.test_both_attempts_fail_*`。
 - 全量跑时 `test_pipeline` 会打一行 `ner_lite| batch 0 网络错误: HTTP Error 401`，那是它自己的
   日志桩字符串（`test_pipeline.py:1244`），不是真实请求。
+
+## 2026-11-30 ｜ 产物丢失与重建（WorkBuddy）
+
+**发现**：任务已置 `review`，但 `test_ner_p2.py` 在仓库与主库中均不存在（`git log -- test_ner_p2.py`
+无记录，全盘搜索无副本）。该文件当时是未提交的工作区文件，主工作区被切分支后丢失。
+
+**重建**：按本文件上述四组口径重写，用例数 23（原 21，多出 anchor_miss 与
+"坏 kind 落 parse_fail" 两条提名的落地断言）。mock 形态仍是 `_SeqModel` / `_PromptModel`，
+直接调 `_run_doc`，不碰磁盘与网络。
+
+**验证**（Python 3.11，worktree `.worktrees/workbuddy`）：
+
+```
+python -m unittest test_ner_p2 -v
+Ran 23 tests in 0.106s
+OK
+
+python -m unittest test_pipeline test_meta_language test_ner_p2 test_affil_map \
+    test_field_audit test_stages_optional test_viewer_entity
+Ran 191 tests in 4.312s
+OK (skipped=30)
+```
+
+**注意**：这是**重建版**，与 2026-11-26 那份不是逐字节同一文件；断言口径以本 handoff 的表格为准。
+如需与原始版本比对，只能以本文件描述为准（原件不可恢复）。

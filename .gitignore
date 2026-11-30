@@ -93,3 +93,10 @@ out_agent/
 # 外部交付包(一次性输入, 评估后不入库; 2026-11-30)
 multidoc-ocr-compare-share.zip
 
+# 工作区残留收口(2026-11-30): GUI 启动日志 / 一次性诊断 / 回滚快照(单体 10MB+)
+# 已入库的 57 个历史备份不受影响, 只是新增快照不再让工作树变脏
+gui_launch.log*
+coordination/stale_runlocks.txt
+coordination/backups/
+coordination/tasks/*/fetch_log*.jsonl
+
