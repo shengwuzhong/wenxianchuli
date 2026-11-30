@@ -1,0 +1,24 @@
+{
+  "task": "T-20261126-AFFIL-CLEAN",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+  "head": "4eedf94",
+  "commit": "bc972df",
+  "base": "main@2becf60",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "single_implementation": true,
+    "false_positive_measured": true
+  },
+  "reproduced": {
+    "false_positive_test": "分支代码的 is_fake_affiliation 跑 rebase 前 15 篇 golden 的 33 条人工核对机构串: 判假 0 条, 清洗改动 1 条(00170 尾分号, 与提交自述一致)",
+    "current_corpus": "out/ + zones/zone_b/out 共 3128 条 affiliations: 判假 0, 需清洗 0(已被重跑洗过)",
+    "unittest": "Ran 222 tests - OK (skipped 30)"
+  },
+  "notes": "三类脏值: LaTeX 上标前缀(241 篇, 旧正则只认 ^{数字} 漏掉 */†/字母)/投稿历程尾巴(19 篇)/整条是摘要正文参考文献(100 篇)。判据集中在 metapy.common 三处共用(from .common import clean_affiliations), 无复制实现。front 抽取时清洗, doc_quality 存量清洗(affiliations 与 authors[].affiliation 同步), viewer 展示层兜底只改当次渲染副本不写盘。残余风险: '>100字且含英文句界' 与 '$>=4' 对超长多机构并列串理论可能误判, 当前语料未出现; 建议后续对'被判假但含 University/Institute 强词'的条目单独计数以便监控新语料。"
+}

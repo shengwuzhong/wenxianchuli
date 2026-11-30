@@ -1,0 +1,37 @@
+{
+  "task": "T-20261126-BODY-GOLDEN",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+  "head": "4eedf94",
+  "commits": ["74d4431"],
+  "related_commits": ["4ff01d1", "ebae3c9", "0aadf0f"],
+  "base": "main@2becf60",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "golden_rebase_audited": true
+  },
+  "golden_rebase": {
+    "field_changes_over_15": {
+      "keywords": "13/15 (8->0)",
+      "body": "11/15",
+      "software": "5/15",
+      "abstract": "3/15",
+      "funding": "1/15"
+    },
+    "keywords_verdict": "口径纠正非丢失: 同篇 keywords_auto 前后均 8 项, 主项清空符合 test_meta_language 契约",
+    "body_verdict": "初筛 7 段疑似丢失全部翻案: 2 段因 OCR 脏字修正(圧姫->圧力/高压->高圧)实际仍在, 其余在 main 代码下同样缺失",
+    "duplicate_paras": "2025_1 1->1, 43_10814 2->1, 其余 0->0, 未恶化",
+    "staleness_proof": "用 main 代码在临时副本重跑 15 篇, 13/15 篇无法复现旧 golden(9_1 11020 vs 15811, 2025_1 17003 vs 26591, 52_230725 11150 vs 13055) -> rebase 前闸门已失效, 本次属补漂移"
+  },
+  "reproduced": {
+    "method": "git archive 4eedf94 隔离副本 + 临时根上跑 main 代码对比, 未写生产 out/, 未切换分支",
+    "unittest": "Ran 222 tests - OK (skipped 30)"
+  },
+  "outstanding": "15 篇 golden 的正确性仅有 handoff 自述(golden 15 通过 / 不等 0 / 失败 0), 未逐篇对照 PDF 原文人工复核; 建议优先 9_1/2025_1/52_230725(body 变动最大) 与 52_230302(funding 0->2)",
+  "notes": "代码方向正确: tail 缝合块补回, 关键词行/刊头行剔除, 英文主项不被顶替。核心审查问题(golden 改动是修复证据还是漂移产物)已用三重证据回答: keywords 搬家、body 逐段归因为零、main 代码复现不了自己的 golden 13/15。残留: 15 篇人眼复核未做, 作为后续任务挂账。"
+}

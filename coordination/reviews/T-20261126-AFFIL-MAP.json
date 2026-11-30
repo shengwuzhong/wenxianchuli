@@ -1,0 +1,35 @@
+{
+  "task": "T-20261126-AFFIL-MAP",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+  "head": "4eedf94",
+  "base": "main@2becf60",
+  "merge_base": "29ad9de",
+  "commits": ["5070a75", "4eedf94"],
+  "verdict": "approve",
+  "conditions": [
+    "T-20261126-AFFIL-MAP.json 的 allowed_files 为空, 需补 metapy/front.py, metapy/common.py, test_affil_map.py, coordination/eval/ 否则 merge_check 必拒",
+    "分支落后 main 2 个提交(1500216/2becf60), 需 rebase 后重跑 222 单测 + affil_map_audit.py, 数字须不变",
+    "全库回刷脚本(rerun_meta3.py/rerender3.py)只在 %TEMP%, 需入库或把参数完整写进 handoff"
+  ],
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "evidence_reproduced": true
+  },
+  "reproduced": {
+    "method": "git archive 4eedf94 抽隔离副本审查, 不进 WorkBuddy worktree, 不写 out/",
+    "audit_docs_total": 1775,
+    "audit_docs_error": 0,
+    "wrong_marker_docs": 6,
+    "wrong_marker_authors": 10,
+    "missing_with_raw_docs": 19,
+    "missing_with_raw_authors": 44,
+    "unittest": "Ran 222 tests - OK (skipped 30)",
+    "new_tests": "test_affil_map.py 10 例通过(含 00256/01277 端到端仿页)"
+  },
+  "notes": "五个同源缺陷(上标整串比对/编号行只认1)/入区不剥前缀/词表缺口/会员行判否)逐条带实证文档号。affils_zone 由 list[str] 改为 list[{markers,text}], 三处消费点同步。关键语义改动: 兜底由 affils_zone[0] 改为编号命中>全篇唯一机构>无标记按首条>否则留空并写 front_notes.affil_ambiguous, 不再静默给错机构。残留已如实登记(E 类 6 篇中 5 篇为诊断误报, 真残留 01634/F 类 19 篇)。"
+}
