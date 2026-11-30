@@ -1,0 +1,39 @@
+{
+ "id": "T-20261130-QC-ABSENT",
+ "title": "qc 卷/期 ABSENT 判据: 会议录/要旨集/目次等非 article 类不再计入缺失",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [
+  "T-20261130-JP-AUDIT"
+ ],
+ "allowed_files": [
+  "qc.py",
+  "test_pipeline.py",
+  "viewer.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "",
+ "base_commit": "06ababc",
+ "acceptance": [
+  "非 article 类(实测 multi_abstract 68/toc 18/cover 11/announcement 8/magazine 6, 合计约 112 篇)的卷/期缺失改判 absent_in_source, 且必须带结构反证(document_type + 版面证据)",
+  "article 类缺失率不变(2026-11-30 基线: 全库缺卷或缺期 1391/1990 = 69.9%)",
+  "四态口径不变: 只有 MISSING 进准确率分母, ABSENT 必须带反证, 拿不到反证记 UNKNOWN",
+  "golden 15/15, 单测全绿"
+ ],
+ "handoff_to": "deepseek",
+ "notes": "qc.py 属 Integrator 负责文件: 交付后由 Integrator review 再合并; 必须排在 T-20261130-JP-AUDIT 之后, 否则'缺失率'口径与 VOL/AUDIT 验收冲突",
+ "created_at": "2026-11-30T09:18:31+00:00",
+ "updated_at": "2026-11-30T09:18:31+00:00"
+}
