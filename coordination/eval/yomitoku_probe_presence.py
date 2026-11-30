@@ -14,8 +14,9 @@ import re
 import sys
 import unicodedata
 
-ROOT = r"D:\处理工具\2\multidoc-ocr-compare-main"
-WORK = r"D:\处理工具\2\yomitoku_work"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# YomiToku 中间产物目录原本写死为仓库的兄弟目录; 保留同名默认, 可用 KCI_YOMITOKU_WORK 覆盖
+WORK = os.environ.get("KCI_YOMITOKU_WORK") or os.path.join(os.path.dirname(ROOT), "yomitoku_work")
 PUNCT = re.compile(r"[\s\u3000.,;:!?，。；：！？、·・\-—―‐–_/\\()\[\]{}<>「」『』（）【】〈〉《》“”\"'’‘*＊]+")
 ACCENT = re.compile(r"[\u0300-\u036f]")
 

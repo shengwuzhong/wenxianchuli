@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """NER-P2 真实模型 A/B: 旧韩文提示词 vs 新日文提示词(同模型/同解析/同重试)。
 
 只读 out/，不写任何产物；key 由外部环境变量提供，不落盘。
@@ -8,7 +8,7 @@ import json
 import os
 import sys
 
-ROOT = r"D:\处理工具\2\multidoc-ocr-compare-main"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 os.chdir(ROOT)
 

@@ -20,6 +20,9 @@ _state_mineru.json
 _server.lock
 gui_runs.jsonl
 .gui_prefs.json
+# 任务临时导出(如 _codes_all.txt / _codes_missing.txt): 跑完即弃, 入库无意义
+_codes_*.txt
+_codes_*.json
 # 工作台备注(doc -> 人工说明): 本机状态, 与 gui_runs.jsonl 同性质
 gui_notes.json
 # 实验区(workspaces/<name>/): 各自带 uploads/out/备注, 与正式区同性质, 不入库

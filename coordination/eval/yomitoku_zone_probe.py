@@ -15,11 +15,16 @@ import io
 import json
 import os
 import re
+import sys
 
-from probe_presence import fold, presence
+# 2026-11-30: 原为 `from probe_presence import ...`, 而仓库里没有 probe_presence.py
+# (实际文件名是 yomitoku_probe_presence.py) —— 该脚本一直无法运行。
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from yomitoku_probe_presence import fold, presence  # noqa: E402
 
-ROOT = r"D:\处理工具\2\multidoc-ocr-compare-main"
-WORK = r"D:\处理工具\2\yomitoku_work"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# YomiToku 中间产物目录原本写死为仓库的兄弟目录; 保留同名默认, 可用 KCI_YOMITOKU_WORK 覆盖
+WORK = os.environ.get("KCI_YOMITOKU_WORK") or os.path.join(os.path.dirname(ROOT), "yomitoku_work")
 ZONES = {
     "title": lambda y: y < 0.35,
     "authors": lambda y: 0.05 <= y <= 0.50,
@@ -108,8 +113,9 @@ def main():
         my = sum(y) / len(y) if y else float("nan")
         print("%-13s unified=%.3f (n=%d)   yomitoku=%.3f (n=%d)" % (field, mu, len(u), my, len(y)))
 
-    io.open(os.path.join(WORK, "zone.json"), "w", encoding="utf-8").write(
-        json.dumps(rows, ensure_ascii=False, indent=1))
+    os.makedirs(WORK, exist_ok=True)
+    with io.open(os.path.join(WORK, "zone.json"), "w", encoding="utf-8") as f:
+        f.write(json.dumps(rows, ensure_ascii=False, indent=1))
     print("written zone.json")
 
 

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""作者-机构映射诊断 (T-20261126-AFFIL-MAP) —— 只读, 不改任何产物。
+"""作者-机构映射诊断 (T-20261126-AFFIL-MAP) —— 只读数据, 唯一写入是自身报告。
 
 目的: 量化「作者上标 → 机构脚注」映射在全库的失效规模, 判定 00256 那类
 "三位作者全挂到同一机构" 是个案还是普遍。
@@ -14,7 +14,10 @@
   D. 脚注行编号无右括号 ("1 独…機構 大洗駐在"), MARKER_LINE 要求 '1)' → 整行漏收
 
 输出: coordination/eval/affil_map_audit.json + .md (逐篇明细 + 汇总)
-用法: python coordination/eval/affil_map_audit.py [--limit N]
+用法: python coordination/eval/affil_map_audit.py [--limit N] [--no-write]
+
+  --no-write 只打印汇总, 不写报告。报告是 1.7MB × 2 的逐篇明细, 数据一变就产生
+             巨量 diff, 日常抽查用 --no-write 可避免把工作树弄脏。
 """
 import io
 import json
@@ -276,6 +279,7 @@ def main():
     limit = None
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
+    no_write = "--no-write" in sys.argv
     rows = []
     for zone, root in ZONES:
         if not os.path.isdir(root):
@@ -319,9 +323,10 @@ def main():
     # newline="\n": .gitattributes 是 `* text=auto eol=lf`, 而 Windows 上 Python 默认
     # 换行转换会把报告写成 CRLF —— 内容与 blob 一致, 但 git 判脏, 随后 merge_check 的
     # "working tree is not clean" 会把闸门挡在门外(2026-11-30 实测踩到)。
-    with io.open(os.path.join(d, "affil_map_audit.json"), "w", encoding="utf-8",
-                 newline="\n") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
+    if not no_write:
+        with io.open(os.path.join(d, "affil_map_audit.json"), "w", encoding="utf-8",
+                     newline="\n") as f:
+            json.dump(out, f, ensure_ascii=False, indent=1)
 
     lines = [u"# 作者-机构映射诊断 (T-20261126-AFFIL-MAP)", u"",
              u"样本 %d 篇 (可读 %d / 出错 %d)" % (len(rows), len(ok), len(err)), u"",
@@ -342,9 +347,10 @@ def main():
         lines.append(u"| %s | %s | %d | %d | %s | %s | %d |" % (
             r["zone"], r["doc"], r["n_authors"], r["n_distinct_affil"],
             ",".join(map(str, r["author_nums"])), ",".join(map(str, r["loose_nums"])), r["n_text_sup"]))
-    with io.open(os.path.join(d, "affil_map_audit.md"), "w", encoding="utf-8",
-                 newline="\n") as f:
-        f.write(u"\n".join(lines) + u"\n")
+    if not no_write:
+        with io.open(os.path.join(d, "affil_map_audit.md"), "w", encoding="utf-8",
+                     newline="\n") as f:
+            f.write(u"\n".join(lines) + u"\n")
     print(json.dumps(summary, ensure_ascii=False, indent=1))
 
 
