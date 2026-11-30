@@ -895,6 +895,83 @@ class QcLanguageTest(unittest.TestCase):
         self.assertEqual(gui.qc_display({"language": "未知", "label": "-"}), "-")
 
 
+class QcAbsentVolumeIssueTest(unittest.TestCase):
+    """非 article 版面的卷/期 absent_in_source 判据(2026-11-30, T-20261130-QC-ABSENT)。
+
+    工单要求的四态口径: 只有 MISSING 进准确率分母, ABSENT 必须带结构反证, 拿不到反证
+    记 UNKNOWN。这里钉住「反证三件套」的三个否定面 —— 有卷期形态、文本过短、article 类
+    —— 都不许被洗成「原文献无」。
+    """
+
+    def _mk(self, tmp, doc, text, dt, volume=None, issue=None):
+        dd = pathlib.Path(tmp, doc)
+        udir = dd / "unified"
+        udir.mkdir(parents=True)
+        (udir / "page_0.json").write_text(json.dumps({
+            "in_ref": False,
+            "unified": [{"type": "Text", "main_text": text, "cross_page": {}}],
+        }, ensure_ascii=False), encoding="utf-8")
+        (udir / "_unified_summary.json").write_text("{}", encoding="utf-8")
+        meta = {"doc": doc, "document_type": dt}
+        if volume:
+            meta["volume"] = {"value": volume}
+        if issue:
+            meta["issue"] = {"value": issue}
+        (dd / "metadata.json").write_text(
+            json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+        qc.clear_cache(doc)
+        qc._SCAN_CACHE.clear()
+        return str(dd)
+
+    def test_non_article_without_forms_is_absent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t1", u"目 次\n" + u"論文タイトルと著者名\n" * 30, "toc")
+            p = qc.presence_of("t1", dd)
+            self.assertEqual(p["volume"], qc.ABSENT)
+            self.assertEqual(p["issue"], qc.ABSENT)
+            st, why = qc.vol_issue_evidence("t1", dd)
+            self.assertEqual(st, qc.ABSENT)
+            self.assertIn("type=toc", why)
+
+    def test_printed_volume_form_is_not_washed_white(self):
+        # 00123 实证: 目次页明明印着 Vol.104 No.6, 那是真漏抽, 不许按类型判「原文无」
+        text = u"鉄と鋼\nVol.104 No.6 平成 30 年 6月\n目 次\n" + u"論文タイトル\n" * 40
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t2", text, "toc")
+            p = qc.presence_of("t2", dd)
+            self.assertEqual(p["volume"], qc.MISSING)
+            self.assertEqual(p["issue"], qc.MISSING)
+            self.assertEqual(qc.vol_issue_evidence("t2", dd), (None, ""))
+
+    def test_short_text_gets_unknown_not_absent(self):
+        # 11 篇 cover 的 OCR 只有 0~106 字, 分不清「没印」和「没读出来」
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t3", u"技術論文", "cover")
+            p = qc.presence_of("t3", dd)
+            self.assertEqual(p["volume"], qc.UNKNOWN)
+            self.assertEqual(p["issue"], qc.UNKNOWN)
+            self.assertIn(u"过短", qc.vol_issue_evidence("t3", dd)[1])
+
+    def test_article_class_unchanged(self):
+        # article 类永不判 ABSENT: 长文本无形态 / 短文本无形态, 都必须仍是 MISSING
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t4", u"本文だけの論文\n" * 60, "article")
+            p = qc.presence_of("t4", dd)
+            self.assertEqual(p["volume"], qc.MISSING)
+            self.assertEqual(p["issue"], qc.MISSING)
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t5", u"短い", "article")
+            self.assertEqual(qc.presence_of("t5", dd)["issue"], qc.MISSING)
+
+    def test_volume_present_issue_absent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t6", u"会告\n" + u"本文相当のテキスト\n" * 40,
+                          "announcement", volume="12")
+            p = qc.presence_of("t6", dd)
+            self.assertEqual(p["volume"], qc.PRESENT)
+            self.assertEqual(p["issue"], qc.ABSENT)
+
+
 class WorkspaceTest(unittest.TestCase):
     def test_workspace_paths_and_safe_names(self):
         import workspaces

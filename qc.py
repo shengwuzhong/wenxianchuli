@@ -189,6 +189,48 @@ def _journal_value(m):
     return v
 
 
+# —— 非 article 版面的卷/期 ABSENT 反证(2026-11-30, T-20261130-QC-ABSENT) ——
+# 目录/表紙/予稿集(講演概要集)/学会案内/会告/プログラム 这类版面本来就不印卷期, 记
+# MISSING 等于把「原文没有」算成抽取失败。但**不能只凭 document_type 一刀切**: 实测
+# 112 篇非 article 缺卷期里 35 篇(31.2%)原文确实印了「Vol.104 No.6」, 那是真漏抽,
+# 靠类型洗白会把这个缺陷藏起来。所以 ABSENT 要三件反证同时成立:
+#   ① document_type 属非 article 类(版面级结论, 由首页结构判定);
+#   ② 全篇扫不到任何卷/期形态;
+#   ③ 文本够长(>=300 字)才敢说「没印」—— 不足这个量级分不清「没印」与「没读出来」
+#      (11 篇 cover 的 OCR 只有 0~106 字), 那种情况记 UNKNOWN, 不许写成「原文没有」。
+_NON_ARTICLE_TYPES = {"multi_abstract", "toc", "cover", "announcement", "magazine", "program"}
+_MIN_ABSENT_TEXT = 300
+_VOL_FORM = re.compile(u"(?<![\\dA-Za-z])(?:第\\s*)?\\d{1,4}\\s*[巻卷]"
+                       u"|(?i:\\bvol(?:ume)?\\.?\\s*\\d{1,4})")
+_ISS_FORM = re.compile(u"第\\s*\\d{1,3}\\s*号|(?i:\\bno\\.?\\s*\\d{1,3})"
+                       u"|\\d\\s*[\\(（]\\s*\\d{1,2}\\s*[\\)）]")
+
+
+def vol_issue_evidence(doc, dd, m=None, scan=None):
+    """卷/期能否判 absent_in_source 的三件反证。返回 (state, reason)。
+
+    state: ABSENT(反证齐) / UNKNOWN(文本过短, 反证不足) / None(拿不到反证 → 仍记 MISSING)。
+    reason 直接写进质检结果与审计, 便于人工复核, 形如
+    "type=toc; 全文无卷/期形态; text=2799字"。
+    """
+    if m is None:
+        try:
+            with io.open(os.path.join(dd, "metadata.json"), encoding="utf-8") as fh:
+                m = json.load(fh) or {}
+        except Exception:
+            m = {}
+    dt = m.get("document_type") or "article"
+    if dt not in _NON_ARTICLE_TYPES:
+        return None, ""
+    scan = scan or _doc_scan(doc, dd)
+    text = scan.get("text") or ""
+    if _VOL_FORM.search(text) or _ISS_FORM.search(text):
+        return None, ""                  # 原文印了卷期 -> 真漏抽, 不许改判
+    if len(text) < _MIN_ABSENT_TEXT:
+        return UNKNOWN, u"type=%s; text=%d字(过短, 分不清没印还是没读出)" % (dt, len(text))
+    return ABSENT, u"type=%s; 全文无卷/期形态; text=%d字" % (dt, len(text))
+
+
 _NONREG_CACHE = {}   # doc -> (key, result); key = summary/merged 的 max mtime(2026-11-18 补缓存)
 
 
@@ -400,11 +442,16 @@ def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
     # —— 卷/期: 免卷期刊(通卷编号)与 DOI 期位留空 = 原文结构里没有 ——
     jv = _journal_value(m)
     vol_only = ((m.get("issue") or {}).get("confidence") or {}).get("source") == "volume_only"
-    st["volume"] = PRESENT if _val("volume") not in (None, "") else MISSING
-    if _val("issue") not in (None, ""):
+    _vi_v, _vi_i = _val("volume"), _val("issue")
+    _ev_state, _ev_reason = (vol_issue_evidence(doc, dd, m, scan)
+                             if (_vi_v in (None, "") or _vi_i in (None, "")) else (None, ""))
+    st["volume"] = PRESENT if _vi_v not in (None, "") else (_ev_state or MISSING)
+    if _vi_i not in (None, ""):
         st["issue"] = PRESENT
     elif vol_only or jv in _NO_VOL_JOURNALS:
         st["issue"] = ABSENT
+    elif _ev_state:
+        st["issue"] = _ev_state
     else:
         st["issue"] = MISSING
 
@@ -466,6 +513,25 @@ def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
 
 
 def qc_of(doc, out_dir=None, ner_root=None):
+    """质检: 必抽项是否齐全。返回 issues/level/label，并附仅用于展示的 language。
+
+    外挂一层: 卷/期若判成 ABSENT/UNKNOWN, 把**结构反证**一起带出来(volissue_evidence),
+    否则「原文献无」只是程序自己的断言, 没法复核。
+    """
+    res = _qc_of(doc, out_dir, ner_root)
+    try:
+        pres = (res or {}).get("presence") or {}
+        if pres.get("volume") in (ABSENT, UNKNOWN) or pres.get("issue") in (ABSENT, UNKNOWN):
+            dd = os.path.join(out_dir or OUT, doc)
+            _why = vol_issue_evidence(doc, dd)[1]
+            if _why:
+                res["volissue_evidence"] = _why
+    except Exception:
+        pass
+    return res
+
+
+def _qc_of(doc, out_dir=None, ner_root=None):
     """质检: 必抽项是否齐全。返回 issues/level/label，并附仅用于展示的 language。
 
     out_dir / ner_root 可覆盖(归档预览时传 archive/<doc>/out 之类);
