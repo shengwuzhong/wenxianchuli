@@ -1,0 +1,141 @@
+{
+ "bugs": {
+  "authors_empty_body": {
+   "denom": 1990,
+   "docs": 415,
+   "rate": 0.2085
+  },
+  "citation_nonempty": {
+   "denom": 1990,
+   "docs": 969,
+   "rate": 0.4869
+  },
+  "cite_foot_both_empty": {
+   "denom": 1990,
+   "docs": 944,
+   "rate": 0.4744
+  },
+  "footnote_nonempty": {
+   "denom": 1990,
+   "docs": 178,
+   "rate": 0.0894
+  },
+  "keywords_empty_auto": {
+   "denom": 1990,
+   "docs": 1360,
+   "rate": 0.6834
+  },
+  "missing_issue": {
+   "denom": 1990,
+   "docs": 1106,
+   "rate": 0.5558
+  },
+  "missing_volume": {
+   "denom": 1990,
+   "docs": 1030,
+   "rate": 0.5176
+  },
+  "missing_volume_or_issue": {
+   "denom": 1990,
+   "docs": 1258,
+   "rate": 0.6322
+  },
+  "pages_year_span": {
+   "denom": 1990,
+   "docs": 24,
+   "rate": 0.0121
+  },
+  "volume_is_issue": {
+   "denom": 1392,
+   "docs": 4,
+   "journal_residue": 0,
+   "journal_residue_tail": 0,
+   "rate": 0.0029,
+   "source_proven": 0
+  }
+ },
+ "classes": {
+  "作者": {
+   "empty": 448,
+   "nonempty": 1542,
+   "rate": 0.7749
+  },
+  "关键词": {
+   "empty": 1717,
+   "nonempty": 273,
+   "rate": 0.1372
+  },
+  "出版年": {
+   "empty": 564,
+   "nonempty": 1426,
+   "rate": 0.7166
+  },
+  "卷": {
+   "empty": 1030,
+   "nonempty": 960,
+   "rate": 0.4824
+  },
+  "参考文献": {
+   "empty": 750,
+   "nonempty": 1240,
+   "rate": 0.6231
+  },
+  "基金": {
+   "empty": 1634,
+   "nonempty": 356,
+   "rate": 0.1789
+  },
+  "引文句/脚注": {
+   "empty": 944,
+   "nonempty": 1046,
+   "rate": 0.5256
+  },
+  "摘要": {
+   "empty": 661,
+   "nonempty": 1329,
+   "rate": 0.6678
+  },
+  "数据集": {
+   "empty": 1820,
+   "nonempty": 170,
+   "rate": 0.0854
+  },
+  "期": {
+   "empty": 1106,
+   "nonempty": 884,
+   "rate": 0.4442
+  },
+  "期刊": {
+   "empty": 134,
+   "nonempty": 1856,
+   "rate": 0.9327
+  },
+  "机构": {
+   "empty": 682,
+   "nonempty": 1308,
+   "rate": 0.6573
+  },
+  "标题": {
+   "empty": 50,
+   "nonempty": 1940,
+   "rate": 0.9749
+  },
+  "正文": {
+   "empty": 110,
+   "nonempty": 1880,
+   "rate": 0.9447
+  },
+  "软件": {
+   "empty": 1632,
+   "nonempty": 358,
+   "rate": 0.1799
+  },
+  "页码": {
+   "empty": 204,
+   "nonempty": 1786,
+   "rate": 0.8975
+  }
+ },
+ "label": "",
+ "n_docs": 1990
+}
