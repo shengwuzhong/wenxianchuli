@@ -57,7 +57,7 @@ def _write(fp, obj):
     os.replace(tmp, fp)
 
 
-def scan(root, zones):
+def scan(root, zones, only=None):
     jobs = []
     for zid, rel in zones:
         d = os.path.join(root, rel)
@@ -71,7 +71,10 @@ def scan(root, zones):
                 meta = _load(mp)
             except ValueError:
                 continue
-            if _val(meta.get("journal")):
+            if only is not None:
+                if name not in only:
+                    continue
+            elif _val(meta.get("journal")):
                 continue
             rec = jstage_journal(name)
             if not rec or not (rec.get("ja") or rec.get("en")):
@@ -116,6 +119,8 @@ def main():
     ap.add_argument("--root", required=True, help="语料根(含 out/ 与 zones/zone_b/out)")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--docs-file", help="只处理清单内的篇(每行一个目录名), 用于回刷\n"
+                                       "某个改动影响到的批次(不受 journal 是否为空限制)")
     ap.add_argument("--backup", default=os.path.join(
         ROOT, "coordination", "backups", "T-20261130-JSTAGE-FILL"))
     ap.add_argument("--csv", default=os.path.join(
@@ -125,7 +130,11 @@ def main():
     args = ap.parse_args()
 
     zones = (("A", "out"), ("B", os.path.join("zones", "zone_b", "out")))
-    jobs = scan(args.root, zones)
+    only = None
+    if args.docs_file:
+        with io.open(args.docs_file, encoding="utf-8") as fh:
+            only = set(ln.strip() for ln in fh if ln.strip())
+    jobs = scan(args.root, zones, only)
     if args.limit:
         jobs = jobs[:args.limit]
     print("待回刷 %d 篇(journal 为空且代码命中官方名)" % len(jobs))
