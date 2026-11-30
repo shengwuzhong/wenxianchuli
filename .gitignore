@@ -42,6 +42,13 @@ coordination/locks/
 coordination/board/
 coordination/guards/
 coordination/runs/
+# 全库元数据回滚快照(AFFIL-MAP / RERUN-META 按篇 dump, 单份 100MB+; meta_diff.py 可重建)
+coordination/backups/*/A/
+coordination/backups/*/B/
+coordination/backups/*/main/
+# 任务临时目录(tempfile.mkdtemp / 单篇 staging, 跑完即弃)
+coordination/tasks/_tmp_affil/
+coordination/tasks/tmp*/
 
 *.bak
 *.bak[0-9]
