@@ -158,9 +158,16 @@ def _sudachi_mode(mode):
 
 
 def _tokenize_sudachi(text, mode="C"):
-    return [_token(m.surface(), m.normalized_form(), m.reading_form(),
-                   m.part_of_speech(), m.begin(), m.end(), "sudachi")
-            for m in _get_tokenizer().tokenize(text, _sudachi_mode(mode))]
+    rows = []
+    for m in _get_tokenizer().tokenize(text, _sudachi_mode(mode)):
+        # SudachiPy 偶发零宽 token(begin==end, surface 为空; 真实日文语料实测,
+        # 见 00184_jalps_49_1_49_59 偏移 134)。它不携带任何原文, 丢弃即可;
+        # 若放行会被 _aligned 判为契约违约, 进而整进程降级为 regex。
+        if m.end() <= m.begin():
+            continue
+        rows.append(_token(m.surface(), m.normalized_form(), m.reading_form(),
+                           m.part_of_speech(), m.begin(), m.end(), "sudachi"))
+    return rows
 
 
 def _tokenize_janome(text):
@@ -228,6 +235,8 @@ def _chunk_spans(text, max_bytes=None):
 def _aligned(rows, text):
     cursor = 0
     for t in rows:
+        if t["end"] == t["start"]:
+            continue                      # 零宽 token 不占原文, 不参与游标推进
         if t["start"] != cursor or t["end"] <= cursor or text[t["start"]:t["end"]] != t["surface"]:
             raise ValueError("Tokenizer offset contract violated at %d" % cursor)
         cursor = t["end"]

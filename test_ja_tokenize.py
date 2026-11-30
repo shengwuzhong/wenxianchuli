@@ -170,5 +170,55 @@ class TokenizerContractTest(unittest.TestCase):
                 ja.tokenize("文献")
 
 
+class ZeroWidthTokenTest(unittest.TestCase):
+    """SudachiPy 偶发零宽 token(begin==end)。真实语料实测有 3.4% 文档触发,
+    若被 _aligned 判为违约, 会让整个进程降级为 regex 并丢掉全部关键词。"""
+
+    def tearDown(self):
+        ja.configure()
+
+    class _M:
+        def __init__(self, surface, begin, end):
+            self._s, self._b, self._e = surface, begin, end
+
+        def surface(self):
+            return self._s
+
+        def normalized_form(self):
+            return self._s
+
+        def reading_form(self):
+            return ""
+
+        def part_of_speech(self):
+            return ["名詞", "*", "*", "*", "*", "*"]
+
+        def begin(self):
+            return self._b
+
+        def end(self):
+            return self._e
+
+    def test_sudachi_zero_width_token_is_dropped(self):
+        rows = [self._M("文献", 0, 2), self._M("", 2, 2), self._M("。", 2, 3)]
+
+        class FakeTokenizer:
+            def tokenize(self, text, mode):
+                return rows
+
+        with mock.patch.object(ja, "_sudachi_mode", lambda mode: None), \
+                mock.patch.object(ja, "_get_tokenizer", lambda: FakeTokenizer()):
+            toks = ja._tokenize_sudachi("文献。", "C")
+        self.assertEqual([t["surface"] for t in toks], ["文献", "。"])
+        self.assertEqual("".join(t["surface"] for t in toks), "文献。")
+        ja._aligned(toks, "文献。")      # 不应抛错
+
+    def test_aligned_tolerates_zero_width_row(self):
+        zero = {"surface": "", "start": 2, "end": 2}
+        ok = [{"surface": "文献", "start": 0, "end": 2},
+              {"surface": "。", "start": 2, "end": 3}]
+        ja._aligned(ok[:1] + [zero] + ok[1:], "文献。")
+
+
 if __name__ == "__main__":
     unittest.main()
