@@ -123,5 +123,78 @@ class KanjiVolumeIssueTest(unittest.TestCase):
         self.assertIsNone(res["volume"]["value"])
 
 
+    # —— 2026-11-30 刊名假值收敛(全库 50 篇实证) ——
+    def test_bare_juan_boundary(self):
+        # 无「第」的「N巻」也要当边界: 45 篇刊名尾部残留「49巻/59巻/33巻」
+        res = issue.extract([(0, "f", u"化学と教育 49巻10号 (2001年)", "footer")], 1, set())
+        self.assertEqual(res["journal"]["value"], u"化学と教育")
+
+    def test_journal_and_society_in_same_block(self):
+        # 页眉把刊名与学会名并成一行: 只取刊名, 学会名不是刊名
+        res = issue.extract(
+            [(0, "h", u"Internal Medicine The Japanese Society of Internal Medicine", "header")],
+            1, set())
+        self.assertIsNone(res["journal"]["value"])
+        self.assertEqual(res["journal_en"]["value"], "Internal Medicine")
+
+    def test_copyright_line_is_not_journal(self):
+        res = issue.extract(
+            [(0, "h", u"Ⓒ 2017 The Japanese Society of Internal Medicine Intern Med", "header")],
+            1, set())
+        self.assertIsNone(res["journal"]["value"])
+
+    def test_meeting_label_is_not_journal(self):
+        # 「日心第87回大会」是会议标签, 不是刊名; 宁可留空也不放假值
+        res = issue.extract([(0, "h", u"日心第87回大会 (2023)", "header")], 1, set())
+        self.assertIsNone(res["journal"]["value"])
+
+    def test_affiliation_line_is_not_journal(self):
+        res = issue.extract([(0, "h", u"広大院理 A，理研", "header")], 1, set())
+        self.assertIsNone(res["journal"]["value"])
+
+    def test_pure_volume_is_not_journal(self):
+        for s in (u"第39卷", u"71巻", u"26", u"第1卷 第1号"):
+            res = issue.extract([(0, "h", s, "header")], 1, set())
+            self.assertIsNone(res["journal"]["value"], s)
+
+    def test_generic_word_is_not_journal(self):
+        for s in (u"論文 No. 04-1324", u"管理 45(11)"):
+            res = issue.extract([(0, "h", s, "header")], 1, set())
+            self.assertIsNone(res["journal"]["value"], s)
+
+    def test_meeting_date_paren_is_cut(self):
+        # 会议录名后的日期块要剥, 但刊名自带的「(C編)」不能剥
+        res = issue.extract(
+            [(0, "h", u"日本機械学会東海支部第62期総会講演会講演論文集 ('13. 3. 18 - 19)", "header")],
+            1, set())
+        self.assertEqual(res["journal"]["value"],
+                         u"日本機械学会東海支部第62期総会講演会講演論文集")
+        res2 = issue.extract(
+            [(0, "h", u"日本機械学会論文集(C編) 71巻 712号 (2005-12)", "header")], 1, set())
+        self.assertEqual(res2["journal"]["value"], u"日本機械学会論文集(C編)")
+
+    def test_short_but_real_journal_kept(self):
+        # 2 字汉字节名是真刊名(心臓/耳鼻/横幹), 不能按长度一律拒
+        res = issue.extract([(0, "h", u"心臓 47巻6号", "header")], 1, set())
+        self.assertEqual(res["journal"]["value"], u"心臓")
+
+    def test_season_word_does_not_over_cut(self):
+        # 「冬季大会 (ITE Winter Annual…)」的 Winter 不能当季节边界截断(旧规则截成「…(ITE」)
+        res = issue.extract(
+            [(0, "h", u"2011年映像情報メディア学会冬季大会 (ITE Winter Annual Convention 2011)",
+              "header")], 1, set())
+        self.assertEqual(res["journal"]["value"], u"映像情報メディア学会冬季大会")
+
+    def test_tongkwan_go_alone_counts_as_volume(self):
+        # 同行无「第N巻」时, 「第42号」是通巻号=卷(00541 女性学年報); 有第N巻时才是期号
+        res = issue.extract(
+            [(0, "h", u"日本女性学研究会 女性学年報 第 42 号 2021年 12 月", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 42)
+        self.assertIsNone(res["issue"]["value"])
+        res2 = issue.extract([(0, "h", u"日消誌 2016 第113巻 第 2 号", "header")], 1, set())
+        self.assertEqual(res2["volume"]["value"], 113)
+        self.assertEqual(res2["issue"]["value"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
