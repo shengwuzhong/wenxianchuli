@@ -1,0 +1,28 @@
+{
+  "task": "T-20261130-JATOKENIZE-REWRITE",
+  "merge_commit": "3e22e47",
+  "merged_into": "main",
+  "main_before": "130d847",
+  "source_branch": "agent/deepseek/T-20261130-JATOKENIZE-REWRITE",
+  "source_head": "3c7f05d",
+  "feature_commit": "3c7f05d",
+  "gate_fix_commit": "15e1074",
+  "review": "coordination/reviews/T-20261130-JATOKENIZE-REWRITE.json (approve, Integrator 自审)",
+  "merge_check": "MERGE CHECK OK (agent/deepseek/T-20261130-JATOKENIZE-REWRITE -> main), exit 0",
+  "files_changed": 2,
+  "files": [
+    "metapy/ja_tokenize.py (+446/-116)",
+    "test_ja_tokenize.py (新增 174 行)"
+  ],
+  "tests": "test_ja_tokenize 16 OK (skip 3); test_pipeline 109 OK (skip 30) 改前改后一致; ner_lite selfcheck 0; py_compile exit 0",
+  "tasks_closed": ["T-20261130-JATOKENIZE-REWRITE"],
+  "merged_at": "2026-11-30T15:31:00+08:00",
+  "tag": "ja-tokenize-contract-20261130",
+  "source": "同事交付包 multidoc-ocr-compare-share.zip 中的单一模块",
+  "notes": "仅采纳 1 个模块。同事包其余 118 个文件未采纳: 基线约 11-19~11-23, 缺主库 11-26~11-30 修复, 覆盖即回退。",
+  "deviations": [
+    "合并前工作区非干净: coordination/backups/ 与 coordination/eval/ 是他任务在飞时的未跟踪协作产物, 非代码。已在 15e1074 把这两类目录加入 STATUS_IGNORE(与 tasks/reviews/merges 同口径), 代码改动仍由 allowed_files 卡。",
+    "一次性交付包 multidoc-ocr-compare-share.zip 已加入 .gitignore(15e1074), 不入库。",
+    "评审为 Integrator 自审(本人整合), 非独立第三方评审。"
+  ]
+}

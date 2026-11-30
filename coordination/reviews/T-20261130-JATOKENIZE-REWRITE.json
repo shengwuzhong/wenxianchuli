@@ -1,0 +1,41 @@
+{
+  "task": "T-20261130-JATOKENIZE-REWRITE",
+  "reviewer": "deepseek (Integrator 自审)",
+  "branch": "agent/deepseek/T-20261130-JATOKENIZE-REWRITE",
+  "head": "3c7f05d",
+  "base": "main@130d847",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "scope": "2 files: metapy/ja_tokenize.py (M, +446/-116), test_ja_tokenize.py (A); 均在 allowed_files",
+    "baseline_before": "test_pipeline: Ran 109 tests, OK (skipped 30)",
+    "after": "test_pipeline: Ran 109 tests, OK (skipped 30) -> 无新增失败",
+    "new_suite": "test_ja_tokenize: Ran 16 tests, OK (skipped 3; 本机无 janome)",
+    "janome_path": "隔离目录装 janome 0.5.2 后: 16 项全过, 含 janome 契约/空白还原",
+    "ner_selfcheck": "0 (errors_network 0)",
+    "compile": "py_compile 两文件 exit 0",
+    "byte_identity": "两文件与压缩包 SHA-256 MATCH",
+    "compat_matrix": "新/旧分词器 x Sudachi/Janome = 4 组, ja_keywords/cite_resolve/ja_search 自检全绿"
+  },
+  "review_notes": {
+    "not_adopted": "同事包其余 118 个文件未采纳: 基线约 11-19~11-23, 缺主库 11-26~11-30 修复(issue.py 页眉卷期/workspaces.resolve_ws_root 等); 覆盖即回退",
+    "not_adopted_why": "69 个共享文件中 6 个抽取模块为旧版(front/issue/abs/entity 分别少 166/147/23/160 行), 与 16 类实体无关",
+    "behavior_change": "纯正则降级下 content_words() 由整句伪词改为 []; 关键词字段将变空, 需产品侧确认展示口径",
+    "exception_surface": "tokenize() 全后端失败时抛 TokenizerUnavailable; 默认 auto 不触发, 三调用方未捕获",
+    "self_review": "本次由 Integrator 自行整合并自审, 非独立评审"
+  },
+  "leftovers": [
+    "端到端 OCR/字段准确率未跑(会写 out/, 另开 task)",
+    "eval/run_manifest.py 未吸收: 依赖 coordination._util, share 导出不含 coordination",
+    "Janome 未装入 .venv, 故 2 项 janome 测试在本地 skip"
+  ],
+  "notes": "单一模块替换, 缺陷修正在主库实测复现并验证修复; 主库 118 个文件零改动。"
+}

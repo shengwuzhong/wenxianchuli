@@ -1,0 +1,34 @@
+{
+ "id": "T-20261130-JATOKENIZE-REWRITE",
+ "title": "合入同事包 metapy/ja_tokenize.py 重写(契约化+长文本+Janome偏移)",
+ "priority": "P1",
+ "owner": "deepseek",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/ja_tokenize.py",
+  "test_ja_tokenize.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/deepseek/T-20261130-JATOKENIZE-REWRITE",
+ "base_commit": "main",
+ "acceptance": [
+  "test_ja_tokenize 全过",
+  "test_pipeline 无新增失败",
+  "ner_lite selfcheck OK"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-11-30T07:14:27+00:00",
+ "updated_at": "2026-11-30T07:27:04+00:00"
+}
