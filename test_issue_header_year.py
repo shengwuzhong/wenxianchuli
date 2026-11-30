@@ -296,6 +296,60 @@ class JournalResidueTest(unittest.TestCase):
             [(0, "h", u"J. Appl. Glycosci., 51, 315–320", "header")], 1, set())
         self.assertEqual(self._jname(res), u"J. Appl. Glycosci")
 
+    # —— C 过切反例: 期号+年 / 会期日期不能被当「卷, 页」 ——
+    def test_number_issue_year_not_volume_pages(self):
+        # 'Volume 6, Number 2, 2017' 的 '2, 2017' 不是「卷, 页」(00665/02208 同族)
+        res = issue.extract(
+            [(0, "h", "Studies in Science and Technology, Volume 6, Number 2, 2017",
+              "header")], 1, set())
+        self.assertIsNone(res["volume"]["value"])
+        self.assertIsNone(res["pages"]["value"])
+        self.assertEqual(self._jname(res), "Studies in Science and Technology")
+
+    def test_meeting_date_paren_pages_not_voted(self):
+        # '〔'07－3.16,17,宇都宮市〕' 的 '16,17' 是会期(3月16-17日), 不是卷页
+        for ln in (u"日本機械学会関東支部第13期総会講演会講演論文集〔'07－3.16,17,宇都宮市〕",
+                   u"日本機械学会関東支部第13期総会講演会講演論文集（07－3.16.17，宇都宮市）"):
+            res = issue.extract([(0, "h", ln, "header")], 1, set())
+            self.assertIsNone(res["volume"]["value"], ln)
+            self.assertIsNone(res["pages"]["value"], ln)
+
+    def test_english_meeting_proceedings_not_rejected(self):
+        # 反例: 大会予稿集/要旨集是真实刊名(J-STAGE 官方刊名), 英文闸门只该拒「裸会议名」
+        for s in (u"Proceedings of the Annual Meeting of Japan Ergonomics Society",
+                  u"Annual Meeting of the Geological Society of Japan",
+                  u"Abstracts of Annual Meeting of the Geochemical Society of Japan",
+                  u"Techinical Papers of Annual Meeting the Society of Heating,"
+                  u"Air-conditioning and Sanitary Engineers of Japan"):
+            self.assertFalse(issue._jname_reject(s), s)
+        self.assertTrue(issue._jname_reject(u"SCEJ 39th Autumn Meeting"))
+
+
+class VolumeVoteKindGateTest(unittest.TestCase):
+    """P1-9: 第N巻/第N号 只在刊头行投票(正文引用不参与, 2026-11-30c)。"""
+
+    def test_body_kanji_volume_does_not_hijack(self):
+        # 正文引用「『万葉集』第2巻」曾与页脚真卷号同权投票
+        res = issue.extract(
+            [(0, "f", u"第113巻 第 2 号", "footer"),
+             (1, "t", u"『万葉集』第2巻 第3号を引く。", "text"),
+             (1, "f", u"第113巻 第 2 号", "footer")], 2, set())
+        self.assertEqual(res["volume"]["value"], 113)
+        self.assertEqual(res["issue"]["value"], 2)
+
+    def test_body_only_kanji_volume_yields_nothing(self):
+        res = issue.extract(
+            [(1, "t", u"『万葉集』第2巻 第3号を引く。", "text")], 2, set())
+        self.assertIsNone(res["volume"]["value"])
+        self.assertIsNone(res["issue"]["value"])
+
+    def test_top_masthead_still_votes(self):
+        # 首页刊头行标 "top"(不是 header), 门不能把它一起排掉
+        res = issue.extract(
+            [(0, "tp", u"日消誌 第113巻 第2号", "top")], 1, set())
+        self.assertEqual(res["volume"]["value"], 113)
+        self.assertEqual(res["issue"]["value"], 2)
+
 
 if __name__ == "__main__":
     unittest.main()

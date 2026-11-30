@@ -186,7 +186,8 @@ _JNAME_BAD_SHAPE = (
     # —— 2026-11-30 会议名/会议录名(非刊名): 'SCEJ 39th Autumn Meeting' 'ATEM\'07, JSME-MMD' ——
     re.compile(r"^[A-Z]{2,8}\s+\d{1,2}(?:st|nd|rd|th)\b"),
     re.compile(r"^[A-Z]{2,8}['’‘]\d{2}\b"),        # 撇号有 ASCII 与全角两种('ATEM'07 / ATEM’11)
-    re.compile(r"\b(?:Autumn|Annual|General|Spring)\s+Meeting\b", re.I),
+    # 2026-11-30(c) P1-11: 「Autumn|Annual|General|Spring Meeting」不再无条件判否 —— 见
+    # _jname_reject 里的 _JNAME_MEETING 二段判据(会议录名 vs 裸会议名)。
     # —— 2026-11-30 英文月份+日('August 17'): 会期行残段, 不是刊名 ——
     re.compile(r"^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}$",
                re.I),
@@ -202,12 +203,29 @@ _JNAME_BAD_SHAPE = (
 )
 
 
+# —— 2026-11-30(c) P1-11: 裸会议名 vs 会议录名 ——
+# 旧规则「见到 Autumn|Annual|General|Spring Meeting 就判否」在全库误杀 24 个不同取值
+# (60+ 篇): 'Proceedings of the Annual Meeting of Japan Ergonomics Society'、
+# 'Abstracts of Annual Meeting of the Geochemical Society of Japan' 这些正是 J-STAGE 上
+# 各学会大会予稿集的官方刊名, 不是假值。只有「裸会议名」才是假值('SCEJ 39th Autumn Meeting'):
+# 同行没有会议录/要旨集标记, 且 Meeting 后面也不是 of/the 续接(即会议名在行尾)。
+_JNAME_MEETING = re.compile(u"(?:Autumn|Annual|General|Spring)\\s+Meetings?\\b", re.I)
+_JNAME_PROC = re.compile(
+    u"Proceedings|Proc\\.|Abstracts?|Summaries|Preprints|Technical\\s+Papers|"
+    u"Techinical\\s+Papers|Papers|Program|Transactions|Journal|Bulletin|Reports?|"
+    u"要旨|講演|論文集|予稿", re.I)
+_JNAME_MEETING_OF = re.compile(u"Meetings?\\s*(?:of|the)\\b", re.I)
+
+
 def _jname_reject(ko):
     """刊名候选是否应判为非刊名(会议标签/机构行/纯卷号/通用词/学会名开头)。"""
     s = (ko or "").strip()
     if not s:
         return False
     if _JNAME_BAD_EXACT.match(s):
+        return True
+    if _JNAME_MEETING.search(s) and not _JNAME_PROC.search(s) \
+            and not _JNAME_MEETING_OF.search(s):
         return True
     for rx in _JNAME_BAD_SHAPE:
         if rx.search(s):
@@ -467,11 +485,18 @@ def extract(source, n_pages, excluded_folds):
         # 日文医学会誌「第N巻 第N号」: 巻→卷, 号→期(先于 _JP_GO 取值, 语义互斥)
         # 「第N号」只在同行出现「第N巻」时才收 —— 单独的第2号可能是法令编号/号外,
         # 只有「第113巻 第 2 号」这种卷号成对形态才无歧义。
-        has_kanji_vol = bool(_JP_VOL_KANJI.search(s))
-        for m in _JP_VOL_KANJI.finditer(s):
-            v = int(m.group(1))
-            if 1 <= v <= 999:
-                _add(vol_vol, v, page)
+        # 2026-11-30(c) P1-9: 这两组票只收**刊头行**。正文里的「『万葉集』第2巻」是
+        # 引用而非卷次, 但 _JP_VOL_KANJI 比 _JP_GO 的「N号」更容易在正文命中; 页数少、
+        # 页脚缺的篇会因此和真卷号抢票。用 kind != "text" 而不是 kind in ("header",
+        # "footer"): 首页刊头行标的是 "top"(issue_doc 对 p==0 上方 12% 的 STRUCT 块),
+        # 排掉它会丢掉大量真刊头; kind 为空的老 source(3 元组调用方) 保持旧行为。
+        hdr_line = kind != "text"
+        has_kanji_vol = hdr_line and bool(_JP_VOL_KANJI.search(s))
+        if hdr_line:
+            for m in _JP_VOL_KANJI.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
         if has_kanji_vol:
             for m in _JP_ISSUE_RANGE.finditer(s):     # 合期「第1・2 号」取首号
                 v = int(m.group(1))
