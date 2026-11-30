@@ -64,6 +64,14 @@ _DOI_VIP = re.compile(r"\.(\d{1,3})\.(\d{1,3})_(\d{1,4})(?![0-9])")
 _DOI_JOURNAL = {"10.14889": u"Proteome Letters"}
 # 日文页眉「刊名 N号」(「活断層研究 63号 1~17 2025」): 裸数字+号=通巻号→卷
 _JP_GO = re.compile(u"(?<![第\\dA-Za-z])(\\d{1,4})\\s*号")
+# 日文医学会誌页脚「第113巻 第 2 号」(日消誌/日内会誌/脳卒中 等):
+#   「第N巻」= 卷, 「第N号」= 期。2026-11-30 补: 此前没有这一形态, 且 _JP_GO 的
+#   (?<![第\dA-Za-z]) 挡不住「第 2 号」——第 与 2 之间有空格, 2 被当通巻号投进卷票;
+#   页脚每页投一次 5:1 压过首页真卷号(00023_nisshoshi 卷 113 → 2)。
+_JP_VOL_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*[巻卷]")
+_JP_ISSUE_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*号")
+# 合期「第1・2 号」/「第1-2号」: 取首号作期; 不这么写的话尾部「2 号」会被 _JP_GO 当通巻号。
+_JP_ISSUE_RANGE = re.compile(u"第\\s*(\\d{1,4})\\s*[・,、~〜\\-–—]\\s*\\d{1,4}\\s*号")
 # 刊名前缀截断: 最早出现的卷期/页码/括号年/BMC 卷:文号/季节词之前
 _BOUNDARY = re.compile(
     r"제\s*\d+\s*[권호]|제?\s*\d{1,4}\s*집|(?<![A-Za-z])Vol\.?\s*\d|(?<![A-Za-z])No\.?\s*\d|"
@@ -71,6 +79,8 @@ _BOUNDARY = re.compile(
     r"(?<![A-Za-z])(?:19|20)\d{2}\s*[;:]|"  # 2026-11-11 裸年份+分号/冒号边界(英文国际期刊页眉 'Proteome Letters 2020 ; 5 : 55-63')
     r"(?<![A-Za-z])(?:19|20)\d{2}\s*,\s*\d{1,3}(?=\s*[\(\s])|"  # 2026-11-12 日文页眉「刊名 年, 卷 (期)」边界('診断病理 2025, 42 (2)')
     r"(?<![\dA-Za-z])\d{1,3}\s*:\s*\d"  # 2026-11-12 日文页眉「卷:页」边界('脳卒中 40: 343-349' 的 '40: 343')
+    r"|第\s*\d{1,4}\s*[巻卷号]"   # 2026-11-30 日文医学会誌「第113巻 第 2 号」边界: 刊名止于「第」前
+    r"|(?<![\dA-Za-z])\d{1,3}\s*\(\s*\d{1,3}\s*\)"   # 2026-11-30 英文/混排页眉「卷(期)」边界('… 56(3), 124–131')
     r"|(?<![第\dA-Za-z])\d{1,4}\s*号"   # 2026-11-13 日文页眉「刊名 N号」边界('活断層研究 63号 1~17 2025')
     r"|AUTUMN|SPRING|SUMMER|WINTER|FALL", re.I)
 _ENKEY = re.compile(r"Journal|Review|Quarterly|Bulletin|Annals|Proceedings|Studies|Research|Letters")
@@ -344,8 +354,30 @@ def extract(source, n_pages, excluded_folds):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(issue, v, page)
+        # 日文医学会誌「第N巻 第N号」: 巻→卷, 号→期(先于 _JP_GO 取值, 语义互斥)
+        # 「第N号」只在同行出现「第N巻」时才收 —— 单独的第2号可能是法令编号/号外,
+        # 只有「第113巻 第 2 号」这种卷号成对形态才无歧义。
+        has_kanji_vol = bool(_JP_VOL_KANJI.search(s))
+        for m in _JP_VOL_KANJI.finditer(s):
+            v = int(m.group(1))
+            if 1 <= v <= 999:
+                _add(vol_vol, v, page)
+        if has_kanji_vol:
+            for m in _JP_ISSUE_RANGE.finditer(s):     # 合期「第1・2 号」取首号
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(issue, v, page)
+            for m in _JP_ISSUE_KANJI.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(issue, v, page)
         # 日文页眉「刊名 N号」(「活断層研究 63号 1~17 2025」的 63, 通巻号当卷)
+        # 守卫①: 「第 2 号」的 2 是期号不是通巻号; 第 与数字间可带空格, 故按前缀判而非 lookbehind。
+        # 守卫②: 合期「第1・2 号」的 2 紧跟分隔符, 同样不是通巻号。
         for m in _JP_GO.finditer(s):
+            pre = s[:m.start()]
+            if re.search(u"第\\s*$", pre) or re.search(u"[・,、~〜\\-–—]\\s*$", pre):
+                continue
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
