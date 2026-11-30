@@ -638,7 +638,7 @@ def main(argv):
     if not docs:
         print("usage: ner_lite.py selfcheck|<doc>...|all")
         return 1
-    cfg = json.load(io.open(os.path.join(ROOT, "channels.json"), encoding="utf-8")).get("llm") or {}
+    cfg = json.load(io.open(os.path.join(HERE, "channels.json"), encoding="utf-8")).get("llm") or {}
     model = make_model(cfg)
     for doc in docs:
         product, audit = run_doc(doc, model)
