@@ -82,6 +82,7 @@
 ## 五、提交清单（本窗口）
 
 ```
+c24354b feat(ner): 补跑 LLM 层 1746 篇, 覆盖 6.08%->93.82%, 三键全库 1990/1990 逐条一致
 5ef1ab2 T-20261130-QC-ABSENT: 状态置 review, 交接 deepseek
 c1d8867 T-20261130-QC-ABSENT: 非 article 版面的卷/期改判 absent_in_source(66 篇带反证)
 6690068 T-20261130-JP-AUTHORS: 状态置 review, 交接 deepseek(机构清洗已完成)
@@ -96,8 +97,9 @@ a2dd177 fix(issue): 卷号取刊头裸 N巻, 同行 N号 归期, 不再用期号
 （另：METRICS 快照、审计台账、任务单补入等 4 个 chore/docs 提交）
 ```
 
-叠加 NER-COVERAGE 的提交后，本分支共 **13 个任务提交 + 4 个 chore/docs**，无 push、无改写历史、
-无 force、未删文件、未碰 `layoutx/` / `webfill` / `langid.py` / `metapy/m3.py` / `unify.py`。
+叠加 NER-COVERAGE 的提交后，本分支 `06ababc..HEAD` 共 **18 个提交** = 12 个任务提交
+（含 5 条状态回写）+ 6 个 chore/docs/merge。无 push、无改写历史、无 force、未删文件、
+未碰 `layoutx/` / `webfill` / `langid.py` / `metapy/m3.py` / `unify.py`。
 
 ---
 
