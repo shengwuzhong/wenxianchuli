@@ -1,0 +1,36 @@
+{
+ "id": "T-20261126-AFFIL-CLEAN",
+ "title": "机构串清洗(LaTeX上标/投稿历程/假机构)",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "review",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/common.py",
+  "metapy/front.py",
+  "metapy/doc_quality.py",
+  "viewer.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+ "base_commit": "74d4431",
+ "acceptance": [
+  "334 篇脏机构清洗",
+  "假机构剔除",
+  "golden 15/15"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-11-26T07:17:50+00:00",
+ "updated_at": "2026-11-26T07:17:50+00:00"
+}

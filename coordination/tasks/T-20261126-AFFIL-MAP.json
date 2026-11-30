@@ -1,0 +1,27 @@
+{
+ "id": "T-20261126-AFFIL-MAP",
+ "title": "作者-机构映射诊断: 上标未归一/脚注行未识别/英文机构未入区, 全库错配量化",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "review",
+ "depends_on": [],
+ "allowed_files": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261126-AFFIL-MAP",
+ "base_commit": "main",
+ "acceptance": [],
+ "handoff_to": "deepseek",
+ "created_at": "2026-11-26T07:31:42+00:00",
+ "updated_at": "2026-11-26T08:40:45+00:00"
+}

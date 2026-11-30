@@ -3,7 +3,7 @@
  "title": "正文不丢 tail 缝合块 + golden 闸门 rebase 至全绿",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "claimed",
+ "status": "review",
  "depends_on": [],
  "allowed_files": [
   "metapy/entity.py",
@@ -31,7 +31,7 @@
   "英文文献保留英文主项",
   "discover 212 OK"
  ],
- "handoff_to": "",
+ "handoff_to": "deepseek",
  "created_at": "2026-11-26T06:25:54+00:00",
- "updated_at": "2026-11-26T06:25:54+00:00"
+ "updated_at": "2026-11-26T07:17:50+00:00"
 }
