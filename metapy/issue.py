@@ -64,15 +64,55 @@ _DOI_VIP = re.compile(r"\.(\d{1,3})\.(\d{1,3})_(\d{1,4})(?![0-9])")
 _DOI_JOURNAL = {"10.14889": u"Proteome Letters"}
 # 日文页眉「刊名 N号」(「活断層研究 63号 1~17 2025」): 裸数字+号=通巻号→卷
 _JP_GO = re.compile(u"(?<![第\\dA-Za-z])(\\d{1,4})\\s*号")
+# 日文医学会誌页脚「第113巻 第 2 号」(日消誌/日内会誌/脳卒中 等):
+#   「第N巻」= 卷, 「第N号」= 期。2026-11-30 补: 此前没有这一形态, 且 _JP_GO 的
+#   (?<![第\dA-Za-z]) 挡不住「第 2 号」——第 与 2 之间有空格, 2 被当通巻号投进卷票;
+#   页脚每页投一次 5:1 压过首页真卷号(00023_nisshoshi 卷 113 → 2)。
+_JP_VOL_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*[巻卷]")
+_JP_ISSUE_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*号")
+# 合期「第1・2 号」/「第1-2号」: 取首号作期; 不这么写的话尾部「2 号」会被 _JP_GO 当通巻号。
+_JP_ISSUE_RANGE = re.compile(u"第\\s*(\\d{1,4})\\s*[・,、~〜\\-–—]\\s*\\d{1,4}\\s*号")
 # 刊名前缀截断: 最早出现的卷期/页码/括号年/BMC 卷:文号/季节词之前
 _BOUNDARY = re.compile(
     r"제\s*\d+\s*[권호]|제?\s*\d{1,4}\s*집|(?<![A-Za-z])Vol\.?\s*\d|(?<![A-Za-z])No\.?\s*\d|"
     r"pp?\.|\(\s*(?:19|20)\d{2}\s*\)|\(\s*(?:19|20)\d{2}\s*\)\s*\d{1,3}:|"
     r"(?<![A-Za-z])(?:19|20)\d{2}\s*[;:]|"  # 2026-11-11 裸年份+分号/冒号边界(英文国际期刊页眉 'Proteome Letters 2020 ; 5 : 55-63')
     r"(?<![A-Za-z])(?:19|20)\d{2}\s*,\s*\d{1,3}(?=\s*[\(\s])|"  # 2026-11-12 日文页眉「刊名 年, 卷 (期)」边界('診断病理 2025, 42 (2)')
+    # 2026-11-30 日文页眉「刊名, 年, 卷, 期, 页」边界('法と心理, 2019, 19, 1, 67-69'):
+    # 年份后的卷号再跟一个逗号, 才能与「卷, 页」区分开(后者第二个数字后是行尾)。
+    r"(?<![\dA-Za-z])(?:19|20)\d{2}\s*[,，]\s*\d{1,3}(?=\s*[,，])|"
     r"(?<![\dA-Za-z])\d{1,3}\s*:\s*\d"  # 2026-11-12 日文页眉「卷:页」边界('脳卒中 40: 343-349' 的 '40: 343')
+    r"|第\s*\d{1,4}\s*[巻卷号]"   # 2026-11-30 日文医学会誌「第113巻 第 2 号」边界: 刊名止于「第」前
+    r"|(?<![\dA-Za-z])\d{1,3}\s*\(\s*\d{1,3}\s*\)"   # 2026-11-30 英文/混排页眉「卷(期)」边界('… 56(3), 124–131')
     r"|(?<![第\dA-Za-z])\d{1,4}\s*号"   # 2026-11-13 日文页眉「刊名 N号」边界('活断層研究 63号 1~17 2025')
-    r"|AUTUMN|SPRING|SUMMER|WINTER|FALL", re.I)
+    r"|(?<![\dA-Za-z])\d{1,4}\s*[巻卷]"   # 2026-11-30 裸「N巻」边界: '化学と教育 49巻10号(2001年)' 的 49 巻
+    r"|(?<=[A-Za-z])\s+The\s+[A-Z][A-Za-z]+\s+Society\s+of"   # 刊名与学会名同块: 'Internal Medicine The Japanese Society of…'
+    r"|(?<![\d.])(?:19|20)\d{2}\s*[.\-]\s*\d{1,2}(?![\d])"   # '宗教と社会 … 2019.06' 的年月尾
+    r"|[｛｟]"   # 2026-11-30 会议录名后的日期块('…講演論文集｛2014.9.3 〜 5（秋田）')
+    r"|[（(][^)）]{0,60}(?:19|20)\d{2}[^)）]{0,60}[)）]"   # 含年份的括号块('…冬季大会 (ITE Winter Annual Convention 2011)')
+    r"|[（(]\s*'?\d{1,2}\s*[.月]"   # 会议日期括号('…講演論文集 ('13. 3. 18 - 19)')
+    # 2026-11-30 英文页眉「卷, 页[-页]」边界: 'Biol. Pharm. Bull. 43, 1481–1489' /
+    # 'Acoust. Sci. & Tech. 32, 5'(卷,单页) / 'J. Sci. Educ. Japan 27, 4'。
+    # 只在行尾才认(允许末尾跟一个「(年)」块, 如 'Biol. Pharm. Bull. 43, 1481–1489 (2020)');
+    # 第二段排除 19xx/20xx, 否则 'Number 2, 2020' 的 '2, 2020' 会被当「卷, 页」把刊名截在
+    # Number 处(00665 实证)。不认标点结尾: '…〔'07－3.16,17,宇都宮市〕' 的 '16,17' 会误命中
+    # (02208 实证, 把机构名+第13期当刊名)。
+    r"|(?<![\dA-Za-z])\d{1,3}\s*[,，]\s*(?!(?:19|20)\d{2}\s*[)）]?\s*$)"
+    r"\d{1,4}(?:\s*[-–—~～]\s*\d{1,4})?\s*(?:[（(]\s*(?:19|20)\d{2}\s*[)）])?\s*$"
+    # 2026-11-30 「卷. 页-页」形态('Tiss. Cult. Res. Commun. 23. 81–90'): 数字点号+页区间
+    r"|(?<![\dA-Za-z])\d{1,3}\s*\.\s*\d{1,4}\s*[-–—~～]\s*\d{1,4}"
+    # 2026-11-30 IEICE 型 'VOL.E105–B'(字母卷次): Vol 后可带单字母前缀, 原有规则只认纯数字
+    r"|(?<![A-Za-z])Vol\.?\s*[A-Z]?\s*\d{1,4}"
+    # 2026-11-30 刊名与 Vol 紧贴('Steel Construction EngineeringVol.32'): 无空格形态
+    r"|(?<=[a-z])Vol\.\s*\d{1,4}"
+    # 2026-11-30 'Volume 6, Number 2, 2020' 型卷次表头: 截在 Volume/Number 前
+    r"|(?<![A-Za-z])(?:Volume|Number|Issue|No\.)\s*\d{1,3}"
+    # 注: 不加「第N期」边界 —— '日本機械学会東海支部第62期総会講演会講演論文集' 会把
+    # 「第62期」之后的正题一起截掉, 只剩机构名(01751/02208/00966 实证), 比原值更差。
+    # 2026-11-30 英文月份+日的行尾: 'SCIS & ISIS 2010, Dec. 8'
+    r"|(?:19|20)\d{2}\s*,\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s*\d{0,2}"
+    # 2026-11-30 季节词必须词界且后接数字/行尾, 否则 '…冬季大会 (ITE Winter Annual…' 的 Winter 会误截
+    r"|\b(?:AUTUMN|SPRING|SUMMER|WINTER|FALL)\b\s*(?=\d|$)", re.I)
 _ENKEY = re.compile(r"Journal|Review|Quarterly|Bulletin|Annals|Proceedings|Studies|Research|Letters")
 _FUNC = {"of", "and", "the", "for", "in", "on", "de", "des", "la", "le", "y", "di", "del", "&", "et"}
 _KW_SPLIT = re.compile(u"[,，;；]")
@@ -94,8 +134,13 @@ def _pageno_of(text):
 
 
 def _clean_jname(c):
-    """刊名清洗: 剥前导页码/年份(循环两次), 前后分隔符, 'Name et al.', 尾部孤立年份, 括号残边。"""
+    """刊名清洗: 剥前导页码/年份(循环两次), 前后分隔符, 'Name et al.', 尾部孤立年份, 括号残边,
+    版权前缀(©/Ⓒ/Copyright+年), 前导「yyyy年」, 尾部含年/日期的括号(会议日期/会場), 尾部孤立「第」。"""
     c = (c or "").strip()
+    # 2026-11-30 版权行头: 'Ⓒ 2017 The Japanese Society of…' 的 Ⓒ+年 不是刊名
+    c = re.sub(u"^(?:©|Ⓒ|\\(c\\)|Copyright)\\s*(?:(?:19|20)\\d{2})?\\s*[:.·\\-]?\\s*",
+               "", c, flags=re.I).strip()
+    c = re.sub(u"^(?:19|20)\\d{2}\\s*年\\s*", "", c).strip()   # '2011年映像情報メディア学会冬季大会'
     for _ in range(2):
         c = re.sub(r"^(?:(?:19|20)\d{2}|\d{1,4})\s*[/·.,\s]+", "", c).strip()
     c = c.strip(u" \t/·.,-–—|〔【('（")
@@ -103,8 +148,89 @@ def _clean_jname(c):
     if m and len(c) - m.end() >= 8:
         c = c[m.end():]
     c = re.sub(r"[\s,.]*[,.\s]*(?:19|20)\d{2}\b[\s,.'」』)]*$", "", c).strip()
-    c = c.strip(u" \t/·.,-–—|〔【('（")
+    # 2026-11-30 尾部含年/日期的括号: 会议日期与会場('…講演論文集 (16. 3. 18 - 19)' '…大会 (ITE Winter…)')
+    # 只剥「括号内含年或日期」的, '(C編)' 这类刊名系列标识不动
+    c = re.sub(u"\\s*[（(][^（()）]{0,60}?(?:(?:19|20)\\d{2}|\\d{1,2}\\s*[.月]\\s*\\d{1,2}"
+               u"|\\d{1,2}\\s*[-–〜]\\s*\\d{1,2})[^（()）]{0,60}?[)）]\\s*$", "", c).strip()
+    c = re.sub(u"[，,、·]?\\s*第\\s*$", "", c).strip()   # '…女性学年報 第' 的截断残段
+    c = c.strip(u" \t/·.,-–—|〔【('（｛，、")
     return c
+
+
+# —— 2026-11-30 刊名假值闸门 ——
+# 全库实测 564 篇有刊名的篇里 50 篇的值不是刊名(会议标签/机构行/纯卷号/版权行/通用词)。
+# 这些都是「页眉真实存在、但不是刊名」的行, 靠 _BOUNDARY 截不出来, 只能在取值前拦。
+_JNAME_BAD_EXACT = re.compile(
+    u"^(?:論文|論説|総説|資料|報告|解説|目次|特集|研究|調査|管理|記事|抄録|要旨|講演|会告|"
+    u"ニュース|Abstract|Keywords?|Contents)$", re.I)
+_JNAME_BAD_SHAPE = (
+    re.compile(u"^\\d+\\s*[巻卷号]?$"),                       # '71巻' '26' 纯卷号/纯数字
+    re.compile(u"^第\\s*\\d+\\s*[巻卷]\\s*$"),                 # 2026-11-30 '第26巻' '第64卷' 带「第」的纯卷号
+    re.compile(u"^[「]?第\\s*\\d+\\s*[巻卷]"),                 # 2026-11-30 '第 55 巻　第' 截断残段
+    re.compile(r"^[A-Za-z]{1,3}$"),                            # 'De'
+    re.compile(u"第\\s*\\d+\\s*回.{0,20}(?:大会|シンポジウム|講演会)$"),  # '日心第87回大会'
+    re.compile(u"日目|Day\\s*\\d"),                            # 会期表头 '第 1 日目 … / Day 1'
+    re.compile(u"^(?:The\\s+)?[A-Z][A-Za-z ]{2,30}Society\\s+of\\b"),   # 学会名开头残留
+    re.compile(u"^[\\u4e00-\\u9fff]{2,6}(?:大|大学|大院|研究科|学部|研究所)\\s*[A-Z]?\\s*[，,、]"),
+    re.compile(u"^[^\\s]{2,8}\\s[A-Z]\\s*[，,、]"),   # 作者行式机构残段 '広大院理 A，理研'
+    # —— 2026-11-30 会期/日付行: 予稿集页眉把「9月11日(水)」「第1体育館 8月28日」印在刊名位 ——
+    re.compile(u"^\\d{1,2}\\s*月\\s*\\d{1,2}\\s*日"),                    # '6月6日(土)' '9月9日(土)'
+    re.compile(u"^月\\s*\\d{1,2}\\s*日"),                                # 换行残段 '月 13 日'
+    re.compile(u"\\d{1,2}\\s*月\\s*\\d{1,2}\\s*日\\s*$"),                # '第1体育館 8月28日'
+    re.compile(u"\\d{1,2}\\s*月\\s*\\d{1,2}\\s*日\\s*[（(]"               # 'ショートプレゼンテーション】9月11日(水)'
+               u"[月火水木金土日]"),
+    # —— 2026-11-30 栏目标签/投稿历程/卷次表头 ——
+    re.compile(r"^(?:Received|Accepted|Published|Revised|Submitted)\b", re.I),
+    re.compile(r"^Volume\s*\d", re.I),                                  # 'Volume 7, 2405074'
+    re.compile(r"^Cumulative\b|Index\s+of\s+Volume", re.I),             # 卷索引页眉
+    # —— 2026-11-30 会议名/会议录名(非刊名): 'SCEJ 39th Autumn Meeting' 'ATEM\'07, JSME-MMD' ——
+    re.compile(r"^[A-Z]{2,8}\s+\d{1,2}(?:st|nd|rd|th)\b"),
+    re.compile(r"^[A-Z]{2,8}['’‘]\d{2}\b"),        # 撇号有 ASCII 与全角两种('ATEM'07 / ATEM’11)
+    # 2026-11-30(c) P1-11: 「Autumn|Annual|General|Spring Meeting」不再无条件判否 —— 见
+    # _jname_reject 里的 _JNAME_MEETING 二段判据(会议录名 vs 裸会议名)。
+    # —— 2026-11-30 英文月份+日('August 17'): 会期行残段, 不是刊名 ——
+    re.compile(r"^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}$",
+               re.I),
+    # —— 2026-11-30 摘要/正文残段: '結果】pH 2' 这类带结论文标签的截断行 ——
+    re.compile(u"^.{0,20}[】〕]"),
+    # —— 2026-11-30 机构残段(LaTeX 上标): '^{1} Dept. of Mat. Sci.' 'ISIR  ^{1} , Panasonic' ——
+    re.compile(r"\^\s*\{\s*\d"),
+    # —— 2026-11-30 全大写作者行: 'J. SCHMELING AND B. O. STRATMANN KODAI' ——
+    # 必须是人名缩写打头('J. '), 否则 'SCIENCE AND ENGINEERING' 这类全大写刊名会被误判
+    re.compile(r"^[A-Z]\.\s?[A-Z]?\.?.*\bAND\b\s+[A-Z]\.?\s?[A-Z]"),
+    # —— 2026-11-30 版式词: '毎月1回1日発行' ——
+    re.compile(u"^毎月.*発行$"),
+)
+
+
+# —— 2026-11-30(c) P1-11: 裸会议名 vs 会议录名 ——
+# 旧规则「见到 Autumn|Annual|General|Spring Meeting 就判否」在全库误杀 24 个不同取值
+# (60+ 篇): 'Proceedings of the Annual Meeting of Japan Ergonomics Society'、
+# 'Abstracts of Annual Meeting of the Geochemical Society of Japan' 这些正是 J-STAGE 上
+# 各学会大会予稿集的官方刊名, 不是假值。只有「裸会议名」才是假值('SCEJ 39th Autumn Meeting'):
+# 同行没有会议录/要旨集标记, 且 Meeting 后面也不是 of/the 续接(即会议名在行尾)。
+_JNAME_MEETING = re.compile(u"(?:Autumn|Annual|General|Spring)\\s+Meetings?\\b", re.I)
+_JNAME_PROC = re.compile(
+    u"Proceedings|Proc\\.|Abstracts?|Summaries|Preprints|Technical\\s+Papers|"
+    u"Techinical\\s+Papers|Papers|Program|Transactions|Journal|Bulletin|Reports?|"
+    u"要旨|講演|論文集|予稿", re.I)
+_JNAME_MEETING_OF = re.compile(u"Meetings?\\s*(?:of|the)\\b", re.I)
+
+
+def _jname_reject(ko):
+    """刊名候选是否应判为非刊名(会议标签/机构行/纯卷号/通用词/学会名开头)。"""
+    s = (ko or "").strip()
+    if not s:
+        return False
+    if _JNAME_BAD_EXACT.match(s):
+        return True
+    if _JNAME_MEETING.search(s) and not _JNAME_PROC.search(s) \
+            and not _JNAME_MEETING_OF.search(s):
+        return True
+    for rx in _JNAME_BAD_SHAPE:
+        if rx.search(s):
+            return True
+    return False
 
 
 def _split_ko_en(c):
@@ -181,6 +307,18 @@ def _jname_from_line(s):
     if re.match(u"^(?:19|20)\\d{2}\\s*년", cand):
         return None   # 日期行残段('2025년 6월, pp. 1~30' 的 '2025년 6월')不出刊名
     ko, en = _split_ko_en(cand)
+    if ko and _jname_reject(ko):
+        # 2026-11-30 假值闸门: 会议标签/机构行/纯卷号/通用词不当刊名; 英文侧仍可留
+        if not en:
+            return None
+        ko = None
+    if en and _jname_reject(en):
+        # 2026-11-30 英文侧同样过闸: 纯拉丁的假值(作者行 'J. SCHMELING AND B. O. …
+        # KODAI MATH. J. 32'、'ATEM\'11, JSME-MMD'、'^{1} Dept. of …')原本因为
+        # _split_ko_en 把 ko 置空而绕过闸门, 直接占住刊名位(01500/00762/01443 实证)。
+        if not ko:
+            return None
+        en = None
     if en is None and "|" in s:
         # 带 boundary 的 '|' 行: 刊名截断了英名段(英名在卷期标记之后), 整行扫管道段补 en
         for part in s.split("|"):
@@ -344,8 +482,41 @@ def extract(source, n_pages, excluded_folds):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(issue, v, page)
+        # 日文医学会誌「第N巻 第N号」: 巻→卷, 号→期(先于 _JP_GO 取值, 语义互斥)
+        # 「第N号」只在同行出现「第N巻」时才收 —— 单独的第2号可能是法令编号/号外,
+        # 只有「第113巻 第 2 号」这种卷号成对形态才无歧义。
+        # 2026-11-30(c) P1-9: 这两组票只收**刊头行**。正文里的「『万葉集』第2巻」是
+        # 引用而非卷次, 但 _JP_VOL_KANJI 比 _JP_GO 的「N号」更容易在正文命中; 页数少、
+        # 页脚缺的篇会因此和真卷号抢票。用 kind != "text" 而不是 kind in ("header",
+        # "footer"): 首页刊头行标的是 "top"(issue_doc 对 p==0 上方 12% 的 STRUCT 块),
+        # 排掉它会丢掉大量真刊头; kind 为空的老 source(3 元组调用方) 保持旧行为。
+        hdr_line = kind != "text"
+        has_kanji_vol = hdr_line and bool(_JP_VOL_KANJI.search(s))
+        if hdr_line:
+            for m in _JP_VOL_KANJI.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
+        if has_kanji_vol:
+            for m in _JP_ISSUE_RANGE.finditer(s):     # 合期「第1・2 号」取首号
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(issue, v, page)
+            for m in _JP_ISSUE_KANJI.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(issue, v, page)
         # 日文页眉「刊名 N号」(「活断層研究 63号 1~17 2025」的 63, 通巻号当卷)
+        # 守卫①: 「第 2 号」的 2 是期号不是通巻号; 第 与数字间可带空格, 故按前缀判而非 lookbehind。
+        # 守卫②: 合期「第1・2 号」的 2 紧跟分隔符, 同样不是通巻号。
         for m in _JP_GO.finditer(s):
+            pre = s[:m.start()]
+            # 2026-11-30(b) 只有「同行出现第N巻」时 N号 才是期号; 无 巻 的「第42号」是通巻号=卷
+            # (00541 女性学年報 第 42 号 → 卷 42; 00023 第113巻 第 2 号 → 2 不得当卷)
+            if has_kanji_vol and re.search(u"第\\s*$", pre):
+                continue
+            if re.search(u"[・,、~〜\\-–—]\\s*$", pre):
+                continue
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)

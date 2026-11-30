@@ -1,0 +1,16 @@
+{
+ "generated": "2026-11-30T11:05:13",
+ "source": "https://api.jstage.jst.go.jp/searchapi/do?service=3",
+ "requested_codes": 2119,
+ "resolved": 2116,
+ "missing": 3,
+ "missing_codes": [
+  "body",
+  "metadata",
+  "supplement2"
+ ],
+ "out": "metapy\\data\\jstage_journals.json",
+ "sha256": "9a535ee653a7eda0ef1d10020b20e1b3957238641f31a01ff0555e069af1a132",
+ "log": "coordination\\tasks\\T-20261130-JSTAGE-DICT\\fetch_log.jsonl",
+ "provenance_note": "由 tools/jstage_dict.py 抓取 J-STAGE Web API(service=3); 本文件随 metapy/data/README.md 提交, 用于核对 jstage_journals.json 的来源与 sha256; 逐请求明细见任务目录 fetch_log.jsonl(不入库)"
+}
