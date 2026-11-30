@@ -48,7 +48,12 @@ _BMC = re.compile(r"\(\s*((?:19|20)\d{2})\s*\)\s*(\d{1,3}):(\d{1,4})")
 _BARE_VOL = re.compile(r"\(\s*(?:19|20)\d{2}\s*\)\s*[,，]?\s*(\d{1,3})(?=[,，;；:\s])")
 # 日文页眉「刊名 卷: 页区间」形态(「脳卒中 40: 343-349, 2018」的 40): 裸数字后紧跟冒号+数字(卷:页结构),
 # 前不能是数字/字母(排除年份 '2018:' 或 'Vol.40:' 已由 _VOLEN 处理), 数字限 1~3 位防页码误判。
-_COLON_VOL = re.compile(r"(?<![\dA-Za-z])(\d{1,3})\s*:\s*\d")
+_COLON_VOL = re.compile(r"(?<![\dA-Za-z.])(\d{1,3})\s*:\s*\d")
+# 2026-11-30[JP-VOL] 英文页脚「刊名 24.4: 257-264」(卷.期: 页)。_COLON_VOL 会把这里的 4
+# 当卷(islsm 两篇实证), 所以先按「卷.期:」整体收, 并让 _COLON_VOL 不再吃 '.' 后一位。
+_VOL_DOT_ISSUE = re.compile(r"(?<![\d.])(\d{1,3})\.(\d{1,3})\s*:\s*\d")
+# 2026-11-30[JP-VOL] 「刊名 63 (2019) 396-403」: 卷号在括号年前(jpr 实证), _BARE_VOL 只认"年在前"。
+_VOL_PAREN_YEAR = re.compile(r"(?<![\dA-Za-z.])(\d{1,3})\s*\((?:19|20)\d{2}\)")
 # 日文页眉「刊名 年, 卷 (期)」形态(「診断病理 2025, 42 (2)」): 年份+逗号后的裸数字=卷号。
 _COMMA_VOL = re.compile(r"(?<![A-Za-z])(?:19|20)\d{2}\s*,\s*(\d{1,3})(?=\s*[\(\s])")
 # 日文页眉「(期)」括号裸数字形态(「診断病理 2025, 42 (2)」的 2): 括号内 1~3 位数字=期号。
@@ -69,9 +74,23 @@ _JP_GO = re.compile(u"(?<![第\\dA-Za-z])(\\d{1,4})\\s*号")
 #   (?<![第\dA-Za-z]) 挡不住「第 2 号」——第 与 2 之间有空格, 2 被当通巻号投进卷票;
 #   页脚每页投一次 5:1 压过首页真卷号(00023_nisshoshi 卷 113 → 2)。
 _JP_VOL_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*[巻卷]")
+# 裸「N巻」(无「第」): 日文页眉最常见的写法「化学と教育 49巻10号」「電学論 D 126 巻 3 号」。
+# 2026-11-30[JP-VOL] 此前只认「第N巻」, 于是这类行里 49 卷完全没进卷票, 而 `10号` 被
+# _JP_GO 当通巻号投进卷票 —— 卷被写成 10、期为空, 全库 132 篇「把期当卷」的主因。
+_JP_VOL_BARE = re.compile(u"(?<![\\dA-Za-z])(\\d{1,4})\\s*[巻卷]")
 _JP_ISSUE_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*号")
 # 合期「第1・2 号」/「第1-2号」: 取首号作期; 不这么写的话尾部「2 号」会被 _JP_GO 当通巻号。
 _JP_ISSUE_RANGE = re.compile(u"第\\s*(\\d{1,4})\\s*[・,、~〜\\-–—]\\s*\\d{1,4}\\s*号")
+
+
+def _looks_like_hdr(s):
+    """被标成 text 的刊头行: 短, 且同时含「N巻」与「N号」。
+
+    结构标注会把首页刊头线标成正文(00389 日本内科学会雑誌「105巻 5 号」)。只按
+    kind!="text" 排掉, 会连卷带期一起丢, 而 _JP_GO 仍会把 5号 当通巻号写进卷。
+    """
+    return (len(_fold(s)) <= 40
+            and bool(_JP_VOL_BARE.search(s)) and bool(_JP_GO.search(s)))
 # 刊名前缀截断: 最早出现的卷期/页码/括号年/BMC 卷:文号/季节词之前
 _BOUNDARY = re.compile(
     r"제\s*\d+\s*[권호]|제?\s*\d{1,4}\s*집|(?<![A-Za-z])Vol\.?\s*\d|(?<![A-Za-z])No\.?\s*\d|"
@@ -407,6 +426,12 @@ def extract(source, n_pages, excluded_folds):
     journal, journal_en = {}, {}
     journal_doi = {}
     year, vol_kwan, vol_vol, vol_jip, issue, pages_pp, pages_bare = {}, {}, {}, {}, {}, {}, {}
+    # 2026-11-30[JP-VOL] 全文任一处刊头行看得出「N巻」, 就说明这本刊有卷号体系,
+    # 那么孤立出现的「N号」是期号而不是通巻号。需要先扫一遍(跨行投票: 有的刊把
+    # 「72 巻」和「10 号」分别印在左右页眉, 同一行里并不共存 —— 02151_jjsa 实证)。
+    hdr_vol_seen = any((r[3] if len(r) > 3 else "") != "text"
+                       and _JP_VOL_BARE.search(r[2] or "")
+                       for r in source)
     year_hdr = {}
     year_txt = {}
     tongkwan, bmc_art = [], []
@@ -478,6 +503,25 @@ def extract(source, n_pages, excluded_folds):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+        # 英文页脚「24.4: 257-264」= 卷24 期4
+        for m in _VOL_DOT_ISSUE.finditer(s):
+            v, iss = int(m.group(1)), int(m.group(2))
+            if 1 <= v <= 999:
+                _add(vol_vol, v, page)
+            if 1 <= iss <= 999:
+                _add(issue, iss, page)
+        # 「刊名 63 (2019)」= 卷63。守卫: 前面是 No./号/期/第 时那是期号
+        # (「Vol. 92 No. 1 (2018)」的 1 曾被当成卷, 00122 实证)。
+        for m in _VOL_PAREN_YEAR.finditer(s):
+            pre = s[:m.start()]
+            if re.search(u"(?:[Nn]o\.?|号|期|第)\s*$", pre):
+                continue
+            # 页区间尾巴「308–311 (2011)」「1-6 (2018)」: 311/6 是页码不是卷
+            if re.search(u"[-–—~～,，]\s*$", pre):
+                continue
+            v = int(m.group(1))
+            if 1 <= v <= 999:
+                _add(vol_vol, v, page)
         for m in _PAREN_ISSUE.finditer(s):
             v = int(m.group(1))
             if 1 <= v <= 999:
@@ -490,10 +534,10 @@ def extract(source, n_pages, excluded_folds):
         # 页脚缺的篇会因此和真卷号抢票。用 kind != "text" 而不是 kind in ("header",
         # "footer"): 首页刊头行标的是 "top"(issue_doc 对 p==0 上方 12% 的 STRUCT 块),
         # 排掉它会丢掉大量真刊头; kind 为空的老 source(3 元组调用方) 保持旧行为。
-        hdr_line = kind != "text"
-        has_kanji_vol = hdr_line and bool(_JP_VOL_KANJI.search(s))
+        hdr_line = kind != "text" or _looks_like_hdr(s)
+        has_kanji_vol = hdr_line and bool(_JP_VOL_BARE.search(s))
         if hdr_line:
-            for m in _JP_VOL_KANJI.finditer(s):
+            for m in _JP_VOL_BARE.finditer(s):      # 含「第N巻」与裸「N巻」
                 v = int(m.group(1))
                 if 1 <= v <= 999:
                     _add(vol_vol, v, page)
@@ -518,8 +562,18 @@ def extract(source, n_pages, excluded_folds):
             if re.search(u"[・,、~〜\\-–—]\\s*$", pre):
                 continue
             v = int(m.group(1))
+            if re.search(u"号\\s*[（(]?\\s*\\d{1,2}\\s*月", s[m.start():m.start() + 12]):
+                continue        # 「2号(2月)2024」= 期号, 不是通巻号(00525 实证)
             if 1 <= v <= 999:
-                _add(vol_vol, v, page)
+                # 2026-11-30[JP-VOL] 同行前面已有「N巻」(有没有「第」都算)时, 这个 N号 是**期**。
+                # 「化学と教育 49巻10号」的 10 不能当通巻号写进卷(00032/00053/00138 实证)。
+                if has_kanji_vol and _JP_VOL_BARE.search(pre):
+                    _add(issue, v, page)
+                elif hdr_vol_seen:
+                    # 全文别处有「N巻」→ 这本刊有卷号体系, 孤立的 N号 是期号
+                    _add(issue, v, page)
+                else:
+                    _add(vol_vol, v, page)
         # 页
         for m in _PP.finditer(s):
             a, b = int(m.group(1)), int(m.group(2))

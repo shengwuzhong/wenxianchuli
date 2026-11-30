@@ -351,5 +351,92 @@ class VolumeVoteKindGateTest(unittest.TestCase):
         self.assertEqual(res["issue"]["value"], 2)
 
 
+class BareVolumeIssueTest(unittest.TestCase):
+    """2026-11-30[JP-VOL] 裸「N巻」认卷 + 同行「N号」归期。
+
+    把期当卷 132/1392 → 4/1381 的主修: 此前只认「第N巻」, 于是「49巻10号」的 49 没进卷票,
+    10 被 _JP_GO 当通巻号写进卷 —— 全库 119 篇卷号被期号顶替。
+    """
+
+    def test_bare_juan_with_glued_issue(self):
+        # 「化学と教育 49巻10号」: 49 是卷, 10 是期(00032/00053/00138 实证)
+        res = issue.extract(
+            [(0, "h", u"化学と教育 49巻10号 (2001年)", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 49)
+        self.assertEqual(res["issue"]["value"], 10)
+
+    def test_cross_line_votes(self):
+        # 有的刊把「72 巻」与「10 号」分印在左右页眉, 同一行并不共存(02151 实证):
+        # 别处见过 N巻 → 孤立的 N号 是期号, 不是通巻号
+        res = issue.extract(
+            [(0, "h", u"農業気象 72 巻", "header"),
+             (1, "h", u"10 号", "header")], 2, set())
+        self.assertEqual(res["volume"]["value"], 72)
+        self.assertEqual(res["issue"]["value"], 10)
+
+    def test_text_flagged_masthead_still_votes(self):
+        # 结构标注会把首页刊头标成正文(00389 日本内科学会雑誌): 短且同时含 N巻/N号时照收
+        res = issue.extract(
+            [(0, "t", u"日本内科学会雑誌 105巻 5 号", "text")], 1, set())
+        self.assertEqual(res["volume"]["value"], 105)
+        self.assertEqual(res["issue"]["value"], 5)
+
+    def test_long_text_with_juan_is_still_body(self):
+        # 反例: 正文长行里的「N巻」不进卷票(_looks_like_hdr 的长度闸)
+        body = u"本章では先行研究が「岩波講座 第3巻」で述べた論点を再検討する。" * 3
+        res = issue.extract([(0, "t", body, "text")], 1, set())
+        self.assertIsNone(res["volume"]["value"])
+
+    def test_issue_with_month_is_not_tongkwan(self):
+        # 「2号(2月)2024」的 2 是期号, 不是通巻号(00525 实证; 旧值曾把卷写成 2)
+        res = issue.extract(
+            [(0, "h", u"○○学会誌 2号(2月)2024 3-10", "header")], 1, set())
+        self.assertIsNone(res["volume"]["value"])
+        self.assertIsNone(res["issue"]["value"])
+
+    def test_tongkwan_journal_unchanged(self):
+        # 反例: 无任何 N巻 的刊, 「63号」仍是通巻号=卷(活断層研究)
+        res = issue.extract(
+            [(0, "h", u"活断層研究 63号 1~17 2025", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 63)
+        self.assertNotEqual(res["issue"]["value"], 63)
+
+
+class EnglishVolumeFormTest(unittest.TestCase):
+    """2026-11-30[JP-VOL] 「卷.期: 页」与「卷 (年)」两种英文卷号形态。"""
+
+    def test_dot_issue_colon(self):
+        # 「J. Test 24.4: 257-264」: 24 卷 4 期; _COLON_VOL 曾把 4 当卷(islsm 两篇实证)
+        res = issue.extract(
+            [(0, "f", u"J. Test 24.4: 257-264", "footer")], 1, set())
+        self.assertEqual(res["volume"]["value"], 24)
+        self.assertEqual(res["issue"]["value"], 4)
+
+    def test_volume_before_paren_year(self):
+        # 「Journal of Rural Problems 63 (2019)」: 卷号在括号年前(jpr 实证)
+        res = issue.extract(
+            [(0, "h", u"Journal of Rural Problems 63 (2019) 396-403", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 63)
+
+    def test_issue_before_paren_year_not_volume(self):
+        # 守卫: 「Vol. 92 No. 1 (2018)」的 1 是期号, 不能当卷(00122 实证)
+        res = issue.extract(
+            [(0, "h", u"Vol. 92 No. 1 (2018)", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 92)
+        self.assertEqual(res["issue"]["value"], 1)
+
+    def test_page_range_before_paren_year_not_volume(self):
+        # 守卫: 「308–311 (2011)」的 311 是页码
+        res = issue.extract(
+            [(0, "h", u"Biol. Pharm. Bull. 28 308–311 (2011)", "header")], 1, set())
+        self.assertIsNone(res["volume"]["value"])
+
+    def test_supplement_number_not_volume(self):
+        # 守卫: 「Vol.42 SUPPL.2 (2010)」的 2 是增刊号, 卷仍是 42(01515 实证)
+        res = issue.extract(
+            [(0, "t", u"心臓 Vol.42 SUPPL.2 (2010)", "top")], 1, set())
+        self.assertEqual(res["volume"]["value"], 42)
+
+
 if __name__ == "__main__":
     unittest.main()
