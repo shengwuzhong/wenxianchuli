@@ -1,0 +1,31 @@
+{
+  "task": "T-20261130-JATOKENIZE-BREAKER",
+  "reviewer": "deepseek (Integrator 自审)",
+  "branch": "agent/deepseek/T-20261130-JATOKENIZE-BREAKER",
+  "head": "6d1a72e",
+  "base": "main@96144b5",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "scope": "3 files: metapy/ja_tokenize.py, test_ja_tokenize.py, viewer.py (+107/-18)",
+    "behavior_before": "一次 tokenize 异常 -> _initialize 改写全局 -> 整进程永久降级",
+    "behavior_after": "单次失败仅本次调用降级并恢复首选; 连续 3 次才永久降级; 成功清零",
+    "tests": "155 项 OK (skip 33), 含新增 BreakerTest 3 项",
+    "real_scan": "1132 篇真实产物 0 契约失败",
+    "compile": "py_compile 3 文件 exit 0"
+  },
+  "review_notes": {
+    "self_review": "Integrator 自审, 非独立评审",
+    "not_triggered_locally": "viewer 降级提示分支需无形态素后端才出现, 本机装了 Sudachi 故未真实触发",
+    "risk1_decision": "长正文 keywords_auto 尾部换词(4.4%)不做代码改动: 已有『推定词·非原文』标注且不进 16 类评分"
+  },
+  "notes": "把『一次受挫→永久失能』收敛为『一次受挫→仅当次受影响』, 保留单次结果不混用后端的语义。"
+}

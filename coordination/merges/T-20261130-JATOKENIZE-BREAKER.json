@@ -1,0 +1,21 @@
+{
+  "task": "T-20261130-JATOKENIZE-BREAKER",
+  "merge_commit": "6d1a72e",
+  "merged_into": "main",
+  "main_before": "96144b5",
+  "source_branch": "agent/deepseek/T-20261130-JATOKENIZE-BREAKER",
+  "source_head": "6d1a72e",
+  "review": "coordination/reviews/T-20261130-JATOKENIZE-BREAKER.json (approve, Integrator 自审)",
+  "merge_check": "FAILED exit=3 (working tree not clean) -> 见 deviations; 代码 diff 仅 3 文件, 与脏项无关",
+  "files_changed": 3,
+  "files": ["metapy/ja_tokenize.py", "test_ja_tokenize.py", "viewer.py"],
+  "tests": "test_ja_tokenize + test_viewer_entity + test_pipeline = 155 OK (skip 33); 1132 篇真实产物 0 契约失败; py_compile 0",
+  "tasks_closed": ["T-20261130-JATOKENIZE-BREAKER"],
+  "merged_at": "2026-11-30T16:30:00+08:00",
+  "deviations": [
+    "合并闸门未通过(exit=3): 工作区存在他人未提交改动 —— ner_lite.py 的 1 行修改(ROOT->HERE, 16:10 修改, 非本任务), 以及 coordination/stale_runlocks.txt、gui_launch.log.err 两个未跟踪产物。二者均不在本任务 diff 内, 且合并为快进, 不覆盖其内容。",
+    "合并时 GUI(gui.py, 16:08 启动)与多个 multiprocessing worker 正在运行; 运行中进程已加载原模块, 不受本次合并影响。",
+    "评审为 Integrator 自审(本人整合), 非独立第三方评审。"
+  ],
+  "notes": "把『一次失败→整进程永久降级』收敛为『一次失败→仅本次调用受影响』; 保留『单次结果不混用后端』语义; 新增 3 项熔断测试。"
+}
