@@ -41,6 +41,10 @@ STATUS_IGNORE = (
     "coordination/reviews/",
     "coordination/merges/",
     "coordination/patches/",
+    # 2026-11-30: 备份与评测产物同样是协作元数据, 任务在飞时以未跟踪形态存在;
+    # 它们不进代码 diff, 不应阻塞合并闸门(代码改动仍由 allowed_files 卡)。
+    "coordination/backups/",
+    "coordination/eval/",
 )
 
 # Task/handoff/review/merge files are coordination metadata, not code. They may
