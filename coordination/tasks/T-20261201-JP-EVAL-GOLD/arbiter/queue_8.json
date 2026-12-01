@@ -1,0 +1,2945 @@
+[
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "field": "期",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00129_jshuppan_52_0_52_1.json"
+ },
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "朝日ソノラマ，ソノラマ文庫，ライトノベル，出版メディア，メディア史"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "朝日ソノラマ",
+     "ソノラマ文庫",
+     "ライトノベル",
+     "出版メディア",
+     "メディア史"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00129_jshuppan_52_0_52_1.json"
+ },
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1)}",
+     "^{2)}",
+     "^{3)}",
+     "^{4)}",
+     "^{5)}",
+     "^{6)}",
+     "^{7)}",
+     "^{8)}",
+     "^{9)}",
+     "^{10)}",
+     "^{11)}",
+     "^{12)}",
+     "^{13)}",
+     "^{14)}",
+     "^{15)}",
+     "^{16)}",
+     "^{17)}",
+     "^{18)}",
+     "^{19)}",
+     "^{20)}",
+     "^{21)}",
+     "^{22)}",
+     "^{23)}",
+     "^{24)}",
+     "^{25)}",
+     "^{26)}",
+     "^{27)}",
+     "^{28)}",
+     "^{29)}",
+     "^{30)}",
+     "^{31)}",
+     "^{32)}",
+     "^{33)}",
+     "^{34)}",
+     "^{35)}",
+     "^{36)}",
+     "^{37)}",
+     "^{38)}",
+     "^{39)}",
+     "^{40)}",
+     "^{41)}",
+     "^{42)}",
+     "^{43)}",
+     "^{44)}",
+     "^{46)}",
+     "^{47)}",
+     "^{48)}",
+     "^{49)}",
+     "^{50)}",
+     "^{51)}",
+     "^{52)}",
+     "^{53)}",
+     "^{54)}",
+     "^{55)}",
+     "^{56)}",
+     "^{57)}",
+     "^{58)}",
+     "^{61)}"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1)}",
+     "^{2)}",
+     "^{3)}",
+     "^{4}",
+     "^{5}",
+     "^{6)}",
+     "^{7}",
+     "^{9}",
+     "^{10}",
+     "^{52}"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00129_jshuppan_52_0_52_1.json"
+ },
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "まんだらけ編集部編『THE ART OF 新書判コミックス 別巻1 朝日ソノラマ 初期サンコミックス編』，まんだらけ出版部，2008年，97頁.",
+      "authors": [],
+      "year": 2008,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "97",
+      "doi": null
+     },
+     {
+      "raw": "一柳廣孝「はじめに」，一柳廣孝・久米依子編著『ライトノベル研究序説』，青弓社，2009年，13～14頁.",
+      "authors": [],
+      "year": 2009,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "13～14",
+      "doi": null
+     },
+     {
+      "raw": "具体的には，『ライトノベル完全読本』（日経 BP 社，2004 年）や『このライトノベルがすごい！2005』（宝島社，2004 年）といったムックのほか，大森望・三村美衣『ライトノベル☆めた斬り！』（太田出版，2004 年），新城カズマ『ライトノベル「超」入門』（ソフトバンククリエイティブ，2006 年），榎本秋『ライトノベル文学論』（NTT 出版，2008 年）などが挙げられる。",
+      "authors": [],
+      "year": 2004,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "このうち，森英俊・野村宏平編著『少年少女 昭和ミステリ美術館——表紙でみるジュニア・ミステリの世界』（平凡社，2011年）では朝日ソノラマの「サンヤングシリーズ」を，ソノラマ文庫の誕生，ジュニア文庫のブーム，ライトノベルの隆盛へと繋がる「土台」と見なし，その重要性を指摘している（83頁）.",
+      "authors": [],
+      "year": 2011,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "83",
+      "doi": null
+     },
+     {
+      "raw": "前掲『ライトノベル☆めた斬り！』で大森望は，「サンヤングシリーズ」の1冊である平井和正『超革命的中学生集団』を「ライトノベルの第一号」であると見なしている(34頁)．そして，大森の指摘以降の「ライトノベル史」では，同作の存在にスポットを当てることこそあったものの，「サンヤングシリーズ」からソノラマ文庫へと至る経緯等を含め，既存の少年少女小説やジュブナイル小説がライトノベルへと移行していく過渡期については，十分に把握・叙述しきれていない状況にある．",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "34",
+      "doi": null
+     },
+     {
+      "raw": "玉川博章「現代における青少年向け書籍の発展——ヤングアダルト文庫出版史」,『出版研究』第35号，日本出版学会，2005年3月，42～43頁.",
+      "authors": [],
+      "year": 2005,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "42～43",
+      "doi": null
+     },
+     {
+      "raw": "山中智省「第3章 ライトノベルへのアプローチ」，日本出版学会関西部会編『出版史研究へのアプローチ——雑誌・書物・新聞をめぐる5章』，出版メディアパル，2019年，68頁。",
+      "authors": [],
+      "year": 2019,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "68",
+      "doi": null
+     },
+     {
+      "raw": "有山輝雄「はじめに メディア史を学ぶということ」，有山輝雄・竹山昭子編『メディア史を学ぶ人のために』，世界思想社，2004年，15頁。",
+      "authors": [],
+      "year": 2004,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "15",
+      "doi": null
+     },
+     {
+      "raw": "前掲『ライトノベル「超」入門』，199頁。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "199",
+      "doi": null
+     },
+     {
+      "raw": "久米依子「おわりに」，一柳廣孝・久米依子編著『ライトノベル・スタディーズ』，青弓社，2013年，301頁。",
+      "authors": [],
+      "year": 2013,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "301",
+      "doi": null
+     },
+     {
+      "raw": "『出版指標年報 2008』，全国出版協会出版科学研究所，2008 年，59 頁.",
+      "authors": [],
+      "year": 2008,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "論者によるインタビュー調査（対象：石井進／2018年6月28日実施）.",
+      "authors": [],
+      "year": 2018,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "大橋博之「日本ジュヴナイル SF 戦後出版史① 少年 SF の系譜 秋元文庫とソノラマ文庫」,『SF Japan』Vol.10（2004 年冬季号), 徳間書店, 2004 年 12 月, 129 頁.",
+      "authors": [],
+      "year": 2004,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注14）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注15）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注16）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注17）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注18）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "たとえば，1965年7月に『週刊少年マガジン』の第三代編集長に就任した内田勝は，同著「「ミスター・サルトビ」の頃」（SF同人誌『宇宙塵』182号，1982年2月）のなかで，『週刊少年サンデー』との競争のさなか，「その編集的手段として，誌面を総動員しての大型劇画路線をとったため，せっかく育てた“少年小説”の芽を，自らの手でつみとることになってしまった」（6頁）とふり返っている。",
+      "authors": [],
+      "year": 1965,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "6",
+      "doi": null
+     },
+     {
+      "raw": "前掲注20）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注21）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "大橋博之編著『少年少女 昭和 SF 美術館——表紙でみるジュヴナイル SF の世界』，平凡社，2013 年，73 頁.",
+      "authors": [],
+      "year": 2013,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲『少年少女 昭和ミステリ美術館——表紙でみるジュニア・ミステリの世界』，81頁。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "81",
+      "doi": null
+     },
+     {
+      "raw": "前掲注24）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注25）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注26）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "「ジュブナイル：新しい少年少女小説への挑戦 ミステリー作家が作る，読書への入り口」，『每日新聞』2005年5月20日付夕刊。",
+      "authors": [],
+      "year": 2005,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "辻真先『僕らを育てたシナリオとミステリーのすごい人6 辻真先インタビュー』，ア ンド・ナウの会，2019年8月，74頁.",
+      "authors": [],
+      "year": 2019,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "74",
+      "doi": null
+     },
+     {
+      "raw": "石井は「SF 文庫列伝 ソノラマ文庫」(『SF イズム』8号（第3巻第4号），シャピオ，1983年10月）において，「うちのそのシリーズに入ってたSFのジュヴナイルも，実はかなりひきあいがありましたんですけど，そういうふうに他にやっちゃうならば，自分たちでやろうじゃないか，ということになりまして」(42～43頁）と述べており，自社作品の版権防衛を目的の一つとして，ソノラマ文庫の創刊が行われたことをうかがわせる。",
+      "authors": [],
+      "year": 1983,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "42～43",
+      "doi": null
+     },
+     {
+      "raw": "前掲注30）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注31）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注32）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲「SF 文庫列伝 ソノラマ文庫」, 43 頁.",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注34）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注35）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "富野由悠季「解説——アニメから小説・小説から次は？」，福井晴敏『月に繭 地には果実上』，幻冬舎，2001年，361頁．",
+      "authors": [],
+      "year": 2001,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "361",
+      "doi": null
+     },
+     {
+      "raw": "『Newtype』1987年8月号，角川書店，12頁．なお，左記の『Newtype』に先立って『出版指標年報 1980』（全国出版協会出版科学研究所，1980年）には，「朝日ソノラマ文庫の“機動戦士ガンダム”（富野喜幸）はテレビ・アニメとの関連で抜群の人気を集め売行きを伸ばした」（61頁）とあることから，1979年の刊行直後から，すでに人気を博していた様子がうかがえる．",
+      "authors": [],
+      "year": 1987,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "12",
+      "doi": null
+     },
+     {
+      "raw": "日本 SF 年鑑編集委員会編『日本 SF 年鑑 1985 年版』，新時代社，1985 年，12 頁.",
+      "authors": [],
+      "year": 1985,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "「創刊 10 周年記念 ソノラマ文庫 解説目録 1985 年」, 朝日ソノラマ, 1985 年, 10 頁.",
+      "authors": [],
+      "year": 1985,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "根本正義「大衆児童文学の戦後史（最終回）——少年少女週刊誌時代とジュニア小説」，『少年小説体系 月報12』，三一書房，1991年6月，5頁.",
+      "authors": [],
+      "year": 1991,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "5",
+      "doi": null
+     },
+     {
+      "raw": "1985年（創刊10周年）のソノラマ文庫の広告より．",
+      "authors": [],
+      "year": 1985,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注42）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "「国内主要レーベル編集者インタビュー ソノラマ文庫 石井進」，前掲『ライトノベル完全読本』，49頁．",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "49",
+      "doi": null
+     },
+     {
+      "raw": "前掲注44）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注45）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "夢枕模「あとがき」，同著『幻獣少年キマイラ』，朝日ソノラマ，1982年，253～254頁．",
+      "authors": [],
+      "year": 1982,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "253～254",
+      "doi": null
+     },
+     {
+      "raw": "前掲注47）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注48）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "日本 SF 年鑑編集委員会編『日本 SF 年鑑 1986 年版』，新時代社，1986 年，9 頁.",
+      "authors": [],
+      "year": 1986,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注50）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "笹本祐一「最後の挨拶」，同著『妖精作戦 PART IV ラスト・レター』，東京創元社，2012年，307～308頁．",
+      "authors": [],
+      "year": 2012,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "307～308",
+      "doi": null
+     },
+     {
+      "raw": "『雑誌新聞総かたろぐ 1985 年版』, メディア・リサーチ・センター, 1985 年, 345 頁.",
+      "authors": [],
+      "year": 1985,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "『出版指標年報 1986』，全国出版協会出版科学研究所，1986 年，196 頁.",
+      "authors": [],
+      "year": 1986,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "前掲注54）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "『出版指標年報 1989』，全国出版協会出版科学研究所，1989 年，173 頁.",
+      "authors": [],
+      "year": 1989,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "『出版指標年報 1991』，全国出版協会出版科学研究所，1991 年，226 頁.",
+      "authors": [],
+      "year": 1991,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "『獅子王』の後継誌に小説雑誌『グリフォン』（季刊・1992～94年）が存在するが，こちらも低調な売り上げが続き，7冊で刊行を終えた。",
+      "authors": [],
+      "year": 1992,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "『出版指標年報 1987』，全国出版協会出版科学研究所，1987 年，100 頁.",
+      "authors": [],
+      "year": 1987,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "山中智省『ライトノベル史入門『ドラゴンマガジン』創刊物語——狼煙を上げた先駆者たち』，勉誠出版，2018年，80～81頁。",
+      "authors": [],
+      "year": 2018,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "80～81",
+      "doi": null
+     },
+     {
+      "raw": "前掲注60）に同。",
+      "authors": [],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "ソノラマ文庫における公募新人賞の設置は1995年，創刊20周年を記念して開催された「ソノラマ文庫大賞」を待つことになる。",
+      "authors": [],
+      "year": 1995,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     }
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "references": []
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00129_jshuppan_52_0_52_1.json"
+ },
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "field": "数据集",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "datasets": [
+     "『出版指標年報』（全国出版協会出版科学研究所）の統計情報"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "datasets": []
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00129_jshuppan_52_0_52_1.json"
+ },
+ {
+  "doc": "01584_jmsj_88_5_88_5_799",
+  "zone": "A",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "Journal of the Meteorological Society of Japan",
+    "journal_en": "J. Meteor. Soc. Japan"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "Journal of the Meteorological Society of Japan",
+    "journal_en": "Journal of the Meteorological Society of Japan"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01584_jmsj_88_5_88_5_799.json"
+ },
+ {
+  "doc": "01584_jmsj_88_5_88_5_799",
+  "zone": "A",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": null,
+    "abstract_en": "We investigate the feasibility of dynamical seasonal predictions of the interannual variability of the mean location of typhoon formation in the western North Pacific (WNP) and its physical mechanisms during the active typhoon season from June to October. We performed seven-month integrations for 28 years starting from late April using the El Niño Southern Oscillation (ENSO) prediction system of the Japan Meteorological Agency. Typhoons detected with an objective method using model outputs are verified with best track data from the Regional Specialized Meteorological Center, Tokyo. The good overall deterministic skill in predicting the interannual variability of the mean location of typhoon formation fundamentally stems from the ability to predict the interannual variability of the atmospheric circulation in the WNP influenced by ENSO."
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": null,
+    "abstract_en": "We investigate the feasibility of dynamical seasonal predictions of the interannual variability of the mean location of typhoon formation in the western North Pacific (WNP) and its physical mechanisms during the active typhoon season from June to October. We performed seven-month integrations for 28 years starting from late April using the El Nin˜o Southern Oscillation (ENSO) prediction system of the Japan Meteorological Agency. Typhoons detected with an objective method using model outputs are verified with best track data from the Re gional Specialized Meteorological Center, Tokyo. The good overall deterministic skill in predicting the interannual variability of the mean location of typhoon formation fundamentally stems from the ability to predict the interannual variability of the atmospheric circulation in the WNP influenced by ENSO."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01584_jmsj_88_5_88_5_799.json"
+ },
+ {
+  "doc": "01584_jmsj_88_5_88_5_799",
+  "zone": "A",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "The strong interannual variability of tropical cyclones (TCs) has been explored in previous studies (Landsea 2000). The interannual variability of TCs in the western North Pacific (WNP) region has been discussed in terms of its relationship to the El Niño/Southern Oscillation (ENSO)."
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "The strong interannual variability of tropical cyclones (TCs) has been explored in previous studies (Landsea 2000). The interannual variability of TCs in the western North Pacific (WNP) region has been discussed in terms of its relationship to the El Nin˜o/discussed Southern Oscillation (ENSO)."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01584_jmsj_88_5_88_5_799.json"
+ },
+ {
+  "doc": "01584_jmsj_88_5_88_5_799",
+  "zone": "A",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "Atkinson, G. D., 1977: Forecasters guide to tropical meteorology. U.S. Air Force Tech. Rep., 240, Air Weather Service [Military Airlift Command (MAC)], 360 pp.",
+      "year": 1977,
+      "title": "Forecasters guide to tropical meteorology",
+      "journal": "U.S. Air Force Tech. Rep."
+     },
+     {
+      "raw": "Camargo, S. J., and A. G. Barnston, 2009: Experimental seasonal dynamical forecasts of tropical cyclone activity at IRI. Wea. Forecasting, 24, 472–491, doi: 10.1175/2008WAF2007099.1.",
+      "year": 2009,
+      "title": "Experimental seasonal dynamical forecasts of tropical cyclone activity at IRI",
+      "journal": "Wea. Forecasting",
+      "pages": "472-491"
+     },
+     {
+      "raw": "Camargo, S. J., A. G. Barnston, and S. E. Zebiak, 2005: A statistical assessment of tropical cyclone activity in atmospheric general circulation models, Tellus, 57A, 589–604.",
+      "year": 2005,
+      "title": "A statistical assessment of tropical cyclone activity in atmospheric general circulation models",
+      "journal": "Tellus",
+      "pages": "589-604"
+     },
+     {
+      "raw": "Camargo, S. J., A. G. Barnston, P. J. Klotzbach, and C. W. Landsea, 2007: Seasonal tropical cyclone forecasts. World Meteorological Organization Bulletin, 56, 297–309.",
+      "year": 2007,
+      "title": "Seasonal tropical cyclone forecasts",
+      "journal": "World Meteorological Organization Bulletin",
+      "pages": "297-309"
+     },
+     {
+      "raw": "Chan, J. C. L., 2000: Tropical cyclone activity over the western North Pacific associated with El Nin˜o and La Nin˜a events. J. Climate, 13, 2960–2927.",
+      "year": 2000,
+      "title": "Tropical cyclone activity over the western North Pacific associated with El Niño and La Niña events",
+      "journal": "J. Climate",
+      "pages": "2960-2927"
+     },
+     {
+      "raw": "Chan, J. C. L., 2006: Comment on ‘‘Changes in tropical cyclone number, duration, and intensity in a warming environment’’. Science, 311, 1713.",
+      "year": 2006,
+      "title": "Comment on Changes in tropical cyclone number, duration, and intensity in a warming environment",
+      "journal": "Science",
+      "pages": "1713"
+     },
+     {
+      "raw": "Chan, J. C. L., 2007: Interannual variations of intense typhoon activity. Tellus, 59A, 455–460.",
+      "year": 2007,
+      "title": "Interannual variations of intense typhoon activity",
+      "journal": "Tellus",
+      "pages": "455-460"
+     },
+     {
+      "raw": "Chan, J. C. L., J. E. Shi, and C. M. Lam, 1998: Seasonal forecasting of tropical cyclone activity over the western North Pacific and the South China Sea. Wea. Forecasting, 13, 997–1004.",
+      "year": 1998,
+      "title": "Seasonal forecasting of tropical cyclone activity over the western North Pacific and the South China Sea",
+      "journal": "Wea. Forecasting",
+      "pages": "997-1004"
+     },
+     {
+      "raw": "Chen, T.-C., S.-P. Weng, N. Yamazaki, and S. Kiehne, 1998: Interannual variation in the tropical cyclone formation over the western North Pacific. Mon. Wea. Rev., 126, 1080–1090.",
+      "year": 1998,
+      "title": "Interannual variation in the tropical cyclone formation over the western North Pacific",
+      "journal": "Mon. Wea. Rev.",
+      "pages": "1080-1090"
+     },
+     {
+      "raw": "Chia, H. H., and C. F. Ropelewski, 2002: The interannual variability in the genesis location of tropical cyclones in the Northwest Pacific. J. Climate, 15, 2934–2994.",
+      "year": 2002,
+      "title": "The interannual variability in the genesis location of tropical cyclones in the Northwest Pacific",
+      "journal": "J. Climate",
+      "pages": "2934-2994"
+     },
+     {
+      "raw": "Efron, B., and R. J. Tibshirani, 1993: An introduction to the bootstrap. Chapman & Hall, 436 pp.",
+      "year": 1993,
+      "title": "An introduction to the bootstrap",
+      "journal": "Chapman & Hall"
+     },
+     {
+      "raw": "Epstein, E. S., 1969: A scoring system for probability forecasts of ranked categories. J. Appl. Meteor., 8, 985–987.",
+      "year": 1969,
+      "title": "A scoring system for probability forecasts of ranked categories",
+      "journal": "J. Appl. Meteor.",
+      "pages": "985-987"
+     },
+     {
+      "raw": "Fan, K., 2007: North Pacific sea ice cover, a predictor for the western North Pacific typhoon frequency?. Sci. China Ser. D-Earth Sci., 50, 1251–1257.",
+      "year": 2007,
+      "title": "North Pacific sea ice cover, a predictor for the western North Pacific typhoon frequency?",
+      "journal": "Sci. China Ser. D-Earth Sci.",
+      "pages": "1251-1257"
+     },
+     {
+      "raw": "Graham, N. E., and T. P. Barnett, 1987: Sea surface temperature, surface wind divergence, and convection over tropical oceans. Science, 238, 657–659.",
+      "year": 1987,
+      "title": "Sea surface temperature, surface wind divergence, and convection over tropical oceans",
+      "journal": "Science",
+      "pages": "657-659"
+     },
+     {
+      "raw": "Gray, W. M., 1968: Global view of the origin of tropical disturbances and storms. Mon. Wea. Rev., 96, 669–700.",
+      "year": 1968,
+      "title": "Global view of the origin of tropical disturbances and storms",
+      "journal": "Mon. Wea. Rev.",
+      "pages": "669-700"
+     },
+     {
+      "raw": "Guo, Q. Y., 1983: The summer monsoon intensity index in East Asia and its variation. Acta. Geogr. Sin., 38, 207–217, in Chinese.",
+      "year": 1983,
+      "title": "The summer monsoon intensity index in East Asia and its variation",
+      "journal": "Acta. Geogr. Sin.",
+      "pages": "207-217"
+     },
+     {
+      "raw": "Hatsushika, H., J. Tsutsui, M. Fiorino, and K. Onogi, 2006: Impact of wind profile retrievals on the analysis of tropical cyclones in the JRA-25 Reanalysis. J. Meteor. Soc. Japan, 84, 891–905.",
+      "year": 2006,
+      "title": "Impact of wind profile retrievals on the analysis of tropical cyclones in the JRA-25 Reanalysis",
+      "journal": "J. Meteor. Soc. Japan",
+      "pages": "891-905"
+     },
+     {
+      "raw": "Ho¤man, R. N., and E. Kalnay, 1983: Lagged average forecasting, an alternative to Monte-Carlo forecasting. Tellus, 35A, 100–118.",
+      "year": 1983,
+      "title": "Lagged average forecasting, an alternative to Monte-Carlo forecasting",
+      "journal": "Tellus",
+      "pages": "100-118"
+     },
+     {
+      "raw": "Ishikawa, I., H. Tsujino, M. Hirabara, H. Nakano, T. Yasuda, and H. Ishizaki, 2005: Meteorological Research Institute Community Ocean Model (MRI.COM) manual, Technical Reports of the Meteorological Research Institute, Meteorological Research Institute, 190 pp.",
+      "year": 2005,
+      "title": "Meteorological Research Institute Community Ocean Model (MRI.COM) manual",
+      "journal": "Technical Reports of the Meteorological Research Institute"
+     },
+     {
+      "raw": "Ishii, M., A. Shouji, S. Sugimoto, and T. Matsumoto, 2005: Objective analyses of SST and marine meteorological variables for the 20th century using ICOADS and the Kobe collection. Intl. J. Climatol., 25, 865–879.",
+      "year": 2005,
+      "title": "Objective analyses of SST and marine meteorological variables for the 20th century using ICOADS and the Kobe collection",
+      "journal": "Intl. J. Climatol.",
+      "pages": "865-879"
+     },
+     {
+      "raw": "Jin, E. K., J. L. Kinter III, B. Wang, C.-K. Park, I.-S. Kang, B. Kirtman, J.-S. Kug, A. Kumar, J.-J. Luo, J. Schemm, J. Shukla, and T. Yamagata, 2008: Current status of ENSO prediction skill in coupled ocean-atmosphere models. Climate Dyn., doi: 10.1007/s00382-008-0397-3.",
+      "year": 2008,
+      "title": "Current status of ENSO prediction skill in coupled ocean-atmosphere models",
+      "journal": "Climate Dyn.",
+      "doi": "10.1007/s00382-008-0397-3"
+     },
+     {
+      "raw": "JMA, 2007: Outline of the operational numerical weather prediction at the Japan Meteorological Agency, Tokyo, Japan, Numerical Prediction Division, Japan Meteorological Agency, Appendix to progress report on numerical weather prediction. 194 pp.",
+      "year": 2007,
+      "title": "Outline of the operational numerical weather prediction at the Japan Meteorological Agency",
+      "journal": "Numerical Prediction Division, Japan Meteorological Agency"
+     },
+     {
+      "raw": "Goddard, L., A. G. Barnston, and S. J. Mason, 2003: Evaluation of the IRI’s ‘‘Net Assessment’’ seasonal climate forecasts: 1997–2001. Bull. Amer. Meteor. Soc., 84, 1761–1781.",
+      "year": 2003,
+      "title": "Evaluation of the IRI’s Net Assessment seasonal climate forecasts: 1997–2001",
+      "journal": "Bull. Amer. Meteor. Soc.",
+      "pages": "1761-1781"
+     },
+     {
+      "raw": "Kirtman, B., and A. Pirani, 2009: The state of the art of seasonal prediction: Outcomes and recommendations from the first World Climate Research Program workshop on Seasonal Prediction. Bull. Amer. Meteor. Soc., 90, 455–458.",
+      "year": 2009,
+      "title": "The state of the art of seasonal prediction: Outcomes and recommendations from the first World Climate Research Program workshop on Seasonal Prediction",
+      "journal": "Bull. Amer. Meteor. Soc.",
+      "pages": "455-458"
+     },
+     {
+      "raw": "Landsea, C. W., 2000: El Nin˜o–Southern Oscillation and the seasonal predictability of tropical cyclones. El Nin˜o: Impacts of multiscale variability on natural ecosystems and society, H. F. Diaz and V. Markgraf, Eds., Cambridge University Press, 149–181.",
+      "year": 2000,
+      "title": "El Niño–Southern Oscillation and the seasonal predictability of tropical cyclones",
+      "journal": "El Niño: Impacts of multiscale variability on natural ecosystems and society",
+      "pages": "149-181"
+     },
+     {
+      "raw": "Murakami, H., and M. Sugi, 2010: E¤ect of model resolution on tropical cyclone climate projections. SOLA, 6, 73–76.",
+      "year": 2010,
+      "title": "Effect of model resolution on tropical cyclone climate projections",
+      "journal": "SOLA",
+      "pages": "73-76"
+     },
+     {
+      "raw": "Mu¨ller, W. A., C. Appenzeller, F. J. Doblas-Reyes, and M. A. Liniger, 2005: A debiased ranked probability skill score to evaluate probabilistic ensemble forecasts with small ensemble sizes. J. Climate, 18, 1513–1523.",
+      "year": 2005,
+      "title": "A debiased ranked probability skill score to evaluate probabilistic ensemble forecasts with small ensemble sizes",
+      "journal": "J. Climate",
+      "pages": "1513-1523"
+     },
+     {
+      "raw": "Nakaegawa, T., M. Kanamitsu, and T. M. Smith, 2004: Interdecadal trend of prediction skill in an ensemble AMIP-Type experiment, J. Climate, 17, 2881–2889.",
+      "year": 2004,
+      "title": "Interdecadal trend of prediction skill in an ensemble AMIP-Type experiment",
+      "journal": "J. Climate",
+      "pages": "2881-2889"
+     },
+     {
+      "raw": "Nakaegawa, T., T. Tokuhiro, A. Itoh, and M. Hosaka, 2007: Evaluation of seasonal cycles of hydrological processes in JMA land data analysis, Papers in Meteorology and Geophysics, 58, 73–83.",
+      "year": 2007,
+      "title": "Evaluation of seasonal cycles of hydrological processes in JMA land data analysis",
+      "journal": "Papers in Meteorology and Geophysics",
+      "pages": "73-83"
+     },
+     {
+      "raw": "Onogi, K., J. Tsutsui, H. Koide, M. Sakamoto, S. Kobayashi, H. Hatsushika, T. Matsumoto, N. Yamazaki, H. Kamahori, K. Takahashi, S. Kadokura, K. Wada, K. Kato, R. Oyama, T. Ose, N. Mannoji, and R. Taira, 2007: The JRA-25 Reanalysis. J. Meteor. Soc. Japan, 85, 369–432.",
+      "year": 2007,
+      "title": "The JRA-25 Reanalysis",
+      "journal": "J. Meteor. Soc. Japan",
+      "pages": "369-432"
+     },
+     {
+      "raw": "Schubert, S. D., M. J. Suarez, P. J. Pegion, M. A. Kistler, and A. Kumar, 2002: Predictability of zonal means during boreal summer. J. Climate, 15, 420–434.",
+      "year": 2002,
+      "title": "Predictability of zonal means during boreal summer",
+      "journal": "J. Climate",
+      "pages": "420-434"
+     },
+     {
+      "raw": "Sugi, M., 2002: Usage of probabilistic forecast, in Climate variability and seasonal forecast, Training text for seasonal forecast, 2002 (in Japanese). JMA, 76–80.",
+      "year": 2002,
+      "title": "Usage of probabilistic forecast, in Climate variability and seasonal forecast, Training text for seasonal forecast, 2002 (in Japanese)",
+      "journal": "JMA",
+      "pages": "76-80"
+     },
+     {
+      "raw": "Stowasser, M., Y. Wang, and K. P. Hamilton, 2007: Tropical cyclone changes in the western North Pacific in a global warming scenario. J. Climate, 20, 2378–2396.",
+      "year": 2007,
+      "title": "Tropical cyclone changes in the western North Pacific in a global warming scenario",
+      "journal": "J. Climate",
+      "pages": "2378-2396"
+     },
+     {
+      "raw": "Swets, J. A., 1986: Form of empirical ROCs in discrimination and diagnostic tasks: Implications for theory and measurement of performance. Psychol. Bull., 99, 181–198.",
+      "year": 1986,
+      "title": "Form of empirical ROCs in discrimination and diagnostic tasks: Implications for theory and measurement of performance",
+      "journal": "Psychol. Bull.",
+      "pages": "181-198"
+     },
+     {
+      "raw": "Trenberth, K. E., 1984: Signal versus noise in the southern oscillation. Mon. Wea. Rev., 112, 326–332.",
+      "year": 1984,
+      "title": "Signal versus noise in the southern oscillation",
+      "journal": "Mon. Wea. Rev.",
+      "pages": "326-332"
+     },
+     {
+      "raw": "Usui, N., S. Ishizaki, Y. Fujii, H. Tsujino, T. Yasuda, and M. Kamachi, 2006: Meteorological Research Institute multivariate ocean variational estimation (MOVE) system. Advances in Space Research, 37, 806–822.",
+      "year": 2006,
+      "title": "Meteorological Research Institute multivariate ocean variational estimation (MOVE) system",
+      "journal": "Advances in Space Research",
+      "pages": "806-822"
+     },
+     {
+      "raw": "Vitart, F., 2006: Seasonal forecasting of tropical storm frequency using a multi-model ensemble. Quart. J. Roy. Meteor. Soc., 132, 647–666.",
+      "year": 2006,
+      "title": "Seasonal forecasting of tropical storm frequency using a multi-model ensemble",
+      "journal": "Quart. J. Roy. Meteor. Soc.",
+      "pages": "647-666"
+     },
+     {
+      "raw": "Vitart, F., D. Anderson, and T. Stockdale, 2003: Seasonal forecasting of tropical cyclone landfall over Mozambique. J. Climate, 2003, 3932–3945.",
+      "year": 2003,
+      "title": "Seasonal forecasting of tropical cyclone landfall over Mozambique",
+      "journal": "J. Climate",
+      "pages": "3932-3945"
+     },
+     {
+      "raw": "Vitart, F. D., and Stockdale, T. N., 2001: Seasonal forecasting of tropical storms using coupled GCM integrations. Mon. Wea. Rev., 129, 2521–2537.",
+      "year": 2001,
+      "title": "Seasonal forecasting of tropical storms using coupled GCM integrations",
+      "journal": "Mon. Wea. Rev.",
+      "pages": "2521-2537"
+     },
+     {
+      "raw": "Walsh, K., M. Fiorino, C. Landsea, and K. McInnes, 2007: Objectively-determined resolution-dependent threshold criteria for detection of tropical cyclones in climate models and reanalyses, J. Climate, 20, 2307–2314.",
+      "year": 2007,
+      "title": "Objectively-determined resolution-dependent threshold criteria for detection of tropical cyclones in climate models and reanalyses",
+      "journal": "J. Climate",
+      "pages": "2307-2314"
+     },
+     {
+      "raw": "Wang, H., 2001: The weakening of Asian monsoon circulation after the end of 1970s. Adv. Atmos. Sci., 18, 376–386, doi: 10.1007/BF02919316.",
+      "year": 2001,
+      "title": "The weakening of Asian monsoon circulation after the end of 1970s",
+      "journal": "Adv. Atmos. Sci.",
+      "pages": "376-386",
+      "doi": "10.1007/BF02919316"
+     },
+     {
+      "raw": "Wang, B., and J. C. L. Chan, 2002: How strong ENSO events a¤ect tropical storm activity over the Western North Pacific. J. Climate, 15, 1643–1658.",
+      "year": 2002,
+      "title": "How strong ENSO events affect tropical storm activity over the Western North Pacific",
+      "journal": "J. Climate",
+      "pages": "1643-1658"
+     },
+     {
+      "raw": "Wang, B., and Z. Fan, 1999: Choice of South Asian summer monsoon indices. Bull. Amer. Meteor. Soc., 80, 629–638.",
+      "year": 1999,
+      "title": "Choice of South Asian summer monsoon indices",
+      "journal": "Bull. Amer. Meteor. Soc.",
+      "pages": "629-638"
+     },
+     {
+      "raw": "Wang, B., W. Renguang, and K.-M. Lau, 2001: Interannual variability of the Asian summer monsoon: contrasts between the Indian and the Western North Pacific-East Asian Monsoons. J. Climate, 14, 4073–4090.",
+      "year": 2001,
+      "title": "Interannual variability of the Asian summer monsoon: contrasts between the Indian and the Western North Pacific-East Asian Monsoons",
+      "journal": "J. Climate",
+      "pages": "4073-4090"
+     },
+     {
+      "raw": "Weigel, A. P., M. A. Liniger, and C. Appenzeller, 2007:",
+      "year": 2007,
+      "title": null,
+      "journal": null
+     }
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "Atkinson, G. D., 1977: Forecasters guide to tropical meteorology. U.S. Air Force Tech. Rep., 240, Air Weather Service [Military Airlift Command (MAC)], 360 pp.",
+      "authors": [
+       "Atkinson, G. D."
+      ],
+      "year": 1977,
+      "title": "Forecasters guide to tropical meteorology",
+      "journal": "U.S. Air Force Tech. Rep.",
+      "volume": null,
+      "issue": null,
+      "pages": "360 pp.",
+      "doi": null
+     },
+     {
+      "raw": "Camargo, S. J., and A. G. Barnston, 2009: Experimental seasonal dynamical forecasts of tropical cyclone activity at IRI. Wea. Forecasting, 24, 472–491, doi: 10.1175/2008WAF2007099.1.",
+      "authors": [
+       "Camargo, S. J.",
+       "Barnston, A. G."
+      ],
+      "year": 2009,
+      "title": "Experimental seasonal dynamical forecasts of tropical cyclone activity at IRI",
+      "journal": "Wea. Forecasting",
+      "volume": "24",
+      "issue": null,
+      "pages": "472-491",
+      "doi": "10.1175/2008WAF2007099.1"
+     },
+     {
+      "raw": "Camargo, S. J., A. G. Barnston, and S. E. Zebiak, 2005: A statistical assessment of tropical cyclone activity in atmospheric general circulation models, Tellus, 57A, 589–604.",
+      "authors": [
+       "Camargo, S. J.",
+       "Barnston, A. G.",
+       "Zebiak, S. E."
+      ],
+      "year": 2005,
+      "title": "A statistical assessment of tropical cyclone activity in atmospheric general circulation models",
+      "journal": "Tellus",
+      "volume": "57A",
+      "issue": null,
+      "pages": "589-604",
+      "doi": null
+     },
+     {
+      "raw": "Camargo, S. J., A. G. Barnston, P. J. Klotzbach, and C. W. Landsea, 2007: Seasonal tropical cyclone forecasts. World Meteorological Organization Bulletin, 56, 297–309.",
+      "authors": [
+       "Camargo, S. J.",
+       "Barnston, A. G.",
+       "Klotzbach, P. J.",
+       "Landsea, C. W."
+      ],
+      "year": 2007,
+      "title": "Seasonal tropical cyclone forecasts",
+      "journal": "World Meteorological Organization Bulletin",
+      "volume": "56",
+      "issue": null,
+      "pages": "297-309",
+      "doi": null
+     },
+     {
+      "raw": "Chan, J. C. L., 2000: Tropical cyclone activity over the western North Pacific associated with El Nin˜o and La Nin˜a events. J. Climate, 13, 2960–2927.",
+      "authors": [
+       "Chan, J. C. L."
+      ],
+      "year": 2000,
+      "title": "Tropical cyclone activity over the western North Pacific associated with El Nin˜o and La Nin˜a events",
+      "journal": "J. Climate",
+      "volume": "13",
+      "issue": null,
+      "pages": "2960-2927",
+      "doi": null
+     },
+     {
+      "raw": "Chan, J. C. L., 2006: Comment on ''Changes in tropical cyclone number, duration, and intensity in a warming environment''. Science, 311, 1713.",
+      "authors": [
+       "Chan, J. C. L."
+      ],
+      "year": 2006,
+      "title": "Comment on ''Changes in tropical cyclone number, duration, and intensity in a warming environment''",
+      "journal": "Science",
+      "volume": "311",
+      "issue": null,
+      "pages": "1713",
+      "doi": null
+     },
+     {
+      "raw": "Chan, J. C. L., 2007: Interannual variations of intense typhoon activity. Tellus, 59A, 455–460.",
+      "authors": [
+       "Chan, J. C. L."
+      ],
+      "year": 2007,
+      "title": "Interannual variations of intense typhoon activity",
+      "journal": "Tellus",
+      "volume": "59A",
+      "issue": null,
+      "pages": "455-460",
+      "doi": null
+     },
+     {
+      "raw": "Chan, J. C. L., J. E. Shi, and C. M. Lam, 1998: Seasonal forecasting of tropical cyclone activity over the western North Pacific and the South China Sea. Wea. Forecasting, 13, 997–1004.",
+      "authors": [
+       "Chan, J. C. L.",
+       "Shi, J. E.",
+       "Lam, C. M."
+      ],
+      "year": 1998,
+      "title": "Seasonal forecasting of tropical cyclone activity over the western North Pacific and the South China Sea",
+      "journal": "Wea. Forecasting",
+      "volume": "13",
+      "issue": null,
+      "pages": "997-1004",
+      "doi": null
+     },
+     {
+      "raw": "Chen, T.-C., S.-P. Weng, N. Yamazaki, and S. Kiehne, 1998: Interannual variation in the tropical cyclone formation over the western North Pacific. Mon. Wea. Rev., 126, 1080–1090.",
+      "authors": [
+       "Chen, T.-C.",
+       "Weng, S.-P.",
+       "Yamazaki, N.",
+       "Kiehne, S."
+      ],
+      "year": 1998,
+      "title": "Interannual variation in the tropical cyclone formation over the western North Pacific",
+      "journal": "Mon. Wea. Rev.",
+      "volume": "126",
+      "issue": null,
+      "pages": "1080-1090",
+      "doi": null
+     },
+     {
+      "raw": "Chia, H. H., and C. F. Ropelewski, 2002: The interannual variability in the genesis location of tropical cyclones in the Northwest Pacific. J. Climate, 15, 2934–2994.",
+      "authors": [
+       "Chia, H. H.",
+       "Ropelewski, C. F."
+      ],
+      "year": 2002,
+      "title": "The interannual variability in the genesis location of tropical cyclones in the Northwest Pacific",
+      "journal": "J. Climate",
+      "volume": "15",
+      "issue": null,
+      "pages": "2934-2994",
+      "doi": null
+     },
+     {
+      "raw": "Efron, B., and R. J. Tibshirani, 1993: An introduction to the bootstrap. Chapman & Hall, 436 pp.",
+      "authors": [
+       "Efron, B.",
+       "Tibshirani, R. J."
+      ],
+      "year": 1993,
+      "title": "An introduction to the bootstrap",
+      "journal": "Chapman & Hall",
+      "volume": null,
+      "issue": null,
+      "pages": "436 pp.",
+      "doi": null
+     },
+     {
+      "raw": "Epstein, E. S., 1969: A scoring system for probability forecasts of ranked categories. J. Appl. Meteor., 8, 985–987.",
+      "authors": [
+       "Epstein, E. S."
+      ],
+      "year": 1969,
+      "title": "A scoring system for probability forecasts of ranked categories",
+      "journal": "J. Appl. Meteor.",
+      "volume": "8",
+      "issue": null,
+      "pages": "985-987",
+      "doi": null
+     },
+     {
+      "raw": "Fan, K., 2007: North Pacific sea ice cover, a predictor for the western North Pacific typhoon frequency?. Sci. China Ser. D-Earth Sci., 50, 1251–1257.",
+      "authors": [
+       "Fan, K."
+      ],
+      "year": 2007,
+      "title": "North Pacific sea ice cover, a predictor for the western North Pacific typhoon frequency?",
+      "journal": "Sci. China Ser. D-Earth Sci.",
+      "volume": "50",
+      "issue": null,
+      "pages": "1251-1257",
+      "doi": null
+     },
+     {
+      "raw": "Graham, N. E., and T. P. Barnett, 1987: Sea surface temperature, surface wind divergence, and convection over tropical oceans. Science, 238, 657–659.",
+      "authors": [
+       "Graham, N. E.",
+       "Barnett, T. P."
+      ],
+      "year": 1987,
+      "title": "Sea surface temperature, surface wind divergence, and convection over tropical oceans",
+      "journal": "Science",
+      "volume": "238",
+      "issue": null,
+      "pages": "657-659",
+      "doi": null
+     },
+     {
+      "raw": "Gray, W. M., 1968: Global view of the origin of tropical disturbances and storms. Mon. Wea. Rev., 96, 669–700.",
+      "authors": [
+       "Gray, W. M."
+      ],
+      "year": 1968,
+      "title": "Global view of the origin of tropical disturbances and storms",
+      "journal": "Mon. Wea. Rev.",
+      "volume": "96",
+      "issue": null,
+      "pages": "669-700",
+      "doi": null
+     },
+     {
+      "raw": "Guo, Q. Y., 1983: The summer monsoon intensity index in East Asia and its variation. Acta. Geogr. Sin., 38, 207–217, in Chinese.",
+      "authors": [
+       "Guo, Q. Y."
+      ],
+      "year": 1983,
+      "title": "The summer monsoon intensity index in East Asia and its variation",
+      "journal": "Acta. Geogr. Sin.",
+      "volume": "38",
+      "issue": null,
+      "pages": "207-217",
+      "doi": null
+     },
+     {
+      "raw": "Hatsushika, H., J. Tsutsui, M. Fiorino, and K. Onogi, 2006: Impact of wind profile retrievals on the analysis of tropical cyclones in the JRA-25 Reanalysis. J. Meteor. Soc. Japan, 84, 891–905.",
+      "authors": [
+       "Hatsushika, H.",
+       "Tsutsui, J.",
+       "Fiorino, M.",
+       "Onogi, K."
+      ],
+      "year": 2006,
+      "title": "Impact of wind profile retrievals on the analysis of tropical cyclones in the JRA-25 Reanalysis",
+      "journal": "J. Meteor. Soc. Japan",
+      "volume": "84",
+      "issue": null,
+      "pages": "891-905",
+      "doi": null
+     },
+     {
+      "raw": "Ho¤man, R. N., and E. Kalnay, 1983: Lagged average forecasting, an alternative to Monte-Carlo forecasting. Tellus, 35A, 100–118.",
+      "authors": [
+       "Hoffman, R. N.",
+       "Kalnay, E."
+      ],
+      "year": 1983,
+      "title": "Lagged average forecasting, an alternative to Monte-Carlo forecasting",
+      "journal": "Tellus",
+      "volume": "35A",
+      "issue": null,
+      "pages": "100-118",
+      "doi": null
+     },
+     {
+      "raw": "Ishikawa, I., H. Tsujino, M. Hirabara, H. Nakano, T. Yasuda, and H. Ishizaki, 2005: Meteorological Research Institute Community Ocean Model (MRI.COM) manual, Technical Reports of the Meteorological Research Institute, Meteorological Research Institute, 190 pp.",
+      "authors": [
+       "Ishikawa, I.",
+       "Tsujino, H.",
+       "Hirabara, M.",
+       "Nakano, H.",
+       "Yasuda, T.",
+       "Ishizaki, H."
+      ],
+      "year": 2005,
+      "title": "Meteorological Research Institute Community Ocean Model (MRI.COM) manual",
+      "journal": "Technical Reports of the Meteorological Research Institute",
+      "volume": null,
+      "issue": null,
+      "pages": "190 pp.",
+      "doi": null
+     },
+     {
+      "raw": "Ishii, M., A. Shouji, S. Sugimoto, and T. Matsumoto, 2005: Objective analyses of SST and marine meteorological variables for the 20th century using ICOADS and the Kobe collection. Intl. J. Climatol., 25, 865–879.",
+      "authors": [
+       "Ishii, M.",
+       "Shouji, A.",
+       "Sugimoto, S.",
+       "Matsumoto, T."
+      ],
+      "year": 2005,
+      "title": "Objective analyses of SST and marine meteorological variables for the 20th century using ICOADS and the Kobe collection",
+      "journal": "Intl. J. Climatol.",
+      "volume": "25",
+      "issue": null,
+      "pages": "865-879",
+      "doi": null
+     },
+     {
+      "raw": "Jin, E. K., J. L. Kinter III, B. Wang, C.-K. Park, I.-S. Kang, B. Kirtman, J.-S. Kug, A. Kumar, J.-J. Luo, J. Schemm, J. Shukla, and T. Yamagata, 2008: Current status of ENSO prediction skill in coupled ocean-atmosphere models. Climate Dyn., doi: 10.1007/s00382-008-0397-3.",
+      "authors": [
+       "Jin, E. K.",
+       "Kinter, J. L.",
+       "Wang, B.",
+       "Park, C.-K.",
+       "Kang, I.-S.",
+       "Kirtman, B.",
+       "Kug, J.-S.",
+       "Kumar, A.",
+       "Luo, J.-J.",
+       "Schemm, J.",
+       "Shukla, J.",
+       "Yamagata, T."
+      ],
+      "year": 2008,
+      "title": "Current status of ENSO prediction skill in coupled ocean-atmosphere models",
+      "journal": "Climate Dyn.",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.1007/s00382-008-0397-3"
+     },
+     {
+      "raw": "JMA, 2007: Outline of the operational numerical weather prediction at the Japan Meteorological Agency, Tokyo, Japan, Numerical Prediction Division, Japan Meteorological Agency, Appendix to progress report on numerical weather prediction. 194 pp.",
+      "authors": [
+       "JMA"
+      ],
+      "year": 2007,
+      "title": "Outline of the operational numerical weather prediction at the Japan Meteorological Agency",
+      "journal": "Japan Meteorological Agency",
+      "volume": null,
+      "issue": null,
+      "pages": "194 pp.",
+      "doi": null
+     },
+     {
+      "raw": "Goddard, L., A. G. Barnston, and S. J. Mason, 2003: Evaluation of the IRI’s ‘‘Net Assessment’’ seasonal climate forecasts: 1997–2001. Bull. Amer. Meteor. Soc., 84, 1761–1781.",
+      "authors": [
+       "Goddard, L.",
+       "Barnston, A. G.",
+       "Mason, S. J."
+      ],
+      "year": 2003,
+      "title": "Evaluation of the IRI’s ‘‘Net Assessment’’ seasonal climate forecasts: 1997–2001",
+      "journal": "Bull. Amer. Meteor. Soc.",
+      "volume": "84",
+      "issue": null,
+      "pages": "1761-1781",
+      "doi": null
+     },
+     {
+      "raw": "Kirtman, B., and A. Pirani, 2009: The state of the art of seasonal prediction: Outcomes and recommendations from the first World Climate Research Pro gram workshop on Seasonal Prediction. Bull. Amer. Meteor. Soc., 90, 455–458.",
+      "authors": [
+       "Kirtman, B.",
+       "Pirani, A."
+      ],
+      "year": 2009,
+      "title": "The state of the art of seasonal prediction: Outcomes and recommendations from the first World Climate Research Program workshop on Seasonal Prediction",
+      "journal": "Bull. Amer. Meteor. Soc.",
+      "volume": "90",
+      "issue": null,
+      "pages": "455-458",
+      "doi": null
+     },
+     {
+      "raw": "Landsea, C. W., 2000: El Nin˜o–Southern Oscillation and the seasonal predictability of tropical cyclones. El Nin˜o: Impacts of multiscale variability on natural ecosystems and society, H. F. Diaz and V. Markgraf, Eds., Cambridge University Press, 149–181.",
+      "authors": [
+       "Landsea, C. W."
+      ],
+      "year": 2000,
+      "title": "El Nin˜o–Southern Oscillation and the seasonal predictability of tropical cyclones",
+      "journal": "Cambridge University Press",
+      "volume": null,
+      "issue": null,
+      "pages": "149-181",
+      "doi": null
+     },
+     {
+      "raw": "Murakami, H., and M. Sugi, 2010: E¤ect of model resolution on tropical cyclone climate projections. SOLA, 6, 73–76.",
+      "authors": [
+       "Murakami, H.",
+       "Sugi, M."
+      ],
+      "year": 2010,
+      "title": "Effect of model resolution on tropical cyclone climate projections",
+      "journal": "SOLA",
+      "volume": "6",
+      "issue": null,
+      "pages": "73-76",
+      "doi": null
+     },
+     {
+      "raw": "Mu¨ller, W. A., C. Appenzeller, F. J. Doblas-Reyes, and M. A. Liniger, 2005: A debiased ranked probability skill score to evaluate probabilistic ensemble forecasts with small ensemble sizes. J. Climate, 18, 1513–1523.",
+      "authors": [
+       "Müller, W. A.",
+       "Appenzeller, C.",
+       "Doblas-Reyes, F. J.",
+       "Liniger, M. A."
+      ],
+      "year": 2005,
+      "title": "A debiased ranked probability skill score to evaluate probabilistic ensemble forecasts with small ensemble sizes",
+      "journal": "J. Climate",
+      "volume": "18",
+      "issue": null,
+      "pages": "1513-1523",
+      "doi": null
+     },
+     {
+      "raw": "Nakaegawa, T., M. Kanamitsu, and T. M. Smith, 2004: Interdecadal trend of prediction skill in an ensemble AMIP-Type experiment, J. Climate, 17, 2881–2889.",
+      "authors": [
+       "Nakaegawa, T.",
+       "Kanamitsu, M.",
+       "Smith, T. M."
+      ],
+      "year": 2004,
+      "title": "Interdecadal trend of prediction skill in an ensemble AMIP-Type experiment",
+      "journal": "J. Climate",
+      "volume": "17",
+      "issue": null,
+      "pages": "2881-2889",
+      "doi": null
+     },
+     {
+      "raw": "Nakaegawa, T., T. Tokuhiro, A. Itoh, and M. Hosaka, 2007: Evaluation of seasonal cycles of hydrological processes in JMA land data analysis, Papers in Meteorology and Geophysics, 58, 73–83.",
+      "authors": [
+       "Nakaegawa, T.",
+       "Tokuhiro, T.",
+       "Itoh, A.",
+       "Hosaka, M."
+      ],
+      "year": 2007,
+      "title": "Evaluation of seasonal cycles of hydrological processes in JMA land data analysis",
+      "journal": "Papers in Meteorology and Geophysics",
+      "volume": "58",
+      "issue": null,
+      "pages": "73-83",
+      "doi": null
+     },
+     {
+      "raw": "Onogi, K., J. Tsutsui, H. Koide, M. Sakamoto, S. Kobayashi, H. Hatsushika, T. Matsumoto, N. Yamazaki, H. Kamahori, K. Takahashi, S. Kadokura, K. Wada, K. Kato, R. Oyama, T. Ose, N. Mannoji, and R. Taira, 2007: The JRA-25 Reanalysis. J. Meteor. Soc. Japan, 85, 369–432.",
+      "authors": [
+       "Onogi, K.",
+       "Tsutsui, J.",
+       "Koide, H.",
+       "Sakamoto, M.",
+       "Kobayashi, S.",
+       "Hatsushika, H.",
+       "Matsumoto, T.",
+       "Yamazaki, N.",
+       "Kamahori, H.",
+       "Takahashi, K.",
+       "Kadokura, S.",
+       "Wada, K.",
+       "Kato, K.",
+       "Oyama, R.",
+       "Ose, T.",
+       "Mannoji, N.",
+       "Taira, R."
+      ],
+      "year": 2007,
+      "title": "The JRA-25 Reanalysis",
+      "journal": "J. Meteor. Soc. Japan",
+      "volume": "85",
+      "issue": null,
+      "pages": "369-432",
+      "doi": null
+     },
+     {
+      "raw": "Schubert, S. D., M. J. Suarez, P. J. Pegion, M. A. Kistler, and A. Kumar, 2002: Predictability of zonal means during boreal summer. J. Climate, 15, 420–434.",
+      "authors": [
+       "Schubert, S. D.",
+       "Suarez, M. J.",
+       "Pegion, P. J.",
+       "Kistler, M. A.",
+       "Kumar, A."
+      ],
+      "year": 2002,
+      "title": "Predictability of zonal means during boreal summer",
+      "journal": "J. Climate",
+      "volume": "15",
+      "issue": null,
+      "pages": "420-434",
+      "doi": null
+     },
+     {
+      "raw": "Sugi, M., 2002: Usage of probabilistic forecast, in Climate variability and seasonal forecast, Training text for seasonal forecast, 2002 (in Japanese). JMA, 76–80.",
+      "authors": [
+       "Sugi, M."
+      ],
+      "year": 2002,
+      "title": "Usage of probabilistic forecast, in Climate variability and seasonal forecast, Training text for seasonal forecast, 2002 (in Japanese)",
+      "journal": "JMA",
+      "volume": null,
+      "issue": null,
+      "pages": "76-80",
+      "doi": null
+     },
+     {
+      "raw": "Stowasser, M., Y. Wang, and K. P. Hamilton, 2007: Tropical cyclone changes in the western North Pacific in a global warming scenario. J. Climate, 20, 2378–2396.",
+      "authors": [
+       "Stowasser, M.",
+       "Wang, Y.",
+       "Hamilton, K. P."
+      ],
+      "year": 2007,
+      "title": "Tropical cyclone changes in the western North Pacific in a global warming scenario",
+      "journal": "J. Climate",
+      "volume": "20",
+      "issue": null,
+      "pages": "2378-2396",
+      "doi": null
+     },
+     {
+      "raw": "Swets, J. A., 1986: Form of empirical ROCs in discrimination and diagnostic tasks: Implications for theory and measurement of performance. Psychol. Bull., 99, 181–198.",
+      "authors": [
+       "Swets, J. A."
+      ],
+      "year": 1986,
+      "title": "Form of empirical ROCs in discrimination and diagnostic tasks: Implications for theory and measurement of performance",
+      "journal": "Psychol. Bull.",
+      "volume": "99",
+      "issue": null,
+      "pages": "181-198",
+      "doi": null
+     },
+     {
+      "raw": "Trenberth, K. E., 1984: Signal versus noise in the southern oscillation. Mon. Wea. Rev., 112, 326–332.",
+      "authors": [
+       "Trenberth, K. E."
+      ],
+      "year": 1984,
+      "title": "Signal versus noise in the southern oscillation",
+      "journal": "Mon. Wea. Rev.",
+      "volume": "112",
+      "issue": null,
+      "pages": "326-332",
+      "doi": null
+     },
+     {
+      "raw": "Usui, N., S. Ishizaki, Y. Fujii, H. Tsujino, T. Yasuda, and M. Kamachi, 2006: Meteorological Research Institute multivariate ocean variational estimation (MOVE) system. Advances in Space Research, 37, 806–822.",
+      "authors": [
+       "Usui, N.",
+       "Ishizaki, S.",
+       "Fujii, Y.",
+       "Tsujino, H.",
+       "Yasuda, T.",
+       "Kamachi, M."
+      ],
+      "year": 2006,
+      "title": "Meteorological Research Institute multivariate ocean variational estimation (MOVE) system",
+      "journal": "Advances in Space Research",
+      "volume": "37",
+      "issue": null,
+      "pages": "806-822",
+      "doi": null
+     },
+     {
+      "raw": "Vitart, F., 2006: Seasonal forecasting of tropical storm frequency using a multi-model ensemble. Quart. J. Roy. Meteor. Soc., 132, 647–666.",
+      "authors": [
+       "Vitart, F."
+      ],
+      "year": 2006,
+      "title": "Seasonal forecasting of tropical storm frequency using a multi-model ensemble",
+      "journal": "Quart. J. Roy. Meteor. Soc.",
+      "volume": "132",
+      "issue": null,
+      "pages": "647-666",
+      "doi": null
+     },
+     {
+      "raw": "Vitart, F., D. Anderson, and T. Stockdale, 2003: Seasonal forecasting of tropical cyclone landfall over Mozambique. J. Climate, 2003, 3932–3945.",
+      "authors": [
+       "Vitart, F.",
+       "Anderson, D.",
+       "Stockdale, T."
+      ],
+      "year": 2003,
+      "title": "Seasonal forecasting of tropical cyclone landfall over Mozambique",
+      "journal": "J. Climate",
+      "volume": "2003",
+      "issue": null,
+      "pages": "3932-3945",
+      "doi": null
+     },
+     {
+      "raw": "Vitart, F. D., and Stockdale, T. N., 2001: Seasonal forecasting of tropical storms using coupled GCM integrations. Mon. Wea. Rev., 129, 2521–2537.",
+      "authors": [
+       "Vitart, F. D.",
+       "Stockdale, T. N."
+      ],
+      "year": 2001,
+      "title": "Seasonal forecasting of tropical storms using coupled GCM integrations",
+      "journal": "Mon. Wea. Rev.",
+      "volume": "129",
+      "issue": null,
+      "pages": "2521-2537",
+      "doi": null
+     },
+     {
+      "raw": "Walsh, K., M. Fiorino, C. Landsea, and K. McInnes, 2007: Objectively-determined resolution-dependent threshold criteria for detection of tropical cyclones in climate models and reanalyses, J. Climate, 20, 2307–2314.",
+      "authors": [
+       "Walsh, K.",
+       "Fiorino, M.",
+       "Landsea, C.",
+       "McInnes, K."
+      ],
+      "year": 2007,
+      "title": "Objectively-determined resolution-dependent threshold criteria for detection of tropical cyclones in climate models and reanalyses",
+      "journal": "J. Climate",
+      "volume": "20",
+      "issue": null,
+      "pages": "2307-2314",
+      "doi": null
+     },
+     {
+      "raw": "Wang, H., 2001: The weakening of Asian monsoon circulation after the end of 1970s. Adv. Atmos. Sci., 18, 376–386, doi: 10.1007/BF02919316.",
+      "authors": [
+       "Wang, H."
+      ],
+      "year": 2001,
+      "title": "The weakening of Asian monsoon circulation after the end of 1970s",
+      "journal": "Adv. Atmos. Sci.",
+      "volume": "18",
+      "issue": null,
+      "pages": "376-386",
+      "doi": "10.1007/BF02919316"
+     },
+     {
+      "raw": "Wang, B., and J. C. L. Chan, 2002: How strong ENSO events a¤ect tropical storm activity over the Western North Pacific. J. Climate, 15, 1643–1658.",
+      "authors": [
+       "Wang, B.",
+       "Chan, J. C. L."
+      ],
+      "year": 2002,
+      "title": "How strong ENSO events affect tropical storm activity over the Western North Pacific",
+      "journal": "J. Climate",
+      "volume": "15",
+      "issue": null,
+      "pages": "1643-1658",
+      "doi": null
+     },
+     {
+      "raw": "Wang, B., and Z. Fan, 1999: Choice of South Asian summer monsoon indices. Bull. Amer. Meteor. Soc., 80, 629–638.",
+      "authors": [
+       "Wang, B.",
+       "Fan, Z."
+      ],
+      "year": 1999,
+      "title": "Choice of South Asian summer monsoon indices",
+      "journal": "Bull. Amer. Meteor. Soc.",
+      "volume": "80",
+      "issue": null,
+      "pages": "629-638",
+      "doi": null
+     },
+     {
+      "raw": "Wang, B., W. Renguang, and K.-M. Lau, 2001: Interannual variability of the Asian summer monsoon: contrasts between the Indian and the Western North Pacific-East Asian Monsoons. J. Climate, 14, 4073–4090.",
+      "authors": [
+       "Wang, B.",
+       "Renguang, W.",
+       "Lau, K.-M."
+      ],
+      "year": 2001,
+      "title": "Interannual variability of the Asian summer monsoon: contrasts between the Indian and the Western North Pacific-East Asian Monsoons",
+      "journal": "J. Climate",
+      "volume": "14",
+      "issue": null,
+      "pages": "4073-4090",
+      "doi": null
+     },
+     {
+      "raw": "Weigel, A. P., M. A. Liniger, and C. Appenzeller, 2007: The discrete Brier and ranked probability skill scores. Mon. Wea. Rev., 135, 118–124.",
+      "authors": [
+       "Weigel, A. P.",
+       "Liniger, M. A.",
+       "Appenzeller, C."
+      ],
+      "year": 2007,
+      "title": "The discrete Brier and ranked probability skill scores",
+      "journal": "Mon. Wea. Rev.",
+      "volume": "135",
+      "issue": null,
+      "pages": "118-124",
+      "doi": null
+     },
+     {
+      "raw": "E. Jin, J. Kinter, J. R. Knight, F. Kucharski, S. Kusunoki, N.-C. Lau, Lijuan Li, M. J. Nath, T. Nakaegawa, A. Navarra, P. Pegion, E. Rozanov, S. Schubert, P. Sporyshev, A. Voldoire, X. Wen, J. H. Yoon, and N. Zeng, 2008: The CLIVAR C20C project: which components of the Asian-Australian monsoon circulation variations are forced and reproducible?, Climate Dyn., 33, 1051–1068, doi: 10.1007/s00382-008-0501-8.",
+      "authors": [],
+      "year": 2008,
+      "title": "The CLIVAR C20C project: which components of the Asian-Australian monsoon circulation variations are forced and reproducible?",
+      "journal": "Climate Dyn.",
+      "volume": "33",
+      "issue": null,
+      "pages": "1051-1068",
+      "doi": "10.1007/s00382-008-0501-8"
+     },
+     {
+      "raw": "Xie, L., T. Yan, L. J. Pietrafesa, T. Karl, and X. Xu, 2005: Relationship between western North Pacific typhoon activity and Tibetan Plateau winter and spring snow cover, Geophys. Res. Lett., 32, L16703, doi:10.1029/2005GL023237.",
+      "authors": [
+       "Xie, L.",
+       "Yan, T.",
+       "Pietrafesa, L. J.",
+       "Karl, T.",
+       "Xu, X."
+      ],
+      "year": 2005,
+      "title": "Relationship between western North Pacific typhoon activity and Tibetan Plateau winter and spring snow cover",
+      "journal": "Geophys. Res. Lett.",
+      "volume": "32",
+      "issue": null,
+      "pages": "L16703",
+      "doi": "10.1029/2005GL023237"
+     },
+     {
+      "raw": "Zhou, T., B. Wu, A. A. Scaife, S. Bronnimann, A. Cherchi, D. Fereday, A. M. Fischer, C. K. Folland, K.",
+      "authors": [
+       "Zhou, T.",
+       "Wu, B.",
+       "Scaife, A. A.",
+       "Bronnimann, S.",
+       "Cherchi, A.",
+       "Fereday, D.",
+       "Fischer, A. M.",
+       "Folland, C. K."
+      ],
+      "year": null,
+      "title": null,
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     }
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01584_jmsj_88_5_88_5_799.json"
+ },
+ {
+  "doc": "01584_jmsj_88_5_88_5_799",
+  "zone": "A",
+  "field": "数据集",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "datasets": [
+     "JRA-25/JCDAS 再解析データ",
+     "Besttrack data（Regional Specialized Meteorological Center, Tokyo）",
+     "Sea Surface Temperature (SST) analyses（Ishii et al. 2005）",
+     "MOVE/MRI.COM 海洋データ同化"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "datasets": [
+     "JRA-25/JCDAS",
+     "RSMC Tokyo best track data",
+     "MOVE/MRI.COM"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01584_jmsj_88_5_88_5_799.json"
+ },
+ {
+  "doc": "00458_jfeskouen_138_0_138_103",
+  "zone": "B",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00458_jfeskouen_138_0_138_103.json"
+ },
+ {
+  "doc": "00458_jfeskouen_138_0_138_103",
+  "zone": "B",
+  "field": "出版年",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "year": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "year": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00458_jfeskouen_138_0_138_103.json"
+ },
+ {
+  "doc": "00458_jfeskouen_138_0_138_103",
+  "zone": "B",
+  "field": "卷",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "volume": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "volume": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00458_jfeskouen_138_0_138_103.json"
+ },
+ {
+  "doc": "00458_jfeskouen_138_0_138_103",
+  "zone": "B",
+  "field": "期",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "issue": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00458_jfeskouen_138_0_138_103.json"
+ },
+ {
+  "doc": "02561_bbb_70_7_70_50562",
+  "zone": "B",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": null,
+    "abstract_en": "A novel technique is reported for softening plant tissues while retaining their shape by impregnating them with macerating enzymes under reduced pressure after defrosting the frozen plants. Samples were removed immediately from the enzyme solution after the freeze-infusion treatment, and the hardness was measured. Six enzymes and three enzymes were respectively chosen from 18 commercial enzymes for softening burdock roots and bamboo shoots. The tissue degradation due to impregnation of the tissues with the enzymes and the reaction time were investigated. Burdock roots and bamboo shoots were progressively softened during the reaction: the hardness reached 1.0 10^4 N/m^2 or less. The water-soluble dietary fiber contents increased as a result of the freeze-infusion treatment. This softening technique, which retained the food shape, could enhance the production of food products for elderly persons and those under nursing care. Foods produced by this method can replace current minced and liquid dietary components."
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": "A novel technique is reported for softening plant tissues while retaining their shape by impregnating them with macerating enzymes under reduced pressure after defrosting the frozen plants. Samples were removed immediately from the enzyme solution after the freeze-infusion treatment, and the hardness was measured. Six enzymes and three enzymes were respectively chosen from 18 commercial enzymes for softening burdock roots and bamboo shoots. The tissue degradation due to impregnation of the tissues with the enzymes and the reaction time were investigated. Burdock roots and bamboo shoots were progressively softened during the reaction: the hardness reached 1:0  10<sup>4</sup> N/m<sup>2</sup> or less. The water-soluble dietary fiber contents increased as a result of the freeze-infusion treatment. This softening technique, which retained the food shape, could enhance the production of food products for elderly persons and those under nursing care. Foods produced by this method can replace current minced and liquid dietary components.",
+    "abstract_en": null
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02561_bbb_70_7_70_50562.json"
+ },
+ {
+  "doc": "02561_bbb_70_7_70_50562",
+  "zone": "B",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "The enzyme-infusion methods in which an enzyme is introduced into food tissues by compression or reduced pressure to cause an enzyme reaction in the tissues has been reported; for example, the infusion of pectin esterase and cellulase improves the strength of peaches and removes the inner skin of citrus fruits."
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "The enzyme-infusion methods in which an enzyme is introduced into food tissues by compression or reduced pressure to cause an enzyme reaction in the tissues has been reported;<sup>5)</sup> for example, the infusion of pectin esterase and cellulase improves the strength of peaches and removes the inner skin of citrus fruits, easily changing the properties of the food materials."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02561_bbb_70_7_70_50562.json"
+ },
+ {
+  "doc": "02561_bbb_70_7_70_50562",
+  "zone": "B",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "¹)",
+     "²⁻⁴)",
+     "⁵)",
+     "⁶,⁷)",
+     "⁸,⁹)",
+     "<sup>5)</sup>",
+     "<sup>6,7)</sup>",
+     "<sup>8,9)</sup>",
+     "<sup>10)</sup>",
+     "<sup>11–14)</sup>",
+     "<sup>11,18–20)</sup>",
+     "^{21-23)}",
+     "<sup>15–17)</sup>",
+     "<sup>24,25)</sup>",
+     "<sup>26–28)</sup>",
+     "<sup>8)</sup>",
+     "<sup>29)</sup>",
+     "<sup>30–32)</sup>"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1)}",
+     "^{2-4)}",
+     "^{5)}",
+     "^{6,7)}",
+     "^{8,9)}",
+     "^{10)}",
+     "^{11-14)}",
+     "^{11,18-20)}",
+     "^{15-17)}",
+     "^{21-23)}",
+     "^{24,25)}",
+     "^{26-28)}",
+     "^{8)}",
+     "^{29)}",
+     "^{30-32)}"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02561_bbb_70_7_70_50562.json"
+ },
+ {
+  "doc": "02209_jjsa_69_12_69_12_3028",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "1)",
+     "2)",
+     "3)",
+     "4)",
+     "5)",
+     "6)",
+     "7)",
+     "8)",
+     "9)",
+     "10)",
+     "11)",
+     "12)",
+     "13)",
+     "14)15)",
+     "16)",
+     "17)",
+     "18)",
+     "19)20)"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "1)",
+     "14)15)",
+     "16)",
+     "17)",
+     "18)"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02209_jjsa_69_12_69_12_3028.json"
+ },
+ {
+  "doc": "02209_jjsa_69_12_69_12_3028",
+  "zone": "A",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "1) Ohuchi N, Yoshida K, Kimura M, et al: Improved detection rate of early breast cancer in mass screening combined with mammography. Jpn J Cancer Res 84: 807-812, 1993",
+      "authors": [
+       "Ohuchi N",
+       "Yoshida K",
+       "Kimura M"
+      ],
+      "year": 1993,
+      "title": "Improved detection rate of early breast cancer in mass screening combined with mammography",
+      "journal": "Jpn J Cancer Res",
+      "volume": "84",
+      "issue": null,
+      "pages": "807-812",
+      "doi": null
+     },
+     {
+      "raw": "2) Fisher B, Redmond C, Poisson R, et al: Eight-year results of a randomized clinical trials comparing total mastectomy and lumpectomy with and without radiation on the treatment of breast cancer. N Engl J Med 320: 822-828, 1989",
+      "authors": [
+       "Fisher B",
+       "Redmond C",
+       "Poisson R"
+      ],
+      "year": 1989,
+      "title": "Eight-year results of a randomized clinical trials comparing total mastectomy and lumpectomy with and without radiation on the treatment of breast cancer",
+      "journal": "N Engl J Med",
+      "volume": "320",
+      "issue": null,
+      "pages": "822-828",
+      "doi": null
+     },
+     {
+      "raw": "3) Osteen RT: Strategies for breast-conserving surgery: an unresolved dilemma. Cancer 75: 1563-1565, 1995",
+      "authors": [
+       "Osteen RT"
+      ],
+      "year": 1995,
+      "title": "Strategies for breast-conserving surgery: an unresolved dilemma",
+      "journal": "Cancer",
+      "volume": "75",
+      "issue": null,
+      "pages": "1563-1565",
+      "doi": null
+     },
+     {
+      "raw": "4) Polednak AP: Trends in breast-conserving surgery in Connecticut: no effect of negative publicity. Conn Med 60: 527-530, 1996",
+      "authors": [
+       "Polednak AP"
+      ],
+      "year": 1996,
+      "title": "Trends in breast-conserving surgery in Connecticut: no effect of negative publicity",
+      "journal": "Conn Med",
+      "volume": "60",
+      "issue": null,
+      "pages": "527-530",
+      "doi": null
+     },
+     {
+      "raw": "5) Kotwall CA, Covington DL, Rutledge R, et al: Patient, hospital, and surgeon factors associated with breast conservation surgery: a statewide analysis in North Carolina. Ann Surg 224: 419-429, 1996",
+      "authors": [
+       "Kotwall CA",
+       "Covington DL",
+       "Rutledge R"
+      ],
+      "year": 1996,
+      "title": "Patient, hospital, and surgeon factors associated with breast conservation surgery: a statewide analysis in North Carolina",
+      "journal": "Ann Surg",
+      "volume": "224",
+      "issue": null,
+      "pages": "419-429",
+      "doi": null
+     },
+     {
+      "raw": "6) Voogd AC, Nab HW, Crommelin MA, et al: Comparison of breast-conserving therapy with mastectomy for the treatment of early breast cancer in community hospitals. Eur J Surg Oncol 22: 13-16, 1996",
+      "authors": [
+       "Voogd AC",
+       "Nab HW",
+       "Crommelin MA"
+      ],
+      "year": 1996,
+      "title": "Comparison of breast-conserving therapy with mastectomy for the treatment of early breast cancer in community hospitals",
+      "journal": "Eur J Surg Oncol",
+      "volume": "22",
+      "issue": null,
+      "pages": "13-16",
+      "doi": null
+     },
+     {
+      "raw": "7) Renton SC, Gazet JC, Ford HT, et al: The importance of the resection margin in conservative surgery for breast cancer. Eur J Surg Oncol 22: 17-22, 1996",
+      "authors": [
+       "Renton SC",
+       "Gazet JC",
+       "Ford HT"
+      ],
+      "year": 1996,
+      "title": "The importance of the resection margin in conservative surgery for breast cancer",
+      "journal": "Eur J Surg Oncol",
+      "volume": "22",
+      "issue": null,
+      "pages": "17-22",
+      "doi": null
+     },
+     {
+      "raw": "8) Boerner S, Fornage BD, Singletary E, et al: Ultrasound-guided fine-needle aspiration (FNA) of nonpalpable breast lesions. Cancer 87: 19-24, 1999",
+      "authors": [
+       "Boerner S",
+       "Fornage BD",
+       "Singletary E"
+      ],
+      "year": 1999,
+      "title": "Ultrasound-guided fine-needle aspiration (FNA) of nonpalpable breast lesions",
+      "journal": "Cancer",
+      "volume": "87",
+      "issue": null,
+      "pages": "19-24",
+      "doi": null
+     },
+     {
+      "raw": "9) Rotten D, Levaillant JM, Leridon H, et al: Ultrasonographically guided fine needle aspiration cytology and core-needle biopsy in the diagnosis of breast tumors. Eur J Obstet Gynecol Reprod Biol 49: 175-186, 1993",
+      "authors": [
+       "Rotten D",
+       "Levaillant JM",
+       "Leridon H"
+      ],
+      "year": 1993,
+      "title": "Ultrasonographically guided fine needle aspiration cytology and core-needle biopsy in the diagnosis of breast tumors",
+      "journal": "Eur J Obstet Gynecol Reprod Biol",
+      "volume": "49",
+      "issue": null,
+      "pages": "175-186",
+      "doi": null
+     },
+     {
+      "raw": "10) Brown LA, Coghill SB: Fine needle aspiration cytology of the breast: factors affecting sensitivity. Cytopathology 2: 67-74, 1991",
+      "authors": [
+       "Brown LA",
+       "Coghill SB"
+      ],
+      "year": 1991,
+      "title": "Fine needle aspiration cytology of the breast: factors affecting sensitivity",
+      "journal": "Cytopathology",
+      "volume": "2",
+      "issue": null,
+      "pages": "67-74",
+      "doi": null
+     },
+     {
+      "raw": "11) Klijanienko J, Cote JF, Thibault F, et al: Ultrasound-guided fine-needle aspiration cytology of nonpalpable breast lesions: Institut Curie's experience with 198 histologically correlated cases. Cancer 84: 36-41, 1998",
+      "authors": [
+       "Klijanienko J",
+       "Cote JF",
+       "Thibault F"
+      ],
+      "year": 1998,
+      "title": "Ultrasound-guided fine-needle aspiration cytology of nonpalpable breast lesions: Institut Curie's experience with 198 histologically correlated cases",
+      "journal": "Cancer",
+      "volume": "84",
+      "issue": null,
+      "pages": "36-41",
+      "doi": null
+     },
+     {
+      "raw": "12) Hatada T, Ishii H, Ichii S, et al: Diagnostic value of ultrasound-guided fine-needle aspiration biopsy, core-needle biopsy, and evaluation of combined use in the diagnosis of breast lesions. J Am Coll Surg 190: 299-303, 2000",
+      "authors": [
+       "Hatada T",
+       "Ishii H",
+       "Ichii S"
+      ],
+      "year": 2000,
+      "title": "Diagnostic value of ultrasound-guided fine-needle aspiration biopsy, core-needle biopsy, and evaluation of combined use in the diagnosis of breast lesions",
+      "journal": "J Am Coll Surg",
+      "volume": "190",
+      "issue": null,
+      "pages": "299-303",
+      "doi": null
+     },
+     {
+      "raw": "13) Westenend PJ, Sever AR, Beekman-De Volder HJ, et al: A comparison of aspiration cytology and core needle biopsy in the evaluation of breast lesions. Cancer 93: 146-150, 2001",
+      "authors": [
+       "Westenend PJ",
+       "Sever AR",
+       "Beekman-De Volder HJ"
+      ],
+      "year": 2001,
+      "title": "A comparison of aspiration cytology and core needle biopsy in the evaluation of breast lesions",
+      "journal": "Cancer",
+      "volume": "93",
+      "issue": null,
+      "pages": "146-150",
+      "doi": null
+     },
+     {
+      "raw": "14) Giard RW, Hermans J: The value of aspiration cytologic examination of the breast. Cancer 69: 2104-2110, 1992",
+      "authors": [
+       "Giard RW",
+       "Hermans J"
+      ],
+      "year": 1992,
+      "title": "The value of aspiration cytologic examination of the breast",
+      "journal": "Cancer",
+      "volume": "69",
+      "issue": null,
+      "pages": "2104-2110",
+      "doi": null
+     },
+     {
+      "raw": "15) 沼本 敏, 宮内洋一: 乳腺穿刺吸引細胞診4641例の成績と再検討. 日臨細胞会誌 38: 136-140, 1999",
+      "authors": [
+       "沼本 敏",
+       "宮内洋一"
+      ],
+      "year": 1999,
+      "title": "乳腺穿刺吸引細胞診4641例の成績と再検討",
+      "journal": "日臨細胞会誌",
+      "volume": "38",
+      "issue": null,
+      "pages": "136-140",
+      "doi": null
+     },
+     {
+      "raw": "16) Ljung BM, Drejet A, Chiampi N, et al: Diagnostic accuracy of fine-needle aspiration biopsy is determined by physician training in sampling technique. Cancer 93: 263-268, 2001",
+      "authors": [
+       "Ljung BM",
+       "Drejet A",
+       "Chiampi N"
+      ],
+      "year": 2001,
+      "title": "Diagnostic accuracy of fine-needle aspiration biopsy is determined by physician training in sampling technique",
+      "journal": "Cancer",
+      "volume": "93",
+      "issue": null,
+      "pages": "263-268",
+      "doi": null
+     },
+     {
+      "raw": "17) 山本洋介, 岡根倫代, 安毛直美 他: 乳がん検診における乳腺穿刺吸引細胞診の有用性. 日臨細胞会誌 37: 132-136, 1998",
+      "authors": [
+       "山本洋介",
+       "岡根倫代",
+       "安毛直美"
+      ],
+      "year": 1998,
+      "title": "乳がん検診における乳腺穿刺吸引細胞診の有用性",
+      "journal": "日臨細胞会誌",
+      "volume": "37",
+      "issue": null,
+      "pages": "132-136",
+      "doi": null
+     },
+     {
+      "raw": "18) Masood S: Fine needle aspiration biopsy of nonpalpable breast lesions. Cytopathology Annual 1993: 33-65, 1994",
+      "authors": [
+       "Masood S"
+      ],
+      "year": 1994,
+      "title": "Fine needle aspiration biopsy of nonpalpable breast lesions",
+      "journal": "Cytopathology Annual 1993",
+      "volume": null,
+      "issue": null,
+      "pages": "33-65",
+      "doi": null
+     },
+     {
+      "raw": "19) Sumiyoshi K, Shibayama Y, Akashi S, et al: Detection of human epidermal growth factor receptor 2 protein and gene in fine needle aspiration cytology specimens and tissue sections from invasive breast cancer: Can cytology specimens take the place of tissue sections? Onc REP 15: 803-808, 2006",
+      "authors": [
+       "Sumiyoshi K",
+       "Shibayama Y",
+       "Akashi S"
+      ],
+      "year": 2006,
+      "title": "Detection of human epidermal growth factor receptor 2 protein and gene in fine needle aspiration cytology specimens and tissue sections from invasive breast cancer: Can cytology specimens take the place of tissue sections?",
+      "journal": "Onc REP",
+      "volume": "15",
+      "issue": null,
+      "pages": "803-808",
+      "doi": null
+     },
+     {
+      "raw": "20) 明石静香, 中塚裕之, 森川政夫 他: 浸潤性乳管癌の捺印細胞診標本における HER2蛋白の検出. 日臨細胞会誌 43: 357-362, 2004",
+      "authors": [
+       "明石静香",
+       "中塚裕之",
+       "森川政夫"
+      ],
+      "year": 2004,
+      "title": "浸潤性乳管癌の捺印細胞診標本における HER2蛋白の検出",
+      "journal": "日臨細胞会誌",
+      "volume": "43",
+      "issue": null,
+      "pages": "357-362",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "1) Ohuchi N, Yoshida K, Kimura M, et al: Improved detection rate of early breast cancer in mass screening combined with mammography. Jpn J Cancer Res 84: 807-812, 1993",
+      "authors": [
+       "Ohuchi N",
+       "Yoshida K",
+       "Kimura M",
+       "et al"
+      ],
+      "year": 1993,
+      "title": "Improved detection rate of early breast cancer in mass screening combined with mammography",
+      "journal": "Jpn J Cancer Res",
+      "volume": "84",
+      "issue": null,
+      "pages": "807-812",
+      "doi": null
+     },
+     {
+      "raw": "2) Fisher B, Redmond C, Poisson R, et al: Eight-year results of a randomized clinical trials comparing total mastectomy and lumpectomy with and without radiation on the treatment of breast cancer. N Engl J Med 320: 822-828, 1989",
+      "authors": [
+       "Fisher B",
+       "Redmond C",
+       "Poisson R",
+       "et al"
+      ],
+      "year": 1989,
+      "title": "Eight-year results of a randomized clinical trials comparing total mastectomy and lumpectomy with and without radiation on the treatment of breast cancer",
+      "journal": "N Engl J Med",
+      "volume": "320",
+      "issue": null,
+      "pages": "822-828",
+      "doi": null
+     },
+     {
+      "raw": "3) Osteen RT: Strategies for breast-conserving surgery: an unresolved dilemma. Cancer 75: 1563-1565, 1995",
+      "authors": [
+       "Osteen RT"
+      ],
+      "year": 1995,
+      "title": "Strategies for breast-conserving surgery: an unresolved dilemma",
+      "journal": "Cancer",
+      "volume": "75",
+      "issue": null,
+      "pages": "1563-1565",
+      "doi": null
+     },
+     {
+      "raw": "4) Polednak AP: Trends in breast-conserving surgery in Connecticut: no effect of negative publicity. Conn Med 60: 527-530, 1996",
+      "authors": [
+       "Polednak AP"
+      ],
+      "year": 1996,
+      "title": "Trends in breast-conserving surgery in Connecticut: no effect of negative publicity",
+      "journal": "Conn Med",
+      "volume": "60",
+      "issue": null,
+      "pages": "527-530",
+      "doi": null
+     },
+     {
+      "raw": "5) Kotwall CA, Covington DL, Rutledge R, et al: Patient, hospital, and surgeon factors associated with breast conservation surgery: a statewide analysis in North Carolina. Ann Surg 224: 419-429, 1996",
+      "authors": [
+       "Kotwall CA",
+       "Covington DL",
+       "Rutledge R",
+       "et al"
+      ],
+      "year": 1996,
+      "title": "Patient, hospital, and surgeon factors associated with breast conservation surgery: a statewide analysis in North Carolina",
+      "journal": "Ann Surg",
+      "volume": "224",
+      "issue": null,
+      "pages": "419-429",
+      "doi": null
+     },
+     {
+      "raw": "6) Voogd AC, Nab HW, Crommelin MA, et al: Comparison of breast-conserving therapy with mastectomy for the treatment of early breast cancer in community hospitals. Eur J Surg Oncol 22: 13-16, 1996",
+      "authors": [
+       "Voogd AC",
+       "Nab HW",
+       "Crommelin MA",
+       "et al"
+      ],
+      "year": 1996,
+      "title": "Comparison of breast-conserving therapy with mastectomy for the treatment of early breast cancer in community hospitals",
+      "journal": "Eur J Surg Oncol",
+      "volume": "22",
+      "issue": null,
+      "pages": "13-16",
+      "doi": null
+     },
+     {
+      "raw": "7) Renton SC, Gazet JC, Ford HT, et al: The importance of the resection margin in conservative surgery for breast cancer. Eur J Surg Oncol 22: 17-22, 1996",
+      "authors": [
+       "Renton SC",
+       "Gazet JC",
+       "Ford HT",
+       "et al"
+      ],
+      "year": 1996,
+      "title": "The importance of the resection margin in conservative surgery for breast cancer",
+      "journal": "Eur J Surg Oncol",
+      "volume": "22",
+      "issue": null,
+      "pages": "17-22",
+      "doi": null
+     },
+     {
+      "raw": "8) Boerner S, Fornage BD, Singletary E, et al: Ultrasound-guided fine-needle aspiration (FNA) of nonpalpable breast lesions. Cancer 87: 19-24, 1999",
+      "authors": [
+       "Boerner S",
+       "Fornage BD",
+       "Singletary E",
+       "et al"
+      ],
+      "year": 1999,
+      "title": "Ultrasound-guided fine-needle aspiration (FNA) of nonpalpable breast lesions",
+      "journal": "Cancer",
+      "volume": "87",
+      "issue": null,
+      "pages": "19-24",
+      "doi": null
+     },
+     {
+      "raw": "9) Rotten D, Levaillant JM, Leridon H, et al: Ultrasonographically guided fine needle aspiration cytology and core-needle biopsy in the diagnosis of breast tumors. Eur J Obstet Gynecol Reprod Biol 49: 175-186, 1993",
+      "authors": [
+       "Rotten D",
+       "Levaillant JM",
+       "Leridon H",
+       "et al"
+      ],
+      "year": 1993,
+      "title": "Ultrasonographically guided fine needle aspiration cytology and core-needle biopsy in the diagnosis of breast tumors",
+      "journal": "Eur J Obstet Gynecol Reprod Biol",
+      "volume": "49",
+      "issue": null,
+      "pages": "175-186",
+      "doi": null
+     },
+     {
+      "raw": "10) Brown LA, Coghill SB: Fine needle aspiration cytology of the breast: factors affecting sensitivity. Cytopathology 2: 67-74, 1991",
+      "authors": [
+       "Brown LA",
+       "Coghill SB"
+      ],
+      "year": 1991,
+      "title": "Fine needle aspiration cytology of the breast: factors affecting sensitivity",
+      "journal": "Cytopathology",
+      "volume": "2",
+      "issue": null,
+      "pages": "67-74",
+      "doi": null
+     },
+     {
+      "raw": "11) Klijanienko J, Cote JF, Thibault F, et al: Ultrasound-guided fine-needle aspiration cytology of nonpalpable breast lesions: Institut Curie's experience with 198 histologically cor- related cases. Cancer 84: 36-41, 1998",
+      "authors": [
+       "Klijanienko J",
+       "Cote JF",
+       "Thibault F",
+       "et al"
+      ],
+      "year": 1998,
+      "title": "Ultrasound-guided fine-needle aspiration cytology of nonpalpable breast lesions: Institut Curie's experience with 198 histologically correlated cases",
+      "journal": "Cancer",
+      "volume": "84",
+      "issue": null,
+      "pages": "36-41",
+      "doi": null
+     },
+     {
+      "raw": "12) Hatada T, Ishii H, Ichii S, et al: Diagnostic value of ultrasound-guided fine-needle aspiration biopsy, core-needle biopsy, and evaluation of combined use in the diagnosis of breast lesions. J Am Coll Surg 190: 299-303, 2000",
+      "authors": [
+       "Hatada T",
+       "Ishii H",
+       "Ichii S",
+       "et al"
+      ],
+      "year": 2000,
+      "title": "Diagnostic value of ultrasound-guided fine-needle aspiration biopsy, core-needle biopsy, and evaluation of combined use in the diagnosis of breast lesions",
+      "journal": "J Am Coll Surg",
+      "volume": "190",
+      "issue": null,
+      "pages": "299-303",
+      "doi": null
+     },
+     {
+      "raw": "13) Westenend PJ, Sever AR, Beekman-De Volder HJ, et al: A comparison of aspiration cytology and core needle biopsy in the evaluation of breast lesions. Cancer 93: 146-150, 2001",
+      "authors": [
+       "Westenend PJ",
+       "Sever AR",
+       "Beekman-De Volder HJ",
+       "et al"
+      ],
+      "year": 2001,
+      "title": "A comparison of aspiration cytology and core needle biopsy in the evaluation of breast lesions",
+      "journal": "Cancer",
+      "volume": "93",
+      "issue": null,
+      "pages": "146-150",
+      "doi": null
+     },
+     {
+      "raw": "14) Giard RW, Hermans J: The value of aspiration cytologic examination of the breast. Cancer 69: 2104-2110, 1992",
+      "authors": [
+       "Giard RW",
+       "Hermans J"
+      ],
+      "year": 1992,
+      "title": "The value of aspiration cytologic examination of the breast",
+      "journal": "Cancer",
+      "volume": "69",
+      "issue": null,
+      "pages": "2104-2110",
+      "doi": null
+     },
+     {
+      "raw": "15) 沼本 敏, 宮内洋一: 乳腺穿刺吸引細胞診4641例の成績と再検討. 日臨細胞会誌 38: 136-140, 1999",
+      "authors": [
+       "沼本 敏",
+       "宮内洋一"
+      ],
+      "year": 1999,
+      "title": "乳腺穿刺吸引細胞診4641例の成績と再検討",
+      "journal": "日臨細胞会誌",
+      "volume": "38",
+      "issue": null,
+      "pages": "136-140",
+      "doi": null
+     },
+     {
+      "raw": "16) Ljung BM, Drejet A, Chiampi N, et al: Diagnostic accuracy of fine-needle aspiration biopsy is determined by physician training in sampling technique. Cancer 93: 263-268, 2001",
+      "authors": [
+       "Ljung BM",
+       "Drejet A",
+       "Chiampi N",
+       "et al"
+      ],
+      "year": 2001,
+      "title": "Diagnostic accuracy of fine-needle aspiration biopsy is determined by physician training in sampling technique",
+      "journal": "Cancer",
+      "volume": "93",
+      "issue": null,
+      "pages": "263-268",
+      "doi": null
+     },
+     {
+      "raw": "17) 山本洋介, 岡根倫代, 安毛直美 他: 乳がん検診における乳腺穿刺吸引細胞診の有用性. 日臨細胞会誌 37: 132-136, 1998",
+      "authors": [
+       "山本洋介",
+       "岡根倫代",
+       "安毛直美 他"
+      ],
+      "year": 1998,
+      "title": "乳がん検診における乳腺穿刺吸引細胞診の有用性",
+      "journal": "日臨細胞会誌",
+      "volume": "37",
+      "issue": null,
+      "pages": "132-136",
+      "doi": null
+     },
+     {
+      "raw": "18) Masood S: Fine needle aspiration biopsy of nonpalpable breast lesions. Cytopathology Annual 1993: 33-65, 1994",
+      "authors": [
+       "Masood S"
+      ],
+      "year": 1994,
+      "title": "Fine needle aspiration biopsy of nonpalpable breast lesions",
+      "journal": "Cytopathology Annual",
+      "volume": "1993",
+      "issue": null,
+      "pages": "33-65",
+      "doi": null
+     },
+     {
+      "raw": "19) Sumiyoshi K, Shibayama Y, Akashi S, et al: Detection of human epidermal growth factor receptor 2 protein and gene in fine needle aspiration cytology specimens and tissue sections from invasive breast cancer: Can cytology specimens take the place of tissue sections? Onc REP 15: 803-808, 2006",
+      "authors": [
+       "Sumiyoshi K",
+       "Shibayama Y",
+       "Akashi S",
+       "et al"
+      ],
+      "year": 2006,
+      "title": "Detection of human epidermal growth factor receptor 2 protein and gene in fine needle aspiration cytology specimens and tissue sections from invasive breast cancer: Can cytology specimens take the place of tissue sections?",
+      "journal": "Onc REP",
+      "volume": "15",
+      "issue": null,
+      "pages": "803-808",
+      "doi": null
+     },
+     {
+      "raw": "20) 明石静香, 中塚裕之, 森川政夫 他: 浸潤性乳管癌の捺印細胞診標本における HER2蛋白の検出. 日臨細胞会誌 43: 357-362, 2004",
+      "authors": [
+       "明石静香",
+       "中塚裕之",
+       "森川政夫 他"
+      ],
+      "year": 2004,
+      "title": "浸潤性乳管癌の捺印細胞診標本における HER2蛋白の検出",
+      "journal": "日臨細胞会誌",
+      "volume": "43",
+      "issue": null,
+      "pages": "357-362",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02209_jjsa_69_12_69_12_3028.json"
+ },
+ {
+  "doc": "01404_pjab_86_8_86_8_769",
+  "zone": "B",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "gravity measurement, pendulum, Vening Meinesz, surface ship gravity meter, gravity anomaly of the northwest Pacific"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "gravity measurement",
+     "pendulum",
+     "Vening Meinesz",
+     "surface ship gravity meter",
+     "gravity anomaly of the northwest Pacific"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01404_pjab_86_8_86_8_769.json"
+ },
+ {
+  "doc": "01404_pjab_86_8_86_8_769",
+  "zone": "B",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "²)",
+     "<sup>3)</sup>",
+     "<sup>4)</sup>",
+     "<sup>7)</sup>",
+     "<sup>8)</sup>",
+     "^{12),13}"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "3)",
+     "4)",
+     "7)",
+     "8)"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01404_pjab_86_8_86_8_769.json"
+ },
+ {
+  "doc": "01016_jsmeapbio_2007.3_0_2007.3_S116",
+  "zone": "B",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "journal": "Third Asian Pacific Conference on Biomechanics",
+    "journal_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "journal": null,
+    "journal_en": "Third Asian Pacific Conference on Biomechanics"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01016_jsmeapbio_2007.3_0_2007.3_S116.json"
+ }
+]

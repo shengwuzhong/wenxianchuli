@@ -1,0 +1,219 @@
+{
+ "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+ "zone": "B",
+ "document_type": "multi_abstract",
+ "title": "Cu2+の diamond chain を持つ純良試料の作成と磁性",
+ "title_en": "Syntheses and Magnetic Studies of Systems with Cu2+ Diamond Lattice",
+ "authors": [
+  "植松大輔",
+  "佐藤正俊"
+ ],
+ "affiliations": [
+  "名大理"
+ ],
+ "journal": null,
+ "journal_en": null,
+ "year": null,
+ "volume": null,
+ "issue": null,
+ "pages_range": "349",
+ "keywords": [],
+ "abstract": "ダイアモンド格子とは、4つの磁性イオンがダイアモンド（菱）型に配置し、それらがダイアモンドの対角線上にある2つの頂点をそれぞれ両隣と共有して鎖を形成する系を指す（図1）。Takano らは、図1にされた交換相互作用 J_{1} と J_{2} との比入 (\\equiv J_{2}/J_{1}) が変化すると、様々な基底状態が実現すると予言している[1]。交換相互作用の大きさを実験的に求め、この系の磁性を定量的に議論するには不純物の極力少ない純良な試料が必要であるが、単相試料の作成条件の厳しい物質が多い。",
+ "abstract_en": null,
+ "body_excerpt": "ダイアモンド格子とは、4つの磁性イオンがダイアモンド（菱）型に配置し、それらがダイアモンドの対角線上にある2つの頂点をそれぞれ両隣と共有して鎖を形成する系を指す（図1）。",
+ "citation_spans": [
+  "[1]",
+  "[2]",
+  "[3]"
+ ],
+ "references": [
+  {
+   "raw": "[1] K. Takano et al.: J. Phys. Condens. Matter 8 (1996) 6405.",
+   "authors": [
+    "K. Takano"
+   ],
+   "year": 1996,
+   "title": null,
+   "journal": "J. Phys. Condens. Matter",
+   "volume": "8",
+   "issue": null,
+   "pages": "6405",
+   "doi": null
+  },
+  {
+   "raw": "[2] R. Becker et al.: J. Solid State Chem. 178 (2005) 2024.",
+   "authors": [
+    "R. Becker"
+   ],
+   "year": 2005,
+   "title": null,
+   "journal": "J. Solid State Chem.",
+   "volume": "178",
+   "issue": null,
+   "pages": "2024",
+   "doi": null
+  },
+  {
+   "raw": "[3] 植松大輔, 佐藤正俊: 日本物理学会第 61 回年次大会, 27pPSA-47",
+   "authors": [
+    "植松大輔",
+    "佐藤正俊"
+   ],
+   "year": null,
+   "title": null,
+   "journal": "日本物理学会第 61 回年次大会",
+   "volume": null,
+   "issue": null,
+   "pages": "27pPSA-47",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "unknown",
+  "出版年": "unknown",
+  "卷": "unknown",
+  "期": "unknown",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_27",
+    "kind": "quote",
+    "quote": "23pXK-7\nCu$^{2+}$の diamond chain を持つ純良試料の作成と磁性"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "名大理 植松大輔，佐藤正俊"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "名大理 植松大輔，佐藤正俊"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_25",
+    "kind": "quote",
+    "quote": "349"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "ダイアモンド格子とは、4つの磁性イオンがダイアモンド（菱）型に配置し、それらがダイアモンドの対角線上にある2つの頂点をそれぞれ両隣と共有して鎖を形成する系を指す（図1）。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "講演では、新たに得た試料の作成方法、磁化率 \\chiの T依存性に対する高温展開法（図3）や分子場近似を用いた議論について報告する。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "様々な基底状態が実現すると予言している[1]。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "磁化率の絶対値も不明であった[2]。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "前回の学会[3]では、空気中でも安定な試料を作成したことを報告した"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "[1] K. Takano et al.: J. Phys. Condens. Matter 8 (1996) 6405.\n[2] R. Becker et al.: J. Solid State Chem. 178 (2005) 2024.\n[3] 植松大輔, 佐藤正俊: 日本物理学会第 61 回年次大会, 27pPSA-47"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "23pXK-7\n名大理 植松大輔，佐藤正俊",
+    "how": "同一页 4 件要旨(23pXK-7/8/9/10)逐块看完：每件都是「講演番号+題名+署名+要旨本文」，题名行与署名行后直接进正文，全文无「キーワード/Key words/索引用語/Keywords」任一标记行，故判 absent"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "我々は、 \\mathrm{Cu}^{2+}(S=1/2)を含むダイアモンド格子を持つ物質を幾つか作成する中で、現在 \\mathrm{Cu}_{3}(\\mathrm{TeO}_{3})_{2}\\mathrm{Br}_{2}（図2）の試料を得ている。"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_25",
+    "kind": "counter",
+    "quote": "349",
+    "how": "全文 1 页 28 块扫描：4 件要旨均无謝辞/基金段，无科研費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid 任一形态；页脚只有页码与 NII 行"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "不純物量が変化しても高温展開法を用いたフィッティングで得られるCu-Cu間の相互作用 J_{1}, J_{3}の値に本質的な変化が見られない",
+    "how": "解析手段只写「高温展開法」「分子場近似」等方法名，未出现 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等具名软件；全文 4 件要旨同样无软件名"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "counter",
+    "quote": "[1] K. Takano et al.: J. Phys. Condens. Matter 8 (1996) 6405.",
+    "how": "全文 1 页无 PDB/NCBI/UniProt/GenBank/ICSD/○○データベース/統計調査 等外部数据集或数据库引用；磁化率・X線回折数据均为本文自测，未指向公开数据集"
+   }
+  ]
+ },
+ "notes": [
+  "本文类为 multi_abstract：1 页含 23pXK-7〜10 共 4 件日本物理学会講演要旨，本篇标注取第 1 件(23pXK-7)为主记录，其余 3 件题名另见 u0_2/u0_11/u0_12",
+  "「期刊」「出版年」「卷」「期」判 unknown：p0 页眉只有「The Physical Society of Japan (JPS)」，无講演概要集刊名、卷号、分冊号与年份；文献[3]提到「第61回年次大会」但未印年份，不据此猜 2006",
+  "摘要只取第 1 段作为要旨代表（原要旨共 3 段，第 2 段讲试样制备、第 3 段讲 ESR/高温展開）；正文判 absent 是因为通篇为要旨体，无章节正文",
+  "参考文献只收 23pXK-7 的 [1]~[3]；同页另外 3 件要旨各带 [1][2](u0_10/u0_24/u0_28)，属别篇，未并入",
+  "2026-12-01 仲裁：正文（present）p0:u0_3「ダイアモンド格子とは、4つの磁性イオンが…鎖を形成する系を指す（図1）。」逐字命中（英文题名 Syntheses and Magnetic Studies… 与作者行之后即正文起点）。A 的 absent_in_source 被 B 的原文片段推翻→present"
+ ]
+}

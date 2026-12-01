@@ -1,0 +1,578 @@
+{
+ "doc": "01859_jrps_4_1_4_57",
+ "zone": "A",
+ "document_type": "article",
+ "title": "農地における生物多様性保全に取り組む活動組織の特徴",
+ "title_en": "Characteristics of Action Groups Engaged in Biodiversity Conservation Activities on Agricultural Land in Japan",
+ "authors": [
+  "藤田 卓",
+  "篠田 悠心",
+  "西澤 栄一郎",
+  "黒川 哲治",
+  "市田 知子",
+  "矢部 光保"
+ ],
+ "affiliations": [
+  "公益財団法人日本自然保護協会",
+  "国立研究開発法人国立環境研究所",
+  "法政大学経済学部",
+  "京都文教大学総合社会学部",
+  "明治大学農学部",
+  "九州大学大学院農学研究院"
+ ],
+ "journal": "農村計画学会論文集",
+ "journal_en": null,
+ "year": 2024,
+ "volume": "4",
+ "issue": "1",
+ "pages_range": "57-66",
+ "keywords": [
+  "多面的機能支払交付金",
+  "生物多様性保全",
+  "農地生態系",
+  "非農家の参加",
+  "NPO",
+  "ロジットモデル"
+ ],
+ "abstract": "This paper examines the relationship between characteristics of action groups receiving the Multifunctionality Payment Grants and the action groups' engagement in conservation activities for the rural environment, based on the nation-wide data consisting of 20,000 action groups in 2019. We found that action groups involving non-farmers such as local community associations, schools/parent-teacher associations, and NPOs, were more likely to engage in activities related to ecosystem conservation, such as nature surveys, eradication of invasive species, and habitat protection.",
+ "abstract_en": null,
+ "body_excerpt": "日本の農地生態系における生物多様性は，半世紀以上損失が続いていると指摘されている1<sup>）</sup>。",
+ "citation_spans": [
+  "1<sup>）</sup>",
+  "2<sup>）</sup>",
+  "3<sup>）</sup>",
+  "4<sup>）</sup>",
+  "5<sup>）</sup>",
+  "6<sup>）</sup>",
+  "7<sup>）</sup>",
+  "23<sup>）</sup>"
+ ],
+ "references": [
+  {
+   "raw": "1) 環境省 生物多様性及び生態系サービスの総合評価に関する検討会 (2021) (参照 2023.1.16)：生物多様性及び生態系サービスの総合評価 2021，（オンライン），入手先 <https://www.env.go.jp/press/files/jp/115844.pdf>",
+   "authors": [
+    "環境省 生物多様性及び生態系サービスの総合評価に関する検討会"
+   ],
+   "year": 2021,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "2) CDB (2022) (参照 2023.6.11)：DECISION ADOPTED BY THE CONFERENCE OF THE PARTIES TO THE CONVENTION ON BIOLOGICAL DIVERSITY 15/4. Kunming-Montreal Global Biodiversity Framework，（オンライン），入手先 <https://www.biodic.go.jp/biodiversity/about/treaty/files/kmgbf_en.pdf>",
+   "authors": [
+    "CDB"
+   ],
+   "year": 2022,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "3) 農林水産省 (2022) (参照 2023.1.16)：令和3年度 環境保全型農業直接支払交付金の実施状況，（オンライン），入手先 <https://www.maff.go.jp/j/seisan/kankyo/kakyou_chokubarai/other/r3jisshi.html>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2022,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "4) 農林水産省 (2019) (参照 2023.1.16)：農業の有する多面的機能の発揮の促進に関する法律の点検・検証結果（令和2年11月30日），（オンライン），入手先 <https://www.maff.go.jp/j/nousin/tamen5/tameniinkai/attach/pdf/index-1.pdf>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2019,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "5) 農林水産省 (2022) (参照 2023.1.16)：「令和3年度多面的機能支払交付金の取組状況に係る分析結果について」令和4年度第1回多面的機能支払交付金第三者委員会資料，（オンライン），入手先 <https://www.maff.go.jp/j/nousin/kanri/tamen_siharai/n_sansya/attach/pdf/r4_1kai-17.pdf>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2022,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "6) 農林水産省 (2022) (参照 2023.1.16)：令和3年度多面的機能支払交付金の実施状況，（オンライン），入手先 <https://www.maff.go.jp/j/nousin/kanri/attach/pdf/r3jissi_joukyou-1.pdf>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2022,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "7) 農林水産省 (2022) (参照 2023.1.16)：「令和3年度多面的機能支払交付金の効果等に関するアンケート結果について」令和3年度第2回多面的機能支払交付金第三者委員会資料，（オンライン），入手先 <https://www.maff.go.jp/j/nousin/kanri/tamen_siharai/n_sansya/attach/pdf/r3_2kai-11.pdf>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2022,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "8) 守山拓弥・藤井伸一・田村孝浩 (2010)：『逆面エコ・アグリの里』の事例に見る地域住民主体の順応的管理の取組み，農業農村工学会誌，78 (2)，121-125.",
+   "authors": [
+    "守山拓弥・藤井伸一・田村孝浩"
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "9) 宇都宮大輔・野村進也・日鷹一雅 (2017)：農村の昆虫の生物多様性を多様な主体の連携で守る取組み，農村計画学会誌，35 (4)，488-491.",
+   "authors": [
+    "宇都宮大輔・野村進也・日鷹一雅"
+   ],
+   "year": 2017,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "10) Kleijn, D. and Sutherland, W. J. (2003)：How effective are European agri-environment schemes in conserving and promoting biodiversity? *Journal of Applied Ecology*, 40 (6), 947-969.",
+   "authors": [
+    "Kleijn, D. and Sutherland, W. J."
+   ],
+   "year": 2003,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "11) Lobley, M., Saratsi, E., Winter, M. and Bullock, J. (2013)：Training farmers in agri-environmental management the case of Environmental Stewardship in lowland England. *International* *Journal of Agricultural Management*, 3 (1), 1-9.",
+   "authors": [
+    "Lobley, M., Saratsi, E., Winter, M. and Bullock, J."
+   ],
+   "year": 2013,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "12) Marja, R., Herzon, I., Viik, E., Elts, J., Mänd, M., Tscharntke, T. and Batáry, P. (2014)：Environmentally friendly management as an intermediate strategy between organic and conventional agriculture to support biodiversity. *Biological Conservation*, 178, 146-154.",
+   "authors": [
+    "Marja, R., Herzon, I., Viik, E., Elts, J., Mänd, M., Tscharntke, T. and Batáry, P."
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "13) Batáry, P., Dicks, L. V., Kleijn, D. and Sutherland, W. J. (2015)：The role of agri-environment schemes in conservation and environmental management. *Conservation Biology*, 29 (4), 1006-1016.",
+   "authors": [
+    "Batáry, P., Dicks, L. V., Kleijn, D. and Sutherland, W. J."
+   ],
+   "year": 2015,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "14) 松下京平 (2009)：農地・水・環境保全向上対策とソーシャル・キャピタル，農業経済研究，80 (4)，185-196.",
+   "authors": [
+    "松下京平"
+   ],
+   "year": 2009,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "15) 本田恭子・山下良平 (2010)：農地・水・環境保全向上対策への参加条件と地域ぐるみ共同活動の実状，農村計画学会誌，28 (special issue)，345-350.",
+   "authors": [
+    "本田恭子・山下良平"
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "16) 中嶋晋作・村上智明 (2016)：農地・水・環境保全向上対策の実施規定要因と地域農業への影響評価（高崎経済大学地域科学研究所編，『自由貿易下における農業・農村の再生』），日本経済評論社，東京，209-226.",
+   "authors": [
+    "中嶋晋作・村上智明"
+   ],
+   "year": 2016,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "17) 中田敢士・竹田麻里・中嶋康博 (2019)：多面的機能の発揮を目的とした組織活動の規定要因，農村計画学会誌，36 (special issue)，149-155.",
+   "authors": [
+    "中田敢士・竹田麻里・中嶋康博"
+   ],
+   "year": 2019,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "18) 高山太輔・中谷朋昭 (2014)：傾向スコアマッチング法による農地・水・環境保全向上対策のインパクト評価，農村計画学会誌，33 (3)，373-379.",
+   "authors": [
+    "高山太輔・中谷朋昭"
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "19) 小宮山碧・伊藤順一 (2017)：農地・水・環境保全向上対策の政策評価，農林業問題研究，53 (2)，72-83.",
+   "authors": [
+    "小宮山碧・伊藤順一"
+   ],
+   "year": 2017,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "20) 農林水産省 (2022) (参照 2023.1.16)：多面的機能支払交付金実施要綱（令和4年4月1日一部改正），（オンライン），入手先 <https://www.maff.go.jp/j/nousin/kanri/attach/pdf/tamen_siharai-72.pdf>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2022,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "21) 農林水産省 (2022) (参照 2023.1.16)：多面的機能支払交付金実施要綱（令和4年4月1日一部改正），（オンライン），入手先 <https://www.maff.go.jp/j/nousin/kanri/attach/pdf/tamen_siharai-74.pdf>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2022,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "22) 栗原伸一・柴田浩文・加藤恵里 (2019)：北海道酪農経営の離脱要因分析，農業経済研究，91 (2)，275-280.",
+   "authors": [
+    "栗原伸一・柴田浩文・加藤恵里"
+   ],
+   "year": 2019,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "23) R Core Team (2021) (参照 2023.1.16)：R：A Language and Environment for Statistical Computing. R Foundation for Statistical Computing, Vienna, Austria. 入手先 <https://www.R-project.org>",
+   "authors": [
+    "R Core Team"
+   ],
+   "year": 2021,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "24) 農林水産省 (2015) (参照 2023.6.5)：多面的機能支払交付金に関する活動地区事例，（オンライン），入手先 <https://www.maff.go.jp/j/nousin/kanri/attach/pdf/tamen_siharai-74.pdf>",
+   "authors": [
+    "農林水産省"
+   ],
+   "year": 2015,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "25) 守山拓弥・北澤大佑・田村孝浩 (2010)：西鬼怒川地区の事例に見る農村地域の環境保全へ果たす NPO 法人の役割，農業農村工学会誌，78 (10)，831-834.",
+   "authors": [
+    "守山拓弥・北澤大佑・田村孝浩"
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [
+  "科学研究費助成事業（課題番号：20H03087）"
+ ],
+ "software": [
+  "R version 4.1.1",
+  "MASS パッケージの StepAIC"
+ ],
+ "datasets": [
+  "多面的機能支払交付金 実施状況報告（令和元年度）",
+  "各都道府県作成の多面的機能支払交付金報告書 2019年データ（約2万活動組織）"
+ ],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "present",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "農地における生物多様性保全に取り組む活動組織の特徴"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "藤田 卓 $ ^{1*} $ 篠田 悠心 $ ^{2} $ 西澤 栄一郎 $ ^{3} $ 黒川 哲治 $ ^{4} $ 市田 知子 $ ^{5} $ 矢部 光保 $ ^{6} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "$ ^{1} $公益財団法人日本自然保護協会  $ ^{2} $国立研究開発法人国立環境研究所  $ ^{3} $法政大学経済学部  $ ^{4} $京都文教大学総合社会学部  $ ^{5} $明治大学農学部  $ ^{6} $九州大学大学院農学研究院"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 7,
+    "uid": "u7_1",
+    "kind": "quote",
+    "quote": "農村計画学会論文集　Vol. 4, No. 1 2024 年"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 7,
+    "uid": "u7_1",
+    "kind": "quote",
+    "quote": "Vol. 4, No. 1 2024 年"
+   }
+  ],
+  "卷": [
+   {
+    "page": 7,
+    "uid": "u7_1",
+    "kind": "quote",
+    "quote": "Vol. 4"
+   }
+  ],
+  "期": [
+   {
+    "page": 7,
+    "uid": "u7_1",
+    "kind": "quote",
+    "quote": "No. 1"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "57"
+   },
+   {
+    "page": 9,
+    "uid": "u9_5",
+    "kind": "quote",
+    "quote": "66"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "キーワード：多面的機能支払交付金，生物多様性保全，農地生態系，非農家の参加，NPO，ロジットモデル"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Abstract : This paper examines the relationship between characteristics of action groups receiving the Multifunctionality Payment Grants and the action groups' engagement in conservation activities for the rural environment, based on the nation-wide data consisting of 20,000 action groups in 2019."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "1. 目的"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "日本の農地生態系における生物多様性は，半世紀以上損失が続いていると指摘されている1<sup>）</sup>。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "生物多様性の損失を止め反転させるための緊急行動をとる」とする昆明・モントリオール生物多様性枠組が採択され2<sup>）</sup>"
+   },
+   {
+    "page": 2,
+    "uid": "u2_8",
+    "kind": "quote",
+    "quote": "これらの統計分析は全て R version 4.1.1 $ ^{23} $ を用いて行った。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 9,
+    "uid": "u9_2",
+    "kind": "quote",
+    "quote": "引用文献"
+   },
+   {
+    "page": 9,
+    "uid": "u9_3",
+    "kind": "quote",
+    "quote": "1) 環境省 生物多様性及び生態系サービスの総合評価に関する検討会 (2021) (参照 2023.1.16)：生物多様性及び生態系サービスの総合評価 2021，（オンライン），入手先 <https://www.env.go.jp/press/files/jp/115844.pdf>"
+   },
+   {
+    "page": 9,
+    "uid": "u9_3",
+    "kind": "quote",
+    "quote": "23) R Core Team (2021) (参照 2023.1.16)：R：A Language and Environment for Statistical Computing. R Foundation for Statistical Computing, Vienna, Austria. 入手先 <https://www.R-project.org>"
+   }
+  ],
+  "基金": [
+   {
+    "page": 8,
+    "uid": "u8_5",
+    "kind": "quote",
+    "quote": "本研究は，科学研究費助成事業（課題番号：20H03087）の成果の一部である。"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_8",
+    "kind": "quote",
+    "quote": "これらの統計分析は全て R version 4.1.1 $ ^{23} $ を用いて行った。モデル選択には，MASS パッケージ内の StepAIC を用いた。"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "quote",
+    "quote": "データには，各都道府県が作成した多面的機能支払交付金報告書の 2019 年のデータを統合したものを用いた。"
+   },
+   {
+    "page": 8,
+    "uid": "u8_5",
+    "kind": "quote",
+    "quote": "多面的機能支払交付金 実施状況報告（令和元年度）のデータは農林水産省から提供いただいた。"
+   }
+  ]
+ },
+ "notes": [
+  "数据集是本篇的核心正例：分析数据为各都道府県作成の多面的機能支払交付金報告書 2019 年数据统合（约 2 万活动组织），另由農林水産省提供「実施状況報告（令和元年度）」，属行政统计调查数据，非自采问卷",
+  "软件判 present 依据方法段「これらの統計分析は全て R version 4.1.1 を用いて行った。モデル選択には，MASS パッケージ内の StepAIC を用いた」，是明确的分析使用语句；R 也出现在文献 23（R Core Team 2021）佐证",
+  "基金為科学研究費助成事業（課題番号 20H03087），与数据集提供致谢同段但分开取值；日文题名副题「多面的機能支払交付金の全国データを用いた分析から」未并入 title 主值",
+  "刊名与卷期页取自 p7/p9 页脚「農村計画学会論文集 Vol. 4, No. 1 2024 年」，页码 57（p0）至 66（p9）；摘要仅英文一段，abstract_en 记 null 避免重复"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+ "zone": "A",
+ "document_type": "multi_abstract",
+ "title": "高分解能用X線スペクトル分光装置の開発とその評価",
+ "title_en": "Development and Evaluation of a High Resolution x-ray Spectrometer",
+ "authors": ["柘尾 達紀", "半田 克己", "上田 智康", "大澤 登", "表 和彦", "伊藤 嘉昭", "福島 整", "庄司 孝", "吉門 進三", "元山 宗之"],
+ "affiliations": ["けいはんな KFPT", "リガク", "京大化研", "物質・材料研究機構", "理学電機工業", "同志社大工", "兵庫県立大学産学連携センター"],
+ "journal": null,
+ "journal_en": "The Physical Society of Japan (JPS)",
+ "year": null,
+ "volume": null,
+ "issue": null,
+ "pages_range": "176",
+ "keywords": [],
+ "abstract": "一般に蛍光 X 線スペクトルにあらわれる化学状態の影響（化学シフトや半値幅など）や微細構造を観測するためには高い分解能を持った分光系が必要である。そのため、一結晶分光器では十分な分解能を実現することは容易ではなく、二結晶分光器のような高い分解能を持つ分光器が用いられることが多い。実際に二結晶分光器を用いることにより多くの化学シフトや微細構造が観測可能である。しかし、化学結合効果や微細構造の中にはより高い分解能での測定を必要とする場合もあり、少しでも分解能の高い分光器を開発することは重要な意義を持つ。",
+ "abstract_en": null,
+ "body_excerpt": "今回我々は2個のチャネルカット結晶を二結晶分光器のように（++）配置で置く四結晶分光器の開発を行った。この分光器において蛍光X線はチャネルカット結晶で複数回反射するため、二結晶分光器で分光器の分解能を決める大きな要素である結晶のロッキングカーブの幅を小さくすることができる。",
+ "citation_spans": [],
+ "references": [
+  {"raw": "Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)", "authors": ["Y. Kurita", "T. Morinari"], "year": null, "title": "arXiv:0704.1096 (cond-mat.other)", "journal": "arXiv", "volume": null, "issue": null, "pages": null, "doi": null}
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
+  "出版年": "unknown", "卷": "unknown", "期": "unknown", "页码": "present",
+  "关键词": "absent_in_source", "摘要": "present", "正文": "present",
+  "引文句": "absent_in_source", "参考文献": "present", "基金": "absent_in_source",
+  "软件": "absent_in_source", "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [{"page": 0, "uid": "u0_1", "kind": "quote", "quote": "22pRF-7\n高分解能用 X 線スペクトル分光装置の開発とその評価"}],
+  "作者": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "柘尾 達紀、半田 克己  ^{B} 、上田 智康  ^{A} 、大澤 登  ^{A} 、表 和彦  ^{A}"}],
+  "机构": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "けいはんな KFPT, リガク  ^{A} , 京大化研  ^{B} , 物質・材料研究機構  ^{C} , 理学電機工業  ^{D} , 同志社大工  ^{E} , 兵庫県立大学産学連携センター  ^{F}"}],
+  "期刊": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "The Physical Society of Japan (JPS)"}],
+  "页码": [{"page": 0, "uid": "u0_19", "kind": "quote", "quote": "176"}],
+  "关键词": [{"page": 0, "uid": "u0_4", "kind": "counter", "quote": "We investigate the dynamics of a Bose-Einstein condensate initially prepared in a superposition of momentum eigenstates of a pulsed optical lattice.",
+            "how": "本页 4 件讲演（22pRF-7 / 22pRG-1 / 22pRG-2 / 22pRG-3）逐块扫描，均无「キーワード/Keywords/索引用語」行；讲演番号下直接是题名与要旨本文，页脚仅页码 176 与 NII 电子化标识"}],
+  "摘要": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "一般に蛍光 X 線スペクトルにあらわれる化学状態の影響（化学シフトや半値幅など）や微細構造を観測するためには高い分解能を持った分光系が必要である。"}],
+  "正文": [{"page": 0, "uid": "u0_7", "kind": "quote", "quote": "今回我々は2個のチャネルカット結晶を二結晶分光器のように（++）配置で置く四結晶分光器の開発を行った。"},
+           {"page": 0, "uid": "u0_8", "kind": "quote", "quote": "さらに、開発した分光器を評価するため CuKα スペクトルの測定を行った。"}],
+  "引文句": [{"page": 0, "uid": "u0_7", "kind": "counter", "quote": "今回我々は2個のチャネルカット結晶を二結晶分光器のように（++）配置で置く四結晶分光器の開発を行った。",
+            "how": "全页 4 件讲演本文扫描：无 [1] / ^{1)} / （著者 年） 形式的引文标记，亦无脚注区；唯一的文献表示是 22pRG-2 的「Reference:」行，按规范计入参考文献类，不重复计为引文句"}],
+  "参考文献": [{"page": 0, "uid": "u0_18", "kind": "quote", "quote": "Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)"}],
+  "基金": [{"page": 0, "uid": "u0_19", "kind": "counter", "quote": "176",
+           "how": "全页 21 块扫描无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态；会议讲演要旨页无谢辞段，页脚仅「NII-Electronic Library Service」与页码 176"}],
+  "软件": [{"page": 0, "uid": "u0_8", "kind": "counter", "quote": "検出器にはシンチレーション検出器を用い、雰囲気は大気で行った。",
+           "how": "4 件讲演的実験记述均为分光器/検出器/光学系，无数据处理与统计软件；全页无 R/SPSS/SAS/MATLAB/Python/ImageJ 等名称"}],
+  "数据集": [{"page": 0, "uid": "u0_19", "kind": "counter", "quote": "176",
+           "how": "全页无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集引用；测得的 CuKα スペクトル为本文自测数据"}]
+ },
+ "notes": [
+  "document_type=multi_abstract：本页是 1 页内并列 4 件講演要旨（22pRF-7 高分解能用X線分光器 / 22pRG-1 BEC in pulsed optical lattices / 22pRG-2 粒子生成 / 22pRG-3 蒸発冷却）。16 类按篇级取第 1 件（22pRF-7，u0_1+u0_3）为值，其余 3 件的题名/作者/要旨未入值字段。",
+  "出版年/卷/期判 unknown：本页页眉只有「The Physical Society of Japan (JPS)」，页脚只有「NII-Electronic Library Service」与页码 176，全页无卷号、号数、西历年任一字样（会议開催年不在页面上），三件均无原文反证可依，故不判 absent。",
+  "期刊仅有页眉的学会名「The Physical Society of Japan (JPS)」，日文正式刊名（日本物理学会講演概要集）本页未印出，故 journal 记 null、journal_en 取该页眉串。",
+  "22pRF-7 有日文要旨（u0_3 末段）而无独立英文要旨，abstract_en 记 null；英文题名与日文题名同块，作 title_en。引文句为 0：唯一的「Reference:」行已计入参考文献。"
+ ]
+}

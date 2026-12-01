@@ -1,0 +1,485 @@
+{
+ "doc": "01979_tak_46_4_46_KJ00005709359",
+ "zone": "B",
+ "document_type": "article",
+ "title": "画像オブジェクトに基づく高分解能衛星画像での土地被覆分類手法の検討",
+ "title_en": "Land Cover Classification Based on Image Objects for High Resolution Satellite Image",
+ "authors": [
+  "越智士郎"
+ ],
+ "affiliations": [
+  "近畿大学農学研究科"
+ ],
+ "journal": "東南アジア研究",
+ "journal_en": null,
+ "year": 2009,
+ "volume": "46",
+ "issue": "4",
+ "pages_range": "578-592",
+ "keywords": {
+  "keywords": [
+   "土地利用",
+   "土地被覆",
+   "リモートセンシング",
+   "高分解能衛星画像",
+   "イコノス画像",
+   "オブジェクト指向分類"
+  ]
+ },
+ "abstract": null,
+ "abstract_en": "Land use is basic information in regional and rural studies, and remote sensing (RS) is a useful tool for understanding land use and land cover (LULC). High resolution satellite images (HRSI) such as IKONOS and QuickBird have been used in LULC studies for about a decade, and they are now popular among RS professionals and nonprofessionals alike. However, classification methods are not standardized for HRSI, whereas supervised/unsupervised classification is commonly applied for middle-resolution satellite images such as Landsat.",
+ "body_excerpt": "1972年に米国で Landsat 1 号機（通称 ERTS 衛星）が打ち上げられて以来、土地利用・土地被覆分類は衛星リモートセンシング研究の大きな一つのテーマである。",
+ "citation_spans": {
+  "citation_spans": [
+   "［鎌形 他 2006］",
+   "［臼田 他 2005］",
+   "[長澤 他 1998; 内山 他 2006]",
+   "[Kanazawa et al. 2006]",
+   "竹田他 [2007]",
+   "[Van der Sande et al. 2003; Guindon et al. 2004; Wang et al. 2004; 鎌形 他 2006; 小阪 他 2007]",
+   "大西 他2005］",
+   "小阪 他［2007］",
+   "[Definiens 2003］",
+   "[高木・下田 2004]"
+  ]
+ },
+ "references": {
+  "references": [
+   {
+    "raw": "Blaschke, T.; and Hay, G.J. 2001. Object-oriented Image Analysis and Scale Space: Theory and Methods for Modeling and Evaluating Multiscale Landscape Structure. *International Archives of Photogrammetry and Remote Sensing* 34: 22-29.",
+    "title": "Object-oriented Image Analysis and Scale Space: Theory and Methods for Modeling and Evaluating Multiscale Landscape Structure",
+    "authors": [
+     "Blaschke, T.",
+     "Hay, G.J."
+    ],
+    "year": 2001,
+    "journal": "International Archives of Photogrammetry and Remote Sensing",
+    "volume": "34",
+    "issue": null,
+    "pages": "22-29",
+    "doi": null
+   },
+   {
+    "raw": "Definiens Imaging GmbH. 2003. *eCognition User Guide 3*. Germany.",
+    "title": "eCognition User Guide 3",
+    "authors": [
+     "Definiens Imaging GmbH"
+    ],
+    "year": 2003,
+    "journal": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null
+   },
+   {
+    "raw": "Guindon, B.; Zhang, Y.; and Dillabaugh, C. 2004. Landsat Urban Mapping Based on a Combined Spectral-spatial Methodology. *Remote Sensing of Environment* 92: 218-232.",
+    "title": "Landsat Urban Mapping Based on a Combined Spectral-spatial Methodology",
+    "authors": [
+     "Guindon, B.",
+     "Zhang, Y.",
+     "Dillabaugh, C."
+    ],
+    "year": 2004,
+    "journal": "Remote Sensing of Environment",
+    "volume": "92",
+    "issue": null,
+    "pages": "218-232",
+    "doi": null
+   },
+   {
+    "raw": "鎌形哲稔; 原 慶太郎; 森 大他. 2006. 「高分解能衛星データのオブジェクト指向分類による植生図作成手法の提案」『写真測量とリモートセンシング』45(1): 43-49.",
+    "title": "高分解能衛星データのオブジェクト指向分類による植生図作成手法の提案",
+    "authors": [
+     "鎌形哲稔",
+     "原 慶太郎",
+     "森 大他"
+    ],
+    "year": 2006,
+    "journal": "写真測量とリモートセンシング",
+    "volume": "45",
+    "issue": "1",
+    "pages": "43-49",
+    "doi": null
+   },
+   {
+    "raw": "Kanazawa, H.; Hoshikawa, K.; and Nawata, E. 2006. The Changes in Land Use and Agricultural Systems of Karen People in North Thailand. *Tropical Agriculture and Development* 50(3): 133-141.",
+    "title": "The Changes in Land Use and Agricultural Systems of Karen People in North Thailand",
+    "authors": [
+     "Kanazawa, H.",
+     "Hoshikawa, K.",
+     "Nawata, E."
+    ],
+    "year": 2006,
+    "journal": "Tropical Agriculture and Development",
+    "volume": "50",
+    "issue": "3",
+    "pages": "133-141",
+    "doi": null
+   },
+   {
+    "raw": "小阪尚子; 秋山 倖; 蔡 斌; 小島利治. 2007. 「高分解能衛星画像のテクスチャ特徴量とスペクトル特徴量を用いたオブジェクト指向型林分タイプ分類」『写真測量とリモートセンシング』46(2): 27-36.",
+    "title": "高分解能衛星画像のテクスチャ特徴量とスペクトル特徴量を用いたオブジェクト指向型林分タイプ分類",
+    "authors": [
+     "小阪尚子",
+     "秋山 倖",
+     "蔡 斌",
+     "小島利治"
+    ],
+    "year": 2007,
+    "journal": "写真測量とリモートセンシング",
+    "volume": "46",
+    "issue": "2",
+    "pages": "27-36",
+    "doi": null
+   },
+   {
+    "raw": "長澤良太; アワード・キショール・サー; 山下 恵. 1998. 「時系列高分解能衛星画像を用いたラオス北部の焼畑モニタリング」『写真測量とリモートセンシング』37(5): 13-22.",
+    "title": "時系列高分解能衛星画像を用いたラオス北部の焼畑モニタリング",
+    "authors": [
+     "長澤良太",
+     "アワード・キショール・サー",
+     "山下 恵"
+    ],
+    "year": 1998,
+    "journal": "写真測量とリモートセンシング",
+    "volume": "37",
+    "issue": "5",
+    "pages": "13-22",
+    "doi": null
+   },
+   {
+    "raw": "大西紀子; 村上拓彦; 溝上展也; 吉田茂次郎. 2005. 「オブジェクトベース画像分類による林相区分」『九州森林研究』58: 131-134.",
+    "title": "オブジェクトベース画像分類による林相区分",
+    "authors": [
+     "大西紀子",
+     "村上拓彦",
+     "溝上展也",
+     "吉田茂次郎"
+    ],
+    "year": 2005,
+    "journal": "九州森林研究",
+    "volume": "58",
+    "issue": null,
+    "pages": "131-134",
+    "doi": null
+   },
+   {
+    "raw": "Stuckens, J.; Coppin, P.R.; and Bauer, M.E. 2000. Integrating Contextual Information with Per-pixel Classification for Improved Land Cover Classification. *Remote Sensing and Environment* 71: 282-296.",
+    "title": "Integrating Contextual Information with Per-pixel Classification for Improved Land Cover Classification",
+    "authors": [
+     "Stuckens, J.",
+     "Coppin, P.R.",
+     "Bauer, M.E."
+    ],
+    "year": 2000,
+    "journal": "Remote Sensing and Environment",
+    "volume": "71",
+    "issue": null,
+    "pages": "282-296",
+    "doi": null
+   },
+   {
+    "raw": "高木幹雄; 下田陽久(監修). 2004. 『新編画像解析ハンドブック』東京大学出版会.",
+    "title": "新編画像解析ハンドブック",
+    "authors": [
+     "高木幹雄",
+     "下田陽久"
+    ],
+    "year": 2004,
+    "journal": "東京大学出版会",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null
+   },
+   {
+    "raw": "竹田晋也; 鈴木玲治; フラマウンテイン. 2007. 「ミャンマー・バゴー山地におけるカレン焼畑土地利用の地図化」『東南アジア研究』45(3): 334-342.",
+    "title": "ミャンマー・バゴー山地におけるカレン焼畑土地利用の地図化",
+    "authors": [
+     "竹田晋也",
+     "鈴木玲治",
+     "フラマウンテイン"
+    ],
+    "year": 2007,
+    "journal": "東南アジア研究",
+    "volume": "45",
+    "issue": "3",
+    "pages": "334-342",
+    "doi": null
+   },
+   {
+    "raw": "Tilton, J.C.; and Lawrence, W.T. 2000. Interactive Analysis of Hierarchical Image Segmentation. In *Proceeding of the IGARSS*, pp. 733-735.",
+    "title": "Interactive Analysis of Hierarchical Image Segmentation",
+    "authors": [
+     "Tilton, J.C.",
+     "Lawrence, W.T."
+    ],
+    "year": 2000,
+    "journal": "Proceeding of the IGARSS",
+    "volume": null,
+    "issue": null,
+    "pages": "733-735",
+    "doi": null
+   },
+   {
+    "raw": "内山陽子; 小林慎太郎. 2006. 「タンザニア南西部ムボジ県における木炭生産と土地利用変化」『農村計画学会誌25巻論文特集号』2006年12月: 521-526.",
+    "title": "タンザニア南西部ムボジ県における木炭生産と土地利用変化",
+    "authors": [
+     "内山陽子",
+     "小林慎太郎"
+    ],
+    "year": 2006,
+    "journal": "農村計画学会誌25巻論文特集号",
+    "volume": null,
+    "issue": null,
+    "pages": "521-526",
+    "doi": null
+   },
+   {
+    "raw": "臼田裕一郎; 田口 仁; 渡部展也; 李 雲慶; 福井弘道. 2005. 「オブジェクト指向土地分類のための領域成長法による画像分割の最適化」『写真測量とリモートセンシング』44(1): 36-43.",
+    "title": "オブジェクト指向土地分類のための領域成長法による画像分割の最適化",
+    "authors": [
+     "臼田裕一郎",
+     "田口 仁",
+     "渡部展也",
+     "李 雲慶",
+     "福井弘道"
+    ],
+    "year": 2005,
+    "journal": "写真測量とリモートセンシング",
+    "volume": "44",
+    "issue": "1",
+    "pages": "36-43",
+    "doi": null
+   },
+   {
+    "raw": "Van der Sande, C.J.; de Jong, S.M.; and de Roo, A.P.J. 2003. A Segmentation and Classification Approach of IKONOS-2 Imagery for Land Cover Mapping to Assist Flood Risk and Flood Damage Assessment. *International Journal of Applied Earth Observation and Geoinformation* 4: 217-229.",
+    "title": "A Segmentation and Classification Approach of IKONOS-2 Imagery for Land Cover Mapping to Assist Flood Risk and Flood Damage Assessment",
+    "authors": [
+     "Van der Sande, C.J.",
+     "de Jong, S.M.",
+     "de Roo, A.P.J."
+    ],
+    "year": 2003,
+    "journal": "International Journal of Applied Earth Observation and Geoinformation",
+    "volume": "4",
+    "issue": null,
+    "pages": "217-229",
+    "doi": null
+   },
+   {
+    "raw": "Wang, L.; Sousa, W.P.; and Gong, P. 2004. Integration of Object-oriented and Pixel-based Classification for Mapping Mangroves with IKONOS Imagery. *International Journal of Remote Sensing* 25: 5655-5668.",
+    "title": "Integration of Object-oriented and Pixel-based Classification for Mapping Mangroves with IKONOS Imagery",
+    "authors": [
+     "Wang, L.",
+     "Sousa, W.P.",
+     "Gong, P."
+    ],
+    "year": 2004,
+    "journal": "International Journal of Remote Sensing",
+    "volume": "25",
+    "issue": null,
+    "pages": "5655-5668",
+    "doi": null
+   }
+  ]
+ },
+ "funding": [],
+ "software": {
+  "software": [
+   "Definiens（旧称 eCognition）"
+  ]
+ },
+ "datasets": {
+  "datasets": [
+   "IKONOS パンシャープン画像"
+  ]
+ },
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "present",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "画像オブジェクトに基づく高分解能衛星画像での\n土地被覆分類手法の検討"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "越 智 士 郎*"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Осни Shiro $ ^{*} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "* 近畿大学農学研究科"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "東南アジア研究 46巻4号 2009年 3月"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "46巻4号 2009年 3月"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "46巻4号"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "46巻4号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "578"
+   },
+   {
+    "page": 14,
+    "uid": "u14_4",
+    "kind": "quote",
+    "quote": "592"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "キーワード：土地利用，土地被覆，リモートセンシング，高分解能衛星画像，イコノス画像，オブジェクト指向分類"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Land use is basic information in regional and rural studies, and remote sensing (RS) is a useful tool for understanding land use and land cover (LULC)."
+   }
+  ],
+  "正文": [
+   {
+    "page": 1,
+    "uid": "u1_2",
+    "kind": "quote",
+    "quote": "I は じ め に"
+   },
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "quote",
+    "quote": "1972年に米国で Landsat 1 号機（通称 ERTS 衛星）が打ち上げられて以来、土地利用・土地被覆分類は衛星リモートセンシング研究の大きな一つのテーマである。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 3,
+    "uid": "u3_7",
+    "kind": "quote",
+    "quote": "オブジェクト指向（土地被覆）分類と呼ばれる手法が注目されている [Stuckens et al. 2000; Tilton and Lawrence 2000; Blaschke et al. 2001; 白田 他 2005]"
+   },
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "quote",
+    "quote": "Landsat などの中分解能衛星画像は、主として広範囲の流域・地域スケールの研究に用いられ [長澤 他 1998; 内山 他 2006]"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 14,
+    "uid": "u14_2",
+    "kind": "quote",
+    "quote": "参 考 文 献"
+   },
+   {
+    "page": 14,
+    "uid": "u14_3",
+    "kind": "quote",
+    "quote": "Blaschke, T.; and Hay, G.J. 2001. Object-oriented Image Analysis and Scale Space: Theory and Methods for Modeling and Evaluating Multiscale Landscape Structure."
+   }
+  ],
+  "基金": [
+   {
+    "page": 14,
+    "uid": "u14_2",
+    "kind": "counter",
+    "quote": "参 考 文 献",
+    "how": "15 页全文扫描：正文止于 p13「ま と め」，p14 直接进入参考文献，无謝辞段；全文无「科研費／科学研究費／JSPS／KAKENHI／課題番号／助成／Grants-in-Aid」任一形态，首页脚注只有作者所属与 e-mail"
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_7",
+    "kind": "quote",
+    "quote": "オブジェクト指向分類を実装するソフトウェアとしては，ドイツ DEFINIENS 社の Definiens（旧称 eCognition）が代表的であり"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 4,
+    "uid": "u4_6",
+    "kind": "quote",
+    "quote": "今回分析に利用したのは 2005年 6 月21日に撮影された IKONOS"
+   }
+  ]
+ },
+ "notes": [
+  "题名在首页 OCR 被断成两行(u0_2)，按原文拼接；作者「越 智 士 郎」OCR 逐字加空格，拼回「越智士郎」，英文名 u0_5 为误识形态「Осни Shiro」照原文引用但值取和文",
+  "机构取自首页脚注「* 近畿大学農学研究科」；脚注后半的 Department of Environmental Management 与地址(327-204 Nakamachi Nara)按规范不并入机构名",
+  "关键词和英双份：値取和文「土地利用，土地被覆，…，オブジェクト指向分類」六项；英文 Keywords 行(land use, land cover, remote sensing, high resolution satellite image, IKONOS, object-oriented classification)未重复录入",
+  "软件 Definiens(旧称 eCognition)在 p3 只作代表性软件介绍，p12:u12_5 明确「Definiens ソフトウェアを用いて SP…を発生させた」，属分析用软件故判 present；数据集正面证据来自 p4:u4_6 的具体 IKONOS 影像(拍摄日/尺寸/覆盖范围)",
+  "2026-12-01 仲裁：数据集（present）p4:u4_6「今回分析に利用したのは 2005年 6 月21日に撮影された IKONOS パンシャープン画像（1,000×1,000ピクセル: 約 1km×1km）で」；B「IKONOS パンシャープン画像」为原文真子串，A 的「（2005年6月21日撮影，1,000×1,000ピクセル）」是把原文改写成括注、非原样"
+ ]
+}

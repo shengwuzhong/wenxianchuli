@@ -1,0 +1,275 @@
+{
+ "doc": "00340_ieejeiss_123_3_123_3_623",
+ "zone": "B",
+ "document_type": "article",
+ "title": "A Ring-Type SC DC-DC Converter with Series-Connected Capacitors",
+ "title_en": null,
+ "authors": [
+  "Kei Eguchi",
+  "Toru Tabata",
+  "Hongbing Zhu",
+  "Fumio Ueno",
+  "Takahiro Inoue"
+ ],
+ "affiliations": [
+  "Kumamoto National College of Technology",
+  "Hiroshima Kokusai Gakuin University",
+  "Sojo University",
+  "Kumamoto University"
+ ],
+ "journal": "電学論C",
+ "journal_en": "IEEJ Trans. EIS",
+ "year": 2003,
+ "volume": "123",
+ "issue": "3",
+ "pages_range": "623-624",
+ "keywords": [
+  "DC-DC converters, switched-capacitor circuits, inductor-less circuits, discrete-time circuits"
+ ],
+ "abstract": "A ring-type SC DC-DC converter with series-connected capacitors is proposed in this paper. The series-connected capacitors in a ring-connection enable us to convert an input voltage at short step-up/step-down interval. Hence, the proposed circuit can provide more various types of output-voltages than conventional converters. Concerning the proposed DC-DC converter, SPICE simulations are performed to investigate the characteristics of the circuit. The SPICE simulations show that 1. the proposed circuit can realize shorter step-up/step-down interval than the conventional ring-type power converter and 2. the efficiency is more than  95\\% when the output load  \\mathrm{R_o} = 1k\\Omega.",
+ "abstract_en": null,
+ "body_excerpt": "A power converter is one of the most important building blocks for mobile equipments. Recently, the power conversion circuits using switched-capacitor (SC) techniques attract many researchers' attention since they require no magnetic elements.",
+ "citation_spans": [
+  "[1]",
+  "[2]",
+  "^{\\dagger}"
+ ],
+ "references": [
+  {
+   "raw": "(1) H.San, H.Kobayashi, T.Myono, T. Iijima, and N. Kuroiwa: \"Highly-efficient low-voltage-operation charge pump circuits using bootstrapped gate transfer switches\", T. IEE Japan, Vol.120-C, No.10, pp.1339-1345 (2000-10)",
+   "authors": [
+    "H.San",
+    "H.Kobayashi",
+    "T.Myono",
+    "T. Iijima",
+    "N. Kuroiwa"
+   ],
+   "year": 2000,
+   "title": "Highly-efficient low-voltage-operation charge pump circuits using bootstrapped gate transfer switches",
+   "journal": "T. IEE Japan",
+   "volume": "120-C",
+   "issue": "10",
+   "pages": "1339-1345",
+   "doi": null
+  },
+  {
+   "raw": "(2) N.Hara, I.Oota, I.Harada, and F.Ueno: \"Programmable ring type switched-capacitor DC-DC converters,\" T. IEE Japan, Vol.J82-C-II, No.2, pp.56-68 (1999-2)",
+   "authors": [
+    "N.Hara",
+    "I.Oota",
+    "I.Harada",
+    "F.Ueno"
+   ],
+   "year": 1999,
+   "title": "Programmable ring type switched-capacitor DC-DC converters",
+   "journal": "T. IEE Japan",
+   "volume": "J82-C-II",
+   "issue": "2",
+   "pages": "56-68",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [
+  "SPICE"
+ ],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "present",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "A Ring-Type SC DC-DC Converter with Series-Connected Capacitors"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Kei Eguchi* Member Toru Tabata* Non-member\nHongbing Zhu** Member Fumio Ueno*** Member\nTakahiro Inoue**** Member"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "*Kumamoto National College of Technology"
+   },
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "*** Sojo University"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "電学論 C, 123 卷 3 号, 2003 年"
+   },
+   {
+    "page": 1,
+    "uid": "u1_15",
+    "kind": "quote",
+    "quote": "IEEJ Trans. EIS, Vol.123, No.3, 2003"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "2003 年"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "123 卷"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "3 号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "quote",
+    "quote": "623"
+   },
+   {
+    "page": 1,
+    "uid": "u1_14",
+    "kind": "quote",
+    "quote": "624"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Keywords: DC-DC converters, switched-capacitor circuits, inductor-less circuits, discrete-time circuits"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "A ring-type SC DC-DC converter with series-connected capacitors is proposed in this paper."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "A power converter is one of the most important building blocks for mobile equipments."
+   },
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "2. Circuit Structure"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "For example, San et al. realized a Dickson-type DC-DC converter with bootstrap circuits [1] and Hara et al proposed a ring-type DC-DC converter [2]."
+   },
+   {
+    "page": 1,
+    "uid": "u1_9",
+    "kind": "quote",
+    "quote": "The SPICE simulations for the conventional circuit were performed under the conditions that"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_12",
+    "kind": "quote",
+    "quote": "References"
+   },
+   {
+    "page": 1,
+    "uid": "u1_13",
+    "kind": "quote",
+    "quote": "(1) H.San, H.Kobayashi, T.Myono, T. Iijima, and N. Kuroiwa: \"Highly-efficient low-voltage-operation charge pump circuits using bootstrapped gate transfer switches\""
+   },
+   {
+    "page": 1,
+    "uid": "u1_13",
+    "kind": "quote",
+    "quote": "(2) N.Hara, I.Oota, I.Harada, and F.Ueno: \"Programmable ring type switched-capacitor DC-DC converters,\""
+   }
+  ],
+  "基金": [
+   {
+    "page": 1,
+    "uid": "u1_11",
+    "kind": "counter",
+    "quote": "(Manuscript received June 27, 2002, revised October 25, 2002)",
+    "how": "全文 2 页无谢辞段、无基金声明；文末仅有投稿受付/改订日「Manuscript received June 27, 2002, revised October 25, 2002」；首页脚注 u0_12 全为四家机构名称与地址；无科研費/JSPS/KAKENHI/助成/Grants 形态"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Concerning the proposed DC-DC converter, SPICE simulations are performed to investigate the characteristics of the circuit."
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_15",
+    "kind": "counter",
+    "quote": "IEEJ Trans. EIS, Vol.123, No.3, 2003",
+    "how": "全文 2 页无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等数据集；仿真参数（Vin、Ro、T、C 等）为本文自行设定，未引用外部数据集"
+   }
+  ]
+ },
+ "notes": [
+  "本稿は英文のみの Letter（全 2 页）。和文標題は存在しないため、title に英文標題を収め、title_en は null とした（title_en のみだと値フィールドが空になり機械判定で弾かれるため） 同様に要旨も英文のみのため abstract に収め、abstract_en は null とした",
+  "著者行は「Kei Eguchi* Member Toru Tabata* Non-member」のように肩書き（Member/Non-member）が氏名間に混在する。値は氏名のみを採り、Member 等は除去した",
+  "機関は脚注 u0_12 の *／**／***／***** 対応で 4 件。OCR 上 **** が ***** と誤記されているが所属は Kumamoto University で確定",
+  "卷・号・頁は頁ヘッダ「電学論 C, 123 卷 3 号, 2003 年」と頁フッタ「IEEJ Trans. EIS, Vol.123, No.3, 2003」、頁番号 623/624 の三系統で一致"
+ ]
+}

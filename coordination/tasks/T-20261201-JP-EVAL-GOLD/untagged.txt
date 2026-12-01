@@ -1,6 +1,10 @@
 # T-20261201-JP-EVAL-GOLD 未标注篇清单（留作后续增量，本轮不标）
 # 抽样 703 篇，已标 295 篇，未标 408 篇；生成于 2026-12-01T14:29:21
 # 格式: <zone>	<doc>	<document_type>	<分层原因>
+# 附注（2026-12-01 整改 P1-6）：
+#   · 00207_jfsc_130_0_130_628 整页纯白（OCR 全文 16 字符），已标但 16 类全 unknown，
+#     不洗成 absent、不剔除，保留在 gold 内作为「整页无效」的控制样本。
+#   · 00057_jjca1963_43_2_43_2_AP3 文件名与内容不符，已标 anomaly=filename_mismatch，同样保留。
 A	01305_jaee_25_12_25_12_92	article	比例分层:article×other
 A	01313_circj_69_4_69_4_427	article	比例分层:article×other
 A	01317_jpsgaiyo_63.2.4_0_63.2.4_642_1	multi_abstract	比例分层:multi_abstract×日本物理学会講演概要集

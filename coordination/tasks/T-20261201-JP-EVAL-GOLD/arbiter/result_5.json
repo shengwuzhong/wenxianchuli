@@ -1,0 +1,295 @@
+[
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "标题",
+  "verdict": "present",
+  "value": "再帰励起による超自然幅分光： $ ^{85} $Rb 原子",
+  "escalation": false,
+  "note": "p0:u0_16「27aZE-1 再帰励起による超自然幅分光： $ ^{85} $Rb 原子」逐字命中。doc 尾码 _4 = 该页第 4 篇（同页 4 篇 27aYN-11/12/13、27aZE-1，见 u0_1/u0_2/u0_15/u0_16），A 与本篇题名一致（仅把上标 ^{85} 写成 85，§4.3 同形；此处保留原文标记）；B 取的是同页第 1 篇 27aYN-11 的题名（u0_1「27aYN-11 Entanglement Concentration with Incomparable States」），非本篇。"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "作者",
+  "verdict": "present",
+  "value": [
+   "中山和之",
+   "御園雅俊",
+   "三井隆久",
+   "河本敏郎",
+   "福田行男",
+   "國友正和"
+  ],
+  "escalation": false,
+  "note": "p0:u0_18「中山和之，御園雅俊 ^{A} ，三井隆久 ^{B} ，河本敏郎 ^{A} ，福田行男 ^{A} ，國友正和 ^{A}」6 人逐字命中，机构上标已按 §3 剥除。B 多出的 5 人（森越文明、Mio Murao、Vlatko Vedral、根本香絵、ムンロ ウィリアム）出自同页 27aYN-11/27aYN-13（u0_3、u0_17），不属本篇。"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "机构",
+  "verdict": "present",
+  "value": [
+   "神戸大自然科学",
+   "神戸大理",
+   "慶応大医"
+  ],
+  "escalation": false,
+  "note": "p0:u0_18「神戸大自然科学，神戸大理 ^{A} ，慶応大医 ^{B}」，按 §4.1 逐条拆为 3 条。B 保留「神戸大自然科学，神戸大理」连写（违反 §4.1），且混入他篇的 NTT/RIKEN/Blackett/ウェールズ大学/HP 研（u0_4、u0_17）。"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": "我々は、原子系の応答を同じ原子系に繰り返し入力することにより、スペクトル幅が狭くなる再帰励起分光法の研究を行っている。これは、多段階に接続された原子系の出力のスペクトル幅が、原子系の応答が最大となる周波数を中心として、自然幅に制限されることなく狭くなっていくことを利用したものである。",
+   "abstract_en": null
+  },
+  "escalation": false,
+  "note": "p0:u0_18 末段逐字命中，即 27aZE-1 的要旨段（全 117 字，<600 不截断）。B 的日文摘要「2つの部分系から構成される純粋状態の…」（u0_3）属同页 27aYN-11，其 abstract_en 亦取自 27aYN-12（u0_6），均非本篇。"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "正文",
+  "verdict": "present",
+  "value": "本分光法をRb原子に適用して励起状態の超微細構造単位間の共鳴周波数を測定し、超微細構造定数を精密に決定することを試みている。前回まで $ ^{87} $Rb原子の $ D_{2} $線の励起状態の超微細構造分裂信号に対して再帰励起分光を行い、超微細構造定数を精度良く求めた。今回は、同位体である $ ^{35} $Rb原子の $ D_{2} $線の超微細構造単位間の共鳴周波数を高精度で測定することを試みている。\n実験では、まずパルス状のレーザー光を用いて Rb 原子 $D_2$ 線を励起する。励起状態の副準位間に生じたコヒーレンス (量子ビート) をプローブ光によって測定する。次に、この応答波形を任意波形発生器に転送し、次段の励起光としてレーザー光を強度変調する。この操作を多数回繰り返した後に得られる波形に対してフーリエ解析を行った。\n16 回の再帰励起分光によって得られた超微細構造準位 F=2 と F=3 の間の超微細構造分裂信号の波形を図 1 に示す。図 2 にそのパワースペクトルを自然幅を持つローレンツ曲線と合わせて示す。",
+  "escalation": false,
+  "note": "正文首字符在 p0:u0_19「本分光法をRb原子に適用して励起状態の超微細構造単位間の共鳴周波数を測定し…」；A 从 u0_20「実験では、まずパルス状の…」起，跳过 u0_19（违反 §4.2 起点规则）；B 的段落出于同页 27aYN-11（u0_10）。按 §4.2 自 u0_19 起连录 u0_20/u0_21，共 470 字，未截断。"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "[1]",
+   "[2]",
+   "[4]"
+  ],
+  "escalation": false,
+  "note": "本篇（27aZE-1）正文内引文标记：p0:u0_8「…示された[1]」、p0:u0_9「…示された[2]」、p0:u0_11「…bound entangled state [4]」。A 判 absent 与 u0_8 的 [1] 直接矛盾；B 的 [3] 出自同页 27aYN-12（u0_6「remote information concentration [3]」），非本篇，故剔除。"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "参考文献",
+  "verdict": "absent_in_source",
+  "value": null,
+  "escalation": false,
+  "note": "反证 p0:u0_22「図1：再帰励起16回の時間波形」——本篇正文止于该图注，其后无文献表；该页三处文献表 u0_13（[1] M. Murao…）、u0_14（[1] D. Jonathan…）、u0_23（[1] A. Einstein…）分别属 27aYN-12/11/13。B 的 6 条正是 u0_13+u0_14 拼接，非本篇。"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "机构",
+  "verdict": "present",
+  "value": [
+   "Faculty of Agriculture, Takasaki University of Health and Welfare, Takasaki, Gunma, 370-0033, Japan",
+   "Graduate School of Science and Technology, Gunma University, Kiryu, Gunma, 376-8515, Japan"
+  ],
+  "escalation": false,
+  "note": "p0:u0_3「$ ^{1} $Faculty of Agriculture, Takasaki University of Health and Welfare, Takasaki, Gunma, 370-0033, Japan」逐字命中；B 的两条是该串去掉地址后的前缀（真子串且更短），按「子串 vs 更全」取 A 的完整形态。"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "页码",
+  "verdict": "present",
+  "value": "71–78",
+  "escalation": false,
+  "note": "p0:u0_0「J Biorheol (2020) 34(2):71–78」原文用 en dash「–」；A 与原文一致，B 写半角「71-78」，非原文形态（§4 原样原则）。"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "关键词",
+  "verdict": "present",
+  "value": [
+   "fibrinogen",
+   "calcium ion",
+   "fibrin gel",
+   "dynamic modulus",
+   "turbidity",
+   "bioadhesive materials"
+  ],
+  "escalation": false,
+  "note": "p0:u0_8「Keywords fibrinogen, calcium ion, fibrin gel, dynamic modulus, turbidity, bioadhesive materials」逗号分隔 6 条，A 按 §4.1 逐条拆；B 连写成 1 条（§4.1 禁止连写）。"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": null,
+   "abstract_en": "Aqueous solution of fibrinogen, one of blood clotting factors, forms a fibrin gel by the action of enzyme thrombin. Calcium ions are known to affect not only the gelation kinetics but the structure of fibrin gel network. Dynamic modulus and turbidity have been used to monitor the gelation, however, there are few reports to compare the two data sets. In this study, we have carried out simultaneous measurements of the dynamic modulus and transmitted light intensity during fibrin gelation using a newly developed coaxial-cylinder rotational rheometer with transparent inner and outer cylinders. The"
+  },
+  "escalation": false,
+  "note": "p0:u0_4「**Abstract** Aqueous solution of fibrinogen…」为唯一摘要（英文），§3#10 应入 abstract_en：A 放进了 abstract（错字段），B 归位正确但只截 351 字（止于「…two data sets.」），均不合 §4.2。原文总 1339 字，此处取前 600 字并置 truncated=true。"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "[1]",
+   "[2, 3]",
+   "[4]",
+   "[5]",
+   "[6]",
+   "[7–10]",
+   "[11]",
+   "[12]",
+   "[13–16]",
+   "[17]",
+   "[18, 19]",
+   "[8–11]",
+   "[20]",
+   "[21]"
+  ],
+  "escalation": false,
+  "note": "首次出现序：p0:u0_5「[1]」、u0_6「[2, 3]」「[4]」「[5]」「[6]」「[7–10]」「[11]」、u0_7「[12]」、p1:u1_3「[13–16]」、u1_4「[17]」「[18, 19]」、p3:u3_2「[8–11]」「[20]」「[21]」。原文 [18, 19] 是合并形态，B 拆成 [18]/[19] 与原文不符，取 A 的合并式；[8–11]（p3:u3_2「fibrin polymerization [8–11]」）双方均漏，已按原文补入。"
+ },
+ {
+  "doc": "02303_jjcvs_37_2_37_2_112",
+  "zone": "A",
+  "field": "关键词",
+  "verdict": "present",
+  "value": [
+   "慢性閉塞性肺疾患",
+   "弓部全置換術",
+   "陽・陰圧体外式人工呼吸器",
+   "非侵襲的陽圧換気"
+  ],
+  "escalation": false,
+  "note": "p0:u0_3「慢性閉塞性肺疾患 弓部全置換術 陽 陰圧体外式人 呼吸器 非侵襲的陽圧換気」为 4 个关键词（OCR 掉了「・」「工」）；完整写法见正文 p0:u0_2「陽・陰圧体外式人工呼吸器 (respiratory therapy external : RTX)」。A 按 §4.1 拆 4 条，B 连写成 1 条，错。"
+ },
+ {
+  "doc": "02303_jjcvs_37_2_37_2_112",
+  "zone": "A",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": "症例は 74 歳，男性．以前より遠位弓部大動脈瘤を指摘されていたが，拡大傾向を認めたため手術目的に紹介入院となった．画像上遠位弓部大動脈に頭側に突出する最大径 65 mm の囊状動脈瘤を認めた．また，入院時 Hugh-Jones 分類IV度の呼吸障害と気管支喘息を合併しており，呼吸機能検査で 1 秒量が初回時 0.57 $l$，再検時 0.49 $l$ と低値で，Stage IVの最重症慢性閉塞性肺疾患 (COPD) を認めた．本症例に対して待機的に弓部大動脈全置換術 (TAR) を施行した．術後 2 日目に呼吸離脱を図ったが，呼吸不全が顕著となり陽・陰圧体外式人工呼吸器 (respiratory therapy external : RTX) を装着し，その後 BiPAP を用いた非侵襲的陽圧換気 (non-invasive positive pressure ventilation : NPPV) と併用して再挿管を回避，周術期呼吸不全をのりきった．重症 COPD を合併した症例に対する TAR 後呼吸不全に対して，RTX と NPPV を併用した補助呼吸療法は有効であり，周術期管理に役立つと考えられた．",
+   "abstract_en": "A 74-year-old man with very severe chronic obstructive pulmonary disease (COPD) was scheduled for elective total arch replacement for a distal arch saccular aneurysm. Postoperative respiratory failure was anticipated because of a marked reduction in forced expiratory volume in one second ($FEV_{1.0}$ less than $0.5 \\, l$). Through median sternotomy, total arch replacement using selective cerebral perfusion was completed uneventfully. Postoperative respiratory condition was stable. Therefore, the patient was extubated on postoperative day 2 (POD 2). However, as the respiratory condition started"
+  },
+  "escalation": false,
+  "note": "与 A/B 仅差数学标记：原文 p0:u0_2 作「0.57 $l$，再検時 0.49 $l$」、p0:u0_6 作「($FEV_{1.0}$ less than $0.5 \\, l$)」，B 与盲视图逐字一致，A 抹掉了 $…$（非原文形态），故取 B 的日文。英文摘要原文 1139 字，按 §4.2 截前 600 字（A/B 均全文录入未截断）。"
+ },
+ {
+  "doc": "02303_jjcvs_37_2_37_2_112",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "$^{1)}$",
+   "^{3,4)}",
+   "⁹",
+   "$ ^{10} $",
+   "$ ^{11,12} $",
+   "$ ^{13,14} $"
+  ],
+  "escalation": false,
+  "note": "逐条溯源：p0:u0_7「…大きな問題となる$^{1)}$」、p2:u2_5「^{3,4)}」（原文作乱码「^ { 3 , 4 ) }」，A/B 同归一）、p2:u2_7「…特徴である⁹」「$ ^{10} $」「神経変性疾患⁹」「$ ^{11,12} $」「$ ^{13,14} $」。原文 9/10/11,12/13,14 均不带「)」，B 一律补「)」属增字符；A 的「$ ^{9} $」与原文「⁹」同形（§4.3），值取原文形态。"
+ },
+ {
+  "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+  "zone": "A",
+  "field": "期",
+  "verdict": "present",
+  "value": "4",
+  "escalation": false,
+  "note": "p0:u0_22 刊头「〔No.09-1〕 日本機械学会 2009 年度年次大会講演論文集 (4) 〔2009-9.13~16,盛岡市〕」——「(4)」印在固定刊头位（doc 名亦为 2009.4），属可指认的期/分冊标记；B 判 absent 但指不出空白位置（§4.4 要求位置存在且印的是别的东西），反证不成立，取 A。"
+ },
+ {
+  "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+  "zone": "A",
+  "field": "关键词",
+  "verdict": "present",
+  "value": [
+   "Wear",
+   "Bioceramics",
+   "Partially Stabilized Zirconia",
+   "Alumina",
+   "Physiological Saline",
+   "Sodium Hyaluronate",
+   "Pin-on-Disk Abrasion Machine"
+  ],
+  "escalation": false,
+  "note": "p0:u0_6「Key Words: Wear, Bioceramics, Partially Stabilized Zirconia, Alumina, Physiological Saline, Sodium Hyaluronate, Pin-on-Disk Abrasion Machine」逗号分隔 7 条；A 逐条拆（§4.1），B 连写 1 条，错。"
+ },
+ {
+  "doc": "01801_jjlawpsychology_19_1_19_67",
+  "zone": "A",
+  "field": "标题",
+  "verdict": "present",
+  "value": "『裁判員裁判における量刑判断に関する心理学的研究——量刑の決定者と評価者の視点からの総合的考察』",
+  "escalation": false,
+  "note": "p0:u0_3「『裁判員裁判における 量刑判断に関する心理学的研究」+ u0_4「——量刑の決定者と評価者の視点からの総合的考察 （風間書房、2014年）」；page_0.jpg 目视确认书名起止均有『』（收在「総合的考察」后）。A 保书名号，B 剥掉，取 A。"
+ },
+ {
+  "doc": "01801_jjlawpsychology_19_1_19_67",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "(e.g. 荒川, 2014; 佐伯, 2016)",
+   "荒川(2014)",
+   "佐伯(2016)",
+   "(e.g. 三島, 2015; 若林, 2016)",
+   "^{(2)}"
+  ],
+  "escalation": false,
+  "note": "p0:u0_7「(e.g. 荒川, 2014; 佐伯, 2016)」「荒川(2014)」「佐伯(2016)」、p1:u1_5「(e.g. 三島, 2015; 若林, 2016)」、p1:u1_6「…グループダイナミクス  ^{(2)} の観点から…」。B 末条写成「グループダイナミクス  ^{(2)}」，把上位词并入引文标记，非引文本身，取 A 的 ^{(2)}。"
+ },
+ {
+  "doc": "00629_ajps_9_4_9_317",
+  "zone": "B",
+  "field": "机构",
+  "verdict": "present",
+  "value": [
+   "オアシス歯科医院東刈谷（東海支部）",
+   "愛知学院大学歯学部附属病院歯科技工部",
+   "愛知学院大学歯学部有床義歯学講座"
+  ],
+  "escalation": false,
+  "note": "p0:u0_13 三条机构行（^{a}/^{b}/^{c}），OCR 误作「爱知学院大学菌学部…菌科技工部…義菌学講座」（爱/菌为 OCR 错字）；同块英文行「Laboratory of Dental Hospital, Aichi-Gakuin University」「School of dentistry」及全文其余处「歯科」证明正字为 愛知学院大学歯学部。A 照抄 OCR 错字，B 为正字，取 B。"
+ },
+ {
+  "doc": "00629_ajps_9_4_9_317",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "^{1-13}",
+   "^{14-24}",
+   "^{13-19}",
+   "^{25}",
+   "^{1-3}",
+   "26,27）",
+   "5,6）",
+   "^{1-3,24}",
+   "2,13）",
+   "^{1-9}",
+   "^{13-18}",
+   "6–9）",
+   "^{15-18}",
+   "1–3,7–9）",
+   "28）"
+  ],
+  "escalation": false,
+  "note": "逐条溯源：p0:u0_10「$ ^{1-13} $」「$ ^{14-24} $」、u0_11「$ ^{13-19} $」「$ ^{25} $」、p1:u1_12「^{1-3}」、u1_13「26,27）」、u1_15「5,6）」、u1_17「^{1-3,24}」、p2:u2_3「2,13）」、u2_7「^{1-9}」、u2_10「^{13-18}」、u2_15「6–9）」(u2_14「1–3）」与 u1_12 重，去重)、u2_16「^{15-18}」、p3:u3_9「1–3,7–9）」、p4:u4_2「28）」。A 漏 28）且把 5,6 / 26,27 重复记两遍；B 漏 1–3,7–9），故按原文重建 15 条。"
+ },
+ {
+  "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+  "zone": "A",
+  "field": "标题",
+  "verdict": "absent_in_source",
+  "value": null,
+  "escalation": false,
+  "note": "反证 p0:u0_2「CONTENTS」仅为目次栏头，p0:u0_3 是目次条目表（「Coastal Environments and the Expected Role … Yusaku KYOZUKA (1)」等题名+页码），全篇 1 页 6 块无题名区/署名区。属目次页结构（§4.4 类型/版面反证），B 把栏头当标题，错。"
+ }
+]

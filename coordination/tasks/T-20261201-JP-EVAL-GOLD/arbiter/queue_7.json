@@ -1,0 +1,577 @@
+[
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": null,
+    "journal_en": "The Physical Society of Japan (JPS)"
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00125_jpsgaiyo_62.2.2_0_62.2.2_176_1.json"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "出版年",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "year": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "year": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00125_jpsgaiyo_62.2.2_0_62.2.2_176_1.json"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "卷",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "volume": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "volume": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00125_jpsgaiyo_62.2.2_0_62.2.2_176_1.json"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "期",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00125_jpsgaiyo_62.2.2_0_62.2.2_176_1.json"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "references": []
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)",
+      "authors": [
+       "Y. Kurita",
+       "T. Morinari"
+      ],
+      "year": null,
+      "title": "arXiv:0704.1096 (cond-mat.other)",
+      "journal": "arXiv",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     }
+    ]
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00125_jpsgaiyo_62.2.2_0_62.2.2_176_1.json"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00579_sabo_75_1_75_Pict01_2.json"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "出版年",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "year": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "year": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00579_sabo_75_1_75_Pict01_2.json"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "卷",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "volume": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "volume": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00579_sabo_75_1_75_Pict01_2.json"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "期",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "issue": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00579_sabo_75_1_75_Pict01_2.json"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "页码",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "pages_range": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "pages_range": "41-45"
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00579_sabo_75_1_75_Pict01_2.json"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "日本科学教育学会 年会論文集",
+    "journal_en": "Japan Society for Science Education"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "日本科学教育学会 年会論文集",
+    "journal_en": null
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00506_jssep_31_0_31_183.json"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "1. はじめに"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "勤務校は、1学年8クラスの全日制普通科の学校で、2年生から理系と文系に分けていて、情報A（平成19年入学生からは情報C）を1年次と2年次に各1単位で履修させている。"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00506_jssep_31_0_31_183.json"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "国勢調査 (2005)"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "citation_spans": []
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00506_jssep_31_0_31_183.json"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "软件",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "software": [
+     "Word",
+     "Excel",
+     "PowerPoint",
+     "ホームページ・ビルダー",
+     "「地図を描く！」",
+     "地理情報分析支援システム (MANDARA)",
+     "GoogleEarth",
+     "カシミール3D",
+     "「住所2KML for Excel」",
+     "Paint"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "software": [
+     "Word",
+     "Excel",
+     "PowerPoint",
+     "ホームページ・ビルダー",
+     "MANDARA",
+     "GoogleEarth",
+     "カシミール3D"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00506_jssep_31_0_31_183.json"
+ },
+ {
+  "doc": "09_漢文學會々報_1934_渡邊末吾",
+  "zone": "A",
+  "field": "页码",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "pages_range": "八八-一〇七"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "pages_range": "88-107"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/09_漢文學會々報_1934_渡邊末吾.json"
+ },
+ {
+  "doc": "09_漢文學會々報_1934_渡邊末吾",
+  "zone": "A",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "是れ詩除商に依りて知り得る最古の傳説なり。此の詩の制作年代が最古なりと言ふにはあらず。傳説の内容最も古きなり。"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "と。是れ詩除商に依りて知り得る最古の傳説なり。此の詩の制作年代が最古なりと言ふにはあらず。傳説の内容最も古きなり。而て姜嫄の后稷を生むに至りし経緯に關しては毛詩と三家、その説を異にす。"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/09_漢文學會々報_1934_渡邊末吾.json"
+ },
+ {
+  "doc": "09_漢文學會々報_1934_渡邊末吾",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "citation_spans": []
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "（注2）",
+     "（注3）",
+     "（注4）",
+     "（注5）"
+    ]
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/09_漢文學會々報_1934_渡邊末吾.json"
+ },
+ {
+  "doc": "02084_kaiganrin_22_1_22_1",
+  "zone": "A",
+  "field": "机构",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "東京都市大学名誉教授",
+     "東京都市大學環境學部"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "東京都市大学（名誉教授）",
+     "東京都市大学環境學部"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02084_kaiganrin_22_1_22_1.json"
+ },
+ {
+  "doc": "02084_kaiganrin_22_1_22_1",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(猿田他, 2018)",
+     "(林田,2012)",
+     "(吉崎,2021)",
+     "(近田,2013)",
+     "(青野他,1974)",
+     "(堀田,2012)",
+     "(真木,1999)",
+     "(ミロス・ホリー,1983)",
+     "(田中他, 2002)",
+     "Onoda et al. (2011)",
+     "(国正他，2012)",
+     "(井出(1963))"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(猿田他, 2018)",
+     "(近田,2013)",
+     "林田(2012)",
+     "(田中他, 2002)",
+     "Onoda et al. (2011)",
+     "倉内(1956)",
+     "井出(1963)"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02084_kaiganrin_22_1_22_1.json"
+ },
+ {
+  "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+  "zone": "B",
+  "field": "作者",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "authors": [
+     "中曽康壽",
+     "中尾正喜",
+     "西岡真稔",
+     "上田憲治",
+     "中村和弘",
+     "森川俊英"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "authors": [
+     "中曾 康壽",
+     "中尾 正喜",
+     "西岡 真稔",
+     "上田 憲治",
+     "中村 和弘",
+     "森川 俊英",
+     "Yuzo KAWAI"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01384_shasetaikai_2017.2_0_2017.2_197.json"
+ },
+ {
+  "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+  "zone": "B",
+  "field": "基金",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "funding": [
+     "この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発｣の実施により得られたものです。"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "funding": [
+     "平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業「帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発」"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01384_shasetaikai_2017.2_0_2017.2_197.json"
+ },
+ {
+  "doc": "02096_chikusan_82_2_82_2_147",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(Loselら 2006)",
+     "（Hanssonら1980）",
+     "(Lundstromら1994)",
+     "(Annor-Frempongら1997)",
+     "(Font i FurnolsとOliver 1999)",
+     "(Garcia-Regueiro と Rius 1998)",
+     "(Andersson ら 1997)",
+     "(Hansen ら 1994)",
+     "(Babol ら 1997a，b)",
+     "(Tuomola ら 1996)",
+     "(Wilkins（1990）)",
+     "(Yoshihara と Maruta（1977）)"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(Loselら 2006)",
+     "（Hanssonら1980）",
+     "（Lundstromら1994；Annor-Frempongら1997；Font i FurnolsとOliver 1999）",
+     "（Andersson ら 1997）",
+     "Yoshihara と Maruta（1977）",
+     "Rius と Garcia-Regueiro (2001)"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02096_chikusan_82_2_82_2_147.json"
+ }
+]

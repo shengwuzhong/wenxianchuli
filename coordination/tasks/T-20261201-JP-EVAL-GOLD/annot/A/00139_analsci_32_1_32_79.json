@@ -1,0 +1,631 @@
+{
+ "doc": "00139_analsci_32_1_32_79",
+ "zone": "A",
+ "document_type": "article",
+ "title": "Fabrication of Hydrophobic Nanostructured Surfaces for Microfluidic Control",
+ "title_en": "Fabrication of Hydrophobic Nanostructured Surfaces for Microfluidic Control",
+ "authors": [
+  "Kyojiro MORIKAWA",
+  "Takehiko TSUKAHARA"
+ ],
+ "affiliations": [
+  "Research Laboratory for Nuclear Reactors, Tokyo Institute of Technology, 2-12-1-N1-6 O-Okayama, Meguro, Tokyo 152–8550, Japan"
+ ],
+ "journal": null,
+ "journal_en": "ANALYTICAL SCIENCES",
+ "year": 2016,
+ "volume": "32",
+ "issue": null,
+ "pages_range": "79-83",
+ "keywords": [
+  "Microfluidics, nanofluidics, nanostructure, Laplace valve, hydrophobic surface"
+ ],
+ "abstract": null,
+ "abstract_en": "In the field of micro- and nanofluidics, various kinds of novel devices have been developed. For such devices, not only fluidic control but also surface control of micro/nano channels is essential. Recently, fluidic control by hydrophobic nanostructured surfaces have attracted much attention. However, conventional fabrication methods of nanostructures require complicated steps, and integration of the nanostructures into micro/nano channels makes fabrication procedures even more difficult and complicated. In the present study, a simple and easy fabrication method of nanostructures integrated into microchannels was developed. Various sizes of nanostructures were successfully fabricated by changing the plasma etching time and etching with a basic solution. Furthermore, it proved possible to construct highly hydrophobic nanostructured surfaces that could effectively control the fluid in microchannels at designed pressures. We believe tha the fabrication method developed here and the results obtained are valuable contributions towards further applications in the field of micro- and nanofluidics.",
+ "body_excerpt": "Miniaturized systems for analysis, chemistry, biology and other research fields have been developed in the past few decades. This research field is variously known as microfluidics, micro total analysis systems (μ-TAS) or lab-on-a-chip.1,2",
+ "citation_spans": [
+  "1,2",
+  "3–6",
+  "7,8",
+  "9,10",
+  "11–13",
+  "14,15",
+  "16",
+  "16,17",
+  "18",
+  "8–10,13",
+  "16,24",
+  "24"
+ ],
+ "references": [
+  {
+   "raw": "1. D. R. Reyes, D. Iossifidis, P. A. Auroux, and A. Manz, Anal. Chem., 2002, 74, 2623.",
+   "authors": [
+    "D. R. Reyes",
+    "D. Iossifidis",
+    "P. A. Auroux",
+    "A. Manz"
+   ],
+   "year": 2002,
+   "title": null,
+   "journal": "Anal. Chem.",
+   "volume": "74",
+   "issue": null,
+   "pages": "2623",
+   "doi": null
+  },
+  {
+   "raw": "2. P. A. Auroux, D. Iossifidis, D. R. Reyes, and A. Manz, Anal. Chem., 2002, 74, 2637.",
+   "authors": [
+    "P. A. Auroux",
+    "D. Iossifidis",
+    "D. R. Reyes",
+    "A. Manz"
+   ],
+   "year": 2002,
+   "title": null,
+   "journal": "Anal. Chem.",
+   "volume": "74",
+   "issue": null,
+   "pages": "2637",
+   "doi": null
+  },
+  {
+   "raw": "3. T. M. Squires and S. R. Quake, Rev. Mod. Phys., 2005, 77, 977.",
+   "authors": [
+    "T. M. Squires and S. R. Quake"
+   ],
+   "year": 2005,
+   "title": null,
+   "journal": "Rev. Mod. Phys.",
+   "volume": "77",
+   "issue": null,
+   "pages": "977",
+   "doi": null
+  },
+  {
+   "raw": "4. A. Gunther and K. F. Jensen, Lab Chip, 2006, 6, 1487.",
+   "authors": [
+    "A. Gunther and K. F. Jensen"
+   ],
+   "year": 2006,
+   "title": null,
+   "journal": "Lab Chip",
+   "volume": "6",
+   "issue": null,
+   "pages": "1487",
+   "doi": null
+  },
+  {
+   "raw": "5. K. W. Oh and C. H. Ahn, J. Micromech. Microeng., 2006, 16, 13.",
+   "authors": [
+    "K. W. Oh and C. H. Ahn"
+   ],
+   "year": 2006,
+   "title": null,
+   "journal": "J. Micromech. Microeng.",
+   "volume": "16",
+   "issue": null,
+   "pages": "13",
+   "doi": null
+  },
+  {
+   "raw": "6. A. Aota, K. Mawatari, and T. Kitamori, Lab Chip, 2009, 9, 2470.",
+   "authors": [
+    "A. Aota",
+    "K. Mawatari",
+    "T. Kitamori"
+   ],
+   "year": 2009,
+   "title": null,
+   "journal": "Lab Chip",
+   "volume": "9",
+   "issue": null,
+   "pages": "2470",
+   "doi": null
+  },
+  {
+   "raw": "7. G. B. Salieb-Beugelaar, K. D. Dorfman, A. van den Berg, and J. C. Eijkel, Lab Chip, 2009, 9, 2508.",
+   "authors": [
+    "G. B. Salieb-Beugelaar",
+    "K. D. Dorfman",
+    "A. van den Berg",
+    "J. C. Eijkel"
+   ],
+   "year": 2009,
+   "title": null,
+   "journal": "Lab Chip",
+   "volume": "9",
+   "issue": null,
+   "pages": "2508",
+   "doi": null
+  },
+  {
+   "raw": "8. T. Yasui, S. Rahong, N. Kaji, and Y. Baba, Isr. J. Chem., 2014, 54, 1556.",
+   "authors": [
+    "T. Yasui",
+    "S. Rahong",
+    "N. Kaji",
+    "Y. Baba"
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": "Isr. J. Chem.",
+   "volume": "54",
+   "issue": null,
+   "pages": "1556",
+   "doi": null
+  },
+  {
+   "raw": "9. A. de la Escosura-Muniz and A. Merkoci, ACS Nano, 2012, 6, 7556.",
+   "authors": [
+    "A. de la Escosura-Muniz and A. Merkoci"
+   ],
+   "year": 2012,
+   "title": null,
+   "journal": "ACS Nano",
+   "volume": "6",
+   "issue": null,
+   "pages": "7556",
+   "doi": null
+  },
+  {
+   "raw": "10. M. Medina-Sanchez, S. Miserere, and A. Merkoci, Lab Chip, 2012, 12, 1932.",
+   "authors": [
+    "M. Medina-Sanchez",
+    "S. Miserere",
+    "A. Merkoci"
+   ],
+   "year": 2012,
+   "title": null,
+   "journal": "Lab Chip",
+   "volume": "12",
+   "issue": null,
+   "pages": "1932",
+   "doi": null
+  },
+  {
+   "raw": "11. N. Verplanck, Y. Coffinier, V. Thomy, and R. Boukherroub, Nanoscale Res. Lett., 2007, 2, 577.",
+   "authors": [
+    "N. Verplanck",
+    "Y. Coffinier",
+    "V. Thomy",
+    "R. Boukherroub"
+   ],
+   "year": 2007,
+   "title": null,
+   "journal": "Nanoscale Res. Lett.",
+   "volume": "2",
+   "issue": null,
+   "pages": "577",
+   "doi": null
+  },
+  {
+   "raw": "12. F. H. Kriel, R. Sedev, and C. Priest, Isr. J. Chem., 2014, 54, 1519.",
+   "authors": [
+    "F. H. Kriel",
+    "R. Sedev",
+    "C. Priest"
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": "Isr. J. Chem.",
+   "volume": "54",
+   "issue": null,
+   "pages": "1519",
+   "doi": null
+  },
+  {
+   "raw": "13. Y. Li, N. Koshizaki, and W. Cai, Coord. Chem. Rev., 2011, 255, 357.",
+   "authors": [
+    "Y. Li",
+    "N. Koshizaki",
+    "W. Cai"
+   ],
+   "year": 2011,
+   "title": null,
+   "journal": "Coord. Chem. Rev.",
+   "volume": "255",
+   "issue": null,
+   "pages": "357",
+   "doi": null
+  },
+  {
+   "raw": "14. M. Z. Bazant, M. S. Kilic, B. D. Storey, and A. Ajdari, Adv. Colloid Interface Sci., 2009, 152, 48.",
+   "authors": [
+    "M. Z. Bazant",
+    "M. S. Kilic",
+    "B. D. Storey",
+    "A. Ajdari"
+   ],
+   "year": 2009,
+   "title": null,
+   "journal": "Adv. Colloid Interface Sci.",
+   "volume": "152",
+   "issue": null,
+   "pages": "48",
+   "doi": null
+  },
+  {
+   "raw": "15. L. Bocquet and E. Charlaix. Chem. Soc. Rev., 2010, 39, 1073.",
+   "authors": [
+    "L. Bocquet and E. Charlaix. Chem. Soc. Rev."
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": null,
+   "volume": "39",
+   "issue": null,
+   "pages": "1073",
+   "doi": null
+  },
+  {
+   "raw": "16. K. Mawatari, S. Kubota, Y. Xu, C. Priest, R. Sedev, J. Ralston, and T. Kitamori, Anal. Chem., 2012, 84, 10812.",
+   "authors": [
+    "K. Mawatari",
+    "S. Kubota",
+    "Y. Xu",
+    "C. Priest",
+    "R. Sedev",
+    "J. Ralston",
+    "T. Kitamori"
+   ],
+   "year": 2012,
+   "title": null,
+   "journal": "Anal. Chem.",
+   "volume": "84",
+   "issue": null,
+   "pages": "10812",
+   "doi": null
+  },
+  {
+   "raw": "17. T. Yasui, N. Kaji, M. R. Mohamadi, Y. Okamoto, M. Tokeshi, Y. Horiike, and Y. Baba, ACS Nano, 2011, 5, 7775.",
+   "authors": [
+    "T. Yasui",
+    "N. Kaji",
+    "M. R. Mohamadi",
+    "Y. Okamoto",
+    "M. Tokeshi",
+    "Y. Horiike",
+    "Y. Baba"
+   ],
+   "year": 2011,
+   "title": null,
+   "journal": "ACS Nano",
+   "volume": "5",
+   "issue": null,
+   "pages": "7775",
+   "doi": null
+  },
+  {
+   "raw": "18. D. J. Shir, S. Jeon, H. Liao, M. Highland, D. G. Cahill, M. F. Su, I. F. El-Kady, C. G. Christodoulou, G. R. Bogart, A. V. Hamza, and J. A. Rogers, J. Phys. Chem. B, 2007, 111, 12945.",
+   "authors": [
+    "D. J. Shir",
+    "S. Jeon",
+    "H. Liao",
+    "M. Highland",
+    "D. G. Cahill",
+    "M. F. Su",
+    "I. F. El-Kady",
+    "C. G. Christodoulou",
+    "G. R. Bogart",
+    "A. V. Hamza",
+    "J. A. Rogers"
+   ],
+   "year": 2007,
+   "title": null,
+   "journal": "J. Phys. Chem. B",
+   "volume": "111",
+   "issue": null,
+   "pages": "12945",
+   "doi": null
+  },
+  {
+   "raw": "19. T. Tsukahara, W. Mizutani, K. Mawatari, and T. Kitamori, J. Phys. Chem. B, 2009, 113, 10808.",
+   "authors": [
+    "T. Tsukahara",
+    "W. Mizutani",
+    "K. Mawatari",
+    "T. Kitamori"
+   ],
+   "year": 2009,
+   "title": null,
+   "journal": "J. Phys. Chem. B",
+   "volume": "113",
+   "issue": null,
+   "pages": "10808",
+   "doi": null
+  },
+  {
+   "raw": "20. K. Morikawa, H. Shimizu, Y. Liu, H. T. T. Le, A. Smirnova, K. Mawatari, and T. Kitamori, Proceedings of MicroTAS, 2014, 1335.",
+   "authors": [
+    "K. Morikawa",
+    "H. Shimizu",
+    "Y. Liu",
+    "H. T. T. Le",
+    "A. Smirnova",
+    "K. Mawatari",
+    "T. Kitamori",
+    "Proceedings of MicroTAS"
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": "2014",
+   "volume": null,
+   "issue": null,
+   "pages": "1335",
+   "doi": null
+  },
+  {
+   "raw": "21. T. Tsukahara, K. Mawatari, A. Hibara, and T. Kitamori, Anal. Bioanal. Chem., 2008, 391, 2745.",
+   "authors": [
+    "T. Tsukahara",
+    "K. Mawatari",
+    "A. Hibara",
+    "T. Kitamori"
+   ],
+   "year": 2008,
+   "title": null,
+   "journal": "Anal. Bioanal. Chem.",
+   "volume": "391",
+   "issue": null,
+   "pages": "2745",
+   "doi": null
+  },
+  {
+   "raw": "22. K. Morikawa, K. Mawatari, M. Kato, T. Tsukahara, and T. Kitamori, Lab Chip, 2010, 10, 871.",
+   "authors": [
+    "K. Morikawa",
+    "K. Mawatari",
+    "M. Kato",
+    "T. Tsukahara",
+    "T. Kitamori"
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": "Lab Chip",
+   "volume": "10",
+   "issue": null,
+   "pages": "871",
+   "doi": null
+  },
+  {
+   "raw": "23. W. Huang, Q. Liu, and Y. Li, Chem. Eng. Technol., 2006, 29, 716.",
+   "authors": [
+    "W. Huang",
+    "Q. Liu",
+    "Y. Li"
+   ],
+   "year": 2006,
+   "title": null,
+   "journal": "Chem. Eng. Technol.",
+   "volume": "29",
+   "issue": null,
+   "pages": "716",
+   "doi": null
+  },
+  {
+   "raw": "24. P. S. H. Forsberg, C. Priest, M. Brinkmann, R. Sedev, and J. Ralston, Langmuir, 2010, 26, 860.",
+   "authors": [
+    "P. S. H. Forsberg",
+    "C. Priest",
+    "M. Brinkmann",
+    "R. Sedev",
+    "J. Ralston"
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": "Langmuir",
+   "volume": "26",
+   "issue": null,
+   "pages": "860",
+   "doi": null
+  }
+ ],
+ "funding": [
+  "Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS)"
+ ],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Fabrication of Hydrophobic Nanostructured Surfaces for Microfluidic Control"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Kyojiro MORIKAWA† and Takehiko TSUKAHARA†"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Research Laboratory for Nuclear Reactors, Tokyo Institute of Technology, 2-12-1-N1-6 O-Okayama, Meguro, Tokyo 152–8550, Japan"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "ANALYTICAL SCIENCES JANUARY 2016, VOL. 32 2016 © The Japan Society for Analytical Chemistry"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "ANALYTICAL SCIENCES JANUARY 2016, VOL. 32 2016 © The Japan Society for Analytical Chemistry"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "(Received August 31, 2015; Accepted October 13, 2015; Published January 10, 2016)"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "ANALYTICAL SCIENCES JANUARY 2016, VOL. 32 2016 © The Japan Society for Analytical Chemistry"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "ANALYTICAL SCIENCES JANUARY 2016, VOL. 32 2016 © The Japan Society for Analytical Chemistry",
+    "how": "全5页页眉统一为 «ANALYTICAL SCIENCES JANUARY 2016, VOL. 32»，只有年+月+巻，无 «No.N/第N号/Number» 形态；检索全页 «No. 1»«Number»«Issue» 均 0 命中；«JANUARY» 是月次标记不是期号，故不据文件名(32_1)回填期号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "79"
+   },
+   {
+    "page": 4,
+    "uid": "u4_1",
+    "kind": "quote",
+    "quote": "83"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Keywords Microfluidics, nanofluidics, nanostructure, Laplace valve, hydrophobic surface"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "In the field of micro- and nanofluidics, various kinds of novel devices have been developed. For such devices, not only fluidic control but also surface control of micro/nano channels is essential."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "Introduction"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "Miniaturized systems for analysis, chemistry, biology and other research fields have been developed in the past few decades."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "This research field is variously known as microfluidics, micro total analysis systems (μ-TAS) or lab-on-a-chip.1,2"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "hydrophilic and/or hydrophobic patterned surfaces have made it possible to stabilize multiphase flow, plugs, and droplets.3–6"
+   },
+   {
+    "page": 3,
+    "uid": "u3_8",
+    "kind": "quote",
+    "quote": "as previous reports of hydrophobic surfaces with nanopillars have reported.16,24"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 3,
+    "uid": "u3_12",
+    "kind": "quote",
+    "quote": "References"
+   },
+   {
+    "page": 3,
+    "uid": "u3_13",
+    "kind": "quote",
+    "quote": "1. D. R. Reyes, D. Iossifidis, P. A. Auroux, and A. Manz, Anal. Chem., 2002, 74, 2623."
+   },
+   {
+    "page": 4,
+    "uid": "u4_3",
+    "kind": "quote",
+    "quote": "24. P. S. H. Forsberg, C. Priest, M. Brinkmann, R. Sedev, and J. Ralston, Langmuir, 2010, 26, 860."
+   }
+  ],
+  "基金": [
+   {
+    "page": 3,
+    "uid": "u3_10",
+    "kind": "quote",
+    "quote": "This work was supported by a Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS)."
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_11",
+    "kind": "counter",
+    "quote": "The width and depth of the measurement microchannels were 100 and 1.1 μm, respectively.",
+    "how": "全5页检索 ImageJ/MATLAB/Python/SPSS/SAS/software/database 均 0 命中；实验为等离子体刻蚀、接触角测量与 Laplace 圧 实测，Fig. 4/Fig. 6 的接触角与圧 数据由实验仪器读数，未记载任何分析软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 3,
+    "uid": "u3_13",
+    "kind": "counter",
+    "quote": "1. D. R. Reyes, D. Iossifidis, P. A. Auroux, and A. Manz, Anal. Chem., 2002, 74, 2623.",
+    "how": "全5页无 PDB/NCBI/UniProt/GenBank 等 accession，也无 «○○データベース/統計調査» 类数据集；24 条参考文献全为期刊论文/会议录，实验数据为本文自测(接触角、Laplace 圧)，无外部数据集引用"
+   }
+  ]
+ },
+ "notes": [
+  "本刊为英文刊 Analytical Sciences，页眉 «ANALYTICAL SCIENCES JANUARY 2016, VOL. 32»(p0 起 5 页一致)给出刊名/年月/巻；原文无和文刊名，journal 记 null、journal_en 记页眉全大写刊名，不自行改写成混合大小写",
+  "期号判 absent_in_source：页眉只有年+月(JANUARY 2016)+VOL. 32，全页检索 «No./Number/Issue» 0 命中，无期号位；«JANUARY» 属月次不是期号，不据文件名 32_1 回填",
+  "页码 79(p0:u0_1)〜83(p4:u4_1) 由各页页脚页码取；起止都在页脚，未用文件名 79 之外的推断",
+  "著者 2 人带 † 标记(通讯作者符)，† 已剥除；机构取 u0_3 第二行整条(含 〒等价地址 2-12-1-N1-6 O-Okayama…)，属单一机构不拆",
+  "基金取 «Acknowledgements»(u3_9) 段：Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983)，含课题编号，判 present；同段对北森教授(Takehiko Kitamori)的谢辞不计入基金",
+  "本篇只有英文要旨(u0_4)与英文 Keywords(u0_5)，无和文摘要，abstract 记 null；正文自 «Introduction»(u0_7) 起，引文为行内上标数字(如 lab-on-a-chip.1,2 / droplets.3–6)，参考文献 24 条在 p3 末 «References»(u3_12) 下起、p4 续完"
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+ "zone": "A",
+ "document_type": "article",
+ "title": "バイレイヤー法による CZTSe 太陽電池",
+ "title_en": "Cu2ZnSnSe4 thin-film solar cells fabricated using Cu2SnSe3/ZnSe bilayers",
+ "authors": [
+  "金 江玟",
+  "反保 衆志",
+  "柴田 肇",
+  "松原 浩司",
+  "仁木 栄"
+ ],
+ "affiliations": [
+  "産総研 太陽光発電研究センター"
+ ],
+ "journal": "応用物理学会秋季学術講演会 講演予稿集",
+ "journal_en": null,
+ "year": 2015,
+ "volume": null,
+ "issue": null,
+ "pages_range": "12-204",
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": "Cu2Sn(SxSe1-x)4 (CZTSSe) compound semiconductor has attracted considerable attention as a more earth abundant, cheaper, and nontoxic alternative to Cu(In,Ga)Se2 (CIGS) and CdTe. Thus, much effort has been devoted to the fabrication of Cu2ZnSnSe4 (CZTSe) thin films by various methods, including vacuum and solution based approaches. In most fabrication methods for CZTSe, pure metals (Cu, Sn, and Zn) and/or binary chalcogenides (CuSe, SnSe, and ZnSe) are used as precursor materials. Theoretical [1] and experimental [2] studies have shown that all the metal precursors react with Se to form binary selenides at approximately 320 °C, and then the ternary Cu2SnSe3 (CTSe) phase forms from Cu2Se and SnSe. Finally, CZTSe forms through the reaction between CTSe and ZnSe. Therefore, the ternary CTSe and the binary ZnSe materials can be used as precursors for the preparation of the CZTSe absorber. This method offers the possibilities of simpler growth and more precise control of CZTSe composition than in the case of using pure metals and binary precursors. We also observed that the grain size of CTSe was larger than that of CZTSe, which were grown under similar growth condition. Thus, it is would be expected that the large grain in CZTSe can be obtained when using the CTSe and ZnSe bilayer as precursors. We have shown that CZTSe thin films was fabricated by using a stacked binary (ZnSe) and ternary (CTSe) compounds precursors, followed by annealing [3]. The CZTSe thin film solar cell using ZnSe and CTSe precursors showed a relatively high efficiency of over 7%, as shown in Fig. 1. This presentation will provide the detailed information about the fabrication method for CZTSe thin film solar cells.",
+ "body_excerpt": "compound semiconductor has attracted considerable attention as a more earth abundant, cheaper, and nontoxic alternative to Cu(In,Ga)Se2 (CIGS) and CdTe.",
+ "citation_spans": [
+  "[1]",
+  "[2]",
+  "[3]"
+ ],
+ "references": [
+  {
+   "raw": "[1] F. Hergert and R. Hock, Thin Solid Films 515, 5953 (2007).",
+   "authors": [
+    "F. Hergert",
+    "R. Hock"
+   ],
+   "year": 2007,
+   "title": null,
+   "journal": "Thin Solid Films",
+   "volume": "515",
+   "issue": null,
+   "pages": "5953",
+   "doi": null
+  },
+  {
+   "raw": "[2] R. A. Wibowo, W. H. Jung, M. H. Al-Faruqi, I. Amal, and K. H. Kim, Mater. Chem. Phys. 124, 1006 (2010).",
+   "authors": [
+    "R. A. Wibowo",
+    "W. H. Jung",
+    "M. H. Al-Faruqi",
+    "I. Amal",
+    "K. H. Kim"
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": "Mater. Chem. Phys.",
+   "volume": "124",
+   "issue": null,
+   "pages": "1006",
+   "doi": null
+  },
+  {
+   "raw": "[3] K. M. Kim, K. H. Liao, H. Tampo, H. Shibata, and S. Niki, Appl. Phys. Express 8 042301 (2015).",
+   "authors": [
+    "K. M. Kim",
+    "K. H. Liao",
+    "H. Tampo",
+    "H. Shibata",
+    "S. Niki"
+   ],
+   "year": 2015,
+   "title": null,
+   "journal": "Appl. Phys. Express",
+   "volume": "8",
+   "issue": null,
+   "pages": "042301",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "バイレイヤー法による CZTSe 太陽電池"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "thin-film solar cells fabricated using Cu2SnSe3/ZnSe bilayers"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "金 江玟、反保 衆志、柴田 肇、松原 浩司、仁木 栄"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "(産総研 太陽光発電研究センター)"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "(2015 名古屋国際会議場)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "© 2015年 応用物理学会"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)",
+    "how": "全文 1 页 9 块（页眉 2、题名/署名/本文/图注 4、References 2、页脚 2）逐块查过：刊名行只有「第76回…講演予稿集 (2015 名古屋国際会議場)」，回次「第76回」是会议届次、不是卷号；全页无「第N巻/N巻/Vol.」；页脚 15a-2M-9 是讲演番号，12-204 是页码代码"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)",
+    "how": "讲演予稿集按会议届次+会场发行，无号（期）概念：刊名行与页脚 4 个块中无「第N号/N号/No.N」；「第76回」属届次，按规范不得当卷或期"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "12-204"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "バイレイヤー法による CZTSe 太陽電池",
+    "how": "全文 1 页 9 块扫描；题名块之后直接是英文题名与署名行(u0_3)，随后即本文段落，题名下方、本文首段前、文末参考文献前后均无「キーワード/Key words/Keywords/索引用語」标记行"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "compound semiconductor has attracted considerable attention as a more earth abundant, cheaper, and nontoxic alternative to"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Thus, much effort has been devoted to the fabrication of"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Figure 1. J-V characteristics of CZTSe solar cell."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Theoretical [1] and experimental [2] studies have shown"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "compounds precursors, followed by annealing [3]."
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "References"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "[1] F. Hergert and R. Hock, Thin Solid Films 515, 5953 (2007)."
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "Appl. Phys. Express 8 04230 (2015)."
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "counter",
+    "quote": "© 2015年 応用物理学会",
+    "how": "全文 1 页无致谢段与脚注区；页脚仅版权行与页码代码；全页扫描无「科研費/科学研究費助成事業/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态，也无「本研究は…の助成を受けた」类表述"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "In most fabrication methods for CZTSe, pure metals (Cu, Sn, and Zn) and/or binary chalcogenides (CuSe, SnSe, and ZnSe) are used as precursor materials.",
+    "how": "全文为成膜方法与 J-V 测量描述；逐块查无 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL/Excel 等软件名，图 1 为器件 J-V 曲线（测量结果），未提任何分析软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "counter",
+    "quote": "References",
+    "how": "全文 1 页无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集引用；文末仅 3 条文献，均为方法/器件报道，无数据提供段；图 1 数据为本文自测"
+   }
+  ]
+ },
+ "notes": [
+  "1 页讲演予稿集（第76回応用物理学会秋季学術講演会）：题名、英文题名、署名、所属、邮箱在 OCR 中并成一块 u0_3，按版面切分为 title/title_en/authors/affiliations；OCR 把化学式读成 LaTeX 碎片（\\mathbf{C u}_{2}…），值字段按页图还原为 Cu2ZnSnSe4 / Cu2SnSe3/ZnSe",
+  "页内只有英文一段正文，无和文要旨，故 abstract 记 null、abstract_en 记该段；予稿集里同一段既是摘要又是正文，摘要与正文都判 present（正文证据另含图 1 图注块）",
+  "卷、期判 absent_in_source：刊名行仅「第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)」，回次不是卷、予稿集无号；页眉 15a-2M-9 是讲演番号",
+  "页脚居中的「12-204」按予稿集印刷页码记入 pages_range（单页无范围，故不写 12-204-12-204）；若按论文编号解读则应改判 absent，此处已在反证 how 中留痕；另：参考文献 [3] 的页码在页图上为 042301，OCR 块 u0_6 漏掉末位读作 04230，值字段按页图记 042301，evidence quote 只能取 OCR 原文片段"
+ ]
+}

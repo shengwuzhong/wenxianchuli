@@ -1,0 +1,221 @@
+{
+ "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+ "zone": "A",
+ "document_type": "multi_abstract",
+ "title": "高分解能用 X 線スペクトル分光装置の開発とその評価",
+ "title_en": "Development and Evaluation of a High Resolution x-ray Spectrometer",
+ "authors": [
+  "柘尾 達紀",
+  "半田 克己",
+  "上田 智康",
+  "大澤 登",
+  "表 和彦",
+  "伊藤 嘉昭",
+  "福島 整",
+  "庄司 孝",
+  "吉門 進三",
+  "元山 宗之"
+ ],
+ "affiliations": [
+  "けいはんな KFPT",
+  "リガク",
+  "京大化研",
+  "物質・材料研究機構",
+  "理学電機工業",
+  "同志社大工",
+  "兵庫県立大学産学連携センター"
+ ],
+ "journal": {
+  "journal": null,
+  "journal_en": "The Physical Society of Japan (JPS)"
+ },
+ "journal_en": null,
+ "year": null,
+ "volume": null,
+ "issue": null,
+ "pages_range": "176",
+ "keywords": [],
+ "abstract": "一般に蛍光 X 線スペクトルにあらわれる化学状態の影響（化学シフトや半値幅など）や微細構造を観測するためには高い分解能を持った分光系が必要である。そのため、一結晶分光器では十分な分解能を実現することは容易ではなく、二結晶分光器のような高い分解能を持つ分光器が用いられることが多い。実際に二結晶分光器を用いることにより多くの化学シフトや微細構造が観測可能である。しかし、化学結合効果や微細構造の中にはより高い分解能での測定を必要とする場合もあり、少しでも分解能の高い分光器を開発することは重要な意義を持つ。",
+ "abstract_en": null,
+ "body_excerpt": "今回我々は2個のチャネルカット結晶を二結晶分光器のように（++）配置で置く四結晶分光器の開発を行った。この分光器において蛍光X線はチャネルカット結晶で複数回反射するため、二結晶分光器で分光器の分解能を決める大きな要素である結晶のロッキングカーブの幅を小さくすることができる。",
+ "citation_spans": [],
+ "references": {
+  "references": [
+   {
+    "raw": "Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)",
+    "authors": [
+     "Y. Kurita",
+     "T. Morinari"
+    ],
+    "year": null,
+    "title": "arXiv:0704.1096 (cond-mat.other)",
+    "journal": "arXiv",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null
+   }
+  ]
+ },
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "unknown",
+  "卷": "unknown",
+  "期": "unknown",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "absent_in_source",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "22pRF-7"
+   },
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "高分解能用 X 線スペクトル分光装置の開発とその評価"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "柘尾 達紀、半田 克己  ^{B} 、上田 智康  ^{A} 、大澤 登  ^{A} 、表 和彦  ^{A} 、伊藤 嘉昭  ^{B} 、福島 整  ^{C} 、庄司 孝  ^{D} 、吉門 進三  ^{E} 、元山 宗之  ^{F}"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "けいはんな KFPT, リガク  ^{A} , 京大化研  ^{B} , 物質・材料研究機構  ^{C} , 理学電機工業  ^{D}"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "KFPT, Keihanna Interaction Plaza Inc.,  ^{A} Rigaku Corp, Xray Res. Lab,  ^{B} Institute for Chemical Research, Kyoto University,  ^{C} National Institute for Material Science,  ^{D}"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "The Physical Society of Japan (JPS)"
+   }
+  ],
+  "出版年": [],
+  "卷": [],
+  "期": [],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "quote",
+    "quote": "176"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "一般に蛍光 X 線スペクトルにあらわれる化学状態の影響（化学シフトや半値幅など）や微細構造を観測するためには高い分解能を持った分光系が必要である。",
+    "how": "22pRF-7 全段(u0_1 题名 → u0_3 著者/所属/英文题名 → u0_3 末段 → u0_7 → u0_8)顺序紧接，题名区与本文之间无 «キーワード/Key words/索引用語» 行；本页 4 篇摘要版式统一，均无关键词区"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "そのため、一結晶分光器では十分な分解能を実現することは容易ではなく、二結晶分光器のような高い分解能を持つ分光器が用いられることが多い。"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "今回我々は2個のチャネルカット結晶を二結晶分光器のように（++）配置で置く四結晶分光器の開発を行った。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "さらに、開発した分光器を評価するため CuKα スペクトルの測定を行った。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "counter",
+    "quote": "得られたスペクトルを二結晶分光器で測定したスペクトルと比較したところ、Si(400)と比べてより高分解能である分光結晶 Si(440)を用いて測定したスペクトル（Rh 管球、40kV-70mA、ガスフロー式比例計数管、真空）とほぼ同等の分解能が得られた。",
+    "how": "22pRF-7 全部 5 段(u0_3 三段 + u0_7 + u0_8)通读，无 «[1]» / «^{1}» / «（著者 年）» / «注N» 任一引文标记；«Si(400)»«Si(440)» 是晶体面指数不是引文；摘要末段止于结论句，无引文"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "quote",
+    "quote": "Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "counter",
+    "quote": "検出器にはシンチレーション検出器を用い、雰囲気は大気で行った。",
+    "how": "22pRF-7 正文止于 u0_8 «…ほか同等の分解能が得られた。»，其后无謝辞段；全1页 21 块无 «科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid» 任一形态；作者所属为企业(KFPT/リガク)不构成基金"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "counter",
+    "quote": "なお、開発した分光器はボンド法を用いているため、d値の信頼できる分光結晶を用いれば輻射のエネルギーの絶対測定も可能である。",
+    "how": "22pRF-7 通篇为分光器硬件研制与 CuKα 实测(Cu 管球/シンチレーション検出器)，无解析软件语境；检索 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 全页无命中；«（++）配置»«ボンド法» 是光学装架方式不是软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "counter",
+    "quote": "Cu 管球（回転対陰極、管電圧 40kV、管電流 30mA）からの幅射を Si(400)のチャネルカット結晶を用いて分光した。",
+    "how": "全1页无 PDB/NCBI/UniProt/GenBank 等 accession，也无 «○○データベース/国勢調査/気象庁» 类数据集名；测量谱为本文自测(CuKα 荧光 X 線)，未指向任何公开数据集；无 «データ提供» 段"
+   }
+  ]
+ },
+ "notes": [
+  "document_type=multi_abstract：p.176 一页载 4 篇讲演概要(22pRF-7 高分解能用X線スペクトル分光装置 / 22pRG-1 BEC in pulsed optical lattices / 22pRG-2 ボース・アインシュタイン凝縮体における粒子生成 / 22pRG-3 多成分原子気体の蒸発冷却過程)。按文档尾码 «_1» 取该页第 1 篇，即左上栏 22pRF-7；题名 u0_1、著者・所属・英文题名 u0_3、本文 u0_7/u0_8 均属该篇，页图已核对栏位",
+  "和文题名 OCR 在「高分解能用 X 線」处多一空格，值字段照 OCR 原样保留；英文题名 «Development and Evaluation of a High Resolution x-ray Spectrometer» 与英文著者同一块(u0_3)，记入 title_en 不进正文",
+  "所属行 7 个机构(けいはんなKFPT/リガク/京大化研/物質・材料研究機構/理学電機工業/同志社大工/兵庫県立大学産学連携センター)取和文行；英文行只列到 Doshisha/University of Hyogo 且 Rigaku 重复两次(^A 与 ^D 同位)，属 OCR 串行，未据此增删机构；柘尾 達紀 无上标，按首位机构 KFPT 归属",
+  "期刊・出版年・巻・期 四类按结构反证判 absent_in_source：講演概要集抽印页页眉只有学会名、页脚只有页码 176 与 NII 标记，无誌名/巻号/年次行，不据文件名(jpsgaiyo_62.2.2/176)回填 2007/62/2",
+  "摘要取 u0_3 末段的研究背景段(一般に蛍光X線…)，正文取 «今回我々は…» 之后的研制与评价两段；本篇无引文标记、无文献表，与同页 22pRG-2 的 «Reference:» 行不混记",
+  "2026-12-01 仲裁：参考文献（present）p0:u0_18 逐字「Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)」——单页予稿也印了文献行，B 逐字命中；A 的 absent 与原文文字直接冲突。"
+ ]
+}

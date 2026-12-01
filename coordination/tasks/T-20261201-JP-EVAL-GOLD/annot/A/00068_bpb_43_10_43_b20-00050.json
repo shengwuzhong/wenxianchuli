@@ -1,0 +1,890 @@
+{
+ "doc": "00068_bpb_43_10_43_b20-00050",
+ "zone": "A",
+ "document_type": "article",
+ "title": "Propofol Attenuates Inflammatory Damage via Inhibiting NLRP1-Casp1-Casp6 Signaling in Ischemic Brain Injury",
+ "title_en": null,
+ "authors": [
+  "Zhuo Ma",
+  "Kai Li",
+  "Peng Chen",
+  "Jizheng Pan",
+  "Xuyang Li",
+  "Guoqing Zhao"
+ ],
+ "affiliations": [
+  "China-Japan Union Hospital of Jilin University; 126 Sendai Street, Changchun, Jilin 130033, China",
+  "Hospital of Xi'an Jiaotong University; 76 Yanta West Street, Xi'an, Shaanxi 710061, China"
+ ],
+ "journal": null,
+ "journal_en": "Biol. Pharm. Bull.",
+ "year": 2020,
+ "volume": "43",
+ "issue": "10",
+ "pages_range": "1481-1489",
+ "keywords": [
+  "propofol",
+  "caspase-1",
+  "caspase-6",
+  "nucleotide-binding domain, leucine-rich-repeat containing family, pyrin domain-containing 1 (NLRP1)",
+  "stroke"
+ ],
+ "abstract": null,
+ "abstract_en": "Received January 16, 2020; accepted July 2, 2020\nStroke is a common cerebrovascular disease. Inflammation-induced neuronal death is one of the key factors in stroke pathology. Propofol has been shown to ameliorate neuroinflammatory injury, but the exact mechanism of its neuroprotective role remains to be fully elucidated. In the present study, we found that inflammation was activated in ischemic cortical neurons, and the expression of nucleotide-binding domain, leucine-rich-repeat containing family, pyrin domain-containing 1 (NLRP1), NLRP3 inflammasome and efectors in primary cortical neurons increased. However, we found that propofol could inhibit the increased expression of NLRP1 and NLRP3 inflammasome induced by oxygen-glucose deprivation (OGD). Furthermore, the efector molecule caspase-1 (casp1) was revealed to be the downstream target of NLRP1 and propofol repressed the activation of caspase-1 via inhibiting NLRP1 in cortical neurons. Moreover, propofol inhibits caspase-6 activation in neurons through the NLRP1-caspase-1 pathway. Once the expression of caspase6 increases, propofol reduced its neuroprotective efect in OGD-treated cortical neurons. In the stroke middle cerebral artery occlusion (MCAO) model, infusion of caspase-6 inhibitors enhanced the protective efect of propofol on infarct size and neurological function. In conclusion, our results suggest that propofol plays a neuroprotective role in stroke by inhibiting the inflammatory pathway of NLRP1-caspase-1-caspase-6. Overall, these data suggest that propofol plays a key role in the inflammatory-dependent pathway after stroke, providing an important evidence for propofol as an efective strategy for neuroprotection in stroke.",
+ "body_excerpt": "Stroke is a disease caused by cerebral vascular obstruction and/or rupture which induces brain damage and leads to permanent disability and death.",
+ "citation_spans": [
+  "^{1,2)}",
+  "^{3)}",
+  "^{4)}",
+  "^{5)}",
+  "^{6)}",
+  "^{7)}",
+  "^{8)}",
+  "^{9)}",
+  "^{10)}",
+  "^{11)}",
+  "^{12)}",
+  "^{13)}",
+  "^{14)}",
+  "^{15)}",
+  "^{16)}",
+  "^{17)}",
+  "^{18)}",
+  "^{21)}",
+  "^{21,36)}",
+  "^{28)}",
+  "^{29)}",
+  "^{30)}",
+  "^{32)}",
+  "^{33)}",
+  "^{34)}",
+  "^{35)}"
+ ],
+ "references": [
+  {
+   "raw": "1) Durukan A, Tatlisumak T. Acute ischemic stroke: overview of major experimental rodent models, pathophysiology, and therapy of focal cerebral ischemia. Pharmacol. Biochem. Behav., 87, 179–197 (2007).",
+   "title": "Acute ischemic stroke: overview of major experimental rodent models, pathophysiology, and therapy of focal cerebral ischemia",
+   "authors": [
+    "Durukan A",
+    "Tatlisumak T"
+   ],
+   "year": 2007,
+   "journal": "Pharmacol. Biochem. Behav.",
+   "volume": "87",
+   "issue": null,
+   "pages": "179–197",
+   "doi": null
+  },
+  {
+   "raw": "2) Hou ST, MacManus JP. Molecular mechanisms of cerebral ischemia-induced neuronal death. Int. Rev. Cytol., 221, 93–148 (2002).",
+   "title": "Molecular mechanisms of cerebral ischemia-induced neuronal death",
+   "authors": [
+    "Hou ST",
+    "MacManus JP"
+   ],
+   "year": 2002,
+   "journal": "Int. Rev. Cytol.",
+   "volume": "221",
+   "issue": null,
+   "pages": "93–148",
+   "doi": null
+  },
+  {
+   "raw": "3) Zhang GL, Zhu ZH, Wang YZ. Neural stem cell transplantation therapy for brain ischemic stroke: review and perspectives. World J. Stem Cells., 11, 817–830 (2019).",
+   "title": "Neural stem cell transplantation therapy for brain ischemic stroke: review and perspectives",
+   "authors": [
+    "Zhang GL",
+    "Zhu ZH",
+    "Wang YZ"
+   ],
+   "year": 2019,
+   "journal": "World J. Stem Cells.",
+   "volume": "11",
+   "issue": null,
+   "pages": "817–830",
+   "doi": null
+  },
+  {
+   "raw": "4) Broughton BR, Reutens DC, Sobey CG. Apoptotic mechanisms after cerebral ischemia. Stroke, 40, e331–e339 (2009).",
+   "title": "Apoptotic mechanisms after cerebral ischemia",
+   "authors": [
+    "Broughton BR",
+    "Reutens DC",
+    "Sobey CG"
+   ],
+   "year": 2009,
+   "journal": "Stroke",
+   "volume": "40",
+   "issue": null,
+   "pages": "e331–e339",
+   "doi": null
+  },
+  {
+   "raw": "5) Kenney MJ, Ganta CK. Autonomic nervous system and immune system interactions. Compr. Physiol., 4, 1177–1200 (2014).",
+   "title": "Autonomic nervous system and immune system interactions",
+   "authors": [
+    "Kenney MJ",
+    "Ganta CK"
+   ],
+   "year": 2014,
+   "journal": "Compr. Physiol.",
+   "volume": "4",
+   "issue": null,
+   "pages": "1177–1200",
+   "doi": null
+  },
+  {
+   "raw": "6) Jiang C, Kong W, Wang Y, Ziai W, Yang Q, Zuo F, Li F, Wang Y, Xu H, Li Q, Yang J, Lu H, Zhang J, Wang J. Changes in the cellular immune system and circulating inflammatory markers of stroke patients. Oncotarget, 8, 3553–3567 (2017).",
+   "title": "Changes in the cellular immune system and circulating inflammatory markers of stroke patients",
+   "authors": [
+    "Jiang C",
+    "Kong W",
+    "Wang Y",
+    "Ziai W",
+    "Yang Q",
+    "Zuo F",
+    "Li F",
+    "Wang Y",
+    "Xu H",
+    "Li Q",
+    "Yang J",
+    "Lu H",
+    "Zhang J",
+    "Wang J"
+   ],
+   "year": 2017,
+   "journal": "Oncotarget",
+   "volume": "8",
+   "issue": null,
+   "pages": "3553–3567",
+   "doi": null
+  },
+  {
+   "raw": "7) Hernangómez M, Carrillo-Salinas FJ, Mecha M, Correa F, Mestre L, Loría F, Feliú A, Docagne F, Guaza C. Brain innate immunity in the regulation of neuroinflammation: therapeutic strategies by modulating CD200-CD200R interaction involve the cannabinoid system. Curr. Pharm. Des., 20, 4707–4722 (2014).",
+   "title": "Brain innate immunity in the regulation of neuroinflammation: therapeutic strategies by modulating CD200-CD200R interaction involve the cannabinoid system",
+   "authors": [
+    "Hernangómez M",
+    "Carrillo-Salinas FJ",
+    "Mecha M",
+    "Correa F",
+    "Mestre L",
+    "Loría F",
+    "Feliú A",
+    "Docagne F",
+    "Guaza C"
+   ],
+   "year": 2014,
+   "journal": "Curr. Pharm. Des.",
+   "volume": "20",
+   "issue": null,
+   "pages": "4707–4722",
+   "doi": null
+  },
+  {
+   "raw": "8) Amantea D, Micieli G, Tassorelli C, Cuartero MI, Ballesteros I, Certo M, Moro MA, Lizasoain I, Bagetta G. Rational modulation of the innate immune system for neuroprotection in ischemic stroke. Front. Neurosci., 9, 147 (2015).",
+   "title": "Rational modulation of the innate immune system for neuroprotection in ischemic stroke",
+   "authors": [
+    "Amantea D",
+    "Micieli G",
+    "Tassorelli C",
+    "Cuartero MI",
+    "Ballesteros I",
+    "Certo M",
+    "Moro MA",
+    "Lizasoain I",
+    "Bagetta G"
+   ],
+   "year": 2015,
+   "journal": "Front. Neurosci.",
+   "volume": "9",
+   "issue": null,
+   "pages": "147",
+   "doi": null
+  },
+  {
+   "raw": "9) de Rivero Vaccari JP, Lotocki G, Alonso OF, Bramlett HM, Dietrich WD, Keane RW. Therapeutic neutralization of the NLRP1 inflammasome reduces the innate immune response and improves histopathology after traumatic brain injury. J. Cereb. Blood Flow Metab., 29, 1251–1261 (2009).",
+   "title": "Therapeutic neutralization of the NLRP1 inflammasome reduces the innate immune response and improves histopathology after traumatic brain injury",
+   "authors": [
+    "de Rivero Vaccari JP",
+    "Lotocki G",
+    "Alonso OF",
+    "Bramlett HM",
+    "Dietrich WD",
+    "Keane RW"
+   ],
+   "year": 2009,
+   "journal": "J. Cereb. Blood Flow Metab.",
+   "volume": "29",
+   "issue": null,
+   "pages": "1251–1261",
+   "doi": null
+  },
+  {
+   "raw": "10) Yuze C, Huixue Z, Xiaoyu L, Jianjian W, Xiaoming Z, Shengnan S, Zhonglei B, Wenqi T, Shangwei N, Lihua W, Liying C. Overexpression of MicroRNA-9a-5p ameliorates NLRP1 inflammasomemediated ischemic injury in rats following ischemic stroke. Neuroscience, (2020), in press.",
+   "title": "Overexpression of MicroRNA-9a-5p ameliorates NLRP1 inflammasomemediated ischemic injury in rats following ischemic stroke",
+   "authors": [
+    "Yuze C",
+    "Huixue Z",
+    "Xiaoyu L",
+    "Jianjian W",
+    "Xiaoming Z",
+    "Shengnan S",
+    "Zhonglei B",
+    "Wenqi T",
+    "Shangwei N",
+    "Lihua W",
+    "Liying C"
+   ],
+   "year": 2020,
+   "journal": "Neuroscience",
+   "volume": null,
+   "issue": null,
+   "pages": "in press",
+   "doi": null
+  },
+  {
+   "raw": "11) Sun X, Song X, Zhang L, Sun J, Wei X, Meng L, An J. NLRP2 is highly expressed in a mouse model of ischemic stroke. Biochem. Biophys. Res. Commun., 479, 656–662 (2016).",
+   "title": "NLRP2 is highly expressed in a mouse model of ischemic stroke",
+   "authors": [
+    "Sun X",
+    "Song X",
+    "Zhang L",
+    "Sun J",
+    "Wei X",
+    "Meng L",
+    "An J"
+   ],
+   "year": 2016,
+   "journal": "Biochem. Biophys. Res. Commun.",
+   "volume": "479",
+   "issue": null,
+   "pages": "656–662",
+   "doi": null
+  },
+  {
+   "raw": "12) Fann DY, Lim YA, Cheng YL, Lok KZ, Chunduri P, Baik SH, Drummond GR, Dheen ST, Sobey CG, Jo DG, Chen CL, Arumugam TV. Evidence that NF-kappaB and MAPK signaling promotes NLRP inflammasome activation in neurons following ischemic stroke. Mol. Neurobiol., 55, 1082–1096 (2018).",
+   "title": "Evidence that NF-kappaB and MAPK signaling promotes NLRP inflammasome activation in neurons following ischemic stroke",
+   "authors": [
+    "Fann DY",
+    "Lim YA",
+    "Cheng YL",
+    "Lok KZ",
+    "Chunduri P",
+    "Baik SH",
+    "Drummond GR",
+    "Dheen ST",
+    "Sobey CG",
+    "Jo DG",
+    "Chen CL",
+    "Arumugam TV"
+   ],
+   "year": 2018,
+   "journal": "Mol. Neurobiol.",
+   "volume": "55",
+   "issue": null,
+   "pages": "1082–1096",
+   "doi": null
+  },
+  {
+   "raw": "13) Lamkanfi M, Dixit VM. Inflammasomes and their roles in health and disease. Annu. Rev. Cell Dev. Biol., 28, 137–161 (2012).",
+   "title": "Inflammasomes and their roles in health and disease",
+   "authors": [
+    "Lamkanfi M",
+    "Dixit VM"
+   ],
+   "year": 2012,
+   "journal": "Annu. Rev. Cell Dev. Biol.",
+   "volume": "28",
+   "issue": null,
+   "pages": "137–161",
+   "doi": null
+  },
+  {
+   "raw": "14) Mastronardi C, Whelan F, Yildiz OA, Hannestad J, Elashof D, McCann SM, Licinio J, Wong ML. Caspase 1 deficiency reduces inflammation-induced brain transcription. Proc. Natl. Acad. Sci. U.S.A., 104, 7205–7210 (2007).",
+   "title": "Caspase 1 deficiency reduces inflammation-induced brain transcription",
+   "authors": [
+    "Mastronardi C",
+    "Whelan F",
+    "Yildiz OA",
+    "Hannestad J",
+    "Elashof D",
+    "McCann SM",
+    "Licinio J",
+    "Wong ML"
+   ],
+   "year": 2007,
+   "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+   "volume": "104",
+   "issue": null,
+   "pages": "7205–7210",
+   "doi": null
+  },
+  {
+   "raw": "15) Berta T, Park CK, Xu ZZ, Xie RG, Liu T, Lü N, Liu YC, Ji RR. Extracellular caspase-6 drives murine inflammatory pain via microglial TNF-alpha secretion. J. Clin. Invest., 124, 1173–1186 (2014).",
+   "title": "Extracellular caspase-6 drives murine inflammatory pain via microglial TNF-alpha secretion",
+   "authors": [
+    "Berta T",
+    "Park CK",
+    "Xu ZZ",
+    "Xie RG",
+    "Liu T",
+    "Lü N",
+    "Liu YC",
+    "Ji RR"
+   ],
+   "year": 2014,
+   "journal": "J. Clin. Invest.",
+   "volume": "124",
+   "issue": null,
+   "pages": "1173–1186",
+   "doi": null
+  },
+  {
+   "raw": "16) Shabanzadeh AP, D’Onofrio PM, Monnier PP, Koeberle PD. Targeting caspase-6 and caspase-8 to promote neuronal survival following ischemic stroke. Cell Death Dis., 6, e1967 (2015).",
+   "title": "Targeting caspase-6 and caspase-8 to promote neuronal survival following ischemic stroke",
+   "authors": [
+    "Shabanzadeh AP",
+    "D’Onofrio PM",
+    "Monnier PP",
+    "Koeberle PD"
+   ],
+   "year": 2015,
+   "journal": "Cell Death Dis.",
+   "volume": "6",
+   "issue": null,
+   "pages": "e1967",
+   "doi": null
+  },
+  {
+   "raw": "17) Zhang Y, Goodyer C, LeBlanc A. Selective and protracted apoptosis in human primary neurons microinjected with active caspase-3, -6, -7, and -8. J. Neurosci., 20, 8384–8389 (2000).",
+   "title": "Selective and protracted apoptosis in human primary neurons microinjected with active caspase-3, -6, -7, and -8",
+   "authors": [
+    "Zhang Y",
+    "Goodyer C",
+    "LeBlanc A"
+   ],
+   "year": 2000,
+   "journal": "J. Neurosci.",
+   "volume": "20",
+   "issue": null,
+   "pages": "8384–8389",
+   "doi": null
+  },
+  {
+   "raw": "18) Chidambaran V, Costandi A, D’Mello A. Propofol: a review of its role in pediatric anesthesia and sedation. CNS Drugs, 29, 543–563 (2015).",
+   "title": "Propofol: a review of its role in pediatric anesthesia and sedation",
+   "authors": [
+    "Chidambaran V",
+    "Costandi A",
+    "D’Mello A"
+   ],
+   "year": 2015,
+   "journal": "CNS Drugs",
+   "volume": "29",
+   "issue": null,
+   "pages": "543–563",
+   "doi": null
+  },
+  {
+   "raw": "19) Marik PE. Propofol: an immunomodulating agent. Pharmacotherapy, 25, 28S–33S (2005).",
+   "title": "Propofol: an immunomodulating agent",
+   "authors": [
+    "Marik PE"
+   ],
+   "year": 2005,
+   "journal": "Pharmacotherapy",
+   "volume": "25",
+   "issue": null,
+   "pages": "28S–33S",
+   "doi": null
+  },
+  {
+   "raw": "20) Yu Y, Jian MY, Wang YZ, Han RQ. Propofol ameliorates calpaininduced collapsin response mediator protein-2 proteolysis in traumatic brain injury in rats. Chin. Med. J. (Engl.), 128, 919–927 (2015).",
+   "title": "Propofol ameliorates calpaininduced collapsin response mediator protein-2 proteolysis in traumatic brain injury in rats",
+   "authors": [
+    "Yu Y",
+    "Jian MY",
+    "Wang YZ",
+    "Han RQ"
+   ],
+   "year": 2015,
+   "journal": "Chin. Med. J. (Engl.)",
+   "volume": "128",
+   "issue": null,
+   "pages": "919–927",
+   "doi": null
+  },
+  {
+   "raw": "21) Ma J, Xiao W, Wang J, Wu J, Ren J, Hou J, Gu J, Fan K, Yu B. Propofol inhibits NLRP3 inflammasome and attenuates blast-induced traumatic brain injury in rats. Inflammation, 39, 2094–2103 (2016).",
+   "title": "Propofol inhibits NLRP3 inflammasome and attenuates blast-induced traumatic brain injury in rats",
+   "authors": [
+    "Ma J",
+    "Xiao W",
+    "Wang J",
+    "Wu J",
+    "Ren J",
+    "Hou J",
+    "Gu J",
+    "Fan K",
+    "Yu B"
+   ],
+   "year": 2016,
+   "journal": "Inflammation",
+   "volume": "39",
+   "issue": null,
+   "pages": "2094–2103",
+   "doi": null
+  },
+  {
+   "raw": "22) Madineni A, Alhadidi Q, Shah ZA. Cofilin inhibition restores neuronal cell death in oxygen-glucose deprivation model of ischemia. Mol. Neurobiol., 53, 867–878 (2016).",
+   "title": "Cofilin inhibition restores neuronal cell death in oxygen-glucose deprivation model of ischemia",
+   "authors": [
+    "Madineni A",
+    "Alhadidi Q",
+    "Shah ZA"
+   ],
+   "year": 2016,
+   "journal": "Mol. Neurobiol.",
+   "volume": "53",
+   "issue": null,
+   "pages": "867–878",
+   "doi": null
+  },
+  {
+   "raw": "23) Longa EZ, Weinstein PR, Carlson S, Cummins R. Reversible middle cerebral artery occlusion without craniectomy in rats. Stroke, 20, 84–91 (1989).",
+   "title": "Reversible middle cerebral artery occlusion without craniectomy in rats",
+   "authors": [
+    "Longa EZ",
+    "Weinstein PR",
+    "Carlson S",
+    "Cummins R"
+   ],
+   "year": 1989,
+   "journal": "Stroke",
+   "volume": "20",
+   "issue": null,
+   "pages": "84–91",
+   "doi": null
+  },
+  {
+   "raw": "24) Bousser MG. Platelets, atherothrombosis, antiplatelet drugs and cerebral ischemia. Bull. Acad Natl. Med., 197, 389–394 (2013), Platelets, atherothrombosis, antiplatelet drugs and cerebral ischemia.",
+   "title": "Platelets, atherothrombosis, antiplatelet drugs and cerebral ischemia",
+   "authors": [
+    "Bousser MG"
+   ],
+   "year": 2013,
+   "journal": "Bull. Acad Natl. Med.",
+   "volume": "197",
+   "issue": null,
+   "pages": "389–394",
+   "doi": null
+  },
+  {
+   "raw": "25) Turley KR, Toledo-Pereyra LH, Kothari RU. Molecular mechanisms in the pathogenesis and treatment of acute ischemic stroke. J. Invest. Surg., 18, 207–218 (2005).",
+   "title": "Molecular mechanisms in the pathogenesis and treatment of acute ischemic stroke",
+   "authors": [
+    "Turley KR",
+    "Toledo-Pereyra LH",
+    "Kothari RU"
+   ],
+   "year": 2005,
+   "journal": "J. Invest. Surg.",
+   "volume": "18",
+   "issue": null,
+   "pages": "207–218",
+   "doi": null
+  },
+  {
+   "raw": "26) Esenwa CC, Elkind MS. Inflammatory risk factors, biomarkers and associated therapy in ischaemic stroke. Nat Rev Neurol., 12, 594–604 (2016).",
+   "title": "Inflammatory risk factors, biomarkers and associated therapy in ischaemic stroke",
+   "authors": [
+    "Esenwa CC",
+    "Elkind MS"
+   ],
+   "year": 2016,
+   "journal": "Nat Rev Neurol.",
+   "volume": "12",
+   "issue": null,
+   "pages": "594–604",
+   "doi": null
+  },
+  {
+   "raw": "27) Freeman LC, Ting JP. The pathogenic role of the inflammasome in neurodegenerative diseases. J. Neurochem., 136 (Suppl. 1), 29–38 (2016).",
+   "title": "The pathogenic role of the inflammasome in neurodegenerative diseases",
+   "authors": [
+    "Freeman LC",
+    "Ting JP"
+   ],
+   "year": 2016,
+   "journal": "J. Neurochem.",
+   "volume": "136",
+   "issue": "Suppl. 1",
+   "pages": "29–38",
+   "doi": null
+  },
+  {
+   "raw": "28) Fann DY, Lee SY, Manzanero S, et al. Intravenous immunoglobulin suppresses NLRP1 and NLRP3 inflammasome-mediated neuronal death in ischemic stroke. Cell Death Dis., 4, e790 (2013).",
+   "title": "Intravenous immunoglobulin suppresses NLRP1 and NLRP3 inflammasome-mediated neuronal death in ischemic stroke",
+   "authors": [
+    "Fann DY",
+    "Lee SY",
+    "Manzanero S",
+    "et al"
+   ],
+   "year": 2013,
+   "journal": "Cell Death Dis.",
+   "volume": "4",
+   "issue": null,
+   "pages": "e790",
+   "doi": null
+  },
+  {
+   "raw": "29) Gong Z, Pan J, Shen Q, Li M, Peng Y. Mitochondrial dysfunction induces NLRP3 inflammasome activation during cerebral ischemia/ reperfusion injury. J. Neuroinflammation, 15, 242 (2018).",
+   "title": "Mitochondrial dysfunction induces NLRP3 inflammasome activation during cerebral ischemia/ reperfusion injury",
+   "authors": [
+    "Gong Z",
+    "Pan J",
+    "Shen Q",
+    "Li M",
+    "Peng Y"
+   ],
+   "year": 2018,
+   "journal": "J. Neuroinflammation",
+   "volume": "15",
+   "issue": null,
+   "pages": "242",
+   "doi": null
+  },
+  {
+   "raw": "30) Zhao XC, Zhang LM, Tong DY, An P, Jiang C, Zhao P, Chen WM, Wang J. Propofol increases expression of basic fibroblast growth factor after transient cerebral ischemia in rats. Neurochem. Res., 38, 530–537 (2013).",
+   "title": "Propofol increases expression of basic fibroblast growth factor after transient cerebral ischemia in rats",
+   "authors": [
+    "Zhao XC",
+    "Zhang LM",
+    "Tong DY",
+    "An P",
+    "Jiang C",
+    "Zhao P",
+    "Chen WM",
+    "Wang J"
+   ],
+   "year": 2013,
+   "journal": "Neurochem. Res.",
+   "volume": "38",
+   "issue": null,
+   "pages": "530–537",
+   "doi": null
+  },
+  {
+   "raw": "31) Martinon F, Tschopp J. Inflammatory caspases: linking an intracellular innate immune system to autoinflammatory diseases. Cell, 117, 561–574 (2004).",
+   "title": "Inflammatory caspases: linking an intracellular innate immune system to autoinflammatory diseases",
+   "authors": [
+    "Martinon F",
+    "Tschopp J"
+   ],
+   "year": 2004,
+   "journal": "Cell",
+   "volume": "117",
+   "issue": null,
+   "pages": "561–574",
+   "doi": null
+  },
+  {
+   "raw": "32) Girling KD, Demers MJ, Laine J, Zhang S, Wang YT, Graham RK. Activation of caspase-6 and cleavage of caspase-6 substrates is an early event in NMDA receptor-mediated excitotoxicity. J. Neurosci. Res., 96, 391–406 (2018).",
+   "title": "Activation of caspase-6 and cleavage of caspase-6 substrates is an early event in NMDA receptor-mediated excitotoxicity",
+   "authors": [
+    "Girling KD",
+    "Demers MJ",
+    "Laine J",
+    "Zhang S",
+    "Wang YT",
+    "Graham RK"
+   ],
+   "year": 2018,
+   "journal": "J. Neurosci. Res.",
+   "volume": "96",
+   "issue": null,
+   "pages": "391–406",
+   "doi": null
+  },
+  {
+   "raw": "33) Martin DDO, Schmidt ME, Nguyen YT, Lazic N, Hayden MR. Identification of a novel caspase cleavage site in huntingtin that regulates mutant huntingtin clearance. FASEB J., 33, 3190–3197 (2019).",
+   "title": "Identification of a novel caspase cleavage site in huntingtin that regulates mutant huntingtin clearance",
+   "authors": [
+    "Martin DDO",
+    "Schmidt ME",
+    "Nguyen YT",
+    "Lazic N",
+    "Hayden MR"
+   ],
+   "year": 2019,
+   "journal": "FASEB J.",
+   "volume": "33",
+   "issue": null,
+   "pages": "3190–3197",
+   "doi": null
+  },
+  {
+   "raw": "34) Guo H, Albrecht S, Bourdeau M, Petzke T, Bergeron C, LeBlanc AC. Active caspase-6 and caspase-6-cleaved tau in neuropil threads, neuritic plaques, and neurofibrillary tangles of Alzheimer’s disease. Am. J. Pathol., 165, 523–531 (2004).",
+   "title": "Active caspase-6 and caspase-6-cleaved tau in neuropil threads, neuritic plaques, and neurofibrillary tangles of Alzheimer’s disease",
+   "authors": [
+    "Guo H",
+    "Albrecht S",
+    "Bourdeau M",
+    "Petzke T",
+    "Bergeron C",
+    "LeBlanc AC"
+   ],
+   "year": 2004,
+   "journal": "Am. J. Pathol.",
+   "volume": "165",
+   "issue": null,
+   "pages": "523–531",
+   "doi": null
+  },
+  {
+   "raw": "35) Harrison DC, Davis RP, Bond BC, Campbell CA, James MF, Parsons AA, Philpott KL. Caspase mRNA expression in a rat model of focal cerebral ischemia. Brain Res. Mol. Brain Res., 89, 133–146 (2001).",
+   "title": "Caspase mRNA expression in a rat model of focal cerebral ischemia",
+   "authors": [
+    "Harrison DC",
+    "Davis RP",
+    "Bond BC",
+    "Campbell CA",
+    "James MF",
+    "Parsons AA",
+    "Philpott KL"
+   ],
+   "year": 2001,
+   "journal": "Brain Res. Mol. Brain Res.",
+   "volume": "89",
+   "issue": null,
+   "pages": "133–146",
+   "doi": null
+  },
+  {
+   "raw": "36) Zhang Z, Tian L, Jiang K. Propofol attenuates inflammatory response and apoptosis to protect d-galactosamine/lipopolysaccharide induced acute liver injury via regulating TLR4/NF-kappaB/NLRP3 pathway. Int. Immunopharmacol., 77, 105974 (2019).",
+   "title": "Propofol attenuates inflammatory response and apoptosis to protect d-galactosamine/lipopolysaccharide induced acute liver injury via regulating TLR4/NF-kappaB/NLRP3 pathway",
+   "authors": [
+    "Zhang Z",
+    "Tian L",
+    "Jiang K"
+   ],
+   "year": 2019,
+   "journal": "Int. Immunopharmacol.",
+   "volume": "77",
+   "issue": null,
+   "pages": "105974",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [
+  "GraphPad Prism",
+  "image J"
+ ],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "present",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Propofol Attenuates Inflammatory Damage via Inhibiting NLRP1-Casp1-Casp6 Signaling in Ischemic Brain Injury"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Zhuo Ma,<sup>a,b</sup> Kai Li,<sup>a</sup> Peng Chen,<sup>a</sup> Jizheng Pan,<sup>a</sup> Xuyang Li,<sup>a</sup> and Guoqing Zhao<sup>*,a</sup>"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "<sup>a</sup>China-Japan Union Hospital of Jilin University; 126 Sendai Street, Changchun, Jilin 130033, China; and <sup>b</sup>Hospital of Xi'an Jiaotong University; 76 Yanta West Street, Xi'an, Shaanxi 710061, China."
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "Biol. Pharm. Bull. 43, 1481–1489 (2020)"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "Biol. Pharm. Bull. 43, 1481–1489 (2020)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "Received January 16, 2020; accepted July 2, 2020"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Vol. 43, No. 10"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Vol. 43, No. 10"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "Biol. Pharm. Bull. 43, 1481–1489 (2020)"
+   },
+   {
+    "page": 8,
+    "uid": "u8_2",
+    "kind": "quote",
+    "quote": "1489"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "Key words propofol; caspase-1; caspase-6; nucleotide-binding domain, leucine-rich-repeat containing family, pyrin domain-containing 1 (NLRP1); stroke"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "Stroke is a common cerebrovascular disease. Inflammation-induced neuronal death is one of the key factors in stroke pathology."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "INTRODUCTION"
+   },
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "Inflammasome are macromolecular complexes, which are usually composed of the nucleotide-binding oligomerization domain-like receptor (NLR) molecules"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "the efector molecule caspase-1 (casp1).<sup>9)</sup>"
+   },
+   {
+    "page": 7,
+    "uid": "u7_5",
+    "kind": "quote",
+    "quote": "propofol regulated NLRP3 inflammasome via inhibiting reactive oxygen species (ROS) or nuclear factor kappaB (NF-κB) in acute brain or liver injury.<sup>21,36)</sup>"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 7,
+    "uid": "u7_10",
+    "kind": "quote",
+    "quote": "REFERENCES"
+   },
+   {
+    "page": 7,
+    "uid": "u7_11",
+    "kind": "quote",
+    "quote": "1) Durukan A, Tatlisumak T. Acute ischemic stroke: overview of major experimental rodent models, pathophysiology, and therapy of focal cerebral ischemia. Pharmacol. Biochem. Behav., 87, 179–197 (2007)."
+   },
+   {
+    "page": 8,
+    "uid": "u8_4",
+    "kind": "quote",
+    "quote": "36) Zhang Z, Tian L, Jiang K. Propofol attenuates inflammatory response and apoptosis to protect d-galactosamine/lipopolysaccharide induced acute liver injury via regulating TLR4/NF-kappaB/NLRP3 pathway. Int. Immunopharmacol., 77, 105974 (2019)."
+   }
+  ],
+  "基金": [
+   {
+    "page": 7,
+    "uid": "u7_9",
+    "kind": "counter",
+    "quote": "Conflict of Interest The authors declare no conflict of interest.",
+    "how": "全文 9 页查过：首页只有 Received/Accepted 日期行，无基金脚注；文末在 REFERENCES 前只有 Conflict of Interest 声明，无 Acknowledgments/謝辞 段；全文检索 Grant/JSPS/KAKENHI/課題番号/助成/fund 均 0 命中"
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_5",
+    "kind": "quote",
+    "quote": "Statistical analysis of data was performed using GraphPad Prism software (La Jolla, CA, U.S.A.)."
+   },
+   {
+    "page": 1,
+    "uid": "u1_4",
+    "kind": "quote",
+    "quote": "The protein was quantitatively analyzed by image J software"
+   },
+   {
+    "page": 2,
+    "uid": "u2_4",
+    "kind": "quote",
+    "quote": "Digital image J (Ver1.37c, NIH) was used to calculate the percentage of infarct area in each slice"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 7,
+    "uid": "u7_10",
+    "kind": "counter",
+    "quote": "REFERENCES",
+    "how": "全文 9 页检索 GEO/NCBI/UniProt/GenBank/PDB/accession/database/data set 均 0 命中；Western blot、免疫荧光与 MCAO 动物实验数据均为本文自测，无公共数据集引用，文末无 Data availability 段"
+   }
+  ]
+ },
+ "notes": [
+  "英文全文（Regular Article），和文题名与和文要旨均无，故 title 记英文题名、title_en 记 null，abstract 记 null、abstract_en 记首页未加标题的摘要段；刊名只以缩写 Biol. Pharm. Bull. 出现，journal 记 null、journal_en 记缩写",
+  "卷/期/页取页眉两组：「Vol. 43, No. 10」与「Biol. Pharm. Bull. 43, 1481–1489 (2020)」，起止页 1481-1489 与页脚 1481/1489 一致；DOI 号为 b20-00050（文件名同），正文未印 DOI 故 references 的 doi 全记 null",
+  "Key words 行以分号分隔 5 项，第 4 项本身含逗号与括号（NLRP1 全称），按分号拆分后原样保留",
+  "参考文献 36 条：p7 输出 1)〜21)、p8 输出 22)〜36) 且重复了一遍 7)〜21)，已按编号去重；第 10 条为「Neuroscience, (2020), in press.」无卷无页，第 27 条期为 Suppl. 1，均照原文记；软件两处为 GraphPad Prism（统计）与 image J（Western blot 条带定量、脑梗面积计算），基金反证依据是文末只有 COI 声明、无致谢与资助脚注"
+ ]
+}

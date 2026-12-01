@@ -1,0 +1,298 @@
+{
+ "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+ "zone": "A",
+ "document_type": "article",
+ "title": "ナノストライプ構造による低摩擦発現機構に関する研究",
+ "title_en": "Study on the friction reduction mechanism by nanostripe structure",
+ "authors": [
+  "齊藤 正利",
+  "安藤 泰久"
+ ],
+ "affiliations": [
+  "東京農工大学"
+ ],
+ "journal": "日本機械学会 2017年度年次大会 講演論文集",
+ "journal_en": null,
+ "year": 2017,
+ "volume": null,
+ "issue": "17-1",
+ "pages_range": null,
+ "keywords": [
+  "Nanostripe structure, Solid lubrication, Vacuum, Wear, Transfer film, Au, Ag, Cr, Mechanical polishing"
+ ],
+ "abstract": null,
+ "abstract_en": "In this study, we have investigated the friction properties of nanostripe structures under a high vacuum condition. Nanostripe structure has a multilayer film on a microscale slope array. The multilayer consists of soft metal (Au or Ag) and hard metal of Cr. The nanostripe structures of Au and Cr and of Ag and Cr were rubbed with \\mathbf { A l } _ { 2 } \\mathbf { O } _ { 3 }ball under loads of 0.36-0.58 N, 2.4-3.5 N, and 6.5-9.8 N and 1.4-1.8 N, respectively. Another kind of nanostripe structure was prepared for Ag and Cr, i.e., the multilayer film on the substrate was polished prior to friction tests. The results showed tha friction coefficient for nanostripe structures of Au and Cr decreased to 0.3-0.4 after about 800 oscillations. Friction coefficient for polished nanostripe structures of Ag and Cr decreased lower than that of the unpolished after about 100 oscillations. Both polished nanostripe structure and unpolished showed low friction coefficient between 0.2-0.3 after initial friction. The polishing nanostripe structure improves the high friction in the initial friction.in vacuum.",
+ "body_excerpt": "機械部品の摺動部では，摩擦や摩耗を低減させるため，一般的に潤滑油やグリース等の液体潤滑剤が使用されている。しかし高真空，高荷重，高温環境下では液体潤滑剤の使用が困難であるため，固体潤滑剤を使用する事が多い。",
+ "citation_spans": [
+  "^{①}",
+  "⁽²⁾",
+  "⁽³⁾",
+  "(2)",
+  "(3)"
+ ],
+ "references": [
+  {
+   "raw": "(1) 日本トライボロジー協会, “固体潤滑ハンドブック”, 養賢堂, (1990), pp.53-55.",
+   "authors": [
+    "日本トライボロジー協会"
+   ],
+   "year": 1990,
+   "title": "固体潤滑ハンドブック",
+   "journal": "養賢堂",
+   "volume": null,
+   "issue": null,
+   "pages": "53-55",
+   "doi": null
+  },
+  {
+   "raw": "(2) Y Ando, K miyake, A Mizuno, A Korenaga, M Nakano and H Mano, Fabrication of nanostripe surface structure by multilaye film deposition combined with micropatterning, Nanotechnology 21 (2010)",
+   "authors": [
+    "Y Ando",
+    "K miyake",
+    "A Mizuno",
+    "A Korenaga",
+    "M Nakano",
+    "H Mano"
+   ],
+   "year": 2010,
+   "title": "Fabrication of nanostripe surface structure by multilaye film deposition combined with micropatterning",
+   "journal": "Nanotechnology",
+   "volume": "21",
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(3) 阿部俊介, 安藤泰久, “硬質金属と軟質金属を組み合わせたナノストライプ構造の乾燥摩擦特性”, トライボロジスト, Vol.61, No.1 (2016), pp. 50-58",
+   "authors": [
+    "阿部俊介",
+    "安藤泰久"
+   ],
+   "year": 2016,
+   "title": "硬質金属と軟質金属を組み合わせたナノストライプ構造の乾燥摩擦特性",
+   "journal": "トライボロジスト",
+   "volume": "61",
+   "issue": "1",
+   "pages": "50-58",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "present",
+  "页码": "absent_in_source",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "ナノストライプ構造による低摩擦発現機構に関する研究"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Study on the friction reduction mechanism by nanostripe structure"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "○学 齊藤 正利<sup>*1</sup>，安藤 泰久<sup>*1</sup>Masatoshi SAITO<sup>*1</sup>, Yasuhisa ANDO<sup>*1</sup>"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "東京農工大学 Tokyo University of Agriculture and Technology"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "quote",
+    "quote": "[No.17-1] 日本機械学会 2017年度年次大会 講演論文集 〔2017.9.3-6, (さいたま)〕"
+   },
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "[No.17-1] 日本機械学会 2017 年度年次大会 講演論文集 〔2017.9.3-6, (さいたま)〕"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "CopyrightⒸ2017 一般社団法人 日本機械学会"
+   },
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "quote",
+    "quote": "[No.17-1] 日本機械学会 2017年度年次大会 講演論文集 〔2017.9.3-6, (さいたま)〕"
+   }
+  ],
+  "卷": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "counter",
+    "quote": "[No.17-1] 日本機械学会 2017年度年次大会 講演論文集 〔2017.9.3-6, (さいたま)〕",
+    "how": "全5页页眉页脚统一为 «CopyrightⒸ2017 一般社団法人 日本機械学会» 与 «[No.17-1] …講演論文集 〔2017.9.3-6…〕»，无 «第N巻/Vol.N» 形态；講演論文集按年度连番 «No.17-1» 编号，不设巻号，故卷判 absent_in_source"
+   }
+  ],
+  "期": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "quote",
+    "quote": "[No.17-1] 日本機械学会 2017年度年次大会 講演論文集 〔2017.9.3-6, (さいたま)〕"
+   }
+  ],
+  "页码": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "counter",
+    "quote": "[No.17-1] 日本機械学会 2017年度年次大会 講演論文集 〔2017.9.3-6, (さいたま)〕",
+    "how": "全5页盲视图无 {Page-number} 块：页眉只有 Copyright 行、页脚只有 [No.17-1] 講演論文集行，均无印刷页码；首页 «S1110204»(u0_1) 是講演論文番号不是页码；文献中的 «pp.53-55» 属被引文献页码"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Key Words : Nanostripe structure, Solid lubrication, Vacuum, Wear, Transfer film, Au, Ag, Cr, Mechanical polishing"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "In this study, we have investigated the friction properties of nanostripe structures under a high vacuum condition. Nanostripe structure has a multilayer film on a microscale slope array."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "1. 緒 言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "機械部品の摺動部では，摩擦や摩耗を低減させるため，一般的に潤滑油やグリース等の液体潤滑剤が使用されている。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "流動性が低いために一度薄膜が剥離すると潤滑機能を失うという欠点がある $ ^{①} $。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "研磨する事で成膜金属が交互に現れる構造である(2)．"
+   },
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "quote",
+    "quote": "摩擦試験では図 2 に示すようなボールオンプレート型往復摩擦試験装置を使用した(3)．"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 4,
+    "uid": "u4_7",
+    "kind": "quote",
+    "quote": "## 文 献"
+   },
+   {
+    "page": 4,
+    "uid": "u4_11",
+    "kind": "quote",
+    "quote": "文獻"
+   },
+   {
+    "page": 4,
+    "uid": "u4_8",
+    "kind": "quote",
+    "quote": "(1) 日本トライボロジー協会, “固体潤滑ハンドブック”, 養賢堂, (1990), pp.53-55."
+   },
+   {
+    "page": 4,
+    "uid": "u4_10",
+    "kind": "quote",
+    "quote": "(3) 阿部俊介, 安藤泰久, “硬質金属と軟質金属を組み合わせたナノストライプ構造の乾燥摩擦特性”, トライボロジスト, Vol.61, No.1 (2016), pp. 50-58"
+   }
+  ],
+  "基金": [
+   {
+    "page": 4,
+    "uid": "u4_6",
+    "kind": "counter",
+    "quote": "マイクロスケールの周期的傾斜構造が施された Si ウェハ上に Au 又は Ag と Cr を積層したナノストライプ構造試験片を作製し，真空環境下で摩擦試験を行った結果",
+    "how": "全文5页检索 «謝辞/謝 辞/科研費/科学研究費/JSPS/KAKENHI/助成» 均 0 命中；正文止于 «6. 結 言»(u4_5) 的结论段(u4_6)，其后直接是 «文 献»，无致谢段与基金标注"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "counter",
+    "quote": "往復摩擦は1000回行い，摩擦試験前後の試験片，摺動子の表面をレーザー顕微鏡で観察した．",
+    "how": "全文5页检索 «ソフト/ImageJ/MATLAB/Python/SPSS/SAS/COMSOL» 均 0 命中；数据分析为ひずみゲージの較正係数による摩擦係数算出与レーザー顕微鏡観察，无统计/图像分析软件记载"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 4,
+    "uid": "u4_8",
+    "kind": "counter",
+    "quote": "(1) 日本トライボロジー協会, “固体潤滑ハンドブック”, 養賢堂, (1990), pp.53-55.",
+    "how": "全文5页无 PDB/NCBI/UniProt/GenBank 等 accession，也无 «○○データベース/統計調査» 类数据集名；摩擦係数・摩耗率均为本文真空摩擦试验自测数据，文末 3 条文献为手册与论文，无数据集引用"
+   }
+  ]
+ },
+ "notes": [
+  "本文为日本機械学会 2017 年度年次大会 講演論文集 的講演論文(页脚 «[No.17-1] 日本機械学会 2017年度年次大会 講演論文集 〔2017.9.3-6, (さいたま)〕»，5 页全同)；刊名取该行，原文无英文誌名，journal_en 记 null",
+  "期号取 «No.17-1»(按规范 «No.N 记在期»)，它同时是講演論文集の年度連番；卷判 absent_in_source——全文无 «第N巻/Vol.N»，講演論文集不设巻号，不据文件名 2017_0 回填",
+  "页码判 absent_in_source：本体裁(講演論文集抜刷)页眉只有 Copyright 行、页脚只有 [No.17-1] 行，5 页盲视图均无 {Page-number} 块；«S1110204» 是講演論文番号(セッション+連番)不是页码",
+  "著者 «○学 齊藤 正利^{*1}，安藤 泰久^{*1}» 中 «○»(口頭発表者)与 «学»(学生会員)是标记、^{*1} 是所属序号，均已剥离；和文/英文姓名在同一块 u0_4，机构只有 1 个(東京農工大学 / Tokyo University of Agriculture and Technology)",
+  "摘要只有英文(u0_4 与著者同块)，和文側自 «1. 緒 言» 起无要旨，abstract 记 null；关键词行 «Key Words : …» 在 u0_5",
+  "参考文献 3 条在 «文 献»(u4_7/u4_11 两个 OCR 变体)下，与正文上标 ①(1)・(2)・(3) 一一对应；基金・软件・数据集按全文检索结果判 absent_in_source"
+ ]
+}

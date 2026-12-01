@@ -1,0 +1,675 @@
+{
+ "doc": "00528_ssi_4_1_4_1",
+ "zone": "A",
+ "document_type": "article",
+ "title": "損失は協力行動を促進するか：カタストロフゲームによる実験的アプローチ",
+ "title_en": "Do Losses Promote Cooperation? : Experimental Approach with the “Catastrophe Game”",
+ "authors": [
+  "後藤 晶"
+ ],
+ "affiliations": [
+  "山梨英和大学"
+ ],
+ "journal": "社会情報学",
+ "journal_en": null,
+ "year": 2015,
+ "volume": "4",
+ "issue": "1",
+ "pages_range": "1-16",
+ "keywords": [
+  "カタストロフ",
+  "繰り返し公共財ゲーム",
+  "実験",
+  "協力行動"
+ ],
+ "abstract": "東日本大震災に見られるように，人間は常にいつ生じるかわからない「変動」に直面しながら生きている。本研究においては突然起こる外生的な変動を「カタストロフ」と定義する。その上で，発生時期においてあいまい性を有するカタストロフの「予告」及び「発生」が協力行動に与える影響を検討する。そのために，繰り返し公共財ゲームをベースとした新たなゲームである「カタストロフゲーム」を提案し，実験的な検証を行った。実験時には損失の「発生の確実性」「発生する期間」，そして「発生する損失の規模」を伝えて実施した。その結果，①カタストロフの予告による貢献額の変化は認められなかった。一方，予告されたカタストロフの発生によって，②全てのプレイヤーにカタストロフが発生する条件における貢献額の増加，一部のプレイヤーにカタストロフが発生する条件において③カタストロフ発生群における貢献額の増加，④カタストロフ非発生群における貢献額の増加が認められた。本研究では実験ゲームの枠組みによって災害時に観察されてきた人間行動と類似した結果が観察された。損失発生の単純な予告や予測は人間行動に影響を与えないことが示唆され，どのような情報が予告や予測として効果的なものになるのか，そしてなぜ損失発生時に協力行動が促進されるのか，その動機に対する検討が今後の課題としてあげられる。",
+ "abstract_en": "A disaster, such as a large earthquake, is a type of “catastrophe.” This study defines catastrophes as abrupt changes that occur from the sudden response of a system to a smooth change in the external condition. The purpose of this article is to identify the cooperative behavior when the catastrophe, the timing of which is ambiguous, occurs using the “Catastrophe Game” modified from the public goods game. Our results show that (1) we could not observe the effect of advance notice of a catastrophe. On the other hand, (2) we found all victims’ cooperative behavior after the catastrophe in the “Total Catastrophe Game”, in which the catastrophe occurred for all players. Similarly, we found (3) victims’ cooperative behavior and (4) non-victims’ cooperative behavior after the catastrophe in the “Partial Catastrophe Game”, in which the catastrophe occurred for a portion of the players. We observed the same human behavior with respect to the occurrence of disasters as that of disasters in the frame of the experimental game. This study implies that advance notices and forecasts do not provide a suficient efect to prevent a decrease in human behavior.",
+ "body_excerpt": "2011年3月11日，日本は東日本大震災に直面した。この未曾有の大災害により多くの人命が失われ，生き残った人々は避難所暮らしを強いられるなど困窮を極めることとなった。",
+ "citation_spans": [
+  "(Gintis, 2009)",
+  "(Ledyard, 1995; Chaundhri, 2008)",
+  "(e.g. Fehr & Gächter, 2000)",
+  "(e.g. Fehr & Fischbacher, 2004)",
+  "(e.g. Sefton et al, 2007)",
+  "(Thom, 1975; Vladmir, 1992)",
+  "(e.g. Lichtenstein et al., 1978)",
+  "（例えば竹村（2009）など）",
+  "Fischbacher（2007）",
+  "（Neitzel, & Sääksvuori, 2013）",
+  "(Akaike, 1973)",
+  "（R Core Team, 2014）",
+  "（Bates et al, 2014）",
+  "（Kuznetsova et al, 2014）",
+  "（Wickham, 2014）"
+ ],
+ "references": {
+  "references": [
+   {
+    "raw": "Akaike, H.（1973）Information Theory and An Extension of the Maximum Likelihood P r i nciple, Proceedin g s of the 2nd International Symposium on Information , Petrov, B. N., and Caski, F.（eds.), Akadimiai Kiado, Budapest, pp.267-281.",
+    "authors": [
+     "Akaike, H."
+    ],
+    "year": 1973,
+    "title": "Information Theory and An Extension of the Maximum Likelihood Principle",
+    "journal": "Proceedings of the 2nd International Symposium on Information Theory",
+    "volume": null,
+    "issue": null,
+    "pages": "267-281",
+    "doi": null
+   },
+   {
+    "raw": "Bates, D., Maechler, M., Bolker, B. and Walker, S. (2014) lme4: Linear mixed-effects models using Eigen and S4, <http://lme4.r-forge.r-project.org> Accessed 2014, September 1.",
+    "authors": [
+     "Bates, D.",
+     "Maechler, M.",
+     "Bolker, B.",
+     "Walker, S."
+    ],
+    "year": 2014,
+    "title": "lme4: Linear mixed-effects models using Eigen and S4",
+    "journal": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null
+   },
+   {
+    "raw": "C hau nd h r i, A .（2 0 0 8）Ex p eriments in Economics: Playing Fair with money Routledge, London, 272p.",
+    "authors": [
+     "Chaudhri, A."
+    ],
+    "year": 2008,
+    "title": "Experiments in Economics: Playing Fair with money",
+    "journal": "Routledge",
+    "volume": null,
+    "issue": null,
+    "pages": "272p.",
+    "doi": null
+   },
+   {
+    "raw": "Chaundhri, A. and Paichayontvijit, T. (2006) Conditional Cooperation and Voluntary Contributions to a Public Good, *Economics Bulletin*, 3(8), pp.1-14.",
+    "authors": [
+     "Chaundhri, A.",
+     "Paichayontvijit, T."
+    ],
+    "year": 2006,
+    "title": "Conditional Cooperation and Voluntary Contributions to a Public Good",
+    "journal": "Economics Bulletin",
+    "volume": "3",
+    "issue": "8",
+    "pages": "1-14",
+    "doi": null
+   },
+   {
+    "raw": "Cherry, T. L, Kroll, S. and Shogren, J. F. （ 2 0 0 5 ) T h e I m p a c t o f E n d ow m e nt Heterogeneity and Origin on Public Good Contributions: Evidence from the Lab, Journal of Behavior and Organization, 57, pp.357-365.",
+    "authors": [
+     "Cherry, T. L.",
+     "Kroll, S.",
+     "Shogren, J. F."
+    ],
+    "year": 2005,
+    "title": "The Impact of Endowment Heterogeneity and Origin on Public Good Contributions: Evidence from the Lab",
+    "journal": "Journal of Behavior and Organization",
+    "volume": "57",
+    "issue": null,
+    "pages": "357-365",
+    "doi": null
+   },
+   {
+    "raw": "Fehr, E. and Gächter, S.（2000）Cooperation a n d P u n i s h m e n t i n P u b l i c G o o d s Experiments, The American Economic , 90(4), pp.980-984.",
+    "authors": [
+     "Fehr, E.",
+     "Gächter, S."
+    ],
+    "year": 2000,
+    "title": "Cooperation and Punishment in Public Goods Experiments",
+    "journal": "The American Economic Review",
+    "volume": "90",
+    "issue": "4",
+    "pages": "980-984",
+    "doi": null
+   },
+   {
+    "raw": "Fischbacher, U., Gächter, S. and Fehr, E. (2001) Are People Conditionally Cooperative?: Evidence from a Public Goods Experiment, *Economics Letters*, 71, pp.397-404.",
+    "authors": [
+     "Fischbacher, U.",
+     "Gächter, S.",
+     "Fehr, E."
+    ],
+    "year": 2001,
+    "title": "Are People Conditionally Cooperative?: Evidence from a Public Goods Experiment",
+    "journal": "Economics Letters",
+    "volume": "71",
+    "issue": null,
+    "pages": "397-404",
+    "doi": null
+   },
+   {
+    "raw": "Fischbacher, U. (2007) z-Tree: Zurich Toolbox for Ready-made Economic Experiments, *Experimental Economics*, 10(2), pp.171-178.",
+    "authors": [
+     "Fischbacher, U."
+    ],
+    "year": 2007,
+    "title": "z-Tree: Zurich Toolbox for Ready-made Economic Experiments",
+    "journal": "Experimental Economics",
+    "volume": "10",
+    "issue": "2",
+    "pages": "171-178",
+    "doi": null
+   },
+   {
+    "raw": "Gintis, H. (2009) *The Bounds of Reason: Game Theory and the Unification of Behavioral Sciences*, Princeton University Press, Princeton, 304p.",
+    "authors": [
+     "Gintis, H."
+    ],
+    "year": 2009,
+    "title": "The Bounds of Reason: Game Theory and the Unification of Behavioral Sciences",
+    "journal": "Princeton University Press",
+    "volume": null,
+    "issue": null,
+    "pages": "304p.",
+    "doi": null
+   },
+   {
+    "raw": "後藤 晶(2014a)「損失と協力行動に関する一考察：成果報酬条件におけるカタストロフゲームによる実験的アプローチ」，『情報知識学会誌』，24(2)，pp.164-171.",
+    "authors": [
+     "後藤 晶"
+    ],
+    "year": 2014,
+    "title": "損失と協力行動に関する一考察：成果報酬条件におけるカタストロフゲームによる実験的アプローチ",
+    "journal": "情報知識学会誌",
+    "volume": "24",
+    "issue": "2",
+    "pages": "164-171",
+    "doi": null
+   },
+   {
+    "raw": "後藤 晶(2014b)「損失が発生する「範囲」は協力行動に影響を与えるか？：カタストロフゲームによる実験的アプローチ」，『情報コミュニケーション学会誌』，10(1), pp.17-26.",
+    "authors": [
+     "後藤 晶"
+    ],
+    "year": 2014,
+    "title": "損失が発生する「範囲」は協力行動に影響を与えるか？：カタストロフゲームによる実験的アプローチ",
+    "journal": "情報コミュニケーション学会誌",
+    "volume": "10",
+    "issue": "1",
+    "pages": "17-26",
+    "doi": null
+   },
+   {
+    "raw": "石野 卓也・大垣 昌夫・亀坂 安紀子・村井 俊哉（2011）「東日本大震災の幸福感への影響」，Keio/Kyoto Global COE Discussion PaperSeries, DP2011-038, pp.1-13.",
+    "authors": [
+     "石野 卓也",
+     "大垣 昌夫",
+     "亀坂 安紀子",
+     "村井 俊哉"
+    ],
+    "year": 2011,
+    "title": "東日本大震災の幸福感への影響",
+    "journal": "Keio/Kyoto Global COE Discussion Paper Series",
+    "volume": null,
+    "issue": null,
+    "pages": "1-13",
+    "doi": null
+   },
+   {
+    "raw": "Johnson, D. D. P., Stopkat, P., & Knights, S.（2003）The puzzle of human cooperation. , 421, pp.911-912.",
+    "authors": [
+     "Johnson, D. D. P.",
+     "Stopkat, P.",
+     "Knights, S."
+    ],
+    "year": 2003,
+    "title": "The puzzle of human cooperation",
+    "journal": null,
+    "volume": "421",
+    "issue": null,
+    "pages": "911-912",
+    "doi": null
+   },
+   {
+    "raw": "Johnson, D. D. P.（2005）God’ s Punishment and in 186 World Cultures, Human Nature, 16(4), pp.410-446.",
+    "authors": [
+     "Johnson, D. D. P."
+    ],
+    "year": 2005,
+    "title": "God's Punishment and in 186 World Cultures",
+    "journal": "Human Nature",
+    "volume": "16",
+    "issue": "4",
+    "pages": "410-446",
+    "doi": null
+   },
+   {
+    "raw": "Keser, C., Markstädter, A., Schmidt, M., & Schnitzler, C.（2011）Rich Man and Lazarus – Asymmetric Endowments in Public-Goods Experiments, < http://www.indiana. edu/~eco ndept/conference/GameTheory/Keser.pdf>, Accessed 2014, September 1, pp.1–27.",
+    "authors": [
+     "Keser, C.",
+     "Markstädter, A.",
+     "Schmidt, M.",
+     "Schnitzler, C."
+    ],
+    "year": 2011,
+    "title": "Rich Man and Lazarus – Asymmetric Endowments in Public-Goods Experiments",
+    "journal": null,
+    "volume": null,
+    "issue": null,
+    "pages": "1-27",
+    "doi": null
+   },
+   {
+    "raw": "K u z n e t s ov a , A ., B r o c k h o ff, P. B . a n d Christensen R.H.B.（2014）lmerTest: Tests for Random and Fixed Effects for Linear Mixed Efect Models（lmer Objects of lme4 package). R package version 2.0-6. <http:// CRAN.R-project.org/package=lmerTest> Accessed 2014, September 1.",
+    "authors": [
+     "Kuznetsova, A.",
+     "Brockhoff, P. B.",
+     "Christensen, R. H. B."
+    ],
+    "year": 2014,
+    "title": "lmerTest: Tests for Random and Fixed Effects for Linear Mixed Effect Models (lmer Objects of lme4 package)",
+    "journal": "R package version 2.0-6",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null
+   },
+   {
+    "raw": "Ledyard, J. O.（1995）Public Goods: A Survey of Experimental Research, in Kagel J. H. and Roth, A. E., The Handbook of , pp.111-194, Princeton University Press, Princeton, 744p.",
+    "authors": [
+     "Ledyard, J. O."
+    ],
+    "year": 1995,
+    "title": "Public Goods: A Survey of Experimental Research",
+    "journal": "The Handbook of Experimental Economics",
+    "volume": null,
+    "issue": null,
+    "pages": "111-194",
+    "doi": null
+   },
+   {
+    "raw": "Lichtenstein, S., Slovic, P., Fischhoff, B., Layman, M. and Combs, B.（1978）Judged Frequency of Lethal Events, Journal of Experimental Psychology: Human Learning , 4, pp.551-578.",
+    "authors": [
+     "Lichtenstein, S.",
+     "Slovic, P.",
+     "Fischhoff, B.",
+     "Layman, M.",
+     "Combs, B."
+    ],
+    "year": 1978,
+    "title": "Judged Frequency of Lethal Events",
+    "journal": "Journal of Experimental Psychology: Human Learning and Memory",
+    "volume": "4",
+    "issue": null,
+    "pages": "551-578",
+    "doi": null
+   },
+   {
+    "raw": "Neitzel, J. & Sääksvuori, L.（2013）Normative Conflict and Cooperation in Sequential Social Dilemmas, *Annual Conference 2013 Competition Policy and Regulation in a Global Economic Order*, 79904, <http://econstor.eu/bitstream/10419/79904/1/VfS_2013_pid_725.pdf>, Accessed 2014, September 1.",
+    "authors": [
+     "Neitzel, J.",
+     "Sääksvuori, L."
+    ],
+    "year": 2013,
+    "title": "Normative Conflict and Cooperation in Sequential Social Dilemmas",
+    "journal": "Annual Conference 2013 Competition Policy and Regulation in a Global Economic Order",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null
+   },
+   {
+    "raw": "Posner, R. (2004) *Catastrophe: risk and responses*, Oxford University Press, Oxford, 336p.",
+    "authors": [
+     "Posner, R."
+    ],
+    "year": 2004,
+    "title": "Catastrophe: risk and responses",
+    "journal": "Oxford University Press",
+    "volume": null,
+    "issue": null,
+    "pages": "336p.",
+    "doi": null
+   },
+   {
+    "raw": "R Core Team (2014) R: A language and environment for statistical computing. R Foundation for Statistical Computing, <http://www.R-project.org/>, Austria, Accessed 2014, September 1.",
+    "authors": [
+     "R Core Team"
+    ],
+    "year": 2014,
+    "title": "R: A language and environment for statistical computing",
+    "journal": "R Foundation for Statistical Computing",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null
+   },
+   {
+    "raw": "Raphael, B. (1986) *When Disaster Strikes: How individuals and Communities Cope With Catastrophe*, Basic Books, New York, 342p.",
+    "authors": [
+     "Raphael, B."
+    ],
+    "year": 1986,
+    "title": "When Disaster Strikes: How individuals and Communities Cope With Catastrophe",
+    "journal": "Basic Books",
+    "volume": null,
+    "issue": null,
+    "pages": "342p.",
+    "doi": null
+   },
+   {
+    "raw": "Rebecca, S. (2010) *A Paradise Built in Hell: The Extraordinary Communities That Arise in Disaster*, Penguin Books, London, 368p.",
+    "authors": [
+     "Rebecca, S."
+    ],
+    "year": 2010,
+    "title": "A Paradise Built in Hell: The Extraordinary Communities That Arise in Disaster",
+    "journal": "Penguin Books",
+    "volume": null,
+    "issue": null,
+    "pages": "368p.",
+    "doi": null
+   },
+   {
+    "raw": "Sefton, M., Shupp, R., & Walker, J. M. (2007). The effect of rewards and sanctions in provision of public goods. *Economic Inquiry*, 45, pp.671-690.",
+    "authors": [
+     "Sefton, M.",
+     "Shupp, R.",
+     "Walker, J. M."
+    ],
+    "year": 2007,
+    "title": "The effect of rewards and sanctions in provision of public goods",
+    "journal": "Economic Inquiry",
+    "volume": "45",
+    "issue": null,
+    "pages": "671-690",
+    "doi": null
+   },
+   {
+    "raw": "Smith, V., (1976) Experimental Economics: Induced Value Theory, *The American Economic Review*, 66, pp.274-279.",
+    "authors": [
+     "Smith, V."
+    ],
+    "year": 1976,
+    "title": "Experimental Economics: Induced Value Theory",
+    "journal": "The American Economic Review",
+    "volume": "66",
+    "issue": null,
+    "pages": "274-279",
+    "doi": null
+   },
+   {
+    "raw": "竹村和久 (2009) 『行動意思決定論-経済行動の心理学-』，日本評論社，213p.",
+    "authors": [
+     "竹村和久"
+    ],
+    "year": 2009,
+    "title": "行動意思決定論-経済行動の心理学-",
+    "journal": "日本評論社",
+    "volume": null,
+    "issue": null,
+    "pages": "213p.",
+    "doi": null
+   },
+   {
+    "raw": "Thom, R., (1975) *Structural Stability and Morphogenesis*, Reprint in 1994, Westview Press, New York, 400p.",
+    "authors": [
+     "Thom, R."
+    ],
+    "year": 1975,
+    "title": "Structural Stability and Morphogenesis",
+    "journal": "Westview Press",
+    "volume": null,
+    "issue": null,
+    "pages": "400p.",
+    "doi": null
+   },
+   {
+    "raw": "Vladimir, I. A. (1991) *Catastrophe Theory*, Third, Revised and Expanded Edition, Reprint in 2003, Springer, Berlin, 168p.",
+    "authors": [
+     "Vladimir, I. A."
+    ],
+    "year": 1991,
+    "title": "Catastrophe Theory",
+    "journal": "Springer",
+    "volume": null,
+    "issue": null,
+    "pages": "168p.",
+    "doi": null
+   },
+   {
+    "raw": "Wickham, H. (2009) *ggplot2: elegant graphics for data analysis*, Springer, Berlin, 213p.",
+    "authors": [
+     "Wickham, H."
+    ],
+    "year": 2009,
+    "title": "ggplot2: elegant graphics for data analysis",
+    "journal": "Springer",
+    "volume": null,
+    "issue": null,
+    "pages": "213p.",
+    "doi": null
+   }
+  ]
+ },
+ "funding": [
+  "明治大学大学院研究調査プログラム"
+ ],
+ "software": [
+  "z-Tree",
+  "R",
+  "lme4",
+  "lmerTest",
+  "ggplot2"
+ ],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "present",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "損失は協力行動を促進するか：\nカタストロフゲームによる実験的アプローチ"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Do Losses Promote Cooperation? :\nExperimental Approach with the “Catastrophe Game”"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "山梨英和大学　　後 藤 晶"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "Yamanashi Eiwa College Akira GOTO"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "山梨英和大学　　後 藤 晶"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "社会情報学 第4巻1号 2015"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "社会情報学 第4巻1号 2015"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "社会情報学 第4巻1号 2015"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "社会情報学 第4巻1号 2015"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "1"
+   },
+   {
+    "page": 15,
+    "uid": "u15_4",
+    "kind": "quote",
+    "quote": "16"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "カタストロフ，繰り返し公共財ゲーム，実験，協力行動"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "東日本大震災に見られるように，人間は常にいつ生じるかわからない「変動」に直面しながら生きている。"
+   },
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "quote",
+    "quote": "A disaster, such as a large earthquake, is a type of “catastrophe.”"
+   }
+  ],
+  "正文": [
+   {
+    "page": 2,
+    "uid": "u2_2",
+    "kind": "quote",
+    "quote": "# 1 はじめに"
+   },
+   {
+    "page": 2,
+    "uid": "u2_3",
+    "kind": "quote",
+    "quote": "2011年3月11日，日本は東日本大震災に直面した。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 2,
+    "uid": "u2_1",
+    "kind": "quote",
+    "quote": "ゲーム理論は社会科学全体に対して影響をおよぼす可能性を有した枠組みであることが指摘されており(Gintis, 2009)"
+   },
+   {
+    "page": 7,
+    "uid": "u7_6",
+    "kind": "quote",
+    "quote": "分析はRによる（R Core Team, 2014）。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 14,
+    "uid": "u14_13",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 14,
+    "uid": "u14_14",
+    "kind": "quote",
+    "quote": "Akaike, H.（1973）Information Theory and An Extension of the Maximum Likelihood"
+   },
+   {
+    "page": 15,
+    "uid": "u15_3",
+    "kind": "quote",
+    "quote": "Wickham, H. (2009) *ggplot2: elegant graphics for data analysis*, Springer, Berlin, 213p."
+   }
+  ],
+  "基金": [
+   {
+    "page": 14,
+    "uid": "u14_7",
+    "kind": "quote",
+    "quote": "なお，本研究は「明治大学大学院研究調査プログラム」による助成を受けました。"
+   }
+  ],
+  "软件": [
+   {
+    "page": 7,
+    "uid": "u7_6",
+    "kind": "quote",
+    "quote": "分析はRによる（R Core Team, 2014）。"
+   },
+   {
+    "page": 5,
+    "uid": "u5_14",
+    "kind": "quote",
+    "quote": "プログラムはFischbacher（2007）によるz-Treeにより構築され"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 7,
+    "uid": "u7_10",
+    "kind": "counter",
+    "quote": "分析対象となるデータの記述統計量は表－2のとおりである。",
+    "how": "全16页扫描：出现的 «データ» 均指本实验自采的 60 名被试贡献额数据（表－2/表－4 的記述統計量），无 PDB/NCBI/UniProt/GenBank 等 accession，也无 «データベース/国勢調査/気象庁/統計局» 类外部数据集名；文献表内虽引用 R 包与 Discussion Paper，但均非作为数据集使用"
+   }
+  ]
+ },
+ "notes": [
+  "刊名・巻・期・年取自偶数页页眉 «社会情報学 第4巻1号 2015»；未见英文刊名，journal_en 记 null；英文題名取首页并列英題（u0_3）",
+  "著者・机构同处一行 «山梨英和大学　　後 藤 晶»，英文行 Yamanashi Eiwa College Akira GOTO 互证；单著故 authors 一条",
+  "关键词和文 4 语（«カタストロフ，繰り返し公共財ゲーム，実験，協力行動»），其下 keyword 行给的英译未重复计入",
+  "摘要为和文「要 約」(u0_9) + 英文 Abstract(p1:u1_2~u1_5) 双语，两段均记；受付・採択日 «（受付：2014年5月15日，採択：2015年7月6日）» 见于 u1_6，与页眉 2015 一致",
+  "软件：正文 «プログラムは…z-Treeにより構築され»(u5_14) 与 «分析はRによる（R Core Team, 2014）… パッケージlme4…lmerTest…ggplot2»(u6_9) 均在「使用」语境，故软件判 present 收 5 项",
+  "基金：謝辞明记 «明治大学大学院研究調査プログラム» 助成，判 present；数据集：全文无外部数据集/数据库引用，判 absent_in_source",
+  "2026-12-01 仲裁：参考文献（present）p14:u14_14–p15:u15_3 文献表 29 条（Akaike…Wickham，字母顺），A 29 条逐条对应；B 仅 Akaike/後藤a/後藤b/石野 4 条，是 A 的真子集。"
+ ]
+}
