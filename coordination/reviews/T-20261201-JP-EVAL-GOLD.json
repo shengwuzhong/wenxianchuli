@@ -1,0 +1,38 @@
+{
+  "task": "T-20261201-JP-EVAL-GOLD",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261130-JP-FIX",
+  "head": "77b8e32",
+  "base": "bb8b2a7",
+  "verdict": "request_changes",
+  "checks": {
+    "scope_match": true,
+    "sampling_reproducible": true,
+    "positives_ge_60": true,
+    "evidence_anchor": true,
+    "dual_agreement_ge_90": false,
+    "verify_gold_all_pass": false,
+    "reproducible_from_git": false,
+    "ground_truth_correct": false
+  },
+  "verified": {
+    "gold_sha256": "380516f1a96d388861e6b42f6c99bdc5dec1a4d4dde40e943b039e97adbfc603 一致(5,256,066B)",
+    "counts": "sampled 703 / annotated 295 / 16 类 min=69, short_of_60 全空",
+    "sample_sha256": "648c46f2230fb501 与 manifest 一致",
+    "dual": "722/960=75.21% 严格; 912/960=95.00% 仅状态; adjudication 238 条 verdict 全为 null(未裁)",
+    "untagged": "411 行 = 3 行头 + 408 篇, 与 703-295 对上",
+    "evidence_spotcheck": "随机 8 篇 8/8 quote 可在 page_{page}.json 逐字定位(NFKC+去空白)",
+    "gold_shape": "docs[].presence + evidence{类:{page,uid,kind,quote}} + *_normalized, 结构符合验收",
+    "no_code_change": "三个提交只动 coordination/**, 无 metapy/qc/out 改动",
+    "blind_not_tracked": "blind/ annot/ annot_dual/ 均未入库(annot_dual 未跟踪)"
+  },
+  "blocking": [
+    "双标一致率 75.21% < 90%; 根因是 ANNOTATION.md §4 缺值级规范(长列表截断/截断文本/上标归一)与 absent_in_source vs unknown 判定, 按 §7 应先改规范再复算",
+    "238 条仲裁全部 verdict=null 未处理; 其中 48 条真分歧影响 gold(60 篇双标集的 gold 取 A 侧, 例如 00125 journal=null 而 B 判 present)",
+    "verify_gold.py c6 直接调 `git` 无 GIT_EXE 兜底: 本机 git 不在 PATH, 实跑 4/6(FAIL6 FileNotFoundError), WorkBuddy 报的 5/6 依赖其环境",
+    "annot/ 与 annot_dual/ 未入库: gold_build.py 重跑依赖它们, 现状态下 gold 不可从 git 复现",
+    "document_type 4 篇与内容不符仍写入 gold: 02284_eaef(toc)/01681_jsmemsd(program)/01233_worksrev(toc)/54_2_54_JJID(toc) — 直接影响 dt 分层与指标分母",
+    "00057_jjca1963_43_2(文件名与内容不符)与 00207_jfsc(整页空白)未在 gold 里标注异常或剔除, 会成为错误 ground truth"
+  ],
+  "notes": "抽样、正例数、证据结构、四态、盲评与不改代码这几项都成立(证据我抽查 8/8 命中)。不通过集中在双标口径与 ground truth 正确性: 严格 75.21% 未达标, 且 gold 对 60 篇双标文档直接取 A 侧、238 条分歧未裁。建议按 §7 先补规范再复算, 并把 48 条真分歧逐条裁决(裁不了的升级给人类), 不要自行改判。gold 是后续所有 JP 指标的标尺, 口径不干净会污染全部评估。"
+}
