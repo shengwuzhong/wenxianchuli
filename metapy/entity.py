@@ -593,6 +593,42 @@ def _merge_records(rule_records, llm_records):
     return [merged[k] for k in order]
 
 
+def _llm_funding_fallback(doc, out_root, rule_blocks=None, ner_root=None):
+    """规则抽不到 funding 时的单篇 LLM 兜底（收录 in_ref 页，只取 funding 类）。
+
+    触发条件（全部满足才跑，否则返回 (None, None)，行为与改前一致）：
+      1. 环境变量 KCI_NER_LLM_FALLBACK 不是 "0"（默认开启）；
+      2. 配了密钥 KCI_ZJLAB_KEY 或 KCI_LLM_KEY；
+      3. channels.json 能造出模型。
+    失败一律吞掉：兜底是加成，不能把主流程跑挂。
+    """
+    if os.environ.get("KCI_NER_LLM_FALLBACK", "1") == "0":
+        return None, None
+    if not (os.environ.get("KCI_ZJLAB_KEY") or os.environ.get("KCI_LLM_KEY")):
+        return None, None
+    try:
+        import ner_lite
+        cfg = json.load(io.open(os.path.join(ner_lite.HERE, "channels.json"),
+                                encoding="utf-8")).get("llm") or {}
+        model = ner_lite.make_model(cfg)
+        if not model:
+            return None, None
+        blocks = ner_lite.load_blocks(doc, out_root, include_ref=True)
+        if not blocks:
+            return None, None
+        product, audit = ner_lite.run_doc(doc, model, cfg=cfg, echo=lambda s: None,
+                                          blocks=blocks, include_ref=True)
+        recs = [r for r in (product.get("records") or []) if r.get("kind") == "funding"]
+        if not recs:
+            return None, None
+        audit = dict(audit or {})
+        audit["fallback"] = "funding_missing"
+        audit["extraction_mode"] = "rules+llm"
+        return dict(product, records=recs), audit
+    except Exception:
+        return None, None
+
+
 def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
     """生成 body，合并规则与 LLM 到唯一 ner_lite 产物，并同步 metadata。"""
     doc_dir = os.path.join(out_root, doc)
@@ -609,6 +645,14 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
     funding = _dedup(_extract_funding(fblocks))
     software = _dedup(_extract_software(blocks))
     datasets = _dedup(_extract_datasets(blocks))
+
+    # 2026-12-01: 规则抽不到资助时, 单篇开 include_ref 跑一次 LLM 兜底。
+    # 动机: 致谢常与参考文献同页(in_ref), 规则能读、LLM 默认读不到; 实测 45 篇英文
+    # 致谢中 20 篇 funding 为空, 规则补齐后仍有 3 篇(引号内项目名等)抽不到。
+    # 只在无 llm_product 且无密钥/显式关闭时跳过, 不改变离线行为。
+    if not funding and llm_product is None:
+        llm_product, llm_audit = _llm_funding_fallback(doc, out_root, fblocks, ner_root)
+
     product_fp, audit_fp = entity_product_paths(doc, out_root, ner_root)
     fingerprint, page_count = input_fingerprint(doc, out_root)
 
