@@ -1,0 +1,27 @@
+{
+  "task": "T-20261202-JP-BODYSTART",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261202-JP-BODYSTART",
+  "head": "48f20f7",
+  "base": "cfc1bcb",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "body_fix_verified": true,
+    "abstract_dedup_safe": true,
+    "backfill_compliance_s51": true,
+    "metric_35_reached": false
+  },
+  "verified": {
+    "tests": "unittest discover 456 OK (skipped 33), 本机实跑",
+    "body": "24 篇里 19 篇 body 非空(B6/6 + C13/13), 余 5 篇为 A 类真无正文; 全库 body 非空 2146->2165",
+    "abstract_dup": "24 篇 abstract 与正文逐字重复 16 -> 0; 抽检 01564 旧 abstract 是半句碎片(150 字), 清空合理",
+    "dedup_guard": "_dedup_abstract 仅在 armed(in_ref 回退 + 找到正文起点) 时生效; 注释记录了全库 1499 篇 abstract⊆body 的正常版式, 不做全库清理 —— 设计正确",
+    "backfill": "MANIFEST + RESTORE.md 在主工作区 coordination/backups/T-20261202-JP-BODYSTART; 24 篇字段级合并",
+    "dual_empty": "946/2270 = 41.67% 不变 —— cspan 读 unified 而非 metadata.body, 已在 handoff 实证(24 篇重跑 cspan 仍 0)"
+  },
+  "blocking": [],
+  "rebooked": "≤35% 不再由本任务承担: 需改 cspan 召回(165 篇有 references 但无可识别标记), 转 T-20261203-JP-CITE-RECALL。本任务验收收敛为 body/摘要正确性(19/24 body 非空, dup 16->0)。",
+  "notes": "BODYSTART 的原始前提(body 空导致引文抽不到)经实测是错的: cspan 不走 metadata.body。WorkBuddy 没有掩盖, 而是实证并给出 35% 可达性的数学约束, 这点值得保留。代码层的 in_ref 回退与 armed dedup 都有全库影响面证据, 测试 456 全绿。"
+}

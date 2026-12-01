@@ -1,0 +1,44 @@
+{
+ "id": "T-20261203-JP-CITE-RECALL",
+ "title": "引文召回二轮: 165 篇「有 references 但无可识别标记」的抽样评估, 再决定是否放宽 num_tail_ok/连番上标",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [
+  "T-20261202-JP-BODYSTART"
+ ],
+ "allowed_files": [
+  "metapy/cspan.py",
+  "test_pipeline.py",
+  "golden/main/",
+  "coordination/tasks/T-20261203-JP-CITE-RECALL/",
+  "coordination/eval/",
+  "coordination/audit/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261203-JP-CITE-RECALL",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "阶段0(只读): 165 篇「references 非空且 citation_spans 空」抽样 40 篇, 逐篇判: ①连番 <sup>1) 2) 3)</sup> ②num_tail_ok 被 ≥3 挡住(实为 1-2 条) ③正文标记被 OCR 吃掉 ④真无引证",
+  "阶段0: 给出放宽 num_tail_ok 到 1-2 条 + 收连番上标的收益/误报估计(含影响面: 全库 165 篇 + 已回刷批)",
+  "阶段1(需人类批准后才动代码): 双空率 41.67% -> <=35%(同分母 2270; 需转化 >=151/946; 候选池 165, 成功率需 >=91.5%)",
+  "阶段1: 新增 span 误报 <=10%(40 篇抽检), references/footnote 零回退, 抽取确定性不变",
+  "阶段0 交付前不得改 cspan.py 或写 out/"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-01T16:50:00+08:00",
+ "updated_at": "2026-12-01T16:50:00+08:00",
+ "notes": "来源: BODYSTART 复审时 WorkBuddy 提出 35% 在本任务内物理不可达(cspan 不读 body; 候选只剩 165 篇有 references 但无标记)。数学约束: 35% 需再消 151 篇, 候选池 165, 即 91.5% 成功才够, 因此必须先做阶段0 抽样评估, 再决定是否值得动代码。"
+}
