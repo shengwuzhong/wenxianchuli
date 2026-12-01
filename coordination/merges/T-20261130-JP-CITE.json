@@ -1,0 +1,15 @@
+{
+ "task": "T-20261130-JP-CITE",
+ "merge_commit": "605f578",
+ "merged_into": "main",
+ "main_before": "658abde",
+ "integration_branch": "agent/deepseek/T-20261201-JP-CITE-INTEG",
+ "source_branch": "agent/workbuddy/T-20261201-JP-CITE",
+ "source_head": "1a0081e",
+ "review": "coordination/reviews/T-20261130-JP-CITE.json (approve, round3)",
+ "merge_check": "MERGE CHECK OK; test_pipeline 133 OK; 7 files",
+ "result": "双空 999/2270=44.01% -> 946/2270=41.67%; 误报 6/138=4.35%; references 1379 零回退",
+ "tag": "jp-cite-20261201",
+ "merged_at": "2026-12-01T16:36:00+08:00",
+ "notes": "两遍法(严格->扩展)+三守卫; 回刷 52 篇(备份主工作区 + RESTORE.md); B/71_1_71_18 跨区重复跳过"
+}
