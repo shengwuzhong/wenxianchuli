@@ -3,7 +3,7 @@
  "title": "引文句与脚注同时为空(944 篇/47.4%): 先 60 篇定性, 再补规则",
  "priority": "P1",
  "owner": "workbuddy",
- "status": "blocked",
+ "status": "in_progress",
  "depends_on": [
   "T-20261130-JP-METRICS"
  ],
@@ -11,7 +11,9 @@
   "metapy/cspan.py",
   "metapy/refs.py",
   "test_pipeline.py",
-  "golden/main/"
+  "golden/main/",
+  "coordination/tasks/T-20261130-JP-CITE/",
+  "coordination/audit/"
  ],
  "forbidden": [
   "metapy/m3.py",
@@ -25,15 +27,15 @@
   "__pycache__/"
  ],
  "allow_frozen": [],
- "branch": "",
- "base_commit": "9344df9",
+ "branch": "agent/workbuddy/T-20261201-JP-CITE",
+ "base_commit": "main@30a3a43",
  "acceptance": [
   "两阶段: 先交 60 篇四类归因表",
   "双空率 47.4% -> <=35%(同分母约消 250 篇)",
   "参考文献条目准确率不回退"
  ],
  "handoff_to": "deepseek",
- "notes": "ja_tokenize 合并对引文实测 0 变化, 不能指望分词器; 现基线: 引文 48.7%/脚注 8.9%",
+ "notes": "ja_tokenize 合并对引文实测 0 变化, 不能指望分词器; 现基线: 引文 48.7%/脚注 8.9%\n2026-12-01 15:08 Integrator 解除 blocked: 派发第一阶段(60 篇四类归因定性, 不改抽取代码); allowed_files 补任务目录与 audit; 第二阶段(补规则)待定性报告评审后另行派发。",
  "created_at": "2026-11-30T08:34:34+00:00",
- "updated_at": "2026-12-01T01:26:35+00:00"
+ "updated_at": "2026-12-01T15:08:00+08:00"
 }
