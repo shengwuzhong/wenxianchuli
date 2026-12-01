@@ -1,0 +1,24 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "d4a1852",
+  "e0f1bda"
+ ],
+ "evidence": "独立复测 volume_source 覆盖 **960/960 = 100%**(非空 volume 全有), 整改前 196/1990=9.85%; **issue_fallback = 0**; 通巻判据改 vol_on_hdr; 单测已改真实形态",
+ "follow_up": [
+  "volume_conflict 是否已有非空样本需在 handoff 写明(本轮未见反例)"
+ ],
+ "head": "158ebc2",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T02:13:07+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261201-JP-AUDIT-FIX",
+ "verdict": "approve"
+}

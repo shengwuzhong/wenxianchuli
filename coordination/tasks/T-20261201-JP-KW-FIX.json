@@ -34,7 +34,7 @@
  "notes": "第一轮 review 为 changes_requested: 删 kw_loc.uid 未同步 viewer(非首页关键词失去锚点); acc=='' 时无条件吞下一行会整句入库; 且未回刷导致 keywords 零变化",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "claimed",
+ "status": "review",
  "title": "KW 整改: 恢复 kw_loc.uid(或同步 viewer) + 独占行吞正文守卫 + 假阳性抽检",
- "updated_at": "2026-12-01T00:47:42+00:00"
+ "updated_at": "2026-12-01T02:13:07+00:00"
 }

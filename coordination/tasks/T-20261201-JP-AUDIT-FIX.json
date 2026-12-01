@@ -32,7 +32,7 @@
  "notes": "实测 volume_source 仅 196/1990=9.85%; 2025_1 被误标 issue_fallback(通巻刊正常形态被降级); 当前单测是 1 页合成样本, 与真实 9 页形态不符",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "claimed",
+ "status": "review",
  "title": "AUDIT 整改: 通巻判据修正(2025_1 不再 issue_fallback) + 单测改真实形态 + 覆盖口径",
- "updated_at": "2026-12-01T00:47:42+00:00"
+ "updated_at": "2026-12-01T02:13:07+00:00"
 }

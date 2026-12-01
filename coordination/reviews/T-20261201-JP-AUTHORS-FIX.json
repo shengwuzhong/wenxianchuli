@@ -1,0 +1,24 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "5b6ed8c",
+  "3d3fb04"
+ ],
+ "evidence": "独立复测: 宽口径命中 7 篇, 逐篇核对后**全部是我正则误报**(`学（` 匹配「大学（」、`博（` 匹配作者名「吉野 博（」); 真实会员/学位残留已清零; 回刷 141 篇",
+ "follow_up": [
+  "00235/01115 属'作者行误入机构', 仍单独挂账(已声明不在本任务范围)"
+ ],
+ "head": "158ebc2",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T02:13:07+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261201-JP-AUTHORS-FIX",
+ "verdict": "approve"
+}

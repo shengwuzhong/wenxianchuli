@@ -1,0 +1,24 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "ff6e4dc",
+  "cd175b4"
+ ],
+ "evidence": "独立复测 双空 944/1990=47.44% -> **850/1990=42.71%**(验收 <=43% 达标); 抽检 20 篇 20/20 真引文 0 误报",
+ "follow_up": [
+  "仍高于最终目标 35%, 需继续按归因表做下一类"
+ ],
+ "head": "158ebc2",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T02:13:07+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261201-JP-CITE-BLOCK",
+ "verdict": "approve"
+}

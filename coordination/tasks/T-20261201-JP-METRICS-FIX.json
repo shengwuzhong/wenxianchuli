@@ -30,7 +30,7 @@
  "notes": "当前 pages 指标把 4 篇真实页码计入; journal_residue 只在 132 篇块内统计易被误读为 0; 现有断言阈值(<=0.15)比修复前基线 9.48% 还宽, 起不到防退化作用",
  "owner": "workbuddy",
  "priority": "P2",
- "status": "claimed",
+ "status": "review",
  "title": "METRICS 口径整改: pages 指标排除真页码 + journal_residue 改名 + 断言改双判",
- "updated_at": "2026-12-01T00:47:42+00:00"
+ "updated_at": "2026-12-01T02:13:08+00:00"
 }

@@ -1,0 +1,21 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "evidence": "并集白名单覆盖分支全部改动(0 越界/0 forbidden); 隔离 archive 快照跑 **417 单测 OK(34 skip)** + compileall 通过; 两轮改动后关键指标无反向漂移(把期当卷仍 0.29%, 双空 42.71%, volume_source 100%, issue_fallback 0); out/ 与 out_llm_trial/ 入 git 0 文件",
+ "follow_up": [
+  "第一轮 4 条 changes_requested 已全部复审通过; PAGES 原验收已作废并按新口径重派完成",
+  "建议合并后补 tag 与 merges 记录, 并把两轮备份目录纳入主工作区审计"
+ ],
+ "head": "158ebc2",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T02:13:07+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261201-JP-FIX-INTEG",
+ "verdict": "approve"
+}

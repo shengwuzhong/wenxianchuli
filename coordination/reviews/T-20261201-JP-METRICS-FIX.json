@@ -1,0 +1,24 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "7f9c72d",
+  "158ebc2"
+ ],
+ "evidence": "`pages_provable()` 扣减规则已实现(year_net = year_span - pages_proven); `journal_residue_in_bug_block` 已改名; GuardTest 断言 9.48% 必红、0.29%/42.71% 不红 → 双判生效",
+ "follow_up": [
+  "全库 journal 尾部 `N 巻` 仍 65 篇(仅指标拆分, 非清洗), 已记录为独立遗留"
+ ],
+ "head": "158ebc2",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T02:13:07+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261201-JP-METRICS-FIX",
+ "verdict": "approve"
+}

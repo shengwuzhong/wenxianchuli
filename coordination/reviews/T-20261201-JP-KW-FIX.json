@@ -1,0 +1,24 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "365a6dd",
+  "1cd1dd2"
+ ],
+ "evidence": "独立复测 keywords 非空 273/1990=13.72% -> **400/1990=20.10%**; kw_loc.uid 已恢复(锚点回归); 续行闸+反向测试已加; 回刷 159 篇",
+ "follow_up": [
+  "抽检 20-30 篇的假阳性率需并入 handoff 数字, 当前只在提交说明"
+ ],
+ "head": "158ebc2",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T02:13:07+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261201-JP-KW-FIX",
+ "verdict": "approve"
+}
