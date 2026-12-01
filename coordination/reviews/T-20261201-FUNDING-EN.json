@@ -1,0 +1,32 @@
+{
+  "task": "T-20261201-FUNDING-EN",
+  "reviewer": "deepseek (Integrator 自审)",
+  "branch": "agent/deepseek/T-20261201-FUNDING-EN",
+  "head": "0c7d403",
+  "base": "main@c81aed5",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "scope": "metapy/entity.py + test_funding_en.py",
+    "ab_en45": "45 篇英文致谢 funding 非空: 25 -> 42 (+17)",
+    "ab_neg50": "50 篇负例误报: 0 (25_8 经核对为真实资助, 负例池标注有误)",
+    "ab_suspect": "42 篇疑似漏抽: 规则捞回 1 (00054)",
+    "tests": "test_funding_en 7 OK; test_pipeline 122 OK (skip 30)",
+    "regression": "无"
+  },
+  "review_notes": {
+    "self_review": "Integrator 自审, 非独立评审",
+    "new_fp_fixed": "初版把 (1979)/(2013) 年份误当课题号(neg50 01291/00518), 已加负向断言并修复",
+    "naming": "编号去掉 (No. ...) 包装",
+    "leftover": "3 篇仍空(引号内项目名/'budget for' 句式), 未做通用规则以免误报"
+  },
+  "notes": "英文致谢整类漏抽修复; 改动集中在词典与切句, 不改记录结构。"
+}

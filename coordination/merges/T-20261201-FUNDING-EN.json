@@ -1,0 +1,24 @@
+{
+  "task": "T-20261201-FUNDING-EN",
+  "merge_commit": "0c7d403",
+  "merged_into": "main",
+  "main_before": "c81aed5",
+  "source_branch": "agent/deepseek/T-20261201-FUNDING-EN",
+  "source_head": "0c7d403",
+  "review": "coordination/reviews/T-20261201-FUNDING-EN.json (approve, Integrator 自审)",
+  "merge_check": "MERGE CHECK OK (T-20261201-FUNDING-EN -> main), exit 0",
+  "files_changed": 2,
+  "files": ["metapy/entity.py", "test_funding_en.py"],
+  "tests": "test_funding_en 7 OK; test_pipeline 122 OK (skip 30); py_compile 0",
+  "tasks_closed": ["T-20261201-FUNDING-EN"],
+  "merged_at": "2026-12-01T11:02:00+08:00",
+  "ab": {
+    "en_ack_docs": 45,
+    "funding_filled_before": 25,
+    "funding_filled_after": 42,
+    "still_empty": 3,
+    "negative_fp": 0,
+    "suspect_recovered": 1
+  },
+  "notes": "英文致谢整类漏抽修复; 附带修复缩写切句与年份误报。metapy/entity.py 名义属 WorkBuddy 辖域, 本次由人类直接指派 Integrator 修改, 已在交接单注明。"
+}
