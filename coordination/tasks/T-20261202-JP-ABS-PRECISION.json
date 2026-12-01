@@ -32,7 +32,7 @@
  "notes": "eval16_report: 摘要 P=73.5% R=67.4% F1=70.3%(53 FP + 71 FN), 是主干字段最弱; 53 FP 中多数疑似把 abstract_en 或正文首段当摘要",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "claimed",
+ "status": "blocked",
  "title": "摘要 precision 73.5% -> >=88%: 53 篇误报(把英文摘要/正文当摘要)",
- "updated_at": "2026-12-01T08:58:11+00:00"
+ "updated_at": "2026-12-01T10:13:51+00:00"
 }
