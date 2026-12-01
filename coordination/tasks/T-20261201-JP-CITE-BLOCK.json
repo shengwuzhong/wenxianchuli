@@ -1,0 +1,36 @@
+{
+ "acceptance": [
+  "把 T-20261130-JP-CITE 状态改为 blocked(不得以 review 收口)",
+  "只做一类: 原文有括号年份引用(（著者 2019）/(Author 2019))但未抽 citation_spans",
+  "交改造前后各 20 篇对照表 + 该类命中数变化",
+  "双空率 47.44% -> <=43%(分步目标); 引文句非空率上升且参考文献准确率不回退"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "metapy/cspan.py",
+  "coordination/tasks/T-20261201-JP-CITE-BLOCK/"
+ ],
+ "base_commit": "f67679f",
+ "branch": "",
+ "created_at": "2026-12-01T00:47:42+00:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261201-JP-CITE-BLOCK",
+ "notes": "第一轮只交归因表未改规则, 双空 944/1990=47.44% 与基线逐位相同",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "CITE 收口: 状态改 blocked + 先做'括号年份引用未抽'一类",
+ "updated_at": "2026-12-01T00:47:42+00:00"
+}

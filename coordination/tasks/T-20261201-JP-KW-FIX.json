@@ -1,0 +1,40 @@
+{
+ "acceptance": [
+  "viewer 关键词定位在非首页文档可用(抽 5 篇, 锚点命中 >=4)",
+  "反向测试通过: 标记独占一行时, 下一行为正文/标题/机构行不得入库为词条",
+  "回刷后 keywords 非空率 > 13.72%(基线 273/1990)",
+  "新抽关键词抽检 20-30 篇, 假阳性率 < 10%",
+  "golden 15/15, 单测全绿"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "metapy/issue.py",
+  "test_meta_language.py",
+  "viewer.py",
+  "coordination/audit/",
+  "coordination/tasks/T-20261201-JP-KW-FIX/"
+ ],
+ "base_commit": "f67679f",
+ "branch": "",
+ "created_at": "2026-12-01T00:47:42+00:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261201-JP-KW-FIX",
+ "notes": "第一轮 review 为 changes_requested: 删 kw_loc.uid 未同步 viewer(非首页关键词失去锚点); acc=='' 时无条件吞下一行会整句入库; 且未回刷导致 keywords 零变化",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "claimed",
+ "title": "KW 整改: 恢复 kw_loc.uid(或同步 viewer) + 独占行吞正文守卫 + 假阳性抽检",
+ "updated_at": "2026-12-01T00:47:42+00:00"
+}
