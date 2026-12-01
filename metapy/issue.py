@@ -155,6 +155,14 @@ _KW_ITEM_HEAD = re.compile(
     u"|^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]\\s*[\\.．]", re.I)
 # 纯页码/编号残片('1145-1152)' '780' 这类不能当词条)
 _KW_ITEM_NUM = re.compile(u"^[\\d\\s\\-\u2013\u2014\\)\\(]+$")
+# 2026-12-01[JP-KW-RECALL] 正文碎片冒充词条: 词条以助词/活用结尾且够长
+# (00214 '…を抱えて' / 01209 '石灰化やステントが存在すると' / 00948 'point cloud data そこで')。
+# 日文关键词几乎不会以 は/が/を/に/で/と 或动词活用收尾, 而正文片段会。
+_KW_ITEM_PROSE = re.compile(
+    u"(?:[はがをにでと]|する|した|して|している|される|された|なる|なった|おり|いる|ある|"
+    u"できる|伴い|示し|考え|行い)$")
+# 2026-12-01[JP-KW-RECALL] 图表题注被 OCR 粘进关键词行(02091 'Fig.2 Silica nanoparticle used …')
+_KW_ITEM_CAPTION = re.compile(u"^(?:Fig|Figures?|Table|図|表)\\s*[.．]?\\s*\\d", re.I)
 # 关键词行尾粘进来的引文括号('(Int Heart J 2021; 62: 1145-1152)')
 _KW_TAIL_CITE = re.compile(u"\\s*[（(][^（()）]{0,60}[12]\\d{3}\\s*;\\s*[^）)]{0,30}[）)]\\s*$")
 
@@ -906,13 +914,16 @@ def _derive_pages(page_values):
 # 扩头词会让「索引用語」被当成摘要结束标记, 属另一条链, 需单独评估)。
 KW_EXT = re.compile(
     u"^[\\s\\u3000$*\\-–—•·■◆★●○▶►▪□◇※#]*"
-    u"(?:【|\\[|〔|<|（|\\()?\\s*"
+    u"(?:【|\\[|〔|<|＜|（|\\()?\\s*"
     u"(?:和\\s*文|英\\s*文)?\\s*"
     u"(キー\\s*ワード|キー\\s*ワーズ|キイ\\s*ワード|鍵\\s*語|"
-    u"Key\\s*words?|Keywords?|KEY\\s*WORDS?|"
+    # 2026-12-01[JP-KW-RECALL] 英文头词三种连字符写法都要认: `Key-words`(00106 `＜Key-words＞`)、
+    # `Key‐words`(U+2010)、`Key Words`(空格);旧写法只有 `Key\\s*words?|Keywords?`,
+    # 结果这两篇的关键词行整行被忽略。
+    u"Key[\\s\\-‐‑–]*words?|"
     u"索引用語|索引語|"
     u"키\\s*워드|중심\\s*어|핵심\\s*어|주요\\s*어|주제\\s*어)\\s*"
-    u"(?:】|\\]|〕|>|\\)|）|\\*\\*)?"
+    u"(?:】|\\]|〕|>|＞|\\)|）|\\*\\*)?"
     u"(?:[:：\\-—–$*]|\\s)*", re.I)
 
 
@@ -932,6 +943,16 @@ _KW_CONT_MAX_SEP = 200   # 有分隔符的续行(整行多条词)放宽
 # 01870 'Key words' → 'Vol. 52, No. 5 (2017 年 5 月)' 会被拆成 ['Vol. 52','No.','月)']
 _KW_PUBMETA = re.compile(u"(?i:\\bvol\\.?\\s*\\d|\\bno\\.?\\s*\\d|\\bpp\\.?\\s*\\d|"
                          u"issn|doi|第\\s*\\d+\\s*[巻号]|\\d{4}\\s*年\\s*\\d{1,2}\\s*月)")
+
+# 2026-12-01[JP-KW-RECALL] 行内标记: 关键词头词不在行首, 前面粘着作者/机构行
+# (00222 'Masaki IWAFUNE （Kagoshima Univ.）キーワード：噴火警戒範囲，…霧島山Keywords: volcanic …')。
+# 只认「标记+冒号」且前缀是作者/机构行, 且只在首页出现; 正文与参考文献里的「キーワード」不带冒号
+# (00530 文献题名 '〈対話〉をキーワードにした国語科授業の改革'), 不会被吞。
+_KW_HEAD_ANY = re.compile(
+    u"キー\\s*ワード|キー\\s*ワーズ|キイ\\s*ワード|鍵\\s*語|"
+    u"Key[\\s\\-‐‑–]*words?|索引用語|索引語|"
+    u"키\\s*워드|중심\\s*어|핵심\\s*어|주요\\s*어|주제\\s*어", re.I)
+_KW_INLINE_PRE = re.compile(u"(?:[）)]|大学|大学院|Univ\\.|University|Institute|株式会社)\\s*$")
 
 
 def _kw_entry_like(s):
@@ -960,25 +981,84 @@ def _kw_entry_like(s):
     return len(t) <= _KW_CONT_MAX
 
 
-def _kw_parse(s, lines, i):
+def _kw_prose_like(s):
+    """续行位置的整段正文: 有句末标点且长(2026-12-01[JP-KW-RECALL])。
+
+    02734 实证: 关键词行以逗号收尾, 下一行整段是正文('また、高木他(2021)は、…(3)。また、…'),
+    旧逻辑只判「acc 为空」时的续行, acc 非空就无条件吞, 把一整段正文切成 14 条假词条。
+    """
+    t = (s or "").strip()
+    return len(t) > 60 and bool(_KW_SENT_END.search(t))
+
+
+def _kw_skip_like(s):
+    """标记与词条之间的「过路行」: 短编号项 / 机构行, 跳过而非终止(2026-12-01[JP-KW-RECALL])。
+
+    只收 ≤40 字、无句末标点的编号项/机构行; 正文句与长标题仍走 break。
+    """
+    t = (s or "").strip()
+    if not t or len(t) > 40 or _KW_SENT_END.search(t):
+        return False
+    return bool(_KW_ITEM_HEAD.match(t) or _KW_ITEM_NUM.match(t) or _KW_ORG.search(t))
+
+
+def _kw_inline_match(s):
+    """行内关键词标记 → match 或 None(2026-12-01[JP-KW-RECALL])。
+
+    条件缺一不可: 标记不在行首、前缀 ≤60 字且是作者/机构行(以 ）/)/大学/Univ. 结尾)、
+    标记后紧跟冒号。只在前两页由调用方放行。
+    """
+    for m in _KW_HEAD_ANY.finditer(s):
+        k = m.start()
+        if k == 0:
+            continue
+        pre = s[:k]
+        if len(pre) > 60 or _KW_SENT_END.search(pre) or not _KW_INLINE_PRE.search(pre):
+            continue
+        if not re.match(u"\\s*[:：]", s[m.end():]):
+            continue
+        return m
+    return None
+
+
+def _kw_parse(s, lines, i, allow_inline=False):
     """单条关键词行 → (en, items, raw) 或 None。en=头词含 ASCII 字母(英文组);
     有冒号取冒号后, 无冒号剥头词尾部/空白; 剥 '(Key Words)' 式标签残留(B3);
     续行(行尾逗/分号/· 未完结, ≤4 行, 遇头词/摘要头/목차行停); 逗号/分号切分。
     标记独占一行时续行须过 _kw_entry_like 闸(2026-12-01 补, 防吞正文)。
+    allow_inline=True 时额外认行内标记(标记前粘作者/机构行), 且截到下一个头词为止。
     items 长度>1、≤15; raw=命中行+续行原文(审计留痕)。"""
     m = KW_EXT.match(s)
-    if not m:
-        return None
-    en = bool(re.search(r"[A-Za-z]", m.group(1) or ""))
-    rest = s[m.end():]
+    inline = False
+    if m:
+        en = bool(re.search(r"[A-Za-z]", m.group(1) or ""))
+        rest = s[m.end():]
+    else:
+        mi = _kw_inline_match(s) if allow_inline else None
+        if mi is None:
+            return None
+        # 行内形态: 剥离标记与可能的前缀装饰, 记 en 后把 rest 截到下一个头词
+        # (00222 一行里日文组 + 'Keywords: 英文组' 连写, 不截会混成一组)
+        en = bool(re.search(r"[A-Za-z]", mi.group(0) or ""))
+        rest = s[mi.end():]
+        inline = True
     # 2026-12-01[JP-KW-FIX] 只在行首附近认「标签冒号」: 关键词行常与正文粘连
     # (01122 '…身体所見：表皮静脈の側副血行路…'), 旧写法按任意冒号切会把正文当词条。
     _cm = re.match(u"\\s*(?:[(（][^)）]{0,20}[)）])?\\s*[:：]", rest)
     if _cm:
         rest = rest[_cm.end():]
+    if inline:
+        # 行内形态常把日/英两组连写在一行, 截到下一个头词为止(00222)
+        _nx = _KW_HEAD_ANY.search(rest)
+        if _nx and _nx.start() > 0:
+            rest = rest[:_nx.start()]
     rest = re.sub(r"^\s*[(（]\s*Key\s*words?\s*[)）]\s*", "", rest, flags=re.I)
+    # 2026-12-01[JP-KW-RECALL] AMS 体例 'Key Words and Phrases.' 的头词尾巴:
+    # 不剥掉会粘成首条 'and Phrases. Stieltjes integral'(00825 实证)
+    rest = re.sub(r"^\s*(?:and|&)\s+Phrases?\s*[\.:：]?\s*", "", rest, flags=re.I)
     acc = rest.strip()
     jj = i + 1
+    skips = 0
     while jj < len(lines) and jj <= i + 4:
         if acc and not acc.endswith((",", u"，", ";", u"；", u"·")):
             break
@@ -987,7 +1067,36 @@ def _kw_parse(s, lines, i):
                 or ABS_HEAD_KO.match(nxt) or ABS_HEAD_EN.match(nxt) \
                 or re.match(r"^(요\s*약|서\s*론|Ⅰ\.|Abstract$)", nxt):
             break
+        if acc and _kw_prose_like(nxt):
+            break
         if not acc and not _kw_entry_like(nxt):
+            # 2026-12-01[JP-KW-RECALL] 词条与正文粘在同一行: 00106
+            # '特別支援教育, 病弱児, 自立活動, HRQOL 2011 年、中央教育審議会…（報告）…'
+            # 整行因含「。」被判正文。首句之前若已是逗号列表(≥2 个分隔、前两条各 ≤20 字),
+            # 取到首个句末标点为止; 其余正文句仍按原闸拒。
+            _head = nxt.split(u"。")[0]
+            # 必须出现 ≥2 个逗号/分号: 日文正文用「、」断句, 只靠「、」切开会把
+            # 一整句散文切成「短词条」(01366 '動化技術の現状を示し、…' 实证)。
+            if len(re.findall(u"[,，;；]", _head)) < 2:
+                _head = ""
+            _parts0 = [p.strip() for p in _KW_SEP.split(_head) if p.strip()]
+            _keep = []
+            for _p in _parts0:
+                # 词条到「正文」为止: 出现括注/超长片段即停, 只留前面干净的词条
+                if len(_p) > 30 or re.search(u"[「」（(]", _p):
+                    break
+                _keep.append(_p)
+            if len(_keep) >= 3 and all(len(p) <= 20 for p in _keep[:2]):
+                acc = u"，".join(_keep)
+                jj += 1
+                continue
+            # 标记与词条之间常夹一行机构/编号
+            # (01675 'key words' → '3) 介護老人保健施設とよさと' → '転落・転倒・HDS-R・…'):
+            # 短的编号/机构行跳过(≤2 行), 其余(正文句/标题)仍然 break。
+            if skips < 2 and _kw_skip_like(nxt):
+                skips += 1
+                jj += 1
+                continue
             break
         # 2026-12-01[JP-KW-FIX] 标记与词条要同语种: 英文头词的下一行若是纯日文
         # (01870 'Key words' 紧跟跑马刊名 '設計工学'), 不能当词条; 向后找同语种行,
@@ -1038,6 +1147,20 @@ def _kw_parse(s, lines, i):
     # 装饰残渣('$$' '<' '**') 不是词条: 至少要有一个字母/数字/假名
     items = [x for x in items
              if x and len(x) > 1 and re.search(u"[0-9A-Za-z\\u3040-\\u30ff\\u4e00-\\u9fff가-힣]", x)]
+    # 2026-12-01[JP-KW-RECALL] 英文关键词常整行空格连写、一个分隔符都没有
+    # (02284 'Cow mastitis Small parlour Electrical conductivity Statistical analysis Optimisation'),
+    # 切不开就成了 >60 字的「单条」被下面整条丢弃。只在**超长**且纯拉丁时按
+    # Title-case 词首切开('Statistical analysis Optimisation'), 正常多词术语
+    # ('matrix metalloproteinase-9') 不受影响。
+    _sp2 = []
+    for x in items:
+        if len(x) > _KW_ITEM_MAX and not re.search(u"[\\u3040-\\u30ff\\u4e00-\\u9fff가-힣]", x):
+            _parts = re.split(u"(?<=\\S)\\s+(?=[A-Z])", x)
+            if len(_parts) > 1:
+                _sp2.extend(_parts)
+                continue
+        _sp2.append(x)
+    items = _sp2
     # 2026-12-01[JP-KW-FIX] 再滤四类假阳性(30 篇抽检实证):
     # ① 关键词行粘进作者机构行时带脚注上标/上下标标记(00532 '…がん検診センター  ^{1}');
     # ② 超长「词条」其实是被吞进来的句子(>40 字);
@@ -1045,7 +1168,10 @@ def _kw_parse(s, lines, i):
     # ④ 纯页码/编号残片(01536 '1145-1152)')。
     items = [x for x in items
              if not _KW_ITEM_BAD.search(x) and len(x) <= _KW_ITEM_MAX
-             and not _KW_ITEM_HEAD.match(x) and not _KW_ITEM_NUM.match(x)][:15]
+             and not _KW_ITEM_HEAD.match(x) and not _KW_ITEM_NUM.match(x)
+             and not _KW_ITEM_CAPTION.match(x)
+             and not (len(x) > 10 and re.search(u"[\u3040-\u30ff\u4e00-\u9fff]", x)
+                      and _KW_ITEM_PROSE.search(x))][:15]
     return en, items, raw
 
 
@@ -1085,7 +1211,8 @@ def scan_keywords(pdata, pages):
         for i, ln in enumerate(plines):
             if kws and kws_en:
                 break
-            got = _kw_parse(ln, plines, i)
+            # 2026-12-01[JP-KW-RECALL] 行内标记只在前两页放行(首页作者行粘连形态)
+            got = _kw_parse(ln, plines, i, allow_inline=(p <= 1))
             if not got:
                 continue
             en, items, raw = got
@@ -1106,6 +1233,13 @@ def scan_keywords(pdata, pages):
                     continue
                 kws, kw_raw = items, raw
                 kw_loc = {"page": p + 1, "uid": puids[i]}
+    # 2026-12-01[JP-KW-RECALL] 原文语种主线(与 abs.py 的 source_lang_en 同一条原则):
+    # 英文文献的关键词列表就是英文, 不能因为「日文框为空」而让 keywords 归零。
+    # 实证: 全库 2270 篇里 keywords 空但 keywords_en 有 708 篇(31.2%), 这些篇在
+    # 只读 keywords 的评估/查看器里等于「原文没关键词」; gold 也是按语种无关口径标注的
+    # (00006/00011/00038 的英文词都在 gold.keywords 里)。keywords_en 保持原样对照。
+    if not kws and kws_en:
+        kws, kw_raw, kw_loc = list(kws_en), list(kw_raw_en), kw_loc_en
     return kws, kws_en, kw_raw, kw_raw_en, kw_loc, kw_loc_en
 
 

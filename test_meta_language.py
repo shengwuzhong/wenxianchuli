@@ -287,6 +287,83 @@ class KeywordSourceUidTest(unittest.TestCase):
         self.assertEqual(m.get("keywords"), [u"深層学習", u"橋梁点検"])
 
 
+class KeywordRecallTest(unittest.TestCase):
+    """T-20261202-JP-KW-RECALL: 115 篇「原文有关键词行但 keywords 空」的归因形态。
+
+    逐条对应全库实证: 109 篇是**字段落位**(英文表进了 keywords_en, keywords 空),
+    6 篇是真规则漏抽(连字符头词/行内标记/机构行夹层/空格连写/粘连正文)。
+    """
+
+    @staticmethod
+    def _parse(lines, i=0, inline=True):
+        from metapy import issue
+        return issue._kw_parse(lines[i], lines, i, allow_inline=inline)
+
+    def test_hyphenated_head_forms(self):
+        # 00106 '＜Key-words＞' / 02191 'Key-words :'
+        for head in (u"＜Key-words＞", u"Key-words :", u"Key‐Words:"):
+            got = self._parse([head, u"Samarium sulfide, Thin films"])
+            self.assertIsNotNone(got, head)
+            self.assertEqual(got[1], [u"Samarium sulfide", u"Thin films"], head)
+
+    def test_inline_head_after_author_line(self):
+        # 00222: 关键词标记紧跟在作者行后, 且日/英两组连写在同一行
+        lines = [u"Masaki IWAFUNE （Kagoshima Univ.）キーワード：噴火警戒範囲，活火山"
+                 u"Keywords: volcanic alerts levels"]
+        got = self._parse(lines)
+        self.assertEqual(got[1], [u"噴火警戒範囲", u"活火山"])
+
+    def test_inline_head_in_reference_title_is_refused(self):
+        # 00530: 文献题名里的「キーワード」没有冒号, 不能当关键词行
+        lines = [u"植山俊宏(2003) 「〈対話〉をキーワードにした国語科授業の改革」p.192-198"]
+        self.assertIsNone(self._parse(lines))
+
+    def test_inline_head_only_when_caller_allows(self):
+        lines = [u"著者（大学）キーワード：A，B"]
+        self.assertIsNone(self._parse(lines, inline=False))
+
+    def test_affiliation_line_between_head_and_terms_is_skipped(self):
+        # 01675: 'key words' → '3) 介護老人保健施設とよさと' → 真词条
+        got = self._parse([u"key words", u"3) 介護老人保健施設とよさと",
+                           u"転落・転倒・HDS-R・Barthel Index"])
+        self.assertEqual(got[1], [u"転落", u"転倒", u"HDS-R", u"Barthel Index"])
+
+    def test_space_separated_english_list_is_split(self):
+        # 02284: 英文关键词整行空格连写, 无任何分隔符
+        got = self._parse([u"Keywords: Cow mastitis Small parlour Electrical conductivity "
+                           u"Statistical analysis Optimisation"])
+        self.assertEqual(got[1], [u"Cow mastitis", u"Small parlour", u"Electrical conductivity",
+                                  u"Statistical analysis", u"Optimisation"])
+
+    def test_terms_glued_to_prose_are_cut_at_prose(self):
+        # 00106: 词条行后半截是正文
+        got = self._parse([u"＜Key-words＞",
+                           u"特別支援教育, 病弱児, 自立活動, HRQOL 2011 年、中央教育審議会"
+                           u"（以下、「中教審」とする。）が"])
+        self.assertEqual(got[1], [u"特別支援教育", u"病弱児", u"自立活動", u"HRQOL 2011 年"])
+
+    def test_english_only_terms_fill_main_keywords(self):
+        # 原文语种主线: 英文文献的主关键词就是英文, 不能因为日文框空而归零
+        from metapy import issue
+        pdata = {0: {"unified": [
+            {"uid": "u0_3", "box": [10, 10, 400, 40],
+             "main_text": u"Keywords: absolute quantification; cancer; metabolomics"}]}}
+        kws, kws_en, raw, raw_en, loc, loc_en = issue.scan_keywords(pdata, [0])
+        self.assertEqual(kws, [u"absolute quantification", u"cancer", u"metabolomics"])
+        self.assertEqual(kws_en, kws)
+        self.assertEqual(loc, loc_en)
+        self.assertEqual(loc, {"page": 1, "uid": "u0_3"})
+
+    def test_japanese_terms_still_take_main_field(self):
+        from metapy import issue
+        pdata = {0: {"unified": [
+            {"uid": "u0_4", "box": [10, 10, 400, 40],
+             "main_text": u"キーワード：深層学習，橋梁点検"}]}}
+        kws, kws_en = issue.scan_keywords(pdata, [0])[:2]
+        self.assertEqual(kws, [u"深層学習", u"橋梁点検"])
+        self.assertEqual(kws_en, [])
+
+
 class TitleEnglishTest(unittest.TestCase):
     def setUp(self):
         self.dd = tempfile.mkdtemp(prefix="meta_title_")
