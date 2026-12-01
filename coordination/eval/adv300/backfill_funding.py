@@ -191,10 +191,21 @@ def main():
                                ensure_ascii=False) + '\n')
         applied += 1
 
-    io.open(os.path.join(base, 'MANIFEST.json'), 'w', encoding='utf-8').write(
+    # 2026-12-01 修: 多批次回刷时 MANIFEST 必须累积, 不能覆盖前一批的记录。
+    man_fp = os.path.join(base, 'MANIFEST.json')
+    prev = []
+    if os.path.isfile(man_fp):
+        try:
+            prev = json.load(io.open(man_fp, encoding='utf-8')).get('docs') or []
+        except Exception:
+            prev = []
+    seen = {x['doc'] for x in manifest}
+    prev = [x for x in prev if x.get('doc') not in seen]
+    io.open(man_fp, 'w', encoding='utf-8').write(
         json.dumps({'task': a.task, 'cmd': cmd,
                     'generated': datetime.datetime.now().isoformat(),
-                    'applied': applied, 'docs': manifest}, ensure_ascii=False, indent=1))
+                    'applied': len(prev) + len(manifest),
+                    'docs': prev + manifest}, ensure_ascii=False, indent=1))
 
     restore = [
         '# 回刷恢复说明（%s）' % a.task, '',

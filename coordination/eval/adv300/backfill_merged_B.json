@@ -1,0 +1,1449 @@
+{
+ "source": "B (zjlab)",
+ "candidates": 31,
+ "skipped_already_applied": [],
+ "docs": [
+  {
+   "doc": "01851_suisan_74_3_74_3_402",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "平成 15 年度養殖漁場環境保全推進事業（環境保全型養殖普及推進事業）",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u8_6",
+         "page": 9,
+         "box": [
+          112.5,
+          650.0,
+          586.6,
+          1050.1
+         ],
+         "start": 272,
+         "end": 307,
+         "slice": "平成 15 年度養殖漁場環境保全推進事業（環境保全型養殖普及推進事業）",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "水産庁",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u8_6",
+         "page": 9,
+         "box": [
+          112.5,
+          650.0,
+          586.6,
+          1050.1
+         ],
+         "start": 266,
+         "end": 269,
+         "slice": "水産庁",
+         "extended": false
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u8_6",
+         "page": 9,
+         "box": [
+          112.5,
+          650.0,
+          586.6,
+          1050.1
+         ],
+         "start": 325,
+         "end": 328,
+         "slice": "水産庁",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [
+      "multi_occurrence"
+     ],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01857_jmicrowavesurg_22_0_22_0_73",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "財団法人・内視鏡医学研究振興財団の平成15年度研究助成",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_6",
+         "page": 6,
+         "box": [
+          113.3,
+          587.4,
+          599.2,
+          642.7
+         ],
+         "start": 6,
+         "end": 33,
+         "slice": "財団法人・内視鏡医学研究振興財団の平成15年度研究助成",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "No. 2201",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_9",
+         "page": 6,
+         "slice": "No. 2201"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "No. 2201",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "24246114",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_9",
+         "page": 6,
+         "slice": "24246114"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "24246114",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "ESISM",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_9",
+         "page": 6,
+         "slice": "ESISM"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "ESISM",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "MEXT",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_9",
+         "page": 6,
+         "slice": "MEXT"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "MEXT",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "No. 22102002",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_9",
+         "page": 6,
+         "slice": "No. 22102002"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "No. 22102002",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Master in Endodontics, Faculty of Dentistry, San Luis Potosi University",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_4",
+         "page": 5,
+         "box": [
+          632.5,
+          267.3,
+          1165.2,
+          310.8
+         ],
+         "start": 31,
+         "end": 102,
+         "slice": "Master in Endodontics, Faculty of Dentistry, San Luis Potosi University",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "PFCE UASLP grant",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_4",
+         "page": 5,
+         "box": [
+          632.5,
+          267.3,
+          1165.2,
+          310.8
+         ],
+         "start": 107,
+         "end": 123,
+         "slice": "PFCE UASLP grant",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02107_namjournal_2022_1_2022_5",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "国立アイヌ民族博物館 2020 年度調査研究プロジェクト個別研究 B10「国立アイヌ民族博物館基本展示室における展示体験深化のための、ワークシート開発機能の研究」",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u20_4",
+         "page": 21,
+         "box": [
+          149.3,
+          335.4,
+          599.0,
+          491.7
+         ],
+         "start": 4,
+         "end": 85,
+         "slice": "国立アイヌ民族博物館 2020 年度調査研究プロジェクト個別研究 B10「国立アイヌ民族博物館基本展示室における展示体験深化のための、ワークシート開発機能の研究」",
+         "extended": false
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u20_11",
+         "page": 21,
+         "box": [
+          153.1,
+          1297.2,
+          597.9,
+          1380.7
+         ],
+         "start": 493,
+         "end": 574,
+         "slice": "国立アイヌ民族博物館 2020 年度調査研究プロジェクト個別研究 B10「国立アイヌ民族博物館基本展示室における展示体験深化のための、ワークシート開発機能の研究」",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [
+      "multi_block"
+     ],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02127_shasetaikai_2004.1_0_2004.1_273",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "平成15年度（財）広島大学後援会助成金（サタケ教育研究助成）",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_13",
+         "page": 4,
+         "box": [
+          645.8,
+          1390.3,
+          1133.5,
+          1472.1
+         ],
+         "start": 5,
+         "end": 35,
+         "slice": "平成15年度（財）広島大学後援会助成金（サタケ教育研究助成）",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_12",
+         "page": 6,
+         "box": [
+          92.6,
+          1075.8,
+          603.0,
+          1152.3
+         ],
+         "start": 28,
+         "end": 143,
+         "slice": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02179_apcche_2004_0_2004_0_178",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Korea Research Foundation",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_6",
+         "page": 6,
+         "box": [
+          82.3,
+          934.2,
+          1154.4,
+          994.9
+         ],
+         "start": 72,
+         "end": 97,
+         "slice": "Korea Research Foundation",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "Korea Science and Engineering Foundation",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_6",
+         "page": 6,
+         "box": [
+          82.3,
+          934.2,
+          1154.4,
+          994.9
+         ],
+         "start": 27,
+         "end": 67,
+         "slice": "Korea Science and Engineering Foundation",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "99L01203",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_20",
+         "page": 6,
+         "slice": "99L01203"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education",
+     "agencies": [
+      "Ministry of Education",
+      "JSPS"
+     ],
+     "grant_no": "99L01203",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02220_fss_29_0_29_95",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "HPCI 戦略プログラム分野 4 次世代ものづくり研究開発課題 4 「多目的設計探査による設計手法の革新に関する研究開発」",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_6",
+         "page": 4,
+         "box": [
+          123.0,
+          1187.1,
+          599.2,
+          1307.1
+         ],
+         "start": 6,
+         "end": 67,
+         "slice": "HPCI 戦略プログラム分野 4 次世代ものづくり研究開発課題 4 「多目的設計探査による設計手法の革新に関する研究開発」",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02223_jsmermd_2010_0_2010__2A2-E22_1",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "先端知能システムデバイス統合研究センター",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_4",
+         "page": 4,
+         "box": [
+          101.3,
+          321.2,
+          605.4,
+          370.0
+         ],
+         "start": 5,
+         "end": 25,
+         "slice": "先端知能システムデバイス統合研究センター",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02264_elex_19_6_19_19.20210535",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "No.21-02.",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_6",
+         "page": 4,
+         "slice": "No.21-02."
+        }
+       ]
+      }
+     ],
+     "agencies": [],
+     "grant_no": "No.21-02.",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "no. 90AS-5.",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_5",
+         "page": 7,
+         "slice": "no. 90AS-5."
+        }
+       ]
+      }
+     ],
+     "agencies": [],
+     "grant_no": "no. 90AS-5.",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "81703662",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_9",
+         "page": 5,
+         "slice": "81703662"
+        }
+       ]
+      }
+     ],
+     "agency": "National Natural Science Foundation of China",
+     "agencies": [
+      "National Natural Science Foundation of China"
+     ],
+     "grant_no": "81703662",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "2020B121201013",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_9",
+         "page": 5,
+         "slice": "2020B121201013"
+        }
+       ]
+      }
+     ],
+     "agency": "National Natural Science Foundation of China",
+     "agencies": [
+      "National Natural Science Foundation of China"
+     ],
+     "grant_no": "2020B121201013",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "2017KJZ09",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_9",
+         "page": 5,
+         "slice": "2017KJZ09"
+        }
+       ]
+      }
+     ],
+     "agency": "National Natural Science Foundation of China",
+     "agencies": [
+      "National Natural Science Foundation of China"
+     ],
+     "grant_no": "2017KJZ09",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02310_jjahca_16_2_16_26",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "あさお賞",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_7",
+         "page": 7,
+         "box": [
+          654.3,
+          633.2,
+          993.2,
+          659.7
+         ],
+         "start": 4,
+         "end": 8,
+         "slice": "あさお賞",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02328_jasvet_31_1_31_15",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "p.1",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_8",
+         "page": 6,
+         "slice": "p.1"
+        }
+       ]
+      }
+     ],
+     "agencies": [],
+     "grant_no": "p.1",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "12C0393",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_5",
+         "page": 6,
+         "slice": "12C0393"
+        }
+       ]
+      }
+     ],
+     "agency": "National Natural Science Foundation of China",
+     "agencies": [
+      "National Natural Science Foundation of China"
+     ],
+     "grant_no": "12C0393",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "No. F49620-96-1-0454.",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_6",
+         "page": 6,
+         "slice": "No. F49620-96-1-0454."
+        }
+       ]
+      }
+     ],
+     "agencies": [],
+     "grant_no": "No. F49620-96-1-0454.",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02372_jat_16_6_16_1503",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Health, Labor and Welfare",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_6",
+         "page": 7,
+         "box": [
+          641.8,
+          781.8,
+          1147.2,
+          1059.1
+         ],
+         "start": 177,
+         "end": 214,
+         "slice": "Ministry of Health, Labor and Welfare",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "Research on Risk Factors for Lyfestyle-Related Diseases in 47 Prefecturers-Analyses on Diversity and Methodology for Monitoring Surveys",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_6",
+         "page": 7,
+         "box": [
+          641.8,
+          781.8,
+          1147.2,
+          1059.1
+         ],
+         "start": 32,
+         "end": 167,
+         "slice": "Research on Risk Factors for Lyfestyle-Related Diseases in 47 Prefecturers-Analyses on Diversity and Methodology for Monitoring Surveys",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "02399_naika1913_94_7_94_7_1362",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "厚生労働研究",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_9",
+         "page": 5,
+         "box": [
+          538.5,
+          685.8,
+          977.3,
+          937.2
+         ],
+         "start": 132,
+         "end": 138,
+         "slice": "厚生労働研究",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "小寺班",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_9",
+         "page": 5,
+         "box": [
+          538.5,
+          685.8,
+          977.3,
+          937.2
+         ],
+         "start": 140,
+         "end": 143,
+         "slice": "小寺班",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "平成16年度厚生労働科学研究ヒトゲノム・再生医療等研究事業「骨髄等を利用した効率的な造血幹細胞移植の運用・登録と臨床試験体制の確立に関する研究」班",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_7",
+         "page": 5,
+         "box": [
+          69.7,
+          556.8,
+          506.2,
+          937.2
+         ],
+         "start": 10,
+         "end": 83,
+         "slice": "平成16年度厚生労働科学研究ヒトゲノム・再生医療等研究事業「骨髄等を利用した効率的な造血幹細胞移植の運用・登録と臨床試験体制の確立に関する研究」班",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "11_3_11_3_97",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education, Culture, Sports, Science and Technology",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_6",
+         "page": 4,
+         "slice": "Ministry of Education, Culture, Sports, Science and Technology"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "program": "Grant-in-Aid",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "132_4_132_4_309",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "パワーアカデミー",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_4",
+         "page": 7,
+         "box": [
+          643.4,
+          645.1,
+          1149.2,
+          699.2
+         ],
+         "start": 11,
+         "end": 19,
+         "slice": "パワーアカデミー",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "特別推進研究",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_4",
+         "page": 7,
+         "box": [
+          643.4,
+          645.1,
+          1149.2,
+          699.2
+         ],
+         "start": 22,
+         "end": 28,
+         "slice": "特別推進研究",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "19_2_19_19-2_03",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Global Environmental Research Fund of Ministry of the Environment Japan (S-11)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u8_4",
+         "page": 9,
+         "box": [
+          95.3,
+          184.3,
+          608.5,
+          288.5
+         ],
+         "start": 115,
+         "end": 193,
+         "slice": "Global Environmental Research Fund of Ministry of the Environment Japan (S-11)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "20_3_20_3_575",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u2_13",
+         "page": 3,
+         "slice": "Ministry of Education"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education",
+     "agencies": [
+      "Ministry of Education"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "25.24_0_25.24_65",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "マルチメディア・モデル放送番組ライブラリー展開事業",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_6",
+         "page": 6,
+         "box": [
+          626.3,
+          402.2,
+          1108.7,
+          655.5
+         ],
+         "start": 38,
+         "end": 63,
+         "slice": "マルチメディア・モデル放送番組ライブラリー展開事業",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "平成10年度補正予算のTAOの研究開発事業",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_6",
+         "page": 6,
+         "box": [
+          626.3,
+          402.2,
+          1108.7,
+          655.5
+         ],
+         "start": 9,
+         "end": 30,
+         "slice": "平成10年度補正予算のTAOの研究開発事業",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "25_8_25_8_970",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education, Culture, Sports, Science and Technology",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_3",
+         "page": 4,
+         "slice": "Ministry of Education, Culture, Sports, Science and Technology"
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u3_9",
+         "page": 4,
+         "slice": "Ministry of Education, Culture, Sports, Science and Technology"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "40_Supplement1_40_Supplement1_103",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "平成15年度中山隼夫科学技術文化財団",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_20",
+         "page": 6,
+         "box": [
+          635.0,
+          1286.2,
+          1116.8,
+          1389.8
+         ],
+         "start": 7,
+         "end": 25,
+         "slice": "平成15年度中山隼夫科学技術文化財団",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Long-Term Research Project in TMIG",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_11",
+         "page": 5,
+         "box": [
+          105.8,
+          1442.8,
+          603.4,
+          1604.9
+         ],
+         "start": 42,
+         "end": 76,
+         "slice": "Long-Term Research Project in TMIG",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "61_0_61_123",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Gran-Aided Research for Science, No. 21360077 and No. 24000184",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_4",
+         "page": 8,
+         "box": [
+          107.9,
+          283.4,
+          951.0,
+          333.4
+         ],
+         "start": 26,
+         "end": 88,
+         "slice": "Gran-Aided Research for Science, No. 21360077 and No. 24000184",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "70_2_70_68",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "愛知淑徳大学研究助成",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_8",
+         "page": 8,
+         "box": [
+          652.8,
+          1209.2,
+          1119.8,
+          1354.8
+         ],
+         "start": 106,
+         "end": 116,
+         "slice": "愛知淑徳大学研究助成",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "育種学研究_6-4",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "平和中島財団",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_7",
+         "page": 4,
+         "box": [
+          655.6,
+          540.8,
+          1120.0,
+          714.9
+         ],
+         "start": 12,
+         "end": 18,
+         "slice": "平和中島財団",
+         "extended": false
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u3_7",
+         "page": 4,
+         "box": [
+          655.6,
+          540.8,
+          1120.0,
+          714.9
+         ],
+         "start": 69,
+         "end": 75,
+         "slice": "平和中島財団",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [
+      "multi_occurrence"
+     ],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  }
+ ]
+}
