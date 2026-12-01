@@ -2400,5 +2400,47 @@ class CiteFormTest(unittest.TestCase):
         self.assertFalse(cspan._author_block(body, 1, 0, True))
 
 
+class BodyStartTest(unittest.TestCase):
+    """T-20261202-JP-BODYSTART：body 起点回退与摘要去重（纯函数，不读写 out/）。"""
+
+    def test_trim_at_body_mark(self):
+        from metapy import entity
+        # 题名/著者/Email 与正文同块：从【緒言】处切开
+        t = u"バイレイヤー法による CZTSe 太陽電池\n石川 健太，市川 結\n【緒言】 電歪材料は…"
+        self.assertTrue(entity._trim_at_body_mark(t).startswith(u"【緒言】"))
+        # Markdown 前缀的节标题也要认（02325 的 "## 1. はじめに"）
+        self.assertTrue(entity._BODY_MARK.search(u"## 1. はじめに"))
+        # 无点号形态（2016.91 的 "1 緒言"）
+        self.assertTrue(entity._BODY_MARK.search(u"1 緒言"))
+        # 普通正文不该被切开
+        plain = u"本研究では大気降下物量を長期観測した。"
+        self.assertEqual(entity._trim_at_body_mark(plain), plain)
+
+    def test_looks_front_line(self):
+        from metapy import entity
+        self.assertTrue(entity._looks_front_line(u"信州大・繊維 ○石川 健太，市川 結"))
+        self.assertFalse(entity._looks_front_line(u"本稿では以上の結果を報告する。"))
+        self.assertFalse(entity._looks_front_line(u"あ" * 80))
+
+    def test_dedup_abstract_only_when_armed(self):
+        from metapy import entity
+        body = u"【緒言】電歪材料は電気エネルギーに対して応力応答する材料である。" * 4
+        meta = {"abstract": {"value": body, "page": 1, "box": [0, 0, 1, 1]}}
+        # 未 arm（常规路径）→ 不得清空：全库 1499 篇的 abstract 本来就含在 body 里
+        self.assertEqual(entity._dedup_abstract(meta, body, armed=False), 0)
+        self.assertIsNotNone(meta["abstract"]["value"])
+        # arm（回退路径 + 有正文标记）→ 判为非摘要，清空
+        self.assertEqual(entity._dedup_abstract(meta, body, armed=True), 1)
+        self.assertIsNone(meta["abstract"]["value"])
+        self.assertEqual(meta["abstract"]["confidence"]["level"], "empty")
+
+    def test_ref_cut_point_uses_reference_uid(self):
+        from metapy import entity
+        pdata = {0: {"unified": [{"uid": "u0_1"}, {"uid": "u0_2"}, {"uid": "u0_3"}]}}
+        meta = {"references": [{"page": 1, "uid": "u0_3"}, {"page": 1, "uid": "u0_2"}]}
+        self.assertEqual(entity._ref_cut_point(pdata, [0], meta), (0, "u0_2"))
+        self.assertIsNone(entity._ref_cut_point(pdata, [0], {}))
+
+
 if __name__ == "__main__":
     unittest.main()
