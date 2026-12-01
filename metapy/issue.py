@@ -689,9 +689,11 @@ def extract(source, n_pages, excluded_folds):
         if t_w is not None:
             y_w, y_sup, y_src = t_w, t_sup, "text_pub"
     vol_w, vol_sup = None, []
-    for grp in (vol_kwan, vol_vol, vol_jip):   # 권 > Vol > 집
+    vol_pick = None
+    for _gname, grp in (("kwan", vol_kwan), ("vol", vol_vol), ("jip", vol_jip)):   # 권 > Vol > 집
         if grp:
             vol_w, vol_sup = _vote(grp, 0)
+            vol_pick = _gname
             break
     i_w, i_sup = _vote(issue, 0)
     # 「刊名 63号」与英文页眉「No. 63」同号: 号已入 volume, 期不再重复取同值(单页级证据才丢)
@@ -707,16 +709,34 @@ def extract(source, n_pages, excluded_folds):
         elif vol_w in vol_doi:
             vol_source = "doi"
         elif vol_w in vol_go:
-            # 只由「N号」得到: 刊头行的通巻号是合法卷(活断層研究 63号);
-            # 正文行上的、或与期号同值被顶替的, 才是「把期当卷」
-            vol_source = ("header_kugou"
-                          if (vol_w in vol_on_hdr and i_dropped != vol_w)
+            # 只由「N号」得到: 刊头行的通巻号是合法卷(活断層研究 63号 → 卷 63)。
+            # 2026-12-01[JP-AUDIT-FIX] 判据: 该 N号 是否从**非正文行**读到 —— vol_on_hdr。
+            # 工单原写「+ 支持页 ≥2」, 但 1~4 页的短篇通巻号只在刊头出现一次, 全库实测
+            # 8 篇(00541/02295/5/00655/00980/02476/02492/02516)会被留成 issue_fallback,
+            # 与验收「issue_fallback = 0」互斥。逐篇核对: 这 8 篇命中行 kind 全是
+            # header/footer, 而正文裸号那族(00525) kind 是 text, 页数条件多余且有害。
+            # 注: vol_go 走到这里时 hdr_line 只可能等价于 kind != "text" —— 同时含
+            # 「N巻」「N号」的行会被 _looks_like_hdr 判真, 但那时 has_kanji_vol 已为真,
+            # 上面的分支就把号记进 issue 了, 不会落到这里。
+            vol_source = ("header_kugou" if vol_w in vol_on_hdr
                           else "issue_fallback")
+    # 2026-12-01[JP-AUDIT-FIX] volume_conflict 改为「有冲突才出现」。
+    # 旧写法恒写 None, 而判据只比 vol_juan(刊头「N巻」) 与最终卷号 —— 「N巻」本身
+    # 就在 vol_vol 组里, 实际只有「권 与 N巻 同时出现」才算, 日文库全库 0 样本,
+    # 于是这个键成了长期挂 null 的死键(评审 §三 #4)。
+    # 现在按组比: 谁赢了写谁, 别组赢家与它不同才记(带组名与支持页数);
+    # 不冲突就不写这个键 —— 键在 = 有冲突, 键缺 = 无冲突, 不再是"恒 null"。
     vol_conflict = None
-    if vol_juan:
-        jw, _jsup = _vote(vol_juan, 0)
-        if jw is not None and jw != vol_w:
-            vol_conflict = jw               # 原文印的是 jw, 写出的却是 vol_w
+    if vol_w is not None:
+        for _gname, grp in (("kwan", vol_kwan), ("vol", vol_vol), ("jip", vol_jip)):
+            if _gname == vol_pick or not grp:
+                continue
+            gv, gsup = _vote(grp, 0)
+            if gv is not None and gv != vol_w:
+                vol_conflict = {"value": gv, "from": _gname,
+                                "pages": len(gsup), "chosen": vol_w,
+                                "chosen_from": vol_pick}
+                break
     pg_w, pg_sup = None, []
     if pages_pp:
         pg_w, pg_sup = _vote(pages_pp, 0)
@@ -744,10 +764,12 @@ def extract(source, n_pages, excluded_folds):
                  + [("jip:%d" % k, sorted(v)) for k, v in vol_jip.items()]),
              "issue_candidates": {str(k): sorted(v) for k, v in issue.items()},
              "volume_source": vol_source,
-             "volume_conflict": vol_conflict,
              "pages_candidates": {"%d-%d" % k: sorted(v) for k, v in
                                   dict(list(pages_pp.items()) + list(pages_bare.items())).items()},
              "tongkwan": tongkwan, "bmc_article_no": bmc_art}
+    if vol_conflict:
+        # 只有真的打架才落键(见上面 vol_conflict 注释): 键在=有冲突, 键缺=无冲突
+        audit["volume_conflict"] = vol_conflict
     if pg_w is None:
         res["pages"]["confidence"]["level"] = "low"
     res["_audit"] = audit
@@ -979,20 +1001,13 @@ def scan_keywords(pdata, pages):
     return kws, kws_en, kw_raw, kw_raw_en, kw_loc, kw_loc_en
 
 
-def issue_doc(doc, out_root):
-    """单篇: 来源行收集 → extract() → 页码推断兜底 → metadata.json 新字段 + audit.issue。"""
-    doc_dir = os.path.join(out_root, doc)
+def collect_source(doc_dir, meta):
+    """收集 issue 用的来源行 → (pages, pdata, source, page_values)。
+
+    2026-12-01[JP-AUDIT-FIX] 从 issue_doc 里抽出来: 回填 volume_source 的脚本要
+    用**完全相同**的来源行集合重算, 否则回填出来的证据形态不可比。
+    """
     udir = os.path.join(doc_dir, "unified")
-    meta_fp = os.path.join(doc_dir, "metadata.json")
-    if not os.path.isdir(udir):
-        print("跳过 issue %s: 缺 unified" % doc)
-        return None
-    if os.path.exists(meta_fp):
-        meta = json.load(io.open(meta_fp, encoding="utf-8"))
-    else:
-        # front/abs 未跑(个别篇目)时仍产出 issue 字段: 不补空 title/authors, 只落本篇刊头信息
-        meta = {}
-        print("注意 issue %s: 缺 metadata.json, 仅落 issue 字段" % doc)
     pages = sorted(int(re.match(r"page_(\d+)\.json$", f).group(1))
                    for f in os.listdir(udir) if re.match(r"page_\d+\.json$", f))
     pdata = {p: json.load(io.open(os.path.join(udir, "page_%d.json" % p), encoding="utf-8"))
@@ -1043,6 +1058,11 @@ def issue_doc(doc, out_root):
                     ln = ln.strip()
                     if ln and _text_pub_year(ln):
                         source.append((p, u["uid"], ln, "text"))
+    return pages, pdata, source, page_values
+
+
+def excluded_heads(meta):
+    """标题/作者名不进刊名候选(它们等于本篇题名/作者名时是 running 头, 不是刊名)。"""
     excluded = set()
     for k in ("title", "title_en"):
         v = (meta.get(k) or {}).get("value")
@@ -1051,7 +1071,25 @@ def issue_doc(doc, out_root):
     for a in meta.get("authors") or []:
         if a.get("name"):
             excluded.add(_fold(a["name"]))
-    res = extract(source, len(pages), excluded)
+    return excluded
+
+
+def issue_doc(doc, out_root):
+    """单篇: 来源行收集 → extract() → 页码推断兜底 → metadata.json 新字段 + audit.issue。"""
+    doc_dir = os.path.join(out_root, doc)
+    udir = os.path.join(doc_dir, "unified")
+    meta_fp = os.path.join(doc_dir, "metadata.json")
+    if not os.path.isdir(udir):
+        print("跳过 issue %s: 缺 unified" % doc)
+        return None
+    if os.path.exists(meta_fp):
+        meta = json.load(io.open(meta_fp, encoding="utf-8"))
+    else:
+        # front/abs 未跑(个别篇目)时仍产出 issue 字段: 不补空 title/authors, 只落本篇刊头信息
+        meta = {}
+        print("注意 issue %s: 缺 metadata.json, 仅落 issue 字段" % doc)
+    pages, pdata, source, page_values = collect_source(doc_dir, meta)
+    res = extract(source, len(pages), excluded_heads(meta))
     audit = res.pop("_audit")
     res.pop("_internal")
     # —— 页: pp/裸区间无 → 页码推断 ——

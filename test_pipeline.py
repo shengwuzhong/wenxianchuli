@@ -1718,28 +1718,56 @@ class VolumeSourceAuditTest(unittest.TestCase):
         res = issue.extract(src, npages, set())
         return res, res["_audit"]
 
-    def test_every_result_carries_the_two_keys(self):
-        # 下游(field_audit/review_today)按固定键读, 缺键会让报表静默变空
+    def test_every_result_carries_volume_source(self):
+        # 下游(field_audit/review_today)按固定键读 volume_source;
+        # volume_conflict 自 2026-12-01 起改为「有冲突才落键」, 无冲突时不该出现。
         for src in ([(0, "h", u"化学と教育 49巻10号", "header")],
                     [(0, "t", u"本文だけ。", "text")]):
             _res, a = self._audit(src)
             self.assertIn("volume_source", a)
-            self.assertIn("volume_conflict", a)
+            self.assertNotIn("volume_conflict", a)
 
     def test_kanji_volume_is_header_kugou(self):
         _res, a = self._audit([(0, "h", u"化学と教育 49巻10号 (2001年)", "header")])
         self.assertEqual(a["volume_source"], "header_kugou")
-        self.assertIsNone(a["volume_conflict"])
+        self.assertNotIn("volume_conflict", a)
 
     def test_tongkwan_number_is_header_kugou(self):
-        # 通巻号当卷是合法的卷号来源, 不能算 issue_fallback(活断層研究 63号)
-        _res, a = self._audit([(0, "h", u"活断層研究 63号 1~17 2025", "header")])
+        """通巻号当卷是合法的卷号来源, 不能算 issue_fallback(活断層研究 63号)。
+
+        2026-12-01 改成 9 页真实形态(2025_1): 页眉「63号」支持 9 页, 另 1 页只印
+        「No. 63」。此时 63 既进卷组也进期组, 期组票数少 → 被 i_dropped 吸收。
+        旧判据写的是 `i_dropped != vol_w`, 而通巻号被吸收时恰好 i_dropped == vol_w,
+        于是每本通巻刊都被标成 issue_fallback —— 本条就是那个假通过的入口。
+        """
+        src = ([(p, "h", u"活断層研究 63号 1~17", "header") for p in range(9)]
+               + [(9, "h", u"活断層研究 No. 63", "header")])
+        res, a = self._audit(src, 10)
+        self.assertEqual(res["volume"]["value"], 63)
+        self.assertEqual(len(a["volume_candidates"]), 1)
+        self.assertEqual(len(a["volume_candidates"]["vol:63"]), 9, "卷号候选支持 9 页")
+        # 期号组只 1 页且与卷号同值 → 被吸收, 期号整体归空(不是"没抽到期号")
+        self.assertEqual(a["issue_candidates"], {"63": [9]})
+        self.assertEqual(a["issue_dropped_same_as_volume"], 63)
+        self.assertIsNone(res["issue"]["value"])
         self.assertEqual(a["volume_source"], "header_kugou")
 
     def test_body_bare_number_is_issue_fallback(self):
         # 正文裸「2号」投进卷 = 用期号顶替, 必须标出来(见 00525 一族)
         _res, a = self._audit([(0, "t", u"本法令は2号に基づく。", "text")])
         self.assertEqual(a["volume_source"], "issue_fallback")
+
+    def test_single_page_header_tongkwan_is_header_kugou(self):
+        """1 页短篇的通巻号也算合法卷号(00541 女性学年報 第42号)。
+
+        判据是「N号 从非正文行读到」(vol_on_hdr), 不是「支持页 ≥2」—— 1 页的
+        会誌記事通巻号只在刊头出现一次, 按页数判会被留成 issue_fallback。
+        与上一条合起来完整刻画两类: 刊头 N号 → 卷; 正文裸 N号 → 期号顶替。
+        """
+        _res, a = self._audit(
+            [(0, "h", u"日本女性学研究会 女性学年報 第 42 号 2021年 12 月", "header")])
+        self.assertEqual(a["volume_source"], "header_kugou")
+        self.assertEqual(a["volume_candidates"], {"vol:42": [0]})
 
     def test_doi_only_volume_is_doi(self):
         _res, a = self._audit([(0, "t", "Doi:10.14889/jpros.5.2_55", "text")])
@@ -1748,16 +1776,24 @@ class VolumeSourceAuditTest(unittest.TestCase):
     def test_no_volume_is_none(self):
         _res, a = self._audit([(0, "t", u"本文だけ。", "text")])
         self.assertEqual(a["volume_source"], "none")
-        self.assertIsNone(a["volume_conflict"])
+        self.assertNotIn("volume_conflict", a)
 
-    def test_conflict_records_the_printed_volume(self):
-        # 页眉 3 页印 Vol.42, 末页印「40巻」: 写出 42, 冲突要记原文的 40
+    def test_conflict_between_two_volume_systems(self):
+        """两种卷号体系打架才记冲突: 页眉 Vol.42(2 页) vs 제40권(1 页)。
+
+        2026-12-01 前的判据只比「刊头 N巻」与最终卷号, 而「N巻」本身就在同一个
+        投票组里, 永远相等 —— 全库 1990 篇 0 样本、键恒 null。现在按组比:
+        권 组先赢(40), Vol 组的 42 与它不同 → 记下来。
+        """
         src = [(0, "h", "Vol. 42 No. 2", "header"),
                (1, "h", "Vol. 42 No. 2", "header"),
-               (2, "h", u"40巻 2号", "header")]
+               (2, "h", u"제40권", "header")]
         res, a = self._audit(src, 3)
-        self.assertEqual(res["volume"]["value"], 42)
-        self.assertEqual(a["volume_conflict"], 40)
+        self.assertEqual(res["volume"]["value"], 40)
+        self.assertEqual(a["volume_source"], "header_kugou")
+        self.assertEqual(a["volume_conflict"],
+                         {"value": 42, "from": "vol", "pages": 2,
+                          "chosen": 40, "chosen_from": "kwan"})
 
 
 class JapaneseCitationResolveTest(unittest.TestCase):
