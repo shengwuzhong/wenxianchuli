@@ -1,0 +1,168 @@
+# -*- coding: utf-8 -*-
+"""T-20261201-JP-EVAL-GOLD 验收（工单 §6 的 6 条，缺一不可）。
+
+  1) 703 篇抽样可复现（同种子重跑得同一 sample.csv）
+  2) 16 类每类正例 >=60（datasets 不足时报区间并说明）
+  3) 双标一致率 >=90%，仲裁队列已建
+  4) presence 四态齐全；absent_in_source 每条都有反证
+  5) 每条证据都有 page + uid
+  6) 不改任何抽取代码（git diff 里 metapy/**、qc.py 等必须为空）
+
+退出码 = 不通过的条数（0 = 全过）。
+"""
+from __future__ import print_function
+
+import argparse
+import collections
+import glob
+import hashlib
+import io
+import json
+import os
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+WT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
+sys.path.insert(0, HERE)
+
+import gold_build as G  # noqa: E402
+
+CLASSES = G.CLASSES
+STATES = G.STATES
+FORBIDDEN = ("metapy/", "qc.py", "viewer.py", "ner_lite.py", "issue.py",
+             "front.py", "cspan.py", "unify.py")
+GOLD = os.path.join(WT, "coordination", "eval", "eval16_gold.json")
+COUNTS = os.path.join(WT, "coordination", "eval", "eval16_gold_counts.json")
+DUAL = os.path.join(HERE, "dual_result.json")
+ADJ = os.path.join(HERE, "adjudication.jsonl")
+
+
+def sha256_of(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 16), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def load(p):
+    with io.open(p, encoding="utf-8-sig") as f:
+        return json.load(f)
+
+
+def c1_reproducible():
+    man = os.path.join(HERE, "sample_manifest.json")
+    if not os.path.isfile(man):
+        return False, "无 sample_manifest.json"
+    csvp = os.path.join(HERE, "sample.csv")
+    want = load(man)["csv_sha256"]
+    got = sha256_of(csvp)
+    # 同种子重跑（子进程, 避免污染当前进程的随机状态）
+    r = subprocess.run([sys.executable, os.path.join(HERE, "sample_eval16.py"), "--verify"],
+                       cwd=WT, capture_output=True, text=True)
+    ok_run = (r.returncode == 0)
+    return (want == got and ok_run), "sha256 %s, 重跑 %s" % (
+        "一致" if want == got else "不一致", "一致" if ok_run else "不一致")
+
+
+def c2_positive():
+    if not os.path.isfile(COUNTS):
+        return False, "无 eval16_gold_counts.json（还没合并任何标注）"
+    c = load(COUNTS)["classes"]
+    short = {k: v["positive"] for k, v in c.items() if v["positive"] < 60}
+    if not short:
+        return True, "16 类全部 >=60"
+    return False, "未达 60: %r" % short
+
+
+def c3_dual():
+    if not os.path.isfile(DUAL):
+        return False, "无双标结果 dual_result.json（60 篇尚未复标）"
+    d = load(DUAL)
+    agr = d.get("agreement")
+    ok = agr is not None and agr >= 0.90
+    return ok, "一致率 %.2f%% (%d/%d 条), 仲裁 %d 条" % (
+        (agr or 0) * 100, d.get("agree", 0), d.get("total", 0), d.get("disagree", 0))
+
+
+def c4_four_state():
+    if not os.path.isfile(GOLD):
+        return False, "无 eval16_gold.json"
+    docs = load(GOLD)["docs"]
+    if not docs:
+        return False, "gold 里 0 篇"
+    seen = collections.Counter()
+    bad = []
+    for d in docs:
+        p = d.get("presence") or {}
+        for c in CLASSES:
+            st = p.get(c)
+            seen[st] += 1
+            if st not in STATES:
+                bad.append("%s/%s=%r" % (d["doc"], c, st))
+            if st == "absent_in_source":
+                ev = (d.get("evidence") or {}).get(c) or []
+                if not any(i.get("kind") == "counter" and (i.get("how") or "").strip()
+                           for i in ev):
+                    bad.append("%s/%s absent 无反证" % (d["doc"], c))
+            if st == "unknown":
+                why = (d.get("notes") or []) + [i.get("why") or ""
+                                                for i in ((d.get("evidence") or {}).get(c) or [])]
+                if not any((x or "").strip() for x in why):
+                    bad.append("%s/%s unknown 无原因" % (d["doc"], c))
+    four = [s for s in STATES if seen.get(s)]
+    return (not bad), "四态出现 %r, 问题 %d 条 %s" % (four, len(bad), bad[:3])
+
+
+def c5_evidence():
+    if not os.path.isfile(GOLD):
+        return False, "无 eval16_gold.json"
+    docs = load(GOLD)["docs"]
+    miss = tot = 0
+    for d in docs:
+        for c, items in (d.get("evidence") or {}).items():
+            for i in items:
+                tot += 1
+                if i.get("page") is None or not (i.get("uid") or "").strip():
+                    miss += 1
+                    if miss <= 3:
+                        print("   缺 page/uid: %s/%s" % (d["doc"], c))
+    return (miss == 0 and tot > 0), "%d 条证据, 缺 page/uid %d 条" % (tot, miss)
+
+
+def c6_no_code_change():
+    r = subprocess.run(["git", "diff", "--name-only", "HEAD"], cwd=WT,
+                       capture_output=True, text=True)
+    r2 = subprocess.run(["git", "diff", "--name-only", "--cached"], cwd=WT,
+                        capture_output=True, text=True)
+    changed = [x for x in (r.stdout + r2.stdout).splitlines() if x.strip()]
+    bad = [x for x in changed if any(x == f or x.startswith(f) for f in FORBIDDEN)]
+    return (not bad), "改动 %d 个文件, 触及抽取代码 %d 个 %s" % (
+        len(changed), len(bad), bad[:5])
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.parse_args(argv)
+    checks = [("1 抽样可复现", c1_reproducible),
+              ("2 16 类正例 >=60", c2_positive),
+              ("3 双标一致率 >=90%", c3_dual),
+              ("4 presence 四态/反证", c4_four_state),
+              ("5 证据 page+uid", c5_evidence),
+              ("6 未改抽取代码", c6_no_code_change)]
+    fail = 0
+    for name, fn in checks:
+        try:
+            ok, msg = fn()
+        except Exception as e:
+            ok, msg = False, "异常 %r" % (e,)
+        print("%s %-22s %s" % ("PASS" if ok else "FAIL", name, msg))
+        if not ok:
+            fail += 1
+    print("\n%d/%d 通过" % (len(checks) - fail, len(checks)))
+    return fail
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,396 @@
+{
+ "task": "T-20261201-JP-EVAL-GOLD",
+ "seed": 20261201,
+ "n_target": 703,
+ "n_sampled": 703,
+ "pool_size": 1990,
+ "journal_family_top30": [
+  "日本物理学会講演概要集",
+  "応用物理学会学術講演会講演予稿集",
+  "精密工学会学術講演会講演論文集",
+  "ロボティクス・メカトロニクス講演会講演概要集",
+  "日本臨床外科学会雑誌",
+  "日本地質学会学術大会講演要旨",
+  "日本心理学会大会発表論文集",
+  "生物物理",
+  "Materials Transactions",
+  "計算力学講演会講演論文集",
+  "理学療法学Supplement",
+  "気管支学",
+  "ITE Technical Report",
+  "「材料」(Journal of the Society of Materials Science, Japan)",
+  "空気調和・衛生工学会大会　学術講演論文集",
+  "アレルギー",
+  "漢文學會々報",
+  "日本森林学会大会発表データベース",
+  "年次大会講演論文集",
+  "日本消化器内視鏡学会雑誌",
+  "理論応用力学講演会 講演論文集",
+  "ファルマシア",
+  "自動車技術会論文集",
+  "日消誌",
+  "人間工学",
+  "Biol. Pharm. Bull",
+  "年次大会",
+  "日本機械学会誌",
+  "経営情報学会　全国研究発表大会要旨集",
+  "心臓"
+ ],
+ "rare_quota": {
+  "数据集": 70,
+  "软件": 70
+ },
+ "strata": [
+  {
+   "document_type": "announcement",
+   "journal_family": "(空)",
+   "pool": 3,
+   "sampled": 1,
+   "weight": 3.0
+  },
+  {
+   "document_type": "announcement",
+   "journal_family": "other",
+   "pool": 6,
+   "sampled": 2,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "(空)",
+   "pool": 113,
+   "sampled": 39,
+   "weight": 2.8974
+  },
+  {
+   "document_type": "article",
+   "journal_family": "Biol. Pharm. Bull",
+   "pool": 6,
+   "sampled": 3,
+   "weight": 2.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "ITE Technical Report",
+   "pool": 9,
+   "sampled": 3,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "Materials Transactions",
+   "pool": 10,
+   "sampled": 3,
+   "weight": 3.3333
+  },
+  {
+   "document_type": "article",
+   "journal_family": "other",
+   "pool": 1446,
+   "sampled": 525,
+   "weight": 2.7543
+  },
+  {
+   "document_type": "article",
+   "journal_family": "「材料」(Journal of the Society of Materials Science, Japan)",
+   "pool": 9,
+   "sampled": 3,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "アレルギー",
+   "pool": 9,
+   "sampled": 3,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "ファルマシア",
+   "pool": 7,
+   "sampled": 3,
+   "weight": 2.3333
+  },
+  {
+   "document_type": "article",
+   "journal_family": "ロボティクス・メカトロニクス講演会講演概要集",
+   "pool": 17,
+   "sampled": 5,
+   "weight": 3.4
+  },
+  {
+   "document_type": "article",
+   "journal_family": "人間工学",
+   "pool": 6,
+   "sampled": 2,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "年次大会",
+   "pool": 6,
+   "sampled": 2,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "年次大会講演論文集",
+   "pool": 8,
+   "sampled": 2,
+   "weight": 4.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "心臓",
+   "pool": 6,
+   "sampled": 2,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "応用物理学会学術講演会講演予稿集",
+   "pool": 39,
+   "sampled": 12,
+   "weight": 3.25
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日本地質学会学術大会講演要旨",
+   "pool": 11,
+   "sampled": 3,
+   "weight": 3.6667
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日本心理学会大会発表論文集",
+   "pool": 10,
+   "sampled": 3,
+   "weight": 3.3333
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日本森林学会大会発表データベース",
+   "pool": 4,
+   "sampled": 1,
+   "weight": 4.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日本機械学会誌",
+   "pool": 5,
+   "sampled": 2,
+   "weight": 2.5
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日本消化器内視鏡学会雑誌",
+   "pool": 8,
+   "sampled": 2,
+   "weight": 4.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日本物理学会講演概要集",
+   "pool": 21,
+   "sampled": 6,
+   "weight": 3.5
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日本臨床外科学会雑誌",
+   "pool": 12,
+   "sampled": 4,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "日消誌",
+   "pool": 6,
+   "sampled": 2,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "気管支学",
+   "pool": 10,
+   "sampled": 3,
+   "weight": 3.3333
+  },
+  {
+   "document_type": "article",
+   "journal_family": "漢文學會々報",
+   "pool": 9,
+   "sampled": 3,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "理学療法学Supplement",
+   "pool": 10,
+   "sampled": 4,
+   "weight": 2.5
+  },
+  {
+   "document_type": "article",
+   "journal_family": "理論応用力学講演会 講演論文集",
+   "pool": 7,
+   "sampled": 2,
+   "weight": 3.5
+  },
+  {
+   "document_type": "article",
+   "journal_family": "生物物理",
+   "pool": 9,
+   "sampled": 3,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "空気調和・衛生工学会大会　学術講演論文集",
+   "pool": 9,
+   "sampled": 3,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "精密工学会学術講演会講演論文集",
+   "pool": 18,
+   "sampled": 6,
+   "weight": 3.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "経営情報学会　全国研究発表大会要旨集",
+   "pool": 6,
+   "sampled": 3,
+   "weight": 2.0
+  },
+  {
+   "document_type": "article",
+   "journal_family": "自動車技術会論文集",
+   "pool": 7,
+   "sampled": 3,
+   "weight": 2.3333
+  },
+  {
+   "document_type": "article",
+   "journal_family": "計算力学講演会講演論文集",
+   "pool": 10,
+   "sampled": 3,
+   "weight": 3.3333
+  },
+  {
+   "document_type": "cover",
+   "journal_family": "(空)",
+   "pool": 3,
+   "sampled": 1,
+   "weight": 3.0
+  },
+  {
+   "document_type": "cover",
+   "journal_family": "other",
+   "pool": 3,
+   "sampled": 1,
+   "weight": 3.0
+  },
+  {
+   "document_type": "cover",
+   "journal_family": "日本森林学会大会発表データベース",
+   "pool": 4,
+   "sampled": 1,
+   "weight": 4.0
+  },
+  {
+   "document_type": "cover",
+   "journal_family": "生物物理",
+   "pool": 1,
+   "sampled": 0,
+   "weight": null
+  },
+  {
+   "document_type": "magazine",
+   "journal_family": "(空)",
+   "pool": 1,
+   "sampled": 0,
+   "weight": null
+  },
+  {
+   "document_type": "magazine",
+   "journal_family": "other",
+   "pool": 5,
+   "sampled": 2,
+   "weight": 2.5
+  },
+  {
+   "document_type": "multi_abstract",
+   "journal_family": "(空)",
+   "pool": 10,
+   "sampled": 3,
+   "weight": 3.3333
+  },
+  {
+   "document_type": "multi_abstract",
+   "journal_family": "other",
+   "pool": 10,
+   "sampled": 3,
+   "weight": 3.3333
+  },
+  {
+   "document_type": "multi_abstract",
+   "journal_family": "日本物理学会講演概要集",
+   "pool": 50,
+   "sampled": 16,
+   "weight": 3.125
+  },
+  {
+   "document_type": "program",
+   "journal_family": "other",
+   "pool": 5,
+   "sampled": 2,
+   "weight": 2.5
+  },
+  {
+   "document_type": "toc",
+   "journal_family": "(空)",
+   "pool": 4,
+   "sampled": 1,
+   "weight": 4.0
+  },
+  {
+   "document_type": "toc",
+   "journal_family": "other",
+   "pool": 21,
+   "sampled": 7,
+   "weight": 3.0
+  },
+  {
+   "document_type": "toc",
+   "journal_family": "日本機械学会誌",
+   "pool": 1,
+   "sampled": 0,
+   "weight": null
+  }
+ ],
+ "hit_counts": {
+  "标题": 702,
+  "作者": 561,
+  "机构": 604,
+  "期刊": 245,
+  "出版年": 644,
+  "卷": 328,
+  "期": 387,
+  "页码": 261,
+  "关键词": 412,
+  "摘要": 328,
+  "正文": 663,
+  "引文句": 515,
+  "参考文献": 366,
+  "基金": 146,
+  "软件": 104,
+  "数据集": 122
+ },
+ "hit_counts_note": "字面规则命中数(分层器口径), 非 gold 正例数; 真值以标注后的 presence 为准",
+ "short_of_60": {},
+ "csv_sha256": "648c46f2230fb501546bb475cce189ced21a8ef995825312d4d7aa56b3aeecb3",
+ "generated_at": "2026-12-01T10:24:39"
+}
