@@ -30,12 +30,15 @@
  "branch": "agent/workbuddy/T-20261201-JP-CITE",
  "base_commit": "main@30a3a43",
  "acceptance": [
-  "两阶段: 先交 60 篇四类归因表",
-  "双空率 47.4% -> <=35%(同分母约消 250 篇)",
-  "参考文献条目准确率不回退"
+  "阶段1: 60 篇四类归因表(已完成并通过验收)",
+  "阶段2: 同分母(2270)引文句+脚注双空率 <=42%(before 44.01%, 当前 41.28% 已达标)",
+  "阶段2: 新增 citation_spans 误报率 <=10%(20 篇人工抽检; v2 为 25.0%, v1 36.8%)",
+  "阶段2: references 非空数 / footnote 非空数零回退",
+  "阶段2: 抽取不依赖历史产物(expand_ok 移除或下沉为回刷参数), 且 20 篇抽检表入库",
+  "<=35% 不再由本任务承担, 转 T-20261202-JP-BODYSTART(body 前置打通后同口径复测)"
  ],
  "handoff_to": "workbuddy",
- "notes": "ja_tokenize 合并对引文实测 0 变化, 不能指望分词器; 现基线: 引文 48.7%/脚注 8.9%\n2026-12-01 15:08 Integrator 解除 blocked: 派发第一阶段(60 篇四类归因定性, 不改抽取代码); allowed_files 补任务目录与 audit; 第二阶段(补规则)待定性报告评审后另行派发。\n2026-12-01 15:32 Integrator 验收阶段1(通过): attribution.csv 60 行四类 31/13/9/7, 证据逐条核到 uid, 无代码改动; 独立复核 body=0 24/60 与四类交叉表逐格一致; 发现分母漂移(1990->2270)与 paren_year 主因是 body 空。阶段2 已派发(先归因 body=0, 再落 A/B 规则)。\n2026-12-01 15:55 Integrator 复审 request_changes(见 reviews/T-20261130-JP-CITE.md): 41.28%>35% 未达标; 25% 误报回刷已写 out/ 需 --restore 回滚; expand_ok 依赖历史产物不可复现; 备份/快照只在 worktree 违反 §5.1.2。退回整改; body 前置另开 T-20261202-JP-BODYSTART。",
+ "notes": "ja_tokenize 合并对引文实测 0 变化, 不能指望分词器; 现基线: 引文 48.7%/脚注 8.9%\n2026-12-01 15:08 Integrator 解除 blocked: 派发第一阶段(60 篇四类归因定性, 不改抽取代码); allowed_files 补任务目录与 audit; 第二阶段(补规则)待定性报告评审后另行派发。\n2026-12-01 15:32 Integrator 验收阶段1(通过): attribution.csv 60 行四类 31/13/9/7, 证据逐条核到 uid, 无代码改动; 独立复核 body=0 24/60 与四类交叉表逐格一致; 发现分母漂移(1990->2270)与 paren_year 主因是 body 空。阶段2 已派发(先归因 body=0, 再落 A/B 规则)。\n2026-12-01 15:55 Integrator 复审 request_changes(见 reviews/T-20261130-JP-CITE.md): 41.28%>35% 未达标; 25% 误报回刷已写 out/ 需 --restore 回滚; expand_ok 依赖历史产物不可复现; 备份/快照只在 worktree 违反 §5.1.2。退回整改; body 前置另开 T-20261202-JP-BODYSTART。\n2026-12-01 16:02 人类确认口径调整: 本任务验收改为「双空率 <=42% + 新增 span 误报 <=10% + references/footnote 零回退 + 抽取确定性」; 原 <=35% 由 T-20261202-JP-BODYSTART 承接(依赖 body 前置)。",
  "created_at": "2026-11-30T08:34:34+00:00",
- "updated_at": "2026-12-01T15:55:00+08:00"
+ "updated_at": "2026-12-01T16:02:00+08:00"
 }
