@@ -51,6 +51,123 @@ VALUE_OF = {
 }
 
 
+# ---------------------------------------------------------------------------
+# 字段扁平化 + 类型断言（2026-12-01 整改 stage1）
+#
+# 背景：标注与仲裁回写两条路径都可能把字段写成「单层包裹 dict」，例如
+#   {"citation_spans": [...]}          —— 自包裹
+#   {"journal": null, "journal_en": …} —— 跨字段包裹
+# 实测 109 处 / 12 类。gold 里带 dict 会让下游按 str/list 取值全部失效。
+#
+# 规约：**仲裁回写与正常标注走同一个 flatten_doc**，落盘前再跑 assert_types，
+#       任何一处类型不符就整体拒绝落盘（0 例外才写文件）。
+# ---------------------------------------------------------------------------
+KNOWN_FIELDS = ("title", "title_en", "journal", "journal_en", "year",
+                "volume", "issue", "pages_range", "keywords", "abstract",
+                "abstract_en", "body_excerpt", "citation_spans", "references",
+                "funding", "software", "datasets", "authors", "affiliations")
+
+# 每类期望类型（None 一律允许，表示该字段为空）
+EXPECT_TYPES = {
+    "title": str, "title_en": str,
+    "journal": str, "journal_en": str,          # journal 拆 ja/en 两个 str
+    "abstract": str, "abstract_en": str,        # 取字符串
+    "body_excerpt": str,
+    "pages_range": str, "volume": str, "issue": str,
+    "year": int,                                 # 取 int
+    "authors": list, "affiliations": list, "keywords": list,
+    "citation_spans": list, "references": list,
+    "funding": list, "software": list, "datasets": list,
+}
+
+
+def flatten_doc(a):
+    """把一篇文章的字段拍平成 EXPECT_TYPES 声明的类型。
+
+    返回 (out, fixes)：fixes 是 [(字段, 原类型, 说明)]，用于统计与写 handoff。
+    """
+    o = dict(a)
+    fixes = []
+    # ① 解包裹（可能嵌套两层，循环到稳定）
+    for _ in range(3):
+        changed = False
+        for k in list(o.keys()):
+            if k.endswith("_normalized"):
+                continue
+            v = o.get(k)
+            if not isinstance(v, dict):
+                continue
+            inner = {kk: vv for kk, vv in v.items() if kk in KNOWN_FIELDS}
+            if not inner:
+                continue
+            changed = True
+            if k in inner:                      # 自包裹：{"citation_spans": [...]}
+                o[k] = inner[k]
+            else:                               # 包裹里没有自身键 -> 自身为空
+                o[k] = None
+            for kk, vv in inner.items():        # 内层其余字段展开到顶层
+                if kk == k:
+                    continue
+                if o.get(kk) is None or o.get(kk) == [] or o.get(kk) == "":
+                    o[kk] = vv
+            fixes.append((k, "dict", "解包裹 -> %s" % ",".join(sorted(inner))))
+        if not changed:
+            break
+    # ② 按期望类型强转
+    for k, t in EXPECT_TYPES.items():
+        if k not in o:
+            continue
+        v = o.get(k)
+        if v is None:
+            if t is list:
+                o[k] = []
+            continue
+        if t is str:
+            if not isinstance(v, str):
+                o[k] = str(v)
+                fixes.append((k, type(v).__name__, "强转 str"))
+        elif t is list:
+            if isinstance(v, str):
+                o[k] = [v]
+                fixes.append((k, "str", "单值包成 list"))
+            elif isinstance(v, dict):
+                cand = next((x for x in v.values() if isinstance(x, (list, tuple))), None)
+                o[k] = list(cand) if cand is not None else []
+                fixes.append((k, "dict", "取内层 list"))
+            elif not isinstance(v, list):
+                o[k] = list(v) if isinstance(v, (tuple, set)) else []
+                fixes.append((k, type(v).__name__, "强转 list"))
+        elif t is int:
+            if isinstance(v, str):
+                s = v.strip()
+                if re.fullmatch(r"\d{4}", s):
+                    o[k] = int(s)
+                    fixes.append((k, "str", "强转 int"))
+                else:
+                    o[k] = None
+                    fixes.append((k, "str:%s" % s[:12], "非4位数字 -> None"))
+            elif isinstance(v, float):
+                o[k] = int(v)
+                fixes.append((k, "float", "强转 int"))
+    return o, fixes
+
+
+def assert_types(doc):
+    """逐字段检查类型，返回违例列表（空 = 通过）。"""
+    bad = []
+    for k, t in EXPECT_TYPES.items():
+        if k not in doc:
+            continue
+        v = doc[k]
+        if v is None:
+            continue
+        ok = isinstance(v, t) and not (t is int and isinstance(v, bool))
+        if not ok:
+            bad.append("%s/%s: %s 期望 %s" % (doc.get("doc"), k,
+                                              type(v).__name__, t.__name__))
+    return bad
+
+
 def nfkc(s):
     s = unicodedata.normalize("NFKC", s or "")
     return re.sub(r"\s+", "", s)
@@ -214,7 +331,7 @@ def main(argv=None):
     order = {(r["zone"], r["doc"]): i for i, r in enumerate(rows)}
     dt_of = {(r["zone"], r["doc"]): r["document_type"] for r in rows}
 
-    docs, bad = [], []
+    docs, bad, flat_fixes = [], [], collections.Counter()
     for p in files():
         try:
             a1 = load(p)
@@ -225,11 +342,28 @@ def main(argv=None):
         if err:
             bad.append("%s: %s" % (a1.get("doc") or os.path.basename(p), "; ".join(err[:3])))
             continue
-        rec = normalize_fields(a1)
+        flat, fx = flatten_doc(a1)          # ← 正常标注与仲裁回写走同一个 flatten
+        for (k, t, why) in fx:
+            flat_fixes[k] += 1
+        rec = normalize_fields(flat)
         rec.setdefault("document_type", dt_of.get((a1.get("zone"), a1.get("doc"))))
         docs.append(rec)
 
     docs.sort(key=lambda d: order.get((d.get("zone"), d.get("doc")), 10 ** 9))
+
+    # 类型断言：0 例外才允许落盘
+    viol = []
+    for d in docs:
+        viol.extend(assert_types(d))
+    if flat_fixes:
+        print("字段扁平化修复 %d 处: %s" % (sum(flat_fixes.values()),
+              ", ".join("%s %d" % (k, v) for k, v in flat_fixes.most_common())))
+    if viol:
+        print("类型断言失败 %d 处, 拒绝落盘:" % len(viol))
+        for x in viol[:20]:
+            print("  TYPE " + x)
+        return 2
+    print("类型断言: 0 例外（%d 篇 × %d 字段）" % (len(docs), len(EXPECT_TYPES)))
 
     cnt = collections.OrderedDict()
     for c in CLASSES:

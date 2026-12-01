@@ -1,11 +1,12 @@
-# T-20261201-JP-EVAL-GOLD 交接（整改版，冻结于 2026-12-01T14:59:48+0800）
+# T-20261201-JP-EVAL-GOLD 交接（整改版，冻结于 2026-12-01T15:06:16+0800）
 
 ## 一句话结论
 
-Integrator review 的 6 条必改全部落地，**验收 6/6 全绿**：规范升 v2 补齐四类归属规则、
-双标按新规则归一后重算（状态 95.00% / 严格 81.46%）、239 条差异逐条裁决（178 条入队全裁完，
-0 条升级）、verify 的 git 调用加了 GIT_EXE→_util→which 三级兜底与指纹降级、标注源已入库、
-4 篇 document_type 按证据改正。
+Integrator review 的 6 条必改 + 复审新增的 1 条（P0-5 字段扁平化）全部落地，**验收 6/6 全绿**：
+规范升 v2 补齐四类归属规则、双标按新规则归一后重算（状态 95.00% / 严格 81.46%）、
+239 条差异逐条裁决（178 条入队全裁完，0 条升级）、verify 的 git 调用加了 GIT_EXE→_util→which
+三级兜底与指纹降级、标注源已入库、4 篇 document_type 按证据改正、
+**109 处 dict 型字段已扁平化为 str/list/int 且类型断言 0 例外**。
 
 ## 二、P0-1~P1-6 逐条处理与结果
 
@@ -73,16 +74,60 @@ Integrator review 的 6 条必改全部落地，**验收 6/6 全绿**：规范�
 - `00057_jjca1963_43_2_43_2_AP3` 已标 `anomaly: "filename_mismatch"`（文件名指向地図学会誌论文，实际内容为国土地理院中越地震灾害图），presence 仍按图面实际内容判
 - `00207_jfsc_130_0_130_628` 整页纯白，16 类**全 unknown**，未洗成 absent，已在 `untagged.txt` 与 notes 说明
 
+### P0-5（复审新增）字段扁平化 + 类型断言 ✅
+
+**问题**：仲裁回写路径未经字段扁平化，gold 里 12 类共 **109 处**字段是 dict 而非 str/list/int
+（例 `00125` 的 `journal` 成了 `{"journal": null, "journal_en": "The Physical Society of Japan (JPS)"}`）。
+
+**修复**：`gold_build.py` 新增 `flatten_doc(a)` 与 `assert_types(doc) / EXPECT_TYPES`，
+**正常标注与仲裁回写走同一个 flatten**（不再有第二条组装路径）。
+
+解包裹规则（循环至稳定，支持自包裹与跨字段包裹）：
+
+| 形态 | 例子 | 处理 |
+|---|---|---|
+| 自包裹 | `{"citation_spans": [...]}` | 取内层 `[...]` |
+| 跨字段包裹 | `{"journal": null, "journal_en": "…"}` | 拆成 `journal` + `journal_en` 两个 str |
+| 跨字段包裹 | `{"abstract": null, "abstract_en": "…"}` | 拆成 `abstract` + `abstract_en` |
+
+按类强转：`journal` 拆 ja/en；`body_excerpt`/`abstract` 取字符串；
+`references`/`keywords`/`citation_spans`/`authors`/`affiliations`/`funding`/`software`/`datasets` 取列表；
+`year` 取 int；`volume`/`issue`/`pages_range` 取字符串。
+
+**109 处修复清单（逐类计数，与复审报告完全一致）**：
+
+| 字段 | 处数 | 字段 | 处数 |
+|---|---|---|---|
+| citation_spans | 24 | datasets | 6 |
+| keywords | 16 | software | 5 |
+| abstract | 14 | affiliations | 5 |
+| references | 13 | funding | 3 |
+| journal | 10 | authors | 3 |
+| body_excerpt | 8 | pages_range | 2 |
+
+**类型断言输出**（`gold_build.py` 落盘前，任一例外即 `return 2` 拒绝写文件）：
+
+```
+字段扁平化修复 109 处: citation_spans 24, keywords 16, abstract 14, references 13, journal 10,
+                      body_excerpt 8, datasets 6, software 5, affiliations 5, funding 3, authors 3, pages_range 2
+类型断言: 0 例外（295 篇 × 19 字段）
+可收 295 篇 / 拒收 0 篇
+```
+
+落盘后复扫：`gold 内仍为 dict 的字段: 无（0 处）`。16 类 counts 与修复前**完全一致**（只改类型、不改判定）。
+
 ## 三、冻结指纹（整改后）
 
 ```
 eval16_gold.json        295 篇 / 5.03 MB
-  sha256 = a25d415e37d726b698f838b5f00af8896affb5f4f891e6d99810c3bf4f75b462
+  sha256 = 78a24f2d22e2cacf15a460ef92035a2d74e098e343f895be0b493764d2b3de64
 eval16_gold_counts.json
-  sha256 = 5378545fc258e3a2e46cab7fbc5918c57bca86a832ee560543a8da7db64534fa
-冻结时间                2026-12-01T14:59:48+0800
-拒收                    0；证据 6596 条；short_of_60 全 0
+  sha256 = f3cd3198ef6a49821d5744a7d56894db3153ec4e39a74957b5d3ace3df7644f1
+冻结时间                2026-12-01T15:06:16+0800
+拒收                    0；证据 6596 条；short_of_60 全 0；dict 字段 0 处
 ```
+
+> 上一版（未扁平化）：gold sha256 `a25d415e…`，冻结 2026-12-01T14:59:48+0800。本版取代之。
 
 | 类 | present | absent | missing | unknown |
 |---|---|---|---|---|
