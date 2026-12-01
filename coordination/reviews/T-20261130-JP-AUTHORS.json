@@ -1,0 +1,29 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": false,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "878456f",
+  "127c28f",
+  "6690068"
+ ],
+ "evidence": "60 篇四类归因表已交(A 21/C 17/D 22); 机构会员/学位标记清洗: 我按宽口径复测 67 篇→6 篇(它自述 39→0 为窄口径); 作者主目标(415 篇)未改, 非空率 1542/1990=77.49% 与基线持平",
+ "follow_up": [
+  "回刷 87 篇写 out/, 备份 390/390 sha256 通过, 但备份实体 gitignore 且只在 worktree 内"
+ ],
+ "head": "f4751d5",
+ "must_fix": [
+  "残留 6 篇需收口: 简体「正会员」(00716)、学位括号「博（工）/修（工）」(02344/01991/00856)、作者行误入机构(00235/01115) — 后者属另一根因, 应单独立项",
+  "验收口径写清是'词表内残留'还是'任意学位/会员残片'(当前为闭世界口径, 00766 仍残留「学士」)",
+  "把本任务拆为两个: '机构清洗'(可 approve) 与 '作者抽取'(415 篇, 需重派)"
+ ],
+ "reviewed_at": "2026-12-01T00:45:09+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-AUTHORS",
+ "verdict": "changes_requested"
+}

@@ -1,0 +1,24 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "58a664f"
+ ],
+ "evidence": "脚本+6 份快照(20:46)落地; 我在隔离快照跑 386 单测全绿(34 skip)、compileall 通过; 指标可复现, --json 可 diff",
+ "follow_up": [
+  "`journal_residue` 只在 `volume_is_issue` 块内统计(132 篇内), 易被误读为全库残留为 0; 全库 `journal` 尾部 `N 巻` 实测仍有 65 篇, 建议改名为 in_bug_block 或补全库口径",
+  "`pages_year_span` 把 4 篇原文真实页码(如 2031—2036)计入, 指标口径需排除'原文可证为页码'的情形(否则 JP-PAGES 的验收 0 不可达)"
+ ],
+ "head": "f4751d5",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T00:45:09+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-METRICS",
+ "verdict": "approve"
+}

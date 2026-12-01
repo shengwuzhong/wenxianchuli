@@ -1,0 +1,36 @@
+{
+ "acceptance": [
+  "pages_year_span 排除'原文可证为页码'的情形, 与 JP-PAGES-2 口径一致(新口径应为 20 篇)",
+  "journal_residue 改名(如 in_bug_block)或补全库口径(全库 journal 尾部 N巻 实测 65 篇)",
+  "回归断言改'相对基线 + 绝对上限'双判: 回退到 volume_is_issue 9.48% 时必须红",
+  "golden 15/15, 单测全绿"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/jp_metrics_snapshot.py",
+  "test_jp_metrics.py"
+ ],
+ "base_commit": "f67679f",
+ "branch": "",
+ "created_at": "2026-12-01T00:47:42+00:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261201-JP-METRICS-FIX",
+ "notes": "当前 pages 指标把 4 篇真实页码计入; journal_residue 只在 132 篇块内统计易被误读为 0; 现有断言阈值(<=0.15)比修复前基线 9.48% 还宽, 起不到防退化作用",
+ "owner": "workbuddy",
+ "priority": "P2",
+ "status": "claimed",
+ "title": "METRICS 口径整改: pages 指标排除真页码 + journal_residue 改名 + 断言改双判",
+ "updated_at": "2026-12-01T00:47:42+00:00"
+}

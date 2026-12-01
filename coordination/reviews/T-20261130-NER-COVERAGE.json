@@ -1,0 +1,26 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "c24354b",
+  "d7f02e9"
+ ],
+ "evidence": "独立复现: 严格 llm_completed 121/1990(6.08%) -> 1867/1990(93.82%), +1746 篇; 全库 1990 篇三键与 ner_lite 记录 0 处不一致(records 1773 == 三键 1773); 数据集非空 37->170、软件 224->358、基金 268->356",
+ "follow_up": [
+  "MANIFEST 只有总数无逐文件 sha256, 弱于 AUDIT/AUTHORS 的备份",
+  "1746 篇产物写在主工作区 out_llm_trial(生成物), 未入 git, 覆盖率无法从提交复现",
+  "ner_lite.json 顶层缺 model/prompt, 全在旁车 ner_lite_audit.json(1990/1990 齐全)"
+ ],
+ "head": "f4751d5",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T00:45:15+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-NER-COVERAGE",
+ "verdict": "approve"
+}

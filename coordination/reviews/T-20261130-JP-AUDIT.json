@@ -1,0 +1,27 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": false,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "e2a6644"
+ ],
+ "evidence": "回刷 181 篇(A 71/B 110)有 MANIFEST+RESTORE, 543/543 文件 sha256 校验通过; 但 volume_source 仅覆盖 196/1990=9.85%; `2025_1` 被误标 issue_fallback(通巻刊正常形态); `volume_conflict` 全库恒为 null 等于未启用",
+ "follow_up": [
+  "`field_audit.py` 实际未消费 volume_source, 注释所述'下游按固定键读'与代码不符"
+ ],
+ "head": "f4751d5",
+ "must_fix": [
+  "修 `vol_source` 通巻判据(或新增 `tongkwan` 子态), 消除 `2025_1` 这类误标 — 否则 `issue_fallback==0` 的验收永远失真",
+  "把 `test_tongkwan_number_is_header_kugou` 改成 9 页真实形态(当前单页合成样本假通过)",
+  "统一 volume_source 的覆盖口径: 要么对全部非空 volume 回填, 要么在 handoff 明写'仅 181 篇定点'并下调验收"
+ ],
+ "reviewed_at": "2026-12-01T00:45:09+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-AUDIT",
+ "verdict": "changes_requested"
+}

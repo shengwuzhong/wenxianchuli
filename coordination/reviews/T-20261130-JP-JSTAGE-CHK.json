@@ -1,0 +1,23 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "0f7674f"
+ ],
+ "evidence": "60 篇抽检: 正确 55/60=91.7%, 错值 0, 无法判定 5(8.3%); 判据为 5 级独立证据(官方页 citation_journal_title 20 + 代码/题名一致 29 + 同场邻篇 3 + 首页 OCR 3), 非字典自证; 达标 ≥90%",
+ "follow_up": [
+  "5 篇无法判定建议记入遗留, 不强行判优"
+ ],
+ "head": "f4751d5",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T00:45:09+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-JSTAGE-CHK",
+ "verdict": "approve"
+}
