@@ -1,0 +1,38 @@
+{
+ "acceptance": [
+  "gold 抽 60 篇'机构 present 但 pred 空'样本, recall 68.8% -> >=85%",
+  "机构栏不得把作者行当机构(现有 2 篇 00235/01115 类误入, 需同时清零)",
+  "golden 15/15, 单测全绿; 值级抽检 20 篇: 机构串不含地址/会员标记"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "metapy/front.py",
+  "metapy/common.py",
+  "test_front_roles.py",
+  "golden/main/",
+  "coordination/tasks/T-20261202-JP-AFFIL-RECALL/"
+ ],
+ "base_commit": "1165344",
+ "branch": "",
+ "created_at": "2026-12-01T08:58:11+00:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261202-JP-AFFIL-RECALL",
+ "notes": "eval16_report: 机构 P=96.4% R=68.8% F1=80.3%(84 FN/269, 最大绝对漏); 归因 80 规则未选中 / 3 OCR未读 / 1 部分",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "claimed",
+ "title": "机构 recall 68.8% -> >=85%: 84 篇机构行未入区",
+ "updated_at": "2026-12-01T08:58:11+00:00"
+}

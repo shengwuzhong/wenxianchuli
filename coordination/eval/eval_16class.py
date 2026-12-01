@@ -51,6 +51,55 @@ CLASSES = [
 
 PUNCT = re.compile(u"[\\s\u3000.,;:!?，。；：！？、·・\\-—―‐–_/\\\\()\\[\\]{}<>「」『』（）【】〈〉《》“”\"'’‘*＊#＃]+")
 
+# 宽松值级口径：标量按字符相似度，列表按元素最佳匹配（阈值按字段放宽）
+RELAX = {
+    "标题": 0.90, "期刊": 0.90, "出版年": 1.0, "卷": 1.0, "期": 1.0, "页码": 0.95,
+    "作者": 0.85, "机构": 0.85, "关键词": 0.85, "摘要": 0.75, "正文": 0.75,
+    "引文句": 1.0, "参考文献": 0.80, "基金": 0.85, "软件": 0.85, "数据集": 0.85,
+}
+
+
+def relaxed_elements(xs):
+    out = []
+    for x in (xs or []):
+        if isinstance(x, dict):
+            out.append(str(x.get("citation_text") or x.get("raw") or x.get("title") or x.get("name")
+                           or x.get("name_model") or x.get("text") or ""))
+        else:
+            out.append(str(x))
+    return [y for y in out if y.strip()]
+
+
+def sim(a, b):
+    import difflib
+    fa, fb = fold(a), fold(b)
+    if not fa or not fb:
+        return 0.0
+    return difflib.SequenceMatcher(None, fa, fb).ratio()
+
+
+def relaxed_match(cls, gvals, pvals, is_list):
+    """返回 (tp, fp, fn)：列表按元素最佳匹配计数；标量 1/0。"""
+    thr = RELAX.get(cls, 0.85)
+    if not is_list:
+        return (1, 0, 0) if sim(gvals, pvals) >= thr else (0, 0, 1)
+    g = [x for x in (gvals or []) if str(x).strip()]
+    p = [x for x in (pvals or []) if str(x).strip()]
+    used = set()
+    tp = 0
+    for gx in g:
+        best, bi = 0.0, -1
+        for i, px in enumerate(p):
+            if i in used:
+                continue
+            r = sim(gx, px)
+            if r > best:
+                best, bi = r, i
+        if best >= thr and bi >= 0:
+            used.add(bi)
+            tp += 1
+    return tp, len(p) - tp, len(g) - tp
+
 
 def fold(s):
     s = unicodedata.normalize("NFKC", str(s or "")).lower()
@@ -152,7 +201,7 @@ def main():
     gold = json.load(io.open(a.gold, encoding="utf-8"))
     docs = gold.get("docs") or []
     stat = {k: dict(n_gold_pos=0, n_pred_pos=0, tp=0, fp=0, fn=0,
-                    value_ok=0, value_tot=0, ocr_miss=0, rule_miss=0, partial=0, fp_unverifiable=0)
+                    value_ok=0, value_tot=0, r_tp=0, r_fp=0, r_fn=0, ocr_miss=0, rule_miss=0, partial=0, fp_unverifiable=0)
             for k, *_ in CLASSES}
     used = 0
     missing_pred = []
@@ -209,21 +258,25 @@ def main():
                     (x.get("name") if isinstance(x, dict) else x) for x in (val(m, "authors") or [])]
                 if cls == "引文句":
                     # 引文标记只比数字：'^{11)}' / '[11]' / '11' 视为同一处
-                    def digits(xs):
+                    def digs(xs):
                         out = []
                         for x in (xs or []):
                             s = x if not isinstance(x, dict) else (x.get("raw") or x.get("text") or "")
                             out.append(tuple(sorted(re.findall(r"\d+", str(s)))))
                         return sorted(out)
-                    ok = digits(gvals) == digits(pvals)
+                    ok = digs(gvals) == digs(pvals)
                 elif is_list:
-                    gset = sorted(fold(x if not isinstance(x, dict) else
-                                       (x.get("raw") or x.get("title") or x.get("name") or x.get("name_model") or ""))
-                                  for x in (gvals or []))
-                    pset = sorted(fold(x if not isinstance(x, dict) else
-                                       (x.get("raw") or x.get("title") or x.get("name") or x.get("name_model") or ""))
-                                  for x in (pvals or []))
-                    ok = gset == pset
+                    def _els(xs):
+                        out = []
+                        for x in (xs or []):
+                            if isinstance(x, dict):
+                                out.append(str(x.get("raw") or x.get("title") or x.get("name")
+                                               or x.get("name_model") or x.get("text") or ""))
+                            else:
+                                out.append(str(x))
+                        return [y for y in out if y.strip()]
+                    gel, pel = _els(gvals), _els(pvals)
+                    ok = sorted(fold(x) for x in gel) == sorted(fold(x) for x in pel)
                 else:
                     g = fold(gvals)
                     p = fold(pvals)
@@ -235,6 +288,22 @@ def main():
                             and abs(len(g) - len(p)) <= max(10, len(g) // 5)
                 if ok:
                     st["value_ok"] += 1
+                # 宽松值级：列表传字符串元素，标量传原文（正文截 600 字）
+                if cls == "正文":
+                    _g, _p = None, None
+                elif is_list:
+                    _g, _p = relaxed_elements(gvals), relaxed_elements(pvals)
+                elif is_body:
+                    _g, _p = str(gvals or "")[:600], str(pvals or "")[:600]
+                else:
+                    _g, _p = str(gvals or ""), str(pvals or "")
+                if _g is not None:
+                    rtp, rfp, rfn = relaxed_match(cls, _g, _p, is_list)
+                else:
+                    rtp, rfp, rfn = 0, 0, 0
+                st["r_tp"] += rtp
+                st["r_fp"] += rfp
+                st["r_fn"] += rfn
 
     rows = []
     TOT = dict(tp=0, fp=0, fn=0, n_gold_pos=0, n_pred_pos=0, value_ok=0, value_tot=0)
@@ -247,6 +316,10 @@ def main():
         st.update(precision=P, recall=R, f1=F,
                   p_ci=wilson(tp, tp + fp), r_ci=wilson(tp, tp + fn),
                   value_rate=(st["value_ok"] / st["value_tot"]) if st["value_tot"] else None)
+        _rp = st["r_tp"] / (st["r_tp"] + st["r_fp"]) if (st["r_tp"] + st["r_fp"]) else None
+        _rr = st["r_tp"] / (st["r_tp"] + st["r_fn"]) if (st["r_tp"] + st["r_fn"]) else None
+        st["relaxed"] = {"precision": _rp, "recall": _rr,
+                         "f1": (2 * _rp * _rr / (_rp + _rr)) if (_rp and _rr) else None}
         rows.append(dict(cls=cls, **st))
         for k in ("tp", "fp", "fn", "n_gold_pos", "n_pred_pos", "value_ok", "value_tot"):
             TOT[k] += st[k]
@@ -270,7 +343,9 @@ def main():
         "docs_without_pred": missing_pred[:20],
         "classes": rows,
         "macro": {"precision": avg("precision"), "recall": avg("recall"), "f1": avg("f1"),
-                  "value_rate": avg("value_rate")},
+                  "value_rate": avg("value_rate"),
+                  "relaxed_f1": (sum(r["relaxed"]["f1"] for r in rows if r["relaxed"]["f1"] is not None) /
+                                 max(1, sum(1 for r in rows if r["relaxed"]["f1"] is not None)))},
         "micro": micro,
         "note": "存在性: gold present 为分母; absent_in_source/unknown 不入召回分母; pred 正例=字段非空。"
                 "值级: 折叠后比较, 列表按多重集全等, 正文比前 600 字。"
@@ -287,13 +362,13 @@ def main():
              u"- gold: `%s`（标注 %d 篇，参与评估 **%d** 篇）" % (report["gold"], len(docs), used),
              u"- 口径：存在性（文档级）+ 值级（折叠后比较）；absent_in_source/unknown 不入召回分母",
              u"", u"## 逐类结果", u"",
-             u"| 类别 | gold正例 | pred正例 | TP | FP | FN | Precision | Recall | F1 | 值级一致 | 归因(规则/OCR/部分) |",
+             u"| 类别 | gold正例 | pred正例 | TP | FP | FN | Precision | Recall | F1 | 值级严格 | 值级宽松F1 | 归因(规则/OCR/部分) |",
              u"|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
-        lines.append(u"| %s | %d | %d | %d | %d | %d | %s | %s | %s | %s | %d/%d/%d |" % (
+        lines.append(u"| %s | %d | %d | %d | %d | %d | %s | %s | %s | %s | %s | %d/%d/%d |" % (
             r["cls"], r["n_gold_pos"], r["n_pred_pos"], r["tp"], r["fp"], r["fn"],
             pct(r["precision"]), pct(r["recall"]), pct(r["f1"]), pct(r["value_rate"]),
-            r["rule_miss"], r["ocr_miss"], r["partial"]))
+            pct(r["relaxed"]["f1"]), r["rule_miss"], r["ocr_miss"], r["partial"]))
     lines += [u"",
               u"## 汇总", u"",
               u"| 口径 | Precision | Recall | F1 |", u"|---|---|---|---|",
@@ -304,7 +379,18 @@ def main():
               u"",
               u"> 值级一致率宏平均：%s；FP 合计 %d；FN 合计 %d" % (
                   pct(report["macro"]["value_rate"]), TOT["fp"], TOT["fn"]),
-              u"", u"## Wilson 95% CI（Precision / Recall）", u"",
+u"",
+              u"## 值级口径的限制（仅参考，不用于验收）", u"",
+              u"下列三类的 gold 与 pred **不是同一种东西**，值级数字无比较意义，已在此声明：", u"",
+              u"| 类别 | gold 存什么 | pred 存什么 | 处置 |",
+              u"|---|---|---|---|",
+              u"| 基金/软件/数据集 | 原文**证据句**（如「本研究の一部は…16K01054 の助成を受けた」） | **实体名**（如 `16K01054`） | 只能做「实体名是否出现在证据句」的包含判定，需单独实现 |",
+              u"| 引文句 | 上标**符号**（`^{11)}`） | 结构化 dict（`citation_text`/`sentence`/`linked_refs`） | 只能比数字集，需先抽 `citation_text` |",
+              u"| 正文 | 前 600 字**摘录** | 全篇正文 | 起点定义不同，不可直接比 |",
+              u"",
+              u"**验收请用上面的存在性 P/R/F1**（已按 gold presence 四态校准）；值级列仅供定位「抽到了但值不对」的个案。",
+              u"",
+              u"## Wilson 95% CI（Precision / Recall）", u"",
               u"| 类别 | P CI | R CI |", u"|---|---|---|"]
     for r in rows:
         lines.append(u"| %s | %s | %s |" % (r["cls"],

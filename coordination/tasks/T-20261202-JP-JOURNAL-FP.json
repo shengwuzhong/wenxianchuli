@@ -1,0 +1,37 @@
+{
+ "acceptance": [
+  "gold 38 个 FP 逐条归因(刊代码映射错 / journal_en 回填越界 / 缩写误扩)",
+  "期刊 precision 86.8% -> >=93%, 召回 98.0% 不得下降",
+  "golden 15/15, 单测全绿"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "metapy/doc_quality.py",
+  "tools/jstage_backfill.py",
+  "test_jstage_fallback.py",
+  "coordination/tasks/T-20261202-JP-JOURNAL-FP/"
+ ],
+ "base_commit": "1165344",
+ "branch": "",
+ "created_at": "2026-12-01T08:58:11+00:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261202-JP-JOURNAL-FP",
+ "notes": "eval16_report: 期刊 P=86.8% R=98.0% F1=92.1%(38 FP); JSTAGE 抽检 91.7% 正确, 但 295 篇 gold 里仍有 38 篇误填, 需按刊代码/别名逐条查",
+ "owner": "workbuddy",
+ "priority": "P2",
+ "status": "claimed",
+ "title": "期刊 precision 86.8% -> >=93%: 38 篇填了原文没有的刊名",
+ "updated_at": "2026-12-01T08:58:11+00:00"
+}

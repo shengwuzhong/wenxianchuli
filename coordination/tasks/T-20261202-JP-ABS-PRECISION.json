@@ -1,0 +1,38 @@
+{
+ "acceptance": [
+  "gold 抽 60 篇 pred 有摘要的样本人工核对, precision 73.5% -> >=88%",
+  "abstract 非空率 66.5% 不得下降超过 1pp(防'为提精度而清空')",
+  "日/英摘要分离: abstract 记日文, abstract_en 记英文; 只有英文时 abstract=absent 或按规范回填",
+  "golden 15/15, 单测全绿"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "metapy/abs.py",
+  "test_pipeline.py",
+  "golden/main/",
+  "coordination/tasks/T-20261202-JP-ABS-PRECISION/"
+ ],
+ "base_commit": "1165344",
+ "branch": "",
+ "created_at": "2026-12-01T08:58:11+00:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261202-JP-ABS-PRECISION",
+ "notes": "eval16_report: 摘要 P=73.5% R=67.4% F1=70.3%(53 FP + 71 FN), 是主干字段最弱; 53 FP 中多数疑似把 abstract_en 或正文首段当摘要",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "摘要 precision 73.5% -> >=88%: 53 篇误报(把英文摘要/正文当摘要)",
+ "updated_at": "2026-12-01T08:58:11+00:00"
+}
