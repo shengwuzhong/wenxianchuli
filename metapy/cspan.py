@@ -65,6 +65,35 @@ _SENT_CITE = (
     (u"numeric", NUM_STRICT),
     (u"superscript", SUP_STRICT),
 )
+# 2026-12-01[JP-CITE-BLOCK] 作者机构上标不是引文: 「前川 透 $^{1}$ 島田隆男 $^{2}$」
+# 的 1/2 是机构序号。整块含机构词且短(<160 字)时判作者块, 块内上标不出 span。
+# 实测 96 篇双空篇的上标共 221 条, 其中 218 条在正文块、3 条在作者块(仅 2 篇)。
+_ORG_TXT = re.compile(u"大学|大学院|研究科|学部|研究所|株式会社|会社|センター|"
+                      u"(?i:Inc\\.|Ltd\\.|Univ|Institute|College|Corp)|㈱|（株）|\\(株\\)")
+
+
+# 2026-12-01[JP-CITE-BLOCK] 公式句里的上标是数学指数(x^{2}/\frac 等), 不是引文 ——
+# 00945 抽检实证: `$$ \frac{\partial u_{i}}{\partial x_{i}}=0 $$` 里的 ^{2} 被当成引文。
+_MATH_SENT = re.compile(r"\\(?:frac|partial|sum|int|sqrt|left|right|mathrm|cdot)|\\$\\$")
+
+
+def _author_block(t, n_sup_blk):
+    """整块是否为作者行(块内上标是机构序号, 不是引文)。
+
+    两种形态: ①含机构词且块短(「（〒674-…）明石工業高等専門学校…」);
+    ②块内 ≥2 个上标且**无任何句读** —— 「前川 透 $^{1}$ 島田隆男 $^{2}$」这种多作者行
+    既没有机构词也没有标点, 只靠①会漏(00485/00635 实证, 抽检 20 篇里的 2 例误报)。
+
+    前置闸: 块里有句末标点(`。．！？`)就**一定不是**作者行, 两种形态都不判。
+    作者行是名册不是句子, 不会以「。」收尾。42_103 实证: 正文句
+    「大学病院モデル：大学病院は各都道府県の医療の中心であり，…できるはずである ^{16,17}。」
+    因含「大学」被①误判成作者块, 一次吃掉 2 条真引文(16/17)。
+    """
+    if re.search(u"[。．！？]", t):
+        return False
+    if _ORG_TXT.search(t) and len(t) < 160:
+        return True
+    return bool(n_sup_blk >= 2 and len(t) < 120 and not re.search(u"[。．，,、]", t))
 
 
 def _year_ok(y):
@@ -412,18 +441,33 @@ def cspan_doc(doc, out_root):
             if not t:
                 continue
             n_num += len(NUM_LOOSE.findall(t))
-            n_sup += len(SUP_LOOSE.findall(t))
-            blocks.append((p, u, t))
+            n_sup_blk = len(SUP_LOOSE.findall(t))
+            n_sup += n_sup_blk
+            blocks.append((p, u, t, _author_block(t, n_sup_blk)))
     # 数字式开启 = (方括号 + 上标)候选足够多, 且超过脚注引用数
     numeric_on = (n_num + n_sup) >= NUMERIC_CITE_MIN and (n_num + n_sup) > n_fn
-    ambiguous = (not numeric_on) and (n_num + n_sup) > 0
+    # 2026-12-01[JP-CITE-BLOCK] 上标型单独开闸(工单 §4.2「挑占比最高的一类先做」)。
+    # ^{n} 是 LaTeX 上标残渣, 日文正文用它标「文献n」而非脚注(脚注块由 FOOTNOTE_CITE
+    # 单独计, 所以要求 n_fn==0), 因此不该被「候选 >=3」的总开关卡住 —— 实测 96 篇双空篇
+    # 的正文上标全是 1~2 条, 全被压成双空。文献表无编号(max_num=0)时不开: 对号无目标。
+    sup_on = bool(n_sup) and not n_fn and bool(ridx.max_num)
+    # 2026-12-01[JP-CITE-BLOCK] 方括号型同理单独开闸: `[n]` 是明确引文标记(不像日文
+    # 「N)」会与「手順 1) 2)」列举混淆), 29 篇双空篇的正文只有 1~2 条 `[n]`, 同样被
+    # 「候选 >=3」压掉。条件与 sup_on 同构: 有候选 + 无脚注候选 + 文献表有编号。
+    # span 侧仍受 `n0 > ridx.max_num` 上限保护, 超表编号不会出。
+    num_on = bool(n_num) and not n_fn and bool(ridx.max_num)
+    ambiguous = (not numeric_on) and (not sup_on) and (not num_on) and (n_num + n_sup) > 0
     spans = []
-    for p, u, t in blocks:
+    for p, u, t, author_blk in blocks:
         for sent in _sentences(t):
+            # 公式句整句跳过: 里面的 ^{n} 是数学指数, 不是引文(见 _MATH_SENT)
+            math_sent = bool(_MATH_SENT.search(sent))
             hits = []
             for kind, rx in _SENT_CITE:
-                if kind in ("numeric", "superscript") and not numeric_on:
-                    continue   # 总开关关: 正文上标数字多为脚注引用, 不出
+                if kind == "numeric" and not (numeric_on or num_on):
+                    continue   # 方括号闸门: 见上 num_on 注释
+                if kind == "superscript" and not (numeric_on or sup_on):
+                    continue   # 上标闸门: 见上 sup_on 注释
                 for m in rx.finditer(sent):
                     hits.append((m.start(), m.end(), kind, m))
             hits.extend(_paren_hits(sent))
@@ -463,6 +507,10 @@ def cspan_doc(doc, out_root):
                         else ("partial" if (best and (ma or my)) else "unlinked")
                 else:
                     # numeric([n]) 与 superscript(^{n,m}) 数字式: 上标可含多数字, 逐数字生成独立 span
+                    if math_sent and kind == "superscript":
+                        continue   # 公式里的 ^{2} 是指数
+                    if kind == "superscript" and author_blk:
+                        continue   # 作者机构上标, 不是引文(见 _ORG_TXT)
                     if not ridx.max_num:
                         continue   # 文献表无编号 → 数字/上标无可对号目标(不出 unlinked 噪声)
                     num_grp = m.group(1)
@@ -514,17 +562,22 @@ def cspan_doc(doc, out_root):
     cval = {
         "entry_count": len(spans),
         "num_mode": {"on": numeric_on, "n_num": n_num, "n_sup": n_sup, "n_fn": n_fn,
-                     "ambiguous": ambiguous},
+                     "ambiguous": ambiguous, "sup_on": sup_on, "num_on": num_on,
+                     # 2026-12-01[JP-CITE-BLOCK] 文献表最大编号: 闸门开了却没 span 时,
+                     # 这是唯一能区分「候选被过滤」与「对号无目标」的数字(0 = 文献表无编号)
+                     "max_num": ridx.max_num},
         "kind_dist": dict(collections.Counter(s["kind"] for s in spans)),
         "conf_dist": dict(collections.Counter(s["confidence"] for s in spans)),
-        "cross_page_blocks": sum(1 for _, u, _ in blocks
+        "cross_page_blocks": sum(1 for _, u, _, _ in blocks
                                  if (u.get("cross_page") or {}).get("spans")),
     }
     audit = load_audit(doc_dir)
     audit["cspan"] = cval
     save_audit(doc_dir, audit)
     print("== cspan %s == 引文句=%d 数字式=%s 置信=%s" % (
-        doc, len(spans), "开" if numeric_on else "关(方%d/上%d/脚%d)" % (n_num, n_sup, n_fn),
+        doc, len(spans),
+        ("开" if numeric_on else ("开(单独闸门)" if (sup_on or num_on) else
+                                  "关(方%d/上%d/脚%d)" % (n_num, n_sup, n_fn))),
         dict(collections.Counter(s["confidence"] for s in spans))))
     return meta
 
