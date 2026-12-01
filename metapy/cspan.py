@@ -507,7 +507,11 @@ def cspan_doc(doc, out_root):
     # 产物逐字节不变（golden 15 篇即靠这条保持全绿）；双空篇才用扩展形态去救。
     # 幂等：回刷后再跑，prev 已非空 → 不再扩展，产物稳定。
     prev_spans = meta.get("citation_spans") or []
-    expand_ok = not prev_spans
+    # 幂等：回刷过的篇再跑时要继续用扩展路径，否则 prev 非空会让它回落 STRICT、
+    # 把 bare/lit 形态的新 span 全部抽空（golden 重跑 00074 实证：42 条 -> 0）。
+    # 判据 = 原本为空（首次救）或 prev 里已含新形态 kind（回刷后续跑）。
+    expand_ok = (not prev_spans) or any(
+        s.get("kind") in (u"bare", u"lit") for s in prev_spans)
     # —— 数字式总开关: 正文分布决定, 与文献表格式解耦 ——
     # 日文文献上标数字引文(^{n}/^{n,m})也计入数字式信号, 与方括号[n]合并判定。
     n_num, n_sup, n_fn, blocks = 0, 0, 0, []
