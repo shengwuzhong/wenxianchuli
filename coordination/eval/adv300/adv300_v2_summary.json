@@ -1,0 +1,29 @@
+{
+  "measured_at": "2026-12-01T12:55:00+08:00",
+  "version": "v2 = prompt 排除标题/会议名/奖项/页眉之后",
+  "model": "DeepSeek-V4.1-Flash (zjlab maas)",
+  "setting": "include_ref=True, 每篇 300s 看门狗, 输出到 out_agent/deepseek/llm_neg_v2",
+  "sample": {"total": 300, "adversarial": 209, "control": 91},
+  "records_v2": {"funding": 100, "software": 96, "dataset": 77},
+  "funding": {
+    "docs": 55,
+    "adversarial_recovered": "53 / 209 = 25.4%",
+    "control_hits": "2 / 91 = 2.2% (两篇均核对为真资助: 00790 KAST/KAMOME-PJ, 01584 MRI project)",
+    "confirmed_false_positives": 0,
+    "suspect_named_checked": [
+      {"doc": "00515_sposun", "name": "最優秀・協賛社特別賞の研究奨励金",
+       "verdict": "真资助 — 原文『本研究の一部は…研究奨励金を用いて行われた』"},
+      {"doc": "02310_jjahca", "name": "あさお賞",
+       "verdict": "真资助 — 原文『本研究はあさお賞の助成を受けました』"}
+    ]
+  },
+  "v1_vs_v2": {
+    "docs_with_any_change": 48,
+    "name_only_changes": 12,
+    "real_funding_gained_docs": 3,
+    "real_funding_lost_docs": 0,
+    "case_00515": "v1 抽到会议名(名字错) → v2 抽到研究奨励金(正确)",
+    "note": "48 篇里 12 篇只是名称写法变化(括号/语序), 3 篇真新增, 0 篇真丢失"
+  },
+  "conclusion": "改 prompt 后 300 篇上资助误报为 0, 对抗样本恢复率 25.4%, 没有丢失任何真资助; 唯一的错误(00515 名字抽成会议名)已修正。"
+}

@@ -1,0 +1,52 @@
+{
+ "v2_records_by_kind": {
+  "dataset": 77,
+  "funding": 100,
+  "software": 96
+ },
+ "funding_docs": 55,
+ "name_only_changes": 12,
+ "real_funding_gained_docs": 3,
+ "real_funding_lost_docs": 0,
+ "real_gained": [
+  {
+   "doc": "19_2_19_19-2_03",
+   "added": [
+    "globalenvironmentalresearchfundofministryoftheenvironmentjapans11"
+   ]
+  },
+  {
+   "doc": "53_7_53_M2012059",
+   "added": [
+    "utilizationandsequestrationof\\mathrm{co}_{2}byusingindustrialmineralsprogramkigam"
+   ]
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "added": [
+    "mriprojectinvolvingdevelopmentresearchonaseasonalpredictionsystemusingaglobalatmosphereoceancoupledgeneralcirculationmodel"
+   ]
+  }
+ ],
+ "real_lost": [],
+ "suspect_named_funding": [
+  {
+   "doc": "00515_sposun_33_2_33_2_183",
+   "name": "最優秀・協賛社特別賞の研究奨励金",
+   "slice": "最優秀・協賛社特別賞の研究奨励金"
+  },
+  {
+   "doc": "02310_jjahca_16_2_16_26",
+   "name": "あさお賞",
+   "slice": "あさお賞"
+  }
+ ],
+ "case_00515": [
+  {
+   "doc": "00515_sposun_33_2_33_2_183",
+   "stratum": "adversarial",
+   "name": "最優秀・協賛社特別賞の研究奨励金",
+   "slice": "最優秀・協賛社特別賞の研究奨励金"
+  }
+ ]
+}
