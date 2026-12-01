@@ -723,9 +723,9 @@
    ]
   },
   "issue": {
-   "value": null,
+   "value": 3,
    "confidence": {
-    "level": "low",
+    "level": "high",
     "source": "regex"
    }
   },
@@ -1543,6 +1543,6 @@
    "checked": true
   }
  },
- "rebased_at": "2026-11-26",
- "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,body,software,keywords_normalized,normalized_body"
+ "rebased_at": "2026-11-30",
+ "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,body,software,keywords_normalized,normalized_body | T-20261130-JP-VOL: issue None->3(原文「N巻 N号」, 旧规则只认「第N号」漏抽)"
 }

@@ -895,6 +895,83 @@ class QcLanguageTest(unittest.TestCase):
         self.assertEqual(gui.qc_display({"language": "未知", "label": "-"}), "-")
 
 
+class QcAbsentVolumeIssueTest(unittest.TestCase):
+    """非 article 版面的卷/期 absent_in_source 判据(2026-11-30, T-20261130-QC-ABSENT)。
+
+    工单要求的四态口径: 只有 MISSING 进准确率分母, ABSENT 必须带结构反证, 拿不到反证
+    记 UNKNOWN。这里钉住「反证三件套」的三个否定面 —— 有卷期形态、文本过短、article 类
+    —— 都不许被洗成「原文献无」。
+    """
+
+    def _mk(self, tmp, doc, text, dt, volume=None, issue=None):
+        dd = pathlib.Path(tmp, doc)
+        udir = dd / "unified"
+        udir.mkdir(parents=True)
+        (udir / "page_0.json").write_text(json.dumps({
+            "in_ref": False,
+            "unified": [{"type": "Text", "main_text": text, "cross_page": {}}],
+        }, ensure_ascii=False), encoding="utf-8")
+        (udir / "_unified_summary.json").write_text("{}", encoding="utf-8")
+        meta = {"doc": doc, "document_type": dt}
+        if volume:
+            meta["volume"] = {"value": volume}
+        if issue:
+            meta["issue"] = {"value": issue}
+        (dd / "metadata.json").write_text(
+            json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+        qc.clear_cache(doc)
+        qc._SCAN_CACHE.clear()
+        return str(dd)
+
+    def test_non_article_without_forms_is_absent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t1", u"目 次\n" + u"論文タイトルと著者名\n" * 30, "toc")
+            p = qc.presence_of("t1", dd)
+            self.assertEqual(p["volume"], qc.ABSENT)
+            self.assertEqual(p["issue"], qc.ABSENT)
+            st, why = qc.vol_issue_evidence("t1", dd)
+            self.assertEqual(st, qc.ABSENT)
+            self.assertIn("type=toc", why)
+
+    def test_printed_volume_form_is_not_washed_white(self):
+        # 00123 实证: 目次页明明印着 Vol.104 No.6, 那是真漏抽, 不许按类型判「原文无」
+        text = u"鉄と鋼\nVol.104 No.6 平成 30 年 6月\n目 次\n" + u"論文タイトル\n" * 40
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t2", text, "toc")
+            p = qc.presence_of("t2", dd)
+            self.assertEqual(p["volume"], qc.MISSING)
+            self.assertEqual(p["issue"], qc.MISSING)
+            self.assertEqual(qc.vol_issue_evidence("t2", dd), (None, ""))
+
+    def test_short_text_gets_unknown_not_absent(self):
+        # 11 篇 cover 的 OCR 只有 0~106 字, 分不清「没印」和「没读出来」
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t3", u"技術論文", "cover")
+            p = qc.presence_of("t3", dd)
+            self.assertEqual(p["volume"], qc.UNKNOWN)
+            self.assertEqual(p["issue"], qc.UNKNOWN)
+            self.assertIn(u"过短", qc.vol_issue_evidence("t3", dd)[1])
+
+    def test_article_class_unchanged(self):
+        # article 类永不判 ABSENT: 长文本无形态 / 短文本无形态, 都必须仍是 MISSING
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t4", u"本文だけの論文\n" * 60, "article")
+            p = qc.presence_of("t4", dd)
+            self.assertEqual(p["volume"], qc.MISSING)
+            self.assertEqual(p["issue"], qc.MISSING)
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t5", u"短い", "article")
+            self.assertEqual(qc.presence_of("t5", dd)["issue"], qc.MISSING)
+
+    def test_volume_present_issue_absent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = self._mk(tmp, "t6", u"会告\n" + u"本文相当のテキスト\n" * 40,
+                          "announcement", volume="12")
+            p = qc.presence_of("t6", dd)
+            self.assertEqual(p["volume"], qc.PRESENT)
+            self.assertEqual(p["issue"], qc.ABSENT)
+
+
 class WorkspaceTest(unittest.TestCase):
     def test_workspace_paths_and_safe_names(self):
         import workspaces
@@ -1626,6 +1703,97 @@ class JapaneseMetadataTest(unittest.TestCase):
         self.assertEqual(r["title"], "Takotsubo cardiomyopathy in acute ischemic stroke")
         self.assertEqual(r["year"], "2008")
         self.assertEqual(r["pages"], "547-554")
+
+
+class VolumeSourceAuditTest(unittest.TestCase):
+    """T-20261130-JP-AUDIT: 卷号必须可追溯 —— volume_source / volume_conflict。
+
+    没有这两个键时, 卷号错了也无从判断「证据被清洗」还是「规则没命中」;
+    132 篇把期当卷里有 52 篇 journal 已净、只剩一个错值, 就是这种静默状态。
+    """
+
+    @staticmethod
+    def _audit(src, npages=1):
+        from metapy import issue
+        res = issue.extract(src, npages, set())
+        return res, res["_audit"]
+
+    def test_every_result_carries_volume_source(self):
+        # 下游(field_audit/review_today)按固定键读 volume_source;
+        # volume_conflict 自 2026-12-01 起改为「有冲突才落键」, 无冲突时不该出现。
+        for src in ([(0, "h", u"化学と教育 49巻10号", "header")],
+                    [(0, "t", u"本文だけ。", "text")]):
+            _res, a = self._audit(src)
+            self.assertIn("volume_source", a)
+            self.assertNotIn("volume_conflict", a)
+
+    def test_kanji_volume_is_header_kugou(self):
+        _res, a = self._audit([(0, "h", u"化学と教育 49巻10号 (2001年)", "header")])
+        self.assertEqual(a["volume_source"], "header_kugou")
+        self.assertNotIn("volume_conflict", a)
+
+    def test_tongkwan_number_is_header_kugou(self):
+        """通巻号当卷是合法的卷号来源, 不能算 issue_fallback(活断層研究 63号)。
+
+        2026-12-01 改成 9 页真实形态(2025_1): 页眉「63号」支持 9 页, 另 1 页只印
+        「No. 63」。此时 63 既进卷组也进期组, 期组票数少 → 被 i_dropped 吸收。
+        旧判据写的是 `i_dropped != vol_w`, 而通巻号被吸收时恰好 i_dropped == vol_w,
+        于是每本通巻刊都被标成 issue_fallback —— 本条就是那个假通过的入口。
+        """
+        src = ([(p, "h", u"活断層研究 63号 1~17", "header") for p in range(9)]
+               + [(9, "h", u"活断層研究 No. 63", "header")])
+        res, a = self._audit(src, 10)
+        self.assertEqual(res["volume"]["value"], 63)
+        self.assertEqual(len(a["volume_candidates"]), 1)
+        self.assertEqual(len(a["volume_candidates"]["vol:63"]), 9, "卷号候选支持 9 页")
+        # 期号组只 1 页且与卷号同值 → 被吸收, 期号整体归空(不是"没抽到期号")
+        self.assertEqual(a["issue_candidates"], {"63": [9]})
+        self.assertEqual(a["issue_dropped_same_as_volume"], 63)
+        self.assertIsNone(res["issue"]["value"])
+        self.assertEqual(a["volume_source"], "header_kugou")
+
+    def test_body_bare_number_is_issue_fallback(self):
+        # 正文裸「2号」投进卷 = 用期号顶替, 必须标出来(见 00525 一族)
+        _res, a = self._audit([(0, "t", u"本法令は2号に基づく。", "text")])
+        self.assertEqual(a["volume_source"], "issue_fallback")
+
+    def test_single_page_header_tongkwan_is_header_kugou(self):
+        """1 页短篇的通巻号也算合法卷号(00541 女性学年報 第42号)。
+
+        判据是「N号 从非正文行读到」(vol_on_hdr), 不是「支持页 ≥2」—— 1 页的
+        会誌記事通巻号只在刊头出现一次, 按页数判会被留成 issue_fallback。
+        与上一条合起来完整刻画两类: 刊头 N号 → 卷; 正文裸 N号 → 期号顶替。
+        """
+        _res, a = self._audit(
+            [(0, "h", u"日本女性学研究会 女性学年報 第 42 号 2021年 12 月", "header")])
+        self.assertEqual(a["volume_source"], "header_kugou")
+        self.assertEqual(a["volume_candidates"], {"vol:42": [0]})
+
+    def test_doi_only_volume_is_doi(self):
+        _res, a = self._audit([(0, "t", "Doi:10.14889/jpros.5.2_55", "text")])
+        self.assertEqual(a["volume_source"], "doi")
+
+    def test_no_volume_is_none(self):
+        _res, a = self._audit([(0, "t", u"本文だけ。", "text")])
+        self.assertEqual(a["volume_source"], "none")
+        self.assertNotIn("volume_conflict", a)
+
+    def test_conflict_between_two_volume_systems(self):
+        """两种卷号体系打架才记冲突: 页眉 Vol.42(2 页) vs 제40권(1 页)。
+
+        2026-12-01 前的判据只比「刊头 N巻」与最终卷号, 而「N巻」本身就在同一个
+        投票组里, 永远相等 —— 全库 1990 篇 0 样本、键恒 null。现在按组比:
+        권 组先赢(40), Vol 组的 42 与它不同 → 记下来。
+        """
+        src = [(0, "h", "Vol. 42 No. 2", "header"),
+               (1, "h", "Vol. 42 No. 2", "header"),
+               (2, "h", u"제40권", "header")]
+        res, a = self._audit(src, 3)
+        self.assertEqual(res["volume"]["value"], 40)
+        self.assertEqual(a["volume_source"], "header_kugou")
+        self.assertEqual(a["volume_conflict"],
+                         {"value": 42, "from": "vol", "pages": 2,
+                          "chosen": 40, "chosen_from": "kwan"})
 
 
 class JapaneseCitationResolveTest(unittest.TestCase):

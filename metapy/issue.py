@@ -48,7 +48,12 @@ _BMC = re.compile(r"\(\s*((?:19|20)\d{2})\s*\)\s*(\d{1,3}):(\d{1,4})")
 _BARE_VOL = re.compile(r"\(\s*(?:19|20)\d{2}\s*\)\s*[,，]?\s*(\d{1,3})(?=[,，;；:\s])")
 # 日文页眉「刊名 卷: 页区间」形态(「脳卒中 40: 343-349, 2018」的 40): 裸数字后紧跟冒号+数字(卷:页结构),
 # 前不能是数字/字母(排除年份 '2018:' 或 'Vol.40:' 已由 _VOLEN 处理), 数字限 1~3 位防页码误判。
-_COLON_VOL = re.compile(r"(?<![\dA-Za-z])(\d{1,3})\s*:\s*\d")
+_COLON_VOL = re.compile(r"(?<![\dA-Za-z.])(\d{1,3})\s*:\s*\d")
+# 2026-11-30[JP-VOL] 英文页脚「刊名 24.4: 257-264」(卷.期: 页)。_COLON_VOL 会把这里的 4
+# 当卷(islsm 两篇实证), 所以先按「卷.期:」整体收, 并让 _COLON_VOL 不再吃 '.' 后一位。
+_VOL_DOT_ISSUE = re.compile(r"(?<![\d.])(\d{1,3})\.(\d{1,3})\s*:\s*\d")
+# 2026-11-30[JP-VOL] 「刊名 63 (2019) 396-403」: 卷号在括号年前(jpr 实证), _BARE_VOL 只认"年在前"。
+_VOL_PAREN_YEAR = re.compile(r"(?<![\dA-Za-z.])(\d{1,3})\s*\((?:19|20)\d{2}\)")
 # 日文页眉「刊名 年, 卷 (期)」形态(「診断病理 2025, 42 (2)」): 年份+逗号后的裸数字=卷号。
 _COMMA_VOL = re.compile(r"(?<![A-Za-z])(?:19|20)\d{2}\s*,\s*(\d{1,3})(?=\s*[\(\s])")
 # 日文页眉「(期)」括号裸数字形态(「診断病理 2025, 42 (2)」的 2): 括号内 1~3 位数字=期号。
@@ -69,9 +74,23 @@ _JP_GO = re.compile(u"(?<![第\\dA-Za-z])(\\d{1,4})\\s*号")
 #   (?<![第\dA-Za-z]) 挡不住「第 2 号」——第 与 2 之间有空格, 2 被当通巻号投进卷票;
 #   页脚每页投一次 5:1 压过首页真卷号(00023_nisshoshi 卷 113 → 2)。
 _JP_VOL_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*[巻卷]")
+# 裸「N巻」(无「第」): 日文页眉最常见的写法「化学と教育 49巻10号」「電学論 D 126 巻 3 号」。
+# 2026-11-30[JP-VOL] 此前只认「第N巻」, 于是这类行里 49 卷完全没进卷票, 而 `10号` 被
+# _JP_GO 当通巻号投进卷票 —— 卷被写成 10、期为空, 全库 132 篇「把期当卷」的主因。
+_JP_VOL_BARE = re.compile(u"(?<![\\dA-Za-z])(\\d{1,4})\\s*[巻卷]")
 _JP_ISSUE_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*号")
 # 合期「第1・2 号」/「第1-2号」: 取首号作期; 不这么写的话尾部「2 号」会被 _JP_GO 当通巻号。
 _JP_ISSUE_RANGE = re.compile(u"第\\s*(\\d{1,4})\\s*[・,、~〜\\-–—]\\s*\\d{1,4}\\s*号")
+
+
+def _looks_like_hdr(s):
+    """被标成 text 的刊头行: 短, 且同时含「N巻」与「N号」。
+
+    结构标注会把首页刊头线标成正文(00389 日本内科学会雑誌「105巻 5 号」)。只按
+    kind!="text" 排掉, 会连卷带期一起丢, 而 _JP_GO 仍会把 5号 当通巻号写进卷。
+    """
+    return (len(_fold(s)) <= 40
+            and bool(_JP_VOL_BARE.search(s)) and bool(_JP_GO.search(s)))
 # 刊名前缀截断: 最早出现的卷期/页码/括号年/BMC 卷:文号/季节词之前
 _BOUNDARY = re.compile(
     r"제\s*\d+\s*[권호]|제?\s*\d{1,4}\s*집|(?<![A-Za-z])Vol\.?\s*\d|(?<![A-Za-z])No\.?\s*\d|"
@@ -115,22 +134,126 @@ _BOUNDARY = re.compile(
     r"|\b(?:AUTUMN|SPRING|SUMMER|WINTER|FALL)\b\s*(?=\d|$)", re.I)
 _ENKEY = re.compile(r"Journal|Review|Quarterly|Bulletin|Annals|Proceedings|Studies|Research|Letters")
 _FUNC = {"of", "and", "the", "for", "in", "on", "de", "des", "la", "le", "y", "di", "del", "&", "et"}
-_KW_SPLIT = re.compile(u"[,，;；]")
+# 2026-12-01[JP-KW-FIX] 补「、」(日文顿号): 日文关键词行常用「、」而非「，」,
+# 只认半/全角逗号会把整行当成一个词条(00104/00109/00210 实证)。
+# 「・」同理(01026 '関節炎・持続的他動運動・病所の影響')。
+# 「/」不能进这张表: 英文缩写的斜杠是词内符号('LMD-LCMS/MS'、'HILIC/AEX'),
+# 拆开会把 golden 样本拆坏; 只对纯 CJK 词条按「/」再切(01334 日文行用法)。
+_KW_SPLIT = re.compile(u"[,，;；、・]")
+# 词条内的排版残渣/超长句: 不是关键词
+# '<'/'>' 不进这张表: golden 样本自身就带 '… <Abstract>' 这类 OCR 残尾(42_93/42_103),
+# 剔掉会改坏已验证值; 只挡上下标与公式残渣。
+_KW_ITEM_BAD = re.compile(u"\\^\\{|</?su[bp]>|\\$")
+_KW_ITEM_MAX = 60
+# 2026-12-01[JP-KW-FIX] 抽检实证的三类假阳性: 小节标题被吞(67_2 '1 緒 言')、
+# 摘要标题被吞(02551 '要旨')、编号清单项被吞(01675 '3) 介護老人保健施設…')。
+_KW_ITEM_HEAD = re.compile(
+    u"^(?:要\\s*旨|概\\s*要|抄\\s*録|Abstract|要\\s*約|緒\\s*言|はじめに|引\\s*き|"
+    u"目\\s*的|方\\s*法|結\\s*果|考\\s*察|結\\s*論|参考文献|文\\s*献|謝\\s*辞)$"
+    u"|^\\d*\\s*(?:緒\\s*言|目\\s*的|方\\s*法|結\\s*果|考\\s*察|結\\s*論|謝\\s*辞)$"
+    u"|^\\d+\\s*[\\)\\.、]"
+    u"|^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]\\s*[\\.．]", re.I)
+# 纯页码/编号残片('1145-1152)' '780' 这类不能当词条)
+_KW_ITEM_NUM = re.compile(u"^[\\d\\s\\-\u2013\u2014\\)\\(]+$")
+# 关键词行尾粘进来的引文括号('(Int Heart J 2021; 62: 1145-1152)')
+_KW_TAIL_CITE = re.compile(u"\\s*[（(][^（()）]{0,60}[12]\\d{3}\\s*;\\s*[^）)]{0,30}[）)]\\s*$")
+
+
+# 2026-12-01[JP-PAGES-2] 页眉/页脚的**年份**不是印刷页码。旧写法只要行尾有四位数字就取,
+# 把 `Vol. 36, No. 4, 2009` / `2011 Vol. 47, No. 1` / `2016年3月11日(金)` / `WCP2018`
+# 当成页号, 再由 offset 推出 `2009-2009`、`2016-2019` 这种伪造区间(24 篇实证)。
+# 真四位连续页码(化学/材料类刊 2031—2036、药学年会要旨集 2054)不受影响。
+_YEAR_TOK = re.compile(u"年|年度|平成|昭和|令和|受理|発行|"
+                       u"(?i:\\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?)")
+_YEAR_LO, _YEAR_HI = 1900, 2099
+# 行尾数字紧跟在卷/期标记后面时, 它是卷号/期号, 不是页码:
+#   `ITE Technical Report Vol. 40, No. 14` -> 14 是期号(01708)
+#   `Jour.Jap.Drif. Soc. Vol. 11`          -> 11 是卷号(01002)
+#   `第11巻 201`                            -> 201 是卷内编号
+# 注意只判**紧邻**行尾的那一段: `精密工学会誌 Vol.75, No.1, 2009 89` 的 89 在年份之后,
+# `706 心臓 Vol.47 No.6(2015)` 的 706 在行首 —— 这两类都是真页码(01664/00533 实证)。
+_ISSUE_TAIL = re.compile(u"(?i:\\bvol\\.?|\\bno\\.?|\\bsuppl\\.?|号|期|巻)\\s*$")
+# 卷期行里的四位年份: `Vol. 36, No. 4, 2009`(行尾) / `2011 Vol. 47, No. 1`(行首) —— 是出版年。
+# 只认「带数字的 Vol./No./Suppl」, 不认「号/巻」：`第657号, 1991-1999`(00715) 的
+# 1991—1999 是**真页码**(目次行), 用 号 判会误杀。
+_VOLNO_LINE = re.compile(u"(?i:\\bvol\\.?\\s*\\d|\\bno\\.?\\s*\\d|\\bsuppl\\.?\\s*\\d)")
+# 刊号行不是页码行: `ISSN 0549-4974` 的行尾四位数被当页号过(00033/47_1 实证 4974;
+# 01709/01459/02068 三篇的 pages 都是 ISSN 尾号)。
+# 不做整行否决 —— 剥掉刊物号标签后, 若剩下的**只是编号本体**(纯数字/连字符/X) 才判空;
+# 若还剩别的词(如 `ISSN 0916-1234 第 25 頁`) 则拿剩下的部分继续判。
+_ISSN_LINE = re.compile(u"(?i)\\bissn\\b|\\bisbn\\b|\\bissn-?l\\b")
+_ISSN_BODY = re.compile(u"^[\\dXx][\\dXx\\s\\-–—/.()（）]*$")
+# 整行就是一个编号(`OS-4` / `P-He-8` / `OS7-1-02`): 短横前的字母是编号前缀, 不是页码。
+# 要求**至少有一个中间段**再跟末段 `-NN` —— 单段的 `S163-167`(补页真页码) 因此不受影响。
+_CODE_LINE = re.compile(
+    u"^[A-Za-z][A-Za-z0-9]{0,7}(?:[-–—][A-Za-z0-9]{1,6})+\\s*[-–—]\\s*\\d{1,4}$")
+# 破折号包起来的页脚页码: `-181-` / `- 7 -`(日本学会誌的常见写法, 01300/01540/01002 实证)
+_DASH_PAGE = re.compile(u"^[-–—]\\s*(\\d{1,4})\\s*[-–—]$")
+# 单侧前导破折号的页脚页码: `-28` / `−3`(頭注页码, 00548_jjloa 四页全此形态)。
+# 只在**行首**出现才算 —— `OS-4` 的 4 前面虽也是连字符, 但前面还有字母, 归 _CODE_LINE/_year_like。
+_LEAD_DASH_PAGE = re.compile(u"^[-–—−]\\s*(\\d{1,4})$")
+# 字母前缀 + 破折号 + **三/四位**数字: `S-212`(00954 補頁 212—214)。三位以上才算页码 ——
+# 一两位的 `IL-1`(00478) / `E-10`(02132) / `OS-4` 全是発表番号(实证)。
+_PREFIX_PAGE = re.compile(u"^[A-Za-z]{1,3}\\s*[-–—]\\s*(\\d{3,4})$")
+
+
+def _year_like(s, m):
+    """候选数字 m 落在行 s 里是不是"年份"或"编号的一部分"而非页码。"""
+    v = m.group(1) if m.groups() else m.group(0)
+    i = m.start(1) if m.groups() else m.start()
+    n = int(v) if v.isdigit() else -1
+    if i > 0:
+        prev = s[i - 1]
+        # ① 紧贴连字符且**连字符前是字母**: `OS-4` 的 4 是编号的一部分。
+        #    连字符前是数字的 `2031—2036`(00267 真页码) 与行首的 `-28`(00548 頭注页码)
+        #    都不在此列 —— 前者是区间尾、后者前面没东西可当编号前缀。
+        if prev in u"-–—−." and i > 1 and s[i - 2].isalpha():
+            return True
+        # ② 紧贴两个及以上字母且本身是四位数年份区间: `WCP2018`/`JAMSTEC2019` 是会议名。
+        #    非年份不判 —— 补页页码 `SE89`(00984)/`S1332`(00690) 前面都是字母。
+        if len(v) == 4 and _YEAR_LO <= n <= _YEAR_HI \
+                and prev.isascii() and prev.isalpha() and i > 1 \
+                and s[i - 2].isascii() and s[i - 2].isalpha():
+            return True
+    if len(v) == 4 and _YEAR_LO <= n <= _YEAR_HI and _YEAR_TOK.search(s):
+        return True
+    # ③ 卷期行里的四位数: `Vol. 36, No. 4, 2009` / `2011 Vol. 47, No. 1`(12 篇年号实证)
+    if len(v) == 4 and _YEAR_LO <= n <= _YEAR_HI and _VOLNO_LINE.search(s):
+        return True
+    return False
 
 
 def _pageno_of(text):
-    """单行的印刷页码: 'Page N of M' 取 N; 行首数字优先(防 '34 4' 尾号干扰), 无则行尾数字。"""
+    """单行的印刷页码: 'Page N of M' 取 N; 行首数字优先(防 '34 4' 尾号干扰), 无则行尾数字。
+
+    2026-12-01[JP-PAGES-2] 三类行整行否决 + 三类候选否决:
+      ① 刊号行 `ISSN 0549-4974` —— 先剥刊号本体, 尾数是刊号时自然判空(00033/47_1/01709/01459/02068);
+      ② 纯编号行 `OS-4` / `P-He-8` —— 短横前是编号前缀;
+      ③ 四位年份(见 `_year_like`)。
+    另外行尾数字若紧跟在 `Vol./No./巻/号` 后面, 判为卷期号而非页码(见 `_ISSUE_TAIL`)。
+    行首数字**照常取** —— 日文刊常把页码与刊头写在同一行(`706 心臓 Vol.47 No.6(2015)`)。
+    """
     s = (text or "").strip()
+    if _ISSN_LINE.search(s):
+        rest = _ISSN_LINE.sub("", s).strip(u" \t:：,，.-–—/")
+        if not rest or _ISSN_BODY.match(rest):
+            return None
+        s = rest
+    if _CODE_LINE.match(s):
+        return None
     m = _PAGE_OF.search(s)
+    if m:
+        return int(m.group(1))
+    m = _DASH_PAGE.match(s) or _LEAD_DASH_PAGE.match(s) or _PREFIX_PAGE.match(s)
     if m:
         return int(m.group(1))
     m = re.match(r"^(\d{1,4})(?![\d.])", s)
     if m:
-        return int(m.group(1))
+        return None if _year_like(s, m) else int(m.group(1))
     m = re.search(r"(?<![\d.])(\d{1,4})\s*$", s)
-    if m:
-        return int(m.group(1))
-    return None
+    if not m or _year_like(s, m) or _ISSUE_TAIL.search(s[:m.start(1)]):
+        return None
+    return int(m.group(1))
 
 
 def _clean_jname(c):
@@ -407,14 +530,29 @@ def extract(source, n_pages, excluded_folds):
     journal, journal_en = {}, {}
     journal_doi = {}
     year, vol_kwan, vol_vol, vol_jip, issue, pages_pp, pages_bare = {}, {}, {}, {}, {}, {}, {}
+    # 2026-11-30[JP-VOL] 全文任一处刊头行看得出「N巻」, 就说明这本刊有卷号体系,
+    # 那么孤立出现的「N号」是期号而不是通巻号。需要先扫一遍(跨行投票: 有的刊把
+    # 「72 巻」和「10 号」分别印在左右页眉, 同一行里并不共存 —— 02151_jjsa 实证)。
+    hdr_vol_seen = any((r[3] if len(r) > 3 else "") != "text"
+                       and _JP_VOL_BARE.search(r[2] or "")
+                       for r in source)
     year_hdr = {}
     year_txt = {}
     tongkwan, bmc_art = [], []
+    # 2026-11-30[JP-AUDIT] 卷号可追溯性: 按「证据形态」记账, 不按块 kind —— 结构标注会把
+    # 刊头线标成 text, 用 kind 记会把真刊头记成正文。三类证据互斥优先:
+    #   vol_shape = 卷号形态(「N巻」「Vol.N」「권/집」「卷.期:」「卷(年)」)  → header_kugou
+    #   vol_go    = 只由「N号」投进卷(通巻号)                          → header_kugou / issue_fallback
+    #   vol_doi   = 只由 DOI 派生                                       → doi
+    vol_shape, vol_go, vol_doi, vol_on_hdr, vol_juan = set(), set(), set(), set(), {}
     for row in source:
         page, uid, s = row[0], row[1], row[2]
         kind = row[3] if len(row) > 3 else ""
         if len(_fold(s)) > 130:
             continue   # 正文粘入的误标长行
+        # 刊头行判定提前: 下面各条卷号正则都要按它记账(原来在 500 行后才算)
+        hdr_line = kind != "text" or _looks_like_hdr(s)
+        has_kanji_vol = hdr_line and bool(_JP_VOL_BARE.search(s))
         for y in _header_year(s, kind):
             _add(year_hdr, y, page)
         if page <= 1 and kind == "text":
@@ -443,10 +581,15 @@ def extract(source, n_pages, excluded_folds):
         # 卷(三组)/期(통권 旁路)
         for m in _KWAN.finditer(s):
             _add(vol_kwan, int(m.group(1)), page)
+            vol_shape.add(int(m.group(1)))
         for m in _JIP.finditer(s):
             _add(vol_jip, int(m.group(1)), page)
+            vol_shape.add(int(m.group(1)))
         for m in _VOLEN.finditer(s):
             _add(vol_vol, int(m.group(1)), page)
+            vol_shape.add(int(m.group(1)))
+            if hdr_line:
+                vol_on_hdr.add(int(m.group(1)))
         for m in _HO.finditer(s):
             if "통권" in s[max(0, m.start() - 3):m.start()]:
                 continue
@@ -461,6 +604,7 @@ def extract(source, n_pages, excluded_folds):
         for m in _BMC.finditer(s):
             if int(m.group(2)) < 999:
                 _add(vol_vol, int(m.group(2)), page)
+                vol_shape.add(int(m.group(2)))
             _add(year, int(m.group(1)), page)
             bmc_art.append({"value": int(m.group(3)), "page": page})
         # 日文/国际期刊裸卷号: 括号年后紧跟的裸数字(「(2023) 52, gkk.230302」的 52)
@@ -468,16 +612,40 @@ def extract(source, n_pages, excluded_folds):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
         # 日文页眉「刊名 卷: 页区间」卷号(「脳卒中 40: 343-349」的 40)
         for m in _COLON_VOL.finditer(s):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
         # 日文页眉「刊名 年, 卷 (期)」卷号+期号(「診断病理 2025, 42 (2)」)
         for m in _COMMA_VOL.finditer(s):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(vol_vol, v, page)
+                vol_shape.add(v)
+        # 英文页脚「24.4: 257-264」= 卷24 期4
+        for m in _VOL_DOT_ISSUE.finditer(s):
+            v, iss = int(m.group(1)), int(m.group(2))
+            if 1 <= v <= 999:
+                _add(vol_vol, v, page)
+                vol_shape.add(v)
+            if 1 <= iss <= 999:
+                _add(issue, iss, page)
+        # 「刊名 63 (2019)」= 卷63。守卫: 前面是 No./号/期/第 时那是期号
+        # (「Vol. 92 No. 1 (2018)」的 1 曾被当成卷, 00122 实证)。
+        for m in _VOL_PAREN_YEAR.finditer(s):
+            pre = s[:m.start()]
+            if re.search(u"(?:[Nn]o\\.?|号|期|第)\\s*$", pre):
+                continue
+            # 页区间尾巴「308–311 (2011)」「1-6 (2018)」: 311/6 是页码不是卷
+            if re.search(u"[-–—~～,，]\\s*$", pre):
+                continue
+            v = int(m.group(1))
+            if 1 <= v <= 999:
+                _add(vol_vol, v, page)
+                vol_shape.add(v)
         for m in _PAREN_ISSUE.finditer(s):
             v = int(m.group(1))
             if 1 <= v <= 999:
@@ -490,13 +658,14 @@ def extract(source, n_pages, excluded_folds):
         # 页脚缺的篇会因此和真卷号抢票。用 kind != "text" 而不是 kind in ("header",
         # "footer"): 首页刊头行标的是 "top"(issue_doc 对 p==0 上方 12% 的 STRUCT 块),
         # 排掉它会丢掉大量真刊头; kind 为空的老 source(3 元组调用方) 保持旧行为。
-        hdr_line = kind != "text"
-        has_kanji_vol = hdr_line and bool(_JP_VOL_KANJI.search(s))
         if hdr_line:
-            for m in _JP_VOL_KANJI.finditer(s):
+            for m in _JP_VOL_BARE.finditer(s):      # 含「第N巻」与裸「N巻」
                 v = int(m.group(1))
                 if 1 <= v <= 999:
                     _add(vol_vol, v, page)
+                    _add(vol_juan, v, page)        # 最强证据: 原文写的是「N巻」
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
         if has_kanji_vol:
             for m in _JP_ISSUE_RANGE.finditer(s):     # 合期「第1・2 号」取首号
                 v = int(m.group(1))
@@ -518,8 +687,21 @@ def extract(source, n_pages, excluded_folds):
             if re.search(u"[・,、~〜\\-–—]\\s*$", pre):
                 continue
             v = int(m.group(1))
+            if re.search(u"号\\s*[（(]?\\s*\\d{1,2}\\s*月", s[m.start():m.start() + 12]):
+                continue        # 「2号(2月)2024」= 期号, 不是通巻号(00525 实证)
             if 1 <= v <= 999:
-                _add(vol_vol, v, page)
+                # 2026-11-30[JP-VOL] 同行前面已有「N巻」(有没有「第」都算)时, 这个 N号 是**期**。
+                # 「化学と教育 49巻10号」的 10 不能当通巻号写进卷(00032/00053/00138 实证)。
+                if has_kanji_vol and _JP_VOL_BARE.search(pre):
+                    _add(issue, v, page)
+                elif hdr_vol_seen:
+                    # 全文别处有「N巻」→ 这本刊有卷号体系, 孤立的 N号 是期号
+                    _add(issue, v, page)
+                else:
+                    _add(vol_vol, v, page)
+                    vol_go.add(v)               # 只由「N号」得到的卷号, 审计要标出来
+                    if hdr_line:
+                        vol_on_hdr.add(v)
         # 页
         for m in _PP.finditer(s):
             a, b = int(m.group(1)), int(m.group(2))
@@ -534,8 +716,10 @@ def extract(source, n_pages, excluded_folds):
             for m in _DOI_YV.finditer(s):
                 _add(year, int(m.group(1)), page)
                 _add(vol_vol, int(m.group(2)), page)
+                vol_doi.add(int(m.group(2)))
             for m in _DOI_VIY.finditer(s):
                 _add(vol_vol, int(m.group(1)), page)
+                vol_doi.add(int(m.group(1)))
                 _add(issue, int(m.group(2)), page)
                 _add(year, int(m.group(3)), page)
             # J-STAGE 型 DOI(刊名缩写.卷.期_首页) 与 DOI 前缀→刊名(日文期刊页眉只有拉丁名时兜底)
@@ -548,6 +732,7 @@ def extract(source, n_pages, excluded_folds):
                     v, iss = int(m.group(1)), int(m.group(2))
                     if 1 <= v <= 999:
                         _add(vol_vol, v, page)
+                        vol_doi.add(v)
                     if 1 <= iss <= 999:
                         _add(issue, iss, page)
     # —— 定 winners ——
@@ -586,9 +771,11 @@ def extract(source, n_pages, excluded_folds):
         if t_w is not None:
             y_w, y_sup, y_src = t_w, t_sup, "text_pub"
     vol_w, vol_sup = None, []
-    for grp in (vol_kwan, vol_vol, vol_jip):   # 권 > Vol > 집
+    vol_pick = None
+    for _gname, grp in (("kwan", vol_kwan), ("vol", vol_vol), ("jip", vol_jip)):   # 권 > Vol > 집
         if grp:
             vol_w, vol_sup = _vote(grp, 0)
+            vol_pick = _gname
             break
     i_w, i_sup = _vote(issue, 0)
     # 「刊名 63号」与英文页眉「No. 63」同号: 号已入 volume, 期不再重复取同值(单页级证据才丢)
@@ -596,6 +783,42 @@ def extract(source, n_pages, excluded_folds):
     if i_w is not None and vol_w is not None and i_w == vol_w and len(i_sup) < len(vol_sup):
         i_dropped = i_w
         i_w, i_sup = None, []
+    # —— 卷号可追溯性(J P-AUDIT): 写出值的证据形态 + 与原文「N巻」的冲突 ——
+    vol_source = "none"
+    if vol_w is not None:
+        if vol_w in vol_shape:
+            vol_source = "header_kugou"      # 「N巻」/Vol.N/권/집/卷.期: /卷(年) 形态
+        elif vol_w in vol_doi:
+            vol_source = "doi"
+        elif vol_w in vol_go:
+            # 只由「N号」得到: 刊头行的通巻号是合法卷(活断層研究 63号 → 卷 63)。
+            # 2026-12-01[JP-AUDIT-FIX] 判据: 该 N号 是否从**非正文行**读到 —— vol_on_hdr。
+            # 工单原写「+ 支持页 ≥2」, 但 1~4 页的短篇通巻号只在刊头出现一次, 全库实测
+            # 8 篇(00541/02295/5/00655/00980/02476/02492/02516)会被留成 issue_fallback,
+            # 与验收「issue_fallback = 0」互斥。逐篇核对: 这 8 篇命中行 kind 全是
+            # header/footer, 而正文裸号那族(00525) kind 是 text, 页数条件多余且有害。
+            # 注: vol_go 走到这里时 hdr_line 只可能等价于 kind != "text" —— 同时含
+            # 「N巻」「N号」的行会被 _looks_like_hdr 判真, 但那时 has_kanji_vol 已为真,
+            # 上面的分支就把号记进 issue 了, 不会落到这里。
+            vol_source = ("header_kugou" if vol_w in vol_on_hdr
+                          else "issue_fallback")
+    # 2026-12-01[JP-AUDIT-FIX] volume_conflict 改为「有冲突才出现」。
+    # 旧写法恒写 None, 而判据只比 vol_juan(刊头「N巻」) 与最终卷号 —— 「N巻」本身
+    # 就在 vol_vol 组里, 实际只有「권 与 N巻 同时出现」才算, 日文库全库 0 样本,
+    # 于是这个键成了长期挂 null 的死键(评审 §三 #4)。
+    # 现在按组比: 谁赢了写谁, 别组赢家与它不同才记(带组名与支持页数);
+    # 不冲突就不写这个键 —— 键在 = 有冲突, 键缺 = 无冲突, 不再是"恒 null"。
+    vol_conflict = None
+    if vol_w is not None:
+        for _gname, grp in (("kwan", vol_kwan), ("vol", vol_vol), ("jip", vol_jip)):
+            if _gname == vol_pick or not grp:
+                continue
+            gv, gsup = _vote(grp, 0)
+            if gv is not None and gv != vol_w:
+                vol_conflict = {"value": gv, "from": _gname,
+                                "pages": len(gsup), "chosen": vol_w,
+                                "chosen_from": vol_pick}
+                break
     pg_w, pg_sup = None, []
     if pages_pp:
         pg_w, pg_sup = _vote(pages_pp, 0)
@@ -622,9 +845,13 @@ def extract(source, n_pages, excluded_folds):
                  + [("vol:%d" % k, sorted(v)) for k, v in vol_vol.items()]
                  + [("jip:%d" % k, sorted(v)) for k, v in vol_jip.items()]),
              "issue_candidates": {str(k): sorted(v) for k, v in issue.items()},
+             "volume_source": vol_source,
              "pages_candidates": {"%d-%d" % k: sorted(v) for k, v in
                                   dict(list(pages_pp.items()) + list(pages_bare.items())).items()},
              "tongkwan": tongkwan, "bmc_article_no": bmc_art}
+    if vol_conflict:
+        # 只有真的打架才落键(见上面 vol_conflict 注释): 键在=有冲突, 键缺=无冲突
+        audit["volume_conflict"] = vol_conflict
     if pg_w is None:
         res["pages"]["confidence"]["level"] = "low"
     res["_audit"] = audit
@@ -632,62 +859,263 @@ def extract(source, n_pages, excluded_folds):
     return res
 
 
+def _pages_str(first, last):
+    """页区间的字符串形态: 起止相同只写一个数(`743`, 不写 `743-743`)。"""
+    return ("%d" % first) if first == last else "%d-%d" % (first, last)
+
+
 def _derive_pages(page_values):
-    """页码推断: offset=印刷号-物理页序号 众数回填; 返回 (first, last, support, offset) 或 None。"""
+    """页码推断: offset=印刷号-物理页序号 众数回填; 返回 (first, last, support, offset) 或 None。
+
+    2026-12-01[JP-PAGES-2] 两处收紧:
+      R-平票: 多个 offset 同票时, 优先取**不像年份**的那个 —— 00877 的两页读数
+              `2019`(页眉年份)与 `144`(真页码)各 1 票, 旧写法按插入序取 2019, 推出
+              `2019-2020`; 改取 144 得 `143-144`。02469 同理(`2017` vs `2` -> `1-2`)。
+      R-退化: first == last 时输出**单页** `N` 而不是 `N-N`。
+              单页文献(全库 290 篇)原本都是 `743-743` 这种畸形区间, 值本身没错, 坏在形态;
+              直接拒掉会让页码非空率 89.75% -> 75% 以下, 删正确值比留畸形更糟。
+    没有加「support<2 就拒」的规则: 实测会连带清掉 00690(`S1332`~`S1337` 只读到 1 页 anchor)、
+    00229 等**真实**页码, 且清空 49 篇、页码非空率掉到 87.29%, 得不偿失。
+    """
     offs = collections.Counter()
     for p, v in page_values.items():
         if v is not None:
             offs[v - p] += 1
     if not offs:
         return None
-    offset, support = offs.most_common(1)[0]
+    mx = max(offs.values())
+    tops = [o for o, c in offs.items() if c == mx]
+    if len(tops) > 1:
+        non_year = [o for o in tops if not (_YEAR_LO <= o <= _YEAR_HI)]
+        if non_year:
+            tops = non_year
+    offset = tops[0]
     last_p = max(page_values)
-    return offset, offset + last_p, support, offset
+    # R-单页: 只有一页可观测时, 四位数读数无法区分"页码"与"年份"(01116 页脚只有一个 `2018`,
+    # 年份是 2015, 该数就是出版年) —— 宁可不填, 也不拿年份当页码。
+    if last_p == 0 and _YEAR_LO <= offset <= _YEAR_HI:
+        return None
+    return offset, offset + last_p, mx, offset
+
+
+# 2026-11-30[JP-KW] 共通 KW_LINE 只认「行首紧贴标记」, 但日文语料两种高频写法都漏:
+#   ① 变体头词「索引用語：」(日本消化器病学会雑誌等医学会誌的标准写法, 全库 60+ 篇);
+#   ② 包裹/装饰形态「**Key words:**」「〔Key Words〕」「[キーワード]」「<キーワード>」
+#      「● Key words:」「▶ キーワード」「$$ < キーワード> $$」「和文キーワード」。
+# 只在 issue.py 里扩, 不动 common.KW_LINE(abs.py 的摘要边界判定仍按原口径,
+# 扩头词会让「索引用語」被当成摘要结束标记, 属另一条链, 需单独评估)。
+KW_EXT = re.compile(
+    u"^[\\s\\u3000$*\\-–—•·■◆★●○▶►▪□◇※#]*"
+    u"(?:【|\\[|〔|<|（|\\()?\\s*"
+    u"(?:和\\s*文|英\\s*文)?\\s*"
+    u"(キー\\s*ワード|キー\\s*ワーズ|キイ\\s*ワード|鍵\\s*語|"
+    u"Key\\s*words?|Keywords?|KEY\\s*WORDS?|"
+    u"索引用語|索引語|"
+    u"키\\s*워드|중심\\s*어|핵심\\s*어|주요\\s*어|주제\\s*어)\\s*"
+    u"(?:】|\\]|〕|>|\\)|）|\\*\\*)?"
+    u"(?:[:：\\-—–$*]|\\s)*", re.I)
+
+
+# 2026-12-01[JP-KW-FIX] 标记独占一行(acc=="")时不得无条件吞下一行。
+# 实证: plines 跨块后, "キーワード" 独占一块, 下一块常是正文「本研究では…」/「【目的】…」
+# 或标题/机构行, 旧写法把整句当词条入库。判据只用于 acc=="" 这一支;
+# acc 以逗号/分号/中点结尾时是明确的列表续行, 不受此闸限制。
+_KW_SENT_END = re.compile(u"[。．]")
+_KW_SEP = re.compile(u"[,，;；、/・·]")
+# 机构/单位行: 关键词里不会出现「大学/株式会社/研究所…」这类单位名
+_KW_ORG = re.compile(u"(?:大学|大学院|研究科|学部|研究所|研究院|株式会社|有限会社|"
+                     u"センター|学会|協会|機構|省|庁|Inc\\.|Ltd\\.|University|"
+                     u"Institute|College|Corporation|Co\\.)", re.I)
+_KW_CONT_MAX = 30        # 无分隔符的续行: 单条词条不会超过 30 字
+_KW_CONT_MAX_SEP = 200   # 有分隔符的续行(整行多条词)放宽
+# 出版元信息行(卷期/页码/ISSN/年月): 标记下一行碰到它必须停, 否则
+# 01870 'Key words' → 'Vol. 52, No. 5 (2017 年 5 月)' 会被拆成 ['Vol. 52','No.','月)']
+_KW_PUBMETA = re.compile(u"(?i:\\bvol\\.?\\s*\\d|\\bno\\.?\\s*\\d|\\bpp\\.?\\s*\\d|"
+                         u"issn|doi|第\\s*\\d+\\s*[巻号]|\\d{4}\\s*年\\s*\\d{1,2}\\s*月)")
+
+
+def _kw_entry_like(s):
+    """acc=="" 时的续行闸: 下一行必须「像词条」, 否则视为正文/标题/机构行, 不入库。
+
+    - 含句末标点 。/． → 正文, 拒;
+    - 含机构/单位词 → 拒;
+    - 含分隔符(,，;；、/・·) → 视为整行多条词, 限 ≤200 字;
+    - 无分隔符 → 视为单条词, 限 ≤30 字。
+    """
+    t = (s or "").strip()
+    if not t:
+        return False
+    if _KW_SENT_END.search(t):
+        return False
+    if _KW_ORG.search(t):
+        return False
+    # 小节/摘要标题与编号清单项不是词条(要旨 / 1 緒 言 / 3) xxx)
+    if _KW_ITEM_HEAD.match(t) or _KW_ITEM_NUM.match(t):
+        return False
+    # 出版元信息行不是词条('Vol. 52, No. 5 (2017 年 5 月)')
+    if _KW_PUBMETA.search(t):
+        return False
+    if _KW_SEP.search(t):
+        return len(t) <= _KW_CONT_MAX_SEP
+    return len(t) <= _KW_CONT_MAX
 
 
 def _kw_parse(s, lines, i):
-    """单条 KW_LINE 行 → (en, items, raw) 或 None。en=头词含 ASCII 字母(英文组);
+    """单条关键词行 → (en, items, raw) 或 None。en=头词含 ASCII 字母(英文组);
     有冒号取冒号后, 无冒号剥头词尾部/空白; 剥 '(Key Words)' 式标签残留(B3);
-    同块续行(行尾逗/分号/· 未完结, ≤4 行, 遇头词/摘要头/목차行停); 逗号/分号切分。
+    续行(行尾逗/分号/· 未完结, ≤4 行, 遇头词/摘要头/목차行停); 逗号/分号切分。
+    标记独占一行时续行须过 _kw_entry_like 闸(2026-12-01 补, 防吞正文)。
     items 长度>1、≤15; raw=命中行+续行原文(审计留痕)。"""
-    m = KW_LINE.match(s)
+    m = KW_EXT.match(s)
     if not m:
         return None
     en = bool(re.search(r"[A-Za-z]", m.group(1) or ""))
     rest = s[m.end():]
-    if ":" in rest or u"：" in rest:
-        rest = re.split(r"[:：]", rest, maxsplit=1)[1]
+    # 2026-12-01[JP-KW-FIX] 只在行首附近认「标签冒号」: 关键词行常与正文粘连
+    # (01122 '…身体所見：表皮静脈の側副血行路…'), 旧写法按任意冒号切会把正文当词条。
+    _cm = re.match(u"\\s*(?:[(（][^)）]{0,20}[)）])?\\s*[:：]", rest)
+    if _cm:
+        rest = rest[_cm.end():]
     rest = re.sub(r"^\s*[(（]\s*Key\s*words?\s*[)）]\s*", "", rest, flags=re.I)
     acc = rest.strip()
     jj = i + 1
-    while (not acc or acc.endswith((",", u"，", ";", u"；", u"·"))) and \
-            jj < len(lines) and jj <= i + 4:
+    while jj < len(lines) and jj <= i + 4:
+        if acc and not acc.endswith((",", u"，", ";", u"；", u"·")):
+            break
         nxt = lines[jj].strip()
-        if KW_LINE.match(nxt) or ABS_HEAD_KO.match(nxt) or ABS_HEAD_EN.match(nxt) \
+        if KW_LINE.match(nxt) or KW_EXT.match(nxt) \
+                or ABS_HEAD_KO.match(nxt) or ABS_HEAD_EN.match(nxt) \
                 or re.match(r"^(요\s*약|서\s*론|Ⅰ\.|Abstract$)", nxt):
             break
+        if not acc and not _kw_entry_like(nxt):
+            break
+        # 2026-12-01[JP-KW-FIX] 标记与词条要同语种: 英文头词的下一行若是纯日文
+        # (01870 'Key words' 紧跟跑马刊名 '設計工学'), 不能当词条; 向后找同语种行,
+        # 最多看到 i+4, 找不到就放弃本组(宁可留空, 不写错词)。
+        if not acc:
+            if en and not re.search(r"[A-Za-z]{2,}", nxt):
+                jj += 1
+                continue
+            if (not en) and not re.search(u"[\\u3040-\\u30ff\\u4e00-\\u9fff]", nxt):
+                jj += 1
+                continue
         acc += " " + nxt
         jj += 1
     raw = [s] + [lines[k].strip() for k in range(i + 1, jj) if lines[k].strip()]
-    items = [x.strip().strip(".").strip() for x in _KW_SPLIT.split(acc)]
-    items = [x for x in items if x and len(x) > 1][:15]
+    acc = _KW_TAIL_CITE.sub("", acc)
+    # 每条前后剥分隔/装饰残渣: 'Key words: · intracerebral hemorrhage' 的 '·'
+    # 与 '［1］xxx' 的括号都是排版装饰, 不是词条内容(2026-12-01 抽检发现)
+    items = [x.strip().strip(u".。,，、·・;；:：/|").strip()
+             for x in _KW_SPLIT.split(acc)]
+    # 2026-12-01[JP-KW-FIX] 空格分隔的日文词条行('上級 読解 内容 考える 哲学'):
+    # 逐条按空白再切。三个前提缺一不可, 否则会切坏别的语种:
+    #   - 词条是 CJK 文本(有汉字或假名), 纯汉字日文也要覆盖('慢性閉塞性肺疾患 · 生活範囲');
+    #   - 词条里没有谚文(韩文关键词 '간이 온도계' 的空格是词组内空格, 不能切);
+    #   - 词条里没有 3 字母以上的拉丁词('Undertone Life Stories' 是多词术语);
+    #     单字母/两字母的上下标残片('バソプレシンV_{2}受容体') 不拦。
+    _sp = []
+    for x in items:
+        # 纯 CJK 词条里用「/」分隔的词条(01334 '高次脳機能障害/モチベーション/…'):
+        # 只有不含拉丁字母时才拆, 否则 'LMD-LCMS/MS' 会被拆成两条。
+        if x and u"/" in x and not re.search(r"[A-Za-z]", x):
+            _parts = [p for p in x.split(u"/") if len(p) > 1]
+            if len(_parts) > 1:
+                x_parts = _parts
+            else:
+                x_parts = [x]
+        else:
+            x_parts = [x]
+        for y in x_parts:
+            if (re.search(u"[\\u3040-\\u30ff\\u4e00-\\u9fff]", y)
+                    and not re.search(u"[\\uac00-\\ud7af]", y)
+                    and not re.search(r"[A-Za-z]{3,}", y)
+                    and re.search(u"[\\s\\u3000]", y)):
+                _parts = [p for p in re.split(u"[\\s\\u3000]+", y) if len(p) > 1]
+                _sp.extend(_parts or [y])
+            else:
+                _sp.append(y)
+    items = _sp
+    # 装饰残渣('$$' '<' '**') 不是词条: 至少要有一个字母/数字/假名
+    items = [x for x in items
+             if x and len(x) > 1 and re.search(u"[0-9A-Za-z\\u3040-\\u30ff\\u4e00-\\u9fff가-힣]", x)]
+    # 2026-12-01[JP-KW-FIX] 再滤四类假阳性(30 篇抽检实证):
+    # ① 关键词行粘进作者机构行时带脚注上标/上下标标记(00532 '…がん検診センター  ^{1}');
+    # ② 超长「词条」其实是被吞进来的句子(>40 字);
+    # ③ 小节/摘要标题被当词条(67_2 '1 緒 言'、02551 '要旨'、01675 '3) …');
+    # ④ 纯页码/编号残片(01536 '1145-1152)')。
+    items = [x for x in items
+             if not _KW_ITEM_BAD.search(x) and len(x) <= _KW_ITEM_MAX
+             and not _KW_ITEM_HEAD.match(x) and not _KW_ITEM_NUM.match(x)][:15]
     return en, items, raw
 
 
-def issue_doc(doc, out_root):
-    """单篇: 来源行收集 → extract() → 页码推断兜底 → metadata.json 新字段 + audit.issue。"""
-    doc_dir = os.path.join(out_root, doc)
+def scan_keywords(pdata, pages):
+    """页序扫描关键词: → (kws, kws_en, raw, raw_en, loc, loc_en)。
+
+    页序各取首个关键词组: 日/韩文头词→kws[], 英文头词(Key words/Keywords)→kws_en[];
+    与 abstract/abstract_en 双字段对齐, 字段语言不再由版式先后决定
+    (895567 英先页1→旧口径只收英; 13563525 韩先→只收韩)。
+    loc = {"page": 第几页(1 起), "uid": 命中块 uid} —— viewer「点击跳到关键词块」的锚点。
+
+    2026-12-01[JP-KW-FIX] 独立成函数: issue_doc 与回刷脚本共用同一路径, 避免两套口径。
+    """
+    kws, kws_en, kw_raw, kw_raw_en = [], [], [], []
+    kw_loc = kw_loc_en = None
+    # 2026-12-01[JP-KW-FIX] 不设页界: 日文论文的英文摘要/关键词常在文末页
+    # (9_1 在 page_10 'Keywords: absolute quantification; …'), 限页会把它们全丢掉
+    # (golden 6 篇 keywords_en 归零实证)。误命中改由词条级过滤兜住:
+    # 纯数字/页码残片、出版元信息、脚注上标、超长句都在 _kw_parse 里被剔。
+    for p in pages:
+        if kws and kws_en:
+            break
+        j = pdata[p]
+        blocks = [u for u in j["unified"] if (u["main_text"] or "").strip()]
+        blocks.sort(key=lambda u: (u["box"][1], u["box"][0]))
+        # 2026-11-30[JP-KW] 续行范围从「同块」放宽到「同页」: 标记独占一块、词条在下一块
+        # 是常态(00120 'Key words:' / 00212 'Keywords' / 00528 'キーワード：' 实证),
+        # 只认同块续行时这些篇的 items 恒为空, 27 篇被记为「原文有但未抽」。
+        # 2026-12-01[JP-KW-FIX] 展平后必须同时记住每行来自哪个块: 漏 uid 会让 viewer
+        # 的「点击跳到关键词块」退化成「只在第 1 页文本里回找」, 第 2 页及以后失去锚点。
+        plines, puids = [], []
+        for u in blocks:
+            for ln in (u["main_text"] or "").split("\n"):
+                if ln.strip():
+                    plines.append(ln.strip())
+                    puids.append(u.get("uid"))
+        for i, ln in enumerate(plines):
+            if kws and kws_en:
+                break
+            got = _kw_parse(ln, plines, i)
+            if not got:
+                continue
+            en, items, raw = got
+            if not items:
+                continue
+            # 2026-12-01[JP-KW-FIX] 英文头词 + 全 CJK 词条 = 双语刊的「英文标签挂日文词条」
+            # (00122 '〔Key Words〕 内視鏡的胆管ステント，…'), 不能塞进 keywords_en;
+            # 判据取「一个拉丁词都没有」的极端情形, 混合列表保持原有归属不动。
+            if en and not any(re.search(r"[A-Za-z]", x) for x in items):
+                en = False
+            if en:
+                if kws_en:
+                    continue
+                kws_en, kw_raw_en = items, raw
+                kw_loc_en = {"page": p + 1, "uid": puids[i]}
+            else:
+                if kws:
+                    continue
+                kws, kw_raw = items, raw
+                kw_loc = {"page": p + 1, "uid": puids[i]}
+    return kws, kws_en, kw_raw, kw_raw_en, kw_loc, kw_loc_en
+
+
+def collect_source(doc_dir, meta):
+    """收集 issue 用的来源行 → (pages, pdata, source, page_values)。
+
+    2026-12-01[JP-AUDIT-FIX] 从 issue_doc 里抽出来: 回填 volume_source 的脚本要
+    用**完全相同**的来源行集合重算, 否则回填出来的证据形态不可比。
+    """
     udir = os.path.join(doc_dir, "unified")
-    meta_fp = os.path.join(doc_dir, "metadata.json")
-    if not os.path.isdir(udir):
-        print("跳过 issue %s: 缺 unified" % doc)
-        return None
-    if os.path.exists(meta_fp):
-        meta = json.load(io.open(meta_fp, encoding="utf-8"))
-    else:
-        # front/abs 未跑(个别篇目)时仍产出 issue 字段: 不补空 title/authors, 只落本篇刊头信息
-        meta = {}
-        print("注意 issue %s: 缺 metadata.json, 仅落 issue 字段" % doc)
     pages = sorted(int(re.match(r"page_(\d+)\.json$", f).group(1))
                    for f in os.listdir(udir) if re.match(r"page_\d+\.json$", f))
     pdata = {p: json.load(io.open(os.path.join(udir, "page_%d.json" % p), encoding="utf-8"))
@@ -738,6 +1166,11 @@ def issue_doc(doc, out_root):
                     ln = ln.strip()
                     if ln and _text_pub_year(ln):
                         source.append((p, u["uid"], ln, "text"))
+    return pages, pdata, source, page_values
+
+
+def excluded_heads(meta):
+    """标题/作者名不进刊名候选(它们等于本篇题名/作者名时是 running 头, 不是刊名)。"""
     excluded = set()
     for k in ("title", "title_en"):
         v = (meta.get(k) or {}).get("value")
@@ -746,7 +1179,25 @@ def issue_doc(doc, out_root):
     for a in meta.get("authors") or []:
         if a.get("name"):
             excluded.add(_fold(a["name"]))
-    res = extract(source, len(pages), excluded)
+    return excluded
+
+
+def issue_doc(doc, out_root):
+    """单篇: 来源行收集 → extract() → 页码推断兜底 → metadata.json 新字段 + audit.issue。"""
+    doc_dir = os.path.join(out_root, doc)
+    udir = os.path.join(doc_dir, "unified")
+    meta_fp = os.path.join(doc_dir, "metadata.json")
+    if not os.path.isdir(udir):
+        print("跳过 issue %s: 缺 unified" % doc)
+        return None
+    if os.path.exists(meta_fp):
+        meta = json.load(io.open(meta_fp, encoding="utf-8"))
+    else:
+        # front/abs 未跑(个别篇目)时仍产出 issue 字段: 不补空 title/authors, 只落本篇刊头信息
+        meta = {}
+        print("注意 issue %s: 缺 metadata.json, 仅落 issue 字段" % doc)
+    pages, pdata, source, page_values = collect_source(doc_dir, meta)
+    res = extract(source, len(pages), excluded_heads(meta))
     audit = res.pop("_audit")
     res.pop("_internal")
     # —— 页: pp/裸区间无 → 页码推断 ——
@@ -754,43 +1205,15 @@ def issue_doc(doc, out_root):
         d = _derive_pages(page_values)
         if d:
             first, last, support, offset = d
-            res["pages"]["value"] = "%d-%d" % (first, last)
+            # 2026-12-01[JP-PAGES-2] 单页文献只出单页号: `743-743` 是畸形区间不是页码范围
+            res["pages"]["value"] = _pages_str(first, last)
             res["pages"]["confidence"] = {"level": "mid" if support >= 3 else "low",
                                           "source": "regex"}
             audit["pages_derived"] = {"first": first, "last": last, "offset": offset,
                                       "support": support,
                                       "per_page": {str(k): v for k, v in page_values.items()}}
     # —— 关键词: 韩/英双字段(2026-11-09 用户拍板: 有韩英双板的都提取)——
-    # 页序各取首个 KW_LINE 组: 韩文头词(키워드/중심어/핵심어/주요어/주제어)→keywords[],
-    # 英文头词(Key words/Keywords)→keywords_en[]; 与 abstract/abstract_en 双字段对齐,
-    # 字段语言不再由版式先后决定(895567 英先页1→旧口径只收英; 13563525 韩先→只收韩)。
-    kws, kws_en, kw_raw, kw_raw_en = [], [], [], []
-    kw_loc = kw_loc_en = None
-    for p in pages:
-        if kws and kws_en:
-            break
-        j = pdata[p]
-        blocks = [u for u in j["unified"] if (u["main_text"] or "").strip()]
-        blocks.sort(key=lambda u: (u["box"][1], u["box"][0]))
-        for u in blocks:
-            if kws and kws_en:
-                break
-            lines = (u["main_text"] or "").split("\n")
-            for i, ln in enumerate(lines):
-                got = _kw_parse(ln.strip(), lines, i)
-                if not got:
-                    continue
-                en, items, raw = got
-                if not items:
-                    continue
-                if en:
-                    if kws_en:
-                        continue
-                    kws_en, kw_raw_en, kw_loc_en = items, raw, {"page": p + 1, "uid": u["uid"]}
-                else:
-                    if kws:
-                        continue
-                    kws, kw_raw, kw_loc = items, raw, {"page": p + 1, "uid": u["uid"]}
+    kws, kws_en, kw_raw, kw_raw_en, kw_loc, kw_loc_en = scan_keywords(pdata, pages)
     # (2026-11-24) 日文期刊页眉有时只有英/拉丁刊名（如 IEEJ Trans. PE）：
     # journal 为空而 journal_en 有高置信值，不能把 journal 留空；回填空字段并标注 provenance。
     # 但页眉也常是学会/机构名（Japanese Educational Research Association 等），
@@ -824,6 +1247,13 @@ def issue_doc(doc, out_root):
         audit["journal_fallback_value"] = _je.get("value")
 
     # —— 落盘 ——
+    # 2026-12-01[JP-KW-FIX] 原文关键词一旦抽到, 推定词必须退场:
+    # 存量 metadata 里 keywords_source=="auto" 时, normalize 阶段的
+    # ja_keywords.ensure_keywords 会把 keywords 整个 pop 掉(2025_1 实证:
+    # issue 抽到 4 条, 跑完 normalize 变 null)。
+    if kws:
+        meta.pop("keywords_source", None)
+        meta.pop("keywords_auto", None)
     meta.update({
         "doc": doc,
         "generated": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),

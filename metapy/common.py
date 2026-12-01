@@ -6,7 +6,8 @@ pipeline 的 _fold_sym/_gdice 在此 re-export，保持既有 `from .common impo
 """
 
 __all__ = ['ABSTRACT_START', 'ABS_HEAD_EN', 'ABS_HEAD_KO', 'ABS_INLINE_KO', 'AFFIL_HEAD', 'AGREE_CHARS', 'AUDIT_NAME', 'AY_HEAD', 'BOUND_DICE', 'CITE_HINT', 'CONTENT_TYPES', 'CONT_GAP', 'DEGREE', 'DOI_RE', 'ENTRY_MIN_LEN', 'FOOTNOTE_CITE', 'HEAD_EXCLUDE', 'HEAD_ZONE_LINES', 'HONORIFIC', 'ITALIC_TITLE', 'KNAME', 'KW_LINE', 'KW_NO', 'KW_VOL', 'LIST_MARK', 'LV_COLOR', 'MARGIN_X', 'MARKER_LINE', 'MIN_GLUE_LEN', 'NARROW_W', 'NEW_START', 'NEW_WORDS', 'NOTE_LINE', 'NOTE_WORDS', 'NO_RE', 'NUMERIC_CITE_MIN', 'NUM_MARK', 'PGNO_LINE', 'PG_RANGE', 'PP_RE', 'QUOTE_TITLE', 'RAW_HEAD_LEN', 'ROLE_WORDS', 'ROOT', 'STRUCT_TYPES', 'SUP_LATEX', 'TAIL_SOFT_LINES', 'TERM', 'TITLE_EN_ZONE', 'TITLE_READING_DICE', 'TITLE_ZONE', 'URL_LINE', 'VOL_RE', 'YEAR_OK', 'YEAR_RE', '_BIO_MARK', '_clean_lines', '_col_blocks', '_col_of', '_col_of_b', '_complete', '_content_blocks', '_dh_core', '_doc_heads', '_fold', '_foldv', '_frag_ok', '_gdice', '_group_from_members', '_hangul_ratio', '_head_agree', '_is_margin', '_is_running', '_join_sep', '_lang_mismatch', '_line_h', '_norm_ws', '_page_col_boundary', '_rebuild', '_standalone_note', '_strip_glued', '_struct_texts', 'load_audit', 'save_audit', '_japanese_ratio', '_script_kind', 'JP_KW_HEAD', 'JP_ABS_HEAD', 'JP_ABS_INLINE', 'JP_REF_HEAD', 'JP_AFFIL_HEAD', 'JP_KW', 'JP_SECTION_TAG', 'EN_AFFIL_STRONG', 'looks_like_author_line', 'is_address_line', 'is_formula_line', 'is_reference_line', 'is_contact_line',
-              'clean_affiliation_text', 'is_fake_affiliation', 'clean_affiliations']
+              'clean_affiliation_text', 'is_fake_affiliation', 'clean_affiliations',
+              'has_jp_role_mark']
 
 import os, re, io, json, collections, datetime
 
@@ -483,6 +484,67 @@ def is_contact_line(s):
 # 摘要/正文/参考文献(100 篇) —— 首页脚注区解析错位, 把 'あらまし …' / '[1] H. Amitsuka…'
 # 当成了机构。
 _AFFIL_MARK_PREFIX = re.compile(r"^\s*(?:\$\s*)?\^\{[^}]*\}\s*(?:\$)?\s*")
+# 2026-11-30[T-20261130-JP-AUTHORS] 日文机构串的**会员/学位标记**。日文论文的机构行前后
+# 常挂「正会員」「学生会員」「技術フェロー」「工博」这类学会身份或学位, 属作者属性而非机构名
+# (全库实测 39 篇/1.96%, 正会員最多; 例 00078「正会員 湘南工科大学…」、02099「学生員，東北大学…」)。
+# 三类分开列, **顺序即优先级**: 「技術フェロー会員」必须排在「フェロー」之前, 否则只吃掉前半截、
+# 剩个「会員」反而更难认(00531「フェロー会員 広島大学…」实证)。
+_AFFIL_FELLOW = (u"技術フェロー会員|技術フェロー|名誉フェロー|シニアフェロー|フェロー会員|"
+                 u"技術ﾌｪﾛｰ|ﾌｪﾛｰ|フェロー|フエロー|フエロ—|フェロ—")
+_AFFIL_MEMBER = (u"正会員|学生会員|正會員|普通会員|名誉会員|特別会員|賛助会員|準会員|"
+                 u"シニア会員|ジュニア会員|上級会員|学生員|正員|非会員|"
+                 # 2026-12-01[JP-AUTHORS-FIX] 简体「会员」与不带前缀的裸「会員/会员」:
+                 # 简体论文写「正会员 博（工） 東京海洋大学…」(00716 实证), 繁体词表匹配不到;
+                 # 裸词用于「会員, 国立研究開発法人…」(01409) 这种只写身份不写前缀的。
+                 # 顺序: 带前缀的在前, 裸词在最后 —— 否则「正会員」只被吃掉「会員」剩个「正」。
+                 u"正会员|学生会员|名誉会员|特别会员|准会员|普通会员|非会员|"
+                 u"会員|会员")
+_AFFIL_DEGREE = (u"工学博士|理学博士|農学博士|医学博士|薬学博士|文学博士|学術博士|"
+                 u"博士（工学）|博士\\(工学\\)|博士（理学）|博士\\(理学\\)|"
+                 u"修士（工学）|修士\\(工学\\)|修士（理学）|修士\\(理学\\)|"
+                 u"工博|農博|理博|医博|薬博|学博|文博|工修|農修|理修|工学士|理学士|農学士")
+# 2026-12-01[JP-AUTHORS-FIX] 学位**括号缩写**(「博（工）」= 博士（工学）的略记)。
+# 全角/半角括号都出现; 学科限 1~2 字, 免得把作者名「吉野 博（東北大学）」当学位。
+# 右括号**可选**只放宽给「博」—— 01305 的 OCR 把右括号截掉了(`主任研究員 博士(工学`)。
+# 若对「学」也放宽, `大学（工学部）` 会被「学（工」吃掉半截。
+_AFFIL_DEGREE_ABBR = (u"[博修学][（(][工学理農医薬文獣水]{1,2}[）)]"
+                      u"|博士[（(][工学理農医薬文獣水]{1,2}[）)]?"
+                      u"|博[（(][工学理農医薬文獣水]{1,2}[）)]?")
+# 裸学位: 右界要比 _AFFIL_B_RIGHT 更严 —— 后面不能跟「課程/論文/学生/後期/前期/括号」。
+# 「博士後期課程」「修士課程」是课程名不是身份(00817/01570/01665/01797/02310 实证),
+# 不能用宽右界剥; 「博士(工学」交给上面的缩写式, 这里让位。要剥的是
+# 「学士 中央大学大学院…」(00766) 这种真身份标记。
+_AFFIL_DEGREE_BARE = u"(?:学士|修士|博士)(?![課程論文学後前（(])"
+_AFFIL_JP_ROLE = u"%s|%s|%s|%s|%s" % (_AFFIL_FELLOW, _AFFIL_MEMBER, _AFFIL_DEGREE,
+                                       _AFFIL_DEGREE_ABBR, _AFFIL_DEGREE_BARE)
+# 标记右界: 空白/全角逗号/句读/括号/结尾, 或**紧接汉字假名**(「…学会正会員」「正会員○鍋島」)
+_AFFIL_B_RIGHT = (u"(?=[\\s\\u3000，,、；;。．)）(（]|$|"
+                  u"[一-鿿々〆ぁ-ヶ가-힣]|[○●◎◇◆])")
+# 四种位置各一条: HEAD 行首(可带 1/*/† 类脚注标记与学位缩写)、DOT「・」之后、MID 空白或逗号/
+# 右括号之后、TAIL 紧贴汉字串末尾。只剥行首会漏掉「○長瀬 純太（信州大学） 技術フェロー 浅野…」
+# 这类多作者合并行里的第二个标记, 故四处都剥。
+_AFFIL_JP_HEAD = re.compile(
+    u"^[\\s\\u3000\\d$*\\-–—•·■◆★☆●○◎◇□※#†‡＊]*(?:%s|PhD|Ph\\.?\\s?D\\.?)" % _AFFIL_JP_ROLE
+    + _AFFIL_B_RIGHT)
+_AFFIL_JP_DOT = re.compile(u"[・·]\\s*(?:%s)" % _AFFIL_JP_ROLE + _AFFIL_B_RIGHT)
+_AFFIL_JP_MID = re.compile(u"(?<=[\\s\\u3000，,、；;）)])(?:%s)" % _AFFIL_JP_ROLE + _AFFIL_B_RIGHT)
+_AFFIL_JP_TAIL = re.compile(u"(?<=[一-鿿々〆ぁ-ヶ])(?:%s)$" % _AFFIL_JP_ROLE)
+_AFFIL_SUB_TAG = re.compile(u"</?sub>")            # OCR 残留 技術ﾌ<sub>ｪ</sub>ﾛ<sub>ｰ</sub>
+_AFFIL_WS = re.compile(u"[ \\t\\u3000]{2,}")
+_AFFIL_LEAD_JUNK = re.compile(u"^[)）\\s\\u3000，,、；;・·]+")
+_AFFIL_TAIL_JUNK = re.compile(u"[\\s\\u3000・·，,、；;]+$")
+# 投稿規定/会員案内的整句(「…に限る．」)——不是机构, 属上述第③类
+# 2026-12-01[JP-AUTHORS-FIX] 句号类补半角「.」: 02467 的「…に限る.ただし,共著者は会員外も可.」
+# 用半角点, 旧判据只认。． , 于是整条投稿規定被当成机构留下, 里头的「正会員」也跟着残留。
+_AFFIL_JP_PROSE = re.compile(u"(?:に限る|に限られ|ください|下さい|お願いします|ご参照|ご案内)[。．.]")
+# 2026-12-01[JP-AUTHORS-FIX] 两类「整条不是机构」的漏网:
+#   ①OCR 漏出的 HTML 表格(01868 的 '<table><tr><td>事務局…' 整块);
+#   ②讲体句(「…下記のとおりです。」01206)—— 机构名不会用です/ます。
+_AFFIL_HTML = re.compile(r"(?i)^\s*<(?:table|tr|td|div|p)\b")
+_AFFIL_POLITE = re.compile(u"(?:です|ます|でした|ました)[。．.]")
+# 验收判据: 「机构串里还剩不剩会员/学位标记」。判据本身就是上面那套词表+右界, 以免
+# 量具与清洗器各说各话(残留篇数只能用它算, 不能另写一条宽正则)。
+_AFFIL_JP_MARK = re.compile(u"(?:%s)%s" % (_AFFIL_JP_ROLE, _AFFIL_B_RIGHT))
 _AFFIL_HISTORY_TAIL = re.compile(
     r"(?i)\s*[(（]?\s*(?:received|accepted|revised)\b.{0,120}$")
 _AFFIL_PROSE_HEAD = re.compile(
@@ -492,12 +554,34 @@ _AFFIL_EN_SENTENCE = re.compile(r"\.\s+(?:The|This|We|In|It|These|A|An|Although|
 
 
 def clean_affiliation_text(s):
-    """剥机构串的 LaTeX 上标前缀与投稿历程尾巴(多级上标如 '$ ^{1} $^{2} $' 一并剥)。"""
-    s = (s or "").strip()
-    for _ in range(2):
-        s = _AFFIL_MARK_PREFIX.sub("", s)
+    """剥机构串的 LaTeX 上标前缀、日文会员/学位标记与投稿历程尾巴。
+
+    日文标记分四种位置剥(HEAD/DOT/MID/TAIL), 每轮从最左走到最右, 最多 6 轮 ——
+    「フエロー Ph.D 工博 中央大学…」要 3 轮才剥净(00766 实证)。DOT 位置把「・」连
+    替换成空格而非空串, 免得「助教授・工博日本建築」剥完黏成「助教授日本建築」。
+    """
+    s = _AFFIL_SUB_TAG.sub("", s or "").strip()
+    for _ in range(6):
+        t = _AFFIL_MARK_PREFIX.sub("", s)
+        t = _AFFIL_JP_HEAD.sub("", t)
+        t = _AFFIL_JP_DOT.sub(" ", t)
+        t = _AFFIL_JP_MID.sub("", t)
+        t = _AFFIL_JP_TAIL.sub("", t)
+        if t == s:
+            break
+        s = t
+    s = _AFFIL_WS.sub(" ", s)
+    s = _AFFIL_TAIL_JUNK.sub("", _AFFIL_LEAD_JUNK.sub("", s))
     s = _AFFIL_HISTORY_TAIL.sub("", s)
-    return s.strip(" ;,，、|")
+    return s.strip(" \u3000;,，、|・·")
+
+
+def has_jp_role_mark(s):
+    """机构串里是否还残留日文会员/学位标记(正会員/学生員/技術フェロー/工博/博士(工学) …)。
+
+    只用于验收计量: 判据与清洗器共用同一套词表与右界, 避免量具宽于清洗器造成假残留。
+    """
+    return bool(_AFFIL_JP_MARK.search(s or ""))
 
 
 def is_fake_affiliation(s):
@@ -506,6 +590,12 @@ def is_fake_affiliation(s):
     if not s:
         return False
     if _AFFIL_PROSE_HEAD.match(s):
+        return True
+    if _AFFIL_JP_PROSE.search(s):               # 「…に限る．」= 投稿規定/会員案内
+        return True
+    if _AFFIL_HTML.match(s):                    # OCR 漏出的 <table><tr><td> 表格块
+        return True
+    if _AFFIL_POLITE.search(s):                 # 讲体句(です。/ます。)= 正文, 不是机构名
         return True
     if s.count("$") >= 4:                       # 数学式密集(json 里的 260 GeV/$c^2$ 类)
         return True
@@ -517,16 +607,26 @@ def is_fake_affiliation(s):
 
 
 def clean_affiliations(affs):
-    """清洗 + 去假机构 + 去重, 保持原顺序。接受 str 或 {value:…} 两种形态。"""
-    out = []
+    """清洗 + 去假机构 + 去重, 保持原顺序。接受 str 或 {value:…} 两种形态。
+
+    去重按**折叠(_fold)后完全相同**判(空白、全半角符号、异体字差异视同一条, 如
+    'Univ.  of  Tokyo' 与 'Univ. of Tokyo'(双空格) 合并; **不折大小写**) —— `_fold` 的
+    折表是 §54 证据制定下的, 这里不另扩。也不做包含式: 实测包含式会把 'Univ. of Tokyo'
+    当成 'KYOKUGEN, Osaka Univ., ISSP, the Univ. of Tokyo' 的重复项误删, 那是两所学校。
+    """
+    out, seen = [], set()
     for a in affs or []:
         s = a if isinstance(a, str) else (
             (a.get("value") if isinstance(a, dict) else "") or str(a))
         s = clean_affiliation_text(s)
         if not s or is_fake_affiliation(s):
             continue
-        if s not in out:
-            out.append(s)
+        k = _fold(s)
+        if s in out or (k and k in seen):
+            continue
+        if k:
+            seen.add(k)
+        out.append(s)
     return out
 
 

@@ -1,0 +1,561 @@
+{
+ "total": 1990,
+ "by_type": {
+  "article": 1863,
+  "cover": 11,
+  "multi_abstract": 70,
+  "announcement": 9,
+  "toc": 26,
+  "magazine": 6,
+  "program": 5
+ },
+ "miss_both": {
+  "article": 1146,
+  "multi_abstract": 11,
+  "toc": 17,
+  "magazine": 3,
+  "program": 1,
+  "announcement": 3
+ },
+ "evidence": [
+  {
+   "doc": "00031_jfsc_133_0_133_396",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=0字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4616字"
+  },
+  {
+   "doc": "00097_shase_35_164_35_KJ00006772436",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=104字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "00100_jjpa_11_2_11_KJ00004315381",
+   "type": "announcement",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=announcement; 全文无卷/期形态; text=2466字"
+  },
+  {
+   "doc": "00119_biophys_43_supplement_43_KJ00002417153",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=106字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5562字"
+  },
+  {
+   "doc": "00191_jasj_57_7_57_KJ00001457723",
+   "type": "magazine",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=magazine; 全文无卷/期形态; text=4007字"
+  },
+  {
+   "doc": "00192_kanrin_69_0_69_67",
+   "type": "announcement",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=announcement; 全文无卷/期形态; text=1094字"
+  },
+  {
+   "doc": "00195_jpsgaiyo_56.2.4_0_56.2.4_678_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4771字"
+  },
+  {
+   "doc": "00207_jfsc_130_0_130_628",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=0字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "00465_jseeja_2017_0_2017_494",
+   "type": "announcement",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=announcement; 全文无卷/期形态; text=3726字"
+  },
+  {
+   "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5242字"
+  },
+  {
+   "doc": "00501_jpsgaiyo_68.2.3_0_68.2.3_395_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=3789字"
+  },
+  {
+   "doc": "00602_jpsgaiyo_60.1.4_0_60.1.4_909_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=2957字"
+  },
+  {
+   "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4873字"
+  },
+  {
+   "doc": "00820_jpsgaiyo_63.2.3_0_63.2.3_548_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5012字"
+  },
+  {
+   "doc": "00857_jpsgaiyo_61.2.2_0_61.2.2_139_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5880字"
+  },
+  {
+   "doc": "00898_jpsgaiyo_61.1.3_0_61.1.3_542_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4807字"
+  },
+  {
+   "doc": "01213_jpsgaiyo_56.1.2_0_56.1.2_153_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5955字"
+  },
+  {
+   "doc": "01270_jpsgaiyo_64.2.4_0_64.2.4_640_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=3755字"
+  },
+  {
+   "doc": "01594_conf_2W_0_2W_App1",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=93字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "01623_jpsgaiyo_62.2.4_0_62.2.4_834_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5445字"
+  },
+  {
+   "doc": "01644_jpsgaiyo_69.1.4_0_69.1.4_951_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4249字"
+  },
+  {
+   "doc": "01673_jpsgaiyo_65.2.2_0_65.2.2_217_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4643字"
+  },
+  {
+   "doc": "01694_jpsgaiyo_57.1.3_0_57.1.3_554_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=6245字"
+  },
+  {
+   "doc": "01704_jfsc_126_0_126_230",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=0字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "01758_jpsgaiyo_66.1.4_0_66.1.4_712_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=6867字"
+  },
+  {
+   "doc": "01817_jsmekansai_2013.88_0_2013.88_App1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5041字"
+  },
+  {
+   "doc": "02113_jpsgaiyo_64.2.3_0_64.2.3_356_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4350字"
+  },
+  {
+   "doc": "02117_jpsgaiyo_60.1.1_0_60.1.1_122_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=3774字"
+  },
+  {
+   "doc": "02121_jpsgaiyo_68.1.4_0_68.1.4_1049_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4187字"
+  },
+  {
+   "doc": "02188_jpsgaiyo_62.1.2_0_62.1.2_358_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4346字"
+  },
+  {
+   "doc": "02221_jpsgaiyo_59.1.3_0_59.1.3_495_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4908字"
+  },
+  {
+   "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5657字"
+  },
+  {
+   "doc": "02330_jpsgaiyo_64.1.3_0_64.1.3_448_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4188字"
+  },
+  {
+   "doc": "02351_jpsgaiyo_62.2.3_0_62.2.3_556_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5659字"
+  },
+  {
+   "doc": "133_0_133_396",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=32字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "48.1_0_48.1_AWL2",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=280字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "56.2.4_0_56.2.4_678_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4632字"
+  },
+  {
+   "doc": "57_7_57_KJ00001457723",
+   "type": "magazine",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=magazine; 全文无卷/期形态; text=4026字"
+  },
+  {
+   "doc": "59.1.3_0_59.1.3_608_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4652字"
+  },
+  {
+   "doc": "61.1.4_0_61.1.4_671_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5225字"
+  },
+  {
+   "doc": "64.1.2_0_64.1.2_188_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5293字"
+  },
+  {
+   "doc": "69_0_69_67",
+   "type": "announcement",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=announcement; 全文无卷/期形态; text=1091字"
+  },
+  {
+   "doc": "00307_jpsgaiyo_59.1.3_0_59.1.3_608_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4650字"
+  },
+  {
+   "doc": "00327_jpsgaiyo_64.1.2_0_64.1.2_188_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5303字"
+  },
+  {
+   "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5242字"
+  },
+  {
+   "doc": "00632_jpsgaiyo_58.1.4_0_58.1.4_842_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5093字"
+  },
+  {
+   "doc": "00692_jpsgaiyo_65.1.3_0_65.1.3_621_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4334字"
+  },
+  {
+   "doc": "00701_jsiwil_18_0_18_App3",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=33字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "00759_jpsgaiyo_62.1.4_0_62.1.4_969_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4937字"
+  },
+  {
+   "doc": "00906_austriabungaku_31_0_31_KJ00009961897",
+   "type": "magazine",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=magazine; 全文无卷/期形态; text=4902字"
+  },
+  {
+   "doc": "00918_jpsgaiyo_65.2.3_0_65.2.3_562_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4044字"
+  },
+  {
+   "doc": "00946_jssxmeeting_23_0_23_0_364",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4418字"
+  },
+  {
+   "doc": "00987_jpsgaiyo_56.1.3_0_56.1.3_363_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4939字"
+  },
+  {
+   "doc": "00993_jpsgaiyo_65.1.3_0_65.1.3_532_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=6342字"
+  },
+  {
+   "doc": "01020_jpsgaiyo_62.2.2_0_62.2.2_174_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5011字"
+  },
+  {
+   "doc": "01025_jpsgaiyo_60.1.3_0_60.1.3_604_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4984字"
+  },
+  {
+   "doc": "01393_jpsgaiyo_62.2.4_0_62.2.4_724_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4646字"
+  },
+  {
+   "doc": "01411_jpsgaiyo_56.1.4_0_56.1.4_735_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5391字"
+  },
+  {
+   "doc": "01884_jpsgaiyo_62.1.1_0_62.1.1_76_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=12971字"
+  },
+  {
+   "doc": "01902_jhesj_16_2_16_KJ00007022224",
+   "type": "toc",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=toc; 全文无卷/期形态; text=1028字"
+  },
+  {
+   "doc": "02004_jpsgaiyo_66.1.1_0_66.1.1_126_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=6030字"
+  },
+  {
+   "doc": "02031_jpsgaiyo_63.2.2_0_63.2.2_224_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4349字"
+  },
+  {
+   "doc": "02061_jfsc_129_0_129_358",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=0字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "02065_jpsgaiyo_69.1.1_0_69.1.1_95_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=6005字"
+  },
+  {
+   "doc": "02073_jpsgaiyo_64.2.4_0_64.2.4_842_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5842字"
+  },
+  {
+   "doc": "02494_jpsgaiyo_58.1.2_0_58.1.2_169_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5391字"
+  },
+  {
+   "doc": "02495_jpsgaiyo_60.1.4_0_60.1.4_653_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4464字"
+  },
+  {
+   "doc": "02521_jpsgaiyo_56.2.3_0_56.2.3_332_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5992字"
+  },
+  {
+   "doc": "02537_jpsgaiyo_61.1.3_0_61.1.3_628_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4580字"
+  },
+  {
+   "doc": "02541_jpsgaiyo_58.1.2_0_58.1.2_222_2",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=6019字"
+  },
+  {
+   "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=6422字"
+  },
+  {
+   "doc": "11_2_11_KJ00004315381",
+   "type": "announcement",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=announcement; 全文无卷/期形态; text=2190字"
+  },
+  {
+   "doc": "124_0_124_394",
+   "type": "cover",
+   "vol": "unknown",
+   "iss": "unknown",
+   "why": "type=cover; text=32字(过短, 分不清没印还是没读出)"
+  },
+  {
+   "doc": "62.2.2_0_62.2.2_176_1",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=5593字"
+  },
+  {
+   "doc": "69.2.1_0_69.2.1_24_3",
+   "type": "multi_abstract",
+   "vol": "absent_in_source",
+   "iss": "absent_in_source",
+   "why": "type=multi_abstract; 全文无卷/期形态; text=4640字"
+  }
+ ]
+}

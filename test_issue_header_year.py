@@ -351,5 +351,169 @@ class VolumeVoteKindGateTest(unittest.TestCase):
         self.assertEqual(res["issue"]["value"], 2)
 
 
+class BareVolumeIssueTest(unittest.TestCase):
+    """2026-11-30[JP-VOL] 裸「N巻」认卷 + 同行「N号」归期。
+
+    把期当卷 132/1392 → 4/1381 的主修: 此前只认「第N巻」, 于是「49巻10号」的 49 没进卷票,
+    10 被 _JP_GO 当通巻号写进卷 —— 全库 119 篇卷号被期号顶替。
+    """
+
+    def test_bare_juan_with_glued_issue(self):
+        # 「化学と教育 49巻10号」: 49 是卷, 10 是期(00032/00053/00138 实证)
+        res = issue.extract(
+            [(0, "h", u"化学と教育 49巻10号 (2001年)", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 49)
+        self.assertEqual(res["issue"]["value"], 10)
+
+    def test_cross_line_votes(self):
+        # 有的刊把「72 巻」与「10 号」分印在左右页眉, 同一行并不共存(02151 实证):
+        # 别处见过 N巻 → 孤立的 N号 是期号, 不是通巻号
+        res = issue.extract(
+            [(0, "h", u"農業気象 72 巻", "header"),
+             (1, "h", u"10 号", "header")], 2, set())
+        self.assertEqual(res["volume"]["value"], 72)
+        self.assertEqual(res["issue"]["value"], 10)
+
+    def test_text_flagged_masthead_still_votes(self):
+        # 结构标注会把首页刊头标成正文(00389 日本内科学会雑誌): 短且同时含 N巻/N号时照收
+        res = issue.extract(
+            [(0, "t", u"日本内科学会雑誌 105巻 5 号", "text")], 1, set())
+        self.assertEqual(res["volume"]["value"], 105)
+        self.assertEqual(res["issue"]["value"], 5)
+
+    def test_long_text_with_juan_is_still_body(self):
+        # 反例: 正文长行里的「N巻」不进卷票(_looks_like_hdr 的长度闸)
+        body = u"本章では先行研究が「岩波講座 第3巻」で述べた論点を再検討する。" * 3
+        res = issue.extract([(0, "t", body, "text")], 1, set())
+        self.assertIsNone(res["volume"]["value"])
+
+    def test_issue_with_month_is_not_tongkwan(self):
+        # 「2号(2月)2024」的 2 是期号, 不是通巻号(00525 实证; 旧值曾把卷写成 2)
+        res = issue.extract(
+            [(0, "h", u"○○学会誌 2号(2月)2024 3-10", "header")], 1, set())
+        self.assertIsNone(res["volume"]["value"])
+        self.assertIsNone(res["issue"]["value"])
+
+    def test_tongkwan_journal_unchanged(self):
+        # 反例: 无任何 N巻 的刊, 「63号」仍是通巻号=卷(活断層研究)
+        res = issue.extract(
+            [(0, "h", u"活断層研究 63号 1~17 2025", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 63)
+        self.assertNotEqual(res["issue"]["value"], 63)
+
+
+class EnglishVolumeFormTest(unittest.TestCase):
+    """2026-11-30[JP-VOL] 「卷.期: 页」与「卷 (年)」两种英文卷号形态。"""
+
+    def test_dot_issue_colon(self):
+        # 「J. Test 24.4: 257-264」: 24 卷 4 期; _COLON_VOL 曾把 4 当卷(islsm 两篇实证)
+        res = issue.extract(
+            [(0, "f", u"J. Test 24.4: 257-264", "footer")], 1, set())
+        self.assertEqual(res["volume"]["value"], 24)
+        self.assertEqual(res["issue"]["value"], 4)
+
+    def test_volume_before_paren_year(self):
+        # 「Journal of Rural Problems 63 (2019)」: 卷号在括号年前(jpr 实证)
+        res = issue.extract(
+            [(0, "h", u"Journal of Rural Problems 63 (2019) 396-403", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 63)
+
+    def test_issue_before_paren_year_not_volume(self):
+        # 守卫: 「Vol. 92 No. 1 (2018)」的 1 是期号, 不能当卷(00122 实证)
+        res = issue.extract(
+            [(0, "h", u"Vol. 92 No. 1 (2018)", "header")], 1, set())
+        self.assertEqual(res["volume"]["value"], 92)
+        self.assertEqual(res["issue"]["value"], 1)
+
+    def test_page_range_before_paren_year_not_volume(self):
+        # 守卫: 「308–311 (2011)」的 311 是页码
+        res = issue.extract(
+            [(0, "h", u"Biol. Pharm. Bull. 28 308–311 (2011)", "header")], 1, set())
+        self.assertIsNone(res["volume"]["value"])
+
+    def test_supplement_number_not_volume(self):
+        # 守卫: 「Vol.42 SUPPL.2 (2010)」的 2 是增刊号, 卷仍是 42(01515 实证)
+        res = issue.extract(
+            [(0, "t", u"心臓 Vol.42 SUPPL.2 (2010)", "top")], 1, set())
+        self.assertEqual(res["volume"]["value"], 42)
+
+
+class PagesYearVsNumberTest(unittest.TestCase):
+    """T-20261201-JP-PAGES-2: 页号与年号/刊号/编号的区分(工单 §5)。"""
+
+    def test_year_lines_are_not_page_numbers(self):
+        for line in (u"2011 Vol. 47, No. 1",          # 00033/47_1 封面
+                     u"Vol. 36, No. 4, 2009",         # 01495
+                     u"Vol.3 No.2 February 2021",     # 02045
+                     u"2011 (平成23年)",               # 00524
+                     u"2016年3月11日(金) 映像情報メディア学会技術報告",  # 01708
+                     u"2007年度秋季研究発表会 ワークショップ報告 141",   # 02339
+                     u"Journal of the Ceramic Society, Vol. 112 [5] 2004"):
+            self.assertIsNone(issue._pageno_of(line), line)
+
+    def test_issn_and_code_lines_are_not_page_numbers(self):
+        # ISSN 尾号被当页号 3 篇实证; `OS-4`/`P-He-8` 是会议编号
+        for line in (u"ISSN 0549-4974", u"ISSN 1342-9914", u"ISBN 978-4-000",
+                     u"OS-4", u"P-He-8"):
+            self.assertIsNone(issue._pageno_of(line), line)
+
+    def test_real_page_numbers_still_parsed(self):
+        # 真四位数连续页码(化学/材料类刊)与补页页码不能被年号规则误伤
+        self.assertEqual(issue._pageno_of(u"2036"), 2036)
+        self.assertEqual(issue._pageno_of(u"S 163"), 163)
+        self.assertEqual(issue._pageno_of(u"S1332"), 1332)
+        self.assertEqual(issue._pageno_of(u"34 4"), 34)
+        self.assertEqual(issue._pageno_of(u"Page 2 of 16"), 2)
+        # WCP2018 是会议名: 两位以上字母前缀判否; 单字母前缀 S1332 放行
+        self.assertIsNone(issue._pageno_of(u"WCP2018"))
+
+    def test_real_four_digit_range_is_kept(self):
+        # 2031—2036 每页 +1, offset 一致 support=6 —— 真页码必须原样保留
+        pv = {p: 2031 + p for p in range(6)}
+        self.assertEqual(issue._derive_pages(pv), (2031, 2036, 6, 2031))
+        self.assertEqual(issue._pages_str(*issue._derive_pages(pv)[:2]), "2031-2036")
+
+    def test_single_page_four_digit_is_rejected(self):
+        # 单页 + 四位数: 分不清页码与年份(01116 页脚只有 `2018`, 年份是 2015)
+        self.assertIsNone(issue._derive_pages({0: 2018}))
+
+    def test_degenerate_range_renders_single_page(self):
+        # 起止相同 -> 单页号, 不出 `743-743`
+        d = issue._derive_pages({0: 743})
+        self.assertEqual(d[:2], (743, 743))
+        self.assertEqual(issue._pages_str(*d[:2]), "743")
+
+    def test_offset_tie_prefers_non_year(self):
+        # 00877: 页眉年份 2019 与真页码 144 各 1 票, 取 144 -> 143-144
+        d = issue._derive_pages({0: 2019, 1: 144})
+        self.assertEqual(d[:2], (143, 144))
+        self.assertEqual(issue._pages_str(*d[:2]), "143-144")
+        # 02469: 页眉 2017 与补页 `S 2` 同票, 取 2 -> 1-2
+        self.assertEqual(issue._derive_pages({0: 2017, 1: 2})[:2], (1, 2))
+
+    def test_footer_page_forms(self):
+        # 破折号包裹/前导: `-181-` `- 7 -` `-28` 都是日文刊的页脚页码写法
+        self.assertEqual(issue._pageno_of(u"-181-"), 181)     # 01300
+        self.assertEqual(issue._pageno_of(u"- 7 -"), 7)       # 01540
+        self.assertEqual(issue._pageno_of(u"-28"), 28)        # 00548 四页全此形态
+        # 字母前缀 + 破折号 + 三/四位: `S-212` 是補頁页码(00954 的 S-212—S-214)
+        self.assertEqual(issue._pageno_of(u"S-212"), 212)
+        # 一两位的字母破折号号段是発表番号: `IL-1`(00478) / `E-10`(02132) / `OS-4`
+        self.assertIsNone(issue._pageno_of(u"IL-1"))
+        self.assertIsNone(issue._pageno_of(u"E-10"))
+        # 多段编号 `OS7-1-02`(00099) 整行判否; 单段 `S163-167` 真页码不受影响
+        self.assertIsNone(issue._pageno_of(u"OS7-1-02"))
+        self.assertEqual(issue._pageno_of(u"S163-167"), 167)
+
+    def test_volume_line_year_is_not_page(self):
+        # 卷期行里的四位数是出版年(12 篇年号实证); 但 `第657号, 1991-1999` 的区间是真页码
+        self.assertIsNone(issue._pageno_of(u"Vol. 36, No. 4, 2009"))
+        self.assertIsNone(issue._pageno_of(u"2011 Vol. 47, No. 1"))
+        self.assertEqual(issue._pageno_of(u"第657号, 1991-1999"), 1999)   # 00715
+        # 页码与刊头同行时取行首: `706 心臓 Vol.47 No.6(2015)`
+        self.assertEqual(issue._pageno_of(u"706 心臓 Vol.47 No.6(2015)"), 706)
+        self.assertEqual(issue._pageno_of(u"精密工学会誌 Vol.75, No.1, 2009  89"), 89)
+
+
 if __name__ == "__main__":
     unittest.main()
