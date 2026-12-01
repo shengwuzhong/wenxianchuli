@@ -1,0 +1,30 @@
+{
+  "task": "T-20261201-NER-PROMPT-TITLE",
+  "reviewer": "deepseek (Integrator 自审)",
+  "branch": "agent/deepseek/T-20261201-NER-PROMPT-TITLE",
+  "head": "b249c3d",
+  "base": "main@04dafb9",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "scope": "ner_lite.py (PROMPT_BODY), test_ner_prompt.py",
+    "case_00515": "改前抽到会议名(名字错); 改后抽到『最優秀・協賛社特別賞の研究奨励金』(正确)",
+    "regression_02310": "あさお賞 保留",
+    "regression_00054": "Grant-in-Aid 保留",
+    "tests": "test_ner_prompt 3 OK"
+  },
+  "review_notes": {
+    "self_review": "Integrator 自审, 非独立评审",
+    "finding": "00515 原判为误报, 核查原文后确认真实资助存在, 300 篇实际误报为 0",
+    "not_full_rerun": "仅复跑 3 篇关键样本, 全量 300 篇未复跑"
+  },
+  "notes": "prompt 级修复, 不改记录结构与 schema; 反面与例外同时写进 prompt 以防误伤真资助。"
+}

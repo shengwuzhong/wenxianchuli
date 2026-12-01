@@ -1,0 +1,33 @@
+{
+ "id": "T-20261201-NER-PROMPT-TITLE",
+ "title": "NER prompt 排除标题/会议名/奖项/页眉, 保留真资助",
+ "priority": "P1",
+ "owner": "deepseek",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "ner_lite.py",
+  "test_ner_prompt.py"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/deepseek/T-20261201-NER-PROMPT-TITLE",
+ "base_commit": "main",
+ "acceptance": [
+  "00515 不再把会议名当资助且保留真研究奨励金",
+  "02310 あさお賞 与 00054 Grant-in-Aid 不受影响"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-12-01T04:12:24+00:00",
+ "updated_at": "2026-12-01T04:12:43+00:00"
+}
