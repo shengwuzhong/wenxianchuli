@@ -35,7 +35,7 @@
  "notes": "依赖 gold 完成; 若某类正例 <60 只报区间不报点估计(尤其 datasets 现仅 170 篇)",
  "owner": "deepseek",
  "priority": "P1",
- "status": "claimed",
+ "status": "done",
  "title": "16 类实体逐类 P/R/F1 + 宏/微平均 + Wilson CI + 四类误差归因(可复跑脚本与报告)",
- "updated_at": "2026-12-01T02:16:28+00:00"
+ "updated_at": "2026-12-01T08:52:34+00:00"
 }

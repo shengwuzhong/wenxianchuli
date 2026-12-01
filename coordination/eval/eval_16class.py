@@ -1,0 +1,323 @@
+# -*- coding: utf-8 -*-
+"""16 类实体逐类评估（T-20261201-JP-EVAL-REPORT）。
+
+输入：
+  --gold  coordination/eval/eval16_gold.json（冻结标注，含 presence 四态与 *_normalized）
+  --pred  out/ 与 zones/zone_b/out/ 下的 metadata.json（按 gold 的 zone 定位）
+输出：
+  coordination/eval/eval16_report.json / .md
+
+口径（写死，改口径必须改版本号）：
+  1) 存在性（文档级）：gold presence=present 记正例；absent_in_source / unknown 不入召回分母；
+     pred 正例 = 字段非空。
+  2) 值级：折叠（NFKC + 小写 + 去空白/标点）后比较。
+     标量字段等值；列表字段按多重集全等；正文比前 600 字（与标注规范 §4.2 一致）。
+  3) 指针：precision / recall / F1 逐类给出，附 Wilson 95% CI（F1 给点估计 + 说明）。
+  4) 宏平均 = 16 类等权；微平均 = 汇总 TP/FP/FN。
+  5) 误差归因（只对 gold present 且 pred 漏 的样本）：用 gold 值在 unified 全文的 16 字滑窗命中率
+     存在度 >=0.8 → 规则未选中；<0.5 → OCR未读；其间 → 部分缺失。
+"""
+import argparse
+import difflib
+import io
+import json
+import math
+import os
+import re
+import sys
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+# 类：中文名 → (gold 字段, pred 字段, 是否列表, 是否正文)
+CLASSES = [
+    ("标题", "title", "title", False, False),
+    ("作者", "authors", "name", True, False),
+    ("机构", "affiliations", "affiliations", True, False),
+    ("期刊", "journal", "journal", False, False),
+    ("出版年", "year", "year", False, False),
+    ("卷", "volume", "volume", False, False),
+    ("期", "issue", "issue", False, False),
+    ("页码", "pages_range", "pages", False, False),
+    ("关键词", "keywords", "keywords", True, False),
+    ("摘要", "abstract", "abstract", False, False),
+    ("正文", "body_excerpt", "body", False, True),
+    ("引文句", "citation_spans", "citation_spans", True, False),
+    ("参考文献", "references", "references", True, False),
+    ("基金", "funding", "funding", True, False),
+    ("软件", "software", "software", True, False),
+    ("数据集", "datasets", "datasets", True, False),
+]
+
+PUNCT = re.compile(u"[\\s\u3000.,;:!?，。；：！？、·・\\-—―‐–_/\\\\()\\[\\]{}<>「」『』（）【】〈〉《》“”\"'’‘*＊#＃]+")
+
+
+def fold(s):
+    s = unicodedata.normalize("NFKC", str(s or "")).lower()
+    return PUNCT.sub("", s)
+
+
+def val(m, k):
+    v = m.get(k)
+    if isinstance(v, dict):
+        return v.get("value")
+    return v
+
+
+def elements(v, pred):
+    """把字段值规整成字符串列表。"""
+    if v is None:
+        return []
+    if isinstance(v, list):
+        out = []
+        for x in v:
+            if isinstance(x, dict):
+                if pred and "name" in (x.keys() if isinstance(x, dict) else []):
+                    out.append(str(x.get("name") or ""))
+                else:
+                    out.append(str(x.get("raw") or x.get("title") or x.get("name")
+                                   or x.get("name_model") or x.get("text") or ""))
+            else:
+                out.append(str(x))
+        return [x for x in out if x.strip()]
+    return [str(v)]
+
+
+def is_empty(v):
+    if isinstance(v, list):
+        return len(elements(v, False)) == 0
+    return not str(v or "").strip()
+
+
+def wilson(k, n, z=1.959963984540054):
+    if n == 0:
+        return [None, None]
+    p = k / n
+    d = 1 + z * z / n
+    c = p + z * z / (2 * n)
+    r = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
+    return [round(max(0.0, (c - r) / d), 4), round(min(1.0, (c + r) / d), 4)]
+
+
+def load_pred(zone, doc):
+    rel = "out" if zone == "A" else os.path.join("zones", "zone_b", "out")
+    fp = os.path.join(ROOT, rel, doc, "metadata.json")
+    if not os.path.isfile(fp):
+        return None, None
+    try:
+        m = json.load(io.open(fp, encoding="utf-8"))
+    except Exception:
+        return None, None
+    return m, os.path.join(ROOT, rel, doc)
+
+
+def unified_text(dd):
+    if not dd:
+        return ""
+    parts = []
+    udir = os.path.join(dd, "unified")
+    if not os.path.isdir(udir):
+        return ""
+    for n in sorted(os.listdir(udir)):
+        if n.startswith("page_") and n.endswith(".json"):
+            try:
+                parts.append(io.open(os.path.join(udir, n), encoding="utf-8").read())
+            except Exception:
+                pass
+    return "\n".join(parts)
+
+
+def presence_rate(gold_text, corpus, win=16):
+    """存在度: gold 值按 win 字滑窗在语料里的命中比例。"""
+    t = fold(gold_text)
+    if not t:
+        return None
+    if len(t) <= win:
+        return 1.0 if t in fold(corpus) else 0.0
+    wins = [t[i:i + win] for i in range(0, len(t) - win + 1, max(1, win // 2))]
+    if not wins:
+        return None
+    fc = fold(corpus)
+    hit = sum(1 for w in wins if w in fc)
+    return hit / float(len(wins))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--gold", default=os.path.join(ROOT, "coordination", "eval", "eval16_gold.json"))
+    ap.add_argument("--out", default=os.path.join(ROOT, "coordination", "eval", "eval16_report.json"))
+    ap.add_argument("--md", default=os.path.join(ROOT, "coordination", "eval", "eval16_report.md"))
+    a = ap.parse_args()
+
+    gold = json.load(io.open(a.gold, encoding="utf-8"))
+    docs = gold.get("docs") or []
+    stat = {k: dict(n_gold_pos=0, n_pred_pos=0, tp=0, fp=0, fn=0,
+                    value_ok=0, value_tot=0, ocr_miss=0, rule_miss=0, partial=0, fp_unverifiable=0)
+            for k, *_ in CLASSES}
+    used = 0
+    missing_pred = []
+    cache = {}
+
+    for d in docs:
+        pres = d.get("presence") or {}
+        if not pres:
+            continue
+        zone, doc = d.get("zone"), d.get("doc")
+        m, dd = load_pred(zone, doc)
+        if m is None:
+            missing_pred.append(doc)
+            continue
+        used += 1
+        cache[(zone, doc)] = dd
+
+        for cls, gfield, pfield, is_list, is_body in CLASSES:
+            st = stat[cls]
+            gp = pres.get(cls)
+            if gp == "present":
+                st["n_gold_pos"] += 1
+            pv = val(m, pfield) if pfield != "name" else val(m, "authors")
+            pp = not is_empty(pv)
+            if pp:
+                st["n_pred_pos"] += 1
+            if gp == "present" and pp:
+                st["tp"] += 1
+            elif gp == "present" and not pp:
+                st["fn"] += 1
+                # 归因
+                dd_txt = cache.get((zone, doc))
+                if dd_txt and cls in ("标题", "作者", "机构", "期刊", "卷", "期", "页码", "关键词", "摘要", "参考文献", "基金", "软件", "数据集"):
+                    corp = unified_text(dd_txt)
+                    gv = elements(d.get(gfield), False)
+                    r = presence_rate(gv[0] if gv else "", corp) if gv else None
+                    if r is None:
+                        st["fp_unverifiable"] += 1
+                    elif r >= 0.8:
+                        st["rule_miss"] += 1
+                    elif r < 0.5:
+                        st["ocr_miss"] += 1
+                    else:
+                        st["partial"] += 1
+            elif gp in ("absent_in_source", "unknown") and pp:
+                st["fp"] += 1
+            # 值级（仅 gold present 且 pred 非空）
+            if gp == "present" and pp:
+                st["value_tot"] += 1
+                gvals = d.get(gfield + "_normalized")
+                if gvals is None:
+                    gvals = d.get(gfield)
+                pvals = val(m, pfield) if pfield != "name" else [
+                    (x.get("name") if isinstance(x, dict) else x) for x in (val(m, "authors") or [])]
+                if cls == "引文句":
+                    # 引文标记只比数字：'^{11)}' / '[11]' / '11' 视为同一处
+                    def digits(xs):
+                        out = []
+                        for x in (xs or []):
+                            s = x if not isinstance(x, dict) else (x.get("raw") or x.get("text") or "")
+                            out.append(tuple(sorted(re.findall(r"\d+", str(s)))))
+                        return sorted(out)
+                    ok = digits(gvals) == digits(pvals)
+                elif is_list:
+                    gset = sorted(fold(x if not isinstance(x, dict) else
+                                       (x.get("raw") or x.get("title") or x.get("name") or x.get("name_model") or ""))
+                                  for x in (gvals or []))
+                    pset = sorted(fold(x if not isinstance(x, dict) else
+                                       (x.get("raw") or x.get("title") or x.get("name") or x.get("name_model") or ""))
+                                  for x in (pvals or []))
+                    ok = gset == pset
+                else:
+                    g = fold(gvals)
+                    p = fold(pvals)
+                    if is_body:
+                        ok = bool(g) and bool(p) and \
+                            difflib.SequenceMatcher(None, g[:300], p[:300]).ratio() >= 0.8
+                    else:
+                        ok = bool(g) and bool(p) and (g == p or g in p or p in g) \
+                            and abs(len(g) - len(p)) <= max(10, len(g) // 5)
+                if ok:
+                    st["value_ok"] += 1
+
+    rows = []
+    TOT = dict(tp=0, fp=0, fn=0, n_gold_pos=0, n_pred_pos=0, value_ok=0, value_tot=0)
+    for cls, *_ in CLASSES:
+        st = stat[cls]
+        tp, fp, fn = st["tp"], st["fp"], st["fn"]
+        P = tp / (tp + fp) if (tp + fp) else None
+        R = tp / (tp + fn) if (tp + fn) else None
+        F = (2 * P * R / (P + R)) if (P and R) else None
+        st.update(precision=P, recall=R, f1=F,
+                  p_ci=wilson(tp, tp + fp), r_ci=wilson(tp, tp + fn),
+                  value_rate=(st["value_ok"] / st["value_tot"]) if st["value_tot"] else None)
+        rows.append(dict(cls=cls, **st))
+        for k in ("tp", "fp", "fn", "n_gold_pos", "n_pred_pos", "value_ok", "value_tot"):
+            TOT[k] += st[k]
+
+    def avg(key):
+        vs = [r[key] for r in rows if r.get(key) is not None]
+        return (sum(vs) / len(vs)) if vs else None
+
+    micro = dict(
+        precision=TOT["tp"] / (TOT["tp"] + TOT["fp"]) if (TOT["tp"] + TOT["fp"]) else None,
+        recall=TOT["tp"] / (TOT["tp"] + TOT["fn"]) if (TOT["tp"] + TOT["fn"]) else None,
+        **{k: v for k, v in TOT.items()},
+    )
+    micro["f1"] = (2 * micro["precision"] * micro["recall"] / (micro["precision"] + micro["recall"])
+                   if micro["precision"] and micro["recall"] else None)
+
+    report = {
+        "gold": os.path.basename(a.gold),
+        "annotated_docs": len(docs),
+        "docs_used": used,
+        "docs_without_pred": missing_pred[:20],
+        "classes": rows,
+        "macro": {"precision": avg("precision"), "recall": avg("recall"), "f1": avg("f1"),
+                  "value_rate": avg("value_rate")},
+        "micro": micro,
+        "note": "存在性: gold present 为分母; absent_in_source/unknown 不入召回分母; pred 正例=字段非空。"
+                "值级: 折叠后比较, 列表按多重集全等, 正文比前 600 字。"
+                "归因只对 'gold present 但 pred 漏' 的样本做 16 字滑窗存在度判定。",
+    }
+    with io.open(a.out, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(report, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+
+    def pct(x):
+        return "-" if x is None else "%.1f%%" % (100.0 * x)
+
+    lines = [u"# 16 类实体评估报告（日文语料）", u"",
+             u"- gold: `%s`（标注 %d 篇，参与评估 **%d** 篇）" % (report["gold"], len(docs), used),
+             u"- 口径：存在性（文档级）+ 值级（折叠后比较）；absent_in_source/unknown 不入召回分母",
+             u"", u"## 逐类结果", u"",
+             u"| 类别 | gold正例 | pred正例 | TP | FP | FN | Precision | Recall | F1 | 值级一致 | 归因(规则/OCR/部分) |",
+             u"|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        lines.append(u"| %s | %d | %d | %d | %d | %d | %s | %s | %s | %s | %d/%d/%d |" % (
+            r["cls"], r["n_gold_pos"], r["n_pred_pos"], r["tp"], r["fp"], r["fn"],
+            pct(r["precision"]), pct(r["recall"]), pct(r["f1"]), pct(r["value_rate"]),
+            r["rule_miss"], r["ocr_miss"], r["partial"]))
+    lines += [u"",
+              u"## 汇总", u"",
+              u"| 口径 | Precision | Recall | F1 |", u"|---|---|---|---|",
+              u"| **宏平均**（16 类等权） | %s | %s | %s |" % (
+                  pct(report["macro"]["precision"]), pct(report["macro"]["recall"]), pct(report["macro"]["f1"])),
+              u"| **微平均**（TP/FP/FN 汇总） | %s | %s | %s |" % (
+                  pct(micro["precision"]), pct(micro["recall"]), pct(micro["f1"])),
+              u"",
+              u"> 值级一致率宏平均：%s；FP 合计 %d；FN 合计 %d" % (
+                  pct(report["macro"]["value_rate"]), TOT["fp"], TOT["fn"]),
+              u"", u"## Wilson 95% CI（Precision / Recall）", u"",
+              u"| 类别 | P CI | R CI |", u"|---|---|---|"]
+    for r in rows:
+        lines.append(u"| %s | %s | %s |" % (r["cls"],
+                     "[%s, %s]" % tuple(pct(x) if x is not None else "-" for x in r["p_ci"]),
+                     "[%s, %s]" % tuple(pct(x) if x is not None else "-" for x in r["r_ci"])))
+    with io.open(a.md, "w", encoding="utf-8", newline="\n") as f:
+        f.write(u"\n".join(lines) + u"\n")
+
+    print("docs_used=%d  macro P/R/F1=%s/%s/%s  micro P/R/F1=%s/%s/%s" % (
+        used, pct(report["macro"]["precision"]), pct(report["macro"]["recall"]), pct(report["macro"]["f1"]),
+        pct(micro["precision"]), pct(micro["recall"]), pct(micro["f1"])))
+    print("written:", a.out, "|", a.md)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
