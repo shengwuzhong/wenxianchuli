@@ -63,7 +63,7 @@
  "notes": "merge_check 逐任务过闸门走不通: 5+6 个任务的提交都带 coordination/audit|eval|backups, 既不在各任务 allowed_files、也不在 merge_check.DIFF_IGNORE(只忽略 tasks/reviews/merges)。故用本集成任务以'并集白名单'承载整体闸门。审查凭据见 coordination/reviews/T-20261130-JP-FIX-STACK.md。",
  "owner": "deepseek",
  "priority": "P0",
- "status": "review",
+ "status": "done",
  "title": "JP-FIX 集成分支: 第一轮 10 任务 + 第二轮整改, 按并集白名单过合并闸门",
- "updated_at": "2026-12-01T00:49:03+00:00"
+ "updated_at": "2026-12-01T02:16:28+00:00"
 }

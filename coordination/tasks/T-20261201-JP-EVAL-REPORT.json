@@ -1,0 +1,41 @@
+{
+ "acceptance": [
+  "16 类逐类报数: 样本量 / precision / recall / F1 / Wilson 95% CI, 不出总体单值",
+  "同时给宏平均(16 类等权)与微平均(按正例加权)各一行",
+  "存在性(文档级有/无)与值级(NFKC+小写+去标点折叠后精确匹配)双轨口径分别报",
+  "四类误差归因逐类计数: OCR未读(存在度<0.5)/规则未选中(>=0.8 且 pred 错)/原文无/标注歧义",
+  "脚本可复跑: python coordination/eval/eval_16class.py --gold <gold> --pred out",
+  "报告落 coordination/eval/eval16_<date>.{json,md}, 并与 JP-FIX 前后基线对照"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/",
+  "tools/"
+ ],
+ "base_commit": "2c2f401",
+ "branch": "",
+ "created_at": "2026-12-01T02:16:28+00:00",
+ "depends_on": [
+  "T-20261201-JP-EVAL-GOLD"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261201-JP-EVAL-REPORT",
+ "notes": "依赖 gold 完成; 若某类正例 <60 只报区间不报点估计(尤其 datasets 现仅 170 篇)",
+ "owner": "deepseek",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "16 类实体逐类 P/R/F1 + 宏/微平均 + Wilson CI + 四类误差归因(可复跑脚本与报告)",
+ "updated_at": "2026-12-01T02:16:28+00:00"
+}

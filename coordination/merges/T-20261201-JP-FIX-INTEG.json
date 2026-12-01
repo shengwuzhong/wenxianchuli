@@ -1,0 +1,35 @@
+{
+ "base": "7f595d5",
+ "conflicts": "16 个 coordination/tasks/*.json; 15 个仅 updated_at 差异(取 main), 1 个 T-20261130-JP-CITE 取分支版 blocked(符合评审要求)",
+ "feature_commits": [
+  "158ebc2"
+ ],
+ "merge_commit": "2c2f401",
+ "merged_at": "2026-12-01T10:25:00+08:00",
+ "pushed": false,
+ "review": "Integrator 复审: 第一轮 5 approve / 4 changes_requested / 1 blocked; 第二轮 6 条整改全部复审通过; 人类 2026-12-01 接受合并路径与生成物回刷例外",
+ "source_branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "source_head": "158ebc2",
+ "tag": "jp-fix-2026-12-01",
+ "task": "T-20261201-JP-FIX-INTEG",
+ "tasks": [
+  "T-20261130-JP-METRICS",
+  "T-20261130-JP-JSTAGE-CHK",
+  "T-20261130-JP-VOL",
+  "T-20261130-JP-AUDIT",
+  "T-20261130-JP-PAGES",
+  "T-20261130-JP-KW",
+  "T-20261130-JP-AUTHORS",
+  "T-20261130-JP-CITE",
+  "T-20261130-QC-ABSENT",
+  "T-20261130-NER-COVERAGE",
+  "T-20261201-JP-KW-FIX",
+  "T-20261201-JP-AUDIT-FIX",
+  "T-20261201-JP-AUTHORS-FIX",
+  "T-20261201-JP-CITE-BLOCK",
+  "T-20261201-JP-PAGES-2",
+  "T-20261201-JP-METRICS-FIX"
+ ],
+ "tool": "deepseek",
+ "verification": "main 全量单测 423 OK(33 skip); compileall exit 0; ner selfcheck OK; 指标无漂移: keywords 400/1990=20.10%, 引文+脚注双空 850/1990=42.71%, volume_source 960/960=100%, issue_fallback 0, 把期当卷 4/1392=0.29%; merge_check T-20261201-JP-FIX-INTEG => MERGE CHECK OK"
+}

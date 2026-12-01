@@ -1,0 +1,41 @@
+{
+ "acceptance": [
+  "抽样: 分层 522 篇(按 document_type + 期刊族 + 类存在性分层), 随机种子写死可复现",
+  "datasets 专项: 现有 170 篇预测全标 + 随机 400 篇补漏(估 FN)",
+  "16 类每类 >=60 个正例(关键词/基金/软件靠分层超额抽样补足; datasets 报区间不报点估计)",
+  "标注规范写死: '原文无(absent_in_source)' 与 '未抽到(missing)' 必须分开记, 沿用 qc 四态; 引文句/脚注二存一; 本体见 qc.QC_REQUIRED + QC_ONE_OF",
+  "双标一致性: 抽 60 篇双人复标, 一致率 >=90%, 不一致进仲裁队列",
+  "gold 格式与 eval/ja_gold.json 对齐(逐篇逐字段 + 逐条 evidence 页码/uid), 冻结后不得反改"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/",
+  "coordination/tasks/T-20261201-JP-EVAL-GOLD/"
+ ],
+ "base_commit": "2c2f401",
+ "branch": "",
+ "created_at": "2026-12-01T02:16:28+00:00",
+ "depends_on": [
+  "T-20261201-JP-FIX-INTEG"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261201-JP-EVAL-GOLD",
+ "notes": "工作量约 13.6 人天(扣除已有 56 篇资产: eval/ja_gold.json 11 + golden/main 15 + ja_blind30_gold 30); 必须在 JP-FIX 合并之后跑(基线 commit 2c2f401), 否则评的是旧规则",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "16 类实体评估标注集: 分层抽样 522 篇 + datasets 专项, 产出冻结 gold 与标注规范",
+ "updated_at": "2026-12-01T02:16:28+00:00"
+}
