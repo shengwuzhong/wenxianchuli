@@ -2,7 +2,7 @@
  "task": "T-20261201-JP-EVAL-GOLD",
  "sampled": 703,
  "annotated": 295,
- "generated_at": "2026-12-01T14:29:15",
+ "generated_at": "2026-12-01T14:59:33",
  "classes": {
   "标题": {
    "present": 286,
@@ -22,50 +22,50 @@
   },
   "机构": {
    "present": 269,
-   "absent_in_source": 22,
+   "absent_in_source": 23,
    "missing": 0,
-   "unknown": 4,
+   "unknown": 3,
    "positive": 269,
    "short_of_60": 0
   },
   "期刊": {
-   "present": 254,
-   "absent_in_source": 24,
+   "present": 255,
+   "absent_in_source": 23,
    "missing": 0,
    "unknown": 17,
-   "positive": 254,
+   "positive": 255,
    "short_of_60": 0
   },
   "出版年": {
-   "present": 242,
-   "absent_in_source": 32,
+   "present": 241,
+   "absent_in_source": 31,
    "missing": 0,
-   "unknown": 21,
-   "positive": 242,
+   "unknown": 23,
+   "positive": 241,
    "short_of_60": 0
   },
   "卷": {
-   "present": 190,
-   "absent_in_source": 81,
+   "present": 189,
+   "absent_in_source": 80,
    "missing": 0,
-   "unknown": 24,
-   "positive": 190,
+   "unknown": 26,
+   "positive": 189,
    "short_of_60": 0
   },
   "期": {
    "present": 176,
-   "absent_in_source": 88,
+   "absent_in_source": 87,
    "missing": 0,
-   "unknown": 31,
+   "unknown": 32,
    "positive": 176,
    "short_of_60": 0
   },
   "页码": {
-   "present": 266,
-   "absent_in_source": 23,
+   "present": 267,
+   "absent_in_source": 22,
    "missing": 0,
    "unknown": 6,
-   "positive": 266,
+   "positive": 267,
    "short_of_60": 0
   },
   "关键词": {
@@ -93,11 +93,11 @@
    "short_of_60": 0
   },
   "引文句": {
-   "present": 236,
-   "absent_in_source": 58,
+   "present": 238,
+   "absent_in_source": 56,
    "missing": 0,
    "unknown": 1,
-   "positive": 236,
+   "positive": 238,
    "short_of_60": 0
   },
   "参考文献": {
@@ -125,11 +125,11 @@
    "short_of_60": 0
   },
   "数据集": {
-   "present": 69,
-   "absent_in_source": 225,
+   "present": 70,
+   "absent_in_source": 224,
    "missing": 0,
    "unknown": 1,
-   "positive": 69,
+   "positive": 70,
    "short_of_60": 0
   }
  }
