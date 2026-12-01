@@ -33,6 +33,55 @@ JOURNAL_VOL_ANY = re.compile(u"(\\d{1,3})\\s*[巻卷]")
 JOURNAL_VOL_TAIL = re.compile(u"(\\d{1,3})\\s*[巻卷]\\s*$")
 # 页码被抽成年份区间: '2015-2016'
 YEAR_SPAN = re.compile(r"^(19|20)\d{2}\s*[\-\u2013]\s*(19|20)\d{2}$")
+# 目录名末段的首页码: '00485_gee_53_8_53_8_2036' -> 2036
+PID_TAIL = re.compile(r"_(\d{1,4})$")
+
+# 2026-12-01[T-20261201-JP-METRICS-FIX] 「年份形态」不等于错误: 化学/材料/年会予稿集
+# 的真页码本来就落在 2031—2055。是不是真页码不靠人工白名单, 用与 JP-PAGES-2 完全相同的
+# 两条独立证据判定(见 pages_provable)。
+#
+# 防退化「双判」闸门: 绝对上限(硬顶, 回退到修复前基线必红) + 相对上限(相对修复后实测, 防慢漂移)。
+# 原来只有「绝对上限 0.15」一个判据, 比修复前的 9.48% 还宽 1.6 倍 —— 规则改坏了也不红。
+GUARD = {
+    # 修复后实测 4/1392 = 0.0029; 修复前 9.48%
+    "volume_is_issue": {"abs": 0.020, "base": 0.0029, "k": 3.0},
+    # 净口径(扣掉原文可证)修复后 0/1990; 修复前 24 篇里 20 篇为伪
+    "pages_year_span": {"abs": 0.010, "base": 0.0, "k": 3.0},
+    # 修复后 850/1990 = 0.4271; 修复前 944/1990 = 0.4744
+    "cite_foot_both_empty": {"abs": 0.460, "base": 0.4271, "k": 1.05},
+}
+
+
+def guard_fail(name, rate, base=None):
+    """双判: 返回失败信息列表(空 = 通过)。纯函数, 单测可直接喂 0.0948 验证会红。"""
+    g = GUARD[name]
+    bad = []
+    if rate > g["abs"]:
+        bad.append(u"%s %.4f > 绝对上限 %.4f" % (name, rate, g["abs"]))
+    b = g["base"] if base is None else base
+    if b > 0 and rate > b * g["k"]:
+        bad.append(u"%s %.4f > 相对上限 %.4f (%.4f × %.2f)"
+                   % (name, rate, b * g["k"], b, g["k"]))
+    return bad
+
+
+def pages_provable(doc, der):
+    """年份形态的区间是否「原文可证为页码」——与 JP-PAGES-2 `verify_pages.provable()` 同口径。
+
+    ① 目录名末段的首页码(J-STAGE 文章首页, 与正文页脚独立产生) == derived.first;
+    ② derived.support >= 2(≥2 个物理页对同一 offset 同票), 排除「单页读数无从区分年号」。
+    """
+    if not der:
+        return False
+    m = PID_TAIL.search(doc)
+    if not m:
+        return False
+    try:
+        if int(der.get("first", -1)) != int(m.group(1)):
+            return False
+        return int(der.get("support") or 0) >= 2
+    except (TypeError, ValueError):
+        return False
 
 # 16 类实体的取值方式: scalar=dict.value, list=len>0, text=str.strip()
 CLASSES = (
@@ -121,21 +170,32 @@ def has_volume_proof(text, vol):
 
 
 def compute(items):
-    """items: [(doc, meta, page0_text)] -> 指标 dict(纯函数, 无 IO, 可单测)。"""
+    """items: [(doc, meta, page0_text[, pages_derived])] -> 指标 dict(纯函数, 无 IO, 可单测)。
+
+    第 4 元素可选(audit.issue.pages_derived), 供 pages 年份形态的「原文可证」判定。
+    """
     n = len(items)
     cls = {}
     for label, kind, key in CLASSES:
-        empty = sum(1 for _, m, _t in items if is_empty(m, kind, key))
+        empty = sum(1 for it in items if is_empty(it[1], kind, key))
         cls[label] = {"empty": empty, "nonempty": n - empty,
                       "rate": round((n - empty) / n, 4) if n else 0.0}
 
-    miss_v = sum(1 for _, m, _t in items if not sval(m, "volume"))
-    miss_i = sum(1 for _, m, _t in items if not sval(m, "issue"))
-    miss_both = sum(1 for _, m, _t in items
-                    if not sval(m, "volume") or not sval(m, "issue"))
+    miss_v = sum(1 for it in items if not sval(it[1], "volume"))
+    miss_i = sum(1 for it in items if not sval(it[1], "issue"))
+    miss_both = sum(1 for it in items
+                    if not sval(it[1], "volume") or not sval(it[1], "issue"))
 
     parseable = bad = proven = jres = jres_tail = 0
-    for doc, m, text in items:
+    # 全库口径(不再只在 bug 块里数): 刊名里还残留 N巻/卷 的篇数
+    jall = jall_tail = 0
+    for it in items:
+        doc, m = it[0], it[1]
+        jn = sval(m, "journal")
+        if JOURNAL_VOL_ANY.search(jn):
+            jall += 1
+        if JOURNAL_VOL_TAIL.search(jn):
+            jall_tail += 1
         pm = PID.match(doc)
         if not pm:
             continue
@@ -143,24 +203,29 @@ def compute(items):
         v = sval(m, "volume")
         if v and v != pm.group(3) and v == pm.group(4):
             bad += 1
-            jn = sval(m, "journal")
             if JOURNAL_VOL_ANY.search(jn):
                 jres += 1
             if JOURNAL_VOL_TAIL.search(jn):
                 jres_tail += 1
-            if has_volume_proof(text, pm.group(3)):
+            if has_volume_proof(it[2], pm.group(3)):
                 proven += 1
 
-    year_span = sum(1 for _, m, _t in items
-                    if YEAR_SPAN.match((sval(m, "pages") or "").replace(" ", "")))
-    auth_empty = sum(1 for _, m, _t in items
-                     if not (m.get("authors") or []) and (m.get("body") or "").strip())
-    cite_both = sum(1 for _, m, _t in items
-                    if not (m.get("citation_spans") or []) and not (m.get("footnote_refs") or []))
-    kw_empty_auto = sum(1 for _, m, _t in items
-                        if not (m.get("keywords") or []) and (m.get("keywords_auto") or []))
-    cite_ok = sum(1 for _, m, _t in items if m.get("citation_spans"))
-    foot_ok = sum(1 for _, m, _t in items if m.get("footnote_refs"))
+    year_span = pages_proven = 0
+    for it in items:
+        if YEAR_SPAN.match((sval(it[1], "pages") or "").replace(" ", "")):
+            year_span += 1
+            if pages_provable(it[0], it[3] if len(it) > 3 else None):
+                pages_proven += 1
+    year_net = year_span - pages_proven
+
+    auth_empty = sum(1 for it in items
+                     if not (it[1].get("authors") or []) and (it[1].get("body") or "").strip())
+    cite_both = sum(1 for it in items
+                    if not (it[1].get("citation_spans") or []) and not (it[1].get("footnote_refs") or []))
+    kw_empty_auto = sum(1 for it in items
+                        if not (it[1].get("keywords") or []) and (it[1].get("keywords_auto") or []))
+    cite_ok = sum(1 for it in items if it[1].get("citation_spans"))
+    foot_ok = sum(1 for it in items if it[1].get("footnote_refs"))
 
     def rate(x, d=None):
         d = n if d is None else d
@@ -172,15 +237,28 @@ def compute(items):
         "bugs": {
             "volume_is_issue": {
                 "docs": bad, "denom": parseable, "rate": rate(bad, parseable),
-                "journal_residue": jres, "journal_residue_tail": jres_tail,
+                # 2026-12-01[METRICS-FIX] 改名: 这两个数只在「把期当卷」的块内统计,
+                # 别当成全库残留(全库看 journal_vol_residue, 见下)。
+                "journal_residue_in_bug_block": jres,
+                "journal_residue_in_bug_block_tail": jres_tail,
                 "source_proven": proven,
+            },
+            "journal_vol_residue": {
+                "docs": jall, "denom": n, "rate": rate(jall),
+                "docs_tail": jall_tail, "rate_tail": rate(jall_tail),
             },
             "missing_volume_or_issue": {
                 "docs": miss_both, "denom": n, "rate": rate(miss_both),
             },
             "missing_volume": {"docs": miss_v, "denom": n, "rate": rate(miss_v)},
             "missing_issue": {"docs": miss_i, "denom": n, "rate": rate(miss_i)},
-            "pages_year_span": {"docs": year_span, "denom": n, "rate": rate(year_span)},
+            "pages_year_span": {
+                "docs": year_span, "denom": n, "rate": rate(year_span),
+                # 2026-12-01[METRICS-FIX] 扣减规则: docs_net = docs - source_proven,
+                # source_proven 由 pages_provable() 判定(文件名首页码 + offset 同票)
+                "source_proven": pages_proven,
+                "docs_net": year_net, "rate_net": rate(year_net),
+            },
             "authors_empty_body": {"docs": auth_empty, "denom": n, "rate": rate(auth_empty)},
             "cite_foot_both_empty": {"docs": cite_both, "denom": n, "rate": rate(cite_both)},
             "citation_nonempty": {"docs": cite_ok, "denom": n, "rate": rate(cite_ok)},
@@ -198,10 +276,23 @@ def collect(root=None, label=""):
                 meta = json.load(f)
         except Exception:
             continue
-        items.append((doc, meta, page0_text(root, rel, doc)))
+        items.append((doc, meta, page0_text(root, rel, doc),
+                      pages_derived(root, rel, doc)))
     out = compute(items)
     out["label"] = label
     return out
+
+
+def pages_derived(root, rel, doc):
+    """audit.issue.pages_derived(推导出的页区间证据); 缺失返回 None。"""
+    p = os.path.join(root or ROOT, rel, doc, "metadata_audit.json")
+    if not os.path.isfile(p):
+        return None
+    try:
+        with io.open(p, encoding="utf-8-sig") as f:
+            return ((json.load(f).get("issue") or {}).get("pages_derived")) or None
+    except Exception:
+        return None
 
 
 def render(res):
@@ -217,13 +308,19 @@ def render(res):
     b = res["bugs"]
     rows = (
         (u"把期当卷", b["volume_is_issue"]["docs"], b["volume_is_issue"]["denom"]),
-        (u"  其中 journal 残留 N巻", b["volume_is_issue"]["journal_residue"], b["volume_is_issue"]["docs"]),
-        (u"    (行尾残留)", b["volume_is_issue"]["journal_residue_tail"], b["volume_is_issue"]["docs"]),
+        (u"  其中 journal 残留 N巻",
+         b["volume_is_issue"]["journal_residue_in_bug_block"], b["volume_is_issue"]["docs"]),
+        (u"    (行尾残留)",
+         b["volume_is_issue"]["journal_residue_in_bug_block_tail"], b["volume_is_issue"]["docs"]),
         (u"  其中首页原文可证", b["volume_is_issue"]["source_proven"], b["volume_is_issue"]["docs"]),
+        (u"全库 journal 残留 N巻", b["journal_vol_residue"]["docs"], n),
+        (u"    (行尾残留)", b["journal_vol_residue"]["docs_tail"], n),
         (u"缺卷或缺期", b["missing_volume_or_issue"]["docs"], n),
         (u"缺卷", b["missing_volume"]["docs"], n),
         (u"缺期", b["missing_issue"]["docs"], n),
-        (u"pages 年份区间", b["pages_year_span"]["docs"], n),
+        (u"pages 年份区间(原始)", b["pages_year_span"]["docs"], n),
+        (u"    原文可证为页码", b["pages_year_span"]["source_proven"], b["pages_year_span"]["docs"]),
+        (u"    净(扣减后)", b["pages_year_span"]["docs_net"], n),
         (u"作者空且正文非空", b["authors_empty_body"]["docs"], n),
         (u"引文+脚注双空", b["cite_foot_both_empty"]["docs"], n),
         (u"引文句非空", b["citation_nonempty"]["docs"], n),
