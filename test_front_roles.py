@@ -111,9 +111,66 @@ class AffiliationRoleMarkTest(unittest.TestCase):
                   u"○長瀬 純太（信州大学） 技術フェロー 浅野 良晴（信州大学",
                   u"北海道東海大学芸術工学部建築学科 助教授・工修",
                   u"フエロー Ph.D 工博 中央大学理工学部特任教授",
-                  u"日本マクロエンジニアリング学会正会員"):
+                  u"日本マクロエンジニアリング学会正会員",
+                  # 2026-12-01[JP-AUTHORS-FIX] 扩表后的新形态也要自洽
+                  u"正会员 博（工） 東京海洋大学助教 海洋科学部",
+                  u"博（工） 信州大学准教授 工学部土木工学科",
+                  u"修（工）東日本旅客鉄道",
+                  u"学士 中央大学大学院 理工学研究科土木工学専攻",
+                  u"会員, 国立研究開発法人農業・食品産業技術総合研究機構"):
             self.assertTrue(has_jp_role_mark(s), s)
             self.assertFalse(has_jp_role_mark(clean_affiliation_text(s)), s)
+
+    def test_simplified_member_and_degree_abbr(self):
+        """简体「会员」与学位括号缩写（工单 §3 点名的 4 篇）。
+
+        00716 是简体论文, 机构行写「正会员 博（工） …」—— 繁体词表里的「正会員」匹配不到,
+        `博（工）` 也不等于词表里的全称「博士（工学）」, 于是两样都残留。
+        """
+        self.assertEqual(clean_affiliation_text(u"正会员 博（工） 東京海洋大学助教 海洋科学部"),
+                         u"東京海洋大学助教 海洋科学部")   # 00716
+        self.assertEqual(clean_affiliation_text(u"博（工） 信州大学准教授 工学部土木工学科"),
+                         u"信州大学准教授 工学部土木工学科")  # 02344
+        self.assertEqual(clean_affiliation_text(u"修（工）東日本旅客鉄道"),
+                         u"東日本旅客鉄道")                  # 00856
+        self.assertEqual(clean_affiliation_text(u"博（農）九州大学大学院助教 農学研究院付属水産研究所"),
+                         u"九州大学大学院助教 農学研究院付属水産研究所")
+        # 半角括号形态在 affiliations_normalized 里(01991 的「正会員 博(工) …」)
+        self.assertEqual(clean_affiliation_text(u"正会員 博(工) 徳島大学大学院教授"),
+                         u"徳島大学大学院教授")
+
+    def test_degree_abbr_truncated_right_paren(self):
+        """01305 的右括号被 OCR 截掉: 「主任研究員 博士(工学」也要剥净。
+
+        右括号可选只放宽给「博」; 若对「学」也放宽, 「大学（工学部）」会被「学（工」
+        吃掉半截 —— 下面两条是那对反例。
+        """
+        self.assertEqual(clean_affiliation_text(u"鹿島建設技術研究所, 主任研究員 博士(工学"),
+                         u"鹿島建設技術研究所, 主任研究員")
+        self.assertEqual(clean_affiliation_text(u"東京大学大学院工学系研究科"),
+                         u"東京大学大学院工学系研究科")
+        self.assertEqual(clean_affiliation_text(u"日本大学（工学部）建築学科"),
+                         u"日本大学（工学部）建築学科")
+
+    def test_bare_degree_right_boundary(self):
+        """裸「学士/修士/博士」: 后跟空白或标点才是身份标记, 后跟「課程/後期」是课程名。"""
+        self.assertEqual(clean_affiliation_text(u"学士 中央大学大学院 理工学研究科土木工学専攻"),
+                         u"中央大学大学院 理工学研究科土木工学専攻")     # 00766
+        for s in (u"京都大学大学院工学研究科建築学専攻 博士課程",
+                  u"理工学研究科博士後期課程 物質工学専攻",
+                  u"宇宙工学専攻修士課程修了(現 川崎重工業株式会社)"):
+            self.assertEqual(clean_affiliation_text(s), s)
+            self.assertFalse(has_jp_role_mark(s))
+        # 作者名里带「博」+ 括号机构, 不是学位标记(00235 属作者行误入, 另案)
+        self.assertEqual(clean_affiliation_text(u"吉野 博（東北大学）"), u"吉野 博（東北大学）")
+
+    def test_table_and_polite_sentence_are_fake(self):
+        """两类"整条不是机构"的漏网: OCR 表格块、讲体句(01868 / 01206)。"""
+        self.assertTrue(is_fake_affiliation(u"<table><tr><td>事務局</td><td>電話番号</td></tr>"))
+        self.assertTrue(is_fake_affiliation(
+            u"Tony 君は医学物理の修士を取り，現在，研究を続けています。現在の所属は下記のとおりです。"))
+        self.assertFalse(is_fake_affiliation(u"東京海洋大学助教 海洋科学部"))
+        self.assertFalse(is_fake_affiliation(u"国立研究開発法人農業・食品産業技術総合研究機構"))
 
     def test_submission_rule_sentence_is_fake_affiliation(self):
         # 02467: 投稿资格说明被当成机构, 属「整条其实是正文」第③类
