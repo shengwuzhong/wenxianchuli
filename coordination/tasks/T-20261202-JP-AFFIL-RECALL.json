@@ -10,10 +10,12 @@
   "metapy/common.py",
   "test_front_roles.py",
   "golden/main/",
-  "coordination/tasks/T-20261202-JP-AFFIL-RECALL/"
+  "coordination/tasks/T-20261202-JP-AFFIL-RECALL/",
+  "coordination/audit/",
+  "coordination/eval/"
  ],
  "base_commit": "1165344",
- "branch": "",
+ "branch": "agent/workbuddy/T-20261202-JP-AFFIL-RECALL",
  "created_at": "2026-12-01T08:58:11+00:00",
  "depends_on": [],
  "forbidden": [

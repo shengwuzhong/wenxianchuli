@@ -103,8 +103,8 @@
    }
   ],
   "affiliations": [
-   "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan",
-   "東京大学大学院理学系研究科地球惑星科学専攻, 〒113-0033 東京都文京区本郷 7-3-1"
+   "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo",
+   "東京大学大学院理学系研究科地球惑星科学専攻"
   ],
   "abstract": {
    "value": null,
@@ -801,8 +801,8 @@
    "ambiguous": 0
   },
   "affiliations_normalized": [
-   "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo, Japan",
-   "東京大学大学院理学系研究科地球惑星科学専攻, 東京都文京区本郷 7-3-1"
+   "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo",
+   "東京大学大学院理学系研究科地球惑星科学専攻"
   ],
   "keywords_normalized": [
    "SEM",
@@ -818,6 +818,6 @@
  },
  "rebased_at": "2026-11-26",
  "rebased_note": "T-20261126-GOLDEN-REBASE: abstract,keywords,body,keywords_normalized,normalized_body",
- "patched_at": "2026-12-01 17:12",
- "patch_note": "T-20261202-JP-KW-RECALL: 补原文关键词落位(keywords 空→英文原表; 推定词退场)"
+ "patched_at": "2026-12-01 17:48",
+ "patch_note": "T-20261202-JP-AFFIL-RECALL: 机构补齐(<sup>＊</sup>标记的脚注机构行) —— 该篇原文 3 个单位此前全空"
 }

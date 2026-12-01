@@ -1,0 +1,1795 @@
+[
+ {
+  "zone": "A",
+  "doc": "00006_jasvet_33_1_33_17",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "NPO 法人ロッコ, 〒104-0061 東京都中央区銀座 6 丁目 13 番 16 号 銀座 wall ビル UCF5",
+    "present": true,
+    "line": [
+     "Text",
+     "NPO 法人ロッコ, 〒104-0061 東京都中央区銀座 6 丁目 13 番 16 号 銀座 wall ビル UCF5 階"
+    ]
+   },
+   {
+    "gold": "職業能力開発総合大学校, 能力開発院, 情報通信ユニット, 〒187-0035 東京都小平市小川西町 2-32-1",
+    "present": true,
+    "line": [
+     "Text",
+     "職業能力開発総合大学校, 能力開発院, 情報通信ユニット"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00010_arepj_53_0_53_199",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "法政大学",
+    "present": true,
+    "line": [
+     "Text",
+     "企画・司会・指定討論者 藤 田 哲 也 (法 政 大 学）"
+    ]
+   },
+   {
+    "gold": "東京大学",
+    "present": true,
+    "line": [
+     "Text",
+     "話題提供者 市 川 伸 一 (東 京 大 学）"
+    ]
+   },
+   {
+    "gold": "久留米大学",
+    "present": true,
+    "line": [
+     "Text",
+     "安 永 悟 (久 留 米 大 学）"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "大阪府教育センター科学教育部（558-0011 大阪市住吉区苅田 4-13-23）",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Katsuhiro YAMAMOTO 大阪府教育センター科学教育部 主任研究員工学修士。"
+    ]
+   },
+   {
+    "gold": "美原町立さつき野小学校",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Seiichi NAKAI 美原町立さつき野小学校 教頭 農学修士。"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00049_jsoft_28_6_28_952",
+  "class": "partial",
+  "hits": [
+   {
+    "gold": "筑波大学図書館情報学系",
+    "present": false,
+    "line": null
+   },
+   {
+    "gold": "筑波大学大学院図書館情報メディア研究科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "＊2 筑波大学大学院図書館情報メディア研究科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00057_jjca1963_43_2_43_2_AP3",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "国土地理院",
+    "present": true,
+    "line": [
+     "Page-footer",
+     "国土地理院（東京） V0.2 2004.10.24 編成"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "産総研 太陽光発電研究センター",
+    "present": true,
+    "line": [
+     "Text",
+     "<sup>○</sup>金 江玟、反保 衆志、柴田 肇、松原 浩司、仁木 栄 (産総研 太陽光発電研究センター)<sup>○</sup>Kang Min Kim, Hitoshi Tampo, Hajime Shibat"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00064_chiikiigaku_31_6_31_27",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "野村内科クリニック",
+    "present": true,
+    "line": [
+     "Text",
+     "野村内科クリニック 院長 野村良彦"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00084_jsis_2010_611_2010_611_157",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "西南学院大学商学部",
+    "present": true,
+    "line": [
+     "Text",
+     "（筆者は西南学院大学商学部教授)"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00095_scej_2007f_0_2007f_0_873",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "早大理工",
+    "present": true,
+    "line": [
+     "Section-header",
+     "(早大理工)○(学)井上義之*・(正)小川武人・(正)酒井 清孝"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00102_jes_13_3_13_3_93",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Equine Research Institute, Japan Racing Association",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{1} $Equine Research Institute, Japan Racing Association, 321–4, Tokami-cho, Utsunomiya, Tochigi 320-0856,"
+    ]
+   },
+   {
+    "gold": "Education Center of Japan Farriers Association",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{2} $Education Center of Japan Farriers Association, 1829–2, Tsuruta-cho, Utsunomiya, Tochigi 320-0851, Jap"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "滋賀県立大",
+    "present": true,
+    "line": [
+     "Text",
+     "正 堀 琢磨 (滋賀県立大) ○正 西岡 靖貴 (滋賀県立大)"
+    ]
+   },
+   {
+    "gold": "滋賀県立大",
+    "present": true,
+    "line": [
+     "Text",
+     "正 堀 琢磨 (滋賀県立大) ○正 西岡 靖貴 (滋賀県立大)"
+    ]
+   },
+   {
+    "gold": "滋賀県立大",
+    "present": true,
+    "line": [
+     "Text",
+     "正 堀 琢磨 (滋賀県立大) ○正 西岡 靖貴 (滋賀県立大)"
+    ]
+   },
+   {
+    "gold": "滋賀県立大",
+    "present": true,
+    "line": [
+     "Text",
+     "正 堀 琢磨 (滋賀県立大) ○正 西岡 靖貴 (滋賀県立大)"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00133_dentalradiology_48_4_48_4_61",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "日本大学歯学部放射線学教室",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Received December 27, 2007, revision accepted December 1, 2008. 著者所属：日本大学歯学部放射線学教室，総合歯学研究所高度先端医療研究部門，  ^{1} 放射"
+    ]
+   },
+   {
+    "gold": "総合歯学研究所高度先端医療研究部門",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Received December 27, 2007, revision accepted December 1, 2008. 著者所属：日本大学歯学部放射線学教室，総合歯学研究所高度先端医療研究部門，  ^{1} 放射"
+    ]
+   },
+   {
+    "gold": "放射線医学総合研究所重粒子医科学センター医学物理部",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Received December 27, 2007, revision accepted December 1, 2008. 著者所属：日本大学歯学部放射線学教室，総合歯学研究所高度先端医療研究部門，  ^{1} 放射"
+    ]
+   },
+   {
+    "gold": "鶴見大学歯学部附属病院画像検査部",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Received December 27, 2007, revision accepted December 1, 2008. 著者所属：日本大学歯学部放射線学教室，総合歯学研究所高度先端医療研究部門，  ^{1} 放射"
+    ]
+   },
+   {
+    "gold": "鶴見大学歯学部歯科放射線学講座",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Received December 27, 2007, revision accepted December 1, 2008. 著者所属：日本大学歯学部放射線学教室，総合歯学研究所高度先端医療研究部門，  ^{1} 放射"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00150_circj_82_2_82_CJ-66-0148",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Department of Cardiology, Nagoya University Graduate School ",
+    "present": true,
+    "line": [
+     "Text",
+     "Mailing address: Toyoaki Murohara, MD, PhD, Department of Cardiology, Nagoya University Graduate School of Med"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "スズキ (株)",
+    "present": true,
+    "line": [
+     "Text",
+     "〔杉本 光浩 スズキ (株)〕"
+    ]
+   },
+   {
+    "gold": "三菱重工業 (株)",
+    "present": true,
+    "line": [
+     "Text",
+     "〔福泉 靖史 三菱重工業 (株)〕"
+    ]
+   },
+   {
+    "gold": "（株）IPA",
+    "present": true,
+    "line": [
+     "Text",
+     "〔島内 智毅 （株） IPA〕"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00165_jjsre_32_5_32_KJ00006628872",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "木村内科・呼吸器科医院",
+    "present": true,
+    "line": [
+     "Footnote",
+     "1木村内科·呼吸器科医院."
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00179_fpj_130_5_130_5_362",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "福岡大学 理学部 地球圏科学科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "<sup>1）</sup>福岡大学 理学部　地球圏科学科，<sup>2）</sup>福岡大学大学院 地球圏科学専攻（〒814-0180 福岡市城南区七隈 8-19-1）"
+    ]
+   },
+   {
+    "gold": "福岡大学大学院 地球圏科学専攻",
+    "present": true,
+    "line": [
+     "Footnote",
+     "<sup>1）</sup>福岡大学 理学部　地球圏科学科，<sup>2）</sup>福岡大学大学院 地球圏科学専攻（〒814-0180 福岡市城南区七隈 8-19-1）"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00185_circj_79_9_79_CJ-15-0811",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Second Department of Internal Medicine, School of Medicine, ",
+    "present": true,
+    "line": [
+     "Footnote",
+     "The opinions expressed in this article are not necessarily those of the editors or of the Japanese Circulation"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00214_jjrt_66_11_66_11_1485",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "科学技術振興機構さきがけ",
+    "present": true,
+    "line": [
+     "Text",
+     "1) 科学技術振興機構さきがけ"
+    ]
+   },
+   {
+    "gold": "ユトレヒト大学理論疫学",
+    "present": true,
+    "line": [
+     "Text",
+     "2) ユトレヒト大学理論疫学"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00228_sanjigen_12_0_12_181",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "長崎大学工学部",
+    "present": true,
+    "line": [
+     "Text",
+     "Ryutaro Takahashi $ ^{\\dagger} $, Makoto Fujimura $ ^{1} $  $ ^{\\dagger} $, Hideo Kuroda $ ^{\\ddagger} $, Hiro"
+    ]
+   },
+   {
+    "gold": "長崎大学大学院",
+    "present": true,
+    "line": [
+     "Text",
+     "Ryutaro Takahashi $ ^{\\dagger} $, Makoto Fujimura $ ^{1} $  $ ^{\\dagger} $, Hideo Kuroda $ ^{\\ddagger} $, Hiro"
+    ]
+   },
+   {
+    "gold": "すずき矯正歯科",
+    "present": true,
+    "line": [
+     "Text",
+     "* すずき矯正歯科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00461_jssst_35_4_35_44",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "南山大学国際教養学部",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Atsushi Yoshida, 南山大学国際教養学部, Faculty of Global Liberal Studies, Nanzan University."
+    ]
+   },
+   {
+    "gold": "和歌山大学システム工学部",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Naoki Fukuyasu, 和歌山大学システム工学部, Faculty of Systems Engineering, Wakayama University."
+    ]
+   },
+   {
+    "gold": "岡山大学大学院自然科学研究科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Akito Monden, 岡山大学大学院自然科学研究科, Grad-uate School of Natural Science and Technology,Okayama University."
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Graduate School of Science and Technology, Tokyo University ",
+    "present": true,
+    "line": [
+     "Footnote",
+     "The authors are with the Graduate School of Science and Technology, Tokyo University of Science, Noda-shi, 278"
+    ]
+   },
+   {
+    "gold": "NTT DOCOMO, INC.",
+    "present": true,
+    "line": [
+     "Footnote",
+     "The author is with NTT DOCOMO, INC., Yokosuka-shi, 239-8536 Japan."
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "北陸先端大",
+    "present": true,
+    "line": [
+     "Text",
+     "北陸先端大 D. W. Jung, J. P. Noh, A. Z. M. Touhidul Islam, 信雄大塚"
+    ]
+   },
+   {
+    "gold": "JAIST",
+    "present": true,
+    "line": [
+     "Text",
+     "JAIST D. W. Jung, J. P. Noh, A. Z. M. Touhidul Islam, N. Otsuka"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00492_circj_73_8_73_CJ-08-1146",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Department of Cardiovascular Medicine, Graduate School of Me",
+    "present": true,
+    "line": [
+     "Footnote",
+     "(Received December 12, 2008; revised manuscript received March 31, 2009; accepted April 2, 2009; released onli"
+    ]
+   },
+   {
+    "gold": "Health Care Center, Kumamoto University",
+    "present": true,
+    "line": [
+     "Footnote",
+     "(Received December 12, 2008; revised manuscript received March 31, 2009; accepted April 2, 2009; released onli"
+    ]
+   },
+   {
+    "gold": "Division of Cardiology, Kumamoto Central Hospital",
+    "present": true,
+    "line": [
+     "Footnote",
+     "(Received December 12, 2008; revised manuscript received March 31, 2009; accepted April 2, 2009; released onli"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00526_jjrs_9_2_9_09020093",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "山形県立新庄病院内科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "$ ^{a} $ 山形県立新庄病院内科"
+    ]
+   },
+   {
+    "gold": "山形大学医学部内科学第一（循環・呼吸・腎臟内科学）講座",
+    "present": true,
+    "line": [
+     "Footnote",
+     "$ ^{b} $山形大学医学部内科学第一（循環・呼吸・腎臟内科学）"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00528_ssi_4_1_4_1",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "山梨英和大学",
+    "present": true,
+    "line": [
+     "Text",
+     "山梨英和大学　　後 藤 晶"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00530_jtsjs_133_0_133_43",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "京都教育大学附属桃山中学校",
+    "present": true,
+    "line": [
+     "Text",
+     "京都教育大学附属桃山中学校 松本圭祐"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00536_let_57_0_57_1",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Kwansei Gakuin University",
+    "present": true,
+    "line": [
+     "Text",
+     "Kwansei Gakuin University and LX learning (cf. Sharwood Smith & Truscott, 2014). Although the majority of prev"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00548_jjloa2008_2008_19_2008_19_28",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "イーライン矯正歯科",
+    "present": true,
+    "line": [
+     "Text",
+     "イーライン矯正歯科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00563_ibk_66_3_66_1115",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Taisho University",
+    "present": true,
+    "line": [
+     "Text",
+     "(Associate Professor, Taisho University)"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00572_jkg_53_5_53_KJ00000980098",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "アクセンチュア(株) 官公庁本部",
+    "present": true,
+    "line": [
+     "Footnote",
+     "* すぎやま けん アクセンチュア(株) 官公庁本部"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00600_cha1953_2004_97_2004_97_1",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "長崎県総合農林試験場東彼杵茶業支場",
+    "present": true,
+    "line": [
+     "Text",
+     "長崎県総合農林試験場東彼杵茶業支場*"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00606_jsmeted_2005_0_2005_53",
+  "class": "ocr_miss",
+  "hits": [
+   {
+    "gold": "産業技術総合研究所（産総研）",
+    "present": false,
+    "line": null
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00612_aijjse_68B_0_68B_207",
+  "class": "ocr_miss",
+  "hits": [
+   {
+    "gold": "武蔵野大学大学院工学研究科",
+    "present": false,
+    "line": null
+   },
+   {
+    "gold": "岐阜工業高等専門学校 建築学科",
+    "present": false,
+    "line": null
+   },
+   {
+    "gold": "徳山工業高等専門学校",
+    "present": false,
+    "line": null
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00623_ihj_59_6_59_17-563",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Department of Cardiovascular Medicine, National Cerebral and",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Cardiovascular Medicine, National Cerebral and Cardiovascular Center, Suita,"
+    ]
+   },
+   {
+    "gold": "Department of Advanced Cardiovascular Medicine, Kumamoto Uni",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Cardiovascular Medicine, National Cerebral and Cardiovascular Center, Suita,"
+    ]
+   },
+   {
+    "gold": "Department of Pediatric Cardiology, National Cerebral and Ca",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Cardiovascular Medicine, National Cerebral and Cardiovascular Center, Suita,"
+    ]
+   },
+   {
+    "gold": "Department of Cardiac Surgery, National Cerebral and Cardiov",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Cardiovascular Medicine, National Cerebral and Cardiovascular Center, Suita,"
+    ]
+   },
+   {
+    "gold": "Department of Anesthesiology, National Cerebral and Cardiova",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Cardiovascular Medicine, National Cerebral and Cardiovascular Center, Suita,"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00796_jjrs_10_3_10_10030229",
+  "class": "partial",
+  "hits": [
+   {
+    "gold": "国立病院機構大牟田病院呼吸器内科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "$ ^{a} $国立病院機構大牟田病院呼吸器内科"
+    ]
+   },
+   {
+    "gold": "国立病院機構大牟田病院検査科",
+    "present": false,
+    "line": null
+   },
+   {
+    "gold": "国際医療福祉大学福岡保健医療学部医学検査学科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "$ ^{c} $国際医療福祉大学福岡保健医療学部医学検査学科"
+    ]
+   },
+   {
+    "gold": "福岡山王病院呼吸器内科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "$ ^{d} $福岡山王病院呼吸器内科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00811_pacjpa_73_0_73_WS092",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "駒澤大学",
+    "present": true,
+    "line": [
+     "Table",
+     "<table><tr><td>企画者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td>司会者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td"
+    ]
+   },
+   {
+    "gold": "浜松医科大学",
+    "present": true,
+    "line": [
+     "Table",
+     "<table><tr><td>企画者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td>司会者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td"
+    ]
+   },
+   {
+    "gold": "神戸学院大学",
+    "present": true,
+    "line": [
+     "Table",
+     "<table><tr><td>企画者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td>司会者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td"
+    ]
+   },
+   {
+    "gold": "中部大学",
+    "present": true,
+    "line": [
+     "Table",
+     "<table><tr><td>企画者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td>司会者</td><td>駒澤大学</td><td>有光 興記</td></tr><tr><td"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00837_jjsps_45_3_45_KJ00005746292",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "兵庫県立こども病院外科",
+    "present": true,
+    "line": [
+     "Text",
+     "兵庫県立こども病院外科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00850_tits_26_1_26_1_3",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "帝京大学SIRC",
+    "present": true,
+    "line": [
+     "Text",
+     "帝京大学SIRC客員教授"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "00878_ibra_1_3_1_3_31",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Hope Worldwide Pakistan",
+    "present": true,
+    "line": [
+     "Text",
+     "Hope Worldwide Pakistan"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01167_timestudies_7_0_7_21",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "立命館大学産業社会学部",
+    "present": true,
+    "line": [
+     "Text",
+     "立命館大学産業社会学部"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01178_jcul_78_0_78_1231",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "関西学院大学図書館利用サービス課",
+    "present": true,
+    "line": [
+     "Text",
+     "<2006.8.29 受理 うおずみ えいこ 関西学院大学図書館利用サービス課主任, 関西学院大学非常勤講師 こじま せいこ 国際大学松下図書・情報センター図書館職員> UOZUMI, Eiko KOJIMA, Seik"
+    ]
+   },
+   {
+    "gold": "関西学院大学非常勤講師",
+    "present": true,
+    "line": [
+     "Text",
+     "<2006.8.29 受理 うおずみ えいこ 関西学院大学図書館利用サービス課主任, 関西学院大学非常勤講師 こじま せいこ 国際大学松下図書・情報センター図書館職員> UOZUMI, Eiko KOJIMA, Seik"
+    ]
+   },
+   {
+    "gold": "国際大学松下図書・情報センター",
+    "present": true,
+    "line": [
+     "Text",
+     "<2006.8.29 受理 うおずみ えいこ 関西学院大学図書館利用サービス課主任, 関西学院大学非常勤講師 こじま せいこ 国際大学松下図書・情報センター図書館職員> UOZUMI, Eiko KOJIMA, Seik"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01197_kobunshi_73_4_73_141",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "産業技術総合研究所細胞分子工学研究部門",
+    "present": true,
+    "line": [
+     "Text",
+     "産業技術総合研究所細胞分子工学研究部門［305-8566］つくば市東1-1-1つくば中央第6研究グループ長，博士（農学）専門は糖鎖工学"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01242_jssst_35_1_35_1_86",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "東京大学生産技術研究所",
+    "present": true,
+    "line": [
+     "Footnote",
+     "KDD2017 Conference Report.Daisaku Yokoyama, 東京大学生産技術研究所, Instituteof Industrial Science, The University of Tok"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01245_ieejpes_132_2_132_2_163",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "（財）電力中央研究所 電力技術研究所",
+    "present": true,
+    "line": [
+     "Footnote",
+     "∗（財）電力中央研究所 電力技術研究所〒 240-0196 横須賀市長坂 2-6-1Electric Power Engineering Reseach Lab., CRIEPI2-6-1, Nagasaka, Yoko"
+    ]
+   },
+   {
+    "gold": "（財）電力中央研究所 システム技術研究所",
+    "present": true,
+    "line": [
+     "Footnote",
+     "∗∗ （財）電力中央研究所 システム技術研究所〒 201-8511 狛江市岩戸北 2-11-1System Engineering Reseach Lab., CRIEPI2-11-1, Iwado-kita, Koma"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01258_kakyoshi_49_11_49_KJ00003522947",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "岡崎国立共同研究機構 計算科学研究センター",
+    "present": true,
+    "line": [
+     "Text",
+     "岡崎国立共同研究機構 計算科学研究センター 教授"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01282_jsms_66_9_66_682",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Ritsumeikan Univ., Nojihigashi, Kusatsu, 525-8577 Japan",
+    "present": true,
+    "line": [
+     "Footnote",
+     "* Graduate Student, Ritsumeikan Univ., Nojihigashi, Kusatsu, 525-8577 Japan"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01290_jssst_27_1_27_1_1_37",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "電気通信大学大学院情報システム学研究科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Toshiki Sato, Haruko Mamiya, Hideki Koike, 電 気通信大学大学院情報システム学研究科, Dept. ofInformation Systems, The University o"
+    ]
+   },
+   {
+    "gold": "科学技術振興機構",
+    "present": true,
+    "line": [
+     "Footnote",
+     "Kentaro Fukuchi, 科学技術振興機構, Japan Science and Technology Agency."
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Kyoritsu University of Pharmacy, 1-5-30 Shiba-koen, Minato-k",
+    "present": true,
+    "line": [
+     "Text",
+     "Kyoritsu University of Pharmacy, 1-5-30 Shiba-koen, Minato-ku 105-8512, Japan"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01511_jscfw_14_0_14_35",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "新潟医療福祉大学博士課程",
+    "present": true,
+    "line": [
+     "Footnote",
+     "KIJIMA Keiko（新潟医療福祉大学博士課程）"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01536_ihj_62_5_62_21-054",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Department of Ultrasound, Zhongshan Hospital Xiamen Universi",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Ultrasound, Zhongshan Hospital Xiamen University, Xiamen, China,  $ {}^{2} $"
+    ]
+   },
+   {
+    "gold": "Department of Medicine, Fujian Medical University, Xiamen, C",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Ultrasound, Zhongshan Hospital Xiamen University, Xiamen, China,  $ {}^{2} $"
+    ]
+   },
+   {
+    "gold": "Center of Clinical Laboratory, Zhongshan Hospital Xiamen Uni",
+    "present": true,
+    "line": [
+     "Footnote",
+     "From the  $ {}^{1} $Department of Ultrasound, Zhongshan Hospital Xiamen University, Xiamen, China,  $ {}^{2} $"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01568_jcns_25_5_25_402",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "名古屋大学附属病院放射線科",
+    "present": true,
+    "line": [
+     "Text",
+     "名古屋大学附属病院放射線科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "東京厚生年金病院リハビリテーション室",
+    "present": true,
+    "line": [
+     "Text",
+     "2) 東京厚生年金病院リハビリテーション室"
+    ]
+   },
+   {
+    "gold": "介護老人保健施設シオン",
+    "present": true,
+    "line": [
+     "Text",
+     "1) 介護老人保健施設シオン"
+    ]
+   },
+   {
+    "gold": "信州大学医療技術短期大学部理学療法学科",
+    "present": true,
+    "line": [
+     "Text",
+     "3）信州大学医療技術短期大学部理学療法学科"
+    ]
+   },
+   {
+    "gold": "身体教育医学研究所",
+    "present": true,
+    "line": [
+     "Text",
+     "4) 身体教育医学研究所"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01716_sanyor_21_0_21_KJ00009782639",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "山陽学園大学総合人間学部言語文化学科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "<sup>1)</sup> 山陽学園大学総合人間学部言語文化学科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01723_jsmezairiki_2001_0_2001_575",
+  "class": "partial",
+  "hits": [
+   {
+    "gold": "北見工業大学",
+    "present": true,
+    "line": [
+     "Text",
+     "(5) 佐藤, 北見工業大学工学部, 卒業論文, シミュレーションによって形成した二次元多結晶体の幾何学的特徴の抽出, (2000)"
+    ]
+   },
+   {
+    "gold": "北見工業大学大学院",
+    "present": false,
+    "line": null
+   },
+   {
+    "gold": "（株）日東バイオン",
+    "present": true,
+    "line": [
+     "Text",
+     "佐藤 宗治 （北見工大学生，現 （株）日東バイオン）"
+    ]
+   },
+   {
+    "gold": "（株）熱源設備",
+    "present": true,
+    "line": [
+     "Text",
+     "渋谷 恒蔵 （北見工大学生，現 （株）熱源設備）"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01801_jjlawpsychology_19_1_19_67",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "立命館大学大学院文学研究科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "(1) 立命館大学大学院文学研究科責任帰属の観点からレビューがされている。ここでは、陪審研究も含め、責任帰属に関する先行研究は被害者非難に焦点が当てられており、それ以外は加害者に対する研究がほとんどであることを問題と指摘"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01805_phlebol_31_1_31_19-28",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "千葉県がんセンター脳神経外科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "千葉県がんセンター脳神経外科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "01827_jschn_33_0_33_33_106",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "北海道医療大学",
+    "present": true,
+    "line": [
+     "Footnote",
+     "北海道医療大学／Health Sciences University of Hokkaido"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02115_jieenermix_100_1_100_62",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "株式会社グリーン・エネルギー研究所",
+    "present": true,
+    "line": [
+     "Text",
+     "宿毛バイオマス発電所は，高知県の最西端に位置し愛媛県南予地域と隣接する高知県宿毛市の高知西南中核工業団地内に建設され，2015年1月に運転を開始した四国第一号の木質燃料専焼FIT発電所である。本発電事業を運営する株式会社"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02133_nmc_54_1_54_oa2013-0201",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Department of Neurosurgery, Faculty of Medicine, University ",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{1} $Department of Neurosurgery, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki;"
+    ]
+   },
+   {
+    "gold": "Department of Endovascular Neurosurgery, Toranomon Hospital",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{1} $Department of Neurosurgery, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki;"
+    ]
+   },
+   {
+    "gold": "Department of Neurosurgery, Graduate School of Medicine, Uni",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{1} $Department of Neurosurgery, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki;"
+    ]
+   },
+   {
+    "gold": "Department of Neurosurgery and Comprehensive Stroke Center, ",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{1} $Department of Neurosurgery, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki;"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02138_faruawpsj_57_8_57_777",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "大原薬品工業(株)",
+    "present": true,
+    "line": [
+     "Text",
+     "(大原薬品工業(株)リサーチャー)"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02153_sci_SCI25_0_SCI25_800",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "東京電機大学",
+    "present": true,
+    "line": [
+     "Text",
+     "ハイブリッド電気自動車 (Hybrid Electric Vehicle: HEV) は低燃費が特徴である。しかしHEVは複数のエネルギー源があることから効率よく走行していくためには適切な制御設計を行う必要がある。そこで"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02156_jjsre_23_3_23_KJ00001999161",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "兵庫県立成人病センター呼吸器外科",
+    "present": true,
+    "line": [
+     "Text",
+     "^{1} 兵庫県立成人病センター呼吸器外科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "上海侍好味之素食品（方）",
+    "present": true,
+    "line": [
+     "Text",
+     "〔喜古 典雄 上海侍好味之素食品（方）〕"
+    ]
+   },
+   {
+    "gold": "石川島播磨重工業 (株)",
+    "present": true,
+    "line": [
+     "Text",
+     "〔下川 泰輔 石川島播磨重工業 (株)〕"
+    ]
+   },
+   {
+    "gold": "（株） 石井鐵工所",
+    "present": true,
+    "line": [
+     "Text",
+     "〔河野 駿平 （株） 石井鐵工所〕"
+    ]
+   },
+   {
+    "gold": "明治乳業 (株)",
+    "present": true,
+    "line": [
+     "Text",
+     "〔豊田 活 明治乳業 (株)〕"
+    ]
+   },
+   {
+    "gold": "東燃化学（株）",
+    "present": true,
+    "line": [
+     "Text",
+     "化学プラントにおいても，環境保全のための環境汚染物質排出移動登録（PRTR）の本格施行や化学品・製品の安全のためにMSDSを最終顧客まで提示するなどの活動を行うと共に，設備事故防止を図り，住民の安全を確保していくための自"
+    ]
+   },
+   {
+    "gold": "（社）日本建設機械工業会",
+    "present": true,
+    "line": [
+     "Text",
+     "〔出浦 淑枝 （社）日本建設機械工業会〕"
+    ]
+   },
+   {
+    "gold": "東京農工大学",
+    "present": true,
+    "line": [
+     "Text",
+     "〔工藤 信之 東京農工大学〕"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02180_johokanri_45_11_45_11_798",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "日本政策投資銀行 シンガポール駐在員事務所",
+    "present": true,
+    "line": [
+     "Footnote",
+     "¹日本政策投資銀行 シンガポール駐在員事務所"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02184_ieiej_25_11_25_866",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "関西電力(株)地域共生・広報室都市再生プロジェクトチーム",
+    "present": true,
+    "line": [
+     "Footnote",
+     "* 関西電力(株)地域共生・広報室都市再生プロジェクトチーム"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02225_jasmin_2010s_0_2010s_0_3",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "PMI 日本支部",
+    "present": true,
+    "line": [
+     "Text",
+     "PMI 日本支部"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "02293_jse_43_3_43_201",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "札幌医科大学医学部細胞生理学講座",
+    "present": true,
+    "line": [
+     "Text",
+     "札幌医科大学医学部細胞生理学講座（〒060-8556　北海道札幌市中央区南1条西17丁目）＊は責任者を示す"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "2025S_0_2025S_15",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "(地独) 東京都立産業技術研究センター",
+    "present": true,
+    "line": [
+     "Text",
+     "(地独) 東京都立産業技術研究センター ○鈴木悠矢 西川康博"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "29_0_29_91",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "福島大学",
+    "present": true,
+    "line": [
+     "Text",
+     "○新垣 和 (福島大学)"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "38_0_38_78",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "京都大学",
+    "present": true,
+    "line": [
+     "Text",
+     "（*京都大学、**滋賀県立大学）"
+    ]
+   },
+   {
+    "gold": "滋賀県立大学",
+    "present": true,
+    "line": [
+     "Text",
+     "（*京都大学、**滋賀県立大学）"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "A",
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "山梨大学教育人間科学部生涯学習講座",
+    "present": true,
+    "line": [
+     "Text",
+     "山梨大学教育人間科学部生涯学習講座 教授"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "00383_jjws_90_6_90_415",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "大阪大学",
+    "present": true,
+    "line": [
+     "Text",
+     "溶接との出会いは，1974年に大阪大学工学部溶接工学科に入学したことから始まるが，そもそも溶接工学科を選んだ理由は，たまたまテレビで水中溶接が紹介されている番組を見て，面白そうだと思ったことと日本に唯一の学科であったとい"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "00419_jshwr_17_0_17_0_42",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "東北大学災害制御研究センター",
+    "present": true,
+    "line": [
+     "Text",
+     "○牛山素行(東北大学災害制御研究センター)"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "00458_jfeskouen_138_0_138_103",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "北海道大学（院）",
+    "present": true,
+    "line": [
+     "Text",
+     "実験での一方向凝固試料内の温度場を伝熱解析で再現するように、チル／試料間の熱伝達係数を試行錯誤法で決定した．熱伝達係数は鋳込み後の時間経過とともに減少し、また二元系合金では Si 組成の北海道大学（院） ○城澤広幸"
+    ]
+   },
+   {
+    "gold": "北海道大学工学研究科",
+    "present": true,
+    "line": [
+     "Text",
+     "北海道大学工学研究科 大笹憲一、成田敏夫北海道大学（院） ○城澤広幸"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "00629_ajps_9_4_9_317",
+  "class": "partial",
+  "hits": [
+   {
+    "gold": "オアシス歯科医院東刈谷（東海支部）",
+    "present": true,
+    "line": [
+     "Footnote",
+     "$ ^{a} $ オアシス歯科医院東刈谷（東海支部）"
+    ]
+   },
+   {
+    "gold": "愛知学院大学歯学部附属病院歯科技工部",
+    "present": false,
+    "line": null
+   },
+   {
+    "gold": "愛知学院大学歯学部有床義歯学講座",
+    "present": false,
+    "line": null
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "00658_haigan_47_4_47_4_327",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "愛知県がんセンター中央病院胸部外科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "1愛知県がんセンター中央病院胸部外科"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "00777_reccej_62_2_62_19",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "法政大学大学院政策創造研究科 福祉経営・政策創造",
+    "present": true,
+    "line": [
+     "Text",
+     "法政大学大学院政策創造研究科 福祉経営・政策創造竹腰 昌央"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "00930_ijoms_19_2_19_71",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Departments of Community Oral Health, and Oral Diagnostics, ",
+    "present": true,
+    "line": [
+     "Text",
+     "Departments of <sup>1</sup>Community Oral Health, and <sup>2</sup>Oral Diagnostics, Nihon University School of"
+    ]
+   },
+   {
+    "gold": "Nihon University Dental Hygiene School，School of Dentistry a",
+    "present": true,
+    "line": [
+     "Text",
+     "Departments of <sup>1</sup>Community Oral Health, and <sup>2</sup>Oral Diagnostics, Nihon University School of"
+    ]
+   },
+   {
+    "gold": "Kitahara Gakuin College of Dental Hygiene，Matsudo, Chiba 270",
+    "present": true,
+    "line": [
+     "Text",
+     "<sup>3</sup>Nihon University Dental Hygiene School，School of Dentistry at Matsudo, Matsudo, Chiba 271– 8587, J"
+    ]
+   },
+   {
+    "gold": "Division of Oral Function and Rehabilitation, Department of ",
+    "present": true,
+    "line": [
+     "Text",
+     "<sup>3</sup>Nihon University Dental Hygiene School，School of Dentistry at Matsudo, Matsudo, Chiba 271– 8587, J"
+    ]
+   },
+   {
+    "gold": "Department of Histology, Nihon University School of Dentistr",
+    "present": true,
+    "line": [
+     "Text",
+     "<sup>3</sup>Nihon University Dental Hygiene School，School of Dentistry at Matsudo, Matsudo, Chiba 271– 8587, J"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "01096_johokanri_45_9_45_9_613",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "ユサコ（株）マーケティングセンター",
+    "present": true,
+    "line": [
+     "Footnote",
+     "ユサコ（株）マーケティングセンター"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "01110_apg_69_2_69_201722",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "Department of Biology, Graduate School of Science, Kobe Univ",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{1} $Department of Biology, Graduate School of Science, Kobe University, 1-1 Rokkodai, Nada-ku, Kobe,"
+    ]
+   },
+   {
+    "gold": "Herbarium Bogoriense (BO), Botany Division, Research Center ",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{2} $Herbarium Bogoriense (BO), Botany Division, Research Center for Biology, Cibinong 16911, Indonesia."
+    ]
+   },
+   {
+    "gold": "Department of Biological Sciences, Faculty of Science, The U",
+    "present": true,
+    "line": [
+     "Text",
+     "$ ^{1} $Department of Biology, Graduate School of Science, Kobe University, 1-1 Rokkodai, Nada-ku, Kobe,"
+    ]
+   },
+   {
+    "gold": "Bio-Next Project, Okazaki Institute for Integrative Bioscien",
+    "present": true,
+    "line": [
+     "Text",
+     "Bunkyo-ku, Tokyo 113-0033, Japan;  $ ^{4} $Bio-Next Project, Okazaki Institute for Integrative Bioscience, Nat"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "01447_photogrst_74_6_74_290",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "光機能性材料研究室",
+    "present": true,
+    "line": [
+     "Footnote",
+     "*光機能性材料研究室　〒 258-0021　神奈川県足柄上郡開成町吉田島 2933-2"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "01907_jsr_74_3_74_469",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "兵庫県立大学",
+    "present": true,
+    "line": [
+     "Footnote",
+     "＊ 兵庫県立大学 phillip@hq.u-hyogo.ac.jp フィリップ・ヒューズ<sup>＊</sup>"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "01979_tak_46_4_46_KJ00005709359",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "近畿大学農学研究科",
+    "present": true,
+    "line": [
+     "Footnote",
+     "* 近畿大学農学研究科<sub>;</sub> D<sub>epar</sub>t<sub>men</sub>t <sub>o</sub>f E<sub>nv</sub>i<sub>ronmen</sub>t<sub>a"
+    ]
+   }
+  ]
+ },
+ {
+  "zone": "B",
+  "doc": "02562_jseejaarc_2009_0_2009_358",
+  "class": "rule_miss",
+  "hits": [
+   {
+    "gold": "鳥取大学教育センター",
+    "present": true,
+    "line": [
+     "Footnote",
+     "※1 鳥取大学教育センター"
+    ]
+   }
+  ]
+ }
+]

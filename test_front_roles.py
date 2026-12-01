@@ -190,3 +190,98 @@ class AffiliationRoleMarkTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AffilRecallFormsTest(unittest.TestCase):
+    """T-20261202-JP-AFFIL-RECALL: 四类「原文有机构但抽不出」的首页形态。
+
+    每条都来自实测文档(编号标在注释里), 断言到 affiliations 字段。
+    """
+
+    def setUp(self):
+        import json
+        import os
+        import shutil
+        import tempfile
+        self._json = json
+        self._os = os
+        self._shutil = shutil
+        self.tmp = tempfile.mkdtemp(prefix="affil_recall_")
+        self.doc = "doc_affil"
+        os.makedirs(os.path.join(self.tmp, self.doc, "unified"))
+
+    def tearDown(self):
+        self._shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def _page(self, blocks):
+        uni = [{"uid": "u0_%d" % i, "page": 1, "box": [60, y, 1100, y + 30],
+                "type": ty, "main_text": txt}
+               for i, (ty, y, txt) in enumerate(blocks)]
+        self._json.dump({"doc": self.doc, "page": 0, "w": 1200, "h": 1700,
+                         "in_ref": False, "unified": uni},
+                        open(self._os.path.join(self.tmp, self.doc, "unified", "page_0.json"),
+                             "w", encoding="utf-8"), ensure_ascii=False)
+
+    def _run(self):
+        from metapy import front
+        import io
+        import sys
+        buf, old = io.StringIO(), sys.stdout
+        sys.stdout = buf
+        try:
+            front.front_doc(self.doc, self.tmp)
+        finally:
+            sys.stdout = old
+        m = self._json.load(open(self._os.path.join(self.tmp, self.doc, "metadata.json"),
+                                 encoding="utf-8"))
+        return m.get("affiliations") or []
+
+    def test_html_sup_marker_footnote(self):
+        # 00796 形态: '<sup>1）</sup>福岡大学 理学部 地球圏科学科'
+        self._page([
+            ("Section-header", 100, u"海底堆積物の地球化学"),
+            ("Text", 200, u"〇山田 太郎"),
+            ("Footnote", 1500, u"<sup>1）</sup>福岡大学 理学部\u3000地球圏科学科"),
+        ])
+        self.assertIn(u"福岡大学 理学部 地球圏科学科", self._run())
+
+    def test_markerless_footnote_with_roman_name(self):
+        # 00032 形态: 'Katsuhiro YAMAMOTO 大阪府教育センター科学教育部 主任研究員'
+        self._page([
+            ("Section-header", 100, u"屋久島の河川の水質調査"),
+            ("Text", 200, u"山本 勝博*, 中井 精一"),
+            ("Footnote", 1500, u"Katsuhiro YAMAMOTO 大阪府教育センター科学教育部 主任研究員"),
+        ])
+        got = self._run()
+        self.assertTrue(any(u"大阪府教育センター" in x for x in got), got)
+        self.assertFalse(any(x.startswith(u"Katsuhiro") for x in got), got)
+
+    def test_parenthesized_affil_on_author_line_with_spaced_cjk(self):
+        # 00010 形态: '企画・司会・指定討論者 藤 田 哲 也 (法 政 大 学）'
+        self._page([
+            ("Section-header", 100, u"協同学習の対話"),
+            ("Text", 200, u"話題提供者 市 川 伸 一 (東 京 大 学）"),
+        ])
+        self.assertIn(u"東京大学", self._run())
+
+    def test_address_and_member_marks_are_stripped(self):
+        # 52_230302 形态: '東京大学大学院理学系研究科, 〒113-0033 東京都文京区本郷7-3-1'
+        self._page([
+            ("Section-header", 100, u"中性子回折による構造解析"),
+            ("Text", 200, u"○正 山田 太郎 (東京大学大学院理学系研究科)"),
+            ("Footnote", 1500, u"1) 東京大学大学院理学系研究科, 〒113-0033 東京都文京区本郷7-3-1"),
+        ])
+        got = self._run()
+        self.assertTrue(got)
+        self.assertFalse([x for x in got if u"〒" in x or u"正" == x[:1]], got)
+
+    def test_prose_sentence_is_not_an_affiliation(self):
+        # 02481 形态: 正文句子里的「高校」不能被当机构
+        self._page([
+            ("Section-header", 100, u"高校化学の生徒実験"),
+            ("Text", 200, u"山田 太郎"),
+            ("Footnote", 1500,
+             u"私たちは，高校化学指導要領の範囲のテーマをとりあげて，スモールスケールの生徒実験を"
+             u"開発している。さまざまなバリエーションがあるが，ここではいくつか代表的な例を示す。"),
+        ])
+        self.assertEqual(self._run(), [])

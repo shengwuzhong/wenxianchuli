@@ -474,6 +474,12 @@ def front_doc(doc, out_root):
     def _affil_marker_line(s):
         """机构脚注行归一化: LaTeX 上标 '$ ^{1)} $熊本…'(40_10569 实证) 与裸上标 '^{1)} 京都…'
         (43_10814 实证) 折成 '1) 熊本…' 再匹配 MARKER_LINE。返回 (marker, 机构文本) 或 None。"""
+        # 2026-12-01[T-20261202-JP-AFFIL-RECALL] HTML 上标标记 `<sup>1）</sup>福岡大学…` 归一成
+        # '1) 福岡大学…'。旧写法只认 LaTeX/裸上标, 这类行整条进不了 affil_notes
+        # (00796/01341/02091 等 31 处实证)。
+        _html = re.match(r"^\s*<\s*sup\s*>\s*([^<]{1,12}?)\s*<\s*/\s*sup\s*>\s*", s)
+        if _html and re.match(u"^[\\*†‡§\\d,，]+$", _html.group(1).strip().rstrip(u")）")):
+            s = _html.group(1).strip().rstrip(u")）") + ") " + s[_html.end():].strip()
         _latex = SUP_LATEX.match(s)
         if _latex:
             s = _latex.group(1).strip().rstrip(")") + ") " + s[_latex.end():].strip()
@@ -498,19 +504,60 @@ def front_doc(doc, out_root):
             return m3.group(1), m3.group(2).strip()
         return None
 
-    # 机构脚注收集: 保留对「普通 Footnote」的跨页过滤, 但机构标记行('* 東京大学…' / '$ ^{1)} $熊本…')即使在
-    # 跨页脚注块(cross_page.role='tail')里也应收录(日文综述机构常在跨页脚注, 52_230302/40_10569 实证)。
+    def _affil_nomarker(s):
+        """无编号的机构行(2026-12-01[T-20261202-JP-AFFIL-RECALL])。
+
+        日文期刊的脚注常把单位直接跟罗马拼音姓名写在一起:
+        'Katsuhiro YAMAMOTO 大阪府教育センター科学教育部 主任研究員工学修士。'(00032 实证);
+        也有 '著者所属：日本大学歯学部放射線学教室，…' 这类带前缀的。只在**行首姓名/前缀可剥离**
+        且剥离后仍含日文机构头词时收录, 英文脚注(致谢/版权/编辑声明)不进这条。
+        """
+        t = (s or "").strip()
+        if not t or len(t) > 160:
+            return None
+        t = re.sub(r"^\s*<\s*sup\s*>[^<]{0,12}<\s*/\s*sup\s*>\s*", "", t)
+        t = re.sub(u"^(?:著者所属|所属|連絡先|Authors?'?\\s+affiliations?)\\s*[:：]\\s*", "", t, flags=re.I)
+        t = re.sub(r"^[A-Z][A-Za-z.\-']*(?:\s+[A-Z][A-Za-z.\-']*)+\s+", "", t)
+        t = re.sub(u"^[\\*†‡§＊]\\s*", "", t)
+        t = t.strip(" ,，、·•")
+        if not t or len(t) > 140:
+            return None
+        if re.match(u"^(?:Received|Accepted|Revised|Corresponding|E-?mail|DOI|©)", t, re.I):
+            return None
+        # 章节号/带引号的标题不是机构('4.3 「図書館が媒介しうる本」の概要', 00074 实证)
+        if re.search(u"[「」『』]", t) or re.match(u"^\\d+(?:\.\\d+)+\\s", t):
+            return None
+        _mh = JP_AFFIL_HEAD.search(t) or _JP_AFFIL_EXTRA.search(t)
+        if not _mh:
+            return None
+        # 机构头词必须靠前: 正文句子里的「…高等学校…」常在 40 字之后(02481 实证:
+        # '私たちは，高校化学指導要領の範囲のテーマを…' 被当成机构)
+        if _mh.start() > 60 or len(t) > 120:
+            return None
+        # 整行是句子(多处句末标点)时不当机构
+        if len(re.findall(u"[。．]", t)) >= 2:
+            return None
+        return ("", t)
+
+    # 机构脚注收集: 保留对「普通 Footnote」的跨页过滤, 但机构标记行('* 東京大学…' / '$ ^{1)} $熊本…')
+    # 即使在跨页脚注块(cross_page.role='tail')里也应收录(日文综述机构常在跨页脚注, 52_230302/40_10569 实证)。
     for u in j0["unified"]:
         if u["type"] != "Footnote":
             continue
         if u.get("cross_page", {}).get("role") and not any(
                 (AFFIL_HEAD.search(ln) or JP_AFFIL_HEAD.search(ln) or _JP_AFFIL_EXTRA.search(ln))
-                and _affil_marker_line(ln.strip())
+                and (_affil_marker_line(ln.strip()) or _affil_nomarker(ln.strip()))
                 for ln in (u["main_text"] or "").split("\n")):
             continue
+        _prev = ""
         for ln in (u["main_text"] or "").split("\n"):
             s = ln.strip()
             hit = _affil_marker_line(s)
+            if not hit and not re.match(u"^(?:責任著者|著者連絡先|連絡先|Corresponding|Correspondence)",
+                                        _prev, re.I):
+                # '責任著者：〒…' 的下一行常是通讯地址(43_10814 实证), 不是署名机构
+                hit = _affil_nomarker(s)
+            _prev = s
             if not hit:
                 continue
             # (2026-11-26 T-20261126-AFFIL-MAP) 一行并列多机构('…薬剤部、$ ^{2} $ネットワーク管理室')
@@ -537,6 +584,67 @@ def front_doc(doc, out_root):
     authors = []
     affils_zone = []   # [{"markers": ["1"], "text": "東京大学…"}]  (2026-11-26: 由纯字符串改为带标记)
     affil_ambiguous = []   # 无法按编号定位、且区内机构不唯一的作者名(留空并留痕, 不瞎猜)
+    affil_paren = []   # (2026-12-01[T-20261202-JP-AFFIL-RECALL]) 作者行内括注机构
+
+    # 作者行内括注机构: '企画・司会・指定討論者 藤 田 哲 也 (法 政 大 学）' / '○新垣 和 (福島大学)' /
+    # '金 江玟、… (産総研 太陽光発電研究センター)'。日文常被 OCR 逐字空格化('法 政 大 学'),
+    # 判头词前先删空格; 括注里出现年月日/会员身份的是会务信息, 不是单位。
+    _PAREN_AFFIL = re.compile(u"[（(]([^（）()]{2,60})[）)]")
+
+    def _clean_affil_text(t):
+        """机构串清洗: 去 <sup>/LaTeX 上标/装饰星号, 压空白, 只对逐字空格的 CJK 去空格。
+
+        '法 政 大 学'(00010) 这类 OCR 逐字空格要还原成 '法政大学';
+        'Meiji University of Integrative Medicine, Kyoto' 的词间空格必须保留。
+        """
+        t = re.sub(r"<\s*sup\s*>[^<]{0,12}<\s*/\s*sup\s*>", "", t or "")
+        t = re.sub(r"\$\s*\^\{[^}]*\}\s*\$", "", t)
+        t = re.sub(r"\^\{[^}]*\}", "", t)
+        t = t.replace("$", "")
+        # 地址/会员身份不是机构名的一部分(验收要求: 机构串不含地址/会员标记)
+        t = re.sub(u"[（(][^（）()]{0,80}〒[^（）()]{0,120}[）)]", "", t)
+        t = re.sub(u"〒\\s*\\d{3}[-－]\\d{4}.*$", "", t)
+        t = re.sub(u"[（(]?\\s*〒.*$", "", t)
+        t = re.sub(u"(?:正会員|学生会員|非会員|上級会員|名誉会員|特別会員|ジュニア会員|シニア会員)", "", t)
+        t = re.sub(u"^[∗✱※＊\\*]+\\s*", "", t)
+        t = re.sub(u"^(?:当時|現在)[、,]\\s*", "", t)
+        # 英文机构的行内地址: 'Kubota Corporation, 64, Ishizukita-machi, …' → 截到门牌号
+        t = re.split(u",\\s*\\d", t)[0]
+        # 尾部 'City 606-8502, Japan.'
+        t = re.sub(u",\\s*[A-Za-z\\-. ]{0,24}\\s*\\d{3}[-－]\\d{4},\\s*Japan\\.?$", "", t)
+        t = re.sub(u",\\s*Japan\\.?$", "", t)
+        # 邮箱不是机构名(00180 'Nihon University, mochi@bit…' 实证)
+        t = re.sub(r",?\s*[^\s,，]*@[^\s,，]*", "", t)
+        t = re.sub(u"\\s*[（(]\\s*[)）]\\s*$", "", t)
+        t = re.sub(u"[\\s\u3000]+", " ", t).strip(" ,，、·•／/")
+        # 带引号的串是标题/正文引用, 不是机构名(00074 '4.3 「図書館…」の概要'、01076 实证)
+        if re.search(u"[「」『』]", t):
+            return ""
+        # 作者行(带括号单位)整行不是机构: '○長瀬 純太（信州大学） 浅野 良晴（信州大学'
+        # (00235 实证: 8 条作者行整串进了 affiliations)。括号里的单位由 _paren_affils 单独收。
+        if re.match(u"^(?:○|〇)?\\s*[^\\s（(]{1,12}\\s+[^\\s（(]{1,12}\\s*[（(]", t):
+            return ""
+        if re.fullmatch(u"(?:[\\u3040-\\u30ff\\u4e00-\\u9fff]\\s)+[\\u3040-\\u30ff\\u4e00-\\u9fff]", t):
+            t = re.sub(u"[\\s\u3000]", "", t)
+        return t
+
+    def _paren_affils(s):
+        out = []
+        for m in _PAREN_AFFIL.finditer(s):
+            inner = m.group(1).strip()
+            if not inner or re.search(u"[年月日]|会員|申込|締切|参加費", inner):
+                continue
+            # 括注后紧跟邮箱/「まで」的是联络方式, 不是单位
+            # (01076 实证: '…もしくは, 原(岐阜大学)まで:hara@info.gifu-u.ac.jp')
+            _tail = s[m.end():m.end() + 25]
+            if re.search(r"@|まで|迄|E-?mail", _tail, re.I):
+                continue
+            f = re.sub(u"[\\s\u3000]", "", inner)
+            if len(f) < 3:
+                continue
+            if JP_AFFIL_HEAD.search(f) or _JP_AFFIL_EXTRA.search(f):
+                out.append(_clean_affil_text(inner))
+        return out
 
     def _push_affil_line(s):
         """机构行入区: 先剥行首上标并拆行内多编号, 再逐段入库(带编号)。"""
@@ -593,7 +701,14 @@ def front_doc(doc, out_root):
         # 含'年/月/日'日期且被全角括号包裹, 非作者(5_55 实证)
         if re.search(u"[年月日]", s) and re.search(u"受付|改訂|受理|Received|Accepted|Revised|投稿", s):
             continue
+        _pa = _paren_affils(s)
         parsed = _parse_author_line(s, u, affil_notes)
+        if _pa:
+            for _t in _pa:
+                if _t not in affil_paren:
+                    affil_paren.append(_t)
+            if len(parsed) == 1 and not parsed[0].get("affiliation"):
+                parsed[0]["affiliation"] = _pa[0]
         # (2026-11-11 修复) en_side 判定须与 _parse_author_line 的 en_line 一致: 含 CJK 汉字即非英文侧,
         # 否则纯汉字日文名(古市真木雄)被误标 roman_source, 在第 281 行被全部过滤(5_55 实证)
         en_side = _hangul_ratio(s) < 0.2 and _japanese_ratio(s) < 0.1 \
@@ -628,6 +743,82 @@ def front_doc(doc, out_root):
                     out.append(n)
         return out
 
+    # (2026-12-01[T-20261202-JP-AFFIL-RECALL]) 首页跨区机构扫描。
+    # 有的刊把「1) 大阪府教育センター…」放在摘要之后(作者区之外), 有的把单位写在作者行尾的
+    # 括注里, 有的标题块被 OCR 合并成整页导致作者区的上下界全错(00063 实证: 题名块 box 覆盖
+    # 到 y=1100, 作者行 y=236 反而被判"在标题上方")。这里按**行级强信号**兜底收录:
+    #   ① 行首带编号标记(LaTeX/裸上标/<sup>/*/†) 且带强机构头, 行 ≤160 字、无句末标点;
+    #   ② 行内含括注且括注内是机构(00063 '…(産総研 太陽光発電研究センター)')。
+    # 参考文献区之后不再扫(题名/出版社会误入), 只进 affiliations, 不参与作者配对。
+    affil_sweep = []
+
+    def _strip_trailing_author(txt):
+        """机构串尾巴上粘的作者名去掉('長浜赤十字病院脳神経外科 伊藤清佳', 43_10814 实证)。
+
+        只在尾 token 与已解析作者名(折叠后)全等或为其后缀时剥, 不猜。
+        """
+        toks = (txt or "").split()
+        while len(toks) > 1:
+            last = re.sub(u"[\\s\u3000]", "", toks[-1])
+            hit = False
+            for a in authors:
+                an = re.sub(u"[\\s\u3000]", "", a.get("name") or "")
+                if an and (an == last or (len(last) >= 2 and an.endswith(last))):
+                    hit = True
+                    break
+            if not hit:
+                break
+            toks.pop()
+        return " ".join(toks)
+
+    _ref_y = None
+    for _u in j0["unified"]:
+        _hd = (_u["main_text"] or "").split("\n")[0].strip()
+        if re.match(u"^(?:References|REFERENCES|Reference|参考文献|文\\s*献|引用文献|Literature\\s+Cited)", _hd):
+            _ref_y = _u["box"][1] if _ref_y is None else min(_ref_y, _u["box"][1])
+    for _u in j0["unified"]:
+        if _u["type"] in ("Page-header", "Page-footer", "Page-number"):
+            continue
+        if _ref_y is not None and _u["box"][1] >= _ref_y - 2:
+            continue
+        for ln in (_u["main_text"] or "").split("\n"):
+            s = ln.strip()
+            if not s:
+                continue
+            if "<td>" in s:
+                # 表格型首页(00811 研究会案内): 单元格里就是单位名, 只收短且像单位的格
+                for _cell in re.findall(u"<td>([^<]{2,30})</td>", s):
+                    _cf = re.sub(u"[\\s\u3000]", "", _cell).strip()
+                    # 只要「单位本体」: 学会/协会/会報/讲座/研讨会字样说明这是活动通知或刊名
+                    # (01298 '日本鱗翅目学会会報'、01351 '第326回 CBI学会研究講演会(東京大学山上会館)')
+                    if re.search(u"[。．]", _cf) or re.search(
+                            u"会報|講座|セミナー|シンポジウム|学会|協会|大会|講演会|研究会|討論会|講習会|総会|部会|例会|会館|賞", _cf):
+                        continue
+                    if re.search(u"大学|大学院|研究科|研究所|学校|病院|センター|機構|株式会社|法人|\\(株\\)", _cf):
+                        if not any(_cf == re.sub(u"[\\s\u3000]", "", x) for x in affil_sweep):
+                            affil_sweep.append(_cell.strip())
+                continue
+            if len(s) > 300:
+                continue
+            if len(re.findall(u"[。．]", s)) > 1:
+                continue
+            _cand = []
+            if re.match(r"^(?:\$?\s*\^\{\s*[\*\d,，]+\s*\}?\s*\$?|<\s*sup\s*>|[\*†‡]|\d{1,2}[).、．])", s) and len(s) <= 160:
+                _t = _affil_marker_line(s) or _affil_nomarker(s)
+                if _t and _t[1]:
+                    _cand.append(_t[1])
+            _cand += _paren_affils(s)
+            _cand = [_clean_affil_text(x) for x in _cand]
+            for c in _cand:
+                f = re.sub(u"[\\s\u3000]", "", c).strip(" ,，、·•")
+                if len(f) < 4 or len(f) > 120:
+                    continue
+                if not (JP_AFFIL_HEAD.search(f) or _JP_AFFIL_EXTRA.search(f)):
+                    continue
+                if any(f == re.sub(u"[\\s\u3000]", "", x) for x in affil_sweep):
+                    continue
+                affil_sweep.append(_strip_trailing_author(c.strip(" ,，、·•")))
+
     for a in authors:
         _marker_nums = []
         for mk in a["markers"]:
@@ -648,7 +839,8 @@ def front_doc(doc, out_root):
             # (2025_1 的日文脚注在后 → 得日文机构; 52_230302 的英文脚注在后 → 保持原英文结果不变)。
             _pick = vals[-1]
             mrole = ROLE_WORDS.search(_pick)
-            a["affiliation"] = a["affiliation"] or ROLE_WORDS.sub("", _pick).strip(" ,·•")
+            a["affiliation"] = a["affiliation"] or _clean_affil_text(_strip_trailing_author(
+                ROLE_WORDS.sub("", _pick).strip(" ,·•")))
             a["role"] = a["role"] or (mrole.group(1) if mrole else None)
             break
         if a["affiliation"] is None and any(str(mk).strip() == "*" for mk in a["markers"]):
@@ -656,7 +848,8 @@ def front_doc(doc, out_root):
             # 注意: 无标记作者不走这条(页眉作者会被误挂到通讯作者单位, 52_230302 golden 实证)。
             _star = [nv for (nk, nv) in affil_notes_all if nk.strip() == "*"]
             if _star:
-                a["affiliation"] = ROLE_WORDS.sub("", _star[-1]).strip(" ,·•")
+                a["affiliation"] = _strip_trailing_author(
+                    ROLE_WORDS.sub("", _star[-1]).strip(" ,·•"))
         if a["affiliation"] is None and affils_zone:
             # (2026-11-11 扩展日文) 机构在正文而非脚注时(5_55 实证), 从 affils_zone 按编号匹配。
             # (2026-11-26) 区条目已带编号; 匹配不到时只在"全篇唯一机构"时兜底, 多机构一律留空留痕 ——
@@ -760,17 +953,35 @@ def front_doc(doc, out_root):
     for _z in affils_zone:
         # (2026-11-11) 去上标前缀(^{1})再收录, 与作者关联的去前缀机构对齐去重
         # (2026-11-26) 入区时已剥前缀; 此处保留一道兜底(旧审计/外部调用可能仍传带前缀的串)
-        v = re.sub(u"^(?:\\$\\s*)?\\^\\{?\\d+\\}?\\s*(?:\\$)?\\s*", "", _z["text"]).strip()
+        v = _strip_trailing_author(
+            re.sub(u"^(?:\\$\\s*)?\\^\\{?\\d+\\}?\\s*(?:\\$)?\\s*", "", _z["text"]).strip())
+        if v and v not in affils:
+            affils.append(v)
+    for v in affil_paren:
+        # (2026-12-01[T-20261202-JP-AFFIL-RECALL]) 作者行内括注机构(00010/00063/00133 等)
+        if v and v not in affils:
+            affils.append(v)
+    for v in affil_sweep:
+        # (2026-12-01[T-20261202-JP-AFFIL-RECALL]) 首页跨区扫描到的机构行
         if v and v not in affils:
             affils.append(v)
     # (2026-11-11 扩展日文) 机构兜底: 首页脚注里 '标记) 机构' 行(如 '* 東京大学大学院理学系研究科…')
     # 即便作者来自页眉、无上标关联, 也把脚注机构收录进 affiliations(用去重列表, 避免同标记覆盖)。
     for v in affil_foot_all:
+        v = _strip_trailing_author(v)
         if v and v not in affils:
             affils.append(v)
     # (2026-11-26) 剥 LaTeX 上标前缀/投稿历程尾巴, 并剔掉整条其实是摘要/正文/参考文献的
     # 假机构(首页脚注区解析错位: 'あらまし …' / '[1] H. Amitsuka…' 被当成机构)
-    affils = clean_affiliations(affils)
+    # (2026-12-01[T-20261202-JP-AFFIL-RECALL]) 统一清洗: 所有来源(脚注/区内/括注/扫描)都过一遍
+    # 去地址、去会员身份、压空白, 再交给 clean_affiliations 做最终过滤。
+    _seen_a, _clean_a = set(), []
+    for _v in affils:
+        _v = _clean_affil_text(_v)
+        if _v and _v not in _seen_a:
+            _seen_a.add(_v)
+            _clean_a.append(_v)
+    affils = clean_affiliations(_clean_a)
 
     def _best_text(u):
         """题名取值: 主读法之外, 若各渠道 dice 与主读法≥0.8, 取断行/空格最多者(dots 断行='\n' 版
