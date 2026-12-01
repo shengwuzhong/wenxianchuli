@@ -2,10 +2,10 @@
   "task": "T-20261201-JP-EVAL-GOLD",
   "reviewer": "deepseek",
   "branch": "agent/workbuddy/T-20261130-JP-FIX",
-  "head": "48fd761",
+  "head": "ef215cd",
   "base": "bb8b2a7",
-  "review_round": 2,
-  "verdict": "request_changes",
+  "review_round": 3,
+  "verdict": "approve",
   "checks": {
     "scope_match": true,
     "sampling_reproducible": true,
@@ -16,19 +16,17 @@
     "verify_gold_all_pass": true,
     "reproducible_from_git": true,
     "ground_truth_correct": true,
-    "gold_schema_consistent": false
+    "gold_schema_consistent": true
   },
   "verified": {
-    "gold_sha256": "a25d415e37d7… 295 篇 5,278,184B",
-    "verify_gold": "本机实跑 6/6 通过(含 c6 指纹降级; 394 文件变更中触及抽取代码 0)",
-    "dual": "状态一致 95.00%(912/960) 达 v2 主口径; 严格值级 81.46%(782/960), 归一消解 61 条",
-    "adjudication": "239 行全部有 verdict, escalation.jsonl 0 行; 抽检 00125 期刊 A=absent/B=present, 原文 page0 含 JPS/Physical Society, 判 present 正确",
-    "annot": "annot/ + annot_dual/ 已入库(355 个文件), blind/ 仍忽略",
-    "gt_fixes": "02284/01681/01233/54_2 四篇 dt 已改 article; 00057 标 anomaly=filename_mismatch; 00207 全 16 类 unknown",
-    "counts": "16 类 short_of_60 全 0, 最低 数据集 70"
+    "gold_sha256": "78a24f2d22e2… 295 篇 5,269,777B",
+    "type_audit": "19 字段 × 295 篇, 期望类型(str/list/int)不符 0 处(dict 0)",
+    "verify_gold": "本机实跑 6/6; c6 指纹模式下 472 文件变更、触及抽取代码 0",
+    "counts": "annotated 295, 16 类 short_of_60 全 0, 最低 数据集 70",
+    "adjudication": "239 行全部有 verdict, 0 escalation",
+    "annot": "annot/ + annot_dual/ 355 文件已入库",
+    "dual": "状态一致 95.00%(912/960), 严格值级 81.46%(782/960)"
   },
-  "blocking": [
-    "gold 字段形状错误: 仲裁回写路径未做与正常路径相同的扁平化, 把标注 value 对象整包写进字段。实测 109 处/12 类: journal 10(dict)、references 13、keywords 16、citation_spans 24、datasets 6、body_excerpt 8、abstract 14、software 5、affiliations 5、authors 3、funding 3、pages_range 2。下游按 str/list 读会 TypeError 或静默错比"
-  ],
-  "notes": "第二轮整改质量高: 规范升 v2 并双口径复算、239 条仲裁全裁完、verify 6/6、标注源入库、dt 与两篇异常文档都处理了。仅剩一个系统性问题: 仲裁回写后没有走扁平化, 12 类字段出现 dict 形状。修法很窄(gold_build 统一走同一个 flatten 函数 + 重生成 + 类型断言), 修完即可 approve。"
+  "blocking": [],
+  "notes": "第三轮整改到位: 仲裁回写与正常路径共用 flatten, 109 处 dict 归零, 类型断言覆盖 295×19 字段; gold 重生成 sha 78a24f2d, counts 不变(只改类型)。此前两轮的抽样/正例/证据/双标/仲裁/dt/异常文档问题均已闭环。gold 可作 16 类 P/R/F1 的基准。"
 }
