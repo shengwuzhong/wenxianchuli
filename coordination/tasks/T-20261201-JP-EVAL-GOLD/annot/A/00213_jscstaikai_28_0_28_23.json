@@ -1,0 +1,325 @@
+{
+ "doc": "00213_jscstaikai_28_0_28_23",
+ "zone": "A",
+ "document_type": "article",
+ "title": "ランダムなエントリー時間を持つ生存関数の推定",
+ "title_en": null,
+ "authors": [
+  "阿部 興",
+  "鎌倉 稔成"
+ ],
+ "affiliations": [
+  "中央大学大学院 理工学研究科",
+  "中央大学 理工学部"
+ ],
+ "journal": null,
+ "journal_en": null,
+ "year": null,
+ "volume": null,
+ "issue": null,
+ "pages_range": "23-26",
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": null,
+ "body_excerpt": "本研究の目的は工業製品の品質管理から得られた。この分野ではしばしば，製品上にある傷の長さ等を評価することが必要になる。",
+ "citation_spans": [
+  "Laslett (1982)",
+  "Anderson et al (1995)",
+  "デュレット (2005)",
+  "Turnbull (1976)"
+ ],
+ "references": [
+  {
+   "raw": "[1] Andersen, P. K., Borgan, O., Gill, R. D. & Keiding, N., (1995) Statistical Models Based on Counting Processes. Springer Series in Statistics.",
+   "authors": [
+    "Andersen, P. K.",
+    "Borgan, O.",
+    "Gill, R. D.",
+    "Keiding, N."
+   ],
+   "year": 1995,
+   "title": "Statistical Models Based on Counting Processes",
+   "journal": "Springer Series in Statistics",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[2] Aitkin, M., & Clayton, D., (1980) Statistical Models Based on Counting Processes. J. R. Statist. Soc. B 38, pp.156-163.",
+   "authors": [
+    "Aitkin, M.",
+    "Clayton, D."
+   ],
+   "year": 1980,
+   "title": "Statistical Models Based on Counting Processes",
+   "journal": "J. R. Statist. Soc. B",
+   "volume": "38",
+   "issue": null,
+   "pages": "156-163",
+   "doi": null
+  },
+  {
+   "raw": "[3] Gill, Richard D., Keiding, Niels, (2010) Product-limit estimators of the gap time distribution of a renewal process under different sampling patterns. Lifetime Data Anal, 16: pp.571-579.",
+   "authors": [
+    "Gill, Richard D.",
+    "Keiding, Niels"
+   ],
+   "year": 2010,
+   "title": "Product-limit estimators of the gap time distribution of a renewal process under different sampling patterns",
+   "journal": "Lifetime Data Anal",
+   "volume": "16",
+   "issue": null,
+   "pages": "571-579",
+   "doi": null
+  },
+  {
+   "raw": "[4] Huzurbazar, Aparna V., (2005) A Censored Data Histogram. Communications in Statistics - Simulation and Computation, 34: pp. 113-120.",
+   "authors": [
+    "Huzurbazar, Aparna V."
+   ],
+   "year": 2005,
+   "title": "A Censored Data Histogram",
+   "journal": "Communications in Statistics - Simulation and Computation",
+   "volume": "34",
+   "issue": null,
+   "pages": "113-120",
+   "doi": null
+  },
+  {
+   "raw": "[5] Laslett, G. M., (1982) The Survival Curve Under Monotone Density Constraints With Application to two-Dimensional Line Segment Processes. Biometrika, 69: pp. 153-160.",
+   "authors": [
+    "Laslett, G. M."
+   ],
+   "year": 1982,
+   "title": "The Survival Curve Under Monotone Density Constraints With Application to two-Dimensional Line Segment Processes",
+   "journal": "Biometrika",
+   "volume": "69",
+   "issue": null,
+   "pages": "153-160",
+   "doi": null
+  },
+  {
+   "raw": "[6] Turnbull, B. W., (1976) The empirical distribution function with arbitrarily grouped, censored and truncated data. J. R. Statist. Soc. B 38, pp.290-295.",
+   "authors": [
+    "Turnbull, B. W."
+   ],
+   "year": 1976,
+   "title": "The empirical distribution function with arbitrarily grouped, censored and truncated data",
+   "journal": "J. R. Statist. Soc. B",
+   "volume": "38",
+   "issue": null,
+   "pages": "290-295",
+   "doi": null
+  },
+  {
+   "raw": "[7] クライン, J. P., メシュベルガー, M. L., (2012) 生存時間解析. 打波 守 訳, 丸善.",
+   "authors": [
+    "クライン, J. P.",
+    "メシュベルガー, M. L."
+   ],
+   "year": 2012,
+   "title": "生存時間解析",
+   "journal": "丸善",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[8] デュレット, R., (2005) 確率過程の基礎. 今野 紀雄, 中村 和敬, 曾雌 隆洋, 馬霞 訳, シュプリンガー・フェアラーク東京.",
+   "authors": [
+    "デュレット, R."
+   ],
+   "year": 2005,
+   "title": "確率過程の基礎",
+   "journal": "シュプリンガー・フェアラーク東京",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[9] 小西 貞則, 越智 義道, 大森 裕浩 (1990) 〈予測と発見の科学〉5 計算機統計学の方法 一ブートストラップ・EM アルゴリズム・MCMCー. 朝倉書店.",
+   "authors": [
+    "小西 貞則",
+    "越智 義道",
+    "大森 裕浩"
+   ],
+   "year": 1990,
+   "title": "〈予測と発見の科学〉5 計算機統計学の方法 一ブートストラップ・EM アルゴリズム・MCMCー",
+   "journal": "朝倉書店",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "unknown",
+  "出版年": "unknown",
+  "卷": "unknown",
+  "期": "unknown",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "ランダムなエントリー時間を持つ生存関数の推定"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "中央大学大学院 理工学研究科 阿部 興\n中央大学 理工学部 鎌倉 稔成"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "中央大学大学院 理工学研究科 阿部 興\n中央大学 理工学部 鎌倉 稔成"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "-23-"
+   },
+   {
+    "page": 3,
+    "uid": "u3_5",
+    "kind": "quote",
+    "quote": "-26-"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "1 はじめに",
+    "how": "全文 4 页 41 块扫描：首页标题+署名后直接进入「1 はじめに」，无「キーワード/Key words/索引用語/Keywords」任一标记行；文末 p3 为参考文献表与页码行，无关键词区"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "1 はじめに",
+    "how": "无要旨/抄録/梗概/Abstract/Summary 段：p0 标题与署名之后紧接「1 はじめに」节标题并直接入正文，全篇亦无英文摘要；属大会发表短文，结构上不设摘要"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "1 はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "本研究の目的は工業製品の品質管理から得られた。この分野ではしばしば，製品上にある傷の長さ等を評価することが必要になる。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "そのため，先行研究 Laslett (1982) の手法を拡張する。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "この尤度を最大化するノンパラメトリックな推定量と見ることができる（Anderson et al (1995)）"
+   },
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "quote",
+    "quote": "z が左打ち切りされた観測値であるという場合，z の完全な値が z 未満であることを意味する（Turnbull (1976)）"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 3,
+    "uid": "u3_3",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 3,
+    "uid": "u3_4",
+    "kind": "quote",
+    "quote": "[1] Andersen, P. K., Borgan, O., Gill, R. D. & Keiding, N., (1995) Statistical Models Based on Counting Processes. Springer Series in Statistics."
+   },
+   {
+    "page": 3,
+    "uid": "u3_4",
+    "kind": "quote",
+    "quote": "[9] 小西 貞則, 越智 義道, 大森 裕浩 (1990) 〈予測と発見の科学〉5 計算機統計学の方法 一ブートストラップ・EM アルゴリズム・MCMCー. 朝倉書店."
+   }
+  ],
+  "基金": [
+   {
+    "page": 3,
+    "uid": "u3_5",
+    "kind": "counter",
+    "quote": "-26-",
+    "how": "全文 4 页 41 块扫描，无首页脚注、无致谢段；无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态；p3 参考文献表后即为页码行，无文末致谢"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_5",
+    "kind": "counter",
+    "quote": "3 節で述べた状況を乱数を用いたシミュレーションで再現する。",
+    "how": "方法节(p1:u1_7~u1_8)与模拟节(p2:u2_5~u2_8)全部为公式推导与乱数生成描述；全文无 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等软件名；表 1、表 2 只给 Min./1st Qu./Median/Mean 摘要统计量，未注明软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_4",
+    "kind": "counter",
+    "quote": "図1 シミュレーション（後述）により生成した擬似的なデータセットを可視化した．",
+    "how": "文中「データセット」均指本文乱数生成的擬似データ（p1:u1_4、p2:u2_6「区間 [o, o + t] の範囲に到達した乱数をデータセットとする」）；全文无 PDB/NCBI/UniProt/GenBank/国勢調査/全国消費実態調査/気象庁/○○データベース 等外部数据集或数据库引用"
+   }
+  ]
+ },
+ "notes": [
+  "期刊/出版年/卷/期 四项判 unknown：页眉只有学会英文名「Japanese Society of Computational Statistics」，全篇无刊名行、无卷期年行，page 0 页脚仅 NII-Electronic Library Service；无法从原文取到刊名与年卷期，故不臆测，值记 null",
+  "页码由各页 {Page-number} 行连读得出：p0 -23-、p1 -24-、p2 -25-、p3 -26-，故 pages_range=23-26（连续 4 页）",
+  "作者与机构同处 u0_2：两行分别为「中央大学大学院 理工学研究科 阿部 興」「中央大学 理工学部 鎌倉 稔成」，按行拆出 2 作者 2 机构",
+  "无要旨与关键词：本文为大会发表短文，首页标题署名后直接「1 はじめに」；文末仅参考文献 9 条，故关键词/摘要判 absent_in_source",
+  "引文句为著者-年式（Laslett (1982)、Anderson et al (1995)、デュレット (2005)、Turnbull (1976)），去重记 4 种；参考文献表的 [1]~[9] 编号未计入"
+ ]
+}

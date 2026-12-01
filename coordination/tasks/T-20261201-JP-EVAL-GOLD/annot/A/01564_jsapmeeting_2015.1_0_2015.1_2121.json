@@ -1,0 +1,275 @@
+{
+ "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+ "zone": "A",
+ "document_type": "article",
+ "title": "溝によって分離されたゲート電極をもつ YBa2Cu3O7-δチャネル素子において観測された電界効果",
+ "title_en": "Field effect observed on YBa_{2}Cu_{3}O_{7-\\delta} nano-channel device whose gate electrode separated by a trench",
+ "authors": [
+  "守屋雅隆",
+  "新夕智啓",
+  "河原木槙二",
+  "水柿義直"
+ ],
+ "affiliations": [
+  "電通大",
+  "CREST, JST"
+ ],
+ "journal": "第62回応用物理学会春季学術講演会 講演予稿集",
+ "journal_en": null,
+ "year": 2015,
+ "volume": null,
+ "issue": null,
+ "pages_range": null,
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": null,
+ "body_excerpt": "半導体デバイスとして pn 接合を必要としないセルフスイッチングダイオード(SSD)が最近注目されている。SSD では伝導層が取り除かれた L 字型の溝が向い合せに形成され、2 本の溝の間の細線部をナノチャネルとして、電流-電圧特性がダイオード的特性を示す $ ^{1,2} $。",
+ "citation_spans": [
+  "$ ^{1,2} $",
+  "$ ^{1} $",
+  "<sup>3）</sup>"
+ ],
+ "references": [
+  {
+   "raw": "1) Physica E, 21 (2004) 1116",
+   "authors": [],
+   "year": 2004,
+   "title": null,
+   "journal": "Physica E",
+   "volume": "21",
+   "issue": null,
+   "pages": "1116",
+   "doi": null
+  },
+  {
+   "raw": "2) Jpn. J. Appl. Phys., 52 (2013) 06GE09",
+   "authors": [],
+   "year": 2013,
+   "title": null,
+   "journal": "Jpn. J. Appl. Phys.",
+   "volume": "52",
+   "issue": null,
+   "pages": "06GE09",
+   "doi": null
+  },
+  {
+   "raw": "3) Jpn. J. Appl. Phys., 31 (1992) L1342",
+   "authors": [],
+   "year": 1992,
+   "title": null,
+   "journal": "Jpn. J. Appl. Phys.",
+   "volume": "31",
+   "issue": null,
+   "pages": "L1342",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "absent_in_source",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "溝によって分離されたゲート電極をもつ \\mathbf { Y B a } _ { 2 } \\mathbf { C u } _ { 3 } \\mathbf { O } _ { 7 - \\delta } + \\mathbf { \\delta } ,チャネル素子に"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Field effect observed on YBa_{2}Cu_{3}O_{7-\\delta} nano-channel device whose gate electrode separated by a trench"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "守屋雅隆 $ ^{1} $、新夕智啓 $ ^{1} $、河原木槙二 $ ^{1} $、水柿義直 $ ^{1,2} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "（1.電通大、2. CREST，JS $ ^{1} $"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "第62回応用物理学会春季学術講演会 講演予稿集 (2015 東海大学 湘南キャンパス)"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "(2015 東海大学 湘南キャンパス)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "© 2015年 応用物理学会"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "第62回応用物理学会春季学術講演会 講演予稿集 (2015 東海大学 湘南キャンパス)",
+    "how": "全文 1 页 18 块扫描：讲演予稿集无卷体系，页眉只有「第62回…予稿集」+会期+会场，无 Vol./巻/第N巻；页脚仅「© 2015年 応用物理学会」与论文番号 10-055"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "© 2015年 応用物理学会",
+    "how": "全文 1 页 18 块扫描：无 No./号/Suppl. 形态；「第62回」是年会回次而非期刊期号，故不计入期；无其他期号标记"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_17",
+    "kind": "counter",
+    "quote": "10-055",
+    "how": "全文 1 页扫描：页脚只有论文番号「10-055」与版权行「© 2015年 応用物理学会」，无印刷页码，也无 pp. 或破折号包页码形态；本文为单页予稿，不存在页码区间"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "溝によって分離されたゲート電極をもつ",
+    "how": "全文 1 页 18 块扫描：无 キーワード/Key words/索引語/Keywords 任一标记；版式为 題名→英文題名→著者→所属→【背景】【実験方法】【実験結果】【参考文献】，题名区后直接进【背景】，无关键词行"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "【背景】半導体デバイスとして pn 接合を必要としないセルフスイッチングダイオード(SSD)が最近注目されている。",
+    "how": "全文 1 页扫描：无 Abstract/概要/抄録/梗概 标记；予稿集版式以【背景】开篇（属正文引言，非摘要），其后直接【実験方法】；日英均无摘要段"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "【背景】半導体デバイスとして pn 接合を必要としないセルフスイッチングダイオード(SSD)が最近注目されている。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "【実験結果】電子顕微鏡(SEM)での測長で W _ { C }は 200 nm, L _ { C }は 1600 nm, W _ { t }は160nmであった。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "電流-電圧特性がダイオード的特性を示す $ ^{1,2} $"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "ゲート電圧で電流-電圧特性を制御できる $ ^{1} $"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "臨界電流(Ic)以上の電流Iと電圧Vの関係式は以下のようになる<sup>3）</sup>。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "【参考文献】"
+   },
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "1) Physica E, 21 (2004) 1116"
+   },
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "3) Jpn. J. Appl. Phys., 31 (1992) L1342"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "counter",
+    "quote": "【参考文献】",
+    "how": "全文 1 页 18 块扫描：无 謝辞/謝辞/Acknowledgement 段，无 科研費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid 任一形态；著者所属里的「2. CREST，JST」是机关署名，按规范不作基金，故判 absent"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "図中の直線は、最小2乗法を用いて引いた原点を通る近似直線である。",
+    "how": "全文 1 页扫描：拟合说明为「最小2乗法を用いて引いた」，未点名任何软件（无 R/SPSS/SAS/MATLAB/Python/Origin 等）；测量由 SEM 与 2 端子法电测完成，无软件名"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "counter",
+    "quote": "【参考文献】",
+    "how": "全文 1 页扫描：无 PDB/NCBI/UniProt/GenBank/○○データベース/統計調査 等外部数据集；Table 1 与 Fig.2/3 数据为同一素子的自测 I-V 曲线，未指向公开数据集"
+   }
+  ]
+ },
+ "notes": [
+  "1 页讲演予稿集：题名区 OCR 把 YBa2Cu3O7-δ 拆成 LaTeX 片段并多出「+δ」，标题值按语义还原为「YBa2Cu3O7-δチャネル素子」，evidence 保留 OCR 原文以便 anchor",
+  "期刊取页眉「第62回応用物理学会春季学術講演会 講演予稿集」；予稿集无卷期页体系，卷/期/页码三项均按结构反证判 absent（页脚 10-055 是论文番号不是页码）",
+  "无摘要与关键词：版式为【背景】【実験方法】【実験結果】【参考文献】，【背景】计入正文而非摘要",
+  "著者所属「電通大」「CREST, JST」按原文缩写记录；「2. CREST，JST」属机关署名，未计入基金",
+  "2026-12-01 仲裁：引文句（present）三处原文形态：p0:u0_3「電流-電圧特性がダイオード的特性を示す $ ^{1,2} $。」「電流-電圧特性を制御できる $ ^{1} $。」、p0:u0_8「以下のようになる<sup>3）</sup>。」。A 保留原文 $ … $ 包裹与空格，B 去掉 $ 并把「$ ^{1,2} $」写成「^{1,2}」，非原文形"
+ ]
+}

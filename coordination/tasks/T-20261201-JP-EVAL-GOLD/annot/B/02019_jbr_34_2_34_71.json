@@ -1,0 +1,569 @@
+{
+ "doc": "02019_jbr_34_2_34_71",
+ "zone": "B",
+ "document_type": "article",
+ "title": "Simultaneous measurements of dynamic modulus and turbidity and effects of calcium ions on the process of thrombin-induced fibrin gel formation",
+ "title_en": null,
+ "authors": [
+  "Yoshiharu Toyama",
+  "Daisuke Tamegai",
+  "Kazuto Yoshiba",
+  "Toshiaki Dobashi"
+ ],
+ "affiliations": [
+  "Faculty of Agriculture, Takasaki University of Health and Welfare, Takasaki, Gunma, 370-0033, Japan",
+  "Graduate School of Science and Technology, Gunma University, Kiryu, Gunma, 376-8515, Japan"
+ ],
+ "journal": "J Biorheol",
+ "journal_en": null,
+ "year": 2020,
+ "volume": "34",
+ "issue": "2",
+ "pages_range": "71–78",
+ "keywords": [
+  "fibrinogen",
+  "calcium ion",
+  "fibrin gel",
+  "dynamic modulus",
+  "turbidity",
+  "bioadhesive materials"
+ ],
+ "abstract": {
+  "abstract": null,
+  "abstract_en": "Aqueous solution of fibrinogen, one of blood clotting factors, forms a fibrin gel by the action of enzyme thrombin. Calcium ions are known to affect not only the gelation kinetics but the structure of fibrin gel network. Dynamic modulus and turbidity have been used to monitor the gelation, however, there are few reports to compare the two data sets. In this study, we have carried out simultaneous measurements of the dynamic modulus and transmitted light intensity during fibrin gelation using a newly developed coaxial-cylinder rotational rheometer with transparent inner and outer cylinders. The"
+ },
+ "abstract_en": null,
+ "body_excerpt": "Fibrinogen, one of blood clotting factors, is a dimer composed of three polypeptide chains, Aα, Bβ and γ chains, as shown in Fig. 1.",
+ "citation_spans": [
+  "[1]",
+  "[2, 3]",
+  "[4]",
+  "[5]",
+  "[6]",
+  "[7–10]",
+  "[11]",
+  "[12]",
+  "[13–16]",
+  "[17]",
+  "[18, 19]",
+  "[8–11]",
+  "[20]",
+  "[21]"
+ ],
+ "references": [
+  {
+   "raw": "1. Weisel JW, Litvinov IR. Mechanisms of fibrin polymerization and clinical implication. Blood. 2013; 121: 1712–9.",
+   "title": "Mechanisms of fibrin polymerization and clinical implication",
+   "authors": [
+    "Weisel JW",
+    "Litvinov IR"
+   ],
+   "year": 2013,
+   "journal": "Blood",
+   "volume": "121",
+   "issue": null,
+   "pages": "1712–9",
+   "doi": null
+  },
+  {
+   "raw": "2. Kostelansky SM, Lounes CK, Ping FLi, Dickerson KS, Gorkun VO, Lord TS. Probing the γ2 calcium-binding site: Studies with γD298, 301A fibrinogen reveal changes in the γ294–301 loop that alter the integrity of the “a” polymerization site. Biochemistry. 2004; 43: 2475–83.",
+   "title": "Probing the γ2 calcium-binding site: Studies with γD298, 301A fibrinogen reveal changes in the γ294–301 loop that alter the integrity of the “a” polymerization site",
+   "authors": [
+    "Kostelansky SM",
+    "Lounes CK",
+    "Ping FLi",
+    "Dickerson KS",
+    "Gorkun VO",
+    "Lord TS"
+   ],
+   "year": 2004,
+   "journal": "Biochemistry",
+   "volume": "43",
+   "issue": null,
+   "pages": "2475–83",
+   "doi": null
+  },
+  {
+   "raw": "3. Kostelansky SM, Lounes CK, Ping FLi, Dickerson KS, GorkunVO, Lord TS. Calcium-binding site β2, adjacent to the b polymerization site, modulates lateral aggregation of protofibrils during fibrin polymerization. Biochemistry. 2007; 46: 5114–23.",
+   "title": "Calcium-binding site β2, adjacent to the b polymerization site, modulates lateral aggregation of protofibrils during fibrin polymerization",
+   "authors": [
+    "Kostelansky SM",
+    "Lounes CK",
+    "Ping FLi",
+    "Dickerson KS",
+    "Gorkun VO",
+    "Lord TS"
+   ],
+   "year": 2007,
+   "journal": "Biochemistry",
+   "volume": "46",
+   "issue": null,
+   "pages": "5114–23",
+   "doi": null
+  },
+  {
+   "raw": "4. Lounes CK, Ping L, Gorkun VO, Lord TS. Analysis of engineered fibrinogen variants suggests that an additional site mediates platelet aggregation and that “B-b” interactions have a role in protofibril formation. Biochemistry. 2002; 41: 5291–9.",
+   "title": "Analysis of engineered fibrinogen variants suggests that an additional site mediates platelet aggregation and that “B-b” interactions have a role in protofibril formation",
+   "authors": [
+    "Lounes CK",
+    "Ping L",
+    "Gorkun VO",
+    "Lord TS"
+   ],
+   "year": 2002,
+   "journal": "Biochemistry",
+   "volume": "41",
+   "issue": null,
+   "pages": "5291–9",
+   "doi": null
+  },
+  {
+   "raw": "5. Averett EL, Akhremitchev BB, Schoenfisch HM, Gorkun VO. Calcium dependence of fibrin nanomechanics: the γ1 calcium mediates the unfolding of fibrinogen induced by force applied to the “A-a” bond. Lngmuir. 2010; 26: 14716–22.",
+   "title": "Calcium dependence of fibrin nanomechanics: the γ1 calcium mediates the unfolding of fibrinogen induced by force applied to the “A-a” bond",
+   "authors": [
+    "Averett EL",
+    "Akhremitchev BB",
+    "Schoenfisch HM",
+    "Gorkun VO"
+   ],
+   "year": 2010,
+   "journal": "Lngmuir",
+   "volume": "26",
+   "issue": null,
+   "pages": "14716–22",
+   "doi": null
+  },
+  {
+   "raw": "6. Ly B, Godal CH. Denaturation of fibrinogen, the protective efect of calcium. Haemostasis. 1973; 1: 204–9.",
+   "title": "Denaturation of fibrinogen, the protective efect of calcium",
+   "authors": [
+    "Ly B",
+    "Godal CH"
+   ],
+   "year": 1973,
+   "journal": "Haemostasis",
+   "volume": "1",
+   "issue": null,
+   "pages": "204–9",
+   "doi": null
+  },
+  {
+   "raw": "7. Rosenfeld G, Jánszky B. The acceleration efect of calcium on the fibrinogen-fibrin transformation. Science. 1952; 116: 36–7.",
+   "title": "The acceleration efect of calcium on the fibrinogen-fibrin transformation",
+   "authors": [
+    "Rosenfeld G",
+    "Jánszky B"
+   ],
+   "year": 1952,
+   "journal": "Science",
+   "volume": "116",
+   "issue": null,
+   "pages": "36–7",
+   "doi": null
+  },
+  {
+   "raw": "8. Ratnoff DO, Potts MA. The acceleration effect of calcium and other cations on the conversion of fibrinogen to fibrin. J Clin Invest. 1954; 33: 206–10.",
+   "title": "The acceleration effect of calcium and other cations on the conversion of fibrinogen to fibrin",
+   "authors": [
+    "Ratnoff DO",
+    "Potts MA"
+   ],
+   "year": 1954,
+   "journal": "J Clin Invest",
+   "volume": "33",
+   "issue": null,
+   "pages": "206–10",
+   "doi": null
+  },
+  {
+   "raw": "9. Boyer HM, Shainoff RJ, Ratnoff DO. Acceleration fibrin polymerization by calcium ions. Blood. 1972; 39: 382–7.",
+   "title": "Acceleration fibrin polymerization by calcium ions",
+   "authors": [
+    "Boyer HM",
+    "Shainoff RJ",
+    "Ratnoff DO"
+   ],
+   "year": 1972,
+   "journal": "Blood",
+   "volume": "39",
+   "issue": null,
+   "pages": "382–7",
+   "doi": null
+  },
+  {
+   "raw": "10. Brass PE, Forman BW, Edwards VR, Lindan O. Fibrin formation: efect of calcium ions. Blood. 1978; 52: 654–8.",
+   "title": "Fibrin formation: efect of calcium ions",
+   "authors": [
+    "Brass PE",
+    "Forman BW",
+    "Edwards VR",
+    "Lindan O"
+   ],
+   "year": 1978,
+   "journal": "Blood",
+   "volume": "52",
+   "issue": null,
+   "pages": "654–8",
+   "doi": null
+  },
+  {
+   "raw": "11. Ryan AE, Mockros FL, Weisel WJ, Lorand L. Structural origins of fibrin clot rheology. Biophys J. 1999; 77: 2813–26.",
+   "title": "Structural origins of fibrin clot rheology",
+   "authors": [
+    "Ryan AE",
+    "Mockros FL",
+    "Weisel WJ",
+    "Lorand L"
+   ],
+   "year": 1999,
+   "journal": "Biophys J",
+   "volume": "77",
+   "issue": null,
+   "pages": "2813–26",
+   "doi": null
+  },
+  {
+   "raw": "12. Goessl A, Redl H. Optimized thrombin dilution protocol for a slowly setting fibrin sealant in surgery. Eur Surg. 2005; 37: 43–51.",
+   "title": "Optimized thrombin dilution protocol for a slowly setting fibrin sealant in surgery",
+   "authors": [
+    "Goessl A",
+    "Redl H"
+   ],
+   "year": 2005,
+   "journal": "Eur Surg",
+   "volume": "37",
+   "issue": null,
+   "pages": "43–51",
+   "doi": null
+  },
+  {
+   "raw": "13. Carr EM Jr, Hearmans HJ. Size and density of fibrin fibers from turbidiy. Macromolecules. 1978; 11: 46–50.",
+   "title": "Size and density of fibrin fibers from turbidiy",
+   "authors": [
+    "Carr EM Jr",
+    "Hearmans HJ"
+   ],
+   "year": 1978,
+   "journal": "Macromolecules",
+   "volume": "11",
+   "issue": null,
+   "pages": "46–50",
+   "doi": null
+  },
+  {
+   "raw": "14. Toyama Y, Kawashima N, Masuda Y, Kogure H, Kubota K, and Ochiai M. Efects of saccharides on fibrinogen gelation induced by low temperature. Trans Mat Res Soc Japan. 2006; 31: 747–50.",
+   "title": "Efects of saccharides on fibrinogen gelation induced by low temperature",
+   "authors": [
+    "Toyama Y",
+    "Kawashima N",
+    "Masuda Y",
+    "Kogure H",
+    "Kubota K",
+    "Ochiai M"
+   ],
+   "year": 2006,
+   "journal": "Trans Mat Res Soc Japan",
+   "volume": "31",
+   "issue": null,
+   "pages": "747–50",
+   "doi": null
+  },
+  {
+   "raw": "15. Masuda Y, Toyama Y, Kogure H, Kubota K. Effects of mono-, oligo- and polysaccharides on fibrin gelation. Trans Mat Res Soc Japan. 2004; 29: 3331–5.",
+   "title": "Effects of mono-, oligo- and polysaccharides on fibrin gelation",
+   "authors": [
+    "Masuda Y",
+    "Toyama Y",
+    "Kogure H",
+    "Kubota K"
+   ],
+   "year": 2004,
+   "journal": "Trans Mat Res Soc Japan",
+   "volume": "29",
+   "issue": null,
+   "pages": "3331–5",
+   "doi": null
+  },
+  {
+   "raw": "16. Yeromonahos C, Polack B, Caton F. Nanostructure of the fibrin clot. Biophys J. 2010; 99: 2018–27.",
+   "title": "Nanostructure of the fibrin clot",
+   "authors": [
+    "Yeromonahos C",
+    "Polack B",
+    "Caton F"
+   ],
+   "year": 2010,
+   "journal": "Biophys J",
+   "volume": "99",
+   "issue": null,
+   "pages": "2018–27",
+   "doi": null
+  },
+  {
+   "raw": "17. Chaurasia SS, Champakalakshmi R, Angunawela RI, Tan DT, Mehta JS. Optimization of fibrin glue spray system for ophthalmic surgery. Transl Vis Sci Technol. 2012; 1: 1–10.",
+   "title": "Optimization of fibrin glue spray system for ophthalmic surgery",
+   "authors": [
+    "Chaurasia SS",
+    "Champakalakshmi R",
+    "Angunawela RI",
+    "Tan DT",
+    "Mehta JS"
+   ],
+   "year": 2012,
+   "journal": "Transl Vis Sci Technol",
+   "volume": "1",
+   "issue": null,
+   "pages": "1–10",
+   "doi": null
+  },
+  {
+   "raw": "18. Kaibara M, Fukada E. Efect of temperature on dynamic viscoelasticity during the clotting reaction of fibrin. Biochim Biophys Acta. 1997; 499: 352–61.",
+   "title": "Efect of temperature on dynamic viscoelasticity during the clotting reaction of fibrin",
+   "authors": [
+    "Kaibara M",
+    "Fukada E"
+   ],
+   "year": 1997,
+   "journal": "Biochim Biophys Acta",
+   "volume": "499",
+   "issue": null,
+   "pages": "352–61",
+   "doi": null
+  },
+  {
+   "raw": "19. Wedgwood J, Freemont JA, Tirelli N. Rheological and turbidity study of fibrin hydrogels. Macromol Symp. 2013; 334: 117–25.",
+   "title": "Rheological and turbidity study of fibrin hydrogels",
+   "authors": [
+    "Wedgwood J",
+    "Freemont JA",
+    "Tirelli N"
+   ],
+   "year": 2013,
+   "journal": "Macromol Symp",
+   "volume": "334",
+   "issue": null,
+   "pages": "117–25",
+   "doi": null
+  },
+  {
+   "raw": "20. Oshima G. Inhibition by calcium ions of thrombin. Thromb Res. 1990; 58: 383–93.",
+   "title": "Inhibition by calcium ions of thrombin",
+   "authors": [
+    "Oshima G"
+   ],
+   "year": 1990,
+   "journal": "Thromb Res",
+   "volume": "58",
+   "issue": null,
+   "pages": "383–93",
+   "doi": null
+  },
+  {
+   "raw": "21. Toyama Y, Shimizu M, Ochiai M, Dobashi T. Efects of urea and NaCl on the fibrinogen cryogelation. J Biorheol. 2017; 31: 12–5.",
+   "title": "Efects of urea and NaCl on the fibrinogen cryogelation",
+   "authors": [
+    "Toyama Y",
+    "Shimizu M",
+    "Ochiai M",
+    "Dobashi T"
+   ],
+   "year": 2017,
+   "journal": "J Biorheol",
+   "volume": "31",
+   "issue": null,
+   "pages": "12–5",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Simultaneous measurements of dynamic modulus and turbidity and effects of calcium ions on the process of thrombin-induced fibrin gel formation"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Yoshiharu Toyama $ ^{1,*} $, Daisuke Tamegai $ ^{2} $, Kazuto Yoshiba $ ^{2} $, Toshiaki Dobashi $ ^{2} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "$ ^{1} $Faculty of Agriculture, Takasaki University of Health and Welfare, Takasaki, Gunma, 370-0033, Japan"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "$ ^{2} $Graduate School of Science and Technology, Gunma University, Kiryu, Gunma, 376-8515, Japan"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "J Biorheol (2020) 34(2):71–78"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "J Biorheol (2020) 34(2):71–78"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "34(2):71–78"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "34(2):71–78"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "34(2):71–78DOI 10.17106/jbr.34.71"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "Keywords fibrinogen, calcium ion, fibrin gel, dynamic modulus, turbidity, bioadhesive materials"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "**Abstract** Aqueous solution of fibrinogen, one of blood clotting factors, forms a fibrin gel by the action of enzyme thrombin."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "1. Introduction"
+   },
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "Fibrinogen, one of blood clotting factors, is a dimer composed of three polypeptide chains, Aα, Bβ and γ chains, as shown in Fig. 1."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "Fibrinogen has two  $ Ca^{2+} $-binding sites at the  $ \\gamma $-nodules ( $ \\gamma_1 $ and  $ \\gamma_2 $) and the  $ \\beta $-nodules ( $ \\beta_1 $ and  $ \\beta_2 $), respectively [2, 3]."
+   },
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "quote",
+    "quote": "were investigated from the wavelength dependence of turbidity [13–16]"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 6,
+    "uid": "u6_5",
+    "kind": "quote",
+    "quote": "References"
+   },
+   {
+    "page": 6,
+    "uid": "u6_7",
+    "kind": "quote",
+    "quote": "1. Weisel JW, Litvinov IR. Mechanisms of fibrin polymerization and clinical implication. Blood. 2013; 121: 1712–9."
+   },
+   {
+    "page": 7,
+    "uid": "u7_3",
+    "kind": "quote",
+    "quote": "21. Toyama Y, Shimizu M, Ochiai M, Dobashi T. Efects of urea and NaCl on the fibrinogen cryogelation. J Biorheol. 2017; 31: 12–5."
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "Received: 6 August 2020 / Accepted: 23 October 2020",
+    "how": "首页只有收稿/受理日期与版权行，无基金注记；8 页全文扫描无 Acknowledg(e)ment 段，无 Grant/JSPS/KAKENHI/fund 任一形态(全文检索 'Grant'/'grant'/'JSPS'/'fund' 命中 0)"
+   }
+  ],
+  "软件": [
+   {
+    "page": 5,
+    "uid": "u5_14",
+    "kind": "counter",
+    "quote": "$G'_{S}$, $\\tau_{G}$, $\\Delta G'_{S}$ and $\\tau_{\\Delta G}$ were calculated using a least-squares method.",
+    "how": "全部拟合只写「least-squares method」，未点名任何软件；8 页全文无 Origin/Excel/MATLAB/Python/ImageJ/KaleidaGraph 等软件名，也无「using … software」类表述"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 2,
+    "uid": "u2_3",
+    "kind": "counter",
+    "quote": "The measurements of dynamic moduli and turbidity of the fibrinogen-TBS solution were carried out using a coaxial cylinder rotational rheometer",
+    "how": "8 页全文无 PDB/NCBI/UniProt/GenBank/○○データベース 等 accession 或公开数据集引用；G'、(I/I0) 数据均由作者用自制的 ONRH-1 同轴圆筒流变仪实测，Table 1-4 为本文自测数据"
+   }
+  ]
+ },
+ "notes": [
+  "本篇为全英文论文(J Biorheol 为日本流变学会英文刊)，题名/摘要/关键词/正文均为英文，故 title_en 与 abstract_en 记 null，避免与 title/abstract 重复",
+  "作者行的上标 1/2 是机构序号，按规范剥除；机构取上标后的完整机构行，地址(370-0033/Gunma 等)视为机构行的一部分保留",
+  "页码「71–78」用原文 en dash；首页页眉同时给出 DOI 10.17106/jbr.34.71，但 16 类里无 DOI 字段，未设独立键，只在引用表的 doi 位留 null(原文文献条目未印 DOI)",
+  "参考文献 21 条在 p6-p7 有重复输出(4)~12) 在 p7 再出现一次)，按编号去重；软件与基金均无正例，反证分别取最小二乘拟合句与收稿行",
+  "2026-12-01 仲裁：引文句（present）首次出现序：p0:u0_5「[1]」、u0_6「[2, 3]」「[4]」「[5]」「[6]」「[7–10]」「[11]」、u0_7「[12]」、p1:u1_3「[13–16]」、u1_4「[17]」「[18, 19]」、p3:u3_2「[8–11]」「[20]」「[21]」。原文 [18, 19] 是合并形态，B 拆成"
+ ]
+}

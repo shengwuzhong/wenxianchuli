@@ -1,0 +1,538 @@
+{
+ "doc": "00132_jappstat1971_33_1_33_1_51",
+ "zone": "A",
+ "document_type": "article",
+ "title": "B-スプラインノンパラメトリック回帰モデル における過剰適合の回避について",
+ "title_en": "On Avoidance of the Over-fitting in the B-Spline Non-parametric Regression Model",
+ "authors": [
+  "柳原 宏和",
+  "大瀧 慈"
+ ],
+ "affiliations": [
+  "筑波大学大学院 システム情報工学研究科",
+  "広島大学 原爆放射線医科学研究所"
+ ],
+ "journal": "応用統計学",
+ "journal_en": "Japanese J. Appl. Statist.",
+ "year": 2004,
+ "volume": "33",
+ "issue": "1",
+ "pages_range": "51-69",
+ "keywords": [
+  "information criterion, local linear fitting, optimization, scedastic smoothing"
+ ],
+ "abstract": "複雑なトレンドを持つデータに対して平滑化をおこなう場合，B-スプラインノンパラメトリック回帰モデルを用いた手法は，単純でかつ短い計算時間で結果を得ることができるといった利点を持つ．しかしながら，このモデルは本来柔軟なモデルであるため，適切に用いない場合に，柔らか過ぎる適合，過剰な適合を起こす場合がある．本論文では，基底関数の個数と平滑化パラメータを決定するための情報量規準を改良することでこの過剰適合を回避する手法を提案する．",
+ "abstract_en": "The B-spline method for scatterplot smoothing has the advantages of simplicity and time-economization in its computation over other nonparametric smoothing methods such as the kernel method, whereas it has the disadvantage of instability due to over-fitting data with a complicated trend because of the excess flexibility. In this paper, we modify this demerit of the B-spline method by introducing an information criterion for optimization of the number of knots and the smoothing parameter to avoid over-fitting.",
+ "body_excerpt": "誤差を伴いかつ複雑なトレンドを持つデータに対して平滑化をおこなう場合，B-スプラインノンパラメトリック回帰モデル (Imoto (2001)) を用いた手法は，その他のノンパラメトリックな手法に比べて，その推定法が従来の線形回帰モデルにおける係数推定問題に帰着できるために，単純なアルゴリズムでかつ短い計算時間で結果を得ることができるといった利点を持つ。",
+ "citation_spans": [
+  "(Imoto (2001))",
+  "(井元，小西 (1999a, 1999b), Imoto (2001))",
+  "(Satoh, Yanagihara and Ohtaki (2003))",
+  "(Yanagihara and Ohtaki (2003))",
+  "(de Boor and Rice (1968))",
+  "(吉本，市田，清野 (1977))",
+  "(Friedman (1991))",
+  "(Breiman and Friedman(1985))",
+  "(Friedman and Tukey(1974))",
+  "(大瀧他(2000))",
+  "(市田、吉本 (1979, p 18-26))",
+  "Gasser，Sroka and Jennen-Steinmetz（1986）"
+ ],
+ "references": [
+  {
+   "raw": "Breiman L. and Friedman J.H. (1985): Estimating optimal transformations for multiple regression and correlation (with comment). J. Amer. Statist. Assoc. 80, 580–599.",
+   "authors": [
+    "Breiman L.",
+    "Friedman J.H."
+   ],
+   "year": 1985,
+   "title": "Estimating optimal transformations for multiple regression and correlation (with comment)",
+   "journal": "J. Amer. Statist. Assoc",
+   "volume": "80",
+   "issue": null,
+   "pages": "580-599",
+   "doi": null
+  },
+  {
+   "raw": "de Boor C. and Rice J.R. (1968): Least squares cubic spline approximation I-fixed knots and II-fixed knots. *Purdue Univ. Reports*, CSD TR 20 and 21.",
+   "authors": [
+    "de Boor C.",
+    "Rice J.R."
+   ],
+   "year": 1968,
+   "title": "Least squares cubic spline approximation I-fixed knots and II-fixed knots",
+   "journal": "*Purdue Univ. Reports*, CSD TR 20 and 21",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "Craven P. and Wahba G. (1979): Smoothing noisy data with spline functions. Numerische Mathematik 31, 377–403.",
+   "authors": [
+    "Craven P.",
+    "Wahba G."
+   ],
+   "year": 1979,
+   "title": "Smoothing noisy data with spline functions",
+   "journal": "Numerische Mathematik",
+   "volume": "31",
+   "issue": null,
+   "pages": "377-403",
+   "doi": null
+  },
+  {
+   "raw": "Friedman J.H. (1991): Multivariate adaptive regression splines. With discussion and a rejoinder by the author. Ann. Statist. 19, 1–141.",
+   "authors": [
+    "Friedman J.H."
+   ],
+   "year": 1991,
+   "title": "Multivariate adaptive regression splines. With discussion and a rejoinder by the author",
+   "journal": "Ann. Statist.",
+   "volume": "19",
+   "issue": null,
+   "pages": "1-141",
+   "doi": null
+  },
+  {
+   "raw": "Friedman J.H. and Tukey J.W. (1974): A projection pursuit algorithm for exploratory data analysis. IEEE Trans. Comput. 23, 881–890.",
+   "authors": [
+    "Friedman J.H.",
+    "Tukey J.W."
+   ],
+   "year": 1974,
+   "title": "A projection pursuit algorithm for exploratory data analysis",
+   "journal": "IEEE Trans. Comput",
+   "volume": "23",
+   "issue": null,
+   "pages": "881-890",
+   "doi": null
+  },
+  {
+   "raw": "Gasser T., Sroka L. and Jennen-Steinmetz C. (1986): Residual variance and residual pattern in nonlinear regression. Biometrika 73, 625–633.",
+   "authors": [
+    "Gasser T.",
+    "Sroka L.",
+    "Jennen-Steinmetz C."
+   ],
+   "year": 1986,
+   "title": "Residual variance and residual pattern in nonlinear regression",
+   "journal": "Biometrika",
+   "volume": "73",
+   "issue": null,
+   "pages": "625-633",
+   "doi": null
+  },
+  {
+   "raw": "Green P.J. and Silverman B.W. (1994): Nonparametric Regression and Generalized Linear Models. Chapman & Hall/CRC.",
+   "authors": [
+    "Green P.J.",
+    "Silverman B.W."
+   ],
+   "year": 1994,
+   "title": "Nonparametric Regression and Generalized Linear Models",
+   "journal": "Chapman & Hall/CRC",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "Hastie T.J. and Tibshirani R.J. (1990): Generalized Additive Models. Chapman & Hall /CRC.",
+   "authors": [
+    "Hastie T.J.",
+    "Tibshirani R.J."
+   ],
+   "year": 1990,
+   "title": "Generalized Additive Models",
+   "journal": "Chapman & Hall /CRC",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "市田浩三・吉本富士市 (1979): スプライン関数とその応用. 教育出版.",
+   "authors": [
+    "市田浩三",
+    "吉本富士市"
+   ],
+   "year": 1979,
+   "title": "スプライン関数とその応用",
+   "journal": "教育出版",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "Imoto, S. (2001): B-Spline Nonparametric Regression Models and Information Criteria. Ph.D. thesis. Kyushu University.",
+   "authors": [
+    "Imoto",
+    "S."
+   ],
+   "year": 2001,
+   "title": "B-Spline Nonparametric Regression Models and Information Criteria",
+   "journal": "Ph.D. thesis. Kyushu University",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "井元清哉・小西貞則 (1999a): 情報量規準に基づく B-スプライン非線型回帰モデルの推定. 応用統計学 28, 137–150.",
+   "authors": [
+    "井元清哉",
+    "小西貞則"
+   ],
+   "year": 1999,
+   "title": "情報量規準に基づく B-スプライン非線型回帰モデルの推定",
+   "journal": "応用統計学",
+   "volume": "28",
+   "issue": null,
+   "pages": "137-150",
+   "doi": null
+  },
+  {
+   "raw": "井元清哉・小西貞則 (1999b): B-スプラインによる非線型回帰モデルと情報量規準．統計数理 47,359–373.",
+   "authors": [
+    "井元清哉",
+    "小西貞則"
+   ],
+   "year": 1999,
+   "title": "B-スプラインによる非線型回帰モデルと情報量規準",
+   "journal": "統計数理",
+   "volume": "47",
+   "issue": null,
+   "pages": "359-373",
+   "doi": null
+  },
+  {
+   "raw": "Ohtaki M. (1990): Some estimators of covariance matrix in multivariate nonparametric regression and their applications. Hiroshima Math. J. 20, 63–91.",
+   "authors": [
+    "Ohtaki M."
+   ],
+   "year": 1990,
+   "title": "Some estimators of covariance matrix in multivariate nonparametric regression and their applications",
+   "journal": "Hiroshima Math. J",
+   "volume": "20",
+   "issue": null,
+   "pages": "63-91",
+   "doi": null
+  },
+  {
+   "raw": "Ohtaki M. and Izumi S. (1999): Globally convergent algorithm without derivatives for maximizing a multivariate function. 複雑非線形現象の統計理論の開発と応用～ランダム変動を伴う非線形データ構造の探索及び解析研究会～予稿集.",
+   "authors": [
+    "Ohtaki M.",
+    "Izumi S."
+   ],
+   "year": 1999,
+   "title": "Globally convergent algorithm without derivatives for maximizing a multivariate function",
+   "journal": "複雑非線形現象の統計理論の開発と応用～ランダム変動を伴う非線形データ構造の探索及び解析研究会～予稿集",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "大瀧慈・川崎裕美・佐藤健一・柳原宏和・山口直人 (2000): ノンパラメトリック平滑化処理による市区町村別 SMR 疾病地図アニメーションの作製. 第 68 回日本統計学会予稿集, 261-262.",
+   "authors": [
+    "大瀧慈",
+    "川崎裕美",
+    "佐藤健一",
+    "柳原宏和",
+    "山口直人"
+   ],
+   "year": 2000,
+   "title": "ノンパラメトリック平滑化処理による市区町村別 SMR 疾病地図アニメーションの作製",
+   "journal": "第 68 回日本統計学会予稿集, 261-262",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "Satoh K., Yanagihara H. and Ohtaki M. (2003): Bridging the gap between B-spline and polynomial regression model. Comm. Statist. Simulation Comput. 32, 179–190.",
+   "authors": [
+    "Satoh K.",
+    "Yanagihara H.",
+    "Ohtaki M."
+   ],
+   "year": 2003,
+   "title": "Bridging the gap between B-spline and polynomial regression model",
+   "journal": "Comm. Statist. Simulation Comput",
+   "volume": "32",
+   "issue": null,
+   "pages": "179-190",
+   "doi": null
+  },
+  {
+   "raw": "Yanagihara H. and Ohtaki M. (2003): Knot-placement to avoid over fitting in B-spline scedastic smoothing. Comm. Statist. Simulation Comput. 32, 771–785.",
+   "authors": [
+    "Yanagihara H.",
+    "Ohtaki M."
+   ],
+   "year": 2003,
+   "title": "Knot-placement to avoid over fitting in B-spline scedastic smoothing",
+   "journal": "Comm. Statist. Simulation Comput",
+   "volume": "32",
+   "issue": null,
+   "pages": "771-785",
+   "doi": null
+  },
+  {
+   "raw": "吉本富士市・市田浩三・清野武 (1977): 区分的 3 次関数を用いた 2 次元データの平滑化の自動的方法. 情報処理 17, 99–103.",
+   "authors": [
+    "吉本富士市",
+    "市田浩三",
+    "清野武"
+   ],
+   "year": 1977,
+   "title": "区分的 3 次関数を用いた 2 次元データの平滑化の自動的方法",
+   "journal": "情報処理",
+   "volume": "17",
+   "issue": null,
+   "pages": "99-103",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "B-スプラインノンパラメトリック回帰モデル における過剰適合の回避について"
+   },
+   {
+    "page": 18,
+    "uid": "u18_1",
+    "kind": "quote",
+    "quote": "On Avoidance of the Over-fitting in the B-Spline Non-parametric Regression Model"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "筑波大学大学院 システム情報工学研究科 柳原 宏和\n広島大学 原爆放射線医科学研究所 大瀧 慈"
+   },
+   {
+    "page": 18,
+    "uid": "u18_2",
+    "kind": "quote",
+    "quote": "Hirokazu Yanagihara $ ^{1,*} $ and Megu Ohtaki $ ^{2} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "筑波大学大学院 システム情報工学研究科"
+   },
+   {
+    "page": 18,
+    "uid": "u18_2",
+    "kind": "quote",
+    "quote": "Graduate School of Systems and Information Engineering\nUniversity of Tsukuba"
+   },
+   {
+    "page": 17,
+    "uid": "u17_3",
+    "kind": "quote",
+    "quote": "著者連絡先：〒 305-8573 つくば市天王台 1-1-1\n筑波大学大学院 システム情報工学研究科 柳原 宏和"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "応用統計学 Vol. 33, No. 1 (2004), 51-69"
+   },
+   {
+    "page": 18,
+    "uid": "u18_0",
+    "kind": "quote",
+    "quote": "Japanese J. Appl. Statist. 33 (1) (2004), 51–69"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "応用統計学 Vol. 33, No. 1 (2004), 51-69"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "応用統計学 Vol. 33, No. 1 (2004), 51-69"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "応用統計学 Vol. 33, No. 1 (2004), 51-69"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "応用統計学 Vol. 33, No. 1 (2004), 51-69"
+   },
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "51"
+   },
+   {
+    "page": 18,
+    "uid": "u18_9",
+    "kind": "quote",
+    "quote": "69"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 18,
+    "uid": "u18_5",
+    "kind": "quote",
+    "quote": "Key words: information criterion, local linear fitting, optimization, scedastic smoothing."
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "要旨 複雑なトレンドを持つデータに対して平滑化をおこなう場合，B-スプラインノンパラメトリック回帰モデルを用いた手法は，単純でかつ短い計算時間で結果を得ることができるといった利点を持つ．"
+   },
+   {
+    "page": 18,
+    "uid": "u18_4",
+    "kind": "quote",
+    "quote": "The B-spline method for scatterplot smoothing has the advantages of simplicity and time-economization in its computation over other nonparametric smoothing methods such as the kernel method"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "誤差を伴いかつ複雑なトレンドを持つデータに対して平滑化をおこなう場合，B-スプラインノンパラメトリック回帰モデル (Imoto (2001)) を用いた手法は"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "(井元，小西 (1999a, 1999b), Imoto (2001))"
+   },
+   {
+    "page": 2,
+    "uid": "u2_9",
+    "kind": "quote",
+    "quote": "他の次数での B-スプライン基底関数の構成法については市田、吉本 (1979, p 18-26) 等を参照していただきたい。"
+   },
+   {
+    "page": 16,
+    "uid": "u16_1",
+    "kind": "quote",
+    "quote": "特にGasser，Sroka and Jennen-Steinmetz（1986）での誤差分散の推定量は"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 16,
+    "uid": "u16_3",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 16,
+    "uid": "u16_4",
+    "kind": "quote",
+    "quote": "Breiman L. and Friedman J.H. (1985): Estimating optimal transformations for multiple regression and correlation (with comment). J. Amer. Statist. Assoc. 80, 580–599."
+   },
+   {
+    "page": 16,
+    "uid": "u16_4",
+    "kind": "quote",
+    "quote": "吉本富士市・市田浩三・清野武 (1977): 区分的 3 次関数を用いた 2 次元データの平滑化の自動的方法. 情報処理 17, 99–103."
+   }
+  ],
+  "基金": [
+   {
+    "page": 16,
+    "uid": "u16_2",
+    "kind": "counter",
+    "quote": "謝 辞 有益なコメントを頂いた東京大学 医科学研究所 井元清哉先生，また編集者と査読者の皆様に厚く御礼申し上げます。",
+    "how": "全文19页检索 «科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grant» 均 0 命中；「謝 辞」段只为对井元清哉氏与编辑/审稿人的致谢，无资助机构与课题编号；受付日行(u16_5)前无基金脚注"
+   }
+  ],
+  "软件": [
+   {
+    "page": 9,
+    "uid": "u9_3",
+    "kind": "counter",
+    "quote": "この節を終える前に、シミュレーション実験により、",
+    "how": "全文19页检索 «R を用/SPSS/SAS/MATLAB/FORTRAN/ソフト/プログラム» 均无软件名(«R » 仅命中文献表中的 «Purdue Univ. Reports» 与作者名内字符，非软件)；数值研究为公式推导与シミュレーション実験，全文未记载计算环境或统计软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 16,
+    "uid": "u16_4",
+    "kind": "counter",
+    "quote": "Ohtaki M. (1990): Some estimators of covariance matrix in multivariate nonparametric regression and their applications. Hiroshima Math. J. 20, 63–91.",
+    "how": "全文19页无 PDB/NCBI/UniProt/GenBank 等 accession，也无 «○○データベース/国勢調査/気象庁/全国消費実態調査» 类数据集名；正文数值例与シミュレーション均为人工生成数据，未使用外部公开数据集；文末 18 条参考文献全为方法论文与专著"
+   }
+  ]
+ },
+ "notes": [
+  "刊名与卷期页年取首页页眉 «応用統計学 Vol. 33, No. 1 (2004), 51-69»，同名信息在 p16 页眉(无页码部分)与 p18 英文页眉 «Japanese J. Appl. Statist. 33 (1) (2004), 51–69» 复现，互证 journal/volume/issue/year/pages",
+  "和文题名与著者所属同块(u0_2)：«筑波大学大学院 システム情報工学研究科 柳原 宏和» / «広島大学 原爆放射線医科学研究所 大瀧 慈»，机构按行拆 2 条；p17 的 «著者連絡先» 段(u17_3/u17_4)只补地址不作新机构",
+  "关键词只在英文要旨后有 «Key words: information criterion, local linear fitting, optimization, scedastic smoothing.»(u18_5)，和文側无关键词行；按规范记为一条英文关键词，不硬拆",
+  "参考文献 18 条全部在 p16 «参考文献» 标题下(u16_4，一条一行)，文献表按原文行序逐条落 raw，年份取条目括号内 4 位年；正文引文为著者-年式(如 (Imoto (2001))、(大瀧他(2000)))，与文献表一一对应",
+  "基金・软件・数据集均判 absent_in_source：谢辞只谢个人与编辑，无资助编号；全文无统计软件名；数值例为シミュレーション(人工数据)，无外部数据集引用"
+ ]
+}

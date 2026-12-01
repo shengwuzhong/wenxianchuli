@@ -1,0 +1,37 @@
+{
+ "seed": 20261202,
+ "n_docs": 60,
+ "total": 960,
+ "status_agree": 912,
+ "status_agreement": 0.95,
+ "strict_agree": 782,
+ "strict_agreement": 0.8146,
+ "untagged": 0,
+ "gate": "status >= 0.90 (v2 主口径)",
+ "pass": true,
+ "breakdown": {
+  "state_diff": 48,
+  "value_diff_after_norm": 130,
+  "value_diff_resolved_by_norm": 61,
+  "adjudication_rows": 239
+ },
+ "rule": "状态一致=presence 同且非 missing；严格=状态同且值按 §4 归一后前缀相等",
+ "disagree_by_class": {
+  "正文": 26,
+  "期刊": 17,
+  "出版年": 7,
+  "卷": 7,
+  "期": 10,
+  "参考文献": 41,
+  "关键词": 20,
+  "引文句": 41,
+  "数据集": 6,
+  "摘要": 28,
+  "软件": 5,
+  "机构": 13,
+  "基金": 4,
+  "页码": 7,
+  "标题": 3,
+  "作者": 4
+ }
+}

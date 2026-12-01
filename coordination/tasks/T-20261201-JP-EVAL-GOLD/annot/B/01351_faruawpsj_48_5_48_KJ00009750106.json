@@ -1,0 +1,195 @@
+{
+ "doc": "01351_faruawpsj_48_5_48_KJ00009750106",
+ "zone": "B",
+ "document_type": "article",
+ "title": "2012 CALENDAR",
+ "title_en": null,
+ "authors": [],
+ "affiliations": [],
+ "journal": "ファルマシア",
+ "journal_en": null,
+ "year": 2012,
+ "volume": "48",
+ "issue": "5",
+ "pages_range": "368-370",
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": null,
+ "body_excerpt": "医療安全国際教育セミナー 2012 in ロンドン(ロンドン大学)",
+ "citation_spans": [],
+ "references": [],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "absent_in_source",
+  "机构": "absent_in_source",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "absent_in_source",
+  "引文句": "absent_in_source",
+  "参考文献": "absent_in_source",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "2012\nCALENDAR"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "Pharmaceutical Society of Japan",
+    "how": "p0 首块即页眉，次块为「2012 CALENDAR」栏目标题，紧接着直接进入日程表格(u0_2)；3 页共 12 块逐块扫描，无任何个人署名行，无 ○/＊/正会員 之类署名标记"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "会合名(会場)",
+    "how": "p0~p2 全部为两张日程表（列头「会期／掲載巻(号)頁／会合名(会場)」），第三列只给会议名与会场，非作者所属；全文无「所属」「機関」脚注行"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "368 ファルマシア Vol.48 No.5 2012"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "368 ファルマシア Vol.48 No.5 2012"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Vol.48 No.5"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Vol.48 No.5"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "368 ファルマシア"
+   },
+   {
+    "page": 2,
+    "uid": "u2_4",
+    "kind": "quote",
+    "quote": "370 ファルマシア Vol.48 No.5 2012"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "掲載巻(号)頁",
+    "how": "全文 3 页 12 块扫描完毕；p0 栏目标题后立刻是表头「会期／掲載巻(号)頁／会合名(会場)」，无「キーワード／Key words／索引用語／Keywords」任一标记行"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "会期",
+    "how": "p0 表格首列即「会期」，p1/p2 同样为日程表续页；全文无要旨／抄録／梗概／Abstract／Summary 段，无任何成段叙述文字"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "<table><tr><td>会期</td><td>掲載巻(号)頁</td><td>会合名(会場)</td></tr>",
+    "how": "p0~p2 全部内容块为 Table 型（u0_2/u1_1/u2_1/u2_3），唯一非表文本块是 p2:u2_7「※ 開催日が変更されました。」；无「はじめに/緒言/本文」段落，属目次・カレンダー类版面，按类型反证判本文不存在"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 2,
+    "uid": "u2_1",
+    "kind": "counter",
+    "quote": "第15回ヨウ素学会シンポジウム(千葉大学けやき会館)",
+    "how": "全文为日程表条目（会合名＋会場），无 [1]／^{1}／（著者 年）／注N 任一引文形态；表格第二列「掲載巻(号)頁」是会议预告所在页码，非文献引用"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 2,
+    "uid": "u2_7",
+    "kind": "counter",
+    "quote": "※ 開催日が変更されました。",
+    "how": "文末止于日程变更注记与 2013 CALENDAR 预告表；p0~p2 无「参考文献／引用文献／References／文献」标题行，也无成列的文献条目"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "NII-Electronic Library Service",
+    "how": "3 页页脚均为 NII 电子图书馆标记，正文区为日程表；全文无「科研費／科学研究費／JSPS／KAKENHI／課題番号／助成／Grants-in-Aid」任一形态，也无致谢段"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_2",
+    "kind": "counter",
+    "quote": "2013 CALENDAR",
+    "how": "全文内容为会议日程（会期、掲載巻号頁、会合名、会場），无任何分析软件名（R/SPSS/SAS/MATLAB/Python/ImageJ 等），也无「を用いて解析」类语境"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 2,
+    "uid": "u2_5",
+    "kind": "counter",
+    "quote": "NII-Electronic Library Service",
+    "how": "全文 3 页无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集引用；表格中的「48(5)469」等是会议预告页码，不是数据集编号"
+   }
+  ]
+ },
+ "notes": [
+  "本篇为「ファルマシア」2012 CALENDAR 日程栏目（p368-370），按工单要求 document_type 统一记 article，但体裁实为会议日历表，故作者/机构/摘要/关键词/参考文献判 absent_in_source",
+  "刊名取页脚「368 ファルマシア Vol.48 No.5 2012」；页眉的 Pharmaceutical Society of Japan 是出版团体名，未当刊名，journal_en 因此记 null",
+  "页码取首页 368 与末页 370，中间页 369 由 p1 页脚「Vol.48 No.5 2012 ファルマシア 369」佐证，故记 368-370",
+  "标题只取栏目标题「2012 CALENDAR」，p2 另有「2013 CALENDAR」预告小表，属次年起预告，不计入篇名",
+  "2026-12-01 仲裁：正文（absent_in_source）p0:u0_1「2012 CALENDAR」，p0:u0_2 与 p1:u1_1 全为「会期/掲載巻(号)頁/会合名(会場)」表格行，3 页无任何正文段；A 的「医療安全国際教育セミナー 2012 in ロンドン(ロンドン大学)」是 p0:u0_2 表格单元格里的会合名 → 类型/版面反证成立，采纳 B 的 absen"
+ ]
+}

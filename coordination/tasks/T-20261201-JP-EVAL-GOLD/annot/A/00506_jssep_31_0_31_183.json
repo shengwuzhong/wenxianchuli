@@ -1,0 +1,388 @@
+{
+ "doc": "00506_jssep_31_0_31_183",
+ "zone": "A",
+ "document_type": "article",
+ "title": "GIS を活用した情報の授業",
+ "title_en": "Course of Information Using GIS",
+ "authors": [
+  "齊藤 達也"
+ ],
+ "affiliations": [
+  "茨城県立並木高等学校",
+  "Namiki High School, IBARAKI"
+ ],
+ "journal": {
+  "journal": "日本科学教育学会 年会論文集",
+  "journal_en": "Japan Society for Science Education"
+ },
+ "journal_en": null,
+ "year": 2007,
+ "volume": "31",
+ "issue": null,
+ "pages_range": "183-186",
+ "keywords": [
+  "GIS",
+  "教科「情報」",
+  "情報リテラシー",
+  "リアリティ",
+  "「地図を描く!」",
+  "地理情報分析システム (MANDARA)"
+ ],
+ "abstract": "勤務校において，課外活動として GIS を利用した地域調査などに取り組んできた。その活動を通して，教科「情報」の授業に GIS を活用する有効性に確信を持ち，数年前から実習題材に取り入れてきた。その実践について報告し，情報の授業における GIS の活用を提案する。",
+ "abstract_en": null,
+ "body_excerpt": "勤務校は、1学年8クラスの全日制普通科の学校で、2年生から理系と文系に分けていて、情報A（平成19年入学生からは情報C）を1年次と2年次に各1単位で履修させている。",
+ "citation_spans": {
+  "citation_spans": [
+   "国勢調査 (2005)"
+  ]
+ },
+ "references": [
+  {
+   "raw": "(1) 文部科学省 (2000): 高等学校学習指導要領解説『情報編』, 223pp.",
+   "authors": [
+    "文部科学省"
+   ],
+   "year": 2000,
+   "title": "高等学校学習指導要領解説『情報編』",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": "223pp.",
+   "doi": null
+  },
+  {
+   "raw": "(2) 総務省・統計局 http://www.stat.go.jp/",
+   "authors": [
+    "総務省・統計局"
+   ],
+   "year": null,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(3) 「地図を描く！」 http://aoki2.si.gunma-u.ac.jp/map/map.html",
+   "authors": [],
+   "year": null,
+   "title": "「地図を描く！」",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(4) 地理情報分析支援システム (MANDARA) http://www5c.biglobe.ne.jp/~mandara/",
+   "authors": [],
+   "year": null,
+   "title": "地理情報分析支援システム (MANDARA)",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(5) i タウンページ http://itp.ne.jp/",
+   "authors": [],
+   "year": null,
+   "title": "i タウンページ",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(6) GE Maniacs http://virtual.haru.gs/",
+   "authors": [],
+   "year": null,
+   "title": "GE Maniacs",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(7) 「住所2KML for Excel」 http://virtual.haru.gs/blogup/src/ge0054.xls",
+   "authors": [],
+   "year": null,
+   "title": "「住所2KML for Excel」",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(8) カシミール3D http://www.kashmir3d.com/",
+   "authors": [],
+   "year": null,
+   "title": "カシミール3D",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(9) 国土地理院 Web ページ： http://www.gsi.go.jp/",
+   "authors": [
+    "国土地理院"
+   ],
+   "year": null,
+   "title": "国土地理院 Web ページ",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": {
+  "software": [
+   "Word",
+   "Excel",
+   "PowerPoint",
+   "ホームページ・ビルダー",
+   "「地図を描く！」",
+   "地理情報分析支援システム (MANDARA)",
+   "GoogleEarth",
+   "カシミール3D",
+   "「住所2KML for Excel」",
+   "Paint"
+  ]
+ },
+ "datasets": [
+  "国勢調査 (2005)"
+ ],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "present",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "GIS を活用した情報の授業"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Course of Information Using GIS"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "齊藤 達也"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "SAITO, Tatsuya"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "茨城県立並木高等学校"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Namiki High School, IBARAKI"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "日本科学教育学会 年会論文集 31 (2007)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Japan Society for Science Education"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "日本科学教育学会 年会論文集 31 (2007)"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "日本科学教育学会 年会論文集 31 (2007)"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "日本科学教育学会 年会論文集 31 (2007)",
+    "how": "全4页扫描：刊名行只有 «日本科学教育学会 年会論文集 31 (2007)»（巻+年），无 «第N号/No.N/Vol.N(N)/Suppl.» 期号形态；年会論文集按卷出版不分期，页眉页脚均无期号；文件名里的 «31_0» 亦表示无期"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "183"
+   },
+   {
+    "page": 3,
+    "uid": "u3_12",
+    "kind": "quote",
+    "quote": "186"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "[キーワード] GIS, 教科「情報」, 情報リテラシー, リアリティ、「地図を描く!」、地理情報分析システム (MANDARA)"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "[要約] 勤務校において，課外活動として GIS を利用した地域調査などに取り組んできた。"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 1,
+    "uid": "u1_11",
+    "kind": "quote",
+    "quote": "2. GIS を活用した情報の授業"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 1,
+    "uid": "u1_4",
+    "kind": "quote",
+    "quote": "- 国勢調査 (2005) のデータのダウンロード (Excel ファイル) 「統計表・第1表」"
+   },
+   {
+    "page": 3,
+    "uid": "u3_4",
+    "kind": "quote",
+    "quote": "(1) 文部科学省 (2000): 高等学校学習指導要領解説『情報編』, 223pp."
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 3,
+    "uid": "u3_3",
+    "kind": "quote",
+    "quote": "[文献]"
+   },
+   {
+    "page": 3,
+    "uid": "u3_4",
+    "kind": "quote",
+    "quote": "(1) 文部科学省 (2000): 高等学校学習指導要領解説『情報編』, 223pp."
+   },
+   {
+    "page": 3,
+    "uid": "u3_8",
+    "kind": "quote",
+    "quote": "(9) 国土地理院 Web ページ： http://www.gsi.go.jp/"
+   }
+  ],
+  "基金": [
+   {
+    "page": 3,
+    "uid": "u3_10",
+    "kind": "counter",
+    "quote": "5. 今後の課題",
+    "how": "全4页：无謝辞段、无助成金段；末节 «5. 今後の課題» 之后直接是 [文献] 表，无 «科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid» 任一形态"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "実習で主に使用しているソフトウェアは, Word, Excel, PowerPoint, ホームページ・ビルダーなどで, 生徒たちは各自に電子メールアカウントを与えている。"
+   },
+   {
+    "page": 1,
+    "uid": "u1_16",
+    "kind": "quote",
+    "quote": "- 「MANDARA」の sample フォルダにある「日本.csv」を Excel から開く。"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_4",
+    "kind": "quote",
+    "quote": "- 国勢調査 (2005) のデータのダウンロード (Excel ファイル) 「統計表・第1表」"
+   },
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "quote",
+    "quote": "- 社会統計情報の Web サイトの紹介（総務省統計局など）"
+   }
+  ]
+ },
+ "notes": [
+  "刊名・巻・年取自页眉 «日本科学教育学会 年会論文集 31 (2007)»，卷 31、年 2007 同源；英文刊名取并列页眉的学会名 Japan Society for Science Education",
+  "本篇按年会論文集卷内连续页码 183~186 排版（p0=183, p1=184, p2=185, p3=186），故 pages_range 记 183-186；文件名的 «31_0» 表示无期号，期判 absent_in_source",
+  "关键词行 «[キーワード] GIS, 教科「情報」, 情報リテラシー, リアリティ、「地図を描く!」、地理情報分析システム (MANDARA)» 以逗号分隔，按分隔符拆 6 条（第 5、6 项原文用顿号连接，照原样保留）",
+  "软件类按「実習で用いたソフトウェア」口径收 Word/Excel/PowerPoint/ホームページ・ビルダー/MANDARA/GoogleEarth/カシミール3D 等（u0_8、u1_14、u2_3、u2_13）；数据集只收 «国勢調査 (2005)» 与総務省統計局的社会统计信息，«データ» 单字未计",
+  "引文句为 (著者 年) 型：正文以 «国勢調査 (2005)» 引用数据源，文末 [文献] 9 条；本篇无上标编号引文，也无脚注",
+  "2026-12-01 仲裁：软件（present）逐项可命中：p0:u0_8「Word, Excel, PowerPoint, ホームページ・ビルダーなどで」、p1:u1_7「- 「地図を描く！」の Web ページにアクセス」、p3:u3_7「(4) 地理情報分析支援システム (MANDARA)」、p2:u2_3「GoogleEarth に表示する」、p2:u2_13"
+ ]
+}

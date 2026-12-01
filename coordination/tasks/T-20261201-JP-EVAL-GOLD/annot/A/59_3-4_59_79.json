@@ -1,0 +1,639 @@
+{
+ "doc": "59_3-4_59_79",
+ "zone": "A",
+ "document_type": "article",
+ "title": "2004–2018 年の夏季における大阪湾の水質特性の変遷：河川負荷とCOD濃度に焦点を当てて",
+ "title_en": "Changes in water quality and related environmental conditions of Osaka Bay in summers from 2004 to 2018, focusing on river loads and COD concentrations",
+ "authors": [
+  "坂田晴香",
+  "中川耕三",
+  "北澤健二",
+  "山本 澪",
+  "森 航大",
+  "高柳和史",
+  "菊田昌義",
+  "合田賀彦",
+  "立花義裕"
+ ],
+ "affiliations": [
+  "三洋テクノマリン株式会社",
+  "国土交通省神戸港湾空港技術調査事務所",
+  "三重大学大学院生物资源学研究科"
+ ],
+ "journal": "La mer",
+ "journal_en": null,
+ "year": 2022,
+ "volume": "59",
+ "issue": "3-4",
+ "pages_range": "79-100",
+ "keywords": [
+  "Osaka Bay",
+  "COD concentrations",
+  "river loads",
+  "in-situ COD production"
+ ],
+ "abstract": null,
+ "abstract_en": "Using data collected from 2004 to 2018, the relationships between fluctuation in water quality and river loads were analyzed in eight areas within Osaka Bay, comprising the A, B, and C type areas as designated by the chemical oxygen demand（COD）environmental quality standards. Different trends were confirmed in each area, related to their location in the bay. Decreasing COD concentrations were observed around the Muko River mouth, while concentrations near the Yodo River mouth, near the Yamato River mouth, and in areas at the center of the bay remained unchanged.",
+ "body_excerpt": "1950 年代以降の経済成長に伴い，陸域からの人為的な汚濁負荷が急増し，沿岸海域，とりわけ閉鎖性海域における水質汚濁が深刻な問題となってきた。",
+ "citation_spans": [
+  "（環境省，1993）",
+  "（星加ほか，1998；中嶋ほか，2007；西田ほか，2012）",
+  "（大阪湾再生推進会議，2019）",
+  "（POHLERT, 2015）",
+  "（藤原，2014；YAMAMOTO et al., 2021；藤原ほか，2021）"
+ ],
+ "references": [
+  {
+   "raw": "ELDERFIELD, H., LUEDTKE, N., MCCAFFREY, R. J. and BENDER, M. (1981): Benthic flux studies in Narragansett Bay. American Journal of Science, 281, 768-787.",
+   "authors": [
+    "ELDERFIELD, H.",
+    "LUEDTKE, N.",
+    "MCCAFFREY, R. J.",
+    "BENDER, M."
+   ],
+   "year": 1981,
+   "title": "Benthic flux studies in Narragansett Bay",
+   "journal": "American Journal of Science",
+   "volume": "281",
+   "issue": null,
+   "pages": "768-787",
+   "doi": null
+  },
+  {
+   "raw": "藤原建紀（2014）：内湾の貧栄養化―窒素・リン負荷量削減が海域の COD、栄養塩レベルにおよぼす影響―。沿岸海洋研究，52（1），11-27.",
+   "authors": [
+    "藤原建紀"
+   ],
+   "year": 2014,
+   "title": "内湾の貧栄養化―窒素・リン負荷量削減が海域の COD、栄養塩レベルにおよぼす影響―",
+   "journal": "沿岸海洋研究",
+   "volume": "52",
+   "issue": "1",
+   "pages": "11-27",
+   "doi": null
+  },
+  {
+   "raw": "藤原建紀，鈴木元治，大久保慧，永尾謙太郎（2021）：窒素・リン削減が海域の有機物量（COD および TOC）に及ぼす影響。水環境学会誌，44（5），135-148.",
+   "authors": [
+    "藤原建紀",
+    "鈴木元治",
+    "大久保慧",
+    "永尾謙太郎"
+   ],
+   "year": 2021,
+   "title": "窒素・リン削減が海域の有機物量（COD および TOC）に及ぼす影響",
+   "journal": "水環境学会誌",
+   "volume": "44",
+   "issue": "5",
+   "pages": "135-148",
+   "doi": null
+  },
+  {
+   "raw": "星加章，谷本照己，三島康史（1998）：大阪湾における富栄養化と内部生産有機物。水環境学会誌，21（11），765-771.",
+   "authors": [
+    "星加章",
+    "谷本照己",
+    "三島康史"
+   ],
+   "year": 1998,
+   "title": "大阪湾における富栄養化と内部生産有機物",
+   "journal": "水環境学会誌",
+   "volume": "21",
+   "issue": "11",
+   "pages": "765-771",
+   "doi": null
+  },
+  {
+   "raw": "星加章 (2003)：陸域・流域を意識した瀬戸内海の環境. 陸水学雑誌, 64, 219-224.",
+   "authors": [
+    "星加章"
+   ],
+   "year": 2003,
+   "title": "陸域・流域を意識した瀬戸内海の環境",
+   "journal": "陸水学雑誌",
+   "volume": "64",
+   "issue": null,
+   "pages": "219-224",
+   "doi": null
+  },
+  {
+   "raw": "環境省 (1993)：環境基本法 http://www.env.go.jp/hourei/",
+   "authors": [
+    "環境省"
+   ],
+   "year": 1993,
+   "title": "環境基本法",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "環境省 (2019)：平成30年度公共用水域水質測定結果 https://www.env.go.jp/water/suiiki/h30/h30-1.pdf",
+   "authors": [
+    "環境省"
+   ],
+   "year": 2019,
+   "title": "平成30年度公共用水域水質測定結果",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "環境省 (2020)：令和元年度公共用水域水質測定結果 https://www.env.go.jp/water/suiiki/r1/r1-1_r.pdf",
+   "authors": [
+    "環境省"
+   ],
+   "year": 2020,
+   "title": "令和元年度公共用水域水質測定結果",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "国土交通省 (2009)：国土数値情報 流域メッシュデータ https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W07.html",
+   "authors": [
+    "国土交通省"
+   ],
+   "year": 2009,
+   "title": "国土数値情報 流域メッシュデータ",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "国土数値情報 (2006-2009)：河川データ https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W05.html",
+   "authors": [
+    "国土数値情報"
+   ],
+   "year": "2006-2009",
+   "title": "河川データ",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "仲川直子, 金澤良昭, 梅本諭, 上村育代 (2009)：大阪湾表層水中有機物の生分解前後における特性変化について. 財団法人ひょうご環境創造協会 兵庫県環境研究センター紀要, 1, 25-30.",
+   "authors": [
+    "仲川直子",
+    "金澤良昭",
+    "梅本諭",
+    "上村育代"
+   ],
+   "year": 2009,
+   "title": "大阪湾表層水中有機物の生分解前後における特性変化について",
+   "journal": "財団法人ひょうご環境創造協会 兵庫県環境研究センター紀要",
+   "volume": "1",
+   "issue": null,
+   "pages": "25-30",
+   "doi": null
+  },
+  {
+   "raw": "中嶋昌紀, 藤原建紀 (2007)：大阪湾のエスチュアリー循環流と貧酸素水塊. 沿岸海洋研究, 44, 157-163.",
+   "authors": [
+    "中嶋昌紀",
+    "藤原建紀"
+   ],
+   "year": 2007,
+   "title": "大阪湾のエスチュアリー循環流と貧酸素水塊",
+   "journal": "沿岸海洋研究",
+   "volume": "44",
+   "issue": null,
+   "pages": "157-163",
+   "doi": null
+  },
+  {
+   "raw": "中嶋昌紀, 松本弘史, 矢持進 (2012)：大阪湾および淀川・大和川における難分解性有機窒素の動態について. 土木学会論文集, 68 (2), I_1036-I_1040.",
+   "authors": [
+    "中嶋昌紀",
+    "松本弘史",
+    "矢持進"
+   ],
+   "year": 2012,
+   "title": "大阪湾および淀川・大和川における難分解性有機窒素の動態について",
+   "journal": "土木学会論文集",
+   "volume": "68",
+   "issue": "2",
+   "pages": "I_1036-I_1040",
+   "doi": null
+  },
+  {
+   "raw": "中谷祐介, 川住亮太, 西田修三 (2011)：大阪湾に流入する陸域負荷の実態・変遷と海域環境の変化. 土木学会論文集 B2 (海岸工学), 67 (2), I_886-I_890.",
+   "authors": [
+    "中谷祐介",
+    "川住亮太",
+    "西田修三"
+   ],
+   "year": 2011,
+   "title": "大阪湾に流入する陸域負荷の実態・変遷と海域環境の変化",
+   "journal": "土木学会論文集 B2 (海岸工学)",
+   "volume": "67",
+   "issue": "2",
+   "pages": "I_886-I_890",
+   "doi": null
+  },
+  {
+   "raw": "西田修三, 入江政安, 中辻啓二 (2006)：大阪湾奥部沿岸域における懸濁態物質の挙動と底泥特性. 海岸工学論文集, 53, 991-995.",
+   "authors": [
+    "西田修三",
+    "入江政安",
+    "中辻啓二"
+   ],
+   "year": 2006,
+   "title": "大阪湾奥部沿岸域における懸濁態物質の挙動と底泥特性",
+   "journal": "海岸工学論文集",
+   "volume": "53",
+   "issue": null,
+   "pages": "991-995",
+   "doi": null
+  },
+  {
+   "raw": "西田修三, 川住亮太, 中谷祐介, 村上雄大 (2012)：大阪湾流域における栄養塩負荷の変遷と現況調査. 土木学会論文集, 68 (7), Ⅲ_751_Ⅲ_760.",
+   "authors": [
+    "西田修三",
+    "川住亮太",
+    "中谷祐介",
+    "村上雄大"
+   ],
+   "year": 2012,
+   "title": "大阪湾流域における栄養塩負荷の変遷と現況調査",
+   "journal": "土木学会論文集",
+   "volume": "68",
+   "issue": "7",
+   "pages": "Ⅲ_751_Ⅲ_760",
+   "doi": null
+  },
+  {
+   "raw": "大阪府 (2018)：平成30年度における公共用水域及び地下水の水質調査結果について http://www.pre.fosaka.lg.jp/attach/5141/00147557/abc.pdf",
+   "authors": [
+    "大阪府"
+   ],
+   "year": 2018,
+   "title": "平成30年度における公共用水域及び地下水の水質調査結果について",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "大阪湾再生推進会議 (2021)：大阪湾再生行動計画 (第二期) 令和二年度の取り組み成果【本論】令和3年8月 https://www.kkr.mlit.go.jp/plan/suishin/seika2.pdf",
+   "authors": [
+    "大阪湾再生推進会議"
+   ],
+   "year": 2021,
+   "title": "大阪湾再生行動計画 (第二期) 令和二年度の取り組み成果【本論】",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "令和二年度の取り組み成果【概要版】令和3年8月 https://www.kkr.mlit.go.jp/plan/suishin/seika2gaiyouban.pdf",
+   "authors": [],
+   "year": 2021,
+   "title": "令和二年度の取り組み成果【概要版】",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "TAKAYANAGI, K. and YAMADA, H. (1999): Effects of benthic flux on short term variations of nutrients in Aburatsubo Bay. Journal of Oceanography, 55, 463-469.",
+   "authors": [
+    "TAKAYANAGI, K.",
+    "YAMADA, H."
+   ],
+   "year": 1999,
+   "title": "Effects of benthic flux on short term variations of nutrients in Aburatsubo Bay",
+   "journal": "Journal of Oceanography",
+   "volume": "55",
+   "issue": null,
+   "pages": "463-469",
+   "doi": null
+  },
+  {
+   "raw": "辻野睦, 玉井恭一 (1996)：大阪湾の底質環境とメイオベントスの分布. 南西水研研報, 29, 87-100.",
+   "authors": [
+    "辻野睦",
+    "玉井恭一"
+   ],
+   "year": 1996,
+   "title": "大阪湾の底質環境とメイオベントスの分布",
+   "journal": "南西水研研報",
+   "volume": "29",
+   "issue": null,
+   "pages": "87-100",
+   "doi": null
+  },
+  {
+   "raw": "中央環境審議会 (2020)：水環境部会 総量削減専門委員会 (9次) (第5回) 資料2 将来予測について https://www.env.go.jp/council/09water/y0920-05b/mat02_1.pdf",
+   "authors": [
+    "中央環境審議会"
+   ],
+   "year": 2020,
+   "title": "水環境部会 総量削減専門委員会 (9次) (第5回) 資料2 将来予測について",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "山本民次 (2014)：瀬戸内海の貧栄養化について (再考). 日本マリンエンジニアリング学会誌, 49, 71-76.",
+   "authors": [
+    "山本民次"
+   ],
+   "year": 2014,
+   "title": "瀬戸内海の貧栄養化について (再考)",
+   "journal": "日本マリンエンジニアリング学会誌",
+   "volume": "49",
+   "issue": null,
+   "pages": "71-76",
+   "doi": null
+  },
+  {
+   "raw": "YAMAMOTO, T., ORIMOTO, K., ASAOKA, S., YAMAMOTO, H. and ONODERA, S. (2021): A conflict between the legacy of eutrophication and cultural oligotrophication in Hiroshima Bay. Oceans, 2, 546-565.",
+   "authors": [
+    "YAMAMOTO, T.",
+    "ORIMOTO, K.",
+    "ASAOKA, S.",
+    "YAMAMOTO, H.",
+    "ONODERA, S."
+   ],
+   "year": 2021,
+   "title": "A conflict between the legacy of eutrophication and cultural oligotrophication in Hiroshima Bay",
+   "journal": "Oceans",
+   "volume": "2",
+   "issue": null,
+   "pages": "546-565",
+   "doi": null
+  },
+  {
+   "raw": "POHLERT, T. (2015): Non-Parametric Trend Tests and Change-Point Detection, R package version 0.0.1.",
+   "authors": [
+    "POHLERT, T."
+   ],
+   "year": 2015,
+   "title": "Non-Parametric Trend Tests and Change-Point Detection",
+   "journal": "R package version 0.0.1",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [
+  "R"
+ ],
+ "datasets": [
+  "国土数値情報（流域メッシュデータ・河川データ）",
+  "大阪湾一斉調査データ",
+  "公共用水域水質測定結果"
+ ],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "present",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "2004–2018 年の夏季における大阪湾の水質特性の変遷：河川負荷とCOD濃度に焦点を当てて"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Changes in water quality and related environmental conditions of Osaka Bay in summers from 2004 to 2018, focusing on river loads and COD concentrations"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "坂田晴香 $ ^{1)(3)}^{*} $·中川耕三 $ ^{2)} $·北澤健二 $ ^{2)} $·山本 澪 $ ^{2)} $·森 航大 $ ^{1)} $·高柳和史 $ ^{1)} $·菊田昌義 $ ^{1)} $·合田賀彦 $ ^{1)} $·立花義裕 $ ^{3)} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "1) 三洋テクノマリン株式会社\n〒 103-0012 東京都中央区日本橋堀留町 1-3-17\nSanyo Techno Marine, Inc."
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "2) 国土交通省神戸港湾空港技術調査事務所"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "3) 三重大学大学院生物资源学研究科"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "La mer 59 : 79-100, 2022, https://doi.org/10.32211/lamer.59.3-4_79"
+   },
+   {
+    "page": 1,
+    "uid": "u1_1",
+    "kind": "quote",
+    "quote": "La mer 59, 2022"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "La mer 59 : 79-100, 2022"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "La mer 59 : 79-100, 2022"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "https://doi.org/10.32211/lamer.59.3-4_79"
+   },
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Société franco-japonaise d'Océanographie, Tokyo"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "La mer 59 : 79-100, 2022"
+   },
+   {
+    "page": 21,
+    "uid": "u21_0",
+    "kind": "quote",
+    "quote": "100"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Keywords: Osaka Bay, COD concentrations, river loads, in-situ COD production"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Abstract: Using data collected from 2004 to 2018, the relationships between fluctuation in water quality and river loads were analyzed in eight areas within Osaka Bay"
+   }
+  ],
+  "正文": [
+   {
+    "page": 1,
+    "uid": "u1_2",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 1,
+    "uid": "u1_4",
+    "kind": "quote",
+    "quote": "1950 年代以降の経済成長に伴い，陸域からの人為的な汚濁負荷が急増し，沿岸海域，とりわけ閉鎖性海域における水質汚濁が深刻な問題となってきた。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 1,
+    "uid": "u1_9",
+    "kind": "quote",
+    "quote": "大阪湾内においても，環境基本法（環境省，1993）に基づく利用目的の適応性に応じた海域別の類型指定がなされ"
+   },
+   {
+    "page": 3,
+    "uid": "u3_9",
+    "kind": "quote",
+    "quote": "Slope 値の有意性検定では，水文時系列の傾向変動解析に適した Mann-Kendall 法（POHLERT, 2015）を用いた。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 20,
+    "uid": "u20_8",
+    "kind": "quote",
+    "quote": "引用文献"
+   },
+   {
+    "page": 20,
+    "uid": "u20_9",
+    "kind": "quote",
+    "quote": "ELDERFIELD, H., LUEDTKE, N., MCCAFFREY, R. J. and BENDER, M. (1981): Benthic flux studies in Narragansett Bay. American Journal of Science, 281, 768-787."
+   },
+   {
+    "page": 21,
+    "uid": "u21_2",
+    "kind": "quote",
+    "quote": "POHLERT, T. (2015): Non-Parametric Trend Tests and Change-Point Detection, R package version 0.0.1."
+   }
+  ],
+  "基金": [
+   {
+    "page": 20,
+    "uid": "u20_6",
+    "kind": "counter",
+    "quote": "本研究の解析に使用したデータは「令和元年度大阪湾における環境再生評価検討業務」の一環で収集整理したものを含みます。",
+    "how": "全文 22 页 130 块扫完：检索 科研費/科学研究費/助成/課題番号/JSPS/KAKENHI/Grants-in-Aid 无命中；p20 谢辞只说明数据来自「令和元年度…環境再生評価検討業務」（業務委托的数据收集）并对重松・中山・谷口三人及两位审稿人致谢，无助成金或课题号；首页脚注仅 DOI 与学会名"
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_9",
+    "kind": "quote",
+    "quote": "Slope 値の有意性検定では，水文時系列の傾向変動解析に適した Mann-Kendall 法（POHLERT, 2015）を用いた。"
+   },
+   {
+    "page": 21,
+    "uid": "u21_2",
+    "kind": "quote",
+    "quote": "Non-Parametric Trend Tests and Change-Point Detection, R package version 0.0.1."
+   }
+  ],
+  "数据集": [
+   {
+    "page": 2,
+    "uid": "u2_7",
+    "kind": "quote",
+    "quote": "エリア区分の際には，国土数値情報（国土交通省，2009）の流域メッシュデータおよび河川ラインデータを参考とした。"
+   },
+   {
+    "page": 3,
+    "uid": "u3_6",
+    "kind": "quote",
+    "quote": "各河川 (近傍小河川を含む) の上流、中流、下流における過去15年のCOD濃度を大阪湾一斉調査データより引用した。"
+   },
+   {
+    "page": 21,
+    "uid": "u21_2",
+    "kind": "quote",
+    "quote": "国土交通省 (2009)：国土数値情報 流域メッシュデータ"
+   }
+  ]
+ },
+ "notes": [
+  "期号 3-4 取自首页 DOI「10.32211/lamer.59.3-4_79」（DOI 内的 59.3-4 即卷 59 期 3-4），citation 行「La mer 59 : 79-100, 2022」本身不载期号；另引学会名 Société franco-japonaise d'Océanographie 作为旁证已在 evidence 中列出",
+  "日英双题：和文入 title（u0_1），英文入 title_en（u0_2，与作者同块）；关键词仅英文 4 条（u0_4），无日文キーワード行；仅有英文 Abstract（u0_3），无日文要旨，abstract 记 null、abstract_en 记首段",
+  "软件判 present：正文明确「Mann-Kendall 法（POHLERT, 2015）を用いた」，文献表中 POHLERT (2015) 为 R package version 0.0.1（trend 包），属分析工具；原文未出现「R を用いて」字样，依据为包引用，已在 evidence 双条并列",
+  "数据集判 present：国土数値情報（流域メッシュ・河川ラインデータ）、大阪湾一斉調査データ、公共用水域水質測定結果三源均明示用于分析；基金判 absent_in_source（谢辞中的「令和元年度…業務」为数据收集业务，非研究助成）"
+ ]
+}

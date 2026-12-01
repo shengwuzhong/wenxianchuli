@@ -1,0 +1,298 @@
+[
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "期刊",
+  "verdict": "present",
+  "value": {
+   "journal": null,
+   "journal_en": "The Physical Society of Japan (JPS)"
+  },
+  "escalation": false,
+  "note": "p0:u0_0 页眉逐字「{Page-header} The Physical Society of Japan (JPS)」——本页唯一刊名行，B 值在该块逐字命中（§3#4 页眉为刊名最可靠来源）。和文刊名此页未印，journal 记 null。A 判 absent 未指出该页眉位印的是别物，不构成 §4.4 版面反证。"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "出版年",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "单页予稿：p0:u0_0 仅学会英文名，p0:u0_19「{Page-number} 176」为页码，全会场代码「22pRF-7」「22pRG-1」（p0:u0_1/p0:u0_2）不含年份。予稿集/会议录无年卷期固定位置（§4.4 第2类），A 的 absent 拿不出 page+uid 反证 → unknown。"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "卷",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "全页 21 块无「第N巻/N巻/Vol.」形态（p0:u0_0~u0_20 全扫）；但予稿集页无卷号固定位（§4.4 第2类），无法断定原文没有 → unknown，A 的 absent 无 page+uid 反证。"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "期",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "全页无「第N号/N号/No.N」形态；予稿集页期号无固定位（§4.4 第2类）→ unknown。p0:u0_1「22pRF-7」是会场/日代码，不是期号。"
+ },
+ {
+  "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "zone": "A",
+  "field": "参考文献",
+  "verdict": "present",
+  "value": {
+   "references": [
+    {
+     "raw": "Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)",
+     "authors": [
+      "Y. Kurita",
+      "T. Morinari"
+     ],
+     "year": null,
+     "title": "arXiv:0704.1096 (cond-mat.other)",
+     "journal": "arXiv",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    }
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_18 逐字「Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)」——单页予稿也印了文献行，B 逐字命中；A 的 absent 与原文文字直接冲突。"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "期刊",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "本篇是口絵写真页（p0:u0_3「口絵写真－1 野尻川に振動センサーを設置した様子」、p0:u0_2「（本文41－45頁参照）」），页眉 p0:u0_0 印的是系列题「〈シリーズ『はかる』現地観測（14）現地土石流観測（その2）」而非刊头，全页 5 块无刊名。属抽印/单页图片页，无刊名固定位（§4.4 第2类），B 的 absent 无 page+uid 反证 → unknown。"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "出版年",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "全页 5 块（p0:u0_0~u0_4）无西历/元号；本页为口絵，年份印在刊头或本文页，本页无年号固定位（§4.4 第2类）→ unknown。A 自己也判 unknown，B 的 absent 无 §4.4 反证。"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "卷",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "全页无「第N巻/N巻/Vol.」；口絵页无卷号固定位（§4.4 第2类）→ unknown，B 的 absent 无 page+uid 反证。"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "期",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "全页无「第N号/N号/No.N」；口絵页无期号固定位（§4.4 第2类）→ unknown，B 的 absent 无 page+uid 反证。"
+ },
+ {
+  "doc": "00579_sabo_75_1_75_Pict01_2",
+  "zone": "A",
+  "field": "页码",
+  "verdict": "present",
+  "value": "41－45",
+  "escalation": false,
+  "note": "p0:u0_2 逐字「（本文41－45頁参照）」——B 的 41-45 命中（原文用全角－，按 §4 原样取「41－45」）。本页为所辖本文 41－45 頁の口絵，页码取值有原文依据；A 的 absent 与原文文字冲突。"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "期刊",
+  "verdict": "present",
+  "value": {
+   "journal": "日本科学教育学会 年会論文集",
+   "journal_en": "Japan Society for Science Education"
+  },
+  "escalation": false,
+  "note": "p0:u0_1 页眉「{Page-header} 日本科学教育学会 年会論文集 31 (2007)」（和文刊名+卷+年），p0:u0_0 页眉第二行逐字「Japan Society for Science Education」——A 的 journal_en 在原文命中，B 置 null 属漏录。"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "正文",
+  "verdict": "present",
+  "value": "勤務校は、1学年8クラスの全日制普通科の学校で、2年生から理系と文系に分けていて、情報A（平成19年入学生からは情報C）を1年次と2年次に各1単位で履修させている。",
+  "escalation": false,
+  "note": "p0:u0_5「1. はじめに」是节标题（§4.2 明令不得作起点），A 取值不合规。正文首段为 p0:u0_7「勤務校は、1学年8クラスの…」；p0:u0_6「実習題材との関連では、…自分たちの旅行」承接 p0:u0_8 末句「…授業を展開している。」且在 p1:u1_1 续为「プランを売り込むための CM を作成し」，故 p0:u0_6 非首段，B 取值成立（≤600 字，未截断）。"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "国勢調査 (2005)"
+   ]
+  },
+  "escalation": false,
+  "note": "p1:u1_4 逐字「- 国勢調査 (2005) のデータのダウンロード (Excel ファイル) 「統計表・第1表」」——A 值在该块逐字命中，形态为「名称 (年)」，与 §3#12 的「（著者 年）」同形。B 的 absent 拿不出 §4.4 反证（引文句在正文中无固定版面位）。附注：该串同时属 §3#16 数据集语境，但引文句只判有无引文标记形态。"
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "zone": "A",
+  "field": "软件",
+  "verdict": "present",
+  "value": {
+   "software": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "ホームページ・ビルダー",
+    "「地図を描く！」",
+    "地理情報分析支援システム (MANDARA)",
+    "GoogleEarth",
+    "カシミール3D",
+    "「住所2KML for Excel」",
+    "Paint"
+   ]
+  },
+  "escalation": false,
+  "note": "逐项可命中：p0:u0_8「Word, Excel, PowerPoint, ホームページ・ビルダーなどで」、p1:u1_7「- 「地図を描く！」の Web ページにアクセス」、p3:u3_7「(4) 地理情報分析支援システム (MANDARA)」、p2:u2_3「GoogleEarth に表示する」、p2:u2_13「「カシミール 3D」を利用して」、p3:u3_8「(7) 「住所2KML for Excel」」、p1:u1_10「Paint などの画像処理ソフト」。A 更全；B 漏「地図を描く！」「住所2KML for Excel」Paint，并把机构全称简写为 MANDARA。"
+ },
+ {
+  "doc": "09_漢文學會々報_1934_渡邊末吾",
+  "zone": "A",
+  "field": "页码",
+  "verdict": "present",
+  "value": "八八-一〇七",
+  "escalation": false,
+  "note": "原文页码为漢数字：p0:u0_8「{Page-header} 八八」起，p19:u19_2「{Page-number} 一〇七」止（p1=八九、p2=九〇、p3=九一、p4=九二 … p18=一〇六）。A 保漢数字合 §4 原样；B 转阿拉伯数字 88-107 属改写。"
+ },
+ {
+  "doc": "09_漢文學會々報_1934_渡邊末吾",
+  "zone": "A",
+  "field": "正文",
+  "verdict": "present",
+  "value": "と。是れ詩除商に依りて知り得る最古の傳説なり。此の詩の制作年代が最古なりと言ふにはあらず。傳説の内容最も古きなり。而て姜嫄の后稷を生むに至りし経緯に關しては毛詩と三家、その説を異にす。",
+  "escalation": false,
+  "note": "p0:u0_0 整块逐字（该块以「と。是れ詩除商に依りて…」起、以「…毛詩と三家、その説を異にす。」止）；A 值为其真子串，漏块首「と。」；B 更全且逐字，按「一方是原文真子串另一方更全→取更全」取 B。"
+ },
+ {
+  "doc": "09_漢文學會々報_1934_渡邊末吾",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "（注2）",
+    "（注3）",
+    "（注4）",
+    "（注5）"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_1 逐字：「（注2）、游國恩著「楚辭概論」第三篇第九章引。」「（注3）、鄭賓于著「中國文學流變史」…」「（注4）、兒島博士「支那文學史綱」…」「（注5）、同前、第九章引。」。§3#12 明列「注N」为引文标记，B 四项全部命中，A 的 absent 不成立（全文另无其他注号）。"
+ },
+ {
+  "doc": "02084_kaiganrin_22_1_22_1",
+  "zone": "A",
+  "field": "机构",
+  "verdict": "present",
+  "value": {
+   "affiliations": [
+    "東京都市大学名誉教授",
+    "東京都市大學環境學部"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_12 脚注逐字：「^{1} 東京都市大学名誉教授，Professor Emeritus of Tokyo City University」「^{2} 東京都市大學環境學部，Faculty of Environment, Tokyo City University, Ushikubonishi 3-3-1, …」。A 与原文一致；B 的「東京都市大学（名誉教授）」加了原文没有的括号，「東京都市大学環境學部」把原文「大學/學部」改成「大学/学部」，属改写。"
+ },
+ {
+  "doc": "02084_kaiganrin_22_1_22_1",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "(猿田他, 2018)",
+    "(林田,2012)",
+    "(吉崎,2021)",
+    "(近田,2013)",
+    "(青野他,1974)",
+    "堀田(2012)",
+    "真木(1999)",
+    "ミロス・ホリー(1983)",
+    "(田中他, 2002)",
+    "Onoda et al. (2011)",
+    "(国正他，2012)",
+    "倉内(1956)",
+    "井出(1963)"
+   ]
+  },
+  "escalation": false,
+  "note": "锚点：p0:u0_6「少ない(猿田他, 2018)」、p0:u0_7「(近田,2013)」「(青野他,1974；山本他,2008)」「(林田,2012；林田,2021；…)」、p1:u1_2「堀田(2012)，真木(1999)，ミロス・ホリー(1983)」、p5:u5_0「(田中他, 2002)。またOnoda et al. (2011)」、p5「(国正他，2012))．倉内(1956)，井出(1963)は」。A(12)+B(7) 各有漏项，取并集、按原文形态修正：B「林田(2012)」原文作「林田,2012」，A 的「(堀田,2012)」「(真木,1999)」「(ミロス・ホリー,1983)」「(井出(1963))」原文分别为「堀田(2012)」「真木(1999)」「ミロス・ホリー(1983)」「井出(1963)」。两方均未录全（如「(東日本大震災に係る海岸防災林の再生に関する検討会,2012)」「(中島他, 2018)」不在任一方清单内）。"
+ },
+ {
+  "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+  "zone": "B",
+  "field": "作者",
+  "verdict": "present",
+  "value": {
+   "authors": [
+    "中曾 康壽",
+    "中尾 正喜",
+    "西岡 真稔",
+    "上田 憲治",
+    "中村 和弘",
+    "森川 俊英",
+    "Yuzo KAWAI"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_3 逐字「正会員 ○中曾 康壽 … 非会員 森川 俊英 森川鑿泉工業所」，p0:u0_4 英文署名区第 7 位「Yuzo KAWAI*⁶」(*⁶ Osaka City)，共 7 人。B 与原文一致（含空格、繁「曾」）；A 写「中曽康壽」与原文「中曾 康壽」字与空格均不符，且漏第 7 作者。"
+ },
+ {
+  "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+  "zone": "B",
+  "field": "基金",
+  "verdict": "present",
+  "value": {
+   "funding": [
+    "この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発｣の実施により得られたものです。"
+   ]
+  },
+  "escalation": false,
+  "note": "p3:u3_12（【あとがき】）逐字：「この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱の…技術開発｣の実施により得られたものです。」。A 与原句逐字相同（含半角｢｣、省略号前无空格）；B 截去句首「この成果は、」与句末「の実施により得られたものです。」，并把原文半角｢｣改成全角「」，属改写。"
+ },
+ {
+  "doc": "02096_chikusan_82_2_82_2_147",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "(Loselら 2006)",
+    "（Hanssonら1980）",
+    "(Lundstromら1994)",
+    "(Annor-Frempongら1997)",
+    "(Font i FurnolsとOliver 1999)",
+    "(Garcia-Regueiro と Rius 1998)",
+    "(Andersson ら 1997)",
+    "(Hansen ら 1994)",
+    "(Babol ら 1997a，b)",
+    "(Tuomola ら 1996)",
+    "Wilkins（1990）",
+    "Yoshihara と Maruta（1977）",
+    "Rius と Garcia-Regueiro (2001)"
+   ]
+  },
+  "escalation": false,
+  "note": "锚点：p0:u0_6「食味とされる(Loselら 2006)」、p0:u0_8「（Hanssonら1980）」「（Lundstromら1994；Annor-Frempongら1997；Font i FurnolsとOliver 1999；…）」「（Lundstromら1994；Tuomolaら1996；Wisemanら1999）」、p1:u1_4「（Garcia-Regueiro と Rius 1998）」、p1:u1_10「（Andersson ら 1997）」「Hansson ら（1980）」、p3「Wilkins（1990）」「Yoshi-hara と Maruta（1977）」「Rius と Garcia-Regueiro (2001)」。B 的「（Lundstromら1994；Annor-Frempongら1997；Font i FurnolsとOliver 1999）」是把原文 6 条成组引文截断后连写成一条（漏 Deslandesら2001 等 3 条且缺右括号），违 §4.1 逐条拆，不采；取 A 的拆分，补 B 独有的 Rius と Garcia-Regueiro (2001)，并把 A 的多余外括修正为原文形态（Wilkins（1990）、Yoshihara と Maruta（1977））。两方均未录全（如「（Lundstromら1988；Hansenら1994；…）」「(Beague ら 1997 ; Siret ら 1997)」不在任一方清单内）。"
+ }
+]

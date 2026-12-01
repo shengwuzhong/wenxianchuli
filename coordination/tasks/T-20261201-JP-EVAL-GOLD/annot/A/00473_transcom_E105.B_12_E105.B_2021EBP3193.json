@@ -1,0 +1,777 @@
+{
+ "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+ "zone": "A",
+ "document_type": "article",
+ "title": "Random Access Identifier-Linked Receiver Beamforming with Transmitter Filtering in TDD-Based Random Access",
+ "title_en": "Random Access Identifier-Linked Receiver Beamforming with Transmitter Filtering in TDD-Based Random Access",
+ "authors": [
+  "Yuto MUROKI",
+  "Yotaro MURAKAMI",
+  "Yoshihisa KISHIYAMA",
+  "Kenichi HIGUCHI"
+ ],
+ "affiliations": [
+  "Graduate School of Science and Technology, Tokyo University of Science",
+  "NTT DOCOMO, INC."
+ ],
+ "journal": "IEICE Transactions on Communications",
+ "journal_en": "IEICE TRANS. COMMUN.",
+ "year": 2022,
+ "volume": "E105–B",
+ "issue": "12",
+ "pages_range": "1548-1558",
+ "keywords": [
+  "NOMA",
+  "random access",
+  "multi-packet reception",
+  "mMTC",
+  "URLLC",
+  "TDD",
+  "active user detection",
+  "channel estimation",
+  "beamforming",
+  "transmitter filtering"
+ ],
+ "abstract": "This paper proposes a novel random access identifier (RAID)-linked receiver beamforming method for time division duplex (TDD)-based random access. When the number of receiver antennas at the base station is large in a massive multiple-input multiple-output (MIMO) scenario, the channel estimation accuracy per receiver antenna at the base station receiver is degraded due to the limited received signal power per antenna from the user terminal. This results in degradation in the receiver beamforming (BF) or antenna diversity combining and active RAID detection. The purpose of the proposed method is to achieve accurate active RAID detection and channel estimation with a reasonable level of computational complexity at the base station receiver. In the proposed method, a unique receiver BF vector applied at the base station is linked to each of the M RAIDs prepared by the system. The user terminal selects an appropriate pair comprising a receiver BF vector and a RAID in advance based on the channel estimation results in the downlink assuming channel reciprocity in a TDD system. Therefore, per-receiver antenna channel estimation for receiver BF is not necessary in the proposed method. Furthermore, in order to utilize fully the knowledge of the channel at the user transmitter, we propose applying transmitter filtering (TF) to the proposed method for efective channel shortening in order to increase the orthogonal preambles for active RAID detection and channel estimation prepared for each RAID. Computer simulation results show that the proposed method greatly improves the accuracy of active RAID detection and channel estimation. This results in lower error rates than that for the conventional method performing channel estimation at each antenna in a massive MIMO environment.",
+ "abstract_en": "This paper proposes a novel random access identifier (RAID)-linked receiver beamforming method for time division duplex (TDD)-based random access. When the number of receiver antennas at the base station is large in a massive multiple-input multiple-output (MIMO) scenario, the channel estimation accuracy per receiver antenna at the base station receiver is degraded due to the limited received signal power per antenna from the user terminal. This results in degradation in the receiver beamforming (BF) or antenna diversity combining and active RAID detection. The purpose of the proposed method is to achieve accurate active RAID detection and channel estimation with a reasonable level of computational complexity at the base station receiver. In the proposed method, a unique receiver BF vector applied at the base station is linked to each of the M RAIDs prepared by the system. The user terminal selects an appropriate pair comprising a receiver BF vector and a RAID in advance based on the channel estimation results in the downlink assuming channel reciprocity in a TDD system. Therefore, per-receiver antenna channel estimation for receiver BF is not necessary in the proposed method. Furthermore, in order to utilize fully the knowledge of the channel at the user transmitter, we propose applying transmitter filtering (TF) to the proposed method for efective channel shortening in order to increase the orthogonal preambles for active RAID detection and channel estimation prepared for each RAID. Computer simulation results show that the proposed method greatly improves the accuracy of active RAID detection and channel estimation. This results in lower error rates than that for the conventional method performing channel estimation at each antenna in a massive MIMO environment.",
+ "body_excerpt": "Compared to scheduling-based access methods, random access methods [1]–[5] implementing multi-packet reception [6] based on non-orthogonal multiple access (NOMA) with an advanced transceiver [7] can reduce the control-signaling overhead and transmission delay.",
+ "citation_spans": [
+  "[1]–[5]",
+  "[4], [11], [12]",
+  "[19], [20]",
+  "[3], [22]–[25]",
+  "[26]",
+  "[27]",
+  "[28]"
+ ],
+ "references": [
+  {
+   "raw": "[1] M. Shirvanimoghaddam, M. Dohler, and S.J. Johnson, “Massive non-orthogonal multiple access for cellular IoT: Potentials and limitations,” IEEE Commun. Mag., vol.55, no.9, pp.55–61, Sept. 2017.",
+   "authors": [
+    "M. Shirvanimoghaddam",
+    "M. Dohler",
+    "S.J. Johnson"
+   ],
+   "year": 2017,
+   "title": "Massive non-orthogonal multiple access for cellular IoT: Potentials and limitations",
+   "journal": "IEEE Commun. Mag.",
+   "volume": "55",
+   "issue": "9",
+   "pages": "55–61",
+   "doi": null
+  },
+  {
+   "raw": "[2] Y. Hu, C. Xu, and L. Ping, “NOMA and IDMA in random access systems,” Proc. IEEE VTC2018-Spring, Porto, Portugal, June 2018.",
+   "authors": [
+    "Y. Hu",
+    "C. Xu",
+    "L. Ping"
+   ],
+   "year": 2018,
+   "title": "NOMA and IDMA in random access systems",
+   "journal": "Proc. IEEE VTC2018-Spring",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[3] L. Liu, E.G. Larsson, W. Yu, P. Popovski, C. Stefanovic, and E. de Carvalho, \"Sparse signal processing for grant-free massive connectivity: A future paradigm for random access protocols in the Internet of Things,\" IEEE Signal Process. Mag., vol.35, no.5, pp.88-99, Sept. 2018.",
+   "authors": [
+    "L. Liu",
+    "E.G. Larsson",
+    "W. Yu",
+    "P. Popovski",
+    "C. Stefanovic",
+    "E. de Carvalho"
+   ],
+   "year": 2018,
+   "title": "Sparse signal processing for grant-free massive connectivity: A future paradigm for random access protocols in the Internet of Things",
+   "journal": "IEEE Signal Process. Mag.",
+   "volume": "35",
+   "issue": "5",
+   "pages": "88-99",
+   "doi": null
+  },
+  {
+   "raw": "[4] M. Kawata, K. Tateishi, and K. Higuchi, \"Performance evaluation of IDMA-based random access with various structures of interference canceller,\" IEICE Trans. Commun., vol.E103-B, no.9, pp.1030-1037, Sept. 2020.",
+   "authors": [
+    "M. Kawata",
+    "K. Tateishi",
+    "K. Higuchi"
+   ],
+   "year": 2020,
+   "title": "Performance evaluation of IDMA-based random access with various structures of interference canceller",
+   "journal": "IEICE Trans. Commun.",
+   "volume": "E103-B",
+   "issue": "9",
+   "pages": "1030-1037",
+   "doi": null
+  },
+  {
+   "raw": "[5] Y. Chen, G. Wang, H. Yi, and W. Zhang, \"Priority-based distributed queuing random access mechanism for mMTC/uRLLC terminals coexistence,\" Proc. IEEE VTC2021-Spring, Virtual Conference, April-May 2021.",
+   "authors": [
+    "Y. Chen",
+    "G. Wang",
+    "H. Yi",
+    "W. Zhang"
+   ],
+   "year": 2021,
+   "title": "Priority-based distributed queuing random access mechanism for mMTC/uRLLC terminals coexistence",
+   "journal": "Proc. IEEE VTC2021-Spring",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[6] J. Metzner, \"On improving utilization in ALOHA networks,\" IEEE Trans. Commun., vol.COM-24, no.4, pp.447-448, April 1976.",
+   "authors": [
+    "J. Metzner"
+   ],
+   "year": 1976,
+   "title": "On improving utilization in ALOHA networks",
+   "journal": "IEEE Trans. Commun.",
+   "volume": "COM-24",
+   "issue": "4",
+   "pages": "447-448",
+   "doi": null
+  },
+  {
+   "raw": "[7] K. Higuchi and A. Benjebbour, \"Non-orthogonal multiple access (NOMA) with successive interference cancellation for future radio access,\" IEICE Trans. Commun., vol.E98-B, no.3, pp.403-414, March 2015.",
+   "authors": [
+    "K. Higuchi",
+    "A. Benjebbour"
+   ],
+   "year": 2015,
+   "title": "Non-orthogonal multiple access (NOMA) with successive interference cancellation for future radio access",
+   "journal": "IEICE Trans. Commun.",
+   "volume": "E98-B",
+   "issue": "3",
+   "pages": "403-414",
+   "doi": null
+  },
+  {
+   "raw": "[8] ITU-R, \"IMT Vision – Framework and overall objectives of the future development of IMT for 2020 and beyond,\" Recommendation M.2083-0, Sept. 2015.",
+   "authors": [
+    "ITU-R"
+   ],
+   "year": 2015,
+   "title": "IMT Vision – Framework and overall objectives of the future development of IMT for 2020 and beyond",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[9] E. Dahlman, S. Parkvall, and J. Sköld, 5G NR: The Next Generation Wireless Access Technology, Academic Press, 2018.",
+   "authors": [
+    "E. Dahlman",
+    "S. Parkvall",
+    "J. Sköld"
+   ],
+   "year": 2018,
+   "title": "5G NR: The Next Generation Wireless Access Technology",
+   "journal": "Academic Press",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[10] NTT DOCOMO, \"White paper: 5G evolution and 6G,\" Jan. 2020.",
+   "authors": [
+    "NTT DOCOMO"
+   ],
+   "year": 2020,
+   "title": "White paper: 5G evolution and 6G",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[11] 3GPP, RP-182894, \"New work item: 2-step RACH for NR,\" Dec. 2018.",
+   "authors": [
+    "3GPP"
+   ],
+   "year": 2018,
+   "title": "New work item: 2-step RACH for NR",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[12] E. Peralta, T. Levanen, F. Frederiksen, and M. Valkama, \"Two-step random access in 5G new radio: Channel structure design and performance,\" Proc. IEEE VTC2021-Spring, Virtual Conference, April-May 2021.",
+   "authors": [
+    "E. Peralta",
+    "T. Levanen",
+    "F. Frederiksen",
+    "M. Valkama"
+   ],
+   "year": 2021,
+   "title": "Two-step random access in 5G new radio: Channel structure design and performance",
+   "journal": "Proc. IEEE VTC2021-Spring",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[13] E. Dahlman, S. Parkvall, J. Sköld, and P. Beming, 3G Evolution: HSPA and LTE for Mobile Broadband, 2nd ed., Academic Press, 2008.",
+   "authors": [
+    "E. Dahlman",
+    "S. Parkvall",
+    "J. Sköld",
+    "P. Beming"
+   ],
+   "year": 2008,
+   "title": "3G Evolution: HSPA and LTE for Mobile Broadband",
+   "journal": "Academic Press",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[14] E. Dahlman, S. Parkvall, and J. Sköld, 4G: LTE/LTE-Advanced for Mobile Broadband, 2nd ed., Academic Press, 2013.",
+   "authors": [
+    "E. Dahlman",
+    "S. Parkvall",
+    "J. Sköld"
+   ],
+   "year": 2013,
+   "title": "4G: LTE/LTE-Advanced for Mobile Broadband",
+   "journal": "Academic Press",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[15] L. Ping, L. Liu, K. Wu, and W.K. Leung, \"Interleave division multiple-access,\" IEEE Trans. Wireless Commun., vol.5, no.4, pp.938-947, April 2006.",
+   "authors": [
+    "L. Ping",
+    "L. Liu",
+    "K. Wu",
+    "W.K. Leung"
+   ],
+   "year": 2006,
+   "title": "Interleave division multiple-access",
+   "journal": "IEEE Trans. Wireless Commun.",
+   "volume": "5",
+   "issue": "4",
+   "pages": "938-947",
+   "doi": null
+  },
+  {
+   "raw": "[16] R. Hoshyar, F.P. Wathan, and R. Tafazolli, \"Novel low-density signature for synchronous CDMA systems over AWGN channels,\" IEEE Trans. Signal Process., vol.56, no.4, pp.1616-1626, April 2008.",
+   "authors": [
+    "R. Hoshyar",
+    "F.P. Wathan",
+    "R. Tafazolli"
+   ],
+   "year": 2008,
+   "title": "Novel low-density signature for synchronous CDMA systems over AWGN channels",
+   "journal": "IEEE Trans. Signal Process.",
+   "volume": "56",
+   "issue": "4",
+   "pages": "1616-1626",
+   "doi": null
+  },
+  {
+   "raw": "[17] K. Au, L. Zhang, H. Nikopour, E. Yi, and A. Bayesteh, \"Uplink contention based SCMA for 5G radio access,\" Proc. IEEE Globecom2014, Austin, USA, Dec. 2014.",
+   "authors": [
+    "K. Au",
+    "L. Zhang",
+    "H. Nikopour",
+    "E. Yi",
+    "A. Bayesteh"
+   ],
+   "year": 2014,
+   "title": "Uplink contention based SCMA for 5G radio access",
+   "journal": "Proc. IEEE Globecom2014",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[18] J. Zhang, P. Pan, L.-L. Yang, and R.G. Maunder, \"Channel estimation and user activity identification in massive grant-free multiple-access,\" IEEE Open J. Veh. Technol., vol.1, pp.296-316, 2020.",
+   "authors": [
+    "J. Zhang",
+    "P. Pan",
+    "L.-L. Yang",
+    "R.G. Maunder"
+   ],
+   "year": 2020,
+   "title": "Channel estimation and user activity identification in massive grant-free multiple-access",
+   "journal": "IEEE Open J. Veh. Technol.",
+   "volume": "1",
+   "issue": null,
+   "pages": "296-316",
+   "doi": null
+  },
+  {
+   "raw": "[19] D. Chu, \"Polyphase codes with good periodic correlation properties,\" IEEE Trans. Inf. Theory, vol.18, no.4, pp.531-532, July 1972.",
+   "authors": [
+    "D. Chu"
+   ],
+   "year": 1972,
+   "title": "Polyphase codes with good periodic correlation properties",
+   "journal": "IEEE Trans. Inf. Theory",
+   "volume": "18",
+   "issue": "4",
+   "pages": "531-532",
+   "doi": null
+  },
+  {
+   "raw": "[20] T. Kawamura, Y. Kishiyama, K. Higuchi, and M. Sawahashi, \"Orthogonal pilot channel using combination of FDMA and CDMA in single-carrier FDMA-based evolved UTRA uplink,\" IEICE Trans. Commun., vol.E91-B, no.7, pp.2299-2309, July 2008.",
+   "authors": [
+    "T. Kawamura",
+    "Y. Kishiyama",
+    "K. Higuchi",
+    "M. Sawahashi"
+   ],
+   "year": 2008,
+   "title": "Orthogonal pilot channel using combination of FDMA and CDMA in single-carrier FDMA-based evolved UTRA uplink",
+   "journal": "IEICE Trans. Commun.",
+   "volume": "E91-B",
+   "issue": "7",
+   "pages": "2299-2309",
+   "doi": null
+  },
+  {
+   "raw": "[21] H. Papadopoulos, C. Wang, O. Bursalioglu, X. Hou, and Y. Kishiyama, \"Massive MIMO technologies and challenges towards 5G,\" IEICE Trans. Commun., vol.E99-B, no.3, pp.602-621, March 2016.",
+   "authors": [
+    "H. Papadopoulos",
+    "C. Wang",
+    "O. Bursalioglu",
+    "X. Hou",
+    "Y. Kishiyama"
+   ],
+   "year": 2016,
+   "title": "Massive MIMO technologies and challenges towards 5G",
+   "journal": "IEICE Trans. Commun.",
+   "volume": "E99-B",
+   "issue": "3",
+   "pages": "602-621",
+   "doi": null
+  },
+  {
+   "raw": "[22] L. Liu and W. Yu, \"Massive connectivity with massive MIMO—Part I: Device activity detection and channel estimation,\" IEEE Trans. Signal Process., vol.66, no.11, pp.2933-2946, June 2018.",
+   "authors": [
+    "L. Liu",
+    "W. Yu"
+   ],
+   "year": 2018,
+   "title": "Massive connectivity with massive MIMO—Part I: Device activity detection and channel estimation",
+   "journal": "IEEE Trans. Signal Process.",
+   "volume": "66",
+   "issue": "11",
+   "pages": "2933-2946",
+   "doi": null
+  },
+  {
+   "raw": "[23] M. Ke, Z. Gao, Y. Wu, X. Gao, and R. Schober, \"Compressive sensing-based adaptive active user detection and channel estimation: Massive access meets massive MIMO,\" IEEE Trans. Signal Process., vol.68, pp.764-779, 2020.",
+   "authors": [
+    "M. Ke",
+    "Z. Gao",
+    "Y. Wu",
+    "X. Gao",
+    "R. Schober"
+   ],
+   "year": 2020,
+   "title": "Compressive sensing-based adaptive active user detection and channel estimation: Massive access meets massive MIMO",
+   "journal": "IEEE Trans. Signal Process.",
+   "volume": "68",
+   "issue": null,
+   "pages": "764-779",
+   "doi": null
+  },
+  {
+   "raw": "[24] T. Hara and K. Ishibashi, \"Grant-free non-orthogonal multiple access with multiple-antenna base station and its efficient receiver design,\" IEEE Access, vol.7, pp.175717–175726, 2019.",
+   "authors": [
+    "T. Hara",
+    "K. Ishibashi"
+   ],
+   "year": 2019,
+   "title": "Grant-free non-orthogonal multiple access with multiple-antenna base station and its efficient receiver design",
+   "journal": "IEEE Access",
+   "volume": "7",
+   "issue": null,
+   "pages": "175717–175726",
+   "doi": null
+  },
+  {
+   "raw": "[25] H. Jiang, D. Qu, J. Ding, and T. Jiang, \"Multiple preambles for high success rate of grant-free random access with massive MIMO,\" IEEE Trans. Wireless Commun., vol.18, no.10, pp.4779–4789, Oct. 2019.",
+   "authors": [
+    "H. Jiang",
+    "D. Qu",
+    "J. Ding",
+    "T. Jiang"
+   ],
+   "year": 2019,
+   "title": "Multiple preambles for high success rate of grant-free random access with massive MIMO",
+   "journal": "IEEE Trans. Wireless Commun.",
+   "volume": "18",
+   "issue": "10",
+   "pages": "4779–4789",
+   "doi": null
+  },
+  {
+   "raw": "[26] H. Huang, S. Guo, G. Gui, Z. Yang, J. Zhang, H. Sari, and F. Adachi, \"Deep learning for physical-layer 5G wireless techniques: Opportunities, challenges and solutions,\" IEEE Wireless Commun., vol.27, no.1, pp.214–222, Feb. 2020.",
+   "authors": [
+    "H. Huang",
+    "S. Guo",
+    "G. Gui",
+    "Z. Yang",
+    "J. Zhang",
+    "H. Sari",
+    "F. Adachi"
+   ],
+   "year": 2020,
+   "title": "Deep learning for physical-layer 5G wireless techniques: Opportunities, challenges and solutions",
+   "journal": "IEEE Wireless Commun.",
+   "volume": "27",
+   "issue": "1",
+   "pages": "214–222",
+   "doi": null
+  },
+  {
+   "raw": "[27] J. Ma, C. Liang, C. Xu, and L. Ping, \"On orthogonal and superimposed pilot schemes in massive MIMO NOMA systems,\" IEEE J. Sel. Areas Commun., vol.35, no.12, pp.2696–2707, Dec. 2017.",
+   "authors": [
+    "J. Ma",
+    "C. Liang",
+    "C. Xu",
+    "L. Ping"
+   ],
+   "year": 2017,
+   "title": "On orthogonal and superimposed pilot schemes in massive MIMO NOMA systems",
+   "journal": "IEEE J. Sel. Areas Commun.",
+   "volume": "35",
+   "issue": "12",
+   "pages": "2696–2707",
+   "doi": null
+  },
+  {
+   "raw": "[28] C. Xu, Y. Hu, C. Liang, J. Ma, and L. Ping, \"Massive MIMO, nonorthogonal multiple access and interleave division multiple access,\" IEEE Access, vol.5, pp.14728–14748, 2017.",
+   "authors": [
+    "C. Xu",
+    "Y. Hu",
+    "C. Liang",
+    "J. Ma",
+    "L. Ping"
+   ],
+   "year": 2017,
+   "title": "Massive MIMO, nonorthogonal multiple access and interleave division multiple access",
+   "journal": "IEEE Access",
+   "volume": "5",
+   "issue": null,
+   "pages": "14728–14748",
+   "doi": null
+  },
+  {
+   "raw": "[29] D. Falconer, S.L. Ariyavisitakul, A. Benyamin-Seeyar, and B. Edison, \"Frequency domain equalization for single-carrier broadband wireless systems,\" IEEE Commun. Mag., vol.40, no.4, pp.58–66, April 2002.",
+   "authors": [
+    "D. Falconer",
+    "S.L. Ariyavisitakul",
+    "A. Benyamin-Seeyar",
+    "B. Edison"
+   ],
+   "year": 2002,
+   "title": "Frequency domain equalization for single-carrier broadband wireless systems",
+   "journal": "IEEE Commun. Mag.",
+   "volume": "40",
+   "issue": "4",
+   "pages": "58–66",
+   "doi": null
+  },
+  {
+   "raw": "[30] T. Tomizawa, Y. Kishiyama, and K. Higuchi, \"Performance evaluation of IDMA-based random access considering user detection and channel estimation,\" Proc. ISPACS 2019, Taipei, Taiwan, Dec. 2019.",
+   "authors": [
+    "T. Tomizawa",
+    "Y. Kishiyama",
+    "K. Higuchi"
+   ],
+   "year": 2019,
+   "title": "Performance evaluation of IDMA-based random access considering user detection and channel estimation",
+   "journal": "Proc. ISPACS 2019",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[31] N. Al-Dhahir, \"FIR channel-shortening equalizers for MIMO ISI channels,\" IEEE Trans. Commun., vol.49, no.2, pp.213–218, Feb. 2001.",
+   "authors": [
+    "N. Al-Dhahir"
+   ],
+   "year": 2001,
+   "title": "FIR channel-shortening equalizers for MIMO ISI channels",
+   "journal": "IEEE Trans. Commun.",
+   "volume": "49",
+   "issue": "2",
+   "pages": "213–218",
+   "doi": null
+  },
+  {
+   "raw": "[32] F. Rusek and A. Prlja, \"Optimal channel shortening for MIMO and ISI channels,\" IEEE Trans. Wireless Commun., vol.11, no.2, pp.810–818, Feb. 2012.",
+   "authors": [
+    "F. Rusek",
+    "A. Prlja"
+   ],
+   "year": 2012,
+   "title": "Optimal channel shortening for MIMO and ISI channels",
+   "journal": "IEEE Trans. Wireless Commun.",
+   "volume": "11",
+   "issue": "2",
+   "pages": "810–818",
+   "doi": null
+  },
+  {
+   "raw": "[33] I. Cosovic, M. Schnell, and A. Springer, \"On the performance of different channel pre-compensation techniques for uplink time division duplex MC-CDMA,\" Proc. IEEE VTC2003-Fall, Orlando, U.S.A., Oct. 2003.",
+   "authors": [
+    "I. Cosovic",
+    "M. Schnell",
+    "A. Springer"
+   ],
+   "year": 2003,
+   "title": "On the performance of different channel pre-compensation techniques for uplink time division duplex MC-CDMA",
+   "journal": "Proc. IEEE VTC2003-Fall",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[34] K. Nakamura, K. Takeda, and K. Higuchi, \"Joint transmitter/receiver channel equalization for frequency-domain punctured turbo codes,\" Proc. IEEE VTC2014-Spring, Seoul, Korea, May 2014.",
+   "authors": [
+    "K. Nakamura",
+    "K. Takeda",
+    "K. Higuchi"
+   ],
+   "year": 2014,
+   "title": "Joint transmitter/receiver channel equalization for frequency-domain punctured turbo codes",
+   "journal": "Proc. IEEE VTC2014-Spring",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Random Access Identifier-Linked Receiver Beamforming with Transmitter Filtering in TDD-Based Random Access"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Yuto MUROKI $ ^{\\dagger} $, Yotaro MURAKAMI $ ^{\\dagger} $, Members, Yoshihisa KISHIYAMA $ ^{\\dagger\\dagger} $, and Kenichi HIGUCHI $ ^{\\dagger a)} $, Senior Members"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "The authors are with the Graduate School of Science and Technology, Tokyo University of Science, Noda-shi, 278-8510 Japan.\nThe author is with NTT DOCOMO, INC., Yokosuka-shi, 239-8536 Japan."
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "IEICE TRANS. COMMUN., VOL.E105–B, NO.12 DECEMBER 2022"
+   },
+   {
+    "page": 10,
+    "uid": "u10_1",
+    "kind": "quote",
+    "quote": "IEICE TRANS. COMMUN., VOL.E105–B, NO.12 DECEMBER 2022"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "IEICE TRANS. COMMUN., VOL.E105–B, NO.12 DECEMBER 2022"
+   },
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "Copyright © 2022 The Institute of Electronics, Information and Communication Engineers"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "VOL.E105–B, NO.12"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "VOL.E105–B, NO.12"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "1548"
+   },
+   {
+    "page": 10,
+    "uid": "u10_0",
+    "kind": "quote",
+    "quote": "1558"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "key words: NOMA, random access, multi-packet reception, mMTC, URLLC, TDD, active user detection, channel estimation, beamforming, transmitter filtering"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "SUMMARY This paper proposes a novel random access identifier (RAID)-linked receiver beamforming method for time division duplex (TDD)-based random access."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "1. Introduction"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "Compared to scheduling-based access methods, random access methods [1]–[5] implementing multi-packet reception [6] based on non-orthogonal multiple access (NOMA) with an advanced transceiver [7] can reduce the control-signaling overhead and transmission delay."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "random access methods [1]–[5] implementing multi-packet reception [6]"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "The transmitting user sends uplink random access packets generated using a (randomly) selected RAID [4], [11], [12]."
+   },
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "In [3], [22]–[25], the active RAID (user) detection and"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 8,
+    "uid": "u8_8",
+    "kind": "quote",
+    "quote": "References"
+   },
+   {
+    "page": 8,
+    "uid": "u8_9",
+    "kind": "quote",
+    "quote": "[1] M. Shirvanimoghaddam, M. Dohler, and S.J. Johnson, “Massive non-orthogonal multiple access for cellular IoT: Potentials and limitations,” IEEE Commun. Mag., vol.55, no.9, pp.55–61, Sept. 2017."
+   },
+   {
+    "page": 9,
+    "uid": "u9_3",
+    "kind": "quote",
+    "quote": "[34] K. Nakamura, K. Takeda, and K. Higuchi, “Joint transmitter/receiver channel equalization for frequency-domain punctured turbo codes,” Proc. IEEE VTC2014-Spring, Seoul, Korea, May 2014."
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "counter",
+    "quote": "Manuscript received November 25, 2021.",
+    "how": "首页脚注仅含 Manuscript received/revised/publicized 三行日期、作者机构、IEEE VTC2020-Fall 部分发表说明与 DOI；全文 11 页 110 块无 Acknowledgment/Acknowledgements 节，无 Grant/JSPS/KAKENHI/funding 编号表述，故判无基金"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "counter",
+    "quote": "Computer simulation results show that the proposed method greatly improves the accuracy of active RAID detection and channel estimation.",
+    "how": "全文 11 页只称 computer simulation / numerical results，无 MATLAB/Python/C++/R 等软件名，无 simulation software 名称与版本；正文与附录中亦无「用○○计算」类表述"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "counter",
+    "quote": "The authors are with the Graduate School of Science and Technology, Tokyo University of Science, Noda-shi, 278-8510 Japan.",
+    "how": "全文 11 页 110 块无非本文生成的公开数据集/数据库名称（无 PDB/NCBI/UniProt/GenBank/IEEE DataPort/○○ database）；性能评估均为自建计算机仿真（Computer simulation），无数据可用性声明或数据集 URL"
+   }
+  ]
+ },
+ "notes": [
+  "期刊卷期年取页眉「IEICE TRANS. COMMUN., VOL.E105–B, NO.12 DECEMBER 2022」(p0:u0_0 与 p10:u10_1 一致)，版权行「Copyright © 2022 The Institute of Electronics, Information and Communication Engineers」佐证 2022；卷号照原文作 E105–B（含全角连字符），期 12",
+  "页码 1548（p0:u0_1）至 1558（p10:u10_0），含 References 与作者简历，共 11 页",
+  "作者 4 人，均带 †/†† 机构上标与 Member/Senior Member 会员标记（已剥离）；机构取首页脚注「The authors are with the Graduate School of Science and Technology, Tokyo University of Science…」「The author is with NTT DOCOMO, INC.…」，地址（Noda-shi 278-8510 等）不计入机构名",
+  "摘要只有英文 SUMMARY（u0_5），abstract 与 abstract_en 同记该段；关键词为小写起头的「key words:」行共 10 条，按逗号拆条",
+  "参考文献 [1]~[34] 共 34 条：OCR 在 p8:u8_9、p9:u9_2、p9:u9_3 三处重复输出，已按编号去重；引文句为方括号编号式，citation_spans 记去重后的代表形态",
+  "无基金（无 Acknowledgment 节，脚注仅日期/机构/会议发表说明/DOI）、无软件名（仅 computer simulation）、无外部数据集，三项均按结构反证判 absent_in_source"
+ ]
+}

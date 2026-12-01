@@ -1,0 +1,664 @@
+[
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/40_Supplement1_40_Supplement1_103.json"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "出版年",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "year": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "year": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/40_Supplement1_40_Supplement1_103.json"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "卷",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "volume": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "volume": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/40_Supplement1_40_Supplement1_103.json"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "期",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "unknown",
+   "value": {
+    "issue": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/40_Supplement1_40_Supplement1_103.json"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "造形論",
+     "キネティックアート",
+     "Tangible"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "造形論／キネティックアート／Tangible"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/40_Supplement1_40_Supplement1_103.json"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[1][2]",
+     "[3]",
+     "^{[4]}",
+     "[5]",
+     "[6]",
+     "[7]"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{[4]}",
+     "[1][2]",
+     "[3]",
+     "[5]",
+     "[6]",
+     "[7]"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/40_Supplement1_40_Supplement1_103.json"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "基金",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "funding": [
+     "平成15年度中山隼夫科学技術文化財団"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "funding": [
+     "平成15年度中山隼夫科学技術文化財団 研究助成"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/40_Supplement1_40_Supplement1_103.json"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "journal": null,
+    "journal_en": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00420_jpsgaiyo_61.2.3_0_61.2.3_349_4.json"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "出版年",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "year": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "year": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00420_jpsgaiyo_61.2.3_0_61.2.3_349_4.json"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "卷",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "volume": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "volume": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00420_jpsgaiyo_61.2.3_0_61.2.3_349_4.json"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "期",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "issue": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00420_jpsgaiyo_61.2.3_0_61.2.3_349_4.json"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "body_excerpt": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "ダイアモンド格子とは、4つの磁性イオンがダイアモンド（菱）型に配置し、それらがダイアモンドの対角線上にある2つの頂点をそれぞれ両隣と共有して鎖を形成する系を指す（図1）。"
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00420_jpsgaiyo_61.2.3_0_61.2.3_349_4.json"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "机构",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "Department of Virology, Okayama University Graduate School of Medicine and Dentistry, Shikata 2-5-1, Okayama 700-8558, Japan"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "Department of Virology, Okayama University Graduate School of Medicine and Dentistry"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/54_2_54_JJID.2001.47.json"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "期",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "unknown",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/54_2_54_JJID.2001.47.json"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": null,
+    "abstract_en": "Human herpesvirus 6 (HHV-6) and human herpesvirus 7 (HHV-7) were recently discovered, and are known as etiologic agents of exanthem subitum (roseola). HHV-6 and HHV-7 are T-lymphotropic, and have been classified as betaherpesviruses. In monitoring of herpesviruses after hematopoietic stem cell transplantation, each herpesvirus had a unique temporal profile of detection. HHV-6 DNA was detected most frequently at 3 weeks, whereas cytomegalovirus and Epstein-Barr virus DNA were detected later. HHV-7 DNA was not detected throughout the observation period. In in vitro hematopoietic colony assays, HHV-6 suppressed all three lineages of hematopoiesis, i.e., erythroid, granulocyte/macrophage, and megakaryocyte, whereas HHV-7 did not have any suppressive effect. Molecular epidemiological analysis revealed that HHV-7 was transmitted horizontally from grandparents to parents to children through close contact within a household. Either parent could transmit HHV-7 to the children. Follow-up studies of the amount of viral DNA in saliva samples revealed that the amount of HHV-7 DNA was rather constant for each individual, and that \"high producers\" and \"low producers\" could be distinguished. Transferred antibodies against HHV-7 tended to be higher and remain longer after birth than those of HHV-6, and these findings are consistent with the clinical observation that HHV-6 infection occurs earlier than HHV-7 infection."
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": "Human herpesvirus 6 (HHV-6) and human herpesvirus 7 (HHV-7) were recently discovered, and are known as etiologic agents of exanthem subitum (roseola). HHV-6 and HHV-7 are T-lymphotropic, and have been classified as betaherpesviruses. In monitoring of herpesviruses after hematopoietic stem cell transplantation, each herpesvirus had a unique temporal profile of detection. HHV-6 DNA was detected most frequently at 3 weeks, whereas cytomegalovirus and Epstein-Barr virus DNA were detected later. HHV-7 DNA was not detected throughout the observation period. In in vitro hematopoietic colony assays, HHV-6 suppressed all three lineages of hematopoiesis, i.e., erythroid, granulocyte/macrophage, and megakaryocyte, whereas HHV-7 did not have any suppressive effect. Molecular epidemiological analysis revealed that HHV-7 was transmitted horizontally from grandparents to parents to children through close contact within a household. Either parent could transmit HHV-7 to the children. Follow-up studies of the amount of viral DNA in saliva samples revealed that the amount of HHV-7 DNA was rather constant for each individual, and that \"high producers\" and \"low producers\" could be distinguished. Transferred antibodies against HHV-7 tended to be higher and remain longer after birth than those of HHV-6, and these findings are consistent with the clinical observation that HHV-6 infection occurs earlier than HHV-7 infection.",
+    "abstract_en": null
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/54_2_54_JJID.2001.47.json"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(1)",
+     "(2,3)",
+     "(4)",
+     "(5)",
+     "(6)",
+     "(7-10)",
+     "(11-13)",
+     "(14,15)",
+     "(16-18)",
+     "(19)",
+     "(20,21)",
+     "(22)",
+     "(23-26)",
+     "(27-30)",
+     "(31-35)",
+     "(36,37)",
+     "(38-40)",
+     "$ ^{(41)} $",
+     "(42)",
+     "(43)",
+     "(44,45)",
+     "(46)",
+     "(47)",
+     "(52)",
+     "(53)",
+     "(54-56)"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(1)",
+     "(2,3)",
+     "(4)",
+     "(5)",
+     "(6)",
+     "(7-10)",
+     "(11-13)",
+     "(14,15)",
+     "(16-18)",
+     "(19)",
+     "(20,21)",
+     "(23-26)",
+     "(27-30)",
+     "(31-35)",
+     "(36,37)",
+     "(4, 22)",
+     "(38-40)",
+     "(41)",
+     "(42)",
+     "(43)",
+     "(44,45)",
+     "(46)",
+     "(47)",
+     "(22,48)",
+     "(6,49,50)",
+     "(51)",
+     "(52)",
+     "(53)",
+     "(54-56)"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/54_2_54_JJID.2001.47.json"
+ },
+ {
+  "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+  "zone": "A",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "半導体デバイスとして pn 接合を必要としないセルフスイッチングダイオード(SSD)が最近注目されている。SSD では伝導層が取り除かれた L 字型の溝が向い合せに形成され、2 本の溝の間の細線部をナノチャネルとして、電流-電圧特性がダイオード的特性を示す $ ^{1,2} $。"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "【背景】半導体デバイスとして pn 接合を必要としないセルフスイッチングダイオード(SSD)が最近注目されている。"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01564_jsapmeeting_2015.1_0_2015.1_2121.json"
+ },
+ {
+  "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "$ ^{1,2} $",
+     "$ ^{1} $",
+     "<sup>3）</sup>"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1,2}",
+     "^{1}",
+     "<sup>3）</sup>"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01564_jsapmeeting_2015.1_0_2015.1_2121.json"
+ },
+ {
+  "doc": "02225_jasmin_2010s_0_2010s_0_3",
+  "zone": "A",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": "激しい環境の変化と増大する不確実性の中で競争優位を維持するために、経営にはダイナミックなポジショニングと組織能力の獲得が必須である。そのために組織は柔軟なプロセス、有能な人材、そしてそれらが最大価値を創出することが出来る枠組みの構築を求められている。PMI (プロジェクトマネジメント協会) は、ポートフォリオマネジメントの下で組織戦略と整合を持ってプログラムとプロジェクトのマネジメントを遂行するプロセス標準を提供した。これらを活用して組織戦略を実現するシステムを構築する、これを「戦略的 PMO」と称する。本稿は戦略的 PMO の機能体系、成熟度評価、組織構成について検討する。",
+    "abstract_en": "In radical environmental change and increasing uncertainty, business has to get dynamic positioning and organizational capability to sustain competitive advantage. Therefore organization is required to establish flexible processes, develop outstanding human resources, and build a framework for them to create maximum value. PMI (Project Management Institute) provides process standards to manage programs and projects in coordinated manner through portfolio management in alignment with the organizational strategies. Utilizing these processes, the system to realize the organizational strategies is established, that is \"Strategic PMO\". This paper proposes the function scheme, maturity model and organizational structure for the strategic PMO."
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": "激しい環境の変化と増大する不確実性の中で競争優位を維持するために、経営にはダイナミックなポジショニングと組織能力の獲得が必須である。そのために組織は柔軟なプロセス、有能な人材、そしてそれらが最大価値を創出することが出来る枠組みの構築を求められている。PMI (プロジェクトマネジメント協会) は、ボートフォリオマネジメントの下で組織戦略と整合を持ってプログラムとプロジェクトのマネジメントを遂行するプロセス標準を提供した。これらを活用して組織戦略を実現するシステムを構築する、これを「戦略的 PMO」と称する。本稿は戦略的 PMO の機能体系、成熟度評価、組織構成について検討する。",
+    "abstract_en": "In radical environmental change and increasing uncertainty, business has to get dynamic positioning and organizational capability to sustain competitive advantage. Therefore organization is required to establish flexible processes, develop outstanding human resources, and build a framework for them to create maximum value. PMI (Project Management Institute) provides process standards to manage programs and projects in coordinated manner through portfolio management in alignment with the organizational strategies. Utilizing these processes, the system to realize the organizational strategies is established, that is \"Strategic PMO\". This paper proposes the function scheme, maturity model and organizational structure for the strategic PMO."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02225_jasmin_2010s_0_2010s_0_3.json"
+ },
+ {
+  "doc": "02225_jasmin_2010s_0_2010s_0_3",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[1: p.2-4]",
+     "[2: p.23, 27]",
+     "[3: p.8]",
+     "[4]",
+     "[1: p.13,18]",
+     "[1: p.167, 174]",
+     "[1: p.10]",
+     "[1: p. 233, 287]"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[1: p.2-4]",
+     "[2: p.23, 27]",
+     "[3: p.8]",
+     "[1: p.13,18]",
+     "[1: p.167, 174]",
+     "[4]"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02225_jasmin_2010s_0_2010s_0_3.json"
+ },
+ {
+  "doc": "23_3_23_404",
+  "zone": "B",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "「biocomputing」とは何であろうか。生命科学と情報科学の境界領域では，方向性が全く逆の研究が行われている。"
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "生命科学と情報科学の境界領域では，方向性が全く逆の研究が行われている。以下で詳述するように，生命における情報処理を人為的な情報処理，特にコンピュータによる情報処理に応用する研究と，逆にコンピュータによる情報処理を生命に関する情報処理に適用する研究とは，広く「biocomputing」などの名前で総称されているが，全く異なる流れの研究であると考えられる。"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/23_3_23_404.json"
+ },
+ {
+  "doc": "23_3_23_404",
+  "zone": "B",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[NC]",
+     "[伊庭 08, 國吉 08]",
+     "[伊庭 08, 進化的計算]",
+     "[國吉 08]",
+     "[國吉08]",
+     "[分子プログラミング, DNA, 萩谷 01, 萩谷 04]",
+     "[分子プログラミング，DNA，萩谷01，萩谷04]",
+     "[Adleman 94]",
+     "[Wolfram 02]",
+     "[人工生命]",
+     "[Braich 02]",
+     "[萩谷 00]",
+     "[Sakamoto 05, 染谷 07]",
+     "[Winfree 98]",
+     "[阿久津 07, JSBi 06]",
+     "[Rothemund 04]",
+     "[Rothemund 06]",
+     "[萩谷08]",
+     "[萩谷 08]",
+     "[木賀 07]",
+     "[Sprinzak 05]",
+     "[Murata 08]",
+     "[カーツワイル 07]",
+     "[Yurke 00]",
+     "[Seelig 06]",
+     "[Nitta 04]",
+     "[Gibson 08]",
+     "[Endy 05]",
+     "[分子プログラミング, iGEM]",
+     "[Ayukawa 07]",
+     "[parts]",
+     "[梅田06,渡辺08]"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[NC]",
+     "[伊庭 08, 國吉 08]",
+     "[伊庭 08, 進化的計算]",
+     "[國吉 08]",
+     "[分子プログラミング, DNA, 萩谷 01, 萩谷 04]",
+     "[Adleman 94]",
+     "[Wolfram 02]",
+     "[人工生命]",
+     "[Braich 02]",
+     "[萩谷 00]",
+     "[Sakamoto 05, 染谷 07]",
+     "[Winfree 98]",
+     "[Rothemund 04]",
+     "[Rothemund 06]",
+     "[阿久津 07, JSBi 06]",
+     "[萩谷 08]",
+     "[Murata 08]",
+     "[Yurke 00]",
+     "[Seelig 06]",
+     "[Nitta 04]",
+     "[Gibson 08]",
+     "[Endy 05]",
+     "[Sprinzak 05]",
+     "[分子プログラミング, iGEM]",
+     "[Ayukawa 07]",
+     "[parts]",
+     "[梅田06,渡辺08]",
+     "[木賀 07]"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/23_3_23_404.json"
+ },
+ {
+  "doc": "02025_jsmezairiki_2004_0_2004_221",
+  "zone": "B",
+  "field": "页码",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "pages_range": "407-408"
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "pages_range": "221-222"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02025_jsmezairiki_2004_0_2004_221.json"
+ }
+]

@@ -1,0 +1,301 @@
+{
+ "doc": "01681_jsmemsd_2011_0_2011_35",
+ "zone": "A",
+ "document_type": "article",
+ "title": "協調者の作業割込み監視によるロボットプログラム学習",
+ "title_en": "Learning of Robot Programs by Operating Interruption Information of Collaborative Works",
+ "authors": [
+  "大橋 功",
+  "西岡 靖之"
+ ],
+ "affiliations": [
+  "法政大学"
+ ],
+ "journal": "生産システム部門研究発表講演会2011講演論文集",
+ "journal_en": "The Japan Society of Mechanical Engineers",
+ "year": 2011,
+ "volume": null,
+ "issue": "11-7",
+ "pages_range": "35-36",
+ "keywords": [
+  "Knowledge Acquisition",
+  "Intelligent Robot Interface",
+  "Collaborative Learning",
+  "Factory Automation",
+  "Knowledge Management"
+ ],
+ "abstract": null,
+ "abstract_en": "In the manufacturing shop floors, there is a difference between results expected by device's program and actual field. This may cause defective products, and any other errors. The aim of our research is to develop a system of robot controllers that learns a program using operating interruption information made by a collaborative worker who assists the robot in a collaborative work. In this paper, as a preliminary work of our research, we used 3-axis robot, PLC, and personal computer to develop an experimental system that acquires operating interruption information of collaborative works, which has not been programmed inside the robot. Then, we verify the gain of performance by adopting the information to the robot.",
+ "body_excerpt": "現在製造現場では, 人間の代わりに作業を行う装置である産業用ロボットが様々な形で活用されている[1,2].",
+ "citation_spans": [
+  "[1,2]",
+  "[3]",
+  "[4]"
+ ],
+ "references": [
+  {
+   "raw": "[1] 桑原稔，藤井洋，加藤隆雄，柘植幸伸，“産業用ロボットを用いたキサゲ加工の自動化”，東海支部総会講演会講演論文集，Vol.2003, No.52, pp.193-194 (2003)",
+   "authors": [
+    "桑原稔",
+    "藤井洋",
+    "加藤隆雄",
+    "柘植幸伸"
+   ],
+   "year": 2003,
+   "title": "産業用ロボットを用いたキサゲ加工の自動化",
+   "journal": "東海支部総会講演会講演論文集",
+   "volume": "2003",
+   "issue": "52",
+   "pages": "193-194",
+   "doi": null
+  },
+  {
+   "raw": "[2] 大木典雄，伊藤昭浩，児島又一，大内隆男，伊藤源昭，西多致，米重徹，脇屋仁，鬼頭武志，“柱現場溶接ロボットの適用”，日本建築学会技術報告集，Vol.8, pp.41-46 (1999)",
+   "authors": [
+    "大木典雄",
+    "伊藤昭浩",
+    "児島又一",
+    "大内隆男",
+    "伊藤源昭",
+    "西多致",
+    "米重徹",
+    "脇屋仁",
+    "鬼頭武志"
+   ],
+   "year": 1999,
+   "title": "柱現場溶接ロボットの適用",
+   "journal": "日本建築学会技術報告集",
+   "volume": "8",
+   "issue": null,
+   "pages": "41-46",
+   "doi": null
+  },
+  {
+   "raw": "[3] 山中伸好, “IT による溶接ロボットの稼動率向上”, 溶接学会誌, Vol.77, No.1, pp.77-73 (2008)",
+   "authors": [
+    "山中伸好"
+   ],
+   "year": 2008,
+   "title": "IT による溶接ロボットの稼動率向上",
+   "journal": "溶接学会誌",
+   "volume": "77",
+   "issue": "1",
+   "pages": "77-73",
+   "doi": null
+  },
+  {
+   "raw": "[4] 朴成桓, 釜池光夫, 長尾徹, “ユーザ・環境・車の単一画像印象構造と複合画像印象の調和性”, デザイン学研究, Vol.55, No.6, pp.11-20, (2009)",
+   "authors": [
+    "朴成桓",
+    "釜池光夫",
+    "長尾徹"
+   ],
+   "year": 2009,
+   "title": "ユーザ・環境・車の単一画像印象構造と複合画像印象の調和性",
+   "journal": "デザイン学研究",
+   "volume": "55",
+   "issue": "6",
+   "pages": "11-20",
+   "doi": null
+  }
+ ],
+ "funding": [
+  "科学研究費 (基盤研究 (C) No. 20500142)"
+ ],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "302 協調者の作業割込み監視によるロボットプログラム学習"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "○大橋 功 法政大学"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "西岡 靖之 法政大学"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Yasuyuki Nishioka, Hosei University"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_23",
+    "kind": "quote",
+    "quote": "日本機械学会〔No.11-7〕生産システム部門研究発表講演会2011講演論文集〔'11-3-17,東京〕"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_23",
+    "kind": "quote",
+    "quote": "生産システム部門研究発表講演会2011講演論文集〔'11-3-17,東京〕"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_23",
+    "kind": "counter",
+    "quote": "日本機械学会〔No.11-7〕生産システム部門研究発表講演会2011講演論文集〔'11-3-17,東京〕",
+    "how": "首页脚注只有講演論文集番号 No.11-7 与会期，两页页眉均仅 The Japan Society of Mechanical Engineers；无「第N巻/N巻/Vol.N」，参考文献里的 Vol. 属被引文献不算本文卷"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_23",
+    "kind": "quote",
+    "quote": "〔No.11-7〕"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_24",
+    "kind": "quote",
+    "quote": "35"
+   },
+   {
+    "page": 1,
+    "uid": "u1_27",
+    "kind": "quote",
+    "quote": "36"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Key Words: Knowledge Acquisition, Intelligent Robot Interface, Collaborative Learning, Factory Automation, Knowledge Management"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "In the manufacturing shop floors, there is a difference between results expected by device's program and actual field. This may cause defective products, and any other errors."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "現在製造現場では, 人間の代わりに作業を行う装置である産業用ロボットが様々な形で活用されている[1,2]."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "産業用ロボットが様々な形で活用されている[1,2]."
+   },
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "豊富な組合せの知識が必要となる[4]."
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_23",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_25",
+    "kind": "quote",
+    "quote": "[1] 桑原稔，藤井洋，加藤隆雄，柘植幸伸，“産業用ロボットを用いたキサゲ加工の自動化”，東海支部総会講演会講演論文集，Vol.2003, No.52, pp.193-194 (2003)"
+   },
+   {
+    "page": 1,
+    "uid": "u1_25",
+    "kind": "quote",
+    "quote": "[4] 朴成桓, 釜池光夫, 長尾徹, “ユーザ・環境・車の単一画像印象構造と複合画像印象の調和性”, デザイン学研究, Vol.55, No.6, pp.11-20, (2009)"
+   }
+  ],
+  "基金": [
+   {
+    "page": 1,
+    "uid": "u1_21",
+    "kind": "quote",
+    "quote": "本研究の一部は科学研究費 (基盤研究 (C) No. 20500142) による."
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_20",
+    "kind": "counter",
+    "quote": "今回の実験では, 3×3 マスの, 9 マスの作業スペースに置かれた 2 種類のコマの並べ替え作業を対象とする.",
+    "how": "两页 29+29 块全文扫描：无 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等分析软件名；实验装置为 3 軸産業用ロボット・PLC・パソコン，属硬件而非软件；结果以百分比/平均步数人工比较，无统计软件语句"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_22",
+    "kind": "counter",
+    "quote": "コンピュータ内のデータベースにロボット内にプログラムされた作業情報が書きこまれていることを前提とする.",
+    "how": "全文出现的「データベース」均指本系统自建的作業テーブル（既有/新規作業テーブル），不是外部公开数据集；无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等数据集引用"
+   }
+  ]
+ },
+ "notes": [
+  "重要：document_type 标为 program，但盲视图实为 2 页講演論文（生産システム部門研究発表講演会2011 講演論文集, pp.35-36），题名/作者/摘要/关键词/正文/文献/基金齐全，故按原文判 present 而非按 program 类型反证；类型与内容不符已在此记录",
+  "No.11-7 是講演論文集番号（首页脚注），按规范「No.N 记期」放入 issue 并保留连字符；封面无第N巻，卷判 absent",
+  "摘要只有英文一段（紧随 Key Words），无和文要旨；abstract 记 null，abstract_en 取该段，presence 按「摘要」合并判 present",
+  "基金句在 p1 结论之后单独成段（u1_21），有课题号 20500142，属原文有证据的科研費；数据集反证特别注明「データベース」是本文自建系统组件",
+  "document_type 由 program 改正为 article：2 页講演論文（生産システム部門研究発表講演会 2011, pp.35-36），有正文结构（2026-12-01 整改 P1-6）"
+ ]
+}

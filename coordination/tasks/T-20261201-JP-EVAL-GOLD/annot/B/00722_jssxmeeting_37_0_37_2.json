@@ -1,0 +1,71 @@
+{
+ "doc": "00722_jssxmeeting_37_0_37_2",
+ "zone": "B",
+ "document_type": "article",
+ "title": "新規医療モダリティ時代を進む薬物動態研究の未来航海図",
+ "title_en": null,
+ "authors": [],
+ "affiliations": [],
+ "journal": "日本薬物動態学会 第37回年会 プログラム・抄録集",
+ "journal_en": "PROGRAM&ABSTRACTS",
+ "year": 2022,
+ "volume": null,
+ "issue": null,
+ "pages_range": null,
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": "Mass spectrometry (MS) has a history of more than 100 years, starting with separating isotopes of chemical elements using magnetic and electric fields. Still, it has only made a serious contribution to the medical and pharmaceutical sciences in the last 20 years. However, if a compound is ionizable in sufficient quantity to ensure adequate S/N ratio, it can basically be detected and analyzed by the MS method. Therefore, with the development of various sample preparation, ionization, mass separation, and detection methods, the range of applications is rapidly expanding. For example, Kaneko et al. discovered amyloid related peptide that were not previously thought to be present in blood, they also developed a new sample preparation method and clarified correlation between blood amyloid peptides and a pathological change of Alzheimer's Disease.",
+ "body_excerpt": "[Methods] A retrospective study was conducted on patients with underlying HM treated with VCM between August 2016 and October 2019. Clinical data and patient demographics were collected from electronic medical records, and blood samples were obtained from routine therapeutic drug monitoring (TDM).",
+ "citation_spans": ["^{1,2}", "^{(13)}"],
+ "references": [
+  {"raw": "1) N. Kaneko, et al., Proc. Jpn. Acad. Ser. B, 2014, 90, pp 353-364"},
+  {"raw": "2) A. Nakamura, et al., Nature, 2018, 554, pp 249-254"},
+  {"raw": "[1] H. Okae et al., Cell Stem Cell 22, 50-63 (2018)."}
+ ],
+ "funding": [
+  "JSPS KAKENHI Grant Numbers 22K18936, 21K04852",
+  "AMED-CREST Grant Number JP-22gm1310001"
+ ],
+ "software": ["NONMEM version 7.4.3"],
+ "datasets": ["大規模医療情報データベース", "日本人ゲノムデータベース"],
+ "presence": {
+  "标题": "present", "作者": "unknown", "机构": "unknown", "期刊": "present",
+  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "absent_in_source",
+  "关键词": "absent_in_source", "摘要": "present", "正文": "present", "引文句": "present",
+  "参考文献": "present", "基金": "present", "软件": "present", "数据集": "present"
+ },
+ "evidence": {
+  "标题": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "新規医療モダリティ時代を進む 薬物動態研究の未来航海図"}],
+  "期刊": [{"page": 0, "uid": "u0_6", "kind": "quote", "quote": "プログラム・抄録集 PROGRAM&ABSTRACTS"},
+           {"page": 0, "uid": "u0_0", "kind": "quote", "quote": "# 日本薬物動態学会"},
+           {"page": 0, "uid": "u0_1", "kind": "quote", "quote": "《第37回年会 横浜》"}],
+  "出版年": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "2022. 11/7 (月) 10 (木)"}],
+  "卷": [{"page": 0, "uid": "u0_6", "kind": "counter", "quote": "プログラム・抄録集",
+          "how": "全 347 页扫描（封面・目次・講演日程・抄録・索引）：只有学会名+「第37回年会」+「プログラム・抄録集」与页眉「37th JSSX Annual Meeting in Yokohama」，无「第N巻/N巻/Vol.N」任一形态；年会要旨集不设卷"}],
+  "期": [{"page": 0, "uid": "u0_3", "kind": "counter", "quote": "2022. 11/7 (月) 10 (木)",
+          "how": "「第37回」是回次（大会届次）不是期号；全 347 页无「第N号/No.N/Suppl.」任一形态，各页页眉只有年会名与论文番号（SY2-3、P-055 等）"}],
+  "页码": [{"page": 1, "uid": "u1_2", "kind": "counter", "quote": "2",
+           "how": "全 347 页只有页脚单号（2、3…347），无「116～117頁」式起止页码区间；目次（u1_1）列的是各节起始页，不是本文页码，故判 absent_in_source"}],
+  "关键词": [{"page": 191, "uid": "u191_0", "kind": "counter", "quote": "Special Lecture (co-sponsored by Annual meeting and Short course)",
+           "how": "全 347 页逐块扫描：「キーワード/Key words/Keywords/索引用語」任一标记行都没有；每篇抄録体例为 演題（日英）→著者→所属→本文（[目的][方法] 等小見出し）→文献，不设关键词栏"}],
+  "摘要": [{"page": 1, "uid": "u1_1", "kind": "quote", "quote": "抄録 (Abstract)"},
+           {"page": 191, "uid": "u191_6", "kind": "quote", "quote": "Mass spectrometry (MS) has a history of more than 100 years, starting with separating isotopes of chemical elements using magnetic and electric fields."}],
+  "正文": [{"page": 250, "uid": "u250_6", "kind": "quote", "quote": "[Methods] A retrospective study was conducted on patients with underlying HM treated with VCM between August 2016 and October 2019."},
+           {"page": 191, "uid": "u191_8", "kind": "quote", "quote": "In this talk, I will introduce not only other examples of MS contributions but also describe the characteristics of mass spectrometry research and development"}],
+  "引文句": [{"page": 191, "uid": "u191_7", "kind": "quote", "quote": "For example, Kaneko et al. $ ^{1,2} $ discovered amyloid related peptide that were not previously thought to be present in blood"},
+             {"page": 223, "uid": "u223_6", "kind": "quote", "quote": "We previously established trophoblast stem (TS) cells having the capacity to differentiate into syncytiotrophoblast (ST) cells that function as a barrier in the human placental villus [1]."}],
+  "参考文献": [{"page": 191, "uid": "u191_9", "kind": "quote", "quote": "1) N. Kaneko, et al., Proc. Jpn. Acad. Ser. B, 2014, 90, pp 353-364"},
+              {"page": 191, "uid": "u191_10", "kind": "quote", "quote": "2) A. Nakamura, et al., Nature, 2018, 554, pp 249-254"},
+              {"page": 223, "uid": "u223_7", "kind": "quote", "quote": "[1] H. Okae et al., Cell Stem Cell 22, 50-63 (2018)."}],
+  "基金": [{"page": 223, "uid": "u223_6", "kind": "quote", "quote": "This study was supported in part by JSPS KAKENHI Grant Numbers 22K18936, 21K04852 and AMED-CREST Grant Number JP-22gm1310001."}],
+  "软件": [{"page": 250, "uid": "u250_6", "kind": "quote", "quote": "PK analysis was conducted using the non-linear mixed effect modeling system NONMEM"}],
+  "数据集": [{"page": 74, "uid": "u74_9", "kind": "quote", "quote": "大規模医療情報データベースを活用したデジタル解析技術を基盤とする薬剤性副作用に対する予防法開発"},
+            {"page": 170, "uid": "u170_2", "kind": "quote", "quote": "日本人ゲノムデータベースから見出したフラビン含有酸素添加酵素3変異型酵素の機能解析"}]
+ },
+ "notes": [
+  "本文件是「第37回年会 プログラム・抄録集」全 347 页（封面+目次+講演日程+約300篇の抄録+索引），doc 级按「卷册」判：题名取封面标语（u0_2），期刊取封面「日本薬物動態学会/《第37回年会 横浜》/プログラム・抄録集」，无卷・期・页码区间",
+  "作者・机构判 unknown：全书是约 300 篇独立抄録的合集，每篇各有著者与所属，doc 级的单一著者集合不成立；封面上的年会長・実行委員長（平林英樹・山本俊輔）是主办职务，不能当著者",
+  "关键词判 absent_in_source（全 347 页无关键词标记行），摘要/正文/引文句/参考文献则据全书普遍存在的抄録体例判 present；摘要值取 p191 首篇抄録作代表，不代表全书唯一值",
+  "基金・软件・数据集均是篇内证据：基金 p223（JSPS KAKENHI 22K18936・21K04852 / AMED-CREST JP-22gm1310001）、软件 p250（NONMEM ver 7.4.3）、数据集 p74・p170（大規模医療情報データベース／日本人ゲノムデータベース）；参考文献仅录 3 条示例，全书每篇抄録各附文献"
+ ]
+}

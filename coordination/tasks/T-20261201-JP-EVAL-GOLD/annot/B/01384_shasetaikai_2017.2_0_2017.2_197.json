@@ -1,0 +1,237 @@
+{
+ "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+ "zone": "B",
+ "document_type": "article",
+ "title": "帯水層蓄熱空調システムの普及に向けた研究開発（第1報）都市域での利用を目指した揚水･還水切替型熱源井の開発",
+ "title_en": "Research and development for expanding aquifer thermal energy storage system (Part 1) Development of switched thermal well between abstraction and injection in urban area",
+ "authors": {
+  "authors": [
+   "中曾 康壽",
+   "中尾 正喜",
+   "西岡 真稔",
+   "上田 憲治",
+   "中村 和弘",
+   "森川 俊英",
+   "Yuzo KAWAI"
+  ]
+ },
+ "affiliations": [
+  "関西電力",
+  "大阪市立大学",
+  "三菱重工サーマルシステムズ",
+  "ニュージェック",
+  "森川鑿泉工業所",
+  "大阪市"
+ ],
+ "journal": "空気調和・衛生工学会大会学術講演論文集",
+ "journal_en": null,
+ "year": 2017,
+ "volume": "2",
+ "issue": null,
+ "pages_range": "197-200",
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": "Strict legal groundwater pumping regulations carries on in Japanese waterfront urban area. Because hard land subsidence occurred in rapid economic grows era with amount of groundwater abstraction and groundwater table down. If we realize abstraction – heat exchange – injection at a time, we may prevent land subsidence and significant energy saving. We are just developing long life reliable switched thermal well between abstraction and injection approximate 100 m³/h. This capacity is an essential requirement for realizing commercial use and cutting down the total system payback time.",
+ "body_excerpt": "わが国の大都市域の大半は沖積平野の臨海部に位置しており、エネルギー需要も旺盛である。一方、その足下には多層の帯水層が存在し、熱的にも利用ポテンシャルの高い地下水が豊富に存在する。",
+ "citation_spans": [],
+ "references": [],
+ "funding": {
+  "funding": [
+   "この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発｣の実施により得られたものです。"
+  ]
+ },
+ "software": [],
+ "datasets": [
+  "KGデータベース"
+ ],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "absent_in_source",
+  "参考文献": "absent_in_source",
+  "基金": "present",
+  "软件": "absent_in_source",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "帯水層蓄熱空調システムの普及に向けた研究開発（第1報）都市域での利用を目指した揚水･還水切替型熱源井の開発"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Research and development for expanding aquifer thermal energy storage system (Part 1) Development of switched thermal well between abstraction and injection in urban area"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "正会員 ○中曾 康壽 関西電力 技術フェロー 中尾 正喜 大阪市立大学"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "正会員 中村 和弘 ニュージェック 非会員 森川 俊英 森川鑿泉工業所"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "正会員 西岡 真稔 大阪市立大学 正会員 上田 憲治 三菱重工サマルシステムズ"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "*⁴ Newjec Inc. *⁵ Morikawa Boring Industry, Ltd. *⁶ Osaka City"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "空気調和・衛生工学会大会学術講演論文集 {2017. 9. 13 ~ 15 (高知)}"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "{2017. 9. 13 ~ 15 (高知)}"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "第2巻"
+   }
+  ],
+  "期": [
+   {
+    "page": 1,
+    "uid": "u1_22",
+    "kind": "counter",
+    "quote": "空気調和・衛生工学会大会学術講演論文集 {2017.9.13 ~ 15 (高知)}",
+    "how": "4 页页眉/页脚统一为该刊名+会期，仅首页脚注带「第2巻」，全篇未见「No.」「第N号」「(N)」期号形态；大会学術講演論文集按卷出版，无独立期号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "-197-"
+   },
+   {
+    "page": 3,
+    "uid": "u3_13",
+    "kind": "quote",
+    "quote": "-200-"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "counter",
+    "quote": "はじめに",
+    "how": "首页结构为 論文番号(C-50)→和文題名→英文題名→署名・所属→英文概要→はじめに，題名区到英文概要之间无「キーワード/Key words/索引用語」标记行；全文 4 页扫描亦无该标记"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Strict legal groundwater pumping regulations carries on in Japanese waterfront urban area."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "わが国の大都市域の大半は沖積平野の臨海部に位置しており、エネルギー需要も旺盛である。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 3,
+    "uid": "u3_7",
+    "kind": "counter",
+    "quote": "エネルギーの需要密度の高い地域に有効なエネルギー貯蔵も可能な再生可能エネルギー技術として",
+    "how": "全文 4 页 60 余块扫描：正文（はじめに/1~6 章/あとがき）中无「[n]」「^{n}」「（著者 年）」「注N」任一引文形态，亦无参考文献表可对应，故判无"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 3,
+    "uid": "u3_11",
+    "kind": "counter",
+    "quote": "【あとがき】",
+    "how": "全文 4 页：文末顺序为 6.まとめと今後の課題→【あとがき】→页脚，无「参考文献/References/引用文献/文献」标题行，也无任何文献条目；正文亦无引文编号，属会议講演論文集不附文献的体裁"
+   }
+  ],
+  "基金": [
+   {
+    "page": 3,
+    "uid": "u3_12",
+    "kind": "quote",
+    "quote": "この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発｣の実施により得られたものです。"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "counter",
+    "quote": "今回開発したクローラー型油圧式リバース循環･エアリフト式ボーリングマシンの概要を図-2に示す。",
+    "how": "全文 4 页涉及的计算只有「シミュレーション等による地盤沈下量の予測」(p0:u0_8)、「計算結果は揚水試験より求めた透水係数と1号井の揚水量より算定」(p2:u2_9)，均为自编计算或未具名模拟，无 R/SPSS/SAS/MATLAB/Python/COMSOL/ANSYS 等软件名，也无 Excel 统计语境"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "利用検討対象地域の地盤データ調査：KGデータベース等"
+   }
+  ]
+ },
+ "notes": [
+  "数据集只判「KGデータベース」一条：出现在図－1 的注記「利用検討対象地域の地盤データ調査：KGデータベース等」，是本研究做地盤・帯水層断面时实际调用的地盤情報数据库，属「用了某数据集」语境；但其为图注而非正文引用，粒度较粗，未拆出版方/版本",
+  "作者日文署名只 OCR 到 6 人（中曽・中尾・西岡・上田・中村・森川），英文署名 block 有第 7 人 Yuzo KAWAI（*⁶ Osaka City），日文名缺失故未补写；「正会員/非会員/技術フェロー/○」为标记已剥除；机构「三菱重工サマルシステムズ」OCR 缺长音符，按英文署名 Mitsubishi Heavy Industries Thermal Systems, Ltd. 记为「三菱重工サーマルシステムズ」",
+  "本篇为大会学術講演論文集 4 页短报，无关键词、无参考文献表、正文无引文编号（引文句与参考文献均判 absent 并写反证）；卷取首页脚注「第2巻」，期判无",
+  "摘要只有英文概要段（无 Abstract 标签，紧接署名后），abstract 记 null、abstract_en 存原文，presence 按合并口径判 present",
+  "2026-12-01 仲裁：基金（present）p3:u3_12（【あとがき】）逐字：「この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱の…技術開発｣の実施により得られたものです。」。A 与原句逐字相同（含半角｢｣、省略号前无空格）；B 截去句首「この成果は、」与句末「の実施により得られたものです。」，并把原文半角｢｣"
+ ]
+}

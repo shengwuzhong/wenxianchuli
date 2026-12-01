@@ -1,0 +1,718 @@
+[
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "标题",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "title": "再帰励起による超自然幅分光：85Rb 原子"
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "title": "27aYN-11 Entanglement Concentration with Incomparable States"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02549_jpsgaiyo_56.1.2_0_56.1.2_91_4.json"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "作者",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "authors": [
+     "中山和之",
+     "御園雅俊",
+     "三井隆久",
+     "河本敏郎",
+     "福田行男",
+     "國友正和"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "authors": [
+     "森越 文明",
+     "Mio Murao（村尾美绪）",
+     "Vlatko Vedral",
+     "根本香絵",
+     "ムンロ ウィリアム",
+     "中山和之",
+     "御園雅俊",
+     "三井隆久",
+     "河本敏郎",
+     "福田行男",
+     "國友正和"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02549_jpsgaiyo_56.1.2_0_56.1.2_91_4.json"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "机构",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "神戸大自然科学",
+     "神戸大理",
+     "慶応大医"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "NTT 物性科学基礎研究所",
+     "NTT Basic Research Laboratories",
+     "Semiconductors Lab. RIKEN",
+     "Blackett Lab., Imperial College",
+     "ウェールズ大学・情報",
+     "ヒューレット・パッカード研究所",
+     "神戸大自然科学，神戸大理",
+     "慶応大医"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02549_jpsgaiyo_56.1.2_0_56.1.2_91_4.json"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": "我々は、原子系の応答を同じ原子系に繰り返し入力することにより、スペクトル幅が狭くなる再帰励起分光法の研究を行っている。これは、多段階に接続された原子系の出力のスペクトル幅が、原子系の応答が最大となる周波数を中心として、自然幅に制限されることなく狭くなっていくことを利用したものである。",
+    "abstract_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": "2つの部分系から構成される純粋状態のエンタングルメントについて考える。Alice と Bob は各部分系を持っていて、それぞれの系に対して局所的操作のみを施せるものとする。",
+    "abstract_en": "We have recently proposed remote information concentration [3], which is the reverse process of quantum telecloning. In this scheme, quantum information originally from a single qubit, but now distributed into three spatially separated qubits, is remotely concentrated back to a single qubit via an initially shared entangled state without performing any global operations."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02549_jpsgaiyo_56.1.2_0_56.1.2_91_4.json"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "実験では、まずパルス状のレーザー光を用いて Rb 原子 D2 線を励起する。励起状態の副準位間に生じたコヒーレンス (量子ビート) をプローブ光によって測定する。次に、この応答波形を任意波形発生器に転送し、次段の励起光としてレーザー光を強度変調する。"
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "このエンタングルメントの回収過程と catalysis を組み合わせることにより、incomparable な状態間の変換を可能にするのみならず、後から付け加えたエンタングルド状態が持つエンタングルメントの量を増やすことが可能であることを示す。"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02549_jpsgaiyo_56.1.2_0_56.1.2_91_4.json"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "citation_spans": []
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ]
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02549_jpsgaiyo_56.1.2_0_56.1.2_91_4.json"
+ },
+ {
+  "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+  "zone": "B",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "references": []
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "[1] M. Murao et al, Phys. Rev. A 59, 156 (1999)",
+      "authors": [
+       "M. Murao et al"
+      ],
+      "year": 1999,
+      "title": null,
+      "journal": "Phys. Rev. A",
+      "volume": "59",
+      "issue": null,
+      "pages": "156",
+      "doi": null
+     },
+     {
+      "raw": "[2] M. Murao, M.B. Plenio and V. Vedral, Phys. Rev. A 61, 042311 (2000)",
+      "authors": [
+       "M. Murao",
+       "M.B. Plenio",
+       "V. Vedral"
+      ],
+      "year": 2000,
+      "title": null,
+      "journal": "Phys. Rev. A",
+      "volume": "61",
+      "issue": null,
+      "pages": "042311",
+      "doi": null
+     },
+     {
+      "raw": "[3] M. Murao and V. Vedral, Phys. Rev. Lett. 86, 352 (2001)",
+      "authors": [
+       "M. Murao",
+       "V. Vedral"
+      ],
+      "year": 2001,
+      "title": null,
+      "journal": "Phys. Rev. Lett.",
+      "volume": "86",
+      "issue": null,
+      "pages": "352",
+      "doi": null
+     },
+     {
+      "raw": "[4] J. Smolin, quant-ph/0001001",
+      "authors": [
+       "J. Smolin"
+      ],
+      "year": null,
+      "title": null,
+      "journal": "quant-ph/0001001",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[1] D. Jonathan and M. Plenio, Phys. Rev. Lett. 83, 3566 (1999).",
+      "authors": [
+       "D. Jonathan",
+       "M. Plenio"
+      ],
+      "year": 1999,
+      "title": null,
+      "journal": "Phys. Rev. Lett.",
+      "volume": "83",
+      "issue": null,
+      "pages": "3566",
+      "doi": null
+     },
+     {
+      "raw": "[2] F. Morikoshi, Phys. Rev. Lett. 84, 3189 (2000).",
+      "authors": [
+       "F. Morikoshi"
+      ],
+      "year": 2000,
+      "title": null,
+      "journal": "Phys. Rev. Lett.",
+      "volume": "84",
+      "issue": null,
+      "pages": "3189",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02549_jpsgaiyo_56.1.2_0_56.1.2_91_4.json"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "机构",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "Faculty of Agriculture, Takasaki University of Health and Welfare, Takasaki, Gunma, 370-0033, Japan",
+     "Graduate School of Science and Technology, Gunma University, Kiryu, Gunma, 376-8515, Japan"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "Faculty of Agriculture, Takasaki University of Health and Welfare",
+     "Graduate School of Science and Technology, Gunma University"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02019_jbr_34_2_34_71.json"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "页码",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "pages_range": "71–78"
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "pages_range": "71-78"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02019_jbr_34_2_34_71.json"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "fibrinogen",
+     "calcium ion",
+     "fibrin gel",
+     "dynamic modulus",
+     "turbidity",
+     "bioadhesive materials"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "fibrinogen, calcium ion, fibrin gel, dynamic modulus, turbidity, bioadhesive materials"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02019_jbr_34_2_34_71.json"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": "Aqueous solution of fibrinogen, one of blood clotting factors, forms a fibrin gel by the action of enzyme thrombin. Calcium ions are known to affect not only the gelation kinetics but the structure of fibrin gel network. Dynamic modulus and turbidity have been used to monitor the gelation, however, there are few reports to compare the two data sets. In this study, we have carried out simultaneous measurements of the dynamic modulus and transmitted light intensity during fibrin gelation using a newly developed coaxial-cylinder rotational rheometer with transparent inner and outer cylinders. The measurements for dynamic modulus were carried out at an oscillation frequency of 1 Hz and an oscillation amplitude of 1 mrad in the presence of calcium ions (1–50 mM). After the addition of thrombin to fibrinogen solution, an opaque fibrin gel was formed. The decrease in the transmitted light intensity occurred faster than the increase in the elastic modulus due to the stepwise fibrin polymerization. The time courses of the dynamic moduli and the transmitted light intensity were well expressed using empirical exponential-type equations. The parameters obtained by fitting the data to the equations closely related to the gelation kinetics and the network structure of fibrin. We discuss the effect of calcium ions on the parameters.",
+    "abstract_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": null,
+    "abstract_en": "Aqueous solution of fibrinogen, one of blood clotting factors, forms a fibrin gel by the action of enzyme thrombin. Calcium ions are known to affect not only the gelation kinetics but the structure of fibrin gel network. Dynamic modulus and turbidity have been used to monitor the gelation, however, there are few reports to compare the two data sets."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02019_jbr_34_2_34_71.json"
+ },
+ {
+  "doc": "02019_jbr_34_2_34_71",
+  "zone": "B",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[1]",
+     "[2, 3]",
+     "[4]",
+     "[5]",
+     "[6]",
+     "[7–10]",
+     "[11]",
+     "[12]",
+     "[13–16]",
+     "[17]",
+     "[18, 19]",
+     "[20]",
+     "[21]"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "[1]",
+     "[2, 3]",
+     "[4]",
+     "[5]",
+     "[6]",
+     "[7–10]",
+     "[11]",
+     "[12]",
+     "[13–16]",
+     "[17]",
+     "[18]",
+     "[19]",
+     "[20]",
+     "[21]"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/02019_jbr_34_2_34_71.json"
+ },
+ {
+  "doc": "02303_jjcvs_37_2_37_2_112",
+  "zone": "A",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "慢性閉塞性肺疾患",
+     "弓部全置換術",
+     "陽・陰圧体外式人工呼吸器",
+     "非侵襲的陽圧換気"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "慢性閉塞性肺疾患 弓部全置換術 陽・陰圧体外式人工呼吸器 非侵襲的陽圧換気"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02303_jjcvs_37_2_37_2_112.json"
+ },
+ {
+  "doc": "02303_jjcvs_37_2_37_2_112",
+  "zone": "A",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": "症例は 74 歳，男性．以前より遠位弓部大動脈瘤を指摘されていたが，拡大傾向を認めたため手術目的に紹介入院となった．画像上遠位弓部大動脈に頭側に突出する最大径 65 mm の囊状動脈瘤を認めた．また，入院時 Hugh-Jones 分類IV度の呼吸障害と気管支喘息を合併しており，呼吸機能検査で 1 秒量が初回時 0.57 l，再検時 0.49 l と低値で，Stage IVの最重症慢性閉塞性肺疾患 (COPD) を認めた．本症例に対して待機的に弓部大動脈全置換術 (TAR) を施行した．術後 2 日目に呼吸離脱を図ったが，呼吸不全が顕著となり陽・陰圧体外式人工呼吸器 (respiratory therapy external : RTX) を装着し，その後 BiPAP を用いた非侵襲的陽圧換気 (non-invasive positive pressure ventilation : NPPV) と併用して再挿管を回避，周術期呼吸不全をのりきった．重症 COPD を合併した症例に対する TAR 後呼吸不全に対して，RTX と NPPV を併用した補助呼吸療法は有効であり，周術期管理に役立つと考えられた．",
+    "abstract_en": "A 74-year-old man with very severe chronic obstructive pulmonary disease (COPD) was scheduled for elective total arch replacement for a distal arch saccular aneurysm. Postoperative respiratory failure was anticipated because of a marked reduction in forced expiratory volume in one second (FEV1.0 less than 0.5 l). Through median sternotomy, total arch replacement using selective cerebral perfusion was completed uneventfully. Postoperative respiratory condition was stable. Therefore, the patient was extubated on postoperative day 2 (POD 2). However, as the respiratory condition started getting worse, respiratory therapy external (RTX) was introduced to assist ventilation. Additionally, non-invasive positive pressure ventilation (NPPV) with BiPAP was used on POD 3 and management with both RTX and NPPV was continued during the remainder of the intensive care unit stay. As a result, we were able to avoid re-intubation. In conclusion, assisted ventilation supplemented by RTX and NPPV was useful for the prevention of postoperative respiratory failure in a patient with very severe COPD undergoing total arch replacement."
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": "症例は 74 歳，男性．以前より遠位弓部大動脈瘤を指摘されていたが，拡大傾向を認めたため手術目的に紹介入院となった．画像上遠位弓部大動脈に頭側に突出する最大径 65 mm の囊状動脈瘤を認めた．また，入院時 Hugh-Jones 分類IV度の呼吸障害と気管支喘息を合併しており，呼吸機能検査で 1 秒量が初回時 0.57 $l$，再検時 0.49 $l$ と低値で，Stage IVの最重症慢性閉塞性肺疾患 (COPD) を認めた．本症例に対して待機的に弓部大動脈全置換術 (TAR) を施行した．術後 2 日目に呼吸離脱を図ったが，呼吸不全が顕著となり陽・陰圧体外式人工呼吸器 (respiratory therapy external : RTX) を装着し，その後 BiPAP を用いた非侵襲的陽圧換気 (non-invasive positive pressure ventilation : NPPV) と併用して再挿管を回避，周術期呼吸不全をのりきった．重症 COPD を合併した症例に対する TAR 後呼吸不全に対して，RTX と NPPV を併用した補助呼吸療法は有効であり，周術期管理に役立つと考えられた．",
+    "abstract_en": "A 74-year-old man with very severe chronic obstructive pulmonary disease (COPD) was scheduled for elective total arch replacement for a distal arch saccular aneurysm. Postoperative respiratory failure was anticipated because of a marked reduction in forced expiratory volume in one second ($FEV_{1.0}$ less than $0.5 \\, l$). Through median sternotomy, total arch replacement using selective cerebral perfusion was completed uneventfully. Postoperative respiratory condition was stable. Therefore, the patient was extubated on postoperative day 2 (POD 2). However, as the respiratory condition started getting worse, respiratory therapy external (RTX) was introduced to assist ventilation. Additionally, non-invasive positive pressure ventilation (NPPV) with BiPAP was used on POD 3 and management with both RTX and NPPV was continued during the remainder of the intensive care unit stay. As a result, we were able to avoid re-intubation. In conclusion, assisted ventilation supplemented by RTX and NPPV was useful for the prevention of postoperative respiratory failure in a patient with very severe COPD undergoing total arch replacement."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02303_jjcvs_37_2_37_2_112.json"
+ },
+ {
+  "doc": "02303_jjcvs_37_2_37_2_112",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "$^{1)}$",
+     "$^{3,4)}$",
+     "$ ^{9} $",
+     "$ ^{10} $",
+     "$ ^{11,12} $",
+     "$ ^{13,14} $"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1)}",
+     "^{3,4)}",
+     "^{9)}",
+     "^{10)}",
+     "^{11,12)}",
+     "^{13,14)}"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/02303_jjcvs_37_2_37_2_112.json"
+ },
+ {
+  "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+  "zone": "A",
+  "field": "期",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "issue": "4"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "issue": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01192_jsmemecjo_2009.4_0_2009.4_147.json"
+ },
+ {
+  "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+  "zone": "A",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Wear",
+     "Bioceramics",
+     "Partially Stabilized Zirconia",
+     "Alumina",
+     "Physiological Saline",
+     "Sodium Hyaluronate",
+     "Pin-on-Disk Abrasion Machine"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Wear, Bioceramics, Partially Stabilized Zirconia, Alumina, Physiological Saline, Sodium Hyaluronate, Pin-on-Disk Abrasion Machine"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01192_jsmemecjo_2009.4_0_2009.4_147.json"
+ },
+ {
+  "doc": "01801_jjlawpsychology_19_1_19_67",
+  "zone": "A",
+  "field": "标题",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "title": "『裁判員裁判における量刑判断に関する心理学的研究——量刑の決定者と評価者の視点からの総合的考察』"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "title": "裁判員裁判における量刑判断に関する心理学的研究——量刑の決定者と評価者の視点からの総合的考察"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01801_jjlawpsychology_19_1_19_67.json"
+ },
+ {
+  "doc": "01801_jjlawpsychology_19_1_19_67",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(e.g. 荒川, 2014; 佐伯, 2016)",
+     "荒川(2014)",
+     "佐伯(2016)",
+     "(e.g. 三島, 2015; 若林, 2016)",
+     "^{(2)}"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "(e.g. 荒川, 2014; 佐伯, 2016)",
+     "荒川(2014)",
+     "佐伯(2016)",
+     "(e.g. 三島, 2015; 若林, 2016)",
+     "グループダイナミクス  ^{(2)}"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01801_jjlawpsychology_19_1_19_67.json"
+ },
+ {
+  "doc": "00629_ajps_9_4_9_317",
+  "zone": "B",
+  "field": "机构",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "オアシス歯科医院東刈谷（東海支部）",
+     "爱知学院大学菌学部附属病院菌科技工部",
+     "爱知学院大学菌学部有床義菌学講座"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "affiliations": [
+     "オアシス歯科医院東刈谷（東海支部）",
+     "愛知学院大学歯学部附属病院歯科技工部",
+     "愛知学院大学歯学部有床義歯学講座"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00629_ajps_9_4_9_317.json"
+ },
+ {
+  "doc": "00629_ajps_9_4_9_317",
+  "zone": "B",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1-13}",
+     "^{14-24}",
+     "^{13-19}",
+     "^{25}",
+     "^{1-3}",
+     "^{26,27}",
+     "^{1-3,24}",
+     "^{5,6}",
+     "^{2,13}",
+     "^{1-9}",
+     "^{13-18}",
+     "^{15-18}",
+     "^{6-9}",
+     "1–3)",
+     "5,6）",
+     "26,27）"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1-13}",
+     "^{14-24}",
+     "^{13-19}",
+     "^{25}",
+     "^{1-3}",
+     "^{1-3,24}",
+     "^{5,6}",
+     "^{2,13}",
+     "^{13-18}",
+     "^{1-9}",
+     "^{15-18}",
+     "^{6-9}",
+     "^{28}",
+     "26,27）",
+     "1-3）"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00629_ajps_9_4_9_317.json"
+ },
+ {
+  "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+  "zone": "A",
+  "field": "标题",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "title": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "title": "CONTENTS"
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00819_jksna_2001_236_2001_KJ00001484784.json"
+ }
+]

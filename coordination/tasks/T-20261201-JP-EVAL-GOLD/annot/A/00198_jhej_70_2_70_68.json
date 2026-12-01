@@ -1,0 +1,679 @@
+{
+ "doc": "00198_jhej_70_2_70_68",
+ "zone": "A",
+ "document_type": "article",
+ "title": "黒米及び黒米加工品のラジカル捕捉活性",
+ "title_en": "Radical Scavenging Activity of Black Rice and Processed Black Rice",
+ "authors": [
+  "菅野 友美",
+  "谷本憂太郎",
+  "亀谷 宏美",
+  "三宅 義明"
+ ],
+ "affiliations": [
+  "愛知淑徳大学",
+  "北海道大学大学院 環境科学院",
+  "農業・食品産業技術総合研究機構 食品研究部門"
+ ],
+ "journal": "日本家政学会誌",
+ "journal_en": null,
+ "year": 2019,
+ "volume": "70",
+ "issue": "2",
+ "pages_range": "68-77",
+ "keywords": [
+  "Black Rice 黒米",
+  "Processed Black Rice 黒米加工品",
+  "Radical Scavenging Activity ラジカル捕捉活性",
+  "DPPH Radical DPPH ラジカル",
+  "Hydroxyl Radical ヒドロキシルラジカル",
+  "Superoxide Radical スーパーオキシドラジカル"
+ ],
+ "abstract": "我々は黒米及び黒米加工品の3種のラジカル捕捉活性（DPPH〈2,2-diphenyl-1-picrylhydrazyl〉）ラジカル捕捉活性，ヒドロキシルラジカル捕捉活性，スーパーオキシドラジカル捕捉活性）を分析した。後の2つは電子スピン共鳴（ESR）スピントラップ法を用いた。黒米加工品は80%エタノールで抽出した。さらに，黒米及び黒米焙煎は80%エタノールと熱水でそれぞれ抽出した。その結果，黒米焙煎の80%エタノール抽出物のラジカル捕捉活性は黒米のそれと比較して高い活性値を示した。このことから焙煎がラジカル捕捉活性に影響すると示唆した。3種のラジカル捕捉活性は関連を検討した。ラジカル捕捉活性は関連性は、スピアマンの順位相関係数により検討した。黒米及び黒米焙煎は全てのラジカル捕捉活性間に相関が見られた。しかし，黒米加工品のラジカル捕捉活性についてはDPPHラジカル捕捉活性とスーパーオキシドラジカル捕捉活性間にのみ相関が見られた。",
+ "abstract_en": "We analyzed the following three kinds of radical scavenging activities of black rice and processed black rice: DPPH (2,2-diphenyl-1-picrylhydrazyl) radical scavenging activity, hydroxyl radical scavenging activity and superoxide radical scavenging activity. The latter two (that is, the hydroxyl radical scavenging activity and the superoxide radical scavenging activity) were measured using the Electron Spin Resonance (ESR) spin trapping method. The processed black rice was extracted with 80% ethanol. On the other hand, the black rice and roasted black rice were extracted with either 80% ethanol or hot water. The roasted black rice extracted with hot water showed a higher value in its radical scavenging activity than the black rice extracted with hot water. We showed that the roast process had an effect on the radical scavenging activity. We examined relations between the three kinds of radical scavenging activities with the tests of Speaman's correlation coefficient. We then found a correlation between the three types of radical scavenging activities in the black rice and the roasted black rice. On the other hand, in the processed black rice, a correlation was found only between DPPH radical scavenging activity and superoxide radical scavenging activity.",
+ "body_excerpt": {
+  "body_excerpt": "近年，健康志向の高まりから食品の三次機能に注目が集まっている．食品の三次機能の中でも生体調節機能は生体防御，酸化ストレスにより引き起こされる疾病の予防，老化の防止など様々な機能を有している<sup>₁）</sup>．"
+ },
+ "citation_spans": [
+  "1)",
+  "2)",
+  "3)",
+  "4)",
+  "5)~10)",
+  "11)",
+  "12)",
+  "13)",
+  "14)",
+  "15)",
+  "16)",
+  "17)",
+  "18)",
+  "19)",
+  "20)",
+  "21)",
+  "22)",
+  "23)",
+  "24)"
+ ],
+ "references": [
+  {
+   "raw": "1) 長澤治子. “V食品の機能性と機能性成分”. 食べ物と健康 食品学・食品機能学・食品加工学. 長澤治子. 初版. 医歯薬出版, 2010, 117-118.",
+   "authors": [
+    "長澤治子"
+   ],
+   "year": 2010,
+   "title": "V食品の機能性と機能性成分",
+   "journal": "食べ物と健康 食品学・食品機能学・食品加工学",
+   "volume": null,
+   "issue": null,
+   "pages": "117-118",
+   "doi": null
+  },
+  {
+   "raw": "2) 吉川敏一. 最終講義 フリーラジカルの医学. 京都府立医科大学雑誌. 2011, Vol. 120, No. 6, 381-391.",
+   "authors": [
+    "吉川敏一"
+   ],
+   "year": 2011,
+   "title": "最終講義 フリーラジカルの医学",
+   "journal": "京都府立医科大学雑誌",
+   "volume": "120",
+   "issue": "6",
+   "pages": "381-391",
+   "doi": null
+  },
+  {
+   "raw": "3) 渡辺純, 沖智之, 竹林純, 山崎光司, 津志田藤二郎. 食品の抗酸化能測定法の統一化を目指して ORAC 法の有用性と他の測定法との相関性. 化学と生物. 2009, Vol. 47, 237-243.",
+   "authors": [
+    "渡辺純",
+    "沖智之",
+    "竹林純",
+    "山崎光司",
+    "津志田藤二郎"
+   ],
+   "year": 2009,
+   "title": "食品の抗酸化能測定法の統一化を目指して ORAC 法の有用性と他の測定法との相関性",
+   "journal": "化学と生物",
+   "volume": "47",
+   "issue": null,
+   "pages": "237-243",
+   "doi": null
+  },
+  {
+   "raw": "4) 津久井亜紀夫, 寺原典彦, 石黒浩二, 古我匠, 野口治子, 林一也, 綿貫仁美. “第4章 アントシアニン含有食品”. アントシアニンと食品―アントシアニン含有食品の加工利用特性と機能性―. 津久井亜紀夫, 寺原典彦. 初版. 建帛社, 2015, 91-93.",
+   "authors": [
+    "津久井亜紀夫",
+    "寺原典彦",
+    "石黒浩二",
+    "古我匠",
+    "野口治子",
+    "林一也",
+    "綿貫仁美"
+   ],
+   "year": 2015,
+   "title": "第4章 アントシアニン含有食品",
+   "journal": "アントシアニンと食品―アントシアニン含有食品の加工利用特性と機能性―",
+   "volume": null,
+   "issue": null,
+   "pages": "91-93",
+   "doi": null
+  },
+  {
+   "raw": "5) 綾部園子, 和田尚子, 大石恭子, 香西みどり. 黒米の炊飯による理化学的変化. 日本調理科学会誌. 2014, Vol. 47, 76-83.",
+   "authors": [
+    "綾部園子",
+    "和田尚子",
+    "大石恭子",
+    "香西みどり"
+   ],
+   "year": 2014,
+   "title": "黒米の炊飯による理化学的変化",
+   "journal": "日本調理科学会誌",
+   "volume": "47",
+   "issue": null,
+   "pages": "76-83",
+   "doi": null
+  },
+  {
+   "raw": "6) 妹尾拓司, 小林祐大, 猪谷富雄. 紫黒米・赤米の色素成分の出穂後の推移と環境変動. 日本作物学会中国支部研究集録. 2013, Vol. 53, 21-22.",
+   "authors": [
+    "妹尾拓司",
+    "小林祐大",
+    "猪谷富雄"
+   ],
+   "year": 2013,
+   "title": "紫黒米・赤米の色素成分の出穂後の推移と環境変動",
+   "journal": "日本作物学会中国支部研究集録",
+   "volume": "53",
+   "issue": null,
+   "pages": "21-22",
+   "doi": null
+  },
+  {
+   "raw": "7) 岸本律子, 長谷川悦子, 中嶋加代子, 森光寿, 地上博子. 紫黒米混合飯の色調と物性に与える有機酸の影響. 日本調理科学会誌. 2013, Vol. 46, 107-113.",
+   "authors": [
+    "岸本律子",
+    "長谷川悦子",
+    "中嶋加代子",
+    "森光寿",
+    "地上博子"
+   ],
+   "year": 2013,
+   "title": "紫黒米混合飯の色調と物性に与える有機酸の影響",
+   "journal": "日本調理科学会誌",
+   "volume": "46",
+   "issue": null,
+   "pages": "107-113",
+   "doi": null
+  },
+  {
+   "raw": "8) 猪谷富雄, 杉戸政之, 玉置雅彦. 赤米および紫黒米における色素発現の推移と温度の影響. 日本作物学会誌. 1998, Vol. 67, 32-33.",
+   "authors": [
+    "猪谷富雄",
+    "杉戸政之",
+    "玉置雅彦"
+   ],
+   "year": 1998,
+   "title": "赤米および紫黒米における色素発現の推移と温度の影響",
+   "journal": "日本作物学会誌",
+   "volume": "67",
+   "issue": null,
+   "pages": "32-33",
+   "doi": null
+  },
+  {
+   "raw": "9) Zaupa, M.; Calani, L.; Rio, D.; Brighenti, F.; Pellegrini, N. Characterization of total antioxidant capacity and (poly) phenolic compounds of differently pigmented rice varieties and their changes during domestic cooking. *Food Chemistry*, 2015, Vol. 187, 338-347.",
+   "authors": [
+    "Zaupa, M.",
+    "Calani, L.",
+    "Rio, D.",
+    "Brighenti, F.",
+    "Pellegrini, N."
+   ],
+   "year": 2015,
+   "title": "Characterization of total antioxidant capacity and (poly) phenolic compounds of differently pigmented rice varieties and their changes during domestic cooking",
+   "journal": "Food Chemistry",
+   "volume": "187",
+   "issue": null,
+   "pages": "338-347",
+   "doi": null
+  },
+  {
+   "raw": "10) Deng, G.; Xu, X.; Zhang, Y.; Li, D.; Gan, R.; Li, H. Phenolic compounds and bioactivities of pigmented rice. *Critical Reviews in Food Science and Nutrition*. 2013, Vol. 53, 296-306.",
+   "authors": [
+    "Deng, G.",
+    "Xu, X.",
+    "Zhang, Y.",
+    "Li, D.",
+    "Gan, R.",
+    "Li, H."
+   ],
+   "year": 2013,
+   "title": "Phenolic compounds and bioactivities of pigmented rice",
+   "journal": "Critical Reviews in Food Science and Nutrition",
+   "volume": "53",
+   "issue": null,
+   "pages": "296-306",
+   "doi": null
+  },
+  {
+   "raw": "11) 伊藤満敏, 大原絵里, 小林篤, 山崎彬, 梶亮太, 山口誠之, 石崎和彦, 奈良悦子, 大坪研一. 有色素米の抗酸化能とポリフェノール含量の測定. 日本食品科学工学会誌. 2011, Vol. 58, 576-582.",
+   "authors": [
+    "伊藤満敏",
+    "大原絵里",
+    "小林篤",
+    "山崎彬",
+    "梶亮太",
+    "山口誠之",
+    "石崎和彦",
+    "奈良悦子",
+    "大坪研一"
+   ],
+   "year": 2011,
+   "title": "有色素米の抗酸化能とポリフェノール含量の測定",
+   "journal": "日本食品科学工学会誌",
+   "volume": "58",
+   "issue": null,
+   "pages": "576-582",
+   "doi": null
+  },
+  {
+   "raw": "12) 菅野友美, 亀谷宏美, 谷本憂太郎, 鵜飼光子. 調理過程におけるキノコ抽出液の抗酸化効果. 日本調理科学会誌. 2017, Vol. 50, 54-59.",
+   "authors": [
+    "菅野友美",
+    "亀谷宏美",
+    "谷本憂太郎",
+    "鵜飼光子"
+   ],
+   "year": 2017,
+   "title": "調理過程におけるキノコ抽出液の抗酸化効果",
+   "journal": "日本調理科学会誌",
+   "volume": "50",
+   "issue": null,
+   "pages": "54-59",
+   "doi": null
+  },
+  {
+   "raw": "13) 菅野友美, 岡本祥一, 山本久美子, 原田栄津子, 亀谷宏美, 鵜飼光子, 大澤俊彦. 多種フリーラジカルの消去活性計測によるきのここの新規抗酸化評価法. 日本きのこ学会誌. 2015, Vol. 22, 153-158.",
+   "authors": [
+    "菅野友美",
+    "岡本祥一",
+    "山本久美子",
+    "原田栄津子",
+    "亀谷宏美",
+    "鵜飼光子",
+    "大澤俊彦"
+   ],
+   "year": 2015,
+   "title": "多種フリーラジカルの消去活性計測によるきのここの新規抗酸化評価法",
+   "journal": "日本きのこ学会誌",
+   "volume": "22",
+   "issue": null,
+   "pages": "153-158",
+   "doi": null
+  },
+  {
+   "raw": "14) 菅野友美, 山本久美子, 長田亜梨沙, 谷本憂太郎, 原田栄津子, 亀谷宏美, 鵜飼光子. きのこ抽出液の電子スピン共鳴スピントラップ法によるラジカル捕捉活性評価. 日本きのこ学会誌. 2017, Vol. 25, 70-74.",
+   "authors": [
+    "菅野友美",
+    "山本久美子",
+    "長田亜梨沙",
+    "谷本憂太郎",
+    "原田栄津子",
+    "亀谷宏美",
+    "鵜飼光子"
+   ],
+   "year": 2017,
+   "title": "きのこ抽出液の電子スピン共鳴スピントラップ法によるラジカル捕捉活性評価",
+   "journal": "日本きのこ学会誌",
+   "volume": "25",
+   "issue": null,
+   "pages": "70-74",
+   "doi": null
+  },
+  {
+   "raw": "15) Khori, S.; Fujii, H.; Oowada, S.; Endoh, N.; Sueishi, Y.; Kusakabe, M.; Shimmei, M.; Kotake, Y. An oxygen radical absorbance capacity-like assay that directly quantifies the antioxidant's scavenging capacity against AAPH-derived free radicals. *Analytical Biochemistry*, 2009, Vol. 386, 167-171.",
+   "authors": [
+    "Khori, S.",
+    "Fujii, H.",
+    "Oowada, S.",
+    "Endoh, N.",
+    "Sueishi, Y.",
+    "Kusakabe, M.",
+    "Shimmei, M.",
+    "Kotake, Y."
+   ],
+   "year": 2009,
+   "title": "An oxygen radical absorbance capacity-like assay that directly quantifies the antioxidant's scavenging capacity against AAPH-derived free radicals",
+   "journal": "Analytical Biochemistry",
+   "volume": "386",
+   "issue": null,
+   "pages": "167-171",
+   "doi": null
+  },
+  {
+   "raw": "16) 小野廣紀, 杉原菜穂, 廣瀬裕子, 片桐久美子. 岐阜県産黒米からのアントシアニン系色素の抽出溶媒の検討. 岐阜市立女子短期大学研究紀要. 2003, Vol. 52, 135-138.",
+   "authors": [
+    "小野廣紀",
+    "杉原菜穂",
+    "廣瀬裕子",
+    "片桐久美子"
+   ],
+   "year": 2003,
+   "title": "岐阜県産黒米からのアントシアニン系色素の抽出溶媒の検討",
+   "journal": "岐阜市立女子短期大学研究紀要",
+   "volume": "52",
+   "issue": null,
+   "pages": "135-138",
+   "doi": null
+  },
+  {
+   "raw": "17) 木村俊之, 山口誠之, 鈴木雅博, 山岸賢治, 新本洋士. 色素米のラジカル消去能. 東北農業研究. 2002, Vol. 55, 271-272.",
+   "authors": [
+    "木村俊之",
+    "山口誠之",
+    "鈴木雅博",
+    "山岸賢治",
+    "新本洋士"
+   ],
+   "year": 2002,
+   "title": "色素米のラジカル消去能",
+   "journal": "東北農業研究",
+   "volume": "55",
+   "issue": null,
+   "pages": "271-272",
+   "doi": null
+  },
+  {
+   "raw": "18) 小西史子, 館岡良枝, 村上知子, 香西みどり. 小豆焙煎粉の抗酸化能と小学校家庭科教材への活用. 家政誌. 2012, Vol. 63, 301-307.",
+   "authors": [
+    "小西史子",
+    "館岡良枝",
+    "村上知子",
+    "香西みどり"
+   ],
+   "year": 2012,
+   "title": "小豆焙煎粉の抗酸化能と小学校家庭科教材への活用",
+   "journal": "家政誌",
+   "volume": "63",
+   "issue": null,
+   "pages": "301-307",
+   "doi": null
+  },
+  {
+   "raw": "19) Hiemori, M.; Koh, E.; Mitchel, A. Influence of Cooking on Anthocyanins in Black Rice (Oryza sativa L. japonica var. SBR). *Journal of Agricultural and Food Chemistry*. 2009, Vol. 57, 1908-1914.",
+   "authors": [
+    "Hiemori, M.",
+    "Koh, E.",
+    "Mitchel, A."
+   ],
+   "year": 2009,
+   "title": "Influence of Cooking on Anthocyanins in Black Rice (Oryza sativa L. japonica var. SBR)",
+   "journal": "Journal of Agricultural and Food Chemistry",
+   "volume": "57",
+   "issue": null,
+   "pages": "1908-1914",
+   "doi": null
+  },
+  {
+   "raw": "20) 磯部由香, 加藤友美子, 成田美代, 小宮志. 熱帯原産フェイジョア (Feijoa Sellowiana Berg) の抗酸化性. 家政誌. 2003, Vol. 54, 945-949.",
+   "authors": [
+    "磯部由香",
+    "加藤友美子",
+    "成田美代",
+    "小宮志"
+   ],
+   "year": 2003,
+   "title": "熱帯原産フェイジョア (Feijoa Sellowiana Berg) の抗酸化性",
+   "journal": "家政誌",
+   "volume": "54",
+   "issue": null,
+   "pages": "945-949",
+   "doi": null
+  },
+  {
+   "raw": "21) Sompong, R.; Siebenhandl-Ehn, S.; Linsberger, G.; Berghofer, E. Physichochemical and antioxidative properties of red and black rice varieties from Thailand, China and Sri Lanka. *Food Chemistry*. 2011, Vol. 124, 132-140.",
+   "authors": [
+    "Sompong, R.",
+    "Siebenhandl-Ehn, S.",
+    "Linsberger, G.",
+    "Berghofer, E."
+   ],
+   "year": 2011,
+   "title": "Physichochemical and antioxidative properties of red and black rice varieties from Thailand, China and Sri Lanka",
+   "journal": "Food Chemistry",
+   "volume": "124",
+   "issue": null,
+   "pages": "132-140",
+   "doi": null
+  },
+  {
+   "raw": "22) Mutana, N.; Prasong, S. Study on Total Phenolic Contents and their Antioxidant Activities of Thai White, Red and Black Rice Bran Extract. *Pakistan Journal of Biological Science*. 2010, Vol. 13, 170-174.",
+   "authors": [
+    "Mutana, N.",
+    "Prasong, S."
+   ],
+   "year": 2010,
+   "title": "Study on Total Phenolic Contents and their Antioxidant Activities of Thai White, Red and Black Rice Bran Extract",
+   "journal": "Pakistan Journal of Biological Science",
+   "volume": "13",
+   "issue": null,
+   "pages": "170-174",
+   "doi": null
+  },
+  {
+   "raw": "23) Chaiyasut, C.; Pengkumsri, N.; Sirilun, S.; Peerajan, S.; Khongtan, S.; Sivamaruthi, B. Assessment of changes in the content of anthocyanins, phenolic acids, and antioxidant property of *Saccharomyces cerevisiae* mediated fermented black rice bran. *AMB Express*. 2017, Vol. 7, 114.",
+   "authors": [
+    "Chaiyasut, C.",
+    "Pengkumsri, N.",
+    "Sirilun, S.",
+    "Peerajan, S.",
+    "Khongtan, S.",
+    "Sivamaruthi, B."
+   ],
+   "year": 2017,
+   "title": "Assessment of changes in the content of anthocyanins, phenolic acids, and antioxidant property of Saccharomyces cerevisiae mediated fermented black rice bran",
+   "journal": "AMB Express",
+   "volume": "7",
+   "issue": null,
+   "pages": "114",
+   "doi": null
+  },
+  {
+   "raw": "24) 桐ケ谷紀昌, 加藤博通, 藤巻正生. 非酵素的褐変反応生成物の抗酸化性に関する研究 (第3報) アンモニアとグルコースによる褐変反応液の分画および得られた各画分の抗酸化性について. 農化. 1971, Vol. 6, 292-298.",
+   "authors": [
+    "桐ケ谷紀昌",
+    "加藤博通",
+    "藤巻正生"
+   ],
+   "year": 1971,
+   "title": "非酵素的褐変反応生成物の抗酸化性に関する研究 (第3報) アンモニアとグルコースによる褐変反応液の分画および得られた各画分の抗酸化性について",
+   "journal": "農化",
+   "volume": "6",
+   "issue": null,
+   "pages": "292-298",
+   "doi": null
+  }
+ ],
+ "funding": [
+  "愛知淑徳大学研究助成"
+ ],
+ "software": {
+  "software": [
+   "エクセル統計2010",
+   "Win-RAD"
+  ]
+ },
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "present",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "黒米及び黒米加工品のラジカル捕捉活性"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Radical Scavenging Activity of Black Rice and Processed Black Rice"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "菅野 友美 $ ^{1*} $，谷本憂太郎 $ ^{2} $，亀谷 宏美 $ ^{3} $，三宅 義明 $ ^{1} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "所属機関名： $ ^{1} $愛知淑徳大学， $ ^{2} $北海道大学大学院 環境科学院， $ ^{3} $農業・食品産業技術総合研究機構 食品研究部門"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日本家政学会誌 Vol. 70 No. 2 68~77 (2019)"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日本家政学会誌 Vol. 70 No. 2 68~77 (2019)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "Copyright © 2019 The Japan Society of Home Economics"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日本家政学会誌 Vol. 70 No. 2 68~77 (2019)"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日本家政学会誌 Vol. 70 No. 2 68~77 (2019)"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日本家政学会誌 Vol. 70 No. 2 68~77 (2019)"
+   },
+   {
+    "page": 9,
+    "uid": "u9_3",
+    "kind": "quote",
+    "quote": "（77）"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Key words : Black Rice 黒米, Processed Black Rice 黒米加工品, Radical Scavenging Activity ラジカル捕捉活性, DPPH Radical DPPH ラジカル, Hydroxyl Radical ヒドロキシルラジカル, Superoxide Radical スーパーオキシドラジカル"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 9,
+    "uid": "u9_2",
+    "kind": "quote",
+    "quote": "我々は黒米及び黒米加工品の3種のラジカル捕捉活性（DPPH〈2,2-diphenyl-1-picrylhydrazyl〉）ラジカル捕捉活性，ヒドロキシルラジカル捕捉活性，スーパーオキシドラジカル捕捉活性）を分析した。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "We analyzed the following three kinds of radical scavenging activities of black rice and processed black rice: DPPH (2,2-diphenyl-1-picrylhydrazyl) radical scavenging activity, hydroxyl radical scavenging activity and superoxide radical scavenging activity."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "近年，健康志向の高まりから食品の三次機能に注目が集まっている．食品の三次機能の中でも生体調節機能は生体防御，酸化ストレスにより引き起こされる疾病の予防，老化の防止など様々な機能を有している"
+   },
+   {
+    "page": 7,
+    "uid": "u7_4",
+    "kind": "quote",
+    "quote": "黒米及び黒米加工品のラジカル捕捉活性を₃種のラジカル種に関して，DPPH法及び電子スピン共鳴法により測定し，₈₀％エタノールで抽出したものと，より実際系である熱水抽出を行ったものとを比較した．"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "食品の三次機能の中でも生体調節機能は生体防御，酸化ストレスにより引き起こされる疾病の予防，老化の防止など様々な機能を有している<sup>₁）</sup>．"
+   },
+   {
+    "page": 6,
+    "uid": "u6_2",
+    "kind": "quote",
+    "quote": "伊藤ら$^{11)}$は紫黒米の抗酸化能に関して ORAC 法と DPPH 法の関連を検討し、相関があったと報告している。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 7,
+    "uid": "u7_10",
+    "kind": "quote",
+    "quote": "引　用　文　献"
+   },
+   {
+    "page": 7,
+    "uid": "u7_11",
+    "kind": "quote",
+    "quote": "1) 長澤治子. “V食品の機能性と機能性成分”. 食べ物と健康 食品学・食品機能学・食品加工学. 長澤治子. 初版. 医歯薬出版, 2010, 117-118."
+   },
+   {
+    "page": 8,
+    "uid": "u8_2",
+    "kind": "quote",
+    "quote": "24) 桐ケ谷紀昌, 加藤博通, 藤巻正生. 非酵素的褐変反応生成物の抗酸化性に関する研究 (第3報) アンモニアとグルコースによる褐変反応液の分画および得られた各画分の抗酸化性について. 農化. 1971, Vol. 6, 292-298."
+   }
+  ],
+  "基金": [
+   {
+    "page": 7,
+    "uid": "u7_8",
+    "kind": "quote",
+    "quote": "本研究は愛知淑徳大学研究助成を受けたものである"
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_2",
+    "kind": "quote",
+    "quote": "統計解析は統計ソフト「エクセル統計₂₀₁₀」を用いた"
+   },
+   {
+    "page": 2,
+    "uid": "u2_7",
+    "kind": "quote",
+    "quote": "ESR 信号の解析には、Win-RAD 演算ソフトウェア (ラジカルリサーチ社製) を用いた。"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "counter",
+    "quote": "黒米，黒米焙煎は北海道旭川市の上森米穀店より供試頂いたキタノムラサキとその焙煎（黒米茶）で粉末のものを用いた．",
+    "how": "全文 10 页 100+ 块扫描；试料为市售黑米/加工品（Table 1 列食品原料与销售方），测定值为本文自测（Table 2~5 与 Fig. 1~2），无 PDB/NCBI/GenBank/○○データベース/国勢調査/気象庁 等外部数据集名称，也无「データ提供」「データセット」或数据可用性声明段"
+   }
+  ]
+ },
+ "notes": [
+  "页眉 p0:u0_0 一行给全了刊名+卷+期+页码区间+年：「日本家政学会誌 Vol. 70 No. 2 68~77 (2019)」，故 journal/year/volume/issue/pages_range 五类同一出处；p9 末页页码「（77）」可作区间右端互证。",
+  "日英双摘要分别落在首末两页：英文 Abstract 在 p0:u0_4（作者英名行之后），和文抄録在 p9:u9_2（末页，题名+作者重出后）；按规范分别进 abstract_en 与 abstract。",
+  "关键词行 p0:u0_5 是「Key words : 英名 和名」成对书写的 6 组，用半角逗号分隔，按原文拆 6 条，未把英日合并成一条，也未把小写的「Black Rice 黒米」规范成和文单语。",
+  "基金见 p7:u7_8 謝辞段末句「本研究は愛知淑徳大学研究助成を受けたものである」——无课题编号，按规范「只写…の助成を受けた也算」判 present；软件取 p3:u3_2 的「エクセル統計2010」（明确用于统计解析）与 p2:u2_7 的 Win-RAD（明确用于 ESR 信号解析），实验仪器（JES-RE1X、UV-1800、FDU-1200 等）不计入软件。",
+  "参考文献 24 条跨 p7:u7_11/u7_12、p8:u8_1/u8_2 四块，且 p8:u8_1 把 3)~14) 重排了一遍（与 p7 重叠），去重后按 1)~24) 记 24 条；第 14) 条标题被分页截在 p7:u7_12 末与 p8:u8_2 首，已拼合。",
+  "2026-12-01 仲裁：软件（present）p2:u2_7「ESR 信号の解析には、Win-RAD 演算ソフトウェア (ラジカルリサーチ社製) を用いた」；p3:u3_2「統計解析は統計ソフト「エクセル統計₂₀₁₀」を用いた」——两处均为分析语境，B 的 absent_in_source 不成立。"
+ ]
+}

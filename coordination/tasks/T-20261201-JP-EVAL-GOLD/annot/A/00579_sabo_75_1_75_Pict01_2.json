@@ -1,0 +1,194 @@
+{
+ "doc": "00579_sabo_75_1_75_Pict01_2",
+ "zone": "A",
+ "document_type": "article",
+ "title": "振動センサーによる土石流検知",
+ "title_en": null,
+ "authors": [],
+ "affiliations": [],
+ "journal": null,
+ "journal_en": null,
+ "year": null,
+ "volume": null,
+ "issue": null,
+ "pages_range": "41－45",
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": null,
+ "body_excerpt": null,
+ "citation_spans": [],
+ "references": [],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "absent_in_source",
+  "机构": "absent_in_source",
+  "期刊": "unknown",
+  "出版年": "unknown",
+  "卷": "unknown",
+  "期": "unknown",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "absent_in_source",
+  "引文句": "absent_in_source",
+  "参考文献": "absent_in_source",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "振動センサーによる土石流検知"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "口絵写真－1 野尻川に振動センサーを設置した様子",
+    "how": "本页是口絵（図版）页：页眉为系列名、中间为大标题、下方为 2 张照片+图题，页图目视确认无署名区、无作者脚注；按结构反证判 absent（署名在本文 41-45 頁，不在此页）"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "口絵写真－2 振動センサー拡大写真",
+    "how": "全页 5 个块（页眉/标题/本文参照/2 条图题）无机构行、无机构脚注；图题仅说明拍摄对象与地点（野尻川），地点不是机构名，按结构反证判 absent"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "〈シリーズ『はかる』 現地観測（14）現地土石流観測（その2）",
+    "why": "全页只有系列名与图题，无刊名、无 imprint 区、无页脚刊名行；本文确属某刊 75 巻 1 号口絵但原文未印刊名，不能断言「原文没有」，故判 unknown"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "（本文41－45頁参照）",
+    "why": "全页无 4 位西历、无元号年份；口絵页不载发行年月，无法取反证，故判 unknown"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "〈シリーズ『はかる』 現地観測（14）現地土石流観測（その2）",
+    "why": "全页无「第N巻/N巻/Vol.N」形态；系列号「（14）」「（その2）」是连载序号不是卷号，卷号未印故判 unknown"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "（本文41－45頁参照）",
+    "why": "全页无「第N号/No.N」形态；仅有本文页码参照，期号未印故判 unknown"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "（本文41－45頁参照）"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "振動センサーによる土石流検知",
+    "how": "全页 0 处「キーワード/Key words/Keywords/索引用語」；口絵页只有标题与图题，无关键词行，按结构反证判 absent"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "口絵写真－1 野尻川に振動センサーを設置した様子",
+    "how": "0 处「要旨/抄録/摘要/Abstract/Summary」标记；全页文字仅 5 块（页眉、标题、本文参照、2 条图题），无摘要段，按结构反证判 absent"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "口絵写真－2 振動センサー拡大写真",
+    "how": "整页只有 2 张照片与图题，文字共 60 余字，无节标题与段落；正文在 41－45 頁别处，按「只有标题没有正文」的结构反证判 absent"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "（本文41－45頁参照）",
+    "how": "无正文即无引文标记：全页 0 处上标/〔N〕/（著者 年）/注N；「本文41－45頁参照」是页码交叉指引，不是文献引文，按结构反证判 absent"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "口絵写真－2 振動センサー拡大写真",
+    "how": "0 处「参考文献/引用文献/文献/References」标题；页末止于图题「口絵写真－2」，无文献表，按结构反证判 absent"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "〈シリーズ『はかる』 現地観測（14）現地土石流観測（その2）",
+    "how": "全页 5 个块无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态，也无致谢/资助脚注；口絵页不载基金信息，按结构反证判 absent"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "口絵写真－1 野尻川に振動センサーを設置した様子",
+    "how": "全页无任何软件名（无 R/SPSS/SAS/MATLAB/Python/ImageJ 等）、无分析语境；口絵页只有照片与图题，按结构反证判 absent"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "口絵写真－1 野尻川に振動センサーを設置した様子",
+    "how": "全页无 PDB/NCBI/UniProt/GenBank/○○データベース/統計調査 等数据集引用；「野尻川」是观测地点不是数据集，按结构反证判 absent"
+   }
+  ]
+ },
+ "notes": [
+  "本页是口絵（巻頭図版）页：页眉为系列名〈シリーズ『はかる』 現地観測（14）現地土石流観測（その2）〉，主体是 2 张照片与图题，另有「（本文41－45頁参照）」指向本文；页图目视确认为纯図版页",
+  "标题取大标题「振動センサーによる土石流検知」，页眉的系列名属 running head（连载系列与回次），未计入标题",
+  "整页无署名、无机构、无摘要/关键词/正文/文献，按结构反证全部判 absent_in_source，未硬凑任何字段",
+  "期刊/年/卷/期四项判 unknown：口絵页无 imprint 区，但本文属某刊 75 巻 1 号，属「未印」而非「原文没有」，故不用 absent；页码同理：41－45 是本文页码不是本页页码，本页判 absent",
+  "图题「口絵写真－1／－2」是图注不是正文，也未当正文引用",
+  "2026-12-01 仲裁：页码（present）p0:u0_2 逐字「（本文41－45頁参照）」——B 的 41-45 命中（原文用全角－，按 §4 原样取「41－45」）。本页为所辖本文 41－45 頁の口絵，页码取值有原文依据；A 的 absent 与原文文字冲突。"
+ ]
+}

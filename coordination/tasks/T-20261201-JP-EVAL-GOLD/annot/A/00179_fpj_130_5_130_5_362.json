@@ -1,0 +1,726 @@
+{
+ "doc": "00179_fpj_130_5_130_5_362",
+ "zone": "A",
+ "document_type": "article",
+ "title": "神経細胞の葉状仮足と糸状仮足におけるアクチン繊維結合タンパク質のターンオーバー",
+ "title_en": "Turn - over of actin filament- binding proteins in lamellipodia extended from neural cells",
+ "authors": [
+  "中川 裕之",
+  "西原 惠利"
+ ],
+ "affiliations": [
+  "福岡大学 理学部 地球圏科学科",
+  "福岡大学大学院 地球圏科学専攻"
+ ],
+ "journal": "日薬理誌",
+ "journal_en": "Folia Pharmacol. Jpn.",
+ "year": 2007,
+ "volume": "130",
+ "issue": null,
+ "pages_range": "362-366",
+ "keywords": [
+  "アクチン，ファシン，lasp，葉状仮足，糸状仮足"
+ ],
+ "abstract": "神経細胞が細胞体から伸長した神経突起の先端は成長円錐と呼ばれ，葉状仮足と糸状仮足が存在するアクチン繊維は，葉状仮足内部で網目状構造を形成しているが，糸状仮足内部では束状の構造を形成している．成長円錐では，葉状仮足から糸状仮足が伸長することから，糸状仮足は葉状仮足のアクチン繊維がアクチン繊維結合タンパク質によって束化されると伸長されると考えられている．しかし，蛍光タンパク質を融合した複数種のアクチン繊維結合タンパク質の動態の解析から，それらのタンパク質は糸状仮足のアクチン繊維束において，アクチン繊維に結合した状態と解離した状態の間で速い交換（ターンオーバー）がされていることが，最近示された．この結果から，糸状仮足のアクチン繊維束は，葉状仮足内の繊維が束ねられたものではなく，葉状仮足内で独立に伸長している可能性を示唆している",
+ "abstract_en": null,
+ "body_excerpt": "動物の体を構成しているほとんどの細胞は，さまざまな細胞の活性を発現するために接着する足場となる基質を必要とする．",
+ "citation_spans": [
+  "（1）",
+  "（2）",
+  "（3）",
+  "（4）",
+  "（5）",
+  "（6）",
+  "（7）",
+  "（8）",
+  "（9）",
+  "（10）",
+  "（11）",
+  "（12）",
+  "（13）",
+  "（14）",
+  "（15）",
+  "（16）",
+  "（17）",
+  "（18）",
+  "（19，20）",
+  "（21）",
+  "（22）",
+  "（23）",
+  "（24）",
+  "（25）",
+  "（26）",
+  "（27）",
+  "（28，29）",
+  "（30）",
+  "（20，31）",
+  "（32）",
+  "（33）",
+  "（34）"
+ ],
+ "references": [
+  {
+   "raw": "Loers G, et al. J Neurochem. 2007;101:865-882.",
+   "title": null,
+   "authors": [
+    "Loers G",
+    "et al"
+   ],
+   "year": 2007,
+   "journal": "J Neurochem",
+   "volume": "101",
+   "issue": null,
+   "pages": "865-882",
+   "doi": null
+  },
+  {
+   "raw": "Nozumi M, et al. J Cell Sci. 2003;116:239-246.",
+   "title": null,
+   "authors": [
+    "Nozumi M",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "J Cell Sci",
+   "volume": "116",
+   "issue": null,
+   "pages": "239-246",
+   "doi": null
+  },
+  {
+   "raw": "Dent EW, et al. Neuron. 2003;40:209-227.",
+   "title": null,
+   "authors": [
+    "Dent EW",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "Neuron",
+   "volume": "40",
+   "issue": null,
+   "pages": "209-227",
+   "doi": null
+  },
+  {
+   "raw": "Pollard TD, et al. Cell. 2003;112:453-465.",
+   "title": null,
+   "authors": [
+    "Pollard TD",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "Cell",
+   "volume": "112",
+   "issue": null,
+   "pages": "453-465",
+   "doi": null
+  },
+  {
+   "raw": "Hall A. Biochem Soc Trans. 2005;33:891-895.",
+   "title": null,
+   "authors": [
+    "Hall A"
+   ],
+   "year": 2005,
+   "journal": "Biochem Soc Trans",
+   "volume": "33",
+   "issue": null,
+   "pages": "891-895",
+   "doi": null
+  },
+  {
+   "raw": "Takenawa T, et al. Nat Rev Mol Cell Biol. 2007;8:37-48.",
+   "title": null,
+   "authors": [
+    "Takenawa T",
+    "et al"
+   ],
+   "year": 2007,
+   "journal": "Nat Rev Mol Cell Biol",
+   "volume": "8",
+   "issue": null,
+   "pages": "37-48",
+   "doi": null
+  },
+  {
+   "raw": "Gungabissoon RA, et al. J Histochem Cytochem. 2003;51: 411-420.",
+   "title": null,
+   "authors": [
+    "Gungabissoon RA",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "J Histochem Cytochem",
+   "volume": "51",
+   "issue": null,
+   "pages": "411-420",
+   "doi": null
+  },
+  {
+   "raw": "Strasser GA, et al. Neuron. 2004;43:81-94.",
+   "title": null,
+   "authors": [
+    "Strasser GA",
+    "et al"
+   ],
+   "year": 2004,
+   "journal": "Neuron",
+   "volume": "43",
+   "issue": null,
+   "pages": "81-94",
+   "doi": null
+  },
+  {
+   "raw": "Lebrand C, et al. Neuron. 2004;42:37-49.",
+   "title": null,
+   "authors": [
+    "Lebrand C",
+    "et al"
+   ],
+   "year": 2004,
+   "journal": "Neuron",
+   "volume": "42",
+   "issue": null,
+   "pages": "37-49",
+   "doi": null
+  },
+  {
+   "raw": "Takenawa T, et al. J Cell Sci. 2001;114:1801-1809.",
+   "title": null,
+   "authors": [
+    "Takenawa T",
+    "et al"
+   ],
+   "year": 2001,
+   "journal": "J Cell Sci",
+   "volume": "114",
+   "issue": null,
+   "pages": "1801-1809",
+   "doi": null
+  },
+  {
+   "raw": "Nakagawa H, et al. J Cell Sci. 2001;114:1555-1565.",
+   "title": null,
+   "authors": [
+    "Nakagawa H",
+    "et al"
+   ],
+   "year": 2001,
+   "journal": "J Cell Sci",
+   "volume": "114",
+   "issue": null,
+   "pages": "1555-1565",
+   "doi": null
+  },
+  {
+   "raw": "Lommel S, et al. EMBO Rep. 2001;2:850-857.",
+   "title": null,
+   "authors": [
+    "Lommel S",
+    "et al"
+   ],
+   "year": 2001,
+   "journal": "EMBO Rep",
+   "volume": "2",
+   "issue": null,
+   "pages": "850-857",
+   "doi": null
+  },
+  {
+   "raw": "Benesch S, et al. J Cell Sci. 2005;118:3103-3115.",
+   "title": null,
+   "authors": [
+    "Benesch S",
+    "et al"
+   ],
+   "year": 2005,
+   "journal": "J Cell Sci",
+   "volume": "118",
+   "issue": null,
+   "pages": "3103-3115",
+   "doi": null
+  },
+  {
+   "raw": "Nakagawa H, et al. J Cell Sci. 2003;116:2577-2583.",
+   "title": null,
+   "authors": [
+    "Nakagawa H",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "J Cell Sci",
+   "volume": "116",
+   "issue": null,
+   "pages": "2577-2583",
+   "doi": null
+  },
+  {
+   "raw": "Schirenbeck A, et al. Nat Cell Biol. 2005;7:619-625.",
+   "title": null,
+   "authors": [
+    "Schirenbeck A",
+    "et al"
+   ],
+   "year": 2005,
+   "journal": "Nat Cell Biol",
+   "volume": "7",
+   "issue": null,
+   "pages": "619-625",
+   "doi": null
+  },
+  {
+   "raw": "Abe T, et al. J Cell Sci. 2003;116:155-168.",
+   "title": null,
+   "authors": [
+    "Abe T",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "J Cell Sci",
+   "volume": "116",
+   "issue": null,
+   "pages": "155-168",
+   "doi": null
+  },
+  {
+   "raw": "Svitkina TM, et al. J Cell Biol. 2003;160:409-421.",
+   "title": null,
+   "authors": [
+    "Svitkina TM",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "J Cell Biol",
+   "volume": "160",
+   "issue": null,
+   "pages": "409-421",
+   "doi": null
+  },
+  {
+   "raw": "Nakagawa H, et al. FEBS Lett. 2006;580:3223-3228.",
+   "title": null,
+   "authors": [
+    "Nakagawa H",
+    "et al"
+   ],
+   "year": 2006,
+   "journal": "FEBS Lett",
+   "volume": "580",
+   "issue": null,
+   "pages": "3223-3228",
+   "doi": null
+  },
+  {
+   "raw": "Cohan CS, et al. Cell Motil Cytoskeleton. 2001;48:109-120.",
+   "title": null,
+   "authors": [
+    "Cohan CS",
+    "et al"
+   ],
+   "year": 2001,
+   "journal": "Cell Motil Cytoskeleton",
+   "volume": "48",
+   "issue": null,
+   "pages": "109-120",
+   "doi": null
+  },
+  {
+   "raw": "Terasaki AG, et al. Biochem Biophys Res Commun. 2004;313:48-54.",
+   "title": null,
+   "authors": [
+    "Terasaki AG",
+    "et al"
+   ],
+   "year": 2004,
+   "journal": "Biochem Biophys Res Commun",
+   "volume": "313",
+   "issue": null,
+   "pages": "48-54",
+   "doi": null
+  },
+  {
+   "raw": "Adams JC, Curr Opin Cell Biol. 2004;16:590-596.",
+   "title": null,
+   "authors": null,
+   "year": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "Kureishy N, et al. Bioessays. 2002;24:350-361.",
+   "title": null,
+   "authors": [
+    "Kureishy N",
+    "et al"
+   ],
+   "year": 2002,
+   "journal": "Bioessays",
+   "volume": "24",
+   "issue": null,
+   "pages": "350-361",
+   "doi": null
+  },
+  {
+   "raw": "Tomasetto C, et al. FEBS Lett. 1995;373:245-249.",
+   "title": null,
+   "authors": [
+    "Tomasetto C",
+    "et al"
+   ],
+   "year": 1995,
+   "journal": "FEBS Lett",
+   "volume": "373",
+   "issue": null,
+   "pages": "245-249",
+   "doi": null
+  },
+  {
+   "raw": "Chew CS, et al. Am J Physiol. 1998;275:C56-67.",
+   "title": null,
+   "authors": [
+    "Chew CS",
+    "et al"
+   ],
+   "year": 1998,
+   "journal": "Am J Physiol",
+   "volume": "275",
+   "issue": null,
+   "pages": "C56-67",
+   "doi": null
+  },
+  {
+   "raw": "Lukoyanova N, et al. Curr Biol. 2002;12:383-388.",
+   "title": null,
+   "authors": [
+    "Lukoyanova N",
+    "et al"
+   ],
+   "year": 2002,
+   "journal": "Curr Biol",
+   "volume": "12",
+   "issue": null,
+   "pages": "383-388",
+   "doi": null
+  },
+  {
+   "raw": "Schreiber V, et al. Mol Med. 1998;4:675-687.",
+   "title": null,
+   "authors": [
+    "Schreiber V",
+    "et al"
+   ],
+   "year": 1998,
+   "journal": "Mol Med",
+   "volume": "4",
+   "issue": null,
+   "pages": "675-687",
+   "doi": null
+  },
+  {
+   "raw": "Chew CS, et al. J Cell Sci. 2002;115:4787-4799.",
+   "title": null,
+   "authors": [
+    "Chew CS",
+    "et al"
+   ],
+   "year": 2002,
+   "journal": "J Cell Sci",
+   "volume": "115",
+   "issue": null,
+   "pages": "4787-4799",
+   "doi": null
+  },
+  {
+   "raw": "Li B, et al. J Biol Chem. 2004;279:20401-20410.",
+   "title": null,
+   "authors": [
+    "Li B",
+    "et al"
+   ],
+   "year": 2004,
+   "journal": "J Biol Chem",
+   "volume": "279",
+   "issue": null,
+   "pages": "20401-20410",
+   "doi": null
+  },
+  {
+   "raw": "Rachlin AS, et al. J Cell Sci. 2006;119:995-1004.",
+   "title": null,
+   "authors": [
+    "Rachlin AS",
+    "et al"
+   ],
+   "year": 2006,
+   "journal": "J Cell Sci",
+   "volume": "119",
+   "issue": null,
+   "pages": "995-1004",
+   "doi": null
+  },
+  {
+   "raw": "Lin YH, et al. J Cell Biol. 2004;165:421-432.",
+   "title": null,
+   "authors": [
+    "Lin YH",
+    "et al"
+   ],
+   "year": 2004,
+   "journal": "J Cell Biol",
+   "volume": "165",
+   "issue": null,
+   "pages": "421-432",
+   "doi": null
+  },
+  {
+   "raw": "Katoh M. Int J Mol Med. 2003;12:405-410.",
+   "title": null,
+   "authors": [
+    "Katoh M"
+   ],
+   "year": 2003,
+   "journal": "Int J Mol Med",
+   "volume": "12",
+   "issue": null,
+   "pages": "405-410",
+   "doi": null
+  },
+  {
+   "raw": "Terasaki AG, et al. Cytogenet Genome Res. 2006;112:141-147.",
+   "title": null,
+   "authors": [
+    "Terasaki AG",
+    "et al"
+   ],
+   "year": 2006,
+   "journal": "Cytogenet Genome Res",
+   "volume": "112",
+   "issue": null,
+   "pages": "141-147",
+   "doi": null
+  },
+  {
+   "raw": "Ishikawa R, et al. J Neurochem. 2003;87:676-685.",
+   "title": null,
+   "authors": [
+    "Ishikawa R",
+    "et al"
+   ],
+   "year": 2003,
+   "journal": "J Neurochem",
+   "volume": "87",
+   "issue": null,
+   "pages": "676-685",
+   "doi": null
+  },
+  {
+   "raw": "中川裕之, 他. 蛋白質 核酸 酵素. 2006;51:505-510.",
+   "title": null,
+   "authors": [
+    "中川裕之",
+    "他"
+   ],
+   "year": 2006,
+   "journal": "蛋白質 核酸 酵素",
+   "volume": "51",
+   "issue": null,
+   "pages": "505-510",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "unknown",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "神経細胞の葉状仮足と糸状仮足におけるアクチン繊維結合タンパク質のターンオーバー"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "中川 裕之 $ ^{1} $，西原 惠利 $ ^{2} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "<sup>1）</sup>福岡大学 理学部　地球圏科学科，<sup>2）</sup>福岡大学大学院 地球圏科学専攻（〒814-0180 福岡市城南区七隈 8-19-1）"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日薬理誌（Folia Pharmacol. Jpn.）130，362～366（2007）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日薬理誌（Folia Pharmacol. Jpn.）130，362～366（2007）"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日薬理誌（Folia Pharmacol. Jpn.）130，362～366（2007）"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "日薬理誌（Folia Pharmacol. Jpn.）130，362～366（2007）",
+    "why": "本刊页眉只印「130，362～366（2007）」即卷号＋页码＋年，无「第N号/No.N/(N)」期号标记；各页页眉页脚（p0~p4）均无期号，故判不了。不按期号外部信息臆造"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "130，362～366（2007）"
+   },
+   {
+    "page": 4,
+    "uid": "u4_0",
+    "kind": "quote",
+    "quote": "366"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "キーワード：アクチン，ファシン，lasp，葉状仮足，糸状仮足"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "要約：神経細胞が細胞体から伸長した神経突起の先端は成長円錐と呼ばれ，葉状仮足と糸状仮足が存在するアクチン繊維は，葉状仮足内部で網目状構造を形成しているが，糸状仮足内部では束状の構造を形成している．"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "動物の体を構成しているほとんどの細胞は，さまざまな細胞の活性を発現するために接着する足場となる基質を必要とする．"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "これまでに，それらの仮足の形成にかかわる主要な細胞骨格は，アクチン細胞骨格系であることが明らかにされている（3）．"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "現在では N-WASP は糸状仮足の形成に必須ではないと考えられている（13）．"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 4,
+    "uid": "u4_6",
+    "kind": "quote",
+    "quote": "文 献"
+   },
+   {
+    "page": 4,
+    "uid": "u4_8",
+    "kind": "quote",
+    "quote": "1） Loers G, et al. J Neurochem. 2007;101:865-882."
+   },
+   {
+    "page": 4,
+    "uid": "u4_3",
+    "kind": "quote",
+    "quote": "34) 中川裕之, 他. 蛋白質 核酸 酵素. 2006;51:505-510."
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "counter",
+    "quote": "原稿受領日：2007 年 7 月 23 日，依頼原稿",
+    "how": "首页脚注只有所属、e-mail、原稿受領日与「依頼原稿」（约稿标识，不是基金）；全文 5 页检索科研費/科学研究費/助成/課題番号/謝辞/Grants-in-Aid 均为 0 次，文末为「著者プロフィール」与文献表，无致谢与基金段"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_6",
+    "kind": "counter",
+    "quote": "蛍光タンパク質の局在を観察すると，ECFP- アクチンは糸状仮足のアクチン繊維束に加えて葉状仮足全体に分布したが，EYFP- ファシンはアクチン繊維束にのみ集積した．",
+    "how": "方法段只述 ECFP/EYFP/EGFP 融合タンパク質、FRAP 法、蛍光顕微鏡観察，未提图像分析或统计软件；全文检索 ImageJ/Image J/SPSS/SAS/MATLAB/R/Python/ソフト 均为 0 次"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_6",
+    "kind": "counter",
+    "quote": "Lasp-2 の遺伝子は，心筋に特異的なタンパク質であるネブレット（nebulette）と同一で",
+    "how": "全文 5 页检索 EMBL/EBI/GenBank/DDBJ/PDB/UniProt/NCBI/データベース/accession 均为 0 次；文中「ヒトゲノム配列の解析からその発現が予測され」只是叙述他人工作，未指向任何具名数据库或数据集，也无「データ提供」段"
+   }
+  ]
+ },
+ "notes": [
+  "本篇为「特集 神経系アクチン細胞骨格 3」的约稿综述，页眉给「日薬理誌（Folia Pharmacol. Jpn.）130，362～366（2007）」，卷/年/页一次取全；期号原文各页均未印，判 unknown",
+  "英文题在首页脚注（Title: … Author: Hiroyuki Nakagawa, Eri Nishihara），OCR 作「fi lament- binding」有断字空格，title_en 保留其空格形态未擅自合并；和文摘要取「要約：」段，无英文摘要故 abstract_en 为 null",
+  "作者名首页作「西原 惠利」，p2/p4 页眉作「西原 恵利」（惠/恵 异体），按首次出现照原文记「惠利」并在 notes 注明，不擅自统一",
+  "关键词是一整行全角逗号分隔（アクチン，ファシン，lasp，葉状仮足，糸状仮足），按「日文关键词常无分隔符连成一串，照原文记一条」的口径记 1 条，未硬拆",
+  "数据集一项专门核查了外部数据库：全文无 EMBL/EBI/GenBank/DDBJ/PDB/UniProt/NCBI 字样，也无○○データベース；参考文献 1)~34) 为本刊简略体例（只列著者·刊·年·卷·页，无题名），故 references 的 title 一律 null"
+ ]
+}

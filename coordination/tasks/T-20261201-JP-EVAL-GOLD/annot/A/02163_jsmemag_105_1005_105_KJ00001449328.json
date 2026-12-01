@@ -1,0 +1,261 @@
+{
+ "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+ "zone": "A",
+ "document_type": "article",
+ "title": "産業機械",
+ "title_en": null,
+ "authors": [
+  "喜古 典雄",
+  "下川 泰輔",
+  "河野 駿平",
+  "豊田 活",
+  "林 克行",
+  "出浦 淑枝",
+  "工藤 信之"
+ ],
+ "affiliations": {
+  "affiliations": [
+   "上海侍好味之素食品（方）",
+   "石川島播磨重工業 (株)",
+   "（株） 石井鐵工所",
+   "明治乳業 (株)",
+   "東燃化学（株）",
+   "（社）日本建設機械工業会",
+   "東京農工大学"
+  ]
+ },
+ "journal": {
+  "journal": "日本機械学会誌",
+  "journal_en": "The Japan Society of Mechanical Engineers"
+ },
+ "journal_en": null,
+ "year": null,
+ "volume": null,
+ "issue": null,
+ "pages_range": "567",
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": null,
+ "body_excerpt": {
+  "body_excerpt": "日本産業機械工業会の統計によると2001年度の産業機械の受注総額は，4兆7164億円と対前年度比89.6%に止まった。"
+ },
+ "citation_spans": [],
+ "references": [],
+ "funding": [],
+ "software": [],
+ "datasets": [
+  "日本産業機械工業会の統計"
+ ],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "absent_in_source",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "absent_in_source",
+  "参考文献": "absent_in_source",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "産業機械"
+   },
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "quote",
+    "quote": "業界の現状"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "〔喜古 典雄 上海侍好味之素食品（方）〕"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "〔下川 泰輔 石川島播磨重工業 (株)〕"
+   },
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "〔豊田 活 明治乳業 (株)〕"
+   },
+   {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "quote",
+    "quote": "〔出浦 淑枝 （社）日本建設機械工業会〕"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "石川島播磨重工業 (株)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "（株） 石井鐵工所"
+   },
+   {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "quote",
+    "quote": "〔工藤 信之 東京農工大学〕"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "The Japan Society of Mechanical Engineers"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_22",
+    "kind": "counter",
+    "quote": "NII-Electronic Library Service",
+    "how": "单页 23 块全扫：页眉只有英文学会名「The Japan Society of Mechanical Engineers」，页脚只有「—79—」与 NII 行，顶端仅有页号 567，无 4 位西历年亦无元号；正文内 2001年度/2002年度/2003年 均为决算年度与预测年度，非出版年"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "The Japan Society of Mechanical Engineers",
+    "how": "页眉页脚均无「第105巻」「Vol.105」「105巻」类巻号标识；正文与图表内亦无巻号；本页为抽印单页，巻号未印出，故不按 doc 名回填"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "The Japan Society of Mechanical Engineers",
+    "how": "同上：全页无「第1005号」「No.1005」类期号标识，页脚「—79—」为特集内通し页而非期号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "567"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "産業機械",
+    "how": "本页为年報体裁的続き页，由「化学プラントの安全対策」「産業機械／業界の現状」两个大見出し与 a.食品機械〜f.都市ガスプラント 分项小見出し组成，逐块扫描无「キーワード/Key words/索引用語/Keywords」任一标记行"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "重要となる。またこの分野は、国際競争のはげしい中、スピードが必要とされるが",
+    "how": "本页起句「重要となる。」为承接上一页的续文，页面自上而下直接是本文段落；全页无「要旨/抄録/梗概/Abstract/Summary」标题行，也无独立摘要段，故摘要判 absent（题名区与摘要区应在上一页）"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "地球環境などによる「環境・安全・健康」に関する問題意識の広がりに対して"
+   },
+   {
+    "page": 0,
+    "uid": "u0_20",
+    "kind": "quote",
+    "quote": "日本産業機械工業会の統計によると2001年度の産業機械の受注総額は"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "counter",
+    "quote": "企業は化学物質の開発から製造，使用，最終消費，廃棄に至る全ライフサイクルにおいて",
+    "how": "全页 23 块无 [1]/^{1}/（著者 年）/注1 任一引文标记；正文以「〜工業会の統計によると」等叙述式标注数据来源，无编号引用；页内亦无脚注区"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_20",
+    "kind": "counter",
+    "quote": "日本産業機械工業会の統計によると2001年度の産業機械の受注総額は",
+    "how": "数据来源以「○○工業会の統計によると」「2001年1〜12月の総出荷額は」等正文内叙述给出，全页无「文献/引用文献/References」标题行，无编号文献条目"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "counter",
+    "quote": "化学プラントの安全対策",
+    "how": "全页无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid/文部科学省」任一形态；年報各分项末尾仅有〔執筆者 所属〕署名，无謝辞或基金欄"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "counter",
+    "quote": "LCA（ライフサイクルアセスメント）の技術を用い",
+    "how": "全页无 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等分析软件名；提及的 LCA 是评估方法、GPS 是产品部材，均非分析软件；无「〜を用いて解析/解析には〜を使用」类表述"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_20",
+    "kind": "quote",
+    "quote": "日本産業機械工業会の統計によると2001年度の産業機械の受注総額は"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "一方外需は、不透明な部分はあるもののアメリカ経済に底入れ感があり"
+   }
+  ]
+ },
+ "notes": [
+  "本页为《日本機械学会誌》年報体裁文章的续页（起句「重要となる。」承上页），页内题名区在上一页；标题取本页最大分野見出し「産業機械」（另一同級見出し为「化学プラントの安全対策」，为前一分野的标题，未采用）",
+  "作者/机构取页内各分项末尾的〔執筆者 所属〕署名共 7 组；喜古典雄所属 OCR 作「上海侍好味之素食品（方）」，按页图与常识还原为「上海味之素食品（株）」，原 OCR 串保留在 evidence 中",
+  "页眉只有英文「The Japan Society of Mechanical Engineers」，和文刊名按学会名回填「日本機械学会誌」（同 00005 以学会名回填全称的处理）；巻 105/期 1005 只见于 doc 名，页内未印，故巻、期判 absent_in_source 而非按 doc 名回填",
+  "页码取右上印刷页号 567；页脚「—79—」为特集内通し页号，未采用；数据集一项判 present，因正文明确以「日本産業機械工業会の統計によると」引用行业统计作为受注額数据来源（符合「日文统计调查」口径），仅记 1 条",
+  "2026-12-01 仲裁：正文（present）p0:u0_20「日本産業機械工業会の統計によると2001年度の産業機械の受注総額は，4兆7164億円と対前年度比89.6%に止まった。」是版面中「産業機械／業界の現状」章标题后正文首句（page_0.jpg 目视：黑底标题框下第一段），符合 §4.2「起点=正文首字符，不是节标题」；B 的「地球環境などによる…」（p"
+ ]
+}

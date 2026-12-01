@@ -1,0 +1,378 @@
+{
+ "doc": "35_12_35_12_737",
+ "zone": "A",
+ "document_type": "article",
+ "title": "J-Grooveによる軸流ポンプの不安定性能と吸込み性能の向上",
+ "title_en": "Improvement of Performance Curve Instability and Suction Performance in Axial flow Pump by New J-Groove",
+ "authors": [
+  "黒川淳一",
+  "松井 純",
+  "馬場淑郎",
+  "林貴一",
+  "田口泰三",
+  "長原孝英"
+ ],
+ "affiliations": [
+  "横浜国立大学 工学研究院",
+  "横浜国立大学 工学府",
+  "日立プラントテクノロジー（株）"
+ ],
+ "journal": "ターボ機械",
+ "journal_en": null,
+ "year": 2007,
+ "volume": "35",
+ "issue": "12",
+ "pages_range": "737-744",
+ "keywords": [
+  "Axial Flow Pump",
+  "Flow Control",
+  "Performance Curve Instability",
+  "J-Groove"
+ ],
+ "abstract": null,
+ "abstract_en": "In a high specific speed pump, such as a mixed flow or an axial flow pump, the head-capacity curve tends to have a rising characteristic, which is called “performance curve instability”. To improve this unstable performance, an innovative technique using shallow grooves mounted on an inner casing wall (called J-Grooves) had been developed. By J-Groove, a performance curve instability of a mixed-flow pump was completely suppressed without dropping the maximum efficiency, but it is still difficult to suppress the instability in an axial flow pump without dropping the maximum efficiency.",
+ "body_excerpt": "比速度の高い斜流ポンプや軸流ポンプでは、部分流量域で揚程曲線が右上がりになる、いわゆる不安定特性を生ずることが多く、振動・騒音の原因になるばかりではなく、サージや旋回失速を誘起して、機械を破損に至らしめることもある。",
+ "citation_spans": [
+  "^{(1)}",
+  "^{(2)}",
+  "^{(3)}",
+  "^{(4)(5)}",
+  "^{(6)}",
+  "^{(7)}",
+  "^{(8)}",
+  "^{(9)}"
+ ],
+ "references": [
+  {
+   "raw": "(1) 黒川・江杰・北洞, 斜流羽根車の入口逆流モデルと理論揚程および軸動力の予測法, 機論B, 59-557 (1993), pp.143-149",
+   "authors": [
+    "黒川",
+    "江杰",
+    "北洞"
+   ],
+   "year": 1993,
+   "title": "斜流羽根車の入口逆流モデルと理論揚程および軸動力の予測法",
+   "journal": "機論B",
+   "volume": "59",
+   "issue": "557",
+   "pages": "143-149",
+   "doi": null
+  },
+  {
+   "raw": "(2) 黒川, 浅い放射溝による旋回流の制御, ターボ機械, 27-6 (1999), pp.321-328",
+   "authors": [
+    "黒川"
+   ],
+   "year": 1999,
+   "title": "浅い放射溝による旋回流の制御",
+   "journal": "ターボ機械",
+   "volume": "27",
+   "issue": "6",
+   "pages": "321-328",
+   "doi": null
+  },
+  {
+   "raw": "(3) 黒川・他3名, Jグループを用いた斜流ポンプの不安定性能の抑制法の開発, 機論B, 66-642 (2000), pp.460-467",
+   "authors": [
+    "黒川",
+    "他3名"
+   ],
+   "year": 2000,
+   "title": "Jグループを用いた斜流ポンプの不安定性能の抑制法の開発",
+   "journal": "機論B",
+   "volume": "66",
+   "issue": "642",
+   "pages": "460-467",
+   "doi": null
+  },
+  {
+   "raw": "(4) 黒川・他4名, 浅い放射溝を用いた羽根なしディフェーザ旋回失速の抑制法の提案, 機論B, 64-620 (1998), pp.1135-1141",
+   "authors": [
+    "黒川",
+    "他4名"
+   ],
+   "year": 1998,
+   "title": "浅い放射溝を用いた羽根なしディフェーザ旋回失速の抑制法の提案",
+   "journal": "機論B",
+   "volume": "64",
+   "issue": "620",
+   "pages": "1135-1141",
+   "doi": null
+  },
+  {
+   "raw": "(5) Saha, S. L., et al., Passive Control of Rotating Stall in a Parallel-Wall Vaned Diffuser by J-Grooves\", Trans. ASME, Jr. of Fluid Engineering, 123-3 (2001), pp.507-515",
+   "authors": [
+    "Saha, S. L.",
+    "et al."
+   ],
+   "year": 2001,
+   "title": "Passive Control of Rotating Stall in a Parallel-Wall Vaned Diffuser by J-Grooves",
+   "journal": "Trans. ASME, Jr. of Fluid Engineering",
+   "volume": "123",
+   "issue": "3",
+   "pages": "507-515",
+   "doi": null
+  },
+  {
+   "raw": "(6) 黒川・他4名, インデューサのキャビテーション抑制法の開発, ターボ機械, 33-10 (2005), pp.592-600",
+   "authors": [
+    "黒川",
+    "他4名"
+   ],
+   "year": 2005,
+   "title": "インデューサのキャビテーション抑制法の開発",
+   "journal": "ターボ機械",
+   "volume": "33",
+   "issue": "10",
+   "pages": "592-600",
+   "doi": null
+  },
+  {
+   "raw": "(7) Abe, H. et al., Analysis and Control of Axial Thrust in Centrifugal Pump by Use of J-Groove, Proc. 23rd IAHR Sympo (Yokohama, Japan), CDROM, 2006",
+   "authors": [
+    "Abe, H.",
+    "et al."
+   ],
+   "year": 2006,
+   "title": "Analysis and Control of Axial Thrust in Centrifugal Pump by Use of J-Groove",
+   "journal": "Proc. 23rd IAHR Sympo (Yokohama, Japan), CDROM",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(8) 長原・他4名, J-Grooveを用いた軸流ポンプの不安定性能の抑制, ターボ機械, 31-10 (2003-10), pp. 614-619",
+   "authors": [
+    "長原",
+    "他4名"
+   ],
+   "year": 2003,
+   "title": "J-Grooveを用いた軸流ポンプの不安定性能の抑制",
+   "journal": "ターボ機械",
+   "volume": "31",
+   "issue": "10",
+   "pages": "614-619",
+   "doi": null
+  },
+  {
+   "raw": "(9) Kosyna, G. Goltz, I. A. & Stark, U., Flow Structure of an Axial-Flow Pump from Stable Operation to Deep Stall, Proc. FEDSM2005 (TX, USA), 2005, No.77350",
+   "authors": [
+    "Kosyna, G.",
+    "Goltz, I. A.",
+    "Stark, U."
+   ],
+   "year": 2005,
+   "title": "Flow Structure of an Axial-Flow Pump from Stable Operation to Deep Stall",
+   "journal": "Proc. FEDSM2005 (TX, USA)",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [
+  "科学研究費補助金(基盤研究(B)一般)No.18360085"
+ ],
+ "software": [
+  "ANSYS CFX"
+ ],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "present",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "J-Grooveによる軸流ポンプの不安定性能と吸込み性能の向上"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Improvement of Performance Curve Instability and Suction Performance in Axial flow Pump by New J-Groove"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "黒川淳一  ^{*1} 松井 純  ^{*2} 馬場淑郎  ^{*3} 林貴一  ^{*3} 田口泰三  ^{*3} 長原孝英  ^{*4}"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "$ ^{*}1 $ 横浜国立大学 工学研究院\nE-mail : kuro@ynu.ac.jp\n$ ^{2} $ 横浜国立大学 工学研究院\n$ ^{3} $ 横浜国立大学 工学府\n$ ^{4} $ 日立プラントテクノロジー（株）"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "ターボ機械第35巻第12号"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "原稿受付日 平成19年5月17日"
+   },
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "quote",
+    "quote": "2007年12月"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "ターボ機械第35巻第12号"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "ターボ機械第35巻第12号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "737"
+   },
+   {
+    "page": 7,
+    "uid": "u7_0",
+    "kind": "quote",
+    "quote": "744 J-Grooveによる軸流ポンプの不安定性能と吸込み性能の向上…(8)"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "Keywords : Axial Flow Pump, Flow Control, Performance Curve Instability, J-Groove"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "In a high specific speed pump, such as a mixed flow or an axial flow pump, the head-capacity curve tends to have a rising characteristic, which is called “performance curve instability”."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "比速度の高い斜流ポンプや軸流ポンプでは、部分流量域で揚程曲線が右上がりになる、いわゆる不安定特性を生ずることが多く、振動・騒音の原因になるばかりではなく、サージや旋回失速を誘起して、機械を破損に至らしめることもある。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "筆者らは、既報  ^{(1)} で羽根車入口の再循環流モデルを提案して性能予測法を検討し"
+   },
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "しかし軸流ポンプにおいては、長原ら  ^{(8)} によればJグループ形状を最適化しても最高効率を低下させずに不安定特性を完全に抑制するまでには至っていない。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 7,
+    "uid": "u7_8",
+    "kind": "quote",
+    "quote": "<参考文献>"
+   },
+   {
+    "page": 7,
+    "uid": "u7_9",
+    "kind": "quote",
+    "quote": "(1) 黒川・江杰・北洞, 斜流羽根車の入口逆流モデルと理論揚程および軸動力の予測法, 機論B, 59-557 (1993), pp.143-149"
+   },
+   {
+    "page": 7,
+    "uid": "u7_16",
+    "kind": "quote",
+    "quote": "(9) Kosyna, G. Goltz, I. A. & Stark, U., Flow Structure of an Axial-Flow Pump from Stable Operation to Deep Stall, Proc. FEDSM2005 (TX, USA), 2005, No.77350"
+   }
+  ],
+  "基金": [
+   {
+    "page": 7,
+    "uid": "u7_6",
+    "kind": "quote",
+    "quote": "本研究は、科学研究費補助金(基盤研究(B)一般)No.18360085の交付を受けて遂行されたものであることを記して、ここに感謝の意を表す。"
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_9",
+    "kind": "quote",
+    "quote": "Jグループによる不安定抑制効果を検証するために、市販のCFDコードANSYS CFXを用い"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 2,
+    "uid": "u2_8",
+    "kind": "counter",
+    "quote": "本研究に用いた軸流ポンプの断面形状をFig. 3に、その仕様をTable 2 示す。",
+    "how": "全文 8 页逐块检索无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集或数据库；Table 1/2 与 Fig.4~14 均为本文试验与 CFD 自算结果，未引用公开数据集；文末无「データ提供」段"
+   }
+  ]
+ },
+ "notes": [
+  "刊名卷期取自 p0:u0_12 末尾的报眉行「ターボ機械第35巻第12号」，无英文刊名，journal_en 记 null；出版年由页脚「2007年12月」与「原稿受付日 平成19年5月17日」（平成19=2007）互证；页码取 8 页印刷页眉 737~744，页脚另有 33~40 一套内部编号未采用",
+  "作者姓名以 u0_4（与英文题名同块）为准；u0_14 为同署名的另一层 OCR，把「黒」「林貴」误识为「黑」「林贵」，未采用",
+  "基金为原文文末明文「科学研究費補助金(基盤研究(B)一般)No.18360085」，带课题号，判 present；软件为「市販のCFDコードANSYS CFX」（p3:u3_9），属分析用途，判 present",
+  "摘要仅有英文（u0_5、u0_6 两段连续），无日文摘要，故 abstract 记 null、abstract_en 记首段，presence 按「摘要」合并判 present"
+ ]
+}

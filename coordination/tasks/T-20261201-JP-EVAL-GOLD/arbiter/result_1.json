@@ -1,0 +1,1712 @@
+[
+ {
+  "doc": "00536_let_57_0_57_1",
+  "zone": "A",
+  "field": "关键词",
+  "verdict": "present",
+  "value": {
+   "keywords": [
+    "shallow/perceptual processing",
+    "levels of cognition/processing",
+    "affective input enhancement",
+    "emotional prosody",
+    "Emotion in Applied Linguistics (EmAL)"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_6 原文「Keywords: shallow/perceptual processing, levels of cognition/processing, affective input enhancement, emotional prosody, Emotion in Applied Linguistics (EmAL)」；§4.1 要求逐条拆，A 连写成 1 条 → 取 B 的 5 条"
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "zone": "A",
+  "field": "正文",
+  "verdict": "present",
+  "value": {
+   "body_excerpt": "Emotion is known to play pivotal roles not only in foreign language (i.e., LX; cf. Dewaele, 2018)<sup>2</sup> lexicon (cf. Dewaele & Pavlenko, 2002) but also in LX processing and LX learning (cf. Sharwood Smith & Truscott, 2014)."
+  },
+  "escalation": false,
+  "note": "p0:u0_9 正文首块「Emotion is known to play pivotal roles not only in foreign language (i.e., LX; cf. Dewaele, 2018)<sup>2</sup> lexicon…」；A 丢掉上标 <sup>2</sup>，B 与原文逐字一致 → 取 B"
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "<sup>1</sup>",
+    "<sup>2</sup>",
+    "<sup>10</sup>",
+    "(Dörnyei, 2009)",
+    "(Craik & Lockhart, 1972)",
+    "(Lockhart & Craik, 1990)",
+    "(Kanazawa, 2016b)",
+    "(Rastle et al., 2002)",
+    "(Heller et al., 2014)",
+    "(American Psychological Association, 2010)"
+   ]
+  },
+  "escalation": false,
+  "note": "A 10 条逐条命中：<sup>1</sup>(p0:u0_2 题名)、<sup>2</sup>(p0:u0_9)、(Dörnyei, 2009)(p0:u0_9)、(Craik & Lockhart, 1972)、(Lockhart & Craik, 1990)(p1:u1_2)、(Kanazawa, 2016b)(p1:u1_2)、(American Psychological Association, 2010)(p5:u5_7)、(Rastle et al., 2002)、(Heller et al., 2014)(p6:u6_4)、<sup>10</sup>(p21:u21_1)；B 仅 4 条 → 取更全的 A"
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "zone": "A",
+  "field": "参考文献",
+  "verdict": "present",
+  "value": {
+   "references": [
+    {
+     "raw": "American Psychological Association. (2010). American Psychological Association’s ethical principles of psychologists and code of conduct. Retrieved March 31, 2017, http://www.apa.org/ethics/code",
+     "authors": [
+      "American Psychological Association"
+     ],
+     "year": 2010,
+     "title": "American Psychological Association’s ethical principles of psychologists and code of conduct",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Arsic, M. (2008). Electrophysiology of emotional prosody production and perception (Doctoral dissertation). Hannover Medical School, Hannover, Germany.",
+     "authors": [
+      "Arsic, M."
+     ],
+     "year": 2008,
+     "title": "Electrophysiology of emotional prosody production and perception",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Bąk, H. (2016). Emotional prosody processing for non-native English speakers: Towards an integrative emotion paradigm. Cham, Switzerland: Springer.",
+     "authors": [
+      "Bąk, H."
+     ],
+     "year": 2016,
+     "title": "Emotional prosody processing for non-native English speakers: Towards an integrative emotion paradigm",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Balota, D. A., Yap, M. J., Cortese, M. J., Hutchison, K. A., Kessler, B., Loftis, B., et al. (2007). The English Lexicon Project. Behavior Research Methods, 39, 445–459.",
+     "authors": [
+      "Balota, D. A.",
+      "Yap, M. J.",
+      "Cortese, M. J.",
+      "Hutchison, K. A.",
+      "Kessler, B.",
+      "Loftis, B."
+     ],
+     "year": 2007,
+     "title": "The English Lexicon Project",
+     "journal": "Behavior Research Methods",
+     "volume": "39",
+     "issue": null,
+     "pages": "445-459",
+     "doi": null
+    },
+    {
+     "raw": "Barcroft, J. (2015). Lexical input processing and vocabulary learning. Amsterdam, The Netherlands: John Benjamins Publishing Company.",
+     "authors": [
+      "Barcroft, J."
+     ],
+     "year": 2015,
+     "title": "Lexical input processing and vocabulary learning",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Bradley, M. M., & Lang, P. J. (1999). Affective norms for English words (ANEW): Instruction manual and affective ratings. Technical Report C-1, The Center for Research in Psychophysiology, University of Florida, Florida, FL.",
+     "authors": [
+      "Bradley, M. M.",
+      "Lang, P. J."
+     ],
+     "year": 1999,
+     "title": "Affective norms for English words (ANEW): Instruction manual and affective ratings",
+     "journal": "Technical Report C-1",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Brase, J., & Mani, N. (2017). Effects of learning context on the acquisition and processing of emotional words in bilinguals. Emotion, 17 (4), 628–639. doi: 10.1037/emo0000263",
+     "authors": [
+      "Brase, J.",
+      "Mani, N."
+     ],
+     "year": 2017,
+     "title": "Effects of learning context on the acquisition and processing of emotional words in bilinguals",
+     "journal": "Emotion",
+     "volume": "17",
+     "issue": "4",
+     "pages": "628-639",
+     "doi": "10.1037/emo0000263"
+    },
+    {
+     "raw": "Browne, C., Culligan, B. & Phillips, J. (2013). The New Academic Word List. Retrieved from http://www.newgeneralservicelist.org.",
+     "authors": [
+      "Browne, C.",
+      "Culligan, B.",
+      "Phillips, J."
+     ],
+     "year": 2013,
+     "title": "The New Academic Word List",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Coltheart, M. (1981). The MRC Psycholinguistic Database. Quarterly Journal of Experimental Psychology, 33 (4), 497–505. doi:10.1080/14640748108400805",
+     "authors": [
+      "Coltheart, M."
+     ],
+     "year": 1981,
+     "title": "The MRC Psycholinguistic Database",
+     "journal": "Quarterly Journal of Experimental Psychology",
+     "volume": "33",
+     "issue": "4",
+     "pages": "497-505",
+     "doi": "10.1080/14640748108400805"
+    },
+    {
+     "raw": "Condillac, É. B. D. (1827). Essai sur l'origine des connaissances humaines. Paris, France: Baudouin Frères. (Original work published 1746)",
+     "authors": [
+      "Condillac, É. B. D."
+     ],
+     "year": 1827,
+     "title": "Essai sur l'origine des connaissances humaines",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Craik, F. I. M., & Lockhart, R. (1972). Levels of processing. Journal of Verbal Learning and Behavior, 11 (6), 671-684. doi: 10.1016/S0022-5371(72)80001-X",
+     "authors": [
+      "Craik, F. I. M.",
+      "Lockhart, R."
+     ],
+     "year": 1972,
+     "title": "Levels of processing",
+     "journal": "Journal of Verbal Learning and Behavior",
+     "volume": "11",
+     "issue": "6",
+     "pages": "671-684",
+     "doi": "10.1016/S0022-5371(72)80001-X"
+    },
+    {
+     "raw": "Craik, F. I. M., & Tulving, E. (1975). Depth of processing and the retention of word in episodic memory. Journal of Experimental Psychology, 104, 268–294.",
+     "authors": [
+      "Craik, F. I. M.",
+      "Tulving, E."
+     ],
+     "year": 1975,
+     "title": "Depth of processing and the retention of word in episodic memory",
+     "journal": "Journal of Experimental Psychology",
+     "volume": "104",
+     "issue": null,
+     "pages": "268-294",
+     "doi": null
+    },
+    {
+     "raw": "Dewaele, J. –M. (2018). Why the dichotomy ‘L1 versus LX user’ is better than ‘native versus non-native speaker.’ Applied Linguistics, 39 (2), 236–240. doi: 10.1093/applin/amw055",
+     "authors": [
+      "Dewaele, J. –M."
+     ],
+     "year": 2018,
+     "title": "Why the dichotomy ‘L1 versus LX user’ is better than ‘native versus non-native speaker.’",
+     "journal": "Applied Linguistics",
+     "volume": "39",
+     "issue": "2",
+     "pages": "236-240",
+     "doi": "10.1093/applin/amw055"
+    },
+    {
+     "raw": "Dewaele, J. –M., & Pavlenko, A. (2002). Emotion vocabulary in interlanguage. Language Learning, 52 (2), 263–322. doi: 10.1111/0023-8333.00185",
+     "authors": [
+      "Dewaele, J. –M.",
+      "Pavlenko, A."
+     ],
+     "year": 2002,
+     "title": "Emotion vocabulary in interlanguage",
+     "journal": "Language Learning",
+     "volume": "52",
+     "issue": "2",
+     "pages": "263-322",
+     "doi": "10.1111/0023-8333.00185"
+    },
+    {
+     "raw": "Dörnyei, Z. (2009). The L2 motivational self system. In Z. Dörnyei & E. Ushioda (Eds.), Motivation, language identity and the L2 self (pp. 9–42). Bristol, England: Multilingual Matters.",
+     "authors": [
+      "Dörnyei, Z."
+     ],
+     "year": 2009,
+     "title": "The L2 motivational self system",
+     "journal": "Motivation, language identity and the L2 self",
+     "volume": null,
+     "issue": null,
+     "pages": "9-42",
+     "doi": null
+    },
+    {
+     "raw": "Durkin, K., Rutter, D. R., & Tucker, H. (1982). Social interaction and language acquisition. First Language, 3 (8), 107–120. doi: 10.1177/014272378200300803",
+     "authors": [
+      "Durkin, K.",
+      "Rutter, D. R.",
+      "Tucker, H."
+     ],
+     "year": 1982,
+     "title": "Social interaction and language acquisition",
+     "journal": "First Language",
+     "volume": "3",
+     "issue": "8",
+     "pages": "107-120",
+     "doi": "10.1177/014272378200300803"
+    },
+    {
+     "raw": "Eilola, T. M., Havelka, J., & Sharma, D. (2007). Emotion activation in the first and second language. Cognition and Emotion, 21 (5), 1064–1076. doi: 10.1080/02699930601054109",
+     "authors": [
+      "Eilola, T. M.",
+      "Havelka, J.",
+      "Sharma, D."
+     ],
+     "year": 2007,
+     "title": "Emotion activation in the first and second language",
+     "journal": "Cognition and Emotion",
+     "volume": "21",
+     "issue": "5",
+     "pages": "1064-1076",
+     "doi": "10.1080/02699930601054109"
+    },
+    {
+     "raw": "Ellis, R. (1994). The study of second language acquisition. Oxford, England: Oxford University Press.",
+     "authors": [
+      "Ellis, R."
+     ],
+     "year": 1994,
+     "title": "The study of second language acquisition",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Ellis, R. (2012). Language teaching research and language pedagogy. Chichester, England: Wiley-Blackwell.",
+     "authors": [
+      "Ellis, R."
+     ],
+     "year": 2012,
+     "title": "Language teaching research and language pedagogy",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Fodor, J. D. (2002, January) Prosodic disambiguation in silent reading. Paper presented at the 32<sup>nd</sup> Annual Meeting of the North East Linguistic Society (NELS32), GSLA, University of Massachusetts, Amherst, MA.",
+     "authors": [
+      "Fodor, J. D."
+     ],
+     "year": 2002,
+     "title": "Prosodic disambiguation in silent reading",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Fredrickson, B. L. (2001). The role of positive emotions in positive psychology. American Psychologist, 56 (3), 218–226. doi: 10.1037/0003-066X.56.3.218",
+     "authors": [
+      "Fredrickson, B. L."
+     ],
+     "year": 2001,
+     "title": "The role of positive emotions in positive psychology",
+     "journal": "American Psychologist",
+     "volume": "56",
+     "issue": "3",
+     "pages": "218-226",
+     "doi": "10.1037/0003-066X.56.3.218"
+    },
+    {
+     "raw": "Fredrickson, B. L. (2004). The broaden-and-build theory of positive emotions. Philosophical Transactions of the Royal Society B: Biological Sciences, 359 (1449), 1367–1378. doi: 10.1098/rstb.2004.1512",
+     "authors": [
+      "Fredrickson, B. L."
+     ],
+     "year": 2004,
+     "title": "The broaden-and-build theory of positive emotions",
+     "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+     "volume": "359",
+     "issue": "1449",
+     "pages": "1367-1378",
+     "doi": "10.1098/rstb.2004.1512"
+    },
+    {
+     "raw": "Fukushima, S. (2019). EmoTan. Research and Practice in Technology Enhanced Learning, 14 (16), 1–19.",
+     "authors": [
+      "Fukushima, S."
+     ],
+     "year": 2019,
+     "title": "EmoTan",
+     "journal": "Research and Practice in Technology Enhanced Learning",
+     "volume": "14",
+     "issue": "16",
+     "pages": "1-19",
+     "doi": null
+    },
+    {
+     "raw": "Gallo, D. A., Meadow, N. G., Johnson, E. L., & Foster, K. T. (2008). Deep levels of processing elicit a distinctiveness heuristic. Journal of Memory and Language, 58 (4), 1095–1111. doi: 10.1016/j.jml.2007.12.001",
+     "authors": [
+      "Gallo, D. A.",
+      "Meadow, N. G.",
+      "Johnson, E. L.",
+      "Foster, K. T."
+     ],
+     "year": 2008,
+     "title": "Deep levels of processing elicit a distinctiveness heuristic",
+     "journal": "Journal of Memory and Language",
+     "volume": "58",
+     "issue": "4",
+     "pages": "1095-1111",
+     "doi": "10.1016/j.jml.2007.12.001"
+    },
+    {
+     "raw": "Grandjean, D., Sander, D., Lucas, N., Scherer, K. R., & Vuilleumier, P. (2008). Effects of emotional prosody on auditory extinction for voices in patients with spatial neglect. Neuropsychologia, 46 (2), 487–496. doi: 10.1016/j.neuropsychologia.2007.08.025",
+     "authors": [
+      "Grandjean, D.",
+      "Sander, D.",
+      "Lucas, N.",
+      "Scherer, K. R.",
+      "Vuilleumier, P."
+     ],
+     "year": 2008,
+     "title": "Effects of emotional prosody on auditory extinction for voices in patients with spatial neglect",
+     "journal": "Neuropsychologia",
+     "volume": "46",
+     "issue": "2",
+     "pages": "487-496",
+     "doi": "10.1016/j.neuropsychologia.2007.08.025"
+    },
+    {
+     "raw": "Gupta, R., Hur, Y. J. & Lavie, N. (2016). Distracted by pleasure. Emotion, 16 (3), 328– 337. doi: 10.1037/emo0000112",
+     "authors": [
+      "Gupta, R.",
+      "Hur, Y. J.",
+      "Lavie, N."
+     ],
+     "year": 2016,
+     "title": "Distracted by pleasure",
+     "journal": "Emotion",
+     "volume": "16",
+     "issue": "3",
+     "pages": "328-337",
+     "doi": "10.1037/emo0000112"
+    },
+    {
+     "raw": "Heller, K., Matsak, E., Abboud, H., Schultz, H., & Zeitlin, V. (2014). SuperLab 5 (Version 5.0.3) [Computer Software]. San Pedro, CA: Cedrus Corporation.",
+     "authors": [
+      "Heller, K.",
+      "Matsak, E.",
+      "Abboud, H.",
+      "Schultz, H.",
+      "Zeitlin, V."
+     ],
+     "year": 2014,
+     "title": "SuperLab 5 (Version 5.0.3) [Computer Software]",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Hinojosa, J. A., Méndez-Bértolo, C., & Pozo, M. A. (2010). Looking at emotional words is not the same as reading emotional words. Psychophysiology, 47 (4), 748–757. doi: 10.1111/j.1469-8986.2010.00982.x",
+     "authors": [
+      "Hinojosa, J. A.",
+      "Méndez-Bértolo, C.",
+      "Pozo, M. A."
+     ],
+     "year": 2010,
+     "title": "Looking at emotional words is not the same as reading emotional words",
+     "journal": "Psychophysiology",
+     "volume": "47",
+     "issue": "4",
+     "pages": "748-757",
+     "doi": "10.1111/j.1469-8986.2010.00982.x"
+    },
+    {
+     "raw": "Ivanova, J. P. (2011). The effects of teacher talk on L2 learners' comprehension (Master’s thesis). The University of Utah, Salt Lake City, UT.",
+     "authors": [
+      "Ivanova, J. P."
+     ],
+     "year": 2011,
+     "title": "The effects of teacher talk on L2 learners' comprehension",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2015). Do listening and oral reading of visually presented English words affect implicit lexical recognition memory? An empirical study with Japanese learners of English. Annual Review of English Language Education in Japan, 26, 141–156.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2015,
+     "title": "Do listening and oral reading of visually presented English words affect implicit lexical recognition memory? An empirical study with Japanese learners of English",
+     "journal": "Annual Review of English Language Education in Japan",
+     "volume": "26",
+     "issue": null,
+     "pages": "141-156",
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2016a). Measuring lexical fluency for L2 users: An empirical comparison of CELP-Sem, CELP-Lex, vocabulary size, and L2 proficiency. *Journal of the Japan Society for Speech Sciences, 17*, 39–59.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2016,
+     "title": "Measuring lexical fluency for L2 users: An empirical comparison of CELP-Sem, CELP-Lex, vocabulary size, and L2 proficiency",
+     "journal": "Journal of the Japan Society for Speech Sciences",
+     "volume": "17",
+     "issue": null,
+     "pages": "39-59",
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2016b). Micro-level emotion as a factor of L2 vocabulary memory: The effect of lexical emotional valence on incidental recall performance. *Language Education & Technology, 53*, 23–52.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2016,
+     "title": "Micro-level emotion as a factor of L2 vocabulary memory: The effect of lexical emotional valence on incidental recall performance",
+     "journal": "Language Education & Technology",
+     "volume": "53",
+     "issue": null,
+     "pages": "23-52",
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2017, August). *Affective input enhancement via emotional prosody: Valence-dependent difference in its modes and effects on L2 incidental lexical memory*. Paper presented at the 27th Annual Conference of the European Second Language Association (EuroSLA27), University of Reading, Reading, England.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2017,
+     "title": "Affective input enhancement via emotional prosody: Valence-dependent difference in its modes and effects on L2 incidental lexical memory",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2018, August). *Deep Positivity Hypothesis: An interdisciplinary model on the varieties of emotion and cognition and its experimental verification*. Paper presented at the 58th National Convention of the Japan Association for Language Education & Technology (LET2018), Senri Life Science Center, Osaka, Japan.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2018,
+     "title": "Deep Positivity Hypothesis: An interdisciplinary model on the varieties of emotion and cognition and its experimental verification",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2019a). Beyond positive psychology: Philosophical insights to avoid the potential dangers of vulgarized appreciations of positive emotion. *Journal of International Studies, 8* (1), 109–118.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2019,
+     "title": "Beyond positive psychology: Philosophical insights to avoid the potential dangers of vulgarized appreciations of positive emotion",
+     "journal": "Journal of International Studies",
+     "volume": "8",
+     "issue": "1",
+     "pages": "109-118",
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2019b). Emotion-cognition-body interconnected dynamism: Multidisciplinary and neuroscientific perspectives. *Journal of International Studies, 8* (1), 97–108.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2019,
+     "title": "Emotion-cognition-body interconnected dynamism: Multidisciplinary and neuroscientific perspectives",
+     "journal": "Journal of International Studies",
+     "volume": "8",
+     "issue": "1",
+     "pages": "97-108",
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2019c). From the emotion/cognition dichotomy to an organic whole: Philosophical perspectives via James, Whitehead, Peirce, Dewey, and Bergson. *Journal of International Studies, 8* (1), 85–96.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2019,
+     "title": "From the emotion/cognition dichotomy to an organic whole: Philosophical perspectives via James, Whitehead, Peirce, Dewey, and Bergson",
+     "journal": "Journal of International Studies",
+     "volume": "8",
+     "issue": "1",
+     "pages": "85-96",
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y., & Lafleur, L. (2019, August). *E-NAWL: Building of an enlarged, emotional, electronic NAWL*. Paper presented at the 52nd annual meeting of the British Association of Applied Linguistics (BAAL2019), Manchester Metropolitan University, Manchester, England.",
+     "authors": [
+      "Kanazawa, Y.",
+      "Lafleur, L."
+     ],
+     "year": 2019,
+     "title": "E-NAWL: Building of an enlarged, emotional, electronic NAWL",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2020a). Deep Positivity Hypothesis (DPH): Abductive theory on the relation between emotional valence and cognition depth. *Journal of International Studies, 9*, 205–216.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2020,
+     "title": "Deep Positivity Hypothesis (DPH): Abductive theory on the relation between emotional valence and cognition depth",
+     "journal": "Journal of International Studies",
+     "volume": "9",
+     "issue": null,
+     "pages": "205-216",
+     "doi": null
+    },
+    {
+     "raw": "Kanazawa, Y. (2020b, February). *Digitalizing emotion in foreign language formulaic processing and learning*. Paper presented at le Colloque Thématique de l'Association Suisse de Linguistique Appliquée: La Linguistique Appliquée à l'Ère Digitale (VALS-ASLA2020), Université de Neuchâtel, Neuchâtel, Switzerland.",
+     "authors": [
+      "Kanazawa, Y."
+     ],
+     "year": 2020,
+     "title": "Digitalizing emotion in foreign language formulaic processing and learning",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    "…(+23 条)"
+   ]
+  },
+  "escalation": false,
+  "note": "p22–p28 文献表（u23_1、u24_1、u25_1、u26_1、u27_1、u28_1）逐条可核；A 录 63 条全部 NFKC 后命中原文，B 仅 6 条 → 取 A；按 §4.1 上限 40 条 + 哨兵「…(+23 条)」"
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "zone": "A",
+  "field": "基金",
+  "verdict": "present",
+  "value": {
+   "funding": [
+    "JSPS KAKENHI Grant Numbers JP19K00899"
+   ]
+  },
+  "escalation": false,
+  "note": "p21:u21_1 原文「JSPS KAKENHI Grant Numbers JP19K00899」（复数 Numbers）；A 与原文一致，B 写成 Number → 取 A"
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "zone": "A",
+  "field": "软件",
+  "verdict": "present",
+  "value": {
+   "software": [
+    "SPSS Version 23",
+    "SuperLab 5.0"
+   ]
+  },
+  "escalation": false,
+  "note": "p12:u12_2「The statistical analysis was performed using SPSS Version 23」、p6:u6_4「SuperLab<sup>®</sup> 5.0 … was used for stimulus presentation and data collection」→ 原文确有，B 的 absent 被推翻；A 值成立（原文符号 ® 略去，属同形态）"
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "zone": "A",
+  "field": "数据集",
+  "verdict": "present",
+  "value": {
+   "datasets": [
+    "proto-ANEW-JLE",
+    "ANEW database",
+    "MRC Psycholinguistic Database",
+    "ARC Nonword Database",
+    "The English Lexicon Project"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_5「proto-ANEW-JLE (Kanazawa, 2016b; for LX) and ANEW database (Bradley & Lang, 1999; for L1)」、p6:u6_3「MRC Psycholinguistic Database」、p6:u6_4「Sixty English nonwords were selected from ARC Nonword Database (Rastle et al., 2002)」、p6:u6_4「L1 lexical decision latency (Balota et al., 2007)」对应 ELP；B 漏 ARC Nonword Database → 取更全的 A"
+ },
+ {
+  "doc": "02236_dmj_44_5_44_2025-028",
+  "zone": "A",
+  "field": "机构",
+  "verdict": "present",
+  "value": {
+   "affiliations": [
+    "Department of Oral Functional Prosthodontics, Faculty and Graduate School of Dental Medicine, Hokkaido University, kita-13, Nishu-7, Sapporo 060-8586, Japan",
+    "Research Institute for Electronic Science, Hokkaido University, kita-20, Nishu-10, Sapporo 001-0020, Japan",
+    "Graduate School of Environmental Science, Hokkaido University, kita-10, Nishu-5, Sapporo 060-0810, Japan",
+    "Division of Preventive Dentistry, Department of Oral Medicine, School of Dentistry, Iwate Medical University, 1-3-27 Chuodori, Morioka, Iwate 020-8505, Japan",
+    "Support Section for Education and Research, Faculty of Dental Medicine, Hokkaido University, Sapporo, Japan",
+    "Graduate School of Advanced Science and Technology, Japan Advanced Institute of Science and Technology (JAIST), 1-1 Asahidai, Nomi, Ishikawa 923-1292, Japan",
+    "Faculty of Science and Technology, Meijo University, Nagoya, Japan"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_2 机构行逐行带地名：「…Hokkaido University, kita-13, Nishu-7, Sapporo 060-8586, Japan」等 7 条；A 为原文连续片段且 7 条齐全，B 把每条地址与国名截掉（为原文真子串）→ 按 §4「更全」取 A"
+ },
+ {
+  "doc": "02236_dmj_44_5_44_2025-028",
+  "zone": "A",
+  "field": "期刊",
+  "verdict": "present",
+  "value": {
+   "journal": null,
+   "journal_en": "Dental Materials Journal"
+  },
+  "escalation": false,
+  "note": "p0:u0_0 页眉「Dental Materials Journal 2025; 44(5): 564–571」，全文无日文刊名（日文块 0 个）→ 英文刊名进 journal_en（§3#4 和文/英文分列），取 A"
+ },
+ {
+  "doc": "02236_dmj_44_5_44_2025-028",
+  "zone": "A",
+  "field": "关键词",
+  "verdict": "present",
+  "value": {
+   "keywords": [
+    "Carbon nanohorn",
+    "Dental implant",
+    "Macrophage",
+    "Bone"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_4「Keywords: Carbon nanohorn, Dental implant, Macrophage, Bone」；§4.1 逐条拆 4 条 → 取 B（A 连写）"
+ },
+ {
+  "doc": "02236_dmj_44_5_44_2025-028",
+  "zone": "A",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": null,
+   "abstract_en": "This study investigated the effects of carbon nanohorns (CNHs) coated on titanium surfaces on macrophage responses. The CNHs were electrodeposited on titanium discs to create a uniform coating with a thickness of 0.2–0.3 µm. Analysis of macrophages cultured on CNH-modified titanium (CNH/Ti) revealed decreased production of pro-inflammatory cytokines (TNFα and IL6) and increased IL10 gene expression compared to unmodified titanium. Immunofluorescence analysis showed higher expression of the M2 marker CD206 and lower expression of the M1 marker CD86 on the CNH/Ti surfaces. Gene expression analys",
+   "truncated": true
+  },
+  "escalation": false,
+  "note": "p0:u0_3 为英文 Abstract 段（全 8 页无任何日文摘要块）→ 按 §3#10 英文摘要进 abstract_en，取 B；两侧文本逐字相同，仅归属字段不同。按 §4.2 取前 600 字（原文全文 962 字，truncated=true）"
+ },
+ {
+  "doc": "02236_dmj_44_5_44_2025-028",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "1-5)",
+    "6)",
+    "5,7,8)",
+    "8)",
+    "4)",
+    "12)",
+    "9)",
+    "10,11)",
+    "13)",
+    "14,15)",
+    "16)",
+    "17)"
+   ]
+  },
+  "escalation": false,
+  "note": "A 11 条命中：p0:u0_7「1-5)」「6)」「5,7,8)」、p0:u0_8「8)」「4)」、p0:u0_9「12)」、p0:u0_10「9)」「10,11)」、p0:u0_11「13)」「14,15)」「16)」；B 用「17)」替掉「16)」，而 p5:u5_2 另有「$^{17}$」；两侧各 11 条、互缺其一时取并集（16)、17) 均在原文，按首次出现续接）"
+ },
+ {
+  "doc": "01978_jsppe_39_1_39_39-1-03",
+  "zone": "B",
+  "field": "关键词",
+  "verdict": "present",
+  "value": {
+   "keywords": [
+    "grade stage",
+    "passage rate",
+    "appearance rate"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_8「Keywords: grade stage, passage rate, appearance rate」；§4.1 逐条拆 3 条 → 取 A（B 连写）"
+ },
+ {
+  "doc": "01978_jsppe_39_1_39_39-1-03",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "（文部省，1998）",
+    "（文部科学省，2008a，2008b，2009a，2017a，2017b，2018a）",
+    "（友添，2010）",
+    "（今関・高橋，2013）",
+    "（日本体育科教育学会，2015）",
+    "（深田ら，2016）",
+    "（北原ら，2003；岩田ら，2006；斉藤ら，2007；岡田ら，2015）",
+    "（山田，2007）",
+    "^{注1)}",
+    "^{注2)}",
+    "^{注3)}",
+    "^{注4)}",
+    "^{注8)}"
+   ]
+  },
+  "escalation": false,
+  "note": "A 13 条逐条命中：p0:u0_8「（文部省，1998）」「（文部科学省，2008a，2008b，2009a，2017a，2017b，2018a）」「（友添，2010）」「（今関・高橋，2013）」、p1:u1_1「（北原ら，2003；岩田ら，2006；斉藤ら，2007；岡田ら，2015）」及「^{注} ²」、p1:u1_4「^{注1)}」、p4:u4_5「^{注4}」、p9:u9_2「（山田，2007）」、p14:u14_4「^{注8}」；B 的「（久保田ら，2018）」全文 0 次命中（查遍 19 页）→ 取 A"
+ },
+ {
+  "doc": "01978_jsppe_39_1_39_39-1-03",
+  "zone": "B",
+  "field": "参考文献",
+  "verdict": "present",
+  "value": {
+   "references": [
+    {
+     "raw": "1) 土井秀和（1996）ボール運動のゲーム学習の進め方．金子明友監修，教師のための運動学：運動指導の実践理論．大修館書店：東京，pp.229-233．",
+     "title": "ボール運動のゲーム学習の進め方",
+     "authors": [
+      "土井秀和"
+     ],
+     "year": 1996,
+     "journal": "教師のための運動学：運動指導の実践理論",
+     "volume": null,
+     "issue": null,
+     "pages": "229-233",
+     "doi": null
+    },
+    {
+     "raw": "2) 藤井喜一（2010）シュートボール．高橋健夫・立木正・岡出美則・鈴木聡編著，体育科教育別冊新しいボールゲームの授業づくり．体育科教育，58（3）：4-7．",
+     "title": "シュートボール",
+     "authors": [
+      "藤井喜一"
+     ],
+     "year": 2010,
+     "journal": "体育科教育",
+     "volume": "58",
+     "issue": "3",
+     "pages": "4-7",
+     "doi": null
+    },
+    {
+     "raw": "3) 深田直宏・大友智・吉井健人・南島永衣子・上田憲嗣・梅垣明美・宮尾夏姫・友草司（2016）ボール運動系領域（ゴール型）における技能の指導内容の適切性に関する研究：教師による評価を通して．立命館教職教育研究, 3: 21-30.",
+     "title": "ボール運動系領域（ゴール型）における技能の指導内容の適切性に関する研究：教師による評価を通して",
+     "authors": [
+      "深田直宏",
+      "大友智",
+      "吉井健人",
+      "南島永衣子",
+      "上田憲嗣",
+      "梅垣明美",
+      "宮尾夏姫",
+      "友草司"
+     ],
+     "year": 2016,
+     "journal": "立命館教職教育研究",
+     "volume": "3",
+     "issue": null,
+     "pages": "21-30",
+     "doi": null
+    },
+    {
+     "raw": "4) 深田直宏・大友智・吉井健人・梅垣明美・南島永衣子 (2013a) 児童の発達段階からみたボール運動の指導内容の検討: ゴール型における陣取り型のタグラグビーを対象にして. 「スポーツ教育学研究」第33回大会号, p.26.",
+     "title": "児童の発達段階からみたボール運動の指導内容の検討: ゴール型における陣取り型のタグラグビーを対象にして",
+     "authors": [
+      "深田直宏",
+      "大友智",
+      "吉井健人",
+      "梅垣明美",
+      "南島永衣子"
+     ],
+     "year": 2013,
+     "journal": "スポーツ教育学研究 第33回大会号",
+     "volume": null,
+     "issue": null,
+     "pages": "26",
+     "doi": null
+    },
+    {
+     "raw": "5) 深田直宏・大友智・吉井健人・梅垣明美・南島永衣子 (2013b) 小学校体育授業における高学年児童に学習可能なタグラグビーの技術の検討. 日本体育学会第64回大会予稿集, p. 359.",
+     "title": "小学校体育授業における高学年児童に学習可能なタグラグビーの技術の検討",
+     "authors": [
+      "深田直宏",
+      "大友智",
+      "吉井健人",
+      "梅垣明美",
+      "南島永衣子"
+     ],
+     "year": 2013,
+     "journal": "日本体育学会第64回大会予稿集",
+     "volume": null,
+     "issue": null,
+     "pages": "359",
+     "doi": null
+    },
+    {
+     "raw": "6) 学研 (online) 教授用資料 令和2年度~年間指導計画例. https://gakkokyoiku.gakken.co.jp/e_school/hokentaliku/taiiku_reiwa2/ (参照日2022年6月20日)",
+     "title": "教授用資料 令和2年度~年間指導計画例",
+     "authors": [
+      "学研"
+     ],
+     "year": null,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "7) 群馬県小学校体育研究会 (2007) 2ボール運動編ボール投げゲーム・バスケットボール・ボールけりゲーム・サッカー. http://gepra7.ec-net.jp/51programs/ball01/top-page/ball-top.htm, (参照日2021年10月30日).",
+     "title": "2ボール運動編ボール投げゲーム・バスケットボール・ボールけりゲーム・サッカー",
+     "authors": [
+      "群馬県小学校体育研究会"
+     ],
+     "year": 2007,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "8) 茨城県教育委員会 (2007) 学校体育指導資料 第36集小学校体育授業モデル集: 学習内容の明確化を図るために. https://www.edu.pref.ibaraki.jp board/gakkou/karada/taiiku/dai36/36.pdf, (参照日2021年10月30日).",
+     "title": "学校体育指導資料 第36集小学校体育授業モデル集: 学習内容の明確化を図るために",
+     "authors": [
+      "茨城県教育委員会"
+     ],
+     "year": 2007,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "9) 今関豊一・高橋健夫 (2013) 参考資料としての学習指導要領における体育科学習内容の位置づけに関する検討. 体育科教育学研究, 29 (1): 1-22.",
+     "title": "参考資料としての学習指導要領における体育科学習内容の位置づけに関する検討",
+     "authors": [
+      "今関豊一",
+      "高橋健夫"
+     ],
+     "year": 2013,
+     "journal": "体育科教育学研究",
+     "volume": "29",
+     "issue": "1",
+     "pages": "1-22",
+     "doi": null
+    },
+    {
+     "raw": "10) 岩田靖・西沢和彦・降旗春希 (2006) 小学校体育における中学年の侵入型ゲームの教材づくりとその検討: 「V字型ゴールハンドボール」ゲームの修正とその成果に関する分析. 信州大学教育学部紀要, 118: 21-31.",
+     "title": "小学校体育における中学年の侵入型ゲームの教材づくりとその検討: 「V字型ゴールハンドボール」ゲームの修正とその成果に関する分析",
+     "authors": [
+      "岩田靖",
+      "西沢和彦",
+      "降旗春希"
+     ],
+     "year": 2006,
+     "journal": "信州大学教育学部紀要",
+     "volume": "118",
+     "issue": null,
+     "pages": "21-31",
+     "doi": null
+    },
+    {
+     "raw": "11) 岩田靖 (2012) 体育の教材を創る: 運動の面白さに誘い込む授業づくりを求めて. 大修館書店: 東京, pp.127-140.",
+     "title": "体育の教材を創る: 運動の面白さに誘い込む授業づくりを求めて",
+     "authors": [
+      "岩田靖"
+     ],
+     "year": 2012,
+     "journal": "大修館書店",
+     "volume": null,
+     "issue": null,
+     "pages": "127-140",
+     "doi": null
+    },
+    {
+     "raw": "12) 北原準司・中村博一・岩田靖 (2003) 小学校体育における侵入型ゲームの授業実践: 戦術行動の視点からみた「課題ゲーム」の検討. 信州大学教育学部附属教育実践総合センター紀要教育実践研究, 4: 75-84.",
+     "title": "小学校体育における侵入型ゲームの授業実践: 戦術行動の視点からみた「課題ゲーム」の検討",
+     "authors": [
+      "北原準司",
+      "中村博一",
+      "岩田靖"
+     ],
+     "year": 2003,
+     "journal": "信州大学教育学部附属教育実践総合センター紀要教育実践研究",
+     "volume": "4",
+     "issue": null,
+     "pages": "75-84",
+     "doi": null
+    },
+    {
+     "raw": "13) 北村政弘・岡出美則・近藤智靖・内田雄三 (2014) 小学校中・高学年におけるネット型ゲームのゲームパフォーマンスに関する達成基準の事例的検討. 体育科教育学研究, 30 (1): 1-16.",
+     "title": "小学校中・高学年におけるネット型ゲームのゲームパフォーマンスに関する達成基準の事例的検討",
+     "authors": [
+      "北村政弘",
+      "岡出美則",
+      "近藤智靖",
+      "内田雄三"
+     ],
+     "year": 2014,
+     "journal": "体育科教育学研究",
+     "volume": "30",
+     "issue": "1",
+     "pages": "1-16",
+     "doi": null
+    },
+    {
+     "raw": "14) 国立教育政策研究所 (2018) 平成25年度学習指導要領実施状況調査: 教科等別分析と改善点 (小学校体育 (運動領域)). https://www.nier.go.jp/kaihatsu/shido_h24/01h24_25/11h25bunseki_undou.pdf, (参照日2021年10月8日).",
+     "title": "平成25年度学習指導要領実施状況調査: 教科等別分析と改善点 (小学校体育 (運動領域))",
+     "authors": [
+      "国立教育政策研究所"
+     ],
+     "year": 2018,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "15) 光文書院 (online) 教師用指導資料 (体育・保健) 年間指導計画例, https://www.kobun.co.jp/teaching-taiiku/ (参照日2022年5月20日)",
+     "title": "教師用指導資料 (体育・保健) 年間指導計画例",
+     "authors": [
+      "光文書院"
+     ],
+     "year": null,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "16) 丸井一誠 (2012) 小学生のハンドボール授業における攻撃側の「ボールを持たない動き」の特徴に関する研究: ゲーム様相との関連性に着目して. スポーツ教育学研究, 31 (1): 1-11.",
+     "title": "小学生のハンドボール授業における攻撃側の「ボールを持たない動き」の特徴に関する研究: ゲーム様相との関連性に着目して",
+     "authors": [
+      "丸井一誠"
+     ],
+     "year": 2012,
+     "journal": "スポーツ教育学研究",
+     "volume": "31",
+     "issue": "1",
+     "pages": "1-11",
+     "doi": null
+    },
+    {
+     "raw": "17) Memmert, D. (2008) The Game Performance Assessment Instrument (GPAI): Some Concerns and Solutions for Further Development. Journal of Teaching in Physical Education, 27: 220-240.",
+     "title": "The Game Performance Assessment Instrument (GPAI): Some Concerns and Solutions for Further Development",
+     "authors": [
+      "Memmert, D."
+     ],
+     "year": 2008,
+     "journal": "Journal of Teaching in Physical Education",
+     "volume": "27",
+     "issue": null,
+     "pages": "220-240",
+     "doi": null
+    },
+    {
+     "raw": "18) 三木四郎 (2005) 新しい体育授業の運動学: 子どもができる喜びを味わう運動学習に向けて. 明和出版: 東京, pp.143-145.",
+     "title": "新しい体育授業の運動学: 子どもができる喜びを味わう運動学習に向けて",
+     "authors": [
+      "三木四郎"
+     ],
+     "year": 2005,
+     "journal": "明和出版",
+     "volume": null,
+     "issue": null,
+     "pages": "143-145",
+     "doi": null
+    },
+    {
+     "raw": "19) 文部省 (1998) 小学校学習指導要領 (平成10年12月). ぎょうせい: 東京.",
+     "title": "小学校学習指導要領 (平成10年12月)",
+     "authors": [
+      "文部省"
+     ],
+     "year": 1998,
+     "journal": "ぎょうせい",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "20) 文部科学省 (2008a) 小学校学習指導要領. 東京書籍: 東京.",
+     "title": "小学校学習指導要領",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2008,
+     "journal": "東京書籍",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "21) 文部科学省 (2008c) 小学校学習指導要領解説体育編. 東洋館出版: 東京.",
+     "title": "小学校学習指導要領解説体育編",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2008,
+     "journal": "東洋館出版",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "22) 文部科学省 (2008b) 中学校学習指導要領. 東山書房: 京都.",
+     "title": "中学校学習指導要領",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2008,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "23) 文部科学省 (2008d) 中学校学習指導要領解説保健体育編. 東山書房: 京都.",
+     "title": "中学校学習指導要領解説保健体育編",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2008,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "24) 文部科学省 (2009a) 高等学校学習指導要領. 東山書房: 京都.",
+     "title": "高等学校学習指導要領",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2009,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "25) 文部科学省 (2009b) 高等学校学習指導要領解説保健体育編・体育編. 東山書房: 京都.",
+     "title": "高等学校学習指導要領解説保健体育編・体育編",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2009,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "26) 文部科学省 (2010) 学校体育実技指導資料第8集. ゲーム及びボール運動. 東洋館出版: 東京, pp.23-26.",
+     "title": "学校体育実技指導資料第8集. ゲーム及びボール運動",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2010,
+     "journal": "東洋館出版",
+     "volume": null,
+     "issue": null,
+     "pages": "23-26",
+     "doi": null
+    },
+    {
+     "raw": "27) 文部科学省 (2011a) 小学校体育 (運動領域) 丸わかりハンドブック: 低学年 (第1学年及び第2学年), pp.38-41.",
+     "title": "小学校体育 (運動領域) 丸わかりハンドブック: 低学年 (第1学年及び第2学年)",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2011,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": "38-41",
+     "doi": null
+    },
+    {
+     "raw": "28) 文部科学省 (2011b) 小学校体育 (運動領域) 丸わかりハンドブック: 中学年 (第3学年及び第4学年), pp.38-41.",
+     "title": "小学校体育 (運動領域) 丸わかりハンドブック: 中学年 (第3学年及び第4学年)",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2011,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": "38-41",
+     "doi": null
+    },
+    {
+     "raw": "29) 文部科学省 (2017a) 小学校学習指導要領 (平成29年告示). 東洋館出版社: 東京.",
+     "title": "小学校学習指導要領 (平成29年告示)",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2017,
+     "journal": "東洋館出版社",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "30) 文部科学省 (2017c) 小学校学習指導要領 (平成29年告示) 解説体育編. 東洋館出版社: 東京.",
+     "title": "小学校学習指導要領 (平成29年告示) 解説体育編",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2017,
+     "journal": "東洋館出版社",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "31) 文部科学省 (2017b) 中学校学習指導要領 (平成29年告示). 東山書房: 京都.",
+     "title": "中学校学習指導要領 (平成29年告示)",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2017,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "32) 文部科学省 (2017d) 中学校学習指導要領 (平成29年告示) 解説保健体育編. 東山書房: 京都.",
+     "title": "中学校学習指導要領 (平成29年告示) 解説保健体育編",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2017,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "33) 文部科学省 (2018a) 高等学校学習指導要領 (平成30年告示). 東山書房: 京都.",
+     "title": "高等学校学習指導要領 (平成30年告示)",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2018,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "34) 文部科学省 (2018b) 高等学校学習指導要領 (平成30年告示) 解説保健体育編体育編. 東山書房: 京都.",
+     "title": "高等学校学習指導要領 (平成30年告示) 解説保健体育編体育編",
+     "authors": [
+      "文部科学省"
+     ],
+     "year": 2018,
+     "journal": "東山書房",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "35) 長井功・後藤幸弘 (2002) 小学4年生から中学3年生の学習成果の学年差からみたバレーボール学習開始の適時期について. 大阪体育学研究, 40: 1-15.",
+     "title": "小学4年生から中学3年生の学習成果の学年差からみたバレーボール学習開始の適時期について",
+     "authors": [
+      "長井功",
+      "後藤幸弘"
+     ],
+     "year": 2002,
+     "journal": "大阪体育学研究",
+     "volume": "40",
+     "issue": null,
+     "pages": "1-15",
+     "doi": null
+    },
+    {
+     "raw": "36) 中垣貴裕・岡出美則 (2009) 中学校におけるベースボール型ゲームの守備のゲームパフォーマンスに関する評価基準の事例的検討. スポーツ教育学研究, 29 (1): 29-39.",
+     "title": "中学校におけるベースボール型ゲームの守備のゲームパフォーマンスに関する評価基準の事例的検討",
+     "authors": [
+      "中垣貴裕",
+      "岡出美則"
+     ],
+     "year": 2009,
+     "journal": "スポーツ教育学研究",
+     "volume": "29",
+     "issue": "1",
+     "pages": "29-39",
+     "doi": null
+    },
+    {
+     "raw": "37) 日本体育科教育学会 (2015) 体育科・保健体育科の学習指導要領の改訂に向けたプロジェクト研究 調査研究報告書. http://jsppe.gr.jp/taikai_20.html, (参照日 2021年11月11日).",
+     "title": "体育科・保健体育科の学習指導要領の改訂に向けたプロジェクト研究 調査研究報告書",
+     "authors": [
+      "日本体育科教育学会"
+     ],
+     "year": 2015,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "38) 岡田和雄 (1977): 楽しくできる体育の5・6年の授業, あゆみ出版: 東京, pp.149-151.",
+     "title": "楽しくできる体育の5・6年の授業",
+     "authors": [
+      "岡田和雄"
+     ],
+     "year": 1977,
+     "journal": "あゆみ出版",
+     "volume": null,
+     "issue": null,
+     "pages": "149-151",
+     "doi": null
+    },
+    {
+     "raw": "39) 岡田雄樹・末永祐介・高田大輔・白旗和也・高橋健夫 (2013) ゴール型ボール運動教材としてのスリーサークルボールの有効性の検討: ゲームパフォーマンスの分析を通して. スポーツ教育学研究, 32 (2): 31-46.",
+     "title": "ゴール型ボール運動教材としてのスリーサークルボールの有効性の検討: ゲームパフォーマンスの分析を通して",
+     "authors": [
+      "岡田雄樹",
+      "末永祐介",
+      "高田大輔",
+      "白旗和也",
+      "高橋健夫"
+     ],
+     "year": 2013,
+     "journal": "スポーツ教育学研究",
+     "volume": "32",
+     "issue": "2",
+     "pages": "31-46",
+     "doi": null
+    },
+    {
+     "raw": "40) 岡田雄樹・末永祐介・近藤智靖 (2015) 小学校3年生の体育授業における「オールコートスリーサークル」の有効性に関する事例的研究. 体育科教育学研究, 31 (1): 29-41.",
+     "title": "小学校3年生の体育授業における「オールコートスリーサークル」の有効性に関する事例的研究",
+     "authors": [
+      "岡田雄樹",
+      "末永祐介",
+      "近藤智靖"
+     ],
+     "year": 2015,
+     "journal": "体育科教育学研究",
+     "volume": "31",
+     "issue": "1",
+     "pages": "29-41",
+     "doi": null
+    },
+    "…(+10 条)"
+   ]
+  },
+  "escalation": false,
+  "note": "两侧同为 50 条、集合相同；A 更贴原文：8) 含「https://www.edu.pref.ibaraki.jp…(参照日2021年10月30日)」(p5 文献表)、14)/37) 含 URL 与参照日、43) 刊名「体育科教育別冊ゲームの授業」、46)/48) 题名含书名与①；B 上述均截断 → 取 A；§4.1 上限 40 条 + 哨兵「…(+10 条)」"
+ },
+ {
+  "doc": "01978_jsppe_39_1_39_39-1-03",
+  "zone": "B",
+  "field": "软件",
+  "verdict": "present",
+  "value": {
+   "software": [
+    "SPSS Statistics ver.27（IBM社製）"
+   ]
+  },
+  "escalation": false,
+  "note": "p9:u9_2 原文「統計処理は、SPSS Statistics ver.27（IBM社製）を使用し」；A 删去「（IBM社製）」→ 取与原文一致的 B"
+ },
+ {
+  "doc": "01526_jar_24_3_24_3_201",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "(WMO/GAW, 2003)",
+    "(Ranz and Wong, 1952)",
+    "(Mukaida et al., 1988)",
+    "(Kobayashi et al., 2007)",
+    "(Kasahara, 2002)",
+    "(Hinds, 1999)",
+    "(Mori et al., 2003)",
+    "(Yoshikawa et al., 2008)",
+    "(Wedding, et al., 1982; 1985)",
+    "(Tolocka et al., 2001)",
+    "(JIS Z8851, 2008)",
+    "(CFR, 1997)",
+    "*注1"
+   ]
+  },
+  "escalation": false,
+  "note": "A 13 条命中：p1:u1_9「（WMO/GAW, 2003）」、p2:u2_8「Ranz and Wong（1952）」、p3:u3_3「(Wedding, et al., 1982; 1985, Tolocka et al., 2001)」「JIS Z8851, 2008; Yoshikawa et al., 2008」、p4:u4_4「Mukaida et al., 1988; Kobayashi et al., 2007」、p5:u5_1「CFR (1997)」「Kasahara (2002)」、p5:u5_2「(Hinds, 1999) *注1」、p6:u6_3「Mori et al. (2003)」；B 12 条（多 p3:u3_6「The Society of Powder Technology, Japan, 1985」，少 CFR/注1 两条）→ 取更全的 A"
+ },
+ {
+  "doc": "01526_jar_24_3_24_3_201",
+  "zone": "A",
+  "field": "参考文献",
+  "verdict": "present",
+  "value": {
+   "references": [
+    {
+     "raw": "Code of Federal Regulation: Procedures for Testing Performance Characteristics of Methods for PM10, Title 40, Part 53, Subpart D (1987)",
+     "title": "Procedures for Testing Performance Characteristics of Methods for PM10",
+     "authors": [],
+     "year": 1987,
+     "journal": "Code of Federal Regulation",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Code of Federal Regulation: Reference Method for the Determination of Fine Particulate Matter as PM2.5 in the Atmosphere, Title 40, Part 50, Appendix L to Part 50 (1997)",
+     "title": "Reference Method for the Determination of Fine Particulate Matter as PM2.5 in the Atmosphere",
+     "authors": [],
+     "year": 1997,
+     "journal": "Code of Federal Regulation",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Hinds, W. C.: “Aerosol Technology -Properties, Behavior, and Measurement of Airborne Particles”, 2nd ed., p.126, John Wiley & Sons, New York (1999)",
+     "title": "Aerosol Technology -Properties, Behavior, and Measurement of Airborne Particles",
+     "authors": [
+      "Hinds, W. C."
+     ],
+     "year": 1999,
+     "journal": "John Wiley & Sons",
+     "volume": null,
+     "issue": null,
+     "pages": "126",
+     "doi": null
+    },
+    {
+     "raw": "Japan Environmental Management Association for Industry: “Kougai Boushi no Gijutsu to Houki, Taiki-Hen II”, New ed., p.222, Maruzen, Tokyo (2009) (in Japanese)",
+     "title": "Kougai Boushi no Gijutsu to Houki, Taiki-Hen II",
+     "authors": [
+      "Japan Environmental Management Association for Industry"
+     ],
+     "year": 2009,
+     "journal": "Maruzen",
+     "volume": null,
+     "issue": null,
+     "pages": "222",
+     "doi": null
+    },
+    {
+     "raw": "JIS Z8851: “Sampler of PM2.5 in Ambient Air” (2008) (in Japanese)",
+     "title": "Sampler of PM2.5 in Ambient Air",
+     "authors": [
+      "JIS"
+     ],
+     "year": 2008,
+     "journal": "JIS Z8851",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Kasahara, M.: The Present State and Future Assignments of Air Pollution by Particulate Matter – The Meaning of Innovation of PM2.5−, J. Jpn. Atmos. Environ., 37, 96-107 (2002) (in Japanese)",
+     "title": "The Present State and Future Assignments of Air Pollution by Particulate Matter – The Meaning of Innovation of PM2.5−",
+     "authors": [
+      "Kasahara, M."
+     ],
+     "year": 2002,
+     "journal": "J. Jpn. Atmos. Environ.",
+     "volume": "37",
+     "issue": null,
+     "pages": "96-107",
+     "doi": null
+    },
+    {
+     "raw": "Kobayashi, H., Arao, K., Murayama, T., Iokibe, K., Koga, R. and Shiobara, M.: High-Resolution Measurement of Size Distributions of Water-Insoluble Aerosol Particles Like Mineral Dust using a Coulter Counter, J. Atmos. Oceanic Tech., 24, 194-205 (2007)",
+     "title": "High-Resolution Measurement of Size Distributions of Water-Insoluble Aerosol Particles Like Mineral Dust using a Coulter Counter",
+     "authors": [
+      "Kobayashi, H.",
+      "Arao, K.",
+      "Murayama, T.",
+      "Iokibe, K.",
+      "Koga, R.",
+      "Shiobara, M."
+     ],
+     "year": 2007,
+     "journal": "J. Atmos. Oceanic Tech.",
+     "volume": "24",
+     "issue": null,
+     "pages": "194-205",
+     "doi": null
+    },
+    {
+     "raw": "Mori, I., Nishikawa, M., Tanimura, T. and Quan, H.: Change in Size Distribution and Chemical Composition of Kosa (Asian dust) Aerosol during Long-Range Transport, Atmos. Environ., 37, 4253-4263 (2003)",
+     "title": "Change in Size Distribution and Chemical Composition of Kosa (Asian dust) Aerosol during Long-Range Transport",
+     "authors": [
+      "Mori, I.",
+      "Nishikawa, M.",
+      "Tanimura, T.",
+      "Quan, H."
+     ],
+     "year": 2003,
+     "journal": "Atmos. Environ.",
+     "volume": "37",
+     "issue": null,
+     "pages": "4253-4263",
+     "doi": null
+    },
+    {
+     "raw": "Mukaida, K., Uchiumi, M., Usami, H., Satoh, T., Okino, M., Tanji, T. and Mochizuki, S.: Size-Selective Collection Characteristics of Andersen Air Sampler, Earozoru Kenkyu, 3, 306-313 (1988) (in Japanese)",
+     "title": "Size-Selective Collection Characteristics of Andersen Air Sampler",
+     "authors": [
+      "Mukaida, K.",
+      "Uchiumi, M.",
+      "Usami, H.",
+      "Satoh, T.",
+      "Okino, M.",
+      "Tanji, T.",
+      "Mochizuki, S."
+     ],
+     "year": 1988,
+     "journal": "Earozoru Kenkyu",
+     "volume": "3",
+     "issue": null,
+     "pages": "306-313",
+     "doi": null
+    },
+    {
+     "raw": "Ranz, W. E. and Wong, J. B.: Impaction of Dust and Smoke Particles on Surface and Body Collectors, Industrial and Engineering Chemistry, 44, 1371-1381 (1952)",
+     "title": "Impaction of Dust and Smoke Particles on Surface and Body Collectors",
+     "authors": [
+      "Ranz, W. E.",
+      "Wong, J. B."
+     ],
+     "year": 1952,
+     "journal": "Industrial and Engineering Chemistry",
+     "volume": "44",
+     "issue": null,
+     "pages": "1371-1381",
+     "doi": null
+    },
+    {
+     "raw": "The Society of Powder Technology, Japan: “Funtai Bussei Zusetsu”, 2nd ed., p.257, 607, Nikkei Gyjutsu Toshio, Tokyo (1985) (in Japanese)",
+     "title": "Funtai Bussei Zusetsu",
+     "authors": [
+      "The Society of Powder Technology, Japan"
+     ],
+     "year": 1985,
+     "journal": "Nikkei Gyjutsu Toshio",
+     "volume": null,
+     "issue": null,
+     "pages": "257, 607",
+     "doi": null
+    },
+    {
+     "raw": "Tolocka, M. P., Peters, T. M., Vanderpool, R. W., Chen, F.-L. and Wiener, R. W.: On the Modification of the Low Flow-Rage PM0 Dichotomous Sampler Inlet, Aerosol. Sci. Technol., 34, 407-415 (2001)",
+     "title": "On the Modification of the Low Flow-Rage PM0 Dichotomous Sampler Inlet",
+     "authors": [
+      "Tolocka, M. P.",
+      "Peters, T. M.",
+      "Vanderpool, R. W.",
+      "Chen, F.-L.",
+      "Wiener, R. W."
+     ],
+     "year": 2001,
+     "journal": "Aerosol. Sci. Technol.",
+     "volume": "34",
+     "issue": null,
+     "pages": "407-415",
+     "doi": null
+    },
+    {
+     "raw": "Wedding, J. B., Weigand, M. A. and Carney, T. C. A.: 10-µm Cutpoint Inlet for the Dichotomous Sampler, Environ. Sci. Technol., 16, 602-606 (1982)",
+     "title": "10-µm Cutpoint Inlet for the Dichotomous Sampler",
+     "authors": [
+      "Wedding, J. B.",
+      "Weigand, M. A.",
+      "Carney, T. C. A."
+     ],
+     "year": 1982,
+     "journal": "Environ. Sci. Technol.",
+     "volume": "16",
+     "issue": null,
+     "pages": "602-606",
+     "doi": null
+    },
+    {
+     "raw": "Wedding, J. B., Weigand, M. A. and Kim, Y. J.: Evaluation of the Sierra-Andersen 10 Micron Inlet for the High-Volume Sampler, Atmos. Environ., 19, 539-545 (1985)",
+     "title": "Evaluation of the Sierra-Andersen 10 Micron Inlet for the High-Volume Sampler",
+     "authors": [
+      "Wedding, J. B.",
+      "Weigand, M. A.",
+      "Kim, Y. J."
+     ],
+     "year": 1985,
+     "journal": "Atmos. Environ.",
+     "volume": "19",
+     "issue": null,
+     "pages": "539-545",
+     "doi": null
+    },
+    {
+     "raw": "WMO/GAW Rep. No.153 “Aerosol Measurement Procedures, Guidelines and Recommendations”, WMO TD No. 1178 (2003)",
+     "title": "Aerosol Measurement Procedures, Guidelines and Recommendations",
+     "authors": [
+      "WMO/GAW"
+     ],
+     "year": 2003,
+     "journal": "WMO/GAW Rep. No.153",
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "Yoshikawa, F., Lee, S.-G., Yanagita, H., Nishimura, M., Kawamura, T., Nitta, K., Seto, T. and Otani, Y.: Separation of Particles Bounce-off from Impaction Surface Using Rubber Sheet, Earozoru Kenkyu, 23, 30-35 (2008) (in Japanese)",
+     "title": "Separation of Particles Bounce-off from Impaction Surface Using Rubber Sheet",
+     "authors": [
+      "Yoshikawa, F.",
+      "Lee, S.-G.",
+      "Yanagita, H.",
+      "Nishimura, M.",
+      "Kawamura, T.",
+      "Nitta, K.",
+      "Seto, T.",
+      "Otani, Y."
+     ],
+     "year": 2008,
+     "journal": "Earozoru Kenkyu",
+     "volume": "23",
+     "issue": null,
+     "pages": "30-35",
+     "doi": null
+    }
+   ]
+  },
+  "escalation": false,
+  "note": "两侧同为 16 条、集合完全一致；B 顺序与原文一致（p6:u6_9 → p7:u7_0 → p7:u7_1：…Mori → Mukaida → Ranz → Society → Tolocka → Wedding1982 → Wedding1985 → WMO → Yoshikawa），A 把 Wedding 挪到第 9、10 位、Mukaida/Ranz/Society/Tolocka 排到 13–16；B 另补了 p6:u6_9「Code of Federal Regulation: …」与「JIS Z8851: …」的 journal → 取 B"
+ },
+ {
+  "doc": "02217_agcjchikyukagaku_73_1_73_15",
+  "zone": "A",
+  "field": "期",
+  "verdict": "absent_in_source",
+  "value": null,
+  "escalation": false,
+  "note": "p0:u0_0 页眉「地球科学 73 巻，15 ～ 20（2019 年）Earth Science (Chikyu Kagaku) vol. 73, 15-20. 2019」只印卷与页；6 页全文无「No.」「号」「通巻」任一字样 → 版面反证成立（该刊期号印在页眉，此处版面存在但未印期），判 absent_in_source，采纳 A"
+ },
+ {
+  "doc": "02217_agcjchikyukagaku_73_1_73_15",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "（久保ほか1990, 1994,2002 ; 柳沢ほか 1996, 2003）",
+    "（久保ほか 1990）",
+    "（汚染水処理対策委員会 2013）",
+    "（柴崎 2015）",
+    "柳沢ほか（2003）",
+    "（西村・横川 1991）",
+    "久保ほか（1990）",
+    "佐藤ほか（2017）"
+   ]
+  },
+  "escalation": false,
+  "note": "A 8 条命中：p0:u0_7「（久保ほか1990, 1994,2002 ; 柳沢ほか 1996, 2003）」「（久保ほか 1990）」、p0:u0_8「（汚染水処理対策委員会 2013）」「（汚染水処理対策委員会 2013 ; 柴崎 2015）」、p1:u1_4「柳沢ほか（2003）」「（久保ほか 1990）」、p4:u4_5「（西村・横川 1991）」、p2:u2_7「佐藤ほか（2017）」；B 5 条（多 p1:u1_4「小佐野ほか（2007）」）→ 取更全的 A"
+ },
+ {
+  "doc": "02064_jjspm_65_10_65_629",
+  "zone": "B",
+  "field": "关键词",
+  "verdict": "present",
+  "value": {
+   "keywords": [
+    "nanocubes",
+    "BaTiO_{3}",
+    "dielectric nanomaterials",
+    "solution self-assembly",
+    "3D nano-architecture"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_11「nanocubes,   BaTiO_{3} , dielectric nanomaterials, solution self-assembly, 3D nano-architecture」；§4.1 逐条拆 5 条 → 取 A（B 连写）"
+ },
+ {
+  "doc": "02064_jjspm_65_10_65_629",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "^{1-4}",
+    "^{5,6}",
+    "^{7-15}",
+    "^{7-10}",
+    "^{10)}",
+    "^{11,12,16,17}",
+    "^{7)}",
+    "^{11)}",
+    "^{12)}",
+    "^{16,17)}",
+    "^{18)}",
+    "^{19}"
+   ]
+  },
+  "escalation": false,
+  "note": "B 12 条逐条命中：p0:u0_14「^{1-4}」「^{5,6}」「^{7-15}」、p0:u0_15「^{7-10}」、p1:u1_4「^{11,12,16,17}」、p1:u1_2「^{7)}」、p1:u1_3「^{10)}」、p2:u2_4「^{11)}」、p2:u2_3「^{12)}」、p2:u2_6「^{16,17)}」「^{18)}」、p3:u3_4「^{19}」；A 少「^{7)}」「^{11)}」「^{12)}」→ 取更全的 B"
+ },
+ {
+  "doc": "01351_faruawpsj_48_5_48_KJ00009750106",
+  "zone": "B",
+  "field": "正文",
+  "verdict": "absent_in_source",
+  "value": null,
+  "escalation": false,
+  "note": "p0:u0_1「2012 CALENDAR」，p0:u0_2 与 p1:u1_1 全为「会期/掲載巻(号)頁/会合名(会場)」表格行，3 页无任何正文段；A 的「医療安全国際教育セミナー 2012 in ロンドン(ロンドン大学)」是 p0:u0_2 表格单元格里的会合名 → 类型/版面反证成立，采纳 B 的 absent_in_source"
+ }
+]

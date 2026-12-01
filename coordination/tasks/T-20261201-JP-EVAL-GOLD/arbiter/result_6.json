@@ -1,0 +1,1390 @@
+[
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "zone": "B",
+  "field": "页码",
+  "verdict": "present",
+  "value": {
+   "pages_range": "529–536"
+  },
+  "escalation": false,
+  "note": "p0:u0_0 页眉「日本看護科学会誌　J. Jpn. Acad. Nurs. Sci., Vol. 40, pp. 529–536, 2020」原文用 en dash「–」；B 的「529-536」为半角连字符，非原文写法。"
+ },
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "zone": "B",
+  "field": "关键词",
+  "verdict": "present",
+  "value": {
+   "keywords": [
+    "病院看護部",
+    "災害",
+    "備え",
+    "災害拠点病院"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_5「キーワード：病院看護部，災害，備え，災害拠点病院」，按 §4.1 逐条拆；B 把四个词连写成一条，违反 §4.1。同块「Key words：Nursing departments of hospitals, …」是同一组词的英译，schema 无 keywords_en 字段，不并入关键词列。"
+ },
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "（久保田ら，2018）",
+    "（西上，2015）",
+    "（Nishigami，2019）",
+    "（小林，2012）",
+    "（厚生労働省，2019）",
+    "（西上ら，2009，2011，2016a，2016b）",
+    "（Öztekin et al., 2016）",
+    "（Ochi et al., 2015）",
+    "（西上ら，2011，2016a，2016b）",
+    "（西上ら，2016a）",
+    "（大畠ら，2015）",
+    "（山崎，2020）",
+    "（高橋ら，2017）",
+    "総務省 (2018)"
+   ]
+  },
+  "escalation": false,
+  "note": "逐条核原文：p1:u1_2「（久保田ら，2018）」「（西上，2015）」「（Nishigami，2019）」、p1:u1_3「（小林，2012）」「（厚生労働省，2019）」「（西上ら，2009，2011，2016a，2016b）」「（Öztekin et al., 2016）」「（Ochi et al., 2015）」、p2:u2_5「（西上ら，2011，2016a，2016b）」、p5:u5_1「西上ら（2016a）」、p6:u6_3「高橋ら（2017）」、p6:u6_2「総務省 (2018) が九州」、p6:u6_7「（大畠ら，2015）」「（山崎，2020）」。A 漏 p2:u2_5 一 span，B 漏「高橋ら（2017）」且把総務省写成双括号「（総務省（2018））」；取 A 为底补 B 多出的 span。"
+ },
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "zone": "B",
+  "field": "参考文献",
+  "verdict": "present",
+  "value": {
+   "references": [
+    {
+     "raw": "大畠正子，西上あゆみ，高丸賀子，他（2015）：東日本大震災で支援活動した看護職者と彼らに対して施設が実施した支援の実態調査，日災害看会誌，17(2), 2–11.",
+     "authors": [
+      "大畠正子",
+      "西上あゆみ",
+      "高丸賀子"
+     ],
+     "year": 2015,
+     "title": "東日本大震災で支援活動した看護職者と彼らに対して施設が実施した支援の実態調査",
+     "journal": "日災害看会誌",
+     "volume": "17",
+     "issue": "2",
+     "pages": "2–11",
+     "doi": null
+    },
+    {
+     "raw": "小林健一 (2012)：病院における災害対策の実施状況に関する研究、平成23年度厚生労働科学研究費補助金（厚生労働科学特別研究事業）大規模災害に対応した保健・医療・福祉サービスの構造、設備、管理運営体制等に関する研究、分担研究報告書、Retrieved from: http://www.ns.kogakuin.ac.jp/~wwd1054/buntankenkyuu-6.pdf. (2020年5月14日検索)",
+     "authors": [
+      "小林健一"
+     ],
+     "year": 2012,
+     "title": "病院における災害対策の実施状況に関する研究",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "小室克夫 (2017)：JCIが求める病院施設・設備―認証取得・亢進のための施設管理―、医療機器学、87(4), 426-436.",
+     "authors": [
+      "小室克夫"
+     ],
+     "year": 2017,
+     "title": "JCIが求める病院施設・設備―認証取得・亢進のための施設管理―",
+     "journal": "医療機器学",
+     "volume": "87",
+     "issue": "4",
+     "pages": "426-436",
+     "doi": null
+    },
+    {
+     "raw": "厚生労働省 (2019)：病院の業務継続計画（BCP）策定状況調査の結果、Retrieved from: https://www.mhlw.go.jp/content/10800000/000533729.pdf. (2020年2月4日検索)",
+     "authors": [
+      "厚生労働省"
+     ],
+     "year": 2019,
+     "title": "病院の業務継続計画（BCP）策定状況調査の結果",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "久保田聰美，佐々木康介，西川愛海，他（2018）：救護病院におけるBCP策定支援～災害対策支援プログラムの開発を目指して～，高知女大看会誌，44(1), 174–183.",
+     "authors": [
+      "久保田聰美",
+      "佐々木康介",
+      "西川愛海"
+     ],
+     "year": 2018,
+     "title": "救護病院におけるBCP策定支援～災害対策支援プログラムの開発を目指して～",
+     "journal": "高知女大看会誌",
+     "volume": "44",
+     "issue": "1",
+     "pages": "174–183",
+     "doi": null
+    },
+    {
+     "raw": "総務省（2018）：災害拠点病院における業務継続計画の整備の推進に関する調査，Retrieved from. https://www.soumu.go.jp/main_content/000580777.pdf.（2019 年 2 月 14 日検索）",
+     "authors": [
+      "総務省"
+     ],
+     "year": 2018,
+     "title": "災害拠点病院における業務継続計画の整備の推進に関する調査",
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null
+    },
+    {
+     "raw": "高橋礼子，近藤久，中川隆，他（2017）：災害拠点病院における休眠病床及び災害時拡張可能病床の実態調査，日臨救急医学会誌，20, 644–652.",
+     "authors": [
+      "高橋礼子",
+      "近藤久",
+      "中川隆"
+     ],
+     "year": 2017,
+     "title": "災害拠点病院における休眠病床及び災害時拡張可能病床の実態調査",
+     "journal": "日臨救急医学会誌",
+     "volume": "20",
+     "issue": null,
+     "pages": "644–652",
+     "doi": null
+    },
+    {
+     "raw": "西上あゆみ，山本あい子（2009）：災害拠点病院における災害の備えに対する実態と課題，日災害看会誌，11(2), 16–30.",
+     "authors": [
+      "西上あゆみ",
+      "山本あい子"
+     ],
+     "year": 2009,
+     "title": "災害拠点病院における災害の備えに対する実態と課題",
+     "journal": "日災害看会誌",
+     "volume": "11",
+     "issue": "2",
+     "pages": "16–30",
+     "doi": null
+    },
+    {
+     "raw": "西上あゆみ，瀬川久江，牧野惠子，他（2011）：臨床看護師の災害支援登録に関する実態調査，日災害看会誌，13(2), 43–52.",
+     "authors": [
+      "西上あゆみ",
+      "瀬川久江",
+      "牧野惠子"
+     ],
+     "year": 2011,
+     "title": "臨床看護師の災害支援登録に関する実態調査",
+     "journal": "日災害看会誌",
+     "volume": "13",
+     "issue": "2",
+     "pages": "43–52",
+     "doi": null
+    },
+    {
+     "raw": "西上あゆみ（2015）：自然災害に対する病院看護部の備え測定尺度の開発　信頼性と妥当性の検討，日看科会誌，35, 257–266.",
+     "authors": [
+      "西上あゆみ"
+     ],
+     "year": 2015,
+     "title": "自然災害に対する病院看護部の備え測定尺度の開発　信頼性と妥当性の検討",
+     "journal": "日看科会誌",
+     "volume": "35",
+     "issue": null,
+     "pages": "257–266",
+     "doi": null
+    },
+    {
+     "raw": "西上あゆみ，神崎初美，堀内淑子，他（2016a）：近畿地区看護協会の連携による災害支援ナース派遣と受け入れに関する実態調査　その1―災害支援ナースの派遣・受け入れの背景となる施設の災害（防災）対策に焦点を当てて，看護，68(3), 82–86.",
+     "authors": [
+      "西上あゆみ",
+      "神崎初美",
+      "堀内淑子"
+     ],
+     "year": 2016,
+     "title": "近畿地区看護協会の連携による災害支援ナース派遣と受け入れに関する実態調査　その1",
+     "journal": "看護",
+     "volume": "68",
+     "issue": "3",
+     "pages": "82–86",
+     "doi": null
+    },
+    {
+     "raw": "西上あゆみ，神崎初美，堀内淑子，他（2016b）：近畿地区看護協会の連携による災害支援ナース派遣と受け入れに関する実態調査　その2―災害支援ナースの派遣・受け入れに関する看護管理者の認識に焦点を当てて，看護，68(4), 88–92.",
+     "authors": [
+      "西上あゆみ",
+      "神崎初美",
+      "堀内淑子"
+     ],
+     "year": 2016,
+     "title": "近畿地区看護協会の連携による災害支援ナース派遣と受け入れに関する実態調査　その2",
+     "journal": "看護",
+     "volume": "68",
+     "issue": "4",
+     "pages": "88–92",
+     "doi": null
+    },
+    {
+     "raw": "山﨑達枝（2020）：第4章被災した看護職・救援看護職のストレス，松井豊編著，看護職員と惨事ストレスとケア，62–74，朝倉書店，東京",
+     "authors": [
+      "山﨑達枝"
+     ],
+     "year": 2020,
+     "title": "第4章被災した看護職・救援看護職のストレス",
+     "journal": "看護職員と惨事ストレスとケア",
+     "volume": null,
+     "issue": null,
+     "pages": "62–74",
+     "doi": null
+    },
+    {
+     "raw": "Nishigami, A. (2019): Evaluation of the use of the “Natural Disaster Preparedness Scale for Hospital Nursing Departments” tool in Japan, Health Emerg. Disast. Nurs., 7(1), 1–8.",
+     "authors": [
+      "Nishigami, A."
+     ],
+     "year": 2019,
+     "title": "Evaluation of the use of the “Natural Disaster Preparedness Scale for Hospital Nursing Departments” tool in Japan",
+     "journal": "Health Emerg. Disast. Nurs.",
+     "volume": "7",
+     "issue": "1",
+     "pages": "1–8",
+     "doi": null
+    },
+    {
+     "raw": "Ochi, S., Kato, S., Kobayashi, K., et al. (2015): Disaster vulnerability of hospitals: A nationwide surveillance in Japan, Disaster Med. Public Health Prep., 9(6), 614–618.",
+     "authors": [
+      "Ochi, S.",
+      "Kato, S.",
+      "Kobayashi, K."
+     ],
+     "year": 2015,
+     "title": "Disaster vulnerability of hospitals: A nationwide surveillance in Japan",
+     "journal": "Disaster Med. Public Health Prep.",
+     "volume": "9",
+     "issue": "6",
+     "pages": "614–618",
+     "doi": null
+    },
+    {
+     "raw": "Öztekin, D. S., Larson, E. E., Akahoshi, M., et al. (2016): Japanese nurses’ perception of their preparedness for disasters: Quantitative survey research on one prefecture in Japan, Jpn J. Nurs. Sci., 13(3), 391–401.",
+     "authors": [
+      "Öztekin, D. S.",
+      "Larson, E. E.",
+      "Akahoshi, M."
+     ],
+     "year": 2016,
+     "title": "Japanese nurses’ perception of their preparedness for disasters: Quantitative survey research on one prefecture in Japan",
+     "journal": "Jpn J. Nurs. Sci.",
+     "volume": "13",
+     "issue": "3",
+     "pages": "391–401",
+     "doi": null
+    }
+   ]
+  },
+  "escalation": false,
+  "note": "p7:u7_9「文 献」下共 16 条，B 的 16 条与原文逐条对应且人名用字「山﨑達枝」(p7:u7_16) 与原文一致，A 作「山崎達枝」为错字。B 的顺序即原文文献序。小林健一(2012) 为分担研究報告書无刊名，B 记 journal=null 符合 §3#13「拆不出整条进 raw」，A 自造刊名「平成23年度厚生労働科学研究費補助金 分担研究報告書」无原文依据。"
+ },
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "zone": "B",
+  "field": "基金",
+  "verdict": "present",
+  "value": {
+   "funding": [
+    "公益社団法人JR西日本あんしん社会財団の平成 年度研究助成"
+   ]
+  },
+  "escalation": false,
+  "note": "p7:u7_3 謝辞「なお，本研究は公益社団法人JR西日本あんしん社会財団の平成 年度研究助成を受けて実施した」——A 逐字一致（该处 OCR 漏「29」）；B 补成「平成29年度」并把原文的「の」改成空格，不是原文子串。同块付記「JR西日本あんしん社会財団平成29 年度研究助成実績報告書」可佐证年份为平成 29 年度。"
+ },
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "zone": "B",
+  "field": "数据集",
+  "verdict": "present",
+  "value": {
+   "datasets": [
+    "病院データベース"
+   ]
+  },
+  "escalation": false,
+  "note": "p1:u1_8「研究者が過去に病院データベースから病院看護部対象の調査を行った経験（西上，2015）があり」——B 的值逐字命中；A 主张 absent_in_source 但未给出任何 page+uid 反证，按 §4.4 不成立。"
+ },
+ {
+  "doc": "02156_jjsre_23_3_23_KJ00001999161",
+  "zone": "A",
+  "field": "作者",
+  "verdict": "present",
+  "value": {
+   "authors": [
+    "西尾 渉",
+    "松岡 英仁",
+    "阪本 俊彦",
+    "原田 洋明",
+    "坪田 紀明"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_4「西尾 涉 ^{1}，松岡 英仁 ^{1}，阪本 俊彦 ^{1}，原田 洋明 ^{1}，坪田 紀明 ^{1}」，与该篇 C-17「肺摘除を回避した複雑気管支形成術症例の長期予後」(p0:u0_1) 及其抄録正文(p0:u0_6) 同属一篇。B 取的「中山 光男…」(p0:u0_3) 是同页邻篇 C-18 的作者。注：OCR 首字作「涉」(U+6D89)，A 录作「渉」为同一人名的字形差异，采纳 A。"
+ },
+ {
+  "doc": "02156_jjsre_23_3_23_KJ00001999161",
+  "zone": "A",
+  "field": "机构",
+  "verdict": "present",
+  "value": {
+   "affiliations": [
+    "兵庫県立成人病センター呼吸器外科"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_4 同一块内「^{1} 兵庫県立成人病センター呼吸器外科」属西尾等（C-17）；「^{1} 埼玉医科大学総合医療センター外科」(p0:u0_5) 属中山等（C-18），B 取错篇。"
+ },
+ {
+  "doc": "02156_jjsre_23_3_23_KJ00001999161",
+  "zone": "A",
+  "field": "期刊",
+  "verdict": "present",
+  "value": {
+   "journal": "気管支学",
+   "journal_en": "Japan Society for Bronchology"
+  },
+  "escalation": false,
+  "note": "p0:u0_0 页眉「Japan Society for Bronchology」是刊物的英文标识行（对应 §3#4 页眉刊名）；和文刊名见 p0:u0_2「気管支学第23巻第3号」。A 的 journal_en=null 漏此项，B 命中原文。"
+ },
+ {
+  "doc": "02156_jjsre_23_3_23_KJ00001999161",
+  "zone": "A",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": "【目的】肺部の大きな腫瘍が非担癌葉に浸潤し肺門部への気管支と脈管の確保が困難になると、一般的には肺摘除が選択される。しかし我々は、このような例に対しても複雑な形成術を行い、肺組織の温存をはかってきたのでその成績を報告する。【対象】1987年1月から2000年12月までに施行された原発性肺癌切除例1278例中、気管支形成術は159例（12.4%）で、このうち上記に相当する複雑気管支形成術症例の17例（A；右主気管支下葉支吻合6例，B；左主気管支一底区支吻合5例，C；左主気管支一上区支吻合6例，血管形成4例を含む）を対象とした。なお、同期間の肺摘除は54例（4.2%）であった。【結果】組織型と病期の内訳は，SQ15例，AD2例。IB期2例，IIA期1例，IIB期9例，IIIA期5例で、有意な術後合併症および術死はなかった。pN2であった2例は術後1年以内に再発死亡したが、IIB期症例に限ると、5生率は100%であり，PSも良好であった。【結論】複雑気管支形成術の術後経過は通常の気管支形成術と同様に順調であり，QOLや予後に悪影響を及ぼさなかった。本法による肺摘除の回避は、さまざまな重篤な合併症の発生を抑え、結果的に手術成績の向上に貢献した。非担癌葉に浸潤する肺門部N1,0肺癌には非担癌肺の一部を温存する術式が成立する。",
+   "abstract_en": null
+  },
+  "escalation": false,
+  "note": "p0:u0_6「【目的】…【結論】複雑気管支形成術の術後経過は通常の気管支形成術と同様に順調であり，QOLや予後に悪影響を及ぼさなかった。本法による肺摘除の回避は…非担癌葉に浸潤する肺門部N1,0肺癌には非担癌肺の一部を温存する術式が成立する。」B 完整覆盖到句末；A 止于「悪影響を及ぼさなかった。」漏掉【結論】后半两句。OCR 在「浸潤し部への」处脱「肺門」二字，B 补全后与同句「肺門部N1,0」自洽。"
+ },
+ {
+  "doc": "02156_jjsre_23_3_23_KJ00001999161",
+  "zone": "A",
+  "field": "正文",
+  "verdict": "present",
+  "value": {
+   "body_excerpt": "【目的】肺部の大きな腫瘍が非担癌葉に浸潤し肺門部への気管支と脈管の確保が困難になると、一般的には肺摘除が選択される。しかし我々は、このような例に対しても複雑な形成術を行い、肺組織の温存をはかってきたのでその成績を報告する。【対象】1987年1月から2000年12月までに施行された原発性肺癌切除例1278例中、気管支形成術は159例（12.4%）で、このうち上記に相当する複雑気管支形成術症例の17例（A；右主気管支下葉支吻合6例，B；左主気管支一底区支吻合5例，C；左主気管支一上区支吻合6例，血管形成4例を含む）を対象とした。なお、同期間の肺摘除は54例（4.2%）であった。【結果】組織型と病期の内訳は，SQ15例，AD2例。IB期2例，IIA期1例，IIB期9例，IIIA期5例で、有意な術後合併症および術死はなかった。pN2であった2例は術後1年以内に再発死亡したが、IIB期症例に限ると、5生率は100%であり，PSも良好であった。【結論】複雑気管支形成術の術後経過は通常の気管支形成術と同様に順調であり，QOLや予後に悪影響を及ぼさなかった。本法による肺摘除の回避は、さまざまな重篤な合併症の発生を抑え、結果的に手術成績の向上に貢献した。非担癌葉に浸潤する肺門部N1,0肺癌には非担癌肺の一部を温存する術式が成立する。"
+  },
+  "escalation": false,
+  "note": "该篇为 1 页一般演題抄録，正文即 p0:u0_6 的抄録本文（【目的】起至「術式が成立する。」止），全文不足 600 字不需截断。A 从摘句中段「一般的には肺摘除が選択される。」起、B 从「【結果】」起，都违反 §4.2「必须从字段真实起点」；此处按真实起点【目的】录。"
+ },
+ {
+  "doc": "01447_photogrst_74_6_74_290",
+  "zone": "B",
+  "field": "作者",
+  "verdict": "present",
+  "value": {
+   "authors": [
+    "Tadaaki TANI"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_5 署名行「Tadaaki TANI ^{*}」；「谷 忠昭」只出现在 p1:u1_0 的 {Page-header} running head，按 §3#1 页眉不计入署名区。B 命中原文，A 取的是页眉。"
+ },
+ {
+  "doc": "01447_photogrst_74_6_74_290",
+  "zone": "B",
+  "field": "页码",
+  "verdict": "present",
+  "value": {
+   "pages_range": "290–301"
+  },
+  "escalation": false,
+  "note": "p0:u0_1 页眉「日本写真学会誌 2011 年 74 巻 6 号：290–301」原文用 en dash；B 的「290-301」为半角连字符。"
+ },
+ {
+  "doc": "01447_photogrst_74_6_74_290",
+  "zone": "B",
+  "field": "关键词",
+  "verdict": "present",
+  "value": {
+   "keywords": [
+    "カラーフィルム",
+    "光吸収",
+    "光電変換",
+    "移動度",
+    "色素増感"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_7「キーワード：カラーフィルム，光吸収，光電変換，移動度，色素増感」，按 §4.1 逐条拆；B 把五个词连写成一条，第二条「color film, light absorption, …」是全角/半角逗号连写的英译，违反 §4.1 且本库无 keywords_en 字段可放。"
+ },
+ {
+  "doc": "01447_photogrst_74_6_74_290",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "^{1）2）}",
+    "^{2）}",
+    "^{3)4)}",
+    "^{5)6)}",
+    "^{7)}",
+    "^{8）}",
+    "^{9）}",
+    "^{10）11）}",
+    "^{12）13）}",
+    "^{14-18)}",
+    "^{19-22)}",
+    "^{20）21）}",
+    "^{22）31）}",
+    "^{23）24）}",
+    "^{25)}",
+    "^{26）}",
+    "^{27）}",
+    "^{28）}",
+    "^{29)30)}",
+    "^{35）}",
+    "^{37）}",
+    "^{38）}",
+    "^{42）}",
+    "^{57）58）}",
+    "^{63）}"
+   ]
+  },
+  "escalation": false,
+  "note": "原文上标簇：p0:u0_11「<sup>1）2）</sup>」、p1:u1_7「5)6)」「7)」「<sup>8）</sup>」、p2:u2_3「14-18)」「19-22)」，另有「<sup>20）21）</sup>」「<sup>22）31）</sup>」「<sup>57）58）</sup>」「<sup>63）</sup>」等。§4.3 规定 ^{…} 与上标为同一形态、值仍写原文形态，A 的 25 条与原文逐一对应；B 仅 10 条，缺 8）9）10）11）12）13）26）~38）等大半。"
+ },
+ {
+  "doc": "01275_pacjpa_74_0_74_2PM141",
+  "zone": "A",
+  "field": "关键词",
+  "verdict": "present",
+  "value": {
+   "keywords": [
+    "自我体験",
+    "レジリエンス",
+    "共感性"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_4「キーワード:自我体験、レジリエンス、共感性」，顿号分隔，按 §4.1 逐条拆成 3 条；B 连写成一条，违反 §4.1。"
+ },
+ {
+  "doc": "01275_pacjpa_74_0_74_2PM141",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "天谷(2005)",
+    "天谷(2008)",
+    "石毛・無藤，2006",
+    "杉浦(2001)",
+    "竹澤,2008",
+    "宮城,1990",
+    "酒井,2000"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_8「天谷(2005)」「(石毛・無藤，2006)」、p0:u0_12「(杉浦(2001)による…を改変)」「(竹澤,2008を改変)」、p0:u0_13「(宮城,1990,酒井,2000所収)」、p0:u0_17「天谷(2008)」。A 的 7 条全部逐字命中且未把「を改変」并入 span；B 漏「杉浦(2001)」并把 span 写成「竹澤,2008を改変」。"
+ },
+ {
+  "doc": "01819_hct_5_2_5_27",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "^{1}",
+    "^{2}",
+    "^{3,4}",
+    "^{5}",
+    "^{6}",
+    "^{7}",
+    "⁸",
+    "⁹",
+    "^{10}",
+    "^{11}",
+    "^{12}",
+    "$ ^{13} $",
+    "^{14}",
+    "$^{15}$",
+    "^{16}",
+    "^{17}",
+    "^{18}",
+    "^{19,22,23}",
+    "^{24}",
+    "^{25}",
+    "^{26}",
+    "^{27}",
+    "^{28}",
+    "^{29,30}",
+    "^{31}",
+    "^{32}",
+    "^{33}",
+    "^{34}",
+    "^{35}",
+    "^{36}",
+    "^{37}",
+    "^{38}",
+    "^{39}",
+    "^{40}",
+    "^{41}",
+    "^{42}",
+    "^{43}",
+    "^{44}",
+    "^{45}",
+    "^{46}",
+    "^{47}",
+    "^{48}",
+    "^{49}",
+    "^{50}",
+    "^{51}"
+   ]
+  },
+  "escalation": false,
+  "note": "正文编号密集，A 的 45 条覆盖 ^{1}~^{51}（含 ^{3,4}/^{19,22,23}/^{29,30} 等合并簇），并原样保留 OCR 的「⁸」「⁹」「$ ^{13} $」「$^{15}$」形态；B 只有 15 条，缺 ^{14} 及 ^{18} 以后全部，明显不全。"
+ },
+ {
+  "doc": "01819_hct_5_2_5_27",
+  "zone": "A",
+  "field": "参考文献",
+  "verdict": "present",
+  "value": {
+   "references": [
+    {
+     "raw": "1. Aversa F, Terenzi A, Tabilio A, et al. Full haplotype-mismatched hematopoietic stem-cell transplantation: a phase II study in patients with acute leukemia at high risk of relapse. J Clin Oncol. 2005; 23: 3447-3454.",
+     "authors": [
+      "Aversa F",
+      "Terenzi A",
+      "Tabilio A"
+     ],
+     "year": 2005,
+     "title": "Full haplotype-mismatched hematopoietic stem-cell transplantation: a phase II study in patients with acute leukemia at high risk of relapse",
+     "journal": "J Clin Oncol.",
+     "volume": "23",
+     "issue": null,
+     "pages": "3447-3454",
+     "doi": null
+    },
+    {
+     "raw": "2. Di Ianni M, Falzetti F, Carotti A, et al. Tregs prevent GVHD and promote immune reconstitution in HLA-haploidentical transplantation. Blood. 2011; 117: 3921-3928.",
+     "authors": [
+      "Di Ianni M",
+      "Falzetti F",
+      "Carotti A"
+     ],
+     "year": 2011,
+     "title": "Tregs prevent GVHD and promote immune reconstitution in HLA-haploidentical transplantation",
+     "journal": "Blood.",
+     "volume": "117",
+     "issue": null,
+     "pages": "3921-3928",
+     "doi": null
+    },
+    {
+     "raw": "3. Shiobara S, Nakao S, Ueda M, et al. Donor leukocyte infusion for Japanese patients with relapsed leukemia after allogeneic bone marrow transplantation: lower incidence of acute graft-versus-host disease and improved outcome. Bone Marrow Transplant. 2000; 26: 769-774.",
+     "authors": [
+      "Shiobara S",
+      "Nakao S",
+      "Ueda M"
+     ],
+     "year": 2000,
+     "title": "Donor leukocyte infusion for Japanese patients with relapsed leukemia after allogeneic bone marrow transplantation: lower incidence of acute graft-versus-host disease and improved outcome",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "26",
+     "issue": null,
+     "pages": "769-774",
+     "doi": null
+    },
+    {
+     "raw": "4. Papadopoulos EB, Ladanyi M, Emanuel D, et al. Infusions of donor leukocytes to treat Epstein-Barr virus-associated lymphoproliferative disorders after allogeneic bone marrow transplantation. N Engl J Med. 1994; 330: 1185-1191.",
+     "authors": [
+      "Papadopoulos EB",
+      "Ladanyi M",
+      "Emanuel D"
+     ],
+     "year": 1994,
+     "title": "Infusions of donor leukocytes to treat Epstein-Barr virus-associated lymphoproliferative disorders after allogeneic bone marrow transplantation",
+     "journal": "N Engl J Med.",
+     "volume": "330",
+     "issue": null,
+     "pages": "1185-1191",
+     "doi": null
+    },
+    {
+     "raw": "5. Leen AM, Myers GD, Sili U, et al. Monoculture-derived T lymphocytes specific for multiple viruses expand and produce clinically relevant effects in immunocompromised individuals. Nat Med. 2006; 12: 1160-1166.",
+     "authors": [
+      "Leen AM",
+      "Myers GD",
+      "Sili U"
+     ],
+     "year": 2006,
+     "title": "Monoculture-derived T lymphocytes specific for multiple viruses expand and produce clinically relevant effects in immunocompromised individuals",
+     "journal": "Nat Med.",
+     "volume": "12",
+     "issue": null,
+     "pages": "1160-1166",
+     "doi": null
+    },
+    {
+     "raw": "6. Pittenger MF, Mackay AM, Beck SC, et al. Multilineage potential of adult human mesenchymal stem cells. Science. 1999; 284: 143-147.",
+     "authors": [
+      "Pittenger MF",
+      "Mackay AM",
+      "Beck SC"
+     ],
+     "year": 1999,
+     "title": "Multilineage potential of adult human mesenchymal stem cells",
+     "journal": "Science.",
+     "volume": "284",
+     "issue": null,
+     "pages": "143-147",
+     "doi": null
+    },
+    {
+     "raw": "7. Horwitz EM, Le Blanc K, Dominici M, et al. International Society for Cellular Therapy. Clarification of the nomenclature for MSC: The International Society for Cellular Therapy position statement. Cytotherapy. 2005; 7: 393-395.",
+     "authors": [
+      "Horwitz EM",
+      "Le Blanc K",
+      "Dominici M"
+     ],
+     "year": 2005,
+     "title": "Clarification of the nomenclature for MSC: The International Society for Cellular Therapy position statement",
+     "journal": "Cytotherapy.",
+     "volume": "7",
+     "issue": null,
+     "pages": "393-395",
+     "doi": null
+    },
+    {
+     "raw": "8. Dominici M, Le Blanc K, Mueller I, et al. Minimal criteria for defining multipotent mesenchymal stromal cells. The International Society for Cellular Therapy position statement. Cytotherapy. 2006; 8: 315-317.",
+     "authors": [
+      "Dominici M",
+      "Le Blanc K",
+      "Mueller I"
+     ],
+     "year": 2006,
+     "title": "Minimal criteria for defining multipotent mesenchymal stromal cells. The International Society for Cellular Therapy position statement",
+     "journal": "Cytotherapy.",
+     "volume": "8",
+     "issue": null,
+     "pages": "315-317",
+     "doi": null
+    },
+    {
+     "raw": "9. Uccelli A, Moretta L, Pistoia V. Mesenchymal stem cells in health and disease. Nat Rev Immunol. 2008; 8: 726-736.",
+     "authors": [
+      "Uccelli A",
+      "Moretta L",
+      "Pistoia V"
+     ],
+     "year": 2008,
+     "title": "Mesenchymal stem cells in health and disease",
+     "journal": "Nat Rev Immunol.",
+     "volume": "8",
+     "issue": null,
+     "pages": "726-736",
+     "doi": null
+    },
+    {
+     "raw": "10. Rasmusson I, Ringdén O, Sundberg B, et al. Mesenchymal stem cells inhibit the formation of cytotoxic T lymphocytes, but not activated cytotoxic T lymphocytes or natural killer cells. Transplantation. 2003; 76: 1208-1213.",
+     "authors": [
+      "Rasmusson I",
+      "Ringdén O",
+      "Sundberg B"
+     ],
+     "year": 2003,
+     "title": "Mesenchymal stem cells inhibit the formation of cytotoxic T lymphocytes, but not activated cytotoxic T lymphocytes or natural killer cells",
+     "journal": "Transplantation.",
+     "volume": "76",
+     "issue": null,
+     "pages": "1208-1213",
+     "doi": null
+    },
+    {
+     "raw": "11. Le Blanc K, Rasmusson I, Sundberg B, et al. Treatment of severe acute graft-versus-host disease with third party haploidentical mesenchymal stem cells. Lancet. 2004; 363: 1439-1441.",
+     "authors": [
+      "Le Blanc K",
+      "Rasmusson I",
+      "Sundberg B"
+     ],
+     "year": 2004,
+     "title": "Treatment of severe acute graft-versus-host disease with third party haploidentical mesenchymal stem cells",
+     "journal": "Lancet.",
+     "volume": "363",
+     "issue": null,
+     "pages": "1439-1441",
+     "doi": null
+    },
+    {
+     "raw": "12. Ringdén O, Uzunel M, Rasmusson I, et al. Mesenchymal stem cells for treatment of therapy-resistant graft-versus-host disease. Transplantation. 2006; 81: 1390-1397.",
+     "authors": [
+      "Ringdén O",
+      "Uzunel M",
+      "Rasmusson I"
+     ],
+     "year": 2006,
+     "title": "Mesenchymal stem cells for treatment of therapy-resistant graft-versus-host disease",
+     "journal": "Transplantation.",
+     "volume": "81",
+     "issue": null,
+     "pages": "1390-1397",
+     "doi": null
+    },
+    {
+     "raw": "13. Kebriaei P, Isola L, Bahceci E, et al. Adult human mesenchymal stem cells added to corticosteroid therapy for the treatment of acute graft-versus-host disease. Biol Blood Marrow Transplant. 2009; 15: 804-811.",
+     "authors": [
+      "Kebriaei P",
+      "Isola L",
+      "Bahceci E"
+     ],
+     "year": 2009,
+     "title": "Adult human mesenchymal stem cells added to corticosteroid therapy for the treatment of acute graft-versus-host disease",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "15",
+     "issue": null,
+     "pages": "804-811",
+     "doi": null
+    },
+    {
+     "raw": "14. Martin PJ, Uberti JP, Soiffer RJ, et al. Prochymal improves response rates in patients with steroid-refractory acute graft versus host disease (SR-GVHD) involving the liver and gut: results of a randomized, placebo-controlled, multicenter phase III trial in GVHD. [abstract] Biol Blood Marrow Transplant. 2010; 16: S169-S170.",
+     "authors": [
+      "Martin PJ",
+      "Uberti JP",
+      "Soiffer RJ"
+     ],
+     "year": 2010,
+     "title": "Prochymal improves response rates in patients with steroid-refractory acute graft versus host disease (SR-GVHD) involving the liver and gut: results of a randomized, placebo-controlled, multicenter phase III trial in GVHD",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "16",
+     "issue": null,
+     "pages": "S169-S170",
+     "doi": null
+    },
+    {
+     "raw": "15. Maziarz RT, Devos T, Bachier CR, et al. Single and multiple dose MultiStem (multipotent adult progenitor cell) therapy prophylaxis of acute graft-versus-host disease in myeloablative allogeneic hematopoietic cell transplantation: a phase 1 trial. Biol Blood Marrow Transplant. 2015; 21: 720-728.",
+     "authors": [
+      "Maziarz RT",
+      "Devos T",
+      "Bachier CR"
+     ],
+     "year": 2015,
+     "title": "Single and multiple dose MultiStem (multipotent adult progenitor cell) therapy prophylaxis of acute graft-versus-host disease in myeloablative allogeneic hematopoietic cell transplantation: a phase 1 trial",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "21",
+     "issue": null,
+     "pages": "720-728",
+     "doi": null
+    },
+    {
+     "raw": "16. Muroi K, Miyamura K, Ohashi K, et al. Unrelated allogeneic bone marrow-derived mesenchymal stem cells for steroid-refractory acute graft-versus-host disease: a phase I / II study. Int J Hematol. 2013; 98: 206-213.",
+     "authors": [
+      "Muroi K",
+      "Miyamura K",
+      "Ohashi K"
+     ],
+     "year": 2013,
+     "title": "Unrelated allogeneic bone marrow-derived mesenchymal stem cells for steroid-refractory acute graft-versus-host disease: a phase I / II study",
+     "journal": "Int J Hematol.",
+     "volume": "98",
+     "issue": null,
+     "pages": "206-213",
+     "doi": null
+    },
+    {
+     "raw": "17. Muroi K, Miyamura K, Okada M, et al. Bone marrow-derived mesenchymal stem cells (JR-031) for steroid-refractory grade III or IV acute graft-versus-host disease: a phase II / III study. Int J Hematol. 2016; 103: 243-250.",
+     "authors": [
+      "Muroi K",
+      "Miyamura K",
+      "Okada M"
+     ],
+     "year": 2016,
+     "title": "Bone marrow-derived mesenchymal stem cells (JR-031) for steroid-refractory grade III or IV acute graft-versus-host disease: a phase II / III study",
+     "journal": "Int J Hematol.",
+     "volume": "103",
+     "issue": null,
+     "pages": "243-250",
+     "doi": null
+    },
+    {
+     "raw": "18. Le Blanc K, Frassoni F, Ball L, et al. Mesenchymal stem cells for treatment of steroid-resistant, severe, acute graft-versus-host disease: a phase II study. Lancet. 2008; 371: 1579-1586.",
+     "authors": [
+      "Le Blanc K",
+      "Frassoni F",
+      "Ball L"
+     ],
+     "year": 2008,
+     "title": "Mesenchymal stem cells for treatment of steroid-resistant, severe, acute graft-versus-host disease: a phase II study",
+     "journal": "Lancet.",
+     "volume": "371",
+     "issue": null,
+     "pages": "1579-1586",
+     "doi": null
+    },
+    {
+     "raw": "19. von Bonin M, Stölzel F, Goedecke A, et al. Treatment of refractory acute GVHD with third-party MSC expanded in platelet lysate-containing medium. Bone Marrow Transplant. 2009; 43:245-251.",
+     "authors": [
+      "von Bonin M",
+      "Stölzel F",
+      "Goedecke A"
+     ],
+     "year": 2009,
+     "title": "Treatment of refractory acute GVHD with third-party MSC expanded in platelet lysate-containing medium",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "43",
+     "issue": null,
+     "pages": "245-251",
+     "doi": null
+    },
+    {
+     "raw": "20. Prasad VK, Lucas KG, Kleiner GI, et al. Efficacy and safety of ex vivo cultured adult human mesenchymal stem cells (Prochymal) in pediatric patients with severe refractory acute graft-versus-host disease in a compassionate use study. Biol Blood Marrow Transplant. 2011; 17: 534-541.",
+     "authors": [
+      "Prasad VK",
+      "Lucas KG",
+      "Kleiner GI"
+     ],
+     "year": 2011,
+     "title": "Efficacy and safety of ex vivo cultured adult human mesenchymal stem cells (Prochymal) in pediatric patients with severe refractory acute graft-versus-host disease in a compassionate use study",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "17",
+     "issue": null,
+     "pages": "534-541",
+     "doi": null
+    },
+    {
+     "raw": "21. Ball LM, Bernardo ME, Roelofs H, et al. Multiple infusions of mesenchymal stromal cells induce sustained remission in children with steroid-refractory, grade III-IV acute graft-versus-host disease. Br J Haematol. 2013; 163: 501-509.",
+     "authors": [
+      "Ball LM",
+      "Bernardo ME",
+      "Roelofs H"
+     ],
+     "year": 2013,
+     "title": "Multiple infusions of mesenchymal stromal cells induce sustained remission in children with steroid-refractory, grade III-IV acute graft-versus-host disease",
+     "journal": "Br J Haematol.",
+     "volume": "163",
+     "issue": null,
+     "pages": "501-509",
+     "doi": null
+    },
+    {
+     "raw": "22. Introna M, Lucchini G, Dander E, et al. Treatment of graft versus host disease with mesenchymal stromal cells: a phase I study on 40 adult and pediatric patients. Biol Blood Marrow Transplant. 2014; 20: 375-381.",
+     "authors": [
+      "Introna M",
+      "Lucchini G",
+      "Dander E"
+     ],
+     "year": 2014,
+     "title": "Treatment of graft versus host disease with mesenchymal stromal cells: a phase I study on 40 adult and pediatric patients",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "20",
+     "issue": null,
+     "pages": "375-381",
+     "doi": null
+    },
+    {
+     "raw": "23. Sánchez-Guijo F, Caballero-Velázquez T, López-Villar O, et al. Sequential third-party mesenchymal stromal cell therapy for refractory acute graft-versus-host disease. Biol Blood Marrow Transplant. 2014; 20: 1580-1585.",
+     "authors": [
+      "Sánchez-Guijo F",
+      "Caballero-Velázquez T",
+      "López-Villar O"
+     ],
+     "year": 2014,
+     "title": "Sequential third-party mesenchymal stromal cell therapy for refractory acute graft-versus-host disease",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "20",
+     "issue": null,
+     "pages": "1580-1585",
+     "doi": null
+    },
+    {
+     "raw": "24. Fang B, Song YP, Liao LM, et al. Treatment of severe therapy-resistant acute graft-versus-host disease with human adipose tissue-derived mesenchymal stem cells. Bone Marrow Transplant. 2006; 38: 389-390.",
+     "authors": [
+      "Fang B",
+      "Song YP",
+      "Liao LM"
+     ],
+     "year": 2006,
+     "title": "Treatment of severe therapy-resistant acute graft-versus-host disease with human adipose tissue-derived mesenchymal stem cells",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "38",
+     "issue": null,
+     "pages": "389-390",
+     "doi": null
+    },
+    {
+     "raw": "25. von Bahr L, Sundberg B, Lönnies L, et al. Long-term complications, immunologic effects, and role of passage for outcome in mesenchymal stromal cell therapy. Biol Blood Marrow Transplant. 2012; 18: 557-564.",
+     "authors": [
+      "von Bahr L",
+      "Sundberg B",
+      "Lönnies L"
+     ],
+     "year": 2012,
+     "title": "Long-term complications, immunologic effects, and role of passage for outcome in mesenchymal stromal cell therapy",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "18",
+     "issue": null,
+     "pages": "557-564",
+     "doi": null
+    },
+    {
+     "raw": "26. Forslów U, Blennow O, LeBlanc K, et al. Treatment with mesenchymal stromal cells is a risk factor for pneumonia-related death after allogeneic hematopoietic stem cell transplantation. Eur J Haematol. 2012; 89: 220-227.",
+     "authors": [
+      "Forslów U",
+      "Blennow O",
+      "LeBlanc K"
+     ],
+     "year": 2012,
+     "title": "Treatment with mesenchymal stromal cells is a risk factor for pneumonia-related death after allogeneic hematopoietic stem cell transplantation",
+     "journal": "Eur J Haematol.",
+     "volume": "89",
+     "issue": null,
+     "pages": "220-227",
+     "doi": null
+    },
+    {
+     "raw": "27. Remberger M, Ringdén O. Treatment of severe acute graft-versus-host disease with mesenchymal stromal cells: a comparison with non-MSC treated patients. Int J Hematol. 2012;96:822-824.",
+     "authors": [
+      "Remberger M",
+      "Ringdén O"
+     ],
+     "year": 2012,
+     "title": "Treatment of severe acute graft-versus-host disease with mesenchymal stromal cells: a comparison with non-MSC treated patients",
+     "journal": "Int J Hematol.",
+     "volume": "96",
+     "issue": null,
+     "pages": "822-824",
+     "doi": null
+    },
+    {
+     "raw": "28. Karlsson H, Samarasinghe S, Ball LM, et al. Mesenchymal stem cells exert differential effects on alloantigen and virus-specific T-cell responses. Blood. 2008; 112: 532-541.",
+     "authors": [
+      "Karlsson H",
+      "Samarasinghe S",
+      "Ball LM"
+     ],
+     "year": 2008,
+     "title": "Mesenchymal stem cells exert differential effects on alloantigen and virus-specific T-cell responses",
+     "journal": "Blood.",
+     "volume": "112",
+     "issue": null,
+     "pages": "532-541",
+     "doi": null
+    },
+    {
+     "raw": "29. Weng JY, Du X, Geng SX, et al. Mesenchymal stem cell as salvage treatment for refractory chronic GVHD. Bone Marrow Transplant. 2010; 45: 1732-1740.",
+     "authors": [
+      "Weng JY",
+      "Du X",
+      "Geng SX"
+     ],
+     "year": 2010,
+     "title": "Mesenchymal stem cell as salvage treatment for refractory chronic GVHD",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "45",
+     "issue": null,
+     "pages": "1732-1740",
+     "doi": null
+    },
+    {
+     "raw": "30. Zhou H, Guo M, Bian C, et al. Efficacy of bone marrow-derived mesenchymal stem cells in the treatment of sclerodermatous chronic graft-versus-host disease: clinical report. Biol Blood Marrow Transplant. 2010; 16: 403-412.",
+     "authors": [
+      "Zhou H",
+      "Guo M",
+      "Bian C"
+     ],
+     "year": 2010,
+     "title": "Efficacy of bone marrow-derived mesenchymal stem cells in the treatment of sclerodermatous chronic graft-versus-host disease: clinical report",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "16",
+     "issue": null,
+     "pages": "403-412",
+     "doi": null
+    },
+    {
+     "raw": "31. Lazarus HM, Koc ON, Devine SM, et al. Cotransplantation of HLA-identical sibling culture-expanded mesenchymal stem cells and hematopoietic stem cells in hematologic malignancy patients. Biol Blood Marrow Transplant. 2005; 11: 389-398.",
+     "authors": [
+      "Lazarus HM",
+      "Koc ON",
+      "Devine SM"
+     ],
+     "year": 2005,
+     "title": "Cotransplantation of HLA-identical sibling culture-expanded mesenchymal stem cells and hematopoietic stem cells in hematologic malignancy patients",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "11",
+     "issue": null,
+     "pages": "389-398",
+     "doi": null
+    },
+    {
+     "raw": "32. Ball LM, Bernardo ME, Roelofs H, et al. Cotransplantation of ex vivo expanded mesenchymal stem cells accelerates lymphocyte recovery and may reduce the risk of graft failure in haploidentical hematopoietic stem-cell transplantation. Blood. 2007; 110: 2764-2767.",
+     "authors": [
+      "Ball LM",
+      "Bernardo ME",
+      "Roelofs H"
+     ],
+     "year": 2007,
+     "title": "Cotransplantation of ex vivo expanded mesenchymal stem cells accelerates lymphocyte recovery and may reduce the risk of graft failure in haploidentical hematopoietic stem-cell transplantation",
+     "journal": "Blood.",
+     "volume": "110",
+     "issue": null,
+     "pages": "2764-2767",
+     "doi": null
+    },
+    {
+     "raw": "33. Ning H, Yang F, Jiang M, et al. The correlation between cotransplantation of mesenchymal stem cells and higher recurrence rate in hematologic malignancy patients: outcome of a pilot clinical study. Leukemia. 2008; 22: 593-599.",
+     "authors": [
+      "Ning H",
+      "Yang F",
+      "Jiang M"
+     ],
+     "year": 2008,
+     "title": "The correlation between cotransplantation of mesenchymal stem cells and higher recurrence rate in hematologic malignancy patients: outcome of a pilot clinical study",
+     "journal": "Leukemia.",
+     "volume": "22",
+     "issue": null,
+     "pages": "593-599",
+     "doi": null
+    },
+    {
+     "raw": "34. Guo M, Sun Z, Sun QY, et al. A modified haploidentical non-myeloablative transplantation without T cell depletion for high-risk acute leukemia: successful engraftment and mild GVHD. Biol Blood Marrow Transplant. 2009; 15: 930-937.",
+     "authors": [
+      "Guo M",
+      "Sun Z",
+      "Sun QY"
+     ],
+     "year": 2009,
+     "title": "A modified haploidentical non-myeloablative transplantation without T cell depletion for high-risk acute leukemia: successful engraftment and mild GVHD",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "15",
+     "issue": null,
+     "pages": "930-937",
+     "doi": null
+    },
+    {
+     "raw": "35. Baron F, Lechanteur C, Willems E, et al. Cotransplantation of mesenchymal stem cells might prevent death from graft-versus-host disease (GVHD) without abrogating graft-versus-tumor effects after HLA-mismatched allogeneic transplantation following nonmyeloablative conditioning. Biol Blood Marrow Transplant. 2010; 16: 838-847.",
+     "authors": [
+      "Baron F",
+      "Lechanteur C",
+      "Willems E"
+     ],
+     "year": 2010,
+     "title": "Cotransplantation of mesenchymal stem cells might prevent death from graft-versus-host disease (GVHD) without abrogating graft-versus-tumor effects after HLA-mismatched allogeneic transplantation following nonmyeloablative conditioning",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "16",
+     "issue": null,
+     "pages": "838-847",
+     "doi": null
+    },
+    {
+     "raw": "36. Zhang X, Li JY, Cao K, et al. Cotransplantation of HLA-identical mesenchymal stem cells and hematopoietic stem cells in Chinese patients with hematologic diseases. Int J Lab Hematol. 2010; 32: 256-264.",
+     "authors": [
+      "Zhang X",
+      "Li JY",
+      "Cao K"
+     ],
+     "year": 2010,
+     "title": "Cotransplantation of HLA-identical mesenchymal stem cells and hematopoietic stem cells in Chinese patients with hematologic diseases",
+     "journal": "Int J Lab Hematol.",
+     "volume": "32",
+     "issue": null,
+     "pages": "256-264",
+     "doi": null
+    },
+    {
+     "raw": "37. Liu K, Chen Y, Zeng Y, et al. Coinfusion of mesenchymal stromal cells facilitates platelet recovery without increasing leukemia recurrence in haploidentical hematopoietic stem cell transplantation: a randomized, controlled clinical study. Stem Cells Dev. 2011; 20: 1679-1685.",
+     "authors": [
+      "Liu K",
+      "Chen Y",
+      "Zeng Y"
+     ],
+     "year": 2011,
+     "title": "Coinfusion of mesenchymal stromal cells facilitates platelet recovery without increasing leukemia recurrence in haploidentical hematopoietic stem cell transplantation: a randomized, controlled clinical study",
+     "journal": "Stem Cells Dev.",
+     "volume": "20",
+     "issue": null,
+     "pages": "1679-1685",
+     "doi": null
+    },
+    {
+     "raw": "38. Wu Y, Wang Z, Cao Y, et al. Cotransplantation of haploidentical hematopoietic and umbilical cord mesenchymal stem cells with a myeloablative regimen for refractory/relapsed hematologic malignancy. Ann Hematol. 2013; 92: 1675-1684.",
+     "authors": [
+      "Wu Y",
+      "Wang Z",
+      "Cao Y"
+     ],
+     "year": 2013,
+     "title": "Cotransplantation of haploidentical hematopoietic and umbilical cord mesenchymal stem cells with a myeloablative regimen for refractory/relapsed hematologic malignancy",
+     "journal": "Ann Hematol.",
+     "volume": "92",
+     "issue": null,
+     "pages": "1675-1684",
+     "doi": null
+    },
+    {
+     "raw": "39. Li XH, Gao CJ, Da WM, et al. Reduced intensity conditioning, combined transplantation of haploidentical hematopoietic stem cells and mesenchymal stem cells in patients with severe aplastic anemia. PLoS One. 2014; 9: e89666.",
+     "authors": [
+      "Li XH",
+      "Gao CJ",
+      "Da WM"
+     ],
+     "year": 2014,
+     "title": "Reduced intensity conditioning, combined transplantation of haploidentical hematopoietic stem cells and mesenchymal stem cells in patients with severe aplastic anemia",
+     "journal": "PLoS One.",
+     "volume": "9",
+     "issue": null,
+     "pages": "e89666",
+     "doi": null
+    },
+    {
+     "raw": "40. Wu Y, Cao Y, Li X, et al. Cotransplantation of haploidentical hematopoietic and umbilical cord mesenchymal stem cells for severe aplastic anemia: successful engraftment and mild GVHD. Stem Cell Res. 2014; 12: 132-138.",
+     "authors": [
+      "Wu Y",
+      "Cao Y",
+      "Li X"
+     ],
+     "year": 2014,
+     "title": "Cotransplantation of haploidentical hematopoietic and umbilical cord mesenchymal stem cells for severe aplastic anemia: successful engraftment and mild GVHD",
+     "journal": "Stem Cell Res.",
+     "volume": "12",
+     "issue": null,
+     "pages": "132-138",
+     "doi": null
+    },
+    {
+     "raw": "41. Koç ON, Gerson SL, Cooper BW, et al. Rapid hematopoietic recovery after coinfusion of autologous-blood stem cells and culture-expanded marrow mesenchymal stem cells in advanced breast cancer patients receiving high-dose chemotherapy. J Clin Oncol. 2000; 18: 307-316.",
+     "authors": [
+      "Koç ON",
+      "Gerson SL",
+      "Cooper BW"
+     ],
+     "year": 2000,
+     "title": "Rapid hematopoietic recovery after coinfusion of autologous-blood stem cells and culture-expanded marrow mesenchymal stem cells in advanced breast cancer patients receiving high-dose chemotherapy",
+     "journal": "J Clin Oncol.",
+     "volume": "18",
+     "issue": null,
+     "pages": "307-316",
+     "doi": null
+    },
+    {
+     "raw": "42. Moermans C, Lechanteur C, Baudoux E, et al. Impact of cotransplantation of mesenchymal stem cells on lung function after unrelated allogeneic hematopoietic stem cell transplantation following non-myeloablative conditioning. Transplantation. 2014; 98: 348-353.",
+     "authors": [
+      "Moermans C",
+      "Lechanteur C",
+      "Baudoux E"
+     ],
+     "year": 2014,
+     "title": "Impact of cotransplantation of mesenchymal stem cells on lung function after unrelated allogeneic hematopoietic stem cell transplantation following non-myeloablative conditioning",
+     "journal": "Transplantation.",
+     "volume": "98",
+     "issue": null,
+     "pages": "348-353",
+     "doi": null
+    },
+    {
+     "raw": "43. Macmillan ML, Blazar BR, DeFor TE, Wagner JE. Transplantation of ex-vivo culture-expanded parental haploidentical mesenchymal stem cells to promote engraftment in pediatric recipients of unrelated donor umbilical cord blood: results of a phase I - II clinical trial. Bone Marrow Transplant. 2009; 43: 447-454.",
+     "authors": [
+      "Macmillan ML",
+      "Blazar BR",
+      "DeFor TE",
+      "Wagner JE"
+     ],
+     "year": 2009,
+     "title": "Transplantation of ex-vivo culture-expanded parental haploidentical mesenchymal stem cells to promote engraftment in pediatric recipients of unrelated donor umbilical cord blood: results of a phase I - II clinical trial",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "43",
+     "issue": null,
+     "pages": "447-454",
+     "doi": null
+    },
+    {
+     "raw": "44. Bernardo ME, Ball LM, Cometa AM, et al. Co-infusion of ex vivo-expanded, parental MSCs prevents life-threatening acute GVHD, but does not reduce the risk of graft failure in pediatric patients undergoing allogeneic umbilical cord blood transplantation. Bone Marrow Transplant. 2011; 46: 200-207.",
+     "authors": [
+      "Bernardo ME",
+      "Ball LM",
+      "Cometa AM"
+     ],
+     "year": 2011,
+     "title": "Co-infusion of ex vivo-expanded, parental MSCs prevents life-threatening acute GVHD, but does not reduce the risk of graft failure in pediatric patients undergoing allogeneic umbilical cord blood transplantation",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "46",
+     "issue": null,
+     "pages": "200-207",
+     "doi": null
+    },
+    {
+     "raw": "45. Lee SH, Lee MW, Yoo KH, et al. Co-transplantation of third-party umbilical cord blood-derived MSCs promotes engraftment in children undergoing unrelated umbilical cord blood transplantation. Bone Marrow Transplant. 2013; 48: 1040-1045.",
+     "authors": [
+      "Lee SH",
+      "Lee MW",
+      "Yoo KH"
+     ],
+     "year": 2013,
+     "title": "Co-transplantation of third-party umbilical cord blood-derived MSCs promotes engraftment in children undergoing unrelated umbilical cord blood transplantation",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "48",
+     "issue": null,
+     "pages": "1040-1045",
+     "doi": null
+    },
+    {
+     "raw": "46. Wu KH, Sheu JN, Wu HP, et al. Cotransplantation of umbilical cord-derived mesenchymal stem cells promote hematopoietic engraftment in cord blood transplantation: a pilot study. Transplantation. 2013; 95: 773-777.",
+     "authors": [
+      "Wu KH",
+      "Sheu JN",
+      "Wu HP"
+     ],
+     "year": 2013,
+     "title": "Cotransplantation of umbilical cord-derived mesenchymal stem cells promote hematopoietic engraftment in cord blood transplantation: a pilot study",
+     "journal": "Transplantation.",
+     "volume": "95",
+     "issue": null,
+     "pages": "773-777",
+     "doi": null
+    },
+    {
+     "raw": "47. de Lima M, McNiece I, Robinson SN, et al. Cord-blood engraftment with ex vivo mesenchymal-cell coculture. N Engl J Med. 2012; 367: 2305-2315.",
+     "authors": [
+      "de Lima M",
+      "McNiece I",
+      "Robinson SN"
+     ],
+     "year": 2012,
+     "title": "Cord-blood engraftment with ex vivo mesenchymal-cell coculture",
+     "journal": "N Engl J Med.",
+     "volume": "367",
+     "issue": null,
+     "pages": "2305-2315",
+     "doi": null
+    },
+    {
+     "raw": "48. Liu X, Wu M, Peng Y, et al. Improvement in poor graft function after allogeneic hematopoietic stem cell transplantation upon administration of mesenchymal stem cells from third-party donors: a pilot prospective study. Cell Transplant. 2014; 23: 1087-1098.",
+     "authors": [
+      "Liu X",
+      "Wu M",
+      "Peng Y"
+     ],
+     "year": 2014,
+     "title": "Improvement in poor graft function after allogeneic hematopoietic stem cell transplantation upon administration of mesenchymal stem cells from third-party donors: a pilot prospective study",
+     "journal": "Cell Transplant.",
+     "volume": "23",
+     "issue": null,
+     "pages": "1087-1098",
+     "doi": null
+    },
+    {
+     "raw": "49. Xiong YY, Fan Q, Huang F, et al. Mesenchymal stem cells versus mesenchymal stem cells combined with cord blood for engraftment failure after autologous hematopoietic stem cell transplantation: a pilot prospective, open-label, randomized trial. Biol Blood Marrow Transplant. 2014; 20: 236-242.",
+     "authors": [
+      "Xiong YY",
+      "Fan Q",
+      "Huang F"
+     ],
+     "year": 2014,
+     "title": "Mesenchymal stem cells versus mesenchymal stem cells combined with cord blood for engraftment failure after autologous hematopoietic stem cell transplantation: a pilot prospective, open-label, randomized trial",
+     "journal": "Biol Blood Marrow Transplant.",
+     "volume": "20",
+     "issue": null,
+     "pages": "236-242",
+     "doi": null
+    },
+    {
+     "raw": "50. Bernardo ME, Pagliara D, Locatelli F. Mesenchymal stromal cell therapy: a revolution in Regenerative Medicine? Bone Marrow Transplant. 2012; 47: 164-171.",
+     "authors": [
+      "Bernardo ME",
+      "Pagliara D",
+      "Locatelli F"
+     ],
+     "year": 2012,
+     "title": "Mesenchymal stromal cell therapy: a revolution in Regenerative Medicine?",
+     "journal": "Bone Marrow Transplant.",
+     "volume": "47",
+     "issue": null,
+     "pages": "164-171",
+     "doi": null
+    },
+    {
+     "raw": "51. Reinisch A, Etchart N, Thomas D, et al. Epigenetic and in vivo comparison of diverse MSC sources reveals an endochondral signature for human hematopoietic niche formation. Blood. 2015; 125: 249-260.",
+     "authors": [
+      "Reinisch A",
+      "Etchart N",
+      "Thomas D"
+     ],
+     "year": 2015,
+     "title": "Epigenetic and in vivo comparison of diverse MSC sources reveals an endochondral signature for human hematopoietic niche formation",
+     "journal": "Blood.",
+     "volume": "125",
+     "issue": null,
+     "pages": "249-260",
+     "doi": null
+    }
+   ]
+  },
+  "escalation": false,
+  "note": "p4:u4_16 起「1. Aversa F, Terenzi A, Tabilio A, et al. … J Clin Oncol. 2005; 23: 3447-3454.」至 p6 共 51 条，A/B 的 raw 逐条相同。差异仅在两端：journal 是否保留原文「Blood.」「J Clin Oncol.」的句点（原文即带句点，A 原样保留），authors 是否把原文省略标记「et al.」当成人名（§3#2 标记不是名字，A 不收录）。按原文原样取 A。"
+ },
+ {
+  "doc": "01372_jscejsp_71_1_71_32",
+  "zone": "B",
+  "field": "机构",
+  "verdict": "present",
+  "value": {
+   "affiliations": [
+    "神戸大学大学院 工学研究科 博士課程後期課程",
+    "神戸大学 都市安全研究センター",
+    "近畿大学理学部・総合理工学研究科"
+   ]
+  },
+  "escalation": false,
+  "note": "p0:u0_2「1学生会員 神戸大学大学院 工学研究科 博士課程後期課程」「2フェロー 神戸大学教授 都市安全研究センター」「3正会員 近畿大学准教授 近畿大学理学部・総合理工学研究科」；「学生会員/フェロー/正会員」及职衔「教授/准教授」是标记不是机构名（§3#3 同类），A 剥除后为机构名，B 把职衔并进了机构名。"
+ },
+ {
+  "doc": "01372_jscejsp_71_1_71_32",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": {
+   "citation_spans": [
+    "^{1)}",
+    "^{2),3),4),5)}",
+    "^{6),7),8)}",
+    "^{9)}",
+    "^{10)}",
+    "^{11)}",
+    "^{12)}",
+    "^{13),14)}",
+    "^{15)}",
+    "^{16)}",
+    "^{17)}",
+    "^{18),19),20)}",
+    "^{21)}",
+    "^{22),23),24),25),26)}",
+    "^{27),28)}",
+    "^{29),30),31)}",
+    "^{32)}",
+    "^{33),34)}",
+    "^{35),36)}",
+    "^{37)}",
+    "^{38)}",
+    "^{39),40)}"
+   ]
+  },
+  "escalation": false,
+  "note": "原文相邻上标成簇：p0:u0_6「<sup>2),</sup> <sup>3),</sup> <sup>4),</sup> <sup>5)</sup>」「<sup>6),</sup> <sup>7),</sup> <sup>8)</sup>」、p1:u1_7「22), 23), 24), 25), 26)」「29),30),31)」「35), 36)」、p1:u1_9「各機関での検討会 181, 19, 20」。A 按印刷簇 22 条覆盖 1)~40)；B 拆成单号却漏 18/19/20，且把「13.14」写成「13.14」，另含的「41)」只见于文献表 p12:u12_32，按 §3#12 不算引文句。"
+ },
+ {
+  "doc": "01490_softscis_2010_0_2010_0_373",
+  "zone": "A",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": null,
+   "abstract_en": "Home energy savings and low CO2 emissions are indispensable against global warming. This paper proposes a home energy conservation support system by using ubiquitous sensors. This system encourages energy conservation to the residents by indicating the non-energy conservation activities and the estimated loss money. This system is composed by human activities & environment monitoring system and energy-saving advice system. Human activities & environment monitoring system detects non-energy saving activities by using ubiquitous sensors. The energy-saving advice system instructs the user energy-saving activities, which he should do by taking account on his non-energy saving activities. We confirmed the efficiency of the proposed system by experiments."
+  },
+  "escalation": false,
+  "note": "p0:u0_2 全文英文「Abstract—Home energy savings and low CO_{2} emissions are indispensable against global warming. … We confirmed the efficiency of the proposed system by experiments.」，全文 5 页无任何日文要旨。按 §3#10 语言分流，英文摘要进 abstract_en（B），A 放进 abstract 并使 abstract_en=null 属字段归属错。"
+ }
+]

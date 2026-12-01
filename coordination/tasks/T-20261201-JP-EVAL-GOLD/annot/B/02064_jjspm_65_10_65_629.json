@@ -1,0 +1,520 @@
+{
+ "doc": "02064_jjspm_65_10_65_629",
+ "zone": "B",
+ "document_type": "article",
+ "title": "誘電体単結晶ナノキューブの自己組織化を利用した新成形技術の開発",
+ "title_en": "Development of New Fabrication Technology Using Self-Assembly Behaviors of Single-Crystalline Dielectric Nanocubes",
+ "authors": [
+  "三村 憲一",
+  "加藤 一実"
+ ],
+ "affiliations": [
+  "産業技術総合研究所無機機能材料研究部門",
+  "産業技術総合研究所"
+ ],
+ "journal": "粉体および粉末冶金",
+ "journal_en": "J. Jpn. Soc. Powder Powder Metallurgy",
+ "year": 2018,
+ "volume": "65",
+ "issue": "10",
+ "pages_range": "629-633",
+ "keywords": {
+  "keywords": [
+   "nanocubes",
+   "BaTiO_{3}",
+   "dielectric nanomaterials",
+   "solution self-assembly",
+   "3D nano-architecture"
+  ]
+ },
+ "abstract": null,
+ "abstract_en": "Dielectric single-crystalline nanocube 3D-assembly has a lot of unique properties such as packing perfection, high orientation and interfacial nano-architecture of the supracrystal, and it attracts attention to utilize in the next generation electronic devices. This review reports about fabrication and enhanced dielectric properties of BaTiO3 nanocube 3D assembly. BaTiO3-based nanocubes were synthesized by hydrothermal method with aqueous metal compounds and surfactants. 15nm sized single-crystalline nanocubes were assembled by capillary-force-assisted self-assembly method through the dip-coating process. The ordered nanostructure of BaTiO3 nanocubes has an enhanced dielectric constant above 4000 with low loss. The origin of this enhanced property was considered to be distortion induced by the interfaces between the nanocubes with a small tilted angle. It is revealed that the size and shape distribution is the most important factor to fabricate the nanocube 3D nano-architecture with high ordering.",
+ "body_excerpt": "近年，IoT 技術が進展し，様々な高性能情報通信機器を実装する社会が急速に実現されている．とりわけ電子デバイスの超小型集積化，超高性能化，高信頼性など極めて高い水準を満たすための革新的な材料の開発が急務である．",
+ "citation_spans": {
+  "citation_spans": [
+   "^{1-4}",
+   "^{5,6}",
+   "^{7-15}",
+   "^{7-10}",
+   "^{10)}",
+   "^{11,12,16,17}",
+   "^{7)}",
+   "^{11)}",
+   "^{12)}",
+   "^{16,17)}",
+   "^{18)}",
+   "^{19}"
+  ]
+ },
+ "references": [
+  {
+   "raw": "1) A. Moreau et al.: Nature, 492 (2012) 8689.",
+   "authors": [
+    "A. Moreau et al."
+   ],
+   "year": 2012,
+   "title": null,
+   "journal": "Nature",
+   "volume": "492",
+   "issue": null,
+   "pages": "8689",
+   "doi": null
+  },
+  {
+   "raw": "2) K. Kato, K. Mimura, et al.: J. Mater. Res., 28 (2013) 2932.",
+   "authors": [
+    "K. Kato",
+    "K. Mimura",
+    "et al."
+   ],
+   "year": 2013,
+   "title": null,
+   "journal": "J. Mater. Res.",
+   "volume": "28",
+   "issue": null,
+   "pages": "2932",
+   "doi": null
+  },
+  {
+   "raw": "3) K. Kato, F. Dang, K. Mimura, et al.: Adv. Powder Technol., 25 (2014) 1401.",
+   "authors": [
+    "K. Kato",
+    "F. Dang",
+    "K. Mimura",
+    "et al."
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": "Adv. Powder Technol.",
+   "volume": "25",
+   "issue": null,
+   "pages": "1401",
+   "doi": null
+  },
+  {
+   "raw": "4) F. Dang, K. Mimura, K. Kato et al.: CrystEngComm, 13 (2011) 3878.",
+   "authors": [
+    "F. Dang",
+    "K. Mimura",
+    "K. Kato et al."
+   ],
+   "year": 2011,
+   "title": null,
+   "journal": "CrystEngComm",
+   "volume": "13",
+   "issue": null,
+   "pages": "3878",
+   "doi": null
+  },
+  {
+   "raw": "5) T. Hoshina: J. Ceram. Soc. Japan, 121 (2013) 156.",
+   "authors": [
+    "T. Hoshina"
+   ],
+   "year": 2013,
+   "title": null,
+   "journal": "J. Ceram. Soc. Japan",
+   "volume": "121",
+   "issue": null,
+   "pages": "156",
+   "doi": null
+  },
+  {
+   "raw": "6) V. Buscaglia et al.: J. Eur. Ceram. Soc., 26 (2006) 2889.",
+   "authors": [
+    "V. Buscaglia et al."
+   ],
+   "year": 2006,
+   "title": null,
+   "journal": "J. Eur. Ceram. Soc.",
+   "volume": "26",
+   "issue": null,
+   "pages": "2889",
+   "doi": null
+  },
+  {
+   "raw": "7) F. Dang, K. Mimura, K. Kato et al.: Nanoscale, 4 (2012) 1344.",
+   "authors": [
+    "F. Dang",
+    "K. Mimura",
+    "K. Kato et al."
+   ],
+   "year": 2012,
+   "title": null,
+   "journal": "Nanoscale",
+   "volume": "4",
+   "issue": null,
+   "pages": "1344",
+   "doi": null
+  },
+  {
+   "raw": "8) K. Mimura, K. Kato et al.: Appl. Phys. Lett., 101 (2012) 012901.",
+   "authors": [
+    "K. Mimura",
+    "K. Kato et al."
+   ],
+   "year": 2012,
+   "title": null,
+   "journal": "Appl. Phys. Lett.",
+   "volume": "101",
+   "issue": null,
+   "pages": "012901",
+   "doi": null
+  },
+  {
+   "raw": "9) K. Mimura, K. Kato: J. Nanopart. Res., 15 (2013) 1995.",
+   "authors": [
+    "K. Mimura",
+    "K. Kato"
+   ],
+   "year": 2013,
+   "title": null,
+   "journal": "J. Nanopart. Res.",
+   "volume": "15",
+   "issue": null,
+   "pages": "1995",
+   "doi": null
+  },
+  {
+   "raw": "10) K. Mimura, K. Kato: Jpn. J. Appl. Phys., 52 (2013) 09KC06.",
+   "authors": [
+    "K. Mimura",
+    "K. Kato"
+   ],
+   "year": 2013,
+   "title": null,
+   "journal": "Jpn. J. Appl. Phys.",
+   "volume": "52",
+   "issue": null,
+   "pages": "09KC06",
+   "doi": null
+  },
+  {
+   "raw": "11) K. Mimura, K. Kato: Appl. Phys. Express, 7 (2014) 061501.",
+   "authors": [
+    "K. Mimura",
+    "K. Kato"
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": "Appl. Phys. Express",
+   "volume": "7",
+   "issue": null,
+   "pages": "061501",
+   "doi": null
+  },
+  {
+   "raw": "12) K. Mimura, K. Kato: Jpn. J. Appl. Phys., 53 (2014) 09PA03.",
+   "authors": [
+    "K. Mimura",
+    "K. Kato"
+   ],
+   "year": 2014,
+   "title": null,
+   "journal": "Jpn. J. Appl. Phys.",
+   "volume": "53",
+   "issue": null,
+   "pages": "09PA03",
+   "doi": null
+  },
+  {
+   "raw": "13) K. Mimura, K. Kato: J. Ceram. Soc. Jpn., 123 (2015) 579.",
+   "authors": [
+    "K. Mimura",
+    "K. Kato"
+   ],
+   "year": 2015,
+   "title": null,
+   "journal": "J. Ceram. Soc. Jpn.",
+   "volume": "123",
+   "issue": null,
+   "pages": "579",
+   "doi": null
+  },
+  {
+   "raw": "14) K. Mimura, K. Kato: Jpn. J. Appl. Phys., 54 (2015) 10NA11.",
+   "authors": [
+    "K. Mimura",
+    "K. Kato"
+   ],
+   "year": 2015,
+   "title": null,
+   "journal": "Jpn. J. Appl. Phys.",
+   "volume": "54",
+   "issue": null,
+   "pages": "10NA11",
+   "doi": null
+  },
+  {
+   "raw": "15) K. Mimura: J. Ceram. Soc. Jpn., 124 (2016) 848.",
+   "authors": [
+    "K. Mimura"
+   ],
+   "year": 2016,
+   "title": null,
+   "journal": "J. Ceram. Soc. Jpn.",
+   "volume": "124",
+   "issue": null,
+   "pages": "848",
+   "doi": null
+  },
+  {
+   "raw": "16) K. Yasui, K. Mimura, N. Izu, K. Kato: Jpn. J. Appl. Phys., 56 (2017) 021501.",
+   "authors": [
+    "K. Yasui",
+    "K. Mimura",
+    "N. Izu",
+    "K. Kato"
+   ],
+   "year": 2017,
+   "title": null,
+   "journal": "Jpn. J. Appl. Phys.",
+   "volume": "56",
+   "issue": null,
+   "pages": "021501",
+   "doi": null
+  },
+  {
+   "raw": "17) K. Yasui, K. Mimura, N. Izu, K. Kato: Jpn. J. Appl. Phys., 57 (2018) 031501.",
+   "authors": [
+    "K. Yasui",
+    "K. Mimura",
+    "N. Izu",
+    "K. Kato"
+   ],
+   "year": 2018,
+   "title": null,
+   "journal": "Jpn. J. Appl. Phys.",
+   "volume": "57",
+   "issue": null,
+   "pages": "031501",
+   "doi": null
+  },
+  {
+   "raw": "18) A. Prakash et al.: ACS Nano, 3 (2009) 2139.",
+   "authors": [
+    "A. Prakash et al."
+   ],
+   "year": 2009,
+   "title": null,
+   "journal": "ACS Nano",
+   "volume": "3",
+   "issue": null,
+   "pages": "2139",
+   "doi": null
+  },
+  {
+   "raw": "19) S. Disch et al.: Nano Lett., 11 (2011) 1651.",
+   "authors": [
+    "S. Disch et al."
+   ],
+   "year": 2011,
+   "title": null,
+   "journal": "Nano Lett.",
+   "volume": "11",
+   "issue": null,
+   "pages": "1651",
+   "doi": null
+  }
+ ],
+ "funding": [
+  "産総研コンソーシアム共同研究「ナノクリスタルセラミックス」",
+  "JST先端的低炭素化技術開発事業（ALCA）",
+  "研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機能化と製造プロセス革新」"
+ ],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "誘電体単結晶ナノキューブの自己組織化を利用した新成形技術の開発"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "三村 憲一  ^{1*} ，加藤 一実  ^{2}"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "^{1} 産業技術総合研究所無機機能材料研究部門，〒463-8560名古屋市守山区下志段味穴ヶ洞2266-98."
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "J. Jpn. Soc. Powder Powder Metallurgy Vol. 65, No. 10"
+   },
+   {
+    "page": 1,
+    "uid": "u1_9",
+    "kind": "quote",
+    "quote": "「粉体および粉末冶金」 第 65 巻第 10 号"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Vol. 65, No. 10 ©2018 Japan Society of Powder and Powder Metallurgy"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Vol. 65, No. 10"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Vol. 65, No. 10"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "629"
+   },
+   {
+    "page": 4,
+    "uid": "u4_1",
+    "kind": "quote",
+    "quote": "633"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "nanocubes,   BaTiO_{3} , dielectric nanomaterials, solution self-assembly, 3D nano-architecture"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "Dielectric single-crystalline nanocube 3D-assembly has a lot of unique properties such as packing perfection, high orientation and interfacial nano-architecture of the supracrystal"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "1 緒 言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "quote",
+    "quote": "近年，IoT 技術が進展し，様々な高性能情報通信機器を実装する社会が急速に実現されている．"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "quote",
+    "quote": "極めて高い特性やバルクでは得られない物性の発現などが可能な新規ナノ材料群として注目されている  ^{1-4} ．"
+   },
+   {
+    "page": 2,
+    "uid": "u2_7",
+    "kind": "quote",
+    "quote": "そこで，既報の文献$^{18)}$を参考に"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 4,
+    "uid": "u4_3",
+    "kind": "quote",
+    "quote": "文 献"
+   },
+   {
+    "page": 4,
+    "uid": "u4_5",
+    "kind": "quote",
+    "quote": "1) A. Moreau et al.: Nature, 492 (2012) 8689."
+   },
+   {
+    "page": 4,
+    "uid": "u4_5",
+    "kind": "quote",
+    "quote": "19) S. Disch et al.: Nano Lett., 11 (2011) 1651."
+   }
+  ],
+  "基金": [
+   {
+    "page": 4,
+    "uid": "u4_7",
+    "kind": "quote",
+    "quote": "本研究成果の一部は，産総研コンソーシアム共同研究「ナノクリスタルセラミックス」，JST先端的低炭素化技術開発事業（ALCA）および研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機能化と製造プロセス革新」の遂行により得られた．"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_6",
+    "kind": "counter",
+    "quote": "このような界面形成において，計算科学を用いてギブス関数を算出した結果",
+    "how": "全文 5 页约 90 块扫描：试验/解析段（p0:u0_14~u0_17 水熱合成，p1:u1_5 PFM・インピーダンスアナライザ，p2:u2_6 計算科学，p3:u3_4 TEM/DLS 解析）只描述手法与装置，未出现任何软件名；无 R/SPSS/SAS/MATLAB/ANSYS/Python/COMSOL/ImageJ 任一形态"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 3,
+    "uid": "u3_4",
+    "kind": "counter",
+    "quote": "そこで，TEMや動的光散乱法（DLS）によるサイズ分布評価および形状因子を導入した形状の定義と数值化並びに分布の評価を行った。",
+    "how": "全文 5 页无 PDB/NCBI/UniProt/GenBank/CCDC/○○データベース/国勢調査/気象庁 等外部数据集或数据库；Fig.8 的粒度分布与 Fig.9 形状因子均为作者自测 TEM 图像统计（约 500 个/约 50 个），文末无「データ提供」段"
+   }
+  ]
+ },
+ "notes": [
+  "刊名和文形取页脚「粉体および粉末冶金」+「第 65 巻第 10 号」，英文形取页眉并列的 J. Jpn. Soc. Powder Powder Metallurgy；卷 65/期 10/年 2018 均由页眉 Vol. 65, No. 10 ©2018 与页脚同一行互证",
+  "页码 629（首页 u0_1）至 633（末页 u4_1）合成 629-633；全 5 页页码连续，无缺页",
+  "关键词为英文 KEY WORDS 行、逗号分隔，按分隔符拆 5 条，BaTiO_{3} 保留 OCR 的 LaTeX 下标形态；有英文摘要（u0_9）而无和文要旨，正文直接从「1 緒 言」起，故 abstract 记 null、abstract_en 记该段，presence 按「摘要」合并判 present",
+  "基金判 present：p4:u4_7 謝辞明写産総研コンソーシアム共同研究・JST ALCA・A-STEP 三项，属原文有据；软件/数据集判 absent 均为全文结构反证",
+  "2026-12-01 仲裁：引文句（present）B 12 条逐条命中：p0:u0_14「^{1-4}」「^{5,6}」「^{7-15}」、p0:u0_15「^{7-10}」、p1:u1_4「^{11,12,16,17}」、p1:u1_2「^{7)}」、p1:u1_3「^{10)}」、p2:u2_4「^{11)}」、p2:u2_3「^{12)}」、p2:u2_6「^{"
+ ]
+}

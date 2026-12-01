@@ -1,0 +1,323 @@
+{
+ "doc": "01490_softscis_2010_0_2010_0_373",
+ "zone": "A",
+ "document_type": "article",
+ "title": "Ubiquitous Sensing Devices for Home Energy Management System",
+ "title_en": null,
+ "authors": [
+  "Keisuke KOBAYASHI",
+  "Mina TSUKAHARA",
+  "Akira TOKUMASU",
+  "Kousuke OKUYAMA",
+  "Kouhei SAITOU",
+  "Yasushi NAKAUCHI"
+ ],
+ "affiliations": [
+  "Graduate School of Systems and Information Engineering University of Tsukuba, Japan",
+  "University of Tsukuba 1-1-1 Tennoudai, Tsukuba, Ibaraki, 305-8577 Japan"
+ ],
+ "journal": "SCIS & ISIS 2010",
+ "journal_en": null,
+ "year": 2010,
+ "volume": null,
+ "issue": null,
+ "pages_range": "373-377",
+ "keywords": [],
+ "abstract": {
+  "abstract": null,
+  "abstract_en": "Home energy savings and low CO2 emissions are indispensable against global warming. This paper proposes a home energy conservation support system by using ubiquitous sensors. This system encourages energy conservation to the residents by indicating the non-energy conservation activities and the estimated loss money. This system is composed by human activities & environment monitoring system and energy-saving advice system. Human activities & environment monitoring system detects non-energy saving activities by using ubiquitous sensors. The energy-saving advice system instructs the user energy-saving activities, which he should do by taking account on his non-energy saving activities. We confirmed the efficiency of the proposed system by experiments."
+ },
+ "abstract_en": null,
+ "body_excerpt": "In Japan, household energy consumption has increased despite the recent home appliance's energy-saving efficiencies are improved [1]. It is said that the energy consumption savings are much more rely on the resident's behaviors.",
+ "citation_spans": [
+  "[1]",
+  "[2]",
+  "[3]",
+  "[4]",
+  "[5]",
+  "[6]",
+  "[7]"
+ ],
+ "references": [
+  {
+   "raw": "[1] Agency for Natural Resources and Energy (Japan Government), \"FY 2008 Annual Energy Report\", 2009 (in Japanese)",
+   "authors": [
+    "Agency for Natural Resources and Energy (Japan Government)"
+   ],
+   "year": 2009,
+   "title": "FY 2008 Annual Energy Report",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[2] The Energy Conservation Center, Japan, \"Encyclopedia of home energy 2007\", 2007 (in Japanese)",
+   "authors": [
+    "The Energy Conservation Center, Japan"
+   ],
+   "year": 2007,
+   "title": "Encyclopedia of home energy 2007",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[3] Agency of Natural Resources and Energy, Japan, \"Summary of Electric Power Demand in 2004\", 2003 (in Japanese)",
+   "authors": [
+    "Agency of Natural Resources and Energy, Japan"
+   ],
+   "year": 2003,
+   "title": "Summary of Electric Power Demand in 2004",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[4] Sho Murakami, Takuo Suzuki, Akira Tokumasu, and Yasushi Nakauchi, \"Cooking Procedure Recognition and Support by Ubiquitous Sensors\", Journal of Robotics and Mechatronics, Vol.21, No.4 pp. 498-506, 2009",
+   "authors": [
+    "Sho Murakami",
+    "Takuo Suzuki",
+    "Akira Tokumasu",
+    "Yasushi Nakauchi"
+   ],
+   "year": 2009,
+   "title": "Cooking Procedure Recognition and Support by Ubiquitous Sensors",
+   "journal": "Journal of Robotics and Mechatronics",
+   "volume": "21",
+   "issue": "4",
+   "pages": "498-506",
+   "doi": null
+  },
+  {
+   "raw": "[5] Arduino, http://arduino.cc/en/Main/ArduinoBoardFio",
+   "authors": [],
+   "year": null,
+   "title": "Arduino",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[6] Digi International Inc., http://www.digi.com/products/wireless/zigbee-mesh/",
+   "authors": [
+    "Digi International Inc."
+   ],
+   "year": null,
+   "title": null,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[7] The Energy Conservation Center, Japan, \"Working papers about various actions and energy saving effects of 'energy saving lifestyle check 25'\", (http://www.eccj.or.jp/lifestyle/04/index.html) (in Japanese), 2002",
+   "authors": [
+    "The Energy Conservation Center, Japan"
+   ],
+   "year": 2002,
+   "title": "Working papers about various actions and energy saving effects of 'energy saving lifestyle check 25'",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "Ubiquitous Sensing Devices for Home Energy Management System"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Keisuke KOBAYASHI, Mina TSUKAHARA, Akira TOKUMASU, Kousuke OKUYAMA, Kouhei SAITOU, and Yasushi NAKAUCHI"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Graduate School of Systems and Information Engineering University of Tsukuba, Japan"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "SCIS & ISIS 2010, Dec. 8-12, 2010, Okayama Convention Center, Okayama, Japan"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "SCIS & ISIS 2010, Dec. 8-12, 2010"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "quote",
+    "quote": "373"
+   },
+   {
+    "page": 4,
+    "uid": "u4_10",
+    "kind": "quote",
+    "quote": "377"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "SCIS & ISIS 2010, Dec. 8-12, 2010, Okayama Convention Center, Okayama, Japan",
+    "how": "全文 5 页 63 块扫描；会议录页眉只有会名+会期+会场，无 Vol./巻/第N巻 形态；页脚仅 {Page-number} 373-377 单页码；正文标题层级为 I./II./III./IV.，无卷号标记"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "SCIS & ISIS 2010, Dec. 8-12, 2010, Okayama Convention Center, Okayama, Japan",
+    "how": "同上：会议录无 No./号/Suppl. 形态；p0 页眉、p0-p4 页脚、文末 REFERENCES 段均无期号；唯一出现的 Vol.21, No.4 属参考文献 [4] 的他刊信息，非本文"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "Abstract—Home energy savings and low CO_{2} emissions are indispensable against global warming.",
+    "how": "全文 5 页 63 块扫描；无 Keywords/Key words/索引語/キーワード 任一标记；p0 结构为 题名→作者→机构→Email→Abstract—段→Fig.1→I. INTRODUCTION，摘要后直接进正文，无关键词区"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Abstract—Home energy savings and low CO_{2} emissions are indispensable against global warming."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "I. INTRODUCTION"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "In Japan, household energy consumption has increased despite the recent home appliance's energy-saving efficiencies are improved [1]."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "In Japan, household energy consumption has increased despite the recent home appliance's energy-saving efficiencies are improved [1]."
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "We employed non-energy saving activities from \"encyclopedia for home energy conservation 2007 [2]\"."
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 4,
+    "uid": "u4_6",
+    "kind": "quote",
+    "quote": "REFERENCES"
+   },
+   {
+    "page": 4,
+    "uid": "u4_7",
+    "kind": "quote",
+    "quote": "[1] Agency for Natural Resources and Energy (Japan Government), \"FY 2008 Annual Energy Report\", 2009 (in Japanese)"
+   }
+  ],
+  "基金": [
+   {
+    "page": 4,
+    "uid": "u4_10",
+    "kind": "counter",
+    "quote": "377",
+    "how": "全文 5 页无 Acknowledgment/謝辞/致谢 段；无 科研費/JSPS/KAKENHI/Grants-in-Aid/課題番号/助成 任一形态；文末 u4_9 为 V. Conclusion 正文段，其后仅页脚页码，无基金脚注"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_0",
+    "kind": "counter",
+    "quote": "We developed this sensor with Arduino FIO[5] and XBee ZigBee Module[6]",
+    "how": "全文 5 页扫描：仅出现 Arduino FIO、XBee ZigBee Module（硬件开发平台/模块），无「用 R/SPSS/SAS/MATLAB/Python 分析」语境；系统实现仅有 Web service 与数据库服务器描述，未点名任何分析软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 4,
+    "uid": "u4_6",
+    "kind": "counter",
+    "quote": "REFERENCES",
+    "how": "全文 5 页扫描：无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集；实验数据为自建传感器在实验室内采集（table I 的 act1-act8 金额与 fig.15 问卷结果），未指向公开数据集"
+   }
+  ]
+ },
+ "notes": [
+  "会议录体裁：p0 页眉「SCIS & ISIS 2010, Dec. 8-12, 2010, Okayama Convention Center, Okayama, Japan」是全篇唯一的出处行，无刊名/卷期，故 journal 记会名并配 journal_en=null",
+  "卷/期判 absent_in_source：会议录无卷期体系，参考文献里的 Vol.21, No.4 属他刊条目不计入本文",
+  "页码取页脚 {Page-number} 373/374/375/376/377 的首尾，起止不同记区间 373-377",
+  "无 Keywords 行、无致谢与基金段，按结构反证判 absent；摘要为英文单段（Abstract— 前缀），未另设日文摘要",
+  "2026-12-01 仲裁：摘要（present）p0:u0_2 全文英文「Abstract—Home energy savings and low CO_{2} emissions are indispensable against global warming. … We confirmed the efficiency of the proposed syste"
+ ]
+}

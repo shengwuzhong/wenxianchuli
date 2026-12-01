@@ -1,0 +1,1904 @@
+[
+ {
+  "doc": "55_1_55_B12009",
+  "zone": "A",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "産業衛生学雑誌",
+    "journal_en": null
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "産業衛生学雑誌",
+    "journal_en": "San Ei Shi"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/55_1_55_B12009.json"
+ },
+ {
+  "doc": "55_1_55_B12009",
+  "zone": "A",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Annual health examinations",
+     "Japan",
+     "Prevalence",
+     "Secular changes"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Annual health examinations, Japan, Prevalence, Secular changes"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/55_1_55_B12009.json"
+ },
+ {
+  "doc": "55_1_55_B12009",
+  "zone": "A",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": "定期健康診断における心血管危険因子の有所見率の10年間の推移：須賀万智ほか．東京慈恵会医科大学環境保健医学講座 目的：東京都内の健診機関のデータベースを用いて，心血管危険因子の有所見率の10年間の推移を検討した．方法：公益財団法人東京都予防医学協会が管理するデータベースから，2001-2011年度の定期健康診断の結果を分析した．",
+    "abstract_en": "Objective: To describe the 10-year changes in the prevalence of cardiovascular risk factors in Japanese workers. Methods: Annual health examination data between 2001 and 2011 were collected from the Tokyo Health Service Association. The data covers an average 119,956 (73,842 male and 46,114 female) workers at 1,159 worksites each year."
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "abstract": "定期健康診断における心血管危険因子の有所見率の10年間の推移：須賀万智ほか．東京慈恵会医科大学環境保健医学講座一目的：東京都内の健診機関のデータベースを用いて，心血管危険因子の有所見率の10年間の推移を検討した．方法：公益財団法人東京都予防医学協会が管理するデータベースから，2001-2011年度の定期健康診断の結果を分析した．各年度の事業所数は平均1,159ヶ所，各年度の受診者数は平均119,956人（男性73,842人，女性46,114人）であった．心血管危険因子として知られる1)肥満，2)高血圧，3)高コレステロール血症，4)糖尿病，5)喫煙について，各年度の有所見率を受診者全体と5歳年齢階級別に計算した．結果：男性において，2001年度の有所見率（粗率）は肥満26.9%，高血圧19.0%，高コレステロール血症22.7%，糖尿病6.9%，喫煙49.4%，2011年度の有所見率（粗率）は肥満28.5%，高血圧19.9%，高コレステロール血症26.6%，糖尿病5.9%，喫煙34.4%であった．年齢調整率で高コレステロール血症の上昇傾向を認め，年齢階級別にみると，50歳以上の高年齢層で肥満，高血圧，高コレステロール血症，糖尿病の有所見率が上昇した．女性において，2001年度の有所見率（粗率）は肥満10.4%，高血圧7.1%，高コレステロール血症19.1%，糖尿病1.7%，喫煙11.6%，2011年度の有所見率（粗率）は肥満11.6%，高血圧7.4%，高コレステロール血症16.7%，糖尿病1.7%，喫煙10.3%であった．年齢調整率で高コレステロール血症の低下傾向を認め，年齢階級別にみると，40-59歳で高コレステロール血症の有所見率が低下した．喫煙の有所見率は男女とも漸次的に低下した．考察：心血管危険因子の有所見率は総じて横ばいで推移しており，粗率・年齢調整率とも上昇したのは男性の高コレステロール血症のみであった．年齢階級別にみると，男性の50歳以上の高年齢層は心血管危険因子の有所見率が上昇しており，問題あるサブグループとして認められた。",
+    "abstract_en": "Objective: To describe the 10-year changes in the prevalence of cardiovascular risk factors in Japanese workers. Methods: Annual health examination data between 2001 and 2011 were collected from the Tokyo Health Service Association. The data covers an average 119,956 (73,842 male and 46,114 female) workers at 1,159 worksites each year. The prevalences of obesity, hypertension, hypercholesterolemia, diabetes, and smoking were calculated in 5-year age groups for each year. Overall prevalence estimates were adjusted for age using the indirect method. Results: For male workers, the crude prevalences of obesity, hypertension, hypercholesterolemia, diabetes, and smoking were 26.9%, 19.0%, 22.7%, 6.9%, and 49.4%, respectively, in 2001, and 28.5%, 19.9%, 26.6%, 5.9%, and 34.4%, respectively, in 2011. The age-adjusted prevalence of hypercholesterolemia has increased over the 10-year period. Especially among those aged 50 years or over, significant increasing trends were found for obesity, hypertension, hypercholesterolemia, and diabetes. For female workers, the crude prevalences of obesity, hypertension, hypercholesterolemia, diabetes, and smoking were 10.4%, 7.1%, 19.1%, 1.7%, and 16.6%, respectively, in 2001 and 11.6%, 7.4%, 16.7%, 1.7%, and 10.3%, respectively, in 2011. The age-adjusted prevalence of hypercholesterolemia has decreased over the 10-year period. Especially among those aged 40–59 years, a significant decreasing trend was found for hypercholesterolemia. Smoking prevalence showed a steady decrease among both male and female workers. Conclusions: Overall cardiovascular risk prevalence of Japanese workers has remained almost unchanged over the 10-year period, but there is a significant increasing trend in the prevalence of hypercholesterolemia among male workers. Male workers aged 50 years or over are identified as a subgroup requiring special attention, whose cardiovascular risk prevalence is increasing."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/55_1_55_B12009.json"
+ },
+ {
+  "doc": "55_1_55_B12009",
+  "zone": "A",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "厚生労働省から毎年発表される定期健康診断結果報告によれば，定期健康診断の有所見率は2008年に50%を超えて，それ以降も上昇を続けている。"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "厚生労働省から毎年発表される定期健康診断結果報告  ^{1)} によれば，定期健康診断の有所見率は2008年に50%を超えて，それ以降も上昇を続けている。この調査は日本の労働者の健康状態を継続的に把握し，重要な情報源となっているが，調査の対象が常勤労働者50人以上の事業所に限られること，有所見の判定基準が統一されていないこと"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/55_1_55_B12009.json"
+ },
+ {
+  "doc": "55_1_55_B12009",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1)}",
+     "^{2,3)}",
+     "7)",
+     "^{15)}",
+     "^{16)}",
+     "^{17)}",
+     "^{18)}"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "^{1)}",
+     "^{2,3)}",
+     "^{4)}",
+     "^{5)}",
+     "^{6)}",
+     "^{7)}",
+     "^{8)}",
+     "^{9)}",
+     "^{10,11)}",
+     "^{12,13)}",
+     "^{14)}",
+     "^{15)}",
+     "^{16)}",
+     "^{17)}",
+     "^{18)}"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/55_1_55_B12009.json"
+ },
+ {
+  "doc": "55_1_55_B12009",
+  "zone": "A",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "1) 厚生労働省労働基準局安全衛生部労働衛生課. 定期健康診断結果報告（平成 22 年）. [Online]. 2010 [cited 2012 Oct 15]; Available from: URL: http://www.mhlw.go.jp/toukei/list/127-1.html",
+      "authors": [
+       "厚生労働省労働基準局安全衛生部労働衛生課"
+      ],
+      "year": 2010,
+      "title": "定期健康診断結果報告（平成 22 年）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "2) 牧野茂徳. 職域の定期健康診断における血中脂質検査、血糖検査の実施割合と有所見率. 民族衛生 2010; 76: 174-82.",
+      "authors": [
+       "牧野茂徳"
+      ],
+      "year": 2010,
+      "title": "職域の定期健康診断における血中脂質検査、血糖検査の実施割合と有所見率",
+      "journal": "民族衛生",
+      "volume": "76",
+      "issue": null,
+      "pages": "174-82",
+      "doi": null
+     },
+     {
+      "raw": "3) 牧野茂徳. 定期健康診断有所見率の上昇と労働者の高齢化との関連. 厚生の指標 2011; 58: 23-9.",
+      "authors": [
+       "牧野茂徳"
+      ],
+      "year": 2011,
+      "title": "定期健康診断有所見率の上昇と労働者の高齢化との関連",
+      "journal": "厚生の指標",
+      "volume": "58",
+      "issue": null,
+      "pages": "23-9",
+      "doi": null
+     },
+     {
+      "raw": "4) 日本肥満学会 肥満症診断基準検討委員会. 肥満症診断基準 2011. 肥満研究 2011; 17: 1-78.",
+      "authors": [
+       "日本肥満学会 肥満症診断基準検討委員会"
+      ],
+      "year": 2011,
+      "title": "肥満症診断基準 2011",
+      "journal": "肥満研究",
+      "volume": "17",
+      "issue": null,
+      "pages": "1-78",
+      "doi": null
+     },
+     {
+      "raw": "5) 日本高血圧学会 高血圧治療ガイドライン作成委員会. 高血圧治療ガイドライン 2009. 東京: 日本高血圧学会, 2009.",
+      "authors": [
+       "日本高血圧学会 高血圧治療ガイドライン作成委員会"
+      ],
+      "year": 2009,
+      "title": "高血圧治療ガイドライン 2009",
+      "journal": "日本高血圧学会",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "6) 日本動脈硬化学会. 動脈硬化性疾患予防ガイドライン 2007 年版. 東京: 日本動脈硬化学会, 2007.",
+      "authors": [
+       "日本動脈硬化学会"
+      ],
+      "year": 2007,
+      "title": "動脈硬化性疾患予防ガイドライン 2007 年版",
+      "journal": "日本動脈硬化学会",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "7) 日本糖尿病学会 糖尿病診断基準に関する調査検討委員会. 糖尿病の分類と診断基準に関する委員会報告. 糖尿病 2010; 53: 450-67.",
+      "authors": [
+       "日本糖尿病学会 糖尿病診断基準に関する調査検討委員会"
+      ],
+      "year": 2010,
+      "title": "糖尿病の分類と診断基準に関する委員会報告",
+      "journal": "糖尿病",
+      "volume": "53",
+      "issue": null,
+      "pages": "450-67",
+      "doi": null
+     },
+     {
+      "raw": "8) 国立社会保障・人口問題研究所. 人口統計資料集（2012 年版）. [Online]. 2012 [cited 2012 Oct 15]; Available from: URL: http://www.ipss.go.jp/syoushika/tohkei/Popular/Popular2012.asp?chap=0",
+      "authors": [
+       "国立社会保障・人口問題研究所"
+      ],
+      "year": 2012,
+      "title": "人口統計資料集（2012 年版）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "9) Kamon Y, Okamura T, Tanaka T. et al. Marital status and cardiovascular risk factors among middle-aged Japanese male workers: the High-risk and Population Strategy for Occupational Health Promotion (HIPOP-OHP) study. J Occup Health 2008; 50: 348-56. [CrossRef] [Medline]",
+      "authors": [
+       "Kamon Y",
+       "Okamura T",
+       "Tanaka T.",
+       "et al."
+      ],
+      "year": 2008,
+      "title": "Marital status and cardiovascular risk factors among middle-aged Japanese male workers: the High-risk and Population Strategy for Occupational Health Promotion (HIPOP-OHP) study",
+      "journal": "J Occup Health",
+      "volume": "50",
+      "issue": null,
+      "pages": "348-56",
+      "doi": null
+     },
+     {
+      "raw": "10) Matsushita Y, Takahashi Y, Mizoue T, Inoue M, Noda M, Tsugane S. Overweight and obesity trends among Japanese adults: a 10-year follow-up of the JPHC Study. Int J Obes (Lond) 2008; 32: 1861-7. [CrossRef] [Medline]",
+      "authors": [
+       "Matsushita Y",
+       "Takahashi Y",
+       "Mizoue T",
+       "Inoue M",
+       "Noda M",
+       "Tsugane S"
+      ],
+      "year": 2008,
+      "title": "Overweight and obesity trends among Japanese adults: a 10-year follow-up of the JPHC Study",
+      "journal": "Int J Obes (Lond)",
+      "volume": "32",
+      "issue": null,
+      "pages": "1861-7",
+      "doi": null
+     },
+     {
+      "raw": "11) Suka M, Miwa Y, Ono Y, Yanagisawa H. Impact of weight gain on cardiovascular risk factors in Japanese male workers. J Occup Environ Health 2012; (in press).",
+      "authors": [
+       "Suka M",
+       "Miwa Y",
+       "Ono Y",
+       "Yanagisawa H"
+      ],
+      "year": 2012,
+      "title": "Impact of weight gain on cardiovascular risk factors in Japanese male workers",
+      "journal": "J Occup Environ Health",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "12) Ishikawa-Takata K, Ohta T, Moritaki K, Gotou T, Inoue S. Obesity, weight change and risks for hypertension, diabetes and hypercholesterolemia in Japanese men. Eur J Clin Nutr 2002; 56: 601-7. [CrossRef] [Medline]",
+      "authors": [
+       "Ishikawa-Takata K",
+       "Ohta T",
+       "Moritaki K",
+       "Gotou T",
+       "Inoue S"
+      ],
+      "year": 2002,
+      "title": "Obesity, weight change and risks for hypertension, diabetes and hypercholesterolemia in Japanese men",
+      "journal": "Eur J Clin Nutr",
+      "volume": "56",
+      "issue": null,
+      "pages": "601-7",
+      "doi": null
+     },
+     {
+      "raw": "13) 畑中陽子, 玉腰暁子, 津下一代. 20 歳代男性の BMI ならびにその後の体重変化が 40 歳代における高血圧・糖尿病有病率および医療費に及ぼす影響. 産衛誌 2012; 54: 141-9.",
+      "authors": [
+       "畑中陽子",
+       "玉腰暁子",
+       "津下一代"
+      ],
+      "year": 2012,
+      "title": "20 歳代男性の BMI ならびにその後の体重変化が 40 歳代における高血圧・糖尿病有病率および医療費に及ぼす影響",
+      "journal": "産衛誌",
+      "volume": "54",
+      "issue": null,
+      "pages": "141-9",
+      "doi": null
+     },
+     {
+      "raw": "14) 厚生労働省健康局総務課生活習慣病対策室. 国民健康・栄養調査（平成 22 年）. [Online]. 2010 [cited 2012 Oct 15]; Available from: URL: http://www.mhlw.go.jp/bunya/kenkou/ kenkou_eiyou_chousa.html",
+      "authors": [
+       "厚生労働省健康局総務課生活習慣病対策室"
+      ],
+      "year": 2010,
+      "title": "国民健康・栄養調査（平成 22 年）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "15) 総務省統計局. 労働力調査（平成22年）. [Online]. 2010 [cited 2012 Oct 15]; Available from: URL: http://www.stat.go.jp/data/roudou/index.htm",
+      "authors": [
+       "総務省統計局"
+      ],
+      "year": 2010,
+      "title": "労働力調査（平成22年）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "16) 横山信治. LDLコレステロール直接測定法の問題点. 日本医師会雑誌 2011; 140: 1196-7.",
+      "authors": [
+       "横山信治"
+      ],
+      "year": 2011,
+      "title": "LDLコレステロール直接測定法の問題点",
+      "journal": "日本医師会雑誌",
+      "volume": "140",
+      "issue": null,
+      "pages": "1196-7",
+      "doi": null
+     },
+     {
+      "raw": "17) Miller WG, Myers GL, Sakurabayashi I. et al. Seven direct methods for measuring HDL and LDL cholesterol compared with ultracentrifugation reference. measurement procedures. Clin Chem 2010; 56: 977–86. [Medline]",
+      "authors": [
+       "Miller WG",
+       "Myers GL",
+       "Sakurabayashi I.",
+       "et al."
+      ],
+      "year": 2010,
+      "title": "Seven direct methods for measuring HDL and LDL cholesterol compared with ultracentrifugation reference measurement procedures",
+      "journal": "Clin Chem",
+      "volume": "56",
+      "issue": null,
+      "pages": "977–86",
+      "doi": null
+     },
+     {
+      "raw": "18) Miida T, Nishimura K, Okamura T. et al. A multicenter study on the precision and accuracy of homogeneous assays for LDL-cholesterol: Comparison with a beta-quantification method using fresh serum obtained from non-diseased and diseased subjects. Atherosclerosis 2012; 225: 208–15. [CrossRef] [Medline]",
+      "authors": [
+       "Miida T",
+       "Nishimura K",
+       "Okamura T.",
+       "et al."
+      ],
+      "year": 2012,
+      "title": "A multicenter study on the precision and accuracy of homogeneous assays for LDL-cholesterol: Comparison with a beta-quantification method using fresh serum obtained from non-diseased and diseased subjects",
+      "journal": "Atherosclerosis",
+      "volume": "225",
+      "issue": null,
+      "pages": "208–15",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "1) 厚生労働省労働基準局安全衛生部労働衛生課. 定期健康診断結果報告（平成 22 年）. [Online]. 2010 [cited 2012 Oct 15]; Available from: URL: http://www.mhlw.go.jp/toukei/list/127-1.html",
+      "authors": [
+       "厚生労働省労働基準局安全衛生部労働衛生課"
+      ],
+      "year": 2010,
+      "title": "定期健康診断結果報告（平成 22 年）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "2) 牧野茂徳. 職域の定期健康診断における血中脂質検査、血糖検査の実施割合と有所見率. 民族衛生 2010; 76: 174-82.",
+      "authors": [
+       "牧野茂徳"
+      ],
+      "year": 2010,
+      "title": "職域の定期健康診断における血中脂質検査、血糖検査の実施割合と有所見率",
+      "journal": "民族衛生",
+      "volume": "76",
+      "issue": null,
+      "pages": "174-82",
+      "doi": null
+     },
+     {
+      "raw": "3) 牧野茂徳. 定期健康診断有所見率の上昇と労働者の高齢化との関連. 厚生の指標 2011; 58: 23-9.",
+      "authors": [
+       "牧野茂徳"
+      ],
+      "year": 2011,
+      "title": "定期健康診断有所見率の上昇と労働者の高齢化との関連",
+      "journal": "厚生の指標",
+      "volume": "58",
+      "issue": null,
+      "pages": "23-9",
+      "doi": null
+     },
+     {
+      "raw": "4) 日本肥満学会 肥満症診断基準検討委員会. 肥満症診断基準 2011. 肥満研究 2011; 17: 1-78.",
+      "authors": [
+       "日本肥満学会 肥満症診断基準検討委員会"
+      ],
+      "year": 2011,
+      "title": "肥満症診断基準 2011",
+      "journal": "肥満研究",
+      "volume": "17",
+      "issue": null,
+      "pages": "1-78",
+      "doi": null
+     },
+     {
+      "raw": "5) 日本高血圧学会 高血圧治療ガイドライン作成委員会. 高血圧治療ガイドライン 2009. 東京: 日本高血圧学会, 2009.",
+      "authors": [
+       "日本高血圧学会 高血圧治療ガイドライン作成委員会"
+      ],
+      "year": 2009,
+      "title": "高血圧治療ガイドライン 2009",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "6) 日本動脈硬化学会. 動脈硬化性疾患予防ガイドライン 2007 年版. 東京: 日本動脈硬化学会, 2007.",
+      "authors": [
+       "日本動脈硬化学会"
+      ],
+      "year": 2007,
+      "title": "動脈硬化性疾患予防ガイドライン 2007 年版",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "7) 日本糖尿病学会 糖尿病診断基準に関する調査検討委員会. 糖尿病の分類と診断基準に関する委員会報告. 糖尿病 2010; 53: 450-67.",
+      "authors": [
+       "日本糖尿病学会 糖尿病診断基準に関する調査検討委員会"
+      ],
+      "year": 2010,
+      "title": "糖尿病の分類と診断基準に関する委員会報告",
+      "journal": "糖尿病",
+      "volume": "53",
+      "issue": null,
+      "pages": "450-67",
+      "doi": null
+     },
+     {
+      "raw": "8) 国立社会保障・人口問題研究所. 人口統計資料集（2012 年版）. [Online]. 2012 [cited 2012 Oct 15]; Available from: URL: http://www.ipss.go.jp/syoushika/tohkei/Popular/Popular2012.asp?chap=0",
+      "authors": [
+       "国立社会保障・人口問題研究所"
+      ],
+      "year": 2012,
+      "title": "人口統計資料集（2012 年版）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "9) Kamon Y, Okamura T, Tanaka T. et al. Marital status and cardiovascular risk factors among middle-aged Japanese male workers: the High-risk and Population Strategy for Occupational Health Promotion (HIPOP-OHP) study. J Occup Health 2008; 50: 348-56.",
+      "authors": [
+       "Kamon Y",
+       "Okamura T",
+       "Tanaka T"
+      ],
+      "year": 2008,
+      "title": "Marital status and cardiovascular risk factors among middle-aged Japanese male workers: the High-risk and Population Strategy for Occupational Health Promotion (HIPOP-OHP) study",
+      "journal": "J Occup Health",
+      "volume": "50",
+      "issue": null,
+      "pages": "348-56",
+      "doi": null
+     },
+     {
+      "raw": "10) Matsushita Y, Takahashi Y, Mizoue T, Inoue M, Noda M, Tsugane S. Overweight and obesity trends among Japanese adults: a 10-year follow-up of the JPHC Study. Int J Obes (Lond) 2008; 32: 1861-7.",
+      "authors": [
+       "Matsushita Y",
+       "Takahashi Y",
+       "Mizoue T",
+       "Inoue M",
+       "Noda M",
+       "Tsugane S"
+      ],
+      "year": 2008,
+      "title": "Overweight and obesity trends among Japanese adults: a 10-year follow-up of the JPHC Study",
+      "journal": "Int J Obes (Lond)",
+      "volume": "32",
+      "issue": null,
+      "pages": "1861-7",
+      "doi": null
+     },
+     {
+      "raw": "11) Suka M, Miwa Y, Ono Y, Yanagisawa H. Impact of weight gain on cardiovascular risk factors in Japanese male workers. J Occup Environ Health 2012; (in press).",
+      "authors": [
+       "Suka M",
+       "Miwa Y",
+       "Ono Y",
+       "Yanagisawa H"
+      ],
+      "year": 2012,
+      "title": "Impact of weight gain on cardiovascular risk factors in Japanese male workers",
+      "journal": "J Occup Environ Health",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "12) Ishikawa-Takata K, Ohta T, Moritaki K, Gotou T, Inoue S. Obesity, weight change and risks for hypertension, diabetes and hypercholesterolemia in Japanese men. Eur J Clin Nutr 2002; 56: 601-7.",
+      "authors": [
+       "Ishikawa-Takata K",
+       "Ohta T",
+       "Moritaki K",
+       "Gotou T",
+       "Inoue S"
+      ],
+      "year": 2002,
+      "title": "Obesity, weight change and risks for hypertension, diabetes and hypercholesterolemia in Japanese men",
+      "journal": "Eur J Clin Nutr",
+      "volume": "56",
+      "issue": null,
+      "pages": "601-7",
+      "doi": null
+     },
+     {
+      "raw": "13) 畑中陽子, 玉腰暁子, 津下一代. 20 歳代男性の BMI ならびにその後の体重変化が 40 歳代における高血圧・糖尿病有病率および医療費に及ぼす影響. 産衛誌 2012; 54: 141-9.",
+      "authors": [
+       "畑中陽子",
+       "玉腰暁子",
+       "津下一代"
+      ],
+      "year": 2012,
+      "title": "20 歳代男性の BMI ならびにその後の体重変化が 40 歳代における高血圧・糖尿病有病率および医療費に及ぼす影響",
+      "journal": "産衛誌",
+      "volume": "54",
+      "issue": null,
+      "pages": "141-9",
+      "doi": null
+     },
+     {
+      "raw": "14) 厚生労働省健康局総務課生活習慣病対策室. 国民健康・栄養調査（平成 22 年）. [Online]. 2010 [cited 2012 Oct 15]; Available from: URL: http://www.mhlw.go.jp/bunya/kenkou/ kenkou_eiyou_chousa.html",
+      "authors": [
+       "厚生労働省健康局総務課生活習慣病対策室"
+      ],
+      "year": 2010,
+      "title": "国民健康・栄養調査（平成 22 年）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "15) 総務省統計局. 労働力調査（平成22年）. [Online]. 2010 [cited 2012 Oct 15]; Available from: URL: http://www.stat.go.jp/data/roudou/index.htm",
+      "authors": [
+       "総務省統計局"
+      ],
+      "year": 2010,
+      "title": "労働力調査（平成22年）",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "16) 横山信治. LDLコレステロール直接測定法の問題点. 日本医師会雑誌 2011; 140: 1196-7.",
+      "authors": [
+       "横山信治"
+      ],
+      "year": 2011,
+      "title": "LDLコレステロール直接測定法の問題点",
+      "journal": "日本医師会雑誌",
+      "volume": "140",
+      "issue": null,
+      "pages": "1196-7",
+      "doi": null
+     },
+     {
+      "raw": "17) Miller WG, Myers GL, Sakurabayashi I. et al. Seven direct methods for measuring HDL and LDL cholesterol compared with ultracentrifugation reference. measurement procedures. Clin Chem 2010; 56: 977–86.",
+      "authors": [
+       "Miller WG",
+       "Myers GL",
+       "Sakurabayashi I"
+      ],
+      "year": 2010,
+      "title": "Seven direct methods for measuring HDL and LDL cholesterol compared with ultracentrifugation reference measurement procedures",
+      "journal": "Clin Chem",
+      "volume": "56",
+      "issue": null,
+      "pages": "977–86",
+      "doi": null
+     },
+     {
+      "raw": "18) Miida T, Nishimura K, Okamura T. et al. A multicenter study on the precision and accuracy of homogeneous assays for LDL-cholesterol: Comparison with a beta-quantification method using fresh serum obtained from non-diseased and diseased subjects. Atherosclerosis 2012; 225: 208–15.",
+      "authors": [
+       "Miida T",
+       "Nishimura K",
+       "Okamura T"
+      ],
+      "year": 2012,
+      "title": "A multicenter study on the precision and accuracy of homogeneous assays for LDL-cholesterol: Comparison with a beta-quantification method using fresh serum obtained from non-diseased and diseased subjects",
+      "journal": "Atherosclerosis",
+      "volume": "225",
+      "issue": null,
+      "pages": "208–15",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/55_1_55_B12009.json"
+ },
+ {
+  "doc": "55_1_55_B12009",
+  "zone": "A",
+  "field": "数据集",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "datasets": [
+     "公益財団法人東京都予防医学協会が管理する定期健康診断データベース"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "datasets": [
+     "公益財団法人東京都予防医学協会が管理するデータベース（2001-2011年度定期健康診断結果）"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/55_1_55_B12009.json"
+ },
+ {
+  "doc": "01357_digrajproc_9_0_9_123",
+  "zone": "B",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "journal": "日本デジタルゲーム学会 第9回年次大会 予稿集",
+    "journal_en": "Proceedings of 9th Annual Conference"
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "journal": "第 9 回年次大会 予稿集",
+    "journal_en": "Proceedings of 9th Annual Conference"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01357_digrajproc_9_0_9_123.json"
+ },
+ {
+  "doc": "01357_digrajproc_9_0_9_123",
+  "zone": "B",
+  "field": "出版年",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "year": 2019
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "year": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01357_digrajproc_9_0_9_123.json"
+ },
+ {
+  "doc": "01357_digrajproc_9_0_9_123",
+  "zone": "B",
+  "field": "卷",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "volume": "9"
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "absent_in_source",
+   "value": {
+    "volume": null
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01357_digrajproc_9_0_9_123.json"
+ },
+ {
+  "doc": "01357_digrajproc_9_0_9_123",
+  "zone": "B",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "謎解きゲーム，チームビルディング，高等学校，特別活動"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "謎解きゲーム",
+     "チームビルディング",
+     "高等学校",
+     "特別活動"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01357_digrajproc_9_0_9_123.json"
+ },
+ {
+  "doc": "01357_digrajproc_9_0_9_123",
+  "zone": "B",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "[1] SCRAP (n.d.) リアル脱出ゲームとは. http://realdgame.jp/about.html (最終確認日: 2019年1月26日)",
+      "authors": [
+       "SCRAP"
+      ],
+      "year": null,
+      "title": "リアル脱出ゲームとは",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[2] NAZO×NAZO 劇団 (n.d.) リアル謎解きゲームとは?. https://nazoxnazo.com/about/ (最終確認日: 2019年1月26日)",
+      "authors": [
+       "NAZO×NAZO 劇団"
+      ],
+      "year": null,
+      "title": "リアル謎解きゲームとは?",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[3] Johnson, D. W. and Johnson, R. T., Holubec, E. J. (1993) Circlr of learning: Cooperation in the classroom (4th ed.). Interaction Book Company.",
+      "authors": [
+       "Johnson, D. W.",
+       "Johnson, R. T.",
+       "Holubec, E. J."
+      ],
+      "year": 1993,
+      "title": "Circlr of learning: Cooperation in the classroom (4th ed.)",
+      "journal": "Interaction Book Company",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[4] 長谷川敦史(2015) 大学図書館における「脱出ゲーム」とゲーミフィケーションの可能性. ふみくら: 早稲田大学図書館報 87, pp.2-4.",
+      "authors": [
+       "長谷川敦史"
+      ],
+      "year": 2015,
+      "title": "大学図書館における「脱出ゲーム」とゲーミフィケーションの可能性",
+      "journal": "ふみくら: 早稲田大学図書館報",
+      "volume": "87",
+      "issue": null,
+      "pages": "2-4",
+      "doi": null
+     },
+     {
+      "raw": "[5] 石田喜美・名城邦孝・関敦央・宮崎雅幸・寺島哲平(2018) ゲームとして経験を語る場における過剰な意味の創出: RPG型図書館ガイダンス・プログラムにおけるグループ・ディスカッションの会話分. 認知科学 25(4), pp.375-391.",
+      "authors": [
+       "石田喜美",
+       "名城邦孝",
+       "関敦央",
+       "宮崎雅幸",
+       "寺島哲平"
+      ],
+      "year": 2018,
+      "title": "ゲームとして経験を語る場における過剰な意味の創出: RPG型図書館ガイダンス・プログラムにおけるグループ・ディスカッションの会話分",
+      "journal": "認知科学",
+      "volume": "25",
+      "issue": "4",
+      "pages": "375-391",
+      "doi": null
+     },
+     {
+      "raw": "[6] Snell, M. E., Janney, R., & Delano, M. (2000) Models of peer support in instruction. In M. E. Snell & R. Janney (2000) Social relationships and peer support. Paul H. Brookes Publishing Co.",
+      "authors": [
+       "Snell, M. E.",
+       "Janney, R.",
+       "Delano, M."
+      ],
+      "year": 2000,
+      "title": "Models of peer support in instruction",
+      "journal": "Social relationships and peer support",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[7] 文部科学省(2008) 高等学校指導要領.",
+      "authors": [
+       "文部科学省"
+      ],
+      "year": 2008,
+      "title": "高等学校指導要領",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[8] Salen K and Zimmerman.E (2006). The game design reader : a Rules of play anthology. Cambridge, Mass. :MIT Press,",
+      "authors": [
+       "Salen K",
+       "Zimmerman.E"
+      ],
+      "year": 2006,
+      "title": "The game design reader : a Rules of play anthology",
+      "journal": "MIT Press",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[9] 藤本徹 (2007) シリアスゲーム―教育・社会に役立つデジタルゲーム. 東京電機大学出版局.",
+      "authors": [
+       "藤本徹"
+      ],
+      "year": 2007,
+      "title": "シリアスゲーム―教育・社会に役立つデジタルゲーム",
+      "journal": "東京電機大学出版局",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[10] 飯岡由紀子・亀井智子・宇都宮明美 (2016) チームアプローチ評価尺度 (TAAS) の開発―尺度開発初期段階における信頼性と妥当性の検討―. 聖路加看護学会誌, Vol.19 (2), pp.21-28.",
+      "authors": [
+       "飯岡由紀子",
+       "亀井智子",
+       "宇都宮明美"
+      ],
+      "year": 2016,
+      "title": "チームアプローチ評価尺度 (TAAS) の開発―尺度開発初期段階における信頼性と妥当性の検討―",
+      "journal": "聖路加看護学会誌",
+      "volume": "19",
+      "issue": "2",
+      "pages": "21-28",
+      "doi": null
+     },
+     {
+      "raw": "[11] 山岸俊男(1998) 信頼の構造: こころと社会の進化ゲーム. 東京大学出版会",
+      "authors": [
+       "山岸俊男"
+      ],
+      "year": 1998,
+      "title": "信頼の構造: こころと社会の進化ゲーム",
+      "journal": "東京大学出版会",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[12] 藤本学・大坊郁夫 (2007) コミュニケーション・スキルに関する諸因子の階層構造への統合の試み. パーソナリティ研究, Vol. 15, pp.347-361",
+      "authors": [
+       "藤本学",
+       "大坊郁夫"
+      ],
+      "year": 2007,
+      "title": "コミュニケーション・スキルに関する諸因子の階層構造への統合の試み",
+      "journal": "パーソナリティ研究",
+      "volume": "15",
+      "issue": null,
+      "pages": "347-361",
+      "doi": null
+     },
+     {
+      "raw": "[13] 長濱文与・安永悟・関田一彦・甲原定房 (2009) 協同作業認識尺度の開発. 教育心理学研究, Vol. 57, pp.24-37",
+      "authors": [
+       "長濱文与",
+       "安永悟",
+       "関田一彦",
+       "甲原定房"
+      ],
+      "year": 2009,
+      "title": "協同作業認識尺度の開発",
+      "journal": "教育心理学研究",
+      "volume": "57",
+      "issue": null,
+      "pages": "24-37",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "[1] SCRAP (n.d.) リアル脱出ゲームとは. http://realdgame.jp/about.html (最終確認日: 2019年1月26日)",
+      "authors": [
+       "SCRAP"
+      ],
+      "year": null,
+      "title": "リアル脱出ゲームとは",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[2] NAZO×NAZO 劇団 (n.d.) リアル謎解きゲームとは?. https://nazoxnazo.com/about/ (最終確認日: 2019年1月26日)",
+      "authors": [
+       "NAZO×NAZO 劇団"
+      ],
+      "year": null,
+      "title": "リアル謎解きゲームとは?",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[3] Johnson, D. W. and Johnson, R. T., Holubec, E. J. (1993) *Circlr of learning: Cooperation in the classroom* (4th ed.). Interaction Book Company.",
+      "authors": [
+       "Johnson, D. W.",
+       "Johnson, R. T.",
+       "Holubec, E. J."
+      ],
+      "year": 1993,
+      "title": "Circlr of learning: Cooperation in the classroom",
+      "journal": "Interaction Book Company",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[4] 長谷川敦史(2015) 大学図書館における「脱出ゲーム」とゲーミフィケーションの可能性. ふみくら: 早稲田大学図書館報 87, pp.2-4.",
+      "authors": [
+       "長谷川敦史"
+      ],
+      "year": 2015,
+      "title": "大学図書館における「脱出ゲーム」とゲーミフィケーションの可能性",
+      "journal": "ふみくら: 早稲田大学図書館報",
+      "volume": "87",
+      "issue": null,
+      "pages": "2-4",
+      "doi": null
+     },
+     {
+      "raw": "[5] 石田喜美・名城邦孝・関敦央・宮崎雅幸・寺島哲平(2018) ゲームとして経験を語る場における過剰な意味の創出: RPG型図書館ガイダンス・プログラムにおけるグループ・ディスカッションの会話分. 認知科学 25(4), pp.375-391.",
+      "authors": [
+       "石田喜美",
+       "名城邦孝",
+       "関敦央",
+       "宮崎雅幸",
+       "寺島哲平"
+      ],
+      "year": 2018,
+      "title": "ゲームとして経験を語る場における過剰な意味の創出: RPG型図書館ガイダンス・プログラムにおけるグループ・ディスカッションの会話分",
+      "journal": "認知科学",
+      "volume": "25",
+      "issue": "4",
+      "pages": "375-391",
+      "doi": null
+     },
+     {
+      "raw": "[6] Snell, M. E., Janney, R., & Delano, M. (2000) Models of peer support in instruction. In M. E. Snell & R. Janney (2000) *Social relationships and peer support*. Paul H. Brookes Publishing Co.",
+      "authors": [
+       "Snell, M. E.",
+       "Janney, R.",
+       "Delano, M."
+      ],
+      "year": 2000,
+      "title": "Models of peer support in instruction",
+      "journal": "Paul H. Brookes Publishing Co.",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[7] 文部科学省(2008) 高等学校指導要領.",
+      "authors": [
+       "文部科学省"
+      ],
+      "year": 2008,
+      "title": "高等学校指導要領",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[8] Salen K and Zimmerman.E (2006). *The game design reader : a Rules of play anthology*. Cambridge, Mass. :MIT Press,",
+      "authors": [
+       "Salen K",
+       "Zimmerman.E"
+      ],
+      "year": 2006,
+      "title": "The game design reader : a Rules of play anthology",
+      "journal": "MIT Press",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[9] 藤本徹 (2007) シリアスゲーム―教育・社会に役立つデジタルゲーム. 東京電機大学出版局.",
+      "authors": [
+       "藤本徹"
+      ],
+      "year": 2007,
+      "title": "シリアスゲーム―教育・社会に役立つデジタルゲーム",
+      "journal": "東京電機大学出版局",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[10] 飯岡由紀子・亀井智子・宇都宮明美 (2016) チームアプローチ評価尺度 (TAAS) の開発―尺度開発初期段階における信頼性と妥当性の検討―. 聖路加看護学会誌, Vol.19 (2), pp.21-28.",
+      "authors": [
+       "飯岡由紀子",
+       "亀井智子",
+       "宇都宮明美"
+      ],
+      "year": 2016,
+      "title": "チームアプローチ評価尺度 (TAAS) の開発―尺度開発初期段階における信頼性と妥当性の検討―",
+      "journal": "聖路加看護学会誌",
+      "volume": "19",
+      "issue": "2",
+      "pages": "21-28",
+      "doi": null
+     },
+     {
+      "raw": "[11] 山岸俊男(1998) 信頼の構造: こころと社会の進化ゲーム. 東京大学出版会",
+      "authors": [
+       "山岸俊男"
+      ],
+      "year": 1998,
+      "title": "信頼の構造: こころと社会の進化ゲーム",
+      "journal": "東京大学出版会",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "[12] 藤本学・大坊郁夫 (2007) コミュニケーション・スキルに関する諸因子の階層構造への統合の試み. パーソナリティ研究, Vol. 15, pp.347-361",
+      "authors": [
+       "藤本学",
+       "大坊郁夫"
+      ],
+      "year": 2007,
+      "title": "コミュニケーション・スキルに関する諸因子の階層構造への統合の試み",
+      "journal": "パーソナリティ研究",
+      "volume": "15",
+      "issue": null,
+      "pages": "347-361",
+      "doi": null
+     },
+     {
+      "raw": "[13] 長濱文与・安永悟・関田一彦・甲原定房 (2009) 協同作業認識尺度の開発. 教育心理学研究, Vol. 57, pp.24-37",
+      "authors": [
+       "長濱文与",
+       "安永悟",
+       "関田一彦",
+       "甲原定房"
+      ],
+      "year": 2009,
+      "title": "協同作業認識尺度の開発",
+      "journal": "教育心理学研究",
+      "volume": "57",
+      "issue": null,
+      "pages": "24-37",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/01357_digrajproc_9_0_9_123.json"
+ },
+ {
+  "doc": "01588_joh_51_2_51_N8007",
+  "zone": "A",
+  "field": "期刊",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "Journal of Occupational Health",
+    "journal_en": "J Occup Health"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "journal": "J Occup Health",
+    "journal_en": null
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01588_joh_51_2_51_N8007.json"
+ },
+ {
+  "doc": "01588_joh_51_2_51_N8007",
+  "zone": "A",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Fumigants, Methyl bromide, Neurotoxicity"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Fumigants",
+     "Methyl bromide",
+     "Neurotoxicity"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01588_joh_51_2_51_N8007.json"
+ },
+ {
+  "doc": "01588_joh_51_2_51_N8007",
+  "zone": "A",
+  "field": "引文句",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "1, 2)",
+     "3)",
+     "4, 5)",
+     "6, 7)",
+     "8–10)",
+     "11)",
+     "12)",
+     "13)",
+     "14, 15)",
+     "16)",
+     "31)"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "citation_spans": [
+     "<sup>1,</sup> <sup>2)</sup>",
+     "<sup>3)</sup>",
+     "<sup>8–10)</sup>",
+     "<sup>11)</sup>",
+     "<sup>12)</sup>",
+     "<sup>31)</sup>"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01588_joh_51_2_51_N8007.json"
+ },
+ {
+  "doc": "00198_jhej_70_2_70_68",
+  "zone": "A",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "近年，健康志向の高まりから食品の三次機能に注目が集まっている．食品の三次機能の中でも生体調節機能は生体防御，酸化ストレスにより引き起こされる疾病の予防，老化の防止など様々な機能を有している．"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "近年，健康志向の高まりから食品の三次機能に注目が集まっている．食品の三次機能の中でも生体調節機能は生体防御，酸化ストレスにより引き起こされる疾病の予防，老化の防止など様々な機能を有している<sup>₁）</sup>．"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00198_jhej_70_2_70_68.json"
+ },
+ {
+  "doc": "00198_jhej_70_2_70_68",
+  "zone": "A",
+  "field": "软件",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "software": [
+     "エクセル統計2010",
+     "Win-RAD"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "absent_in_source",
+   "value": {
+    "software": []
+   }
+  },
+  "norm_equal": null,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00198_jhej_70_2_70_68.json"
+ },
+ {
+  "doc": "01597_koron_64_7_64_7_471",
+  "zone": "A",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Poly(4-vinylphenol) / Comb-Like Complex / Hydrogen-Bond / Small-Angle X-Ray Scattering"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Poly(4-vinylphenol)",
+     "Comb-Like Complex",
+     "Hydrogen-Bond",
+     "Small-Angle X-Ray Scattering"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01597_koron_64_7_64_7_471.json"
+ },
+ {
+  "doc": "01597_koron_64_7_64_7_471",
+  "zone": "A",
+  "field": "正文",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "極性高分子と液晶性物質や界面活性剤などの複合体は，系内のさまざまな相互作用のバランスに基づいて特徴的な集合構造を形成する<sup>1),2)</sup>．"
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "body_excerpt": "極性高分子と液晶性物質や界面活性剤などの複合体は，系内のさまざまな相互作用のバランスに基づいて特徴的な集合構造を形成する。"
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/01597_koron_64_7_64_7_471.json"
+ },
+ {
+  "doc": "00328_aija_66_540_66_KJ00004226029",
+  "zone": "B",
+  "field": "关键词",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Latent heat thermal storage",
+     "Building thermal storage",
+     "Phase change material",
+     "潜熱蓄熱",
+     "躯体蓄熱",
+     "相変化物質"
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "keywords": [
+     "Latent heat thermal storage, Building thermal storage, Phase change material",
+     "潜熱蓄熱, 躯体蓄熱, 相変化物質"
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00328_aija_66_540_66_KJ00004226029.json"
+ },
+ {
+  "doc": "00328_aija_66_540_66_KJ00004226029",
+  "zone": "B",
+  "field": "摘要",
+  "annotator_a": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": "そこで、本論文は、潜熱蓄熱材を使用した内壁材（以降、潜熱蓄熱壁体）を作製し、木造など熱容量の小さい建物での利用を念頭に置き、熱容量を付加することによる室内温熱環境改善および熱負荷平準化効果に関する検討を行った。また、蓄熱効果をより有効にするためには、潜熱蓄熱壁体の熱的特性および敷設量などが重要となるため、潜熱蓄熱壁体の物性に関する検討も行った。",
+    "abstract_en": "A large thermal capacity is effective in keeping heat load more flat, and making the heating and cooling equipment small. In this study, it shows about the effects on applying the PCM (Phase Change Material)-wallboard, which is the plasterboard with PCM pellets, and the melting point of the PCM is approximately the room temperature. This melting point of the PCM is helpful to keep the space temperature and heat load more flat all the year around. By using the PCM-wallboard to a wooden house, it makes the space temperature and heat load more flat, as that of concrete house, by the latent heat thermal storage."
+   }
+  },
+  "annotator_b": {
+   "zone": "B",
+   "presence": "present",
+   "value": {
+    "abstract": null,
+    "abstract_en": "A large thermal capacity is effective in keeping heat load more flat, and making the heating and cooling equipment small. In this study, it shows about the effects on applying the PCM (Phase Change Material)-wallboard, which is the plasterboard with PCM pellets, and the melting point of the PCM is approximately the room temperature. This melting point of the PCM is helpful to keep the space temperature and heat load more flat all the year around. By using the PCM-wallboard to a wooden house, it makes the space temperature and heat load more flat, as that of concrete house, by the latent heat thermal storage. This paper shows about the measurement for the thermal behavior of the PCM-wallboard as a basic ability, the field experiments using experimental model houses, and the study on the simulation program, to examine the possibility of keeping the space temperature and heat load more flat and also the possibility of the peak-cut control."
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/B/00328_aija_66_540_66_KJ00004226029.json"
+ },
+ {
+  "doc": "00528_ssi_4_1_4_1",
+  "zone": "A",
+  "field": "参考文献",
+  "annotator_a": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "Akaike, H.（1973）Information Theory and An Extension of the Maximum Likelihood P r i nciple, Proceedin g s of the 2nd International Symposium on Information , Petrov, B. N., and Caski, F.（eds.), Akadimiai Kiado, Budapest, pp.267-281.",
+      "authors": [
+       "Akaike, H."
+      ],
+      "year": 1973,
+      "title": "Information Theory and An Extension of the Maximum Likelihood Principle",
+      "journal": "Proceedings of the 2nd International Symposium on Information Theory",
+      "volume": null,
+      "issue": null,
+      "pages": "267-281",
+      "doi": null
+     },
+     {
+      "raw": "Bates, D., Maechler, M., Bolker, B. and Walker, S. (2014) lme4: Linear mixed-effects models using Eigen and S4, <http://lme4.r-forge.r-project.org> Accessed 2014, September 1.",
+      "authors": [
+       "Bates, D.",
+       "Maechler, M.",
+       "Bolker, B.",
+       "Walker, S."
+      ],
+      "year": 2014,
+      "title": "lme4: Linear mixed-effects models using Eigen and S4",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "C hau nd h r i, A .（2 0 0 8）Ex p eriments in Economics: Playing Fair with money Routledge, London, 272p.",
+      "authors": [
+       "Chaudhri, A."
+      ],
+      "year": 2008,
+      "title": "Experiments in Economics: Playing Fair with money",
+      "journal": "Routledge",
+      "volume": null,
+      "issue": null,
+      "pages": "272p.",
+      "doi": null
+     },
+     {
+      "raw": "Chaundhri, A. and Paichayontvijit, T. (2006) Conditional Cooperation and Voluntary Contributions to a Public Good, *Economics Bulletin*, 3(8), pp.1-14.",
+      "authors": [
+       "Chaundhri, A.",
+       "Paichayontvijit, T."
+      ],
+      "year": 2006,
+      "title": "Conditional Cooperation and Voluntary Contributions to a Public Good",
+      "journal": "Economics Bulletin",
+      "volume": "3",
+      "issue": "8",
+      "pages": "1-14",
+      "doi": null
+     },
+     {
+      "raw": "Cherry, T. L, Kroll, S. and Shogren, J. F. （ 2 0 0 5 ) T h e I m p a c t o f E n d ow m e nt Heterogeneity and Origin on Public Good Contributions: Evidence from the Lab, Journal of Behavior and Organization, 57, pp.357-365.",
+      "authors": [
+       "Cherry, T. L.",
+       "Kroll, S.",
+       "Shogren, J. F."
+      ],
+      "year": 2005,
+      "title": "The Impact of Endowment Heterogeneity and Origin on Public Good Contributions: Evidence from the Lab",
+      "journal": "Journal of Behavior and Organization",
+      "volume": "57",
+      "issue": null,
+      "pages": "357-365",
+      "doi": null
+     },
+     {
+      "raw": "Fehr, E. and Gächter, S.（2000）Cooperation a n d P u n i s h m e n t i n P u b l i c G o o d s Experiments, The American Economic , 90(4), pp.980-984.",
+      "authors": [
+       "Fehr, E.",
+       "Gächter, S."
+      ],
+      "year": 2000,
+      "title": "Cooperation and Punishment in Public Goods Experiments",
+      "journal": "The American Economic Review",
+      "volume": "90",
+      "issue": "4",
+      "pages": "980-984",
+      "doi": null
+     },
+     {
+      "raw": "Fischbacher, U., Gächter, S. and Fehr, E. (2001) Are People Conditionally Cooperative?: Evidence from a Public Goods Experiment, *Economics Letters*, 71, pp.397-404.",
+      "authors": [
+       "Fischbacher, U.",
+       "Gächter, S.",
+       "Fehr, E."
+      ],
+      "year": 2001,
+      "title": "Are People Conditionally Cooperative?: Evidence from a Public Goods Experiment",
+      "journal": "Economics Letters",
+      "volume": "71",
+      "issue": null,
+      "pages": "397-404",
+      "doi": null
+     },
+     {
+      "raw": "Fischbacher, U. (2007) z-Tree: Zurich Toolbox for Ready-made Economic Experiments, *Experimental Economics*, 10(2), pp.171-178.",
+      "authors": [
+       "Fischbacher, U."
+      ],
+      "year": 2007,
+      "title": "z-Tree: Zurich Toolbox for Ready-made Economic Experiments",
+      "journal": "Experimental Economics",
+      "volume": "10",
+      "issue": "2",
+      "pages": "171-178",
+      "doi": null
+     },
+     {
+      "raw": "Gintis, H. (2009) *The Bounds of Reason: Game Theory and the Unification of Behavioral Sciences*, Princeton University Press, Princeton, 304p.",
+      "authors": [
+       "Gintis, H."
+      ],
+      "year": 2009,
+      "title": "The Bounds of Reason: Game Theory and the Unification of Behavioral Sciences",
+      "journal": "Princeton University Press",
+      "volume": null,
+      "issue": null,
+      "pages": "304p.",
+      "doi": null
+     },
+     {
+      "raw": "後藤 晶(2014a)「損失と協力行動に関する一考察：成果報酬条件におけるカタストロフゲームによる実験的アプローチ」，『情報知識学会誌』，24(2)，pp.164-171.",
+      "authors": [
+       "後藤 晶"
+      ],
+      "year": 2014,
+      "title": "損失と協力行動に関する一考察：成果報酬条件におけるカタストロフゲームによる実験的アプローチ",
+      "journal": "情報知識学会誌",
+      "volume": "24",
+      "issue": "2",
+      "pages": "164-171",
+      "doi": null
+     },
+     {
+      "raw": "後藤 晶(2014b)「損失が発生する「範囲」は協力行動に影響を与えるか？：カタストロフゲームによる実験的アプローチ」，『情報コミュニケーション学会誌』，10(1), pp.17-26.",
+      "authors": [
+       "後藤 晶"
+      ],
+      "year": 2014,
+      "title": "損失が発生する「範囲」は協力行動に影響を与えるか？：カタストロフゲームによる実験的アプローチ",
+      "journal": "情報コミュニケーション学会誌",
+      "volume": "10",
+      "issue": "1",
+      "pages": "17-26",
+      "doi": null
+     },
+     {
+      "raw": "石野 卓也・大垣 昌夫・亀坂 安紀子・村井 俊哉（2011）「東日本大震災の幸福感への影響」，Keio/Kyoto Global COE Discussion PaperSeries, DP2011-038, pp.1-13.",
+      "authors": [
+       "石野 卓也",
+       "大垣 昌夫",
+       "亀坂 安紀子",
+       "村井 俊哉"
+      ],
+      "year": 2011,
+      "title": "東日本大震災の幸福感への影響",
+      "journal": "Keio/Kyoto Global COE Discussion Paper Series",
+      "volume": null,
+      "issue": null,
+      "pages": "1-13",
+      "doi": null
+     },
+     {
+      "raw": "Johnson, D. D. P., Stopkat, P., & Knights, S.（2003）The puzzle of human cooperation. , 421, pp.911-912.",
+      "authors": [
+       "Johnson, D. D. P.",
+       "Stopkat, P.",
+       "Knights, S."
+      ],
+      "year": 2003,
+      "title": "The puzzle of human cooperation",
+      "journal": null,
+      "volume": "421",
+      "issue": null,
+      "pages": "911-912",
+      "doi": null
+     },
+     {
+      "raw": "Johnson, D. D. P.（2005）God’ s Punishment and in 186 World Cultures, Human Nature, 16(4), pp.410-446.",
+      "authors": [
+       "Johnson, D. D. P."
+      ],
+      "year": 2005,
+      "title": "God's Punishment and in 186 World Cultures",
+      "journal": "Human Nature",
+      "volume": "16",
+      "issue": "4",
+      "pages": "410-446",
+      "doi": null
+     },
+     {
+      "raw": "Keser, C., Markstädter, A., Schmidt, M., & Schnitzler, C.（2011）Rich Man and Lazarus – Asymmetric Endowments in Public-Goods Experiments, < http://www.indiana. edu/~eco ndept/conference/GameTheory/Keser.pdf>, Accessed 2014, September 1, pp.1–27.",
+      "authors": [
+       "Keser, C.",
+       "Markstädter, A.",
+       "Schmidt, M.",
+       "Schnitzler, C."
+      ],
+      "year": 2011,
+      "title": "Rich Man and Lazarus – Asymmetric Endowments in Public-Goods Experiments",
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": "1-27",
+      "doi": null
+     },
+     {
+      "raw": "K u z n e t s ov a , A ., B r o c k h o ff, P. B . a n d Christensen R.H.B.（2014）lmerTest: Tests for Random and Fixed Effects for Linear Mixed Efect Models（lmer Objects of lme4 package). R package version 2.0-6. <http:// CRAN.R-project.org/package=lmerTest> Accessed 2014, September 1.",
+      "authors": [
+       "Kuznetsova, A.",
+       "Brockhoff, P. B.",
+       "Christensen, R. H. B."
+      ],
+      "year": 2014,
+      "title": "lmerTest: Tests for Random and Fixed Effects for Linear Mixed Effect Models (lmer Objects of lme4 package)",
+      "journal": "R package version 2.0-6",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "Ledyard, J. O.（1995）Public Goods: A Survey of Experimental Research, in Kagel J. H. and Roth, A. E., The Handbook of , pp.111-194, Princeton University Press, Princeton, 744p.",
+      "authors": [
+       "Ledyard, J. O."
+      ],
+      "year": 1995,
+      "title": "Public Goods: A Survey of Experimental Research",
+      "journal": "The Handbook of Experimental Economics",
+      "volume": null,
+      "issue": null,
+      "pages": "111-194",
+      "doi": null
+     },
+     {
+      "raw": "Lichtenstein, S., Slovic, P., Fischhoff, B., Layman, M. and Combs, B.（1978）Judged Frequency of Lethal Events, Journal of Experimental Psychology: Human Learning , 4, pp.551-578.",
+      "authors": [
+       "Lichtenstein, S.",
+       "Slovic, P.",
+       "Fischhoff, B.",
+       "Layman, M.",
+       "Combs, B."
+      ],
+      "year": 1978,
+      "title": "Judged Frequency of Lethal Events",
+      "journal": "Journal of Experimental Psychology: Human Learning and Memory",
+      "volume": "4",
+      "issue": null,
+      "pages": "551-578",
+      "doi": null
+     },
+     {
+      "raw": "Neitzel, J. & Sääksvuori, L.（2013）Normative Conflict and Cooperation in Sequential Social Dilemmas, *Annual Conference 2013 Competition Policy and Regulation in a Global Economic Order*, 79904, <http://econstor.eu/bitstream/10419/79904/1/VfS_2013_pid_725.pdf>, Accessed 2014, September 1.",
+      "authors": [
+       "Neitzel, J.",
+       "Sääksvuori, L."
+      ],
+      "year": 2013,
+      "title": "Normative Conflict and Cooperation in Sequential Social Dilemmas",
+      "journal": "Annual Conference 2013 Competition Policy and Regulation in a Global Economic Order",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "Posner, R. (2004) *Catastrophe: risk and responses*, Oxford University Press, Oxford, 336p.",
+      "authors": [
+       "Posner, R."
+      ],
+      "year": 2004,
+      "title": "Catastrophe: risk and responses",
+      "journal": "Oxford University Press",
+      "volume": null,
+      "issue": null,
+      "pages": "336p.",
+      "doi": null
+     },
+     {
+      "raw": "R Core Team (2014) R: A language and environment for statistical computing. R Foundation for Statistical Computing, <http://www.R-project.org/>, Austria, Accessed 2014, September 1.",
+      "authors": [
+       "R Core Team"
+      ],
+      "year": 2014,
+      "title": "R: A language and environment for statistical computing",
+      "journal": "R Foundation for Statistical Computing",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null
+     },
+     {
+      "raw": "Raphael, B. (1986) *When Disaster Strikes: How individuals and Communities Cope With Catastrophe*, Basic Books, New York, 342p.",
+      "authors": [
+       "Raphael, B."
+      ],
+      "year": 1986,
+      "title": "When Disaster Strikes: How individuals and Communities Cope With Catastrophe",
+      "journal": "Basic Books",
+      "volume": null,
+      "issue": null,
+      "pages": "342p.",
+      "doi": null
+     },
+     {
+      "raw": "Rebecca, S. (2010) *A Paradise Built in Hell: The Extraordinary Communities That Arise in Disaster*, Penguin Books, London, 368p.",
+      "authors": [
+       "Rebecca, S."
+      ],
+      "year": 2010,
+      "title": "A Paradise Built in Hell: The Extraordinary Communities That Arise in Disaster",
+      "journal": "Penguin Books",
+      "volume": null,
+      "issue": null,
+      "pages": "368p.",
+      "doi": null
+     },
+     {
+      "raw": "Sefton, M., Shupp, R., & Walker, J. M. (2007). The effect of rewards and sanctions in provision of public goods. *Economic Inquiry*, 45, pp.671-690.",
+      "authors": [
+       "Sefton, M.",
+       "Shupp, R.",
+       "Walker, J. M."
+      ],
+      "year": 2007,
+      "title": "The effect of rewards and sanctions in provision of public goods",
+      "journal": "Economic Inquiry",
+      "volume": "45",
+      "issue": null,
+      "pages": "671-690",
+      "doi": null
+     },
+     {
+      "raw": "Smith, V., (1976) Experimental Economics: Induced Value Theory, *The American Economic Review*, 66, pp.274-279.",
+      "authors": [
+       "Smith, V."
+      ],
+      "year": 1976,
+      "title": "Experimental Economics: Induced Value Theory",
+      "journal": "The American Economic Review",
+      "volume": "66",
+      "issue": null,
+      "pages": "274-279",
+      "doi": null
+     },
+     {
+      "raw": "竹村和久 (2009) 『行動意思決定論-経済行動の心理学-』，日本評論社，213p.",
+      "authors": [
+       "竹村和久"
+      ],
+      "year": 2009,
+      "title": "行動意思決定論-経済行動の心理学-",
+      "journal": "日本評論社",
+      "volume": null,
+      "issue": null,
+      "pages": "213p.",
+      "doi": null
+     },
+     {
+      "raw": "Thom, R., (1975) *Structural Stability and Morphogenesis*, Reprint in 1994, Westview Press, New York, 400p.",
+      "authors": [
+       "Thom, R."
+      ],
+      "year": 1975,
+      "title": "Structural Stability and Morphogenesis",
+      "journal": "Westview Press",
+      "volume": null,
+      "issue": null,
+      "pages": "400p.",
+      "doi": null
+     },
+     {
+      "raw": "Vladimir, I. A. (1991) *Catastrophe Theory*, Third, Revised and Expanded Edition, Reprint in 2003, Springer, Berlin, 168p.",
+      "authors": [
+       "Vladimir, I. A."
+      ],
+      "year": 1991,
+      "title": "Catastrophe Theory",
+      "journal": "Springer",
+      "volume": null,
+      "issue": null,
+      "pages": "168p.",
+      "doi": null
+     },
+     {
+      "raw": "Wickham, H. (2009) *ggplot2: elegant graphics for data analysis*, Springer, Berlin, 213p.",
+      "authors": [
+       "Wickham, H."
+      ],
+      "year": 2009,
+      "title": "ggplot2: elegant graphics for data analysis",
+      "journal": "Springer",
+      "volume": null,
+      "issue": null,
+      "pages": "213p.",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "annotator_b": {
+   "zone": "A",
+   "presence": "present",
+   "value": {
+    "references": [
+     {
+      "raw": "Akaike, H.（1973）Information Theory and An Extension of the Maximum Likelihood P r i nciple, Proceedin<sub>g</sub>s of the 2nd International Symposium on Information , Petrov, B. N., and Caski, F.（eds.), Akadimiai Kiado, Budapest, pp.267-281.",
+      "authors": [
+       "Akaike, H."
+      ],
+      "year": 1973,
+      "title": "Information Theory and An Extension of the Maximum Likelihood Principle",
+      "journal": "Proceedings of the 2nd International Symposium on Information Theory",
+      "volume": null,
+      "issue": null,
+      "pages": "267-281",
+      "doi": null
+     },
+     {
+      "raw": "後藤 晶(2014a)「損失と協力行動に関する一考察：成果報酬条件におけるカタストロフゲームによる実験的アプローチ」，『情報知識学会誌』，24(2)，pp.164-171.",
+      "authors": [
+       "後藤 晶"
+      ],
+      "year": 2014,
+      "title": "損失と協力行動に関する一考察：成果報酬条件におけるカタストロフゲームによる実験的アプローチ",
+      "journal": "情報知識学会誌",
+      "volume": "24",
+      "issue": "2",
+      "pages": "164-171",
+      "doi": null
+     },
+     {
+      "raw": "後藤 晶(2014b)「損失が発生する「範囲」は協力行動に影響を与えるか？：カタストロフゲームによる実験的アプローチ」，『情報コミュニケーション学会誌』，10(1), pp.17-26.",
+      "authors": [
+       "後藤 晶"
+      ],
+      "year": 2014,
+      "title": "損失が発生する「範囲」は協力行動に影響を与えるか？：カタストロフゲームによる実験的アプローチ",
+      "journal": "情報コミュニケーション学会誌",
+      "volume": "10",
+      "issue": "1",
+      "pages": "17-26",
+      "doi": null
+     },
+     {
+      "raw": "石野 卓也・大垣 昌夫・亀坂 安紀子・村井 俊哉（2011）「東日本大震災の幸福感への影響」，Keio/Kyoto Global COE Discussion PaperSeries, DP2011-038, pp.1-13.",
+      "authors": [
+       "石野 卓也",
+       "大垣 昌夫",
+       "亀坂 安紀子",
+       "村井 俊哉"
+      ],
+      "year": 2011,
+      "title": "東日本大震災の幸福感への影響",
+      "journal": "Keio/Kyoto Global COE Discussion Paper Series",
+      "volume": null,
+      "issue": null,
+      "pages": "1-13",
+      "doi": null
+     }
+    ]
+   }
+  },
+  "norm_equal": false,
+  "blind": "coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/A/00528_ssi_4_1_4_1.json"
+ }
+]

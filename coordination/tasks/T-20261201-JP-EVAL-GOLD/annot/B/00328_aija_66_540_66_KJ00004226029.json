@@ -1,0 +1,501 @@
+{
+ "doc": "00328_aija_66_540_66_KJ00004226029",
+ "zone": "B",
+ "document_type": "article",
+ "title": "潜熱蓄熱壁体による躯体蓄熱システムに関する研究\n潜熱蓄熱ボードの性能把握および適用効果の検討",
+ "title_en": "RESEARCH ON THE THERMAL STORAGE OF PCM (PHASE CHANGE MATERIAL) WALLBOARD\nThe measurements of the thermal behavior and the effect of application as room side wall",
+ "authors": [
+  "近藤武士",
+  "射場本 忠彦",
+  "坪田祐二",
+  "鎌田元康"
+ ],
+ "affiliations": [
+  "東京大学大学院工学系研究科建築学専攻",
+  "東京電機大学工学部建築学科",
+  "東京電力(株)電力技術研究所"
+ ],
+ "journal": "日本建築学会計画系論文集",
+ "journal_en": "J. Archit. Plann. Environ. Eng., AIJ",
+ "year": 2001,
+ "volume": null,
+ "issue": "540",
+ "pages_range": "23-29",
+ "keywords": {
+  "keywords": [
+   "Latent heat thermal storage",
+   "Building thermal storage",
+   "Phase change material",
+   "潜熱蓄熱",
+   "躯体蓄熱",
+   "相変化物質"
+  ]
+ },
+ "abstract": {
+  "abstract": null,
+  "abstract_en": "A large thermal capacity is effective in keeping heat load more flat, and making the heating and cooling equipment small. In this study, it shows about the effects on applying the PCM (Phase Change Material)-wallboard, which is the plasterboard with PCM pellets, and the melting point of the PCM is approximately the room temperature. This melting point of the PCM is helpful to keep the space temperature and heat load more flat all the year around. By using the PCM-wallboard to a wooden house, it makes the space temperature and heat load more flat, as that of concrete house, by the latent heat thermal storage. This paper shows about the measurement for the thermal behavior of the PCM-wallboard as a basic ability, the field experiments using experimental model houses, and the study on the simulation program, to examine the possibility of keeping the space temperature and heat load more flat and also the possibility of the peak-cut control."
+ },
+ "abstract_en": null,
+ "body_excerpt": "近年，建築躯体を蓄熱体とした躯体蓄熱の研究が盛んに行われている。これは，エネルギー供給からくる蓄熱システムの必要性と，蓄熱体として既存のコンクリート床スラブなどを使用できることの経済性に起因するものと思われる。",
+ "citation_spans": [
+  "^{注1}",
+  "^{7),8)}",
+  "^{[15],16}",
+  "^{9)-12)}",
+  "^{1)-6)}",
+  "^{9)}",
+  "^{2),3),13)}",
+  "^{6)}",
+  "^{14)}"
+ ],
+ "references": [
+  {
+   "raw": "1) 岩城恵美子, 射場本忠彦, 坪田祐二他: 潜熱蓄熱ボードを用いた躯体蓄熱システムに関する研究 (その2) 石膏ボード/蓄熱ボードによる基本性能比較実験, 日本建築学会大会学術講演梗概集, P1521-1522, 1992.8",
+   "authors": [
+    "岩城恵美子",
+    "射場本忠彦",
+    "坪田祐二"
+   ],
+   "year": 1992,
+   "title": "潜熱蓄熱ボードを用いた躯体蓄熱システムに関する研究 (その2) 石膏ボード/蓄熱ボードによる基本性能比較実験",
+   "journal": "日本建築学会大会学術講演梗概集",
+   "volume": null,
+   "issue": null,
+   "pages": "P1521-1522",
+   "doi": null
+  },
+  {
+   "raw": "2) 坪田祐二, 射場本忠彦他: 潜熱蓄熱ボードを用いた躯体蓄熱システムに関する研究 (その3) 温度制御による基本性能把握実験, 日本建築学会大会学術講演梗概集, P1683-1684, 1993.9",
+   "authors": [
+    "坪田祐二",
+    "射場本忠彦"
+   ],
+   "year": 1993,
+   "title": "潜熱蓄熱ボードを用いた躯体蓄熱システムに関する研究 (その3) 温度制御による基本性能把握実験",
+   "journal": "日本建築学会大会学術講演梗概集",
+   "volume": null,
+   "issue": null,
+   "pages": "P1683-1684",
+   "doi": null
+  },
+  {
+   "raw": "3) 渡邊 聡, 射場本忠彦, 坪田祐二他: 潜熱壁体による躯体蓄熱システムに関する研究 上下温度分布低減の一考察, 空気調和・衛生工学会学術講演会論文集, P1661-1664, 1994.10",
+   "authors": [
+    "渡邊 聡",
+    "射場本忠彦",
+    "坪田祐二"
+   ],
+   "year": 1994,
+   "title": "潜熱壁体による躯体蓄熱システムに関する研究 上下温度分布低減の一考察",
+   "journal": "空気調和・衛生工学会学術講演会論文集",
+   "volume": null,
+   "issue": null,
+   "pages": "P1661-1664",
+   "doi": null
+  },
+  {
+   "raw": "4) 渡邊 聡, 射場本忠彦, 坪田祐二, 近藤武士他: 潜熱壁体による躯体蓄熱システムに関する研究 住宅における冷房ピークカット運転の可能性の検討, 空地調和・衛生工学会学術講演会論文集, P993-996, 1995.10",
+   "authors": [
+    "渡邊 聡",
+    "射場本忠彦",
+    "坪田祐二",
+    "近藤武士"
+   ],
+   "year": 1995,
+   "title": "潜熱壁体による躯体蓄熱システムに関する研究 住宅における冷房ピークカット運転の可能性の検討",
+   "journal": "空地調和・衛生工学会学術講演会論文集",
+   "volume": null,
+   "issue": null,
+   "pages": "P993-996",
+   "doi": null
+  },
+  {
+   "raw": "5) 細田 剛, 射場本忠彦, 坪田祐二他: 潜熱壁体による躯体蓄熱システムに関する研究 住宅モデルにおける冷房ピークカット運転の実験と数値シミュレーションによる検討, 空気調和・衛生工学会学術講演会論文集, P693-696, 1997.8",
+   "authors": [
+    "細田 剛",
+    "射場本忠彦",
+    "坪田祐二"
+   ],
+   "year": 1997,
+   "title": "潜熱壁体による躯体蓄熱システムに関する研究 住宅モデルにおける冷房ピークカット運転の実験と数値シミュレーションによる検討",
+   "journal": "空気調和・衛生工学会学術講演会論文集",
+   "volume": null,
+   "issue": null,
+   "pages": "P693-696",
+   "doi": null
+  },
+  {
+   "raw": "6) 近藤武士: 潜熱蓄熱壁体による温熱環境改善および熱負荷平準化に関する研究, 学位論文 (東京大学), 2000.3",
+   "authors": [
+    "近藤武士"
+   ],
+   "year": 2000,
+   "title": "潜熱蓄熱壁体による温熱環境改善および熱負荷平準化に関する研究",
+   "journal": "学位論文 (東京大学)",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "7) Activities in Support of the Wax-Impregnated Wallboard Concept., R.J. Kedl and T.K. Stovall Engineering Technology Division Oak Ridge National Laboratory, Proceedings of the U.S. Department of Energy Thermal Energy Storage Research Activities Preview 1989",
+   "authors": [
+    "R.J. Kedl",
+    "T.K. Stovall"
+   ],
+   "year": 1989,
+   "title": "Activities in Support of the Wax-Impregnated Wallboard Concept.",
+   "journal": "Proceedings of the U.S. Department of Energy Thermal Energy Storage Research Activities Preview",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "8) Development of PCM Wallboard for Heating and Cooling of Residential Buildings., Ival O. Salyer and Anil K. Sircar The University of Dayton Research Institute, Proceedings of the U.S. Department of Energy Thermal Energy Storage Research Activities Preview 1989",
+   "authors": [
+    "Ival O. Salyer",
+    "Anil K. Sircar"
+   ],
+   "year": 1989,
+   "title": "Development of PCM Wallboard for Heating and Cooling of Residential Buildings.",
+   "journal": "Proceedings of the U.S. Department of Energy Thermal Energy Storage Research Activities Preview",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "9) 黒木友裕, 鉾井修一, 松本 衛: 室内温熱環境制御への潜熱蓄熱材の利用, 日本建築学会大会学術講演梗概集, P407-408, 1996.9",
+   "authors": [
+    "黒木友裕",
+    "鉾井修一",
+    "松本 衛"
+   ],
+   "year": 1996,
+   "title": "室内温熱環境制御への潜熱蓄熱材の利用",
+   "journal": "日本建築学会大会学術講演梗概集",
+   "volume": null,
+   "issue": null,
+   "pages": "P407-408",
+   "doi": null
+  },
+  {
+   "raw": "10) 黒木友裕, 鉾井修一, 松本 衛: 室内温熱環境制御への潜熱蓄熱材の利用 (その2) 室温変動抑制効果と最適厚さの算定, 日本建築学会大会学術講演梗概集, P443-444, 1997.9",
+   "authors": [
+    "黒木友裕",
+    "鉾井修一",
+    "松本 衛"
+   ],
+   "year": 1997,
+   "title": "室内温熱環境制御への潜熱蓄熱材の利用 (その2) 室温変動抑制効果と最適厚さの算定",
+   "journal": "日本建築学会大会学術講演梗概集",
+   "volume": null,
+   "issue": null,
+   "pages": "P443-444",
+   "doi": null
+  },
+  {
+   "raw": "11) 斎藤宏昭, 土屋喬雄: 木造住宅における潜熱蓄熱材の適用に関する研究 (その1) 潜熱蓄熱材の数値解析と比較実験, 日本建築学会大会学術講演梗概集, P669-670, 1994.9",
+   "authors": [
+    "斎藤宏昭",
+    "土屋喬雄"
+   ],
+   "year": 1994,
+   "title": "木造住宅における潜熱蓄熱材の適用に関する研究 (その1) 潜熱蓄熱材の数値解析と比較実験",
+   "journal": "日本建築学会大会学術講演梗概集",
+   "volume": null,
+   "issue": null,
+   "pages": "P669-670",
+   "doi": null
+  },
+  {
+   "raw": "12) 松岡大介, 土屋喬雄, 斎藤宏昭: 木造住宅における潜熱蓄熱材の適用に関する研究 (その2) 実大4室モデルによるシミュレーション実験, 日本建築学会大会学術講演梗概集, P671-672, 1994.9",
+   "authors": [
+    "松岡大介",
+    "土屋喬雄",
+    "斎藤宏昭"
+   ],
+   "year": 1994,
+   "title": "木造住宅における潜熱蓄熱材の適用に関する研究 (その2) 実大4室モデルによるシミュレーション実験",
+   "journal": "日本建築学会大会学術講演梗概集",
+   "volume": null,
+   "issue": null,
+   "pages": "P671-672",
+   "doi": null
+  },
+  {
+   "raw": "13) 山羽 基他: 小規模既存建物への潜熱蓄熱システムの適用に関する研究 (その2) 蓄熱材の吸・放熱特性を考慮したシミュレーション, 日本建築学会大会学術講演梗概集, P1031-1032, 1998.9",
+   "authors": [
+    "山羽 基"
+   ],
+   "year": 1998,
+   "title": "小規模既存建物への潜熱蓄熱システムの適用に関する研究 (その2) 蓄熱材の吸・放熱特性を考慮したシミュレーション",
+   "journal": "日本建築学会大会学術講演梗概集",
+   "volume": null,
+   "issue": null,
+   "pages": "P1031-1032",
+   "doi": null
+  },
+  {
+   "raw": "14) 戸河里敏: 大空間空調・熱環境計画手法の研究, 学位論文 (東京大学), 1994.2",
+   "authors": [
+    "戸河里敏"
+   ],
+   "year": 1994,
+   "title": "大空間空調・熱環境計画手法の研究",
+   "journal": "学位論文 (東京大学)",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "15) 熱物性ハンドブック, 日本熱物性学会編, 養賢堂",
+   "authors": [],
+   "year": null,
+   "title": "熱物性ハンドブック",
+   "journal": "養賢堂",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "16) 斎藤安俊: 物質科学のための熱分析の基礎, 共立出版",
+   "authors": [
+    "斎藤安俊"
+   ],
+   "year": null,
+   "title": "物質科学のための熱分析の基礎",
+   "journal": "共立出版",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [
+  "標準気象データ（東京）"
+ ],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "潜熱蓄熱壁体による躯体蓄熱システムに関する研究\n潜熱蓄熱ボードの性能把握および適用効果の検討"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "近藤武士*, 射場本 忠彦**, 坪田祐二***, 鎌田元康****"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "* 東京大学大学院工学系研究科建築学専攻 博士(工学)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "*** 東京電力(株)電力技術研究所"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "日本建築学会計画系論文集 第540号, 23-29, 2001年2月"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "J. Archit. Plann. Environ. Eng., AIJ, No. 540, 23-29, Feb., 2001"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "日本建築学会計画系論文集 第540号, 23-29, 2001年2月"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "第540号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "23-29"
+   },
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "23"
+   },
+   {
+    "page": 6,
+    "uid": "u6_11",
+    "kind": "quote",
+    "quote": "29"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "Keywords: Latent heat thermal storage, Building thermal storage, Phase change material\n潜熱蓄熱, 躯体蓄熱, 相変化物質"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "そこで、本論文は、潜熱蓄熱材を使用した内壁材（以降、潜熱蓄熱壁体）を作製し、木造など熱容量の小さい建物での利用を念頭に置き、熱容量を付加することによる室内温熱環境改善および熱負荷平準化効果に関する検討を行った。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "A large thermal capacity is effective in keeping heat load more flat, and making the heating and cooling equipment small."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "近年，建築躯体を蓄熱体とした躯体蓄熱の研究が盛んに行われている。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "quote",
+    "quote": "融点が室温レベル  ^{注1} （20～30℃）の潜熱蓄熱材を使用することによって"
+   },
+   {
+    "page": 1,
+    "uid": "u1_6",
+    "kind": "quote",
+    "quote": "石膏ボード等に含浸させ壁体を作製した研究  ^{7),8)} が行われたが"
+   },
+   {
+    "page": 3,
+    "uid": "u3_4",
+    "kind": "quote",
+    "quote": "みかけの比熱を用いた潜熱量のモデル化を使用した研究  ^{9)-12)} は，本研究  ^{1)-6)} を含め多く行われている。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 6,
+    "uid": "u6_4",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 6,
+    "uid": "u6_6",
+    "kind": "quote",
+    "quote": "1) 岩城恵美子, 射場本忠彦, 坪田祐二他: 潜熱蓄熱ボードを用いた躯体蓄熱システムに関する研究 (その2) 石膏ボード/蓄熱ボードによる基本性能比較実験, 日本建築学会大会学術講演梗概集, P1521-1522, 1992.8"
+   },
+   {
+    "page": 6,
+    "uid": "u6_6",
+    "kind": "quote",
+    "quote": "16) 斎藤安俊: 物質科学のための熱分析の基礎, 共立出版"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "counter",
+    "quote": "日本建築学会計画系論文集 第540号, 23-29, 2001年2月",
+    "how": "页眉全行只有「第540号」与英文「No. 540」，无「第N巻/Vol.N」；p0~p6 共 7 页逐块扫描，正文与文末均未出现卷号。按规范第6条，通巻号不得当卷号，故卷判 absent，540 记入「期」并注明通巻"
+   }
+  ],
+  "基金": [
+   {
+    "page": 6,
+    "uid": "u6_2",
+    "kind": "counter",
+    "quote": "松下電工(株)中央研究所には，潜熱蓄熱ボード試作に協力していただきました。アグネ技術センターには，潜熱蓄熱材の比熱測定に協力していただきました。",
+    "how": "全文 7 页扫描：唯一致谢段(u6_1「謝 辞」下的 u6_2)只写两家单位的試作・測定協力，无科研費/JSPS/KAKENHI/課題番号/助成金/Grants-in-Aid 任一形态，也无资助编号"
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_8",
+    "kind": "counter",
+    "quote": "潜熱量変化型モデルを適用し，住宅の一室をモデルとした数値計算プログラム（以降，室シミュレーション）を作成した。",
+    "how": "数值计算与统计均用作者自编「室シミュレーション」(一次元前進差分法・Gebhart放射吸収係数)，全文 7 页无 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等具名软件；表2 的測定機器 SH-3000 是比熱測定装置，不属分析软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 3,
+    "uid": "u3_13",
+    "kind": "quote",
+    "quote": "計算は標準気象データ（東京）を外界条件として一年間行い，表5に示す評価指標に基づき，室内空気温度平滑化および熱負荷平準化の効果について評価した。"
+   }
+  ]
+ },
+ "notes": [
+  "刊行体是「日本建築学会計画系論文集」第540号：该刊只用通巻号，故 issue=540、volume 判 absent（规范 §3-6「通巻号不得当卷号」），并在期上注明通巻",
+  "日文摘要 OCR 只剩缩进段（「Keywords」行之后那段结语式文字），无「概要」标记行；英文摘要完整(u0_5/u0_6)，故 abstract 取日文结语段、abstract_en 取英文首段",
+  "数据集按「標準気象データ（東京）」计入：p3 明写用作一年期外界条件（属规范 §3-16 的日文统计/标准数据类）；表7 另有「標準気象データ(東京)真夏日」同一来源",
+  "参考文献 16 条在 p6:u6_6 一个块内按行排列，另附「注1)」作者注；u6_6 末尾的「注1」不是文献条目，未计入",
+  "2026-12-01 仲裁：摘要（present）p0:u0_5 + p0:u0_6 为连续英文摘要，B 全录两段，A 只取首段；日文段 p0:u0_7「そこで、本論文は、…」自「そこで」起，是摘要中段而非起点（§4.2），A 的 abstract 不成立，B 置 null 正确。"
+ ]
+}

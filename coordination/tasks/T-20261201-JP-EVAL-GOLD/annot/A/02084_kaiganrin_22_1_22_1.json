@@ -1,0 +1,593 @@
+{
+ "doc": "02084_kaiganrin_22_1_22_1",
+ "zone": "A",
+ "document_type": "article",
+ "title": "飛砂の衝突が樹木葉に及ぼすダメージについて －簡易装置による砂吹き付け実験の試み－",
+ "title_en": "Damage to tree leaves caused by wind-blown sand impact －Trial of sandblasting experiment using a self-made simple apparatus－",
+ "authors": [
+  "吉崎真司",
+  "川端 茜",
+  "土屋 翼",
+  "関 波汐風"
+ ],
+ "affiliations": {
+  "affiliations": [
+   "東京都市大学名誉教授",
+   "東京都市大學環境學部"
+  ]
+ },
+ "journal": "海岸林学会誌",
+ "journal_en": "Journal of the Japanese Society of Coastal Forest",
+ "year": 2023,
+ "volume": "22",
+ "issue": "1",
+ "pages_range": "1-7",
+ "keywords": [],
+ "abstract": null,
+ "abstract_en": "To investigate the possibility of using broadleaf trees for the future development of coastal forests, we constructed a simple experimental apparatus for developing wounds on the surface of leaves caused by blown sand, and conducted experiments on the effects of the type and area of wounds and the presence of wounds on the salt content in the leaves. The results of this study suggest that the appearance of scratches on the leaf surface is caused not only by the rubbing of branches and leaves by strong winds such as typhoons, as has been conventionally thought, but also by \"blown sand impact,\" which causes dehydration of the leaves and salt intrusion. The findings are useful for the selection of broadleaf tree species to be used in future coastal forest development.",
+ "body_excerpt": "2011 年 3 月 11 日に発生した東北地方太平洋沖地震による巨大津波は，東北から関東に至る太平洋沿岸の海岸林に甚大な被害をもたらした．",
+ "citation_spans": {
+  "citation_spans": [
+   "(猿田他, 2018)",
+   "(林田,2012)",
+   "(吉崎,2021)",
+   "(近田,2013)",
+   "(青野他,1974)",
+   "堀田(2012)",
+   "真木(1999)",
+   "ミロス・ホリー(1983)",
+   "(田中他, 2002)",
+   "Onoda et al. (2011)",
+   "(国正他，2012)",
+   "倉内(1956)",
+   "井出(1963)"
+  ]
+ },
+ "references": [
+  {
+   "raw": "[1] 青野英也・築瀬好充・杉井四郎(1974):茶園の潮風害発生機構, 農業気象, 30(3). pp.131-140.",
+   "authors": [
+    "青野英也",
+    "築瀬好充",
+    "杉井四郎"
+   ],
+   "year": 1974,
+   "title": "茶園の潮風害発生機構",
+   "journal": "農業気象",
+   "volume": "30",
+   "issue": "3",
+   "pages": "131-140",
+   "doi": null
+  },
+  {
+   "raw": "[2] 猿田けい・山田晋也・近藤晃(2018):遠州灘海岸防潮堤植栽木の適応状況と活着阻害要因について, 第129回日本森林学会大会学術講演集.",
+   "authors": [
+    "猿田けい",
+    "山田晋也",
+    "近藤晃"
+   ],
+   "year": 2018,
+   "title": "遠州灘海岸防潮堤植栽木の適応状況と活着阻害要因について",
+   "journal": "第129回日本森林学会大会学術講演集",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[3] 林田光祐(2012):海岸域の生物多様性を考慮した海岸防災林の再生, 水利科学, 56(3), pp.28-38.",
+   "authors": [
+    "林田光祐"
+   ],
+   "year": 2012,
+   "title": "海岸域の生物多様性を考慮した海岸防災林の再生",
+   "journal": "水利科学",
+   "volume": "56",
+   "issue": "3",
+   "pages": "28-38",
+   "doi": null
+  },
+  {
+   "raw": "[4] 林田光祐(2021):海岸防災林の再生過程を振り返る, グリーンエイジ, 48(5), pp. 2-3.",
+   "authors": [
+    "林田光祐"
+   ],
+   "year": 2021,
+   "title": "海岸防災林の再生過程を振り返る",
+   "journal": "グリーンエイジ",
+   "volume": "48",
+   "issue": "5",
+   "pages": "2-3",
+   "doi": null
+  },
+  {
+   "raw": "[5] 東日本大震災に係る海岸防災林の再生に関する検討会(2012):今後の海岸防災林の再生について, PP. 80.",
+   "authors": [
+    "東日本大震災に係る海岸防災林の再生に関する検討会"
+   ],
+   "year": 2012,
+   "title": "今後の海岸防災林の再生について",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": "80",
+   "doi": null
+  },
+  {
+   "raw": "[6] 堀田新太郎(2012):砂質海岸における飛砂現象:物理量の数的表示とその適用限界, 地形, 第33巻第3号, pp. 259-280.",
+   "authors": [
+    "堀田新太郎"
+   ],
+   "year": 2012,
+   "title": "砂質海岸における飛砂現象:物理量の数的表示とその適用限界",
+   "journal": "地形",
+   "volume": "33",
+   "issue": "3",
+   "pages": "259-280",
+   "doi": null
+  },
+  {
+   "raw": "[7] 井出久登(1963):造園樹木の耐潮性に関する研究, 造園雑誌 21(1), pp. 18-23.",
+   "authors": [
+    "井出久登"
+   ],
+   "year": 1963,
+   "title": "造園樹木の耐潮性に関する研究",
+   "journal": "造園雑誌",
+   "volume": "21",
+   "issue": "1",
+   "pages": "18-23",
+   "doi": null
+  },
+  {
+   "raw": "[8] Wayne Rasband (2017) ImageJ1.53.p, National Institute of Health, USA.",
+   "authors": [
+    "Wayne Rasband"
+   ],
+   "year": 2017,
+   "title": "ImageJ1.53.p",
+   "journal": "National Institute of Health, USA",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[9] 小林享夫(1957):スギの暗色枝枯病に関する研究, 林業試験場研究報告, NO.96, pp. 17-37.",
+   "authors": [
+    "小林享夫"
+   ],
+   "year": 1957,
+   "title": "スギの暗色枝枯病に関する研究",
+   "journal": "林業試験場研究報告",
+   "volume": null,
+   "issue": "96",
+   "pages": "17-37",
+   "doi": null
+  },
+  {
+   "raw": "[10] 近田文弘(2013):なぜ、クロマツなのか? -日本の海岸防災林の防災機能について-, 海岸防災林学会誌, 12(2), pp. 23-28.",
+   "authors": [
+    "近田文弘"
+   ],
+   "year": 2013,
+   "title": "なぜ、クロマツなのか? -日本の海岸防災林の防災機能について-",
+   "journal": "海岸防災林学会誌",
+   "volume": "12",
+   "issue": "2",
+   "pages": "23-28",
+   "doi": null
+  },
+  {
+   "raw": "[11] 国正あゆ・大敷崇司・澤田佳宏・山本聡・藤原道郎(2012):小型クロロフィル蛍光測定器を用いた水ストレスによる樹勢衰退の客観的診断の可能性, 日本緑化工学会誌, 38(1), pp. 56-60.",
+   "authors": [
+    "国正あゆ",
+    "大敷崇司",
+    "澤田佳宏",
+    "山本聡",
+    "藤原道郎"
+   ],
+   "year": 2012,
+   "title": "小型クロロフィル蛍光測定器を用いた水ストレスによる樹勢衰退の客観的診断の可能性",
+   "journal": "日本緑化工学会誌",
+   "volume": "38",
+   "issue": "1",
+   "pages": "56-60",
+   "doi": null
+  },
+  {
+   "raw": "[12] 倉内一二(1956):塩風害と海岸防災林, 日本生態学会誌, 5(3), pp. 123-127.",
+   "authors": [
+    "倉内一二"
+   ],
+   "year": 1956,
+   "title": "塩風害と海岸防災林",
+   "journal": "日本生態学会誌",
+   "volume": "5",
+   "issue": "3",
+   "pages": "123-127",
+   "doi": null
+  },
+  {
+   "raw": "[13] 真木太一(1999):風と自然-気象学・農業気象・環境改善-, 開発社, 239pp.",
+   "authors": [
+    "真木太一"
+   ],
+   "year": 1999,
+   "title": "風と自然-気象学・農業気象・環境改善-",
+   "journal": "開発社",
+   "volume": null,
+   "issue": null,
+   "pages": "239 pp.",
+   "doi": null
+  },
+  {
+   "raw": "[14] ミロス・ホリー(1983):岡村俊一・春山元寿訳, 侵食-理論と環境対策-, 森北出版株式会社, 229pp.",
+   "authors": [
+    "ミロス・ホリー"
+   ],
+   "year": 1983,
+   "title": "侵食-理論と環境対策-",
+   "journal": "森北出版株式会社",
+   "volume": null,
+   "issue": null,
+   "pages": "229 pp.",
+   "doi": null
+  },
+  {
+   "raw": "[15] 三田瞬一・星崎和彦・佐々木佳明・金田吉弘・和田覚・蒔田明史・小林一三(2009):2004年台風15号による塩風害が秋田県の樹木に与えた影響:樹種, 地域による変動及び海岸マツ林の防風効果, 樹木医学研究, 13(3), pp. 125-138.",
+   "authors": [
+    "三田瞬一",
+    "星崎和彦",
+    "佐々木佳明",
+    "金田吉弘",
+    "和田覚",
+    "蒔田明史",
+    "小林一三"
+   ],
+   "year": 2009,
+   "title": "2004年台風15号による塩風害が秋田県の樹木に与えた影響:樹種, 地域による変動及び海岸マツ林の防風効果",
+   "journal": "樹木医学研究",
+   "volume": "13",
+   "issue": "3",
+   "pages": "125-138",
+   "doi": null
+  },
+  {
+   "raw": "[16] 中島有美子・吉崎真司(2018):西南日本における暖温帯の常緑広葉樹で構成される海岸防災林の群落型と立地条件に付いて, 日本緑化工学会誌, 43(4), pp. 596-604.",
+   "authors": [
+    "中島有美子",
+    "吉崎真司"
+   ],
+   "year": 2018,
+   "title": "西南日本における暖温帯の常緑広葉樹で構成される海岸防災林の群落型と立地条件に付いて",
+   "journal": "日本緑化工学会誌",
+   "volume": "43",
+   "issue": "4",
+   "pages": "596-604",
+   "doi": null
+  },
+  {
+   "raw": "[17] 日本学術会議東日本大震災復興支援委員会災害に強いまちづくり分科会(2014):いのちを育む安全な沿岸域の形成に向けた海岸防災林の再生に関する提言, pp. 25.",
+   "authors": [
+    "日本学術会議東日本大震災復興支援委員会災害に強いまちづくり分科会"
+   ],
+   "year": 2014,
+   "title": "いのちを育む安全な沿岸域の形成に向けた海岸防災林の再生に関する提言",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": "25",
+   "doi": null
+  },
+  {
+   "raw": "[18] Onoda et al. (2011): Global patterns of leaf mechanical properties., Ecology Letters, pp. 301-312.",
+   "authors": [
+    "Onoda et al."
+   ],
+   "year": 2011,
+   "title": "Global patterns of leaf mechanical properties",
+   "journal": "Ecology Letters",
+   "volume": null,
+   "issue": null,
+   "pages": "301-312",
+   "doi": null
+  },
+  {
+   "raw": "[19] 仰木重蔵他(1961):伊勢湾台風下における三重・愛知両県下の海岸防災林の効果と森林の潮風害に関する調査報告, 林業試験場研究報告, 第127号, pp. 11-153.",
+   "authors": [
+    "仰木重蔵他"
+   ],
+   "year": 1961,
+   "title": "伊勢湾台風下における三重・愛知両県下の海岸防災林の効果と森林の潮風害に関する調査報告",
+   "journal": "林業試験場研究報告",
+   "volume": null,
+   "issue": "127",
+   "pages": "11-153",
+   "doi": null
+  },
+  {
+   "raw": "[20] 佐々木寧・田中規夫・坂本知己(2013):津波と海岸防災林ーバイオシールドの減災効果-, 共立出版株式会社. pp. 209.",
+   "authors": [
+    "佐々木寧",
+    "田中規夫",
+    "坂本知己"
+   ],
+   "year": 2013,
+   "title": "津波と海岸防災林ーバイオシールドの減災効果-",
+   "journal": "共立出版株式会社",
+   "volume": null,
+   "issue": null,
+   "pages": "209",
+   "doi": null
+  },
+  {
+   "raw": "[21] 田中格・松本陽介(2002):光環境の変化に伴う落葉広葉樹10種の個葉の解剖学的構造の変化, 日本生態学会誌, 52, pp. 323-329.",
+   "authors": [
+    "田中格",
+    "松本陽介"
+   ],
+   "year": 2002,
+   "title": "光環境の変化に伴う落葉広葉樹10種の個葉の解剖学的構造の変化",
+   "journal": "日本生態学会誌",
+   "volume": "52",
+   "issue": null,
+   "pages": "323-329",
+   "doi": null
+  },
+  {
+   "raw": "[22] 山本良三・石川雅士・朝倉参(1964):作物の潮風害防止に関する基礎的研究 第2報 潮風害による作物の落葉について, 伊勢湾台風災害の調査研究報告, 名古屋大学災害科学調査会, pp. 142-159.",
+   "authors": [
+    "山本良三",
+    "石川雅士",
+    "朝倉参"
+   ],
+   "year": 1964,
+   "title": "作物の潮風害防止に関する基礎的研究 第2報 潮風害による作物の落葉について",
+   "journal": "伊勢湾台風災害の調査研究報告, 名古屋大学災害科学調査会",
+   "volume": null,
+   "issue": null,
+   "pages": "142-159",
+   "doi": null
+  },
+  {
+   "raw": "[23] 山本隆儀・鈴木雅南子・奥谷紘平・田頭怜子・川上浣・伊藤昌美(2008):8月以後の台風による渋ガキ果実の潮風害(果皮の微細亀裂), その後の脱渋処理で発生する果面汚損および防止対策, 農業気象, 64(2), pp. 69-79.",
+   "authors": [
+    "山本隆儀",
+    "鈴木雅南子",
+    "奥谷紘平",
+    "田頭怜子",
+    "川上浣",
+    "伊藤昌美"
+   ],
+   "year": 2008,
+   "title": "8月以後の台風による渋ガキ果実の潮風害(果皮の微細亀裂), その後の脱渋処理で発生する果面汚損および防止対策",
+   "journal": "農業気象",
+   "volume": "64",
+   "issue": "2",
+   "pages": "69-79",
+   "doi": null
+  },
+  {
+   "raw": "[24] 吉崎真司(2012):海岸防災林再生における広葉樹植栽について, グリーンエイジ, 39(5), pp. 12-15.",
+   "authors": [
+    "吉崎真司"
+   ],
+   "year": 2012,
+   "title": "海岸防災林再生における広葉樹植栽について",
+   "journal": "グリーンエイジ",
+   "volume": "39",
+   "issue": "5",
+   "pages": "12-15",
+   "doi": null
+  },
+  {
+   "raw": "[25] 吉崎真司(2021):被災海岸防災林における広葉樹の植栽状況, グリーンエイジ, 48(5), pp. 16-21.",
+   "authors": [
+    "吉崎真司"
+   ],
+   "year": 2021,
+   "title": "被災海岸防災林における広葉樹の植栽状況",
+   "journal": "グリーンエイジ",
+   "volume": "48",
+   "issue": "5",
+   "pages": "16-21",
+   "doi": null
+  }
+ ],
+ "funding": [
+  "文部科学省科学研究費(B)研究番号 19H02985"
+ ],
+ "software": [
+  "ImageJ1.53.p"
+ ],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "present",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "飛砂の衝突が樹木葉に及ぼすダメージについて"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "吉崎真司"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "関 波汐風"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "東京都市大学名誉教授"
+   },
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "東京都市大學環境學部"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "海岸林学会誌（Journal of the Japanese Society of Coastal Forest）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "22（1）： 1 - 7 , 2023"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "22（1）： 1 - 7 , 2023"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "22（1）： 1 - 7 , 2023"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "22（1）： 1 - 7 , 2023"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "Abstract: To investigate the possibility of using broadleaf trees for the future development of coastal forests",
+    "how": "全文 7 页 60+ 块逐页扫描；首页题名区后直接接英文 Abstract，页 1~6 各页无「キーワード/Key words/Keywords/索引用語」任一标记行，文末为引用文献与受理日期，无关键词区"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Abstract: To investigate the possibility of using broadleaf trees for the future development of coastal forests"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "## 1 はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "2011 年 3 月 11 日に発生した東北地方太平洋沖地震による巨大津波は"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "(猿田他, 2018)"
+   },
+   {
+    "page": 5,
+    "uid": "u5_0",
+    "kind": "quote",
+    "quote": "またOnoda et al. (2011)は"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 6,
+    "uid": "u6_5",
+    "kind": "quote",
+    "quote": "引用文献"
+   },
+   {
+    "page": 6,
+    "uid": "u6_6",
+    "kind": "quote",
+    "quote": "[1] 青野英也・築瀬好充・杉井四郎(1974):茶園の潮風害発生機構, 農業気象, 30(3). pp.131-140."
+   }
+  ],
+  "基金": [
+   {
+    "page": 6,
+    "uid": "u6_4",
+    "kind": "quote",
+    "quote": "本研究の一部は，文部科学省科学研究費(B)研究番号 19H02985 を使用して遂行した"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_2",
+    "kind": "quote",
+    "quote": "画像処理ソフト ImageJ1.53.p(Wayne Rasband ，2017)を用いて計測した"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 6,
+    "uid": "u6_5",
+    "kind": "counter",
+    "quote": "引用文献",
+    "how": "全文 7 页无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁/CCDC 等外部数据集引用；表-1 供試砂諸元与图4~8 的伤面积、Na 含有量为本文自测，未指向公开数据集；无「データ提供」段"
+   }
+  ]
+ },
+ "notes": [
+  "末位作者 OCR 有两版：题名块(p0:u0_2)作「関 波汐風」，作者行(p0:u0_14)作「関波汐凪」，英文名为 Haruki Seki；按题名块取值并记录歧义",
+  "机构按脚注原样记「東京都市大学名誉教授」与「東京都市大學環境學部」（后者为原文异体字），未拆出地址；地址与 *Corresponding author 邮箱不是机构名",
+  "全文只有英文 Abstract，日文摘要缺失，故 abstract=null、abstract_en 记全文，presence 按「摘要」合并判 present",
+  "基金为文末总结段明写的「文部科学省科学研究費(B)研究番号 19H02985」；软件为 p1/p2 两次出现的 ImageJ1.53.p（用于伤口面积计测），属分析用途故判 present",
+  "数据集判 absent：本文实验用砂与叶片均为自采样本，正文与文末均无外部数据库/统计调查数据集的引用",
+  "2026-12-01 仲裁：引文句（present）锚点：p0:u0_6「少ない(猿田他, 2018)」、p0:u0_7「(近田,2013)」「(青野他,1974；山本他,2008)」「(林田,2012；林田,2021；…)」、p1:u1_2「堀田(2012)，真木(1999)，ミロス・ホリー(1983)」、p5:u5_0「(田中他, 2002)。またOnoda et "
+ ]
+}

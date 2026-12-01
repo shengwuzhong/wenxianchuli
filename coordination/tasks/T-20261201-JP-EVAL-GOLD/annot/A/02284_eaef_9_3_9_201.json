@@ -1,0 +1,719 @@
+{
+ "doc": "02284_eaef_9_3_9_201",
+ "zone": "A",
+ "document_type": "article",
+ "title": "Online detection of dairy cow subclinical mastitis using electrical conductivity indices of milk",
+ "title_en": "Online detection of dairy cow subclinical mastitis using electrical conductivity indices of milk",
+ "authors": [
+  "Cheng-Chang Lien",
+  "Ye-Nu Wan",
+  "Ching-Hua Ting"
+ ],
+ "affiliations": [
+  "Department of Biomechatronic Engineering, National Chiayi University, 300 University Road, Chiayi 60004, Taiwan",
+  "Department of Bio-Industrial Mechatronics Engineering, National Chung Hsing University, 250 Kuo Kuang Road, Taichung 40227, Taiwan",
+  "Department of Mechanical and Energy Engineering, National Chiayi University, 300 University Road, Chiayi 60004, Taiwan"
+ ],
+ "journal": "Engineering in Agriculture, Environment and Food",
+ "journal_en": "Engineering in Agriculture, Environment and Food",
+ "year": 2016,
+ "volume": "9",
+ "issue": null,
+ "pages_range": "201-207",
+ "keywords": [
+  "Cow mastitis Small parlour Electrical conductivity Statistical analysis Optimisation"
+ ],
+ "abstract": "Existing commercial cow mastitis detectors require bulky historical data which may be unavailable or are considered expensive in conventional or small parlours. Thus, the objective of this study is to develop a simple, but without significant sacrifice of accuracy, online cow subclinical mastitis detector for conventional and small parlours. The detective indices are derived merely from the electrical conductivity (EC) of milk using linear discriminant and step regression analyses. The detector was validated on 192 milkings of 48 dairy cows from conventional, small parlours. It had a specificity of 83.7% for healthy quarters, a sensitivity of 46.2% for infected quarters, a prediction accuracy of 90.8% for healthy quarters, and a prediction accuracy of 30.7% for infected quarters. The performance is poorer than commercial detectors, but it is good enough for the dairy industry. This study gives the possibility to give alerts in the milking parlour and no need for animal identification.",
+ "abstract_en": "Existing commercial cow mastitis detectors require bulky historical data which may be unavailable or are considered expensive in conventional or small parlours. Thus, the objective of this study is to develop a simple, but without significant sacrifice of accuracy, online cow subclinical mastitis detector for conventional and small parlours. The detective indices are derived merely from the electrical conductivity (EC) of milk using linear discriminant and step regression analyses. The detector was validated on 192 milkings of 48 dairy cows from conventional, small parlours. It had a specificity of 83.7% for healthy quarters, a sensitivity of 46.2% for infected quarters, a prediction accuracy of 90.8% for healthy quarters, and a prediction accuracy of 30.7% for infected quarters. The performance is poorer than commercial detectors, but it is good enough for the dairy industry. This study gives the possibility to give alerts in the milking parlour and no need for animal identification.",
+ "body_excerpt": "Mastitis is the most common and costly disease in dairy cows since it can reduce milk yield, degrade milk quality, and increase healthcare cost. It is an inflammatory reaction of udder tissue to bacterial, chemical, thermal or mechanical injury.",
+ "citation_spans": [
+  "(Ipema and Hogewerf, 2008)",
+  "(Maatje et al., 1997; Mottram, 1997; Kim and Heald, 1999; Shahid et al., 2011)",
+  "(Sheldrake et al., 1983; Astroshi et al., 1996; Hortet and Seegers, 1998; Leitner et al., 2012)",
+  "(Nielen et al., 1995; de Mol and Ouweltjes, 2001)",
+  "(Norberg et al., 2004)",
+  "(Biggadike et al., 2002)",
+  "(Ordolff, 2001; Norberg, 2005)"
+ ],
+ "references": [
+  {
+   "raw": "Astroshi, F., Parantainen, J., Sankari, S., Järvinen, M., Lindberg, L.A., Saloniemi, H., 1996. Changes in inflammation-related blood constituents of mastitic cows. Vet. Res. 27, 125–132.",
+   "authors": [
+    "Astroshi F",
+    "Parantainen J",
+    "Sankari S",
+    "Järvinen M",
+    "Lindberg L.A.",
+    "Saloniemi H"
+   ],
+   "year": 1996,
+   "title": "Changes in inflammation-related blood constituents of mastitic cows",
+   "journal": "Vet. Res.",
+   "volume": "27",
+   "issue": null,
+   "pages": "125-132",
+   "doi": null
+  },
+  {
+   "raw": "Biggadike, H.J., Ohnstad, I., Laven, R.A., Hillerton, J.E., 2002. Evaluation of measurements of the conductivity of quarter milk samples for the early diagnosis of mastitis. Vet. Rec. 150, 655–658.",
+   "authors": [
+    "Biggadike H.J.",
+    "Ohnstad I.",
+    "Laven R.A.",
+    "Hillerton J.E."
+   ],
+   "year": 2002,
+   "title": "Evaluation of measurements of the conductivity of quarter milk samples for the early diagnosis of mastitis",
+   "journal": "Vet. Rec.",
+   "volume": "150",
+   "issue": null,
+   "pages": "655-658",
+   "doi": null
+  },
+  {
+   "raw": "de Mol, R.M., Ouweltjes, W., 2001. Detection model for mastitis in cows milked in an automatic milking system. Prev. Vet. Med. 49, 71–82.",
+   "authors": [
+    "de Mol R.M.",
+    "Ouweltjes W."
+   ],
+   "year": 2001,
+   "title": "Detection model for mastitis in cows milked in an automatic milking system",
+   "journal": "Prev. Vet. Med.",
+   "volume": "49",
+   "issue": null,
+   "pages": "71-82",
+   "doi": null
+  },
+  {
+   "raw": "Guidry, A., 1985. Mastitis and the immune system of the mammary gland. In: Larson, B. (Ed.), Lactation. The Iowa State University Press, Ames, IA, pp. 229–262.",
+   "authors": [
+    "Guidry A"
+   ],
+   "year": 1985,
+   "title": "Mastitis and the immune system of the mammary gland",
+   "journal": "Lactation",
+   "volume": null,
+   "issue": null,
+   "pages": "229-262",
+   "doi": null
+  },
+  {
+   "raw": "Heleili, N., Ayachi, A., Melizi, M., Kassah, A.L., Mamache, B., 2012. Prevalence of subclinical bovine mastitis and the in vitro sensitivity of bacterial isolates in Batna Governorate, East of Algeria. J. Anim. Sci. Adv. 2, 576–582.",
+   "authors": [
+    "Heleili N",
+    "Ayachi A",
+    "Melizi M",
+    "Kassah A.L.",
+    "Mamache B"
+   ],
+   "year": 2012,
+   "title": "Prevalence of subclinical bovine mastitis and the in vitro sensitivity of bacterial isolates in Batna Governorate, East of Algeria",
+   "journal": "J. Anim. Sci. Adv.",
+   "volume": "2",
+   "issue": null,
+   "pages": "576-582",
+   "doi": null
+  },
+  {
+   "raw": "Hogeveen, H., Kamphuis, C., Steeneveld, W., Mollenhorst, H., 2010. Sensors and clinical mastitis: the quest for the perfect alert. Sensors 10, 7991–8009.",
+   "authors": [
+    "Hogeveen H",
+    "Kamphuis C",
+    "Steeneveld W",
+    "Mollenhorst H"
+   ],
+   "year": 2010,
+   "title": "Sensors and clinical mastitis: the quest for the perfect alert",
+   "journal": "Sensors",
+   "volume": "10",
+   "issue": null,
+   "pages": "7991-8009",
+   "doi": null
+  },
+  {
+   "raw": "Hortet, P., Seegers, H., 1998. Loss in milk yield and related composition changes resulting from clinical mastitis in dairy cows. Prev. Vet. Med. 37, 1–20.",
+   "authors": [
+    "Hortet P",
+    "Seegers H"
+   ],
+   "year": 1998,
+   "title": "Loss in milk yield and related composition changes resulting from clinical mastitis in dairy cows",
+   "journal": "Prev. Vet. Med.",
+   "volume": "37",
+   "issue": null,
+   "pages": "1-20",
+   "doi": null
+  },
+  {
+   "raw": "Ipema, A.H., Hogewerf, P.H., 2008. Quarter-controlled milking in dairy cows. Comp. Electron. Agric. 62, 59–66.",
+   "authors": [
+    "Ipema A.H.",
+    "Hogewerf P.H."
+   ],
+   "year": 2008,
+   "title": "Quarter-controlled milking in dairy cows",
+   "journal": "Comp. Electron. Agric.",
+   "volume": "62",
+   "issue": null,
+   "pages": "59-66",
+   "doi": null
+  },
+  {
+   "raw": "Janzekovic, M., Brus, M., Mursec, B., Vinis, P., Stajnko, D., Cus, F., 2009. Mastitis detection based on electric conductivity of milk. J. Ach. Mater. Manuf. Eng. 34, 39–46.",
+   "authors": [
+    "Janzekovic M",
+    "Brus M",
+    "Mursec B",
+    "Vinis P",
+    "Stajnko D",
+    "Cus F"
+   ],
+   "year": 2009,
+   "title": "Mastitis detection based on electric conductivity of milk",
+   "journal": "J. Ach. Mater. Manuf. Eng.",
+   "volume": "34",
+   "issue": null,
+   "pages": "39-46",
+   "doi": null
+  },
+  {
+   "raw": "Kamphuis, C., Pietersma, D., van der Tol, R., Wiedemann, M., Hogeveen, H., 2008. Using sensor data patterns from an automatic milking system to develop predictive variables for classifying clinical mastitis and abnormal milk. Comp. Electron. Agric. 62, 169–181.",
+   "authors": [
+    "Kamphuis C",
+    "Pietersma D",
+    "van der Tol R",
+    "Wiedemann M",
+    "Hogeveen H"
+   ],
+   "year": 2008,
+   "title": "Using sensor data patterns from an automatic milking system to develop predictive variables for classifying clinical mastitis and abnormal milk",
+   "journal": "Comp. Electron. Agric.",
+   "volume": "62",
+   "issue": null,
+   "pages": "169-181",
+   "doi": null
+  },
+  {
+   "raw": "Kasikci, G., Cetin, O., Bingon, E.B., Gunduz, M.C., 2012. Relations between electrical conductivity, somatic cell count, California mastitis test and some quality parameters in the diagnosis of subclinical mastitis in dairy cows. Turk. J. Vet. Anim. Sci. 36, 49–55.",
+   "authors": [
+    "Kasikci G",
+    "Cetin O",
+    "Bingon E.B.",
+    "Gunduz M.C."
+   ],
+   "year": 2012,
+   "title": "Relations between electrical conductivity, somatic cell count, California mastitis test and some quality parameters in the diagnosis of subclinical mastitis in dairy cows",
+   "journal": "Turk. J. Vet. Anim. Sci.",
+   "volume": "36",
+   "issue": null,
+   "pages": "49-55",
+   "doi": null
+  },
+  {
+   "raw": "Kim, T., Heald, C.W., 1999. Inducing inference rules for the classification of bovine mastitis. Comp. Electron. Agric. 23, 27, 421.",
+   "authors": [
+    "Kim T",
+    "Heald C.W."
+   ],
+   "year": 1999,
+   "title": "Inducing inference rules for the classification of bovine mastitis",
+   "journal": "Comp. Electron. Agric.",
+   "volume": "23",
+   "issue": null,
+   "pages": "27, 421",
+   "doi": null
+  },
+  {
+   "raw": "Kitchen, B.J., 1981. Review of the progress of dairy science: bovine mastitis: milk compositional changes and related diagnostic tests. J. Dairy Sci. 48, 167–188.",
+   "authors": [
+    "Kitchen B.J."
+   ],
+   "year": 1981,
+   "title": "Review of the progress of dairy science: bovine mastitis: milk compositional changes and related diagnostic tests",
+   "journal": "J. Dairy Sci.",
+   "volume": "48",
+   "issue": null,
+   "pages": "167-188",
+   "doi": null
+  },
+  {
+   "raw": "Lake, J.R., Hillerton, J.E., Ambler, B., Wheeler, H.C., 1992. Trials of a novel mastitis sensor on experimentally infected cow. J. Dairy Sci. 59, 11e19.",
+   "authors": [
+    "Lake J.R.",
+    "Hillerton J.E.",
+    "Ambler B.",
+    "Wheeler H.C."
+   ],
+   "year": 1992,
+   "title": "Trials of a novel mastitis sensor on experimentally infected cow",
+   "journal": "J. Dairy Sci.",
+   "volume": "59",
+   "issue": null,
+   "pages": "11-19",
+   "doi": null
+  },
+  {
+   "raw": "Leitner, G., Koren, O., Jacoby, S., Merin, U., Silanikove, N., 2012. Options for handling chronic subclinical mastitis during lactation in modern dairy farms. Isr. J. Vet. Med. 67, 162e169.",
+   "authors": [
+    "Leitner G",
+    "Koren O",
+    "Jacoby S",
+    "Merin U",
+    "Silanikove N"
+   ],
+   "year": 2012,
+   "title": "Options for handling chronic subclinical mastitis during lactation in modern dairy farms",
+   "journal": "Isr. J. Vet. Med.",
+   "volume": "67",
+   "issue": null,
+   "pages": "162-169",
+   "doi": null
+  },
+  {
+   "raw": "Lien, C.C., Wan, Y.N., Chen, H.N., 2005. Performance evaluation of an online EC measurement system for dairy cow mastitis inspection. Int. Agric. Eng. J. 14, 89-98.",
+   "authors": [
+    "Lien C.C.",
+    "Wan Y.N.",
+    "Chen H.N."
+   ],
+   "year": 2005,
+   "title": "Performance evaluation of an online EC measurement system for dairy cow mastitis inspection",
+   "journal": "Int. Agric. Eng. J.",
+   "volume": "14",
+   "issue": null,
+   "pages": "89-98",
+   "doi": null
+  },
+  {
+   "raw": "Lund, M.S., Jensen, J., Petersen, P.H., 1999. Estimation of genetic and phenotypic parameters for clinical mastitis, somatic cell production deviance, and protein yield in dairy cattle using Gibbs sampling. J. Dairy Sci. 82, 1045e1051.",
+   "authors": [
+    "Lund M.S.",
+    "Jensen J.",
+    "Petersen P.H."
+   ],
+   "year": 1999,
+   "title": "Estimation of genetic and phenotypic parameters for clinical mastitis, somatic cell production deviance, and protein yield in dairy cattle using Gibbs sampling",
+   "journal": "J. Dairy Sci.",
+   "volume": "82",
+   "issue": null,
+   "pages": "1045-1051",
+   "doi": null
+  },
+  {
+   "raw": "Maatje, K., de Mol, R.M., Rossing, W., 1997. Cow status monitoring (health and oestrus) using detection sensors. Comp. Electron. Agri 16, 245e254.",
+   "authors": [
+    "Maatje K",
+    "de Mol R.M.",
+    "Rossing W"
+   ],
+   "year": 1997,
+   "title": "Cow status monitoring (health and oestrus) using detection sensors",
+   "journal": "Comp. Electron. Agri",
+   "volume": "16",
+   "issue": null,
+   "pages": "245-254",
+   "doi": null
+  },
+  {
+   "raw": "Malinowski, E., Lassa, H., Klossowska, A., Markiewicz, H., Kaczmarowski, M., Smulsk, S., 2006. Relationship between mastitis agents and somatic cell count in foremilk samples. Bull. Vet. Inst. Pulawy 50, 349e352.",
+   "authors": [
+    "Malinowski E",
+    "Lassa H",
+    "Klossowska A",
+    "Markiewicz H",
+    "Kaczmarowski M",
+    "Smulsk S"
+   ],
+   "year": 2006,
+   "title": "Relationship between mastitis agents and somatic cell count in foremilk samples",
+   "journal": "Bull. Vet. Inst. Pulawy",
+   "volume": "50",
+   "issue": null,
+   "pages": "349-352",
+   "doi": null
+  },
+  {
+   "raw": "Mottram, T., 1997. Automatic monitoring of the healthy and metabolic status of dairy cows. Livest. Prod. Sci. 48, 209e217.",
+   "authors": [
+    "Mottram T"
+   ],
+   "year": 1997,
+   "title": "Automatic monitoring of the healthy and metabolic status of dairy cows",
+   "journal": "Livest. Prod. Sci.",
+   "volume": "48",
+   "issue": null,
+   "pages": "209-217",
+   "doi": null
+  },
+  {
+   "raw": "Nielen, M., Schukken, Y.H., Brand, A., Deluyker, H.A., Maatje, K., 1995. Detection of subclinical mastitis from online milking parlor data. J. Dairy Sci. 78, 1039e1049.",
+   "authors": [
+    "Nielen M",
+    "Schukken Y.H.",
+    "Brand A",
+    "Deluyker H.A.",
+    "Maatje K"
+   ],
+   "year": 1995,
+   "title": "Detection of subclinical mastitis from online milking parlor data",
+   "journal": "J. Dairy Sci.",
+   "volume": "78",
+   "issue": null,
+   "pages": "1039-1049",
+   "doi": null
+  },
+  {
+   "raw": "Norberg, E., 2005. Electrical conductivity of milk as a phenotypic and genetic in dicator of bovine mastitis: A review. Livest. Prod. Sci, 96. 129–139.",
+   "authors": [
+    "Norberg E"
+   ],
+   "year": 2005,
+   "title": "Electrical conductivity of milk as a phenotypic and genetic in dicator of bovine mastitis: A review",
+   "journal": "Livest. Prod. Sci",
+   "volume": "96",
+   "issue": null,
+   "pages": "129-139",
+   "doi": null
+  },
+  {
+   "raw": "Norberg, E., Hogeveen, H., Korsgaard, I.R., Friggens, N.C., Sloth, K.N., Lovendahl, P., 2004. Electrical conductivity of milk: ability to predict mastitis. J. Dairy Sci. 87, 1099e1107.",
+   "authors": [
+    "Norberg E",
+    "Hogeveen H",
+    "Korsgaard I.R.",
+    "Friggens N.C.",
+    "Sloth K.N.",
+    "Lovendahl P"
+   ],
+   "year": 2004,
+   "title": "Electrical conductivity of milk: ability to predict mastitis",
+   "journal": "J. Dairy Sci.",
+   "volume": "87",
+   "issue": null,
+   "pages": "1099-1107",
+   "doi": null
+  },
+  {
+   "raw": "Ordolff, D., 2001. Introduction of electronics into milking technology. Comp. Elec tron. Agric. 30, 125e149.",
+   "authors": [
+    "Ordolff D"
+   ],
+   "year": 2001,
+   "title": "Introduction of electronics into milking technology",
+   "journal": "Comp. Electron. Agric.",
+   "volume": "30",
+   "issue": null,
+   "pages": "125-149",
+   "doi": null
+  },
+  {
+   "raw": "Romero, G., Díaz, J.R., Sabater, J.M., Perez, C., 2012. Evaluation of commercial probes for on-line electrical conductivity measurements during goat gland milking process. Sensors 12, 4493e4513.",
+   "authors": [
+    "Romero G",
+    "Díaz J.R.",
+    "Sabater J.M.",
+    "Perez C"
+   ],
+   "year": 2012,
+   "title": "Evaluation of commercial probes for on-line electrical conductivity measurements during goat gland milking process",
+   "journal": "Sensors",
+   "volume": "12",
+   "issue": null,
+   "pages": "4493-4513",
+   "doi": null
+  },
+  {
+   "raw": "Rossing, W., Benders, E., Hogewerf, P.H., Hopster, H., Maatje, K., 1987. Practical experience with real-time measurements of milk conductivity for detecting mastitis. In: Proceedings of the Symposium on Automation in Dairying, pp. 138e146. Wageningen, Netherlands.",
+   "authors": [
+    "Rossing W",
+    "Benders E",
+    "Hogewerf P.H.",
+    "Hopster H",
+    "Maatje K"
+   ],
+   "year": 1987,
+   "title": "Practical experience with real-time measurements of milk conductivity for detecting mastitis",
+   "journal": "Proceedings of the Symposium on Automation in Dairying",
+   "volume": null,
+   "issue": null,
+   "pages": "138-146",
+   "doi": null
+  },
+  {
+   "raw": "Shahid, M., Sabir, N., Ahmed, I., Khan, R.W., Irshad, M., Rizwan, M., Ahmed, S., 2011. Diagnosis of subclinical mastitis in bovine using conventional methods and electronic detector. ARPN J. Agric. Biol. Sci. 6, 18e22.",
+   "authors": [
+    "Shahid M",
+    "Sabir N",
+    "Ahmed I",
+    "Khan R.W.",
+    "Irshad M",
+    "Rizwan M",
+    "Ahmed S"
+   ],
+   "year": 2011,
+   "title": "Diagnosis of subclinical mastitis in bovine using conventional methods and electronic detector",
+   "journal": "ARPN J. Agric. Biol. Sci.",
+   "volume": "6",
+   "issue": null,
+   "pages": "18-22",
+   "doi": null
+  },
+  {
+   "raw": "Sheldrake, R.F., Hoare, R.J.T., Mcgregor, G.D., 1983. Lactation stage, parity, and infection affecting somatic cells, electrical conductivity, and serum albumin in milk. J. Dairy Sci. 66, 542e547.",
+   "authors": [
+    "Sheldrake R.F.",
+    "Hoare R.J.T.",
+    "Mcgregor G.D."
+   ],
+   "year": 1983,
+   "title": "Lactation stage, parity, and infection affecting somatic cells, electrical conductivity, and serum albumin in milk",
+   "journal": "J. Dairy Sci.",
+   "volume": "66",
+   "issue": null,
+   "pages": "542-547",
+   "doi": null
+  },
+  {
+   "raw": "Spakauskas, V., Klimiene, V.I., Matusevicius, A., 2006. A comparison of indirect methods for diagnosis subclinical mastitis in lactating dairy cows. Veterinarski Arh. 76, 101e109.",
+   "authors": [
+    "Spakauskas V",
+    "Klimiene V.I.",
+    "Matusevicius A"
+   ],
+   "year": 2006,
+   "title": "A comparison of indirect methods for diagnosis subclinical mastitis in lactating dairy cows",
+   "journal": "Veterinarski Arh.",
+   "volume": "76",
+   "issue": null,
+   "pages": "101-109",
+   "doi": null
+  },
+  {
+   "raw": "Woolford, M.W., Williamson, J.H., Henderson, H.V., 1998. Change in electrical conductivity and somatic cell count between milk fractions from quarters sub clinically infected with particular mastitis pathogens. J. Dairy Res. 65, 187e198.",
+   "authors": [
+    "Woolford M.W.",
+    "Williamson J.H.",
+    "Henderson H.V."
+   ],
+   "year": 1998,
+   "title": "Change in electrical conductivity and somatic cell count between milk fractions from quarters sub clinically infected with particular mastitis pathogens",
+   "journal": "J. Dairy Res.",
+   "volume": "65",
+   "issue": null,
+   "pages": "187-198",
+   "doi": null
+  }
+ ],
+ "funding": [
+  "Council of Agriculture of Taiwan under grant no. 90AS-5.1.1-AD-U1 and 91AS-5.1.1-AD-U1"
+ ],
+ "software": [
+  "SAS"
+ ],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "unknown",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "present",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "Online detection of dairy cow subclinical mastitis using electrical conductivity indices of milk"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "Cheng-Chang Lien $ ^{a} $, Ye-Nu Wan $ ^{b} $, Ching-Hua Ting $ ^{c,*} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "Department of Biomechatronic Engineering, National Chiayi University, 300 University Road, Chiayi 60004, Taiwan"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Engineering in Agriculture, Environment and Food 9 (2016) 201–207"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Engineering in Agriculture, Environment and Food 9 (2016) 201–207"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Engineering in Agriculture, Environment and Food 9 (2016) 201–207"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Engineering in Agriculture, Environment and Food 9 (2016) 201–207"
+   },
+   {
+    "page": 6,
+    "uid": "u6_1",
+    "kind": "quote",
+    "quote": "207"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "Engineering in Agriculture, Environment and Food 9 (2016) 201–207",
+    "how": "全 7 页 100 余块：页眉/页脚固定为 «Engineering in Agriculture, Environment and Food 9 (2016) 201–207»，只有刊名・卷・年・页；首页为 Elsevier 论文首页(Research paper/ARTICLE INFO/Keywords/Abstract)，全文 0 命中 «Issue/No./Suppl.» 形态，期号页内未印，故判 unknown 而不据文件名 eaef_9_3 回填"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "Keywords: Cow mastitis Small parlour Electrical conductivity Statistical analysis Optimisation"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "quote",
+    "quote": "Existing commercial cow mastitis detectors require bulky historical data which may be unavailable or are considered expensive in conventional or small parlours."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "1. Introduction"
+   },
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "quote",
+    "quote": "Mastitis is the most common and costly disease in dairy cows since it can reduce milk yield, degrade milk quality, and increase healthcare cost."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_17",
+    "kind": "quote",
+    "quote": "it could help in shortening the elapsed time till treatment (Ipema and Hogewerf, 2008)."
+   },
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "quote",
+    "quote": "(Sheldrake et al., 1983; Astroshi et al., 1996; Hortet and Seegers, 1998; Leitner et al., 2012)"
+   },
+   {
+    "page": 1,
+    "uid": "u1_6",
+    "kind": "quote",
+    "quote": "resulting in an accuracy of 80.6% for clinical cases and 45.0% for subclinical cases (Norberg et al., 2004)."
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 6,
+    "uid": "u6_6",
+    "kind": "quote",
+    "quote": "References"
+   },
+   {
+    "page": 6,
+    "uid": "u6_7",
+    "kind": "quote",
+    "quote": "Astroshi, F., Parantainen, J., Sankari, S., Järvinen, M., Lindberg, L.A., Saloniemi, H., 1996. Changes in inflammation-related blood constituents of mastitic cows."
+   },
+   {
+    "page": 6,
+    "uid": "u6_3",
+    "kind": "quote",
+    "quote": "Woolford, M.W., Williamson, J.H., Henderson, H.V., 1998. Change in electrical conductivity and somatic cell count between milk fractions"
+   }
+  ],
+  "基金": [
+   {
+    "page": 6,
+    "uid": "u6_4",
+    "kind": "quote",
+    "quote": "Acknowledgements"
+   },
+   {
+    "page": 6,
+    "uid": "u6_5",
+    "kind": "quote",
+    "quote": "This study was sponsored by the Council of Agriculture of Taiwan under grant no. 90AS-5.1.1-AD-U1 and 91AS-5.1.1-AD-U1."
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_13",
+    "kind": "quote",
+    "quote": "The correlation of an EC variable to mastitis infection was described using the SAS General Linear Model (GLM) procedure."
+   },
+   {
+    "page": 3,
+    "uid": "u3_6",
+    "kind": "quote",
+    "quote": "The SAS DISCRIM procedure was used to perform discriminant analysis for classifying the quarters into healthy and infected"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_5",
+    "kind": "counter",
+    "quote": "Forty eight (48) cows and therefore 192 quarters were randomly selected from the herd.",
+    "how": "全 7 页扫描：数据为本文自采——台湾某 120 头牛牧场随机选 48 头牛、192 个乳区的在线 EC 记录，另用 Fossomatic 300 体细胞分析仪测 SCC；文末 30 条文献中无 ○○データベース/NCBI/PDB/GenBank 类数据集条目，全文 0 命中 «data set/dataset/database»，故判 absent_in_source"
+   }
+  ]
+ },
+ "notes": [
+  "注意：sample.csv 将该篇 document_type 记为 toc，但盲视图 p0~p6（201–207）是完整 Research paper——含 Research paper 标记、ARTICLE INFO、Abstract、Keywords、1. Introduction 至 4. Conclusions、30 条 References；presence 依原文实际内容判定，document_type 字段按工单原值保留 toc 并在本条注明，供仲裁核对分类标签",
+  "刊名与卷年页取页眉/页脚 «Engineering in Agriculture, Environment and Food 9 (2016) 201–207»；期号页内未印（全文无 Issue/No. 形态），按先例判 unknown，不据文件名 eaef_9_3 回填",
+  "关键词行原文以空格分隔的五组词(Cow mastitis / Small parlour / Electrical conductivity / Statistical analysis / Optimisation)，无逗号分隔符，按「照原文记一条」处理",
+  "基金见文末 Acknowledgements：「sponsored by the Council of Agriculture of Taiwan under grant no. 90AS-5.1.1-AD-U1 and 91AS-5.1.1-AD-U1」，带课题编号，判 present；软件为 SAS(GLM/STEPDISC/DISCRIM 三个 procedure)",
+  "document_type 由 toc 改正为 article：7 页全文含 Abstract/1.Introduction–4.Conclusions/30 条 References（2026-12-01 整改 P1-6）"
+ ]
+}

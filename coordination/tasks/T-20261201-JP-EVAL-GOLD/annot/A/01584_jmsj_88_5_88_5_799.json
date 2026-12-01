@@ -1,0 +1,880 @@
+{
+ "doc": "01584_jmsj_88_5_88_5_799",
+ "zone": "A",
+ "document_type": "article",
+ "title": "Predictability of the Mean Location of Typhoon Formation in a Seasonal Prediction Experiment with a Coupled General Circulation Model",
+ "title_en": null,
+ "authors": [
+  "Yuhei TAKAYA",
+  "Tamaki YASUDA",
+  "Tomoaki OSE",
+  "Toshiyuki NAKAEGAWA"
+ ],
+ "affiliations": [
+  "Climate Prediction Division, Japan Meteorological Agency, Tokyo, Japan",
+  "Climate Research Department, Meteorological Research Institute, Tsukuba, Japan"
+ ],
+ "journal": {
+  "journal": null,
+  "journal_en": "Journal of the Meteorological Society of Japan"
+ },
+ "journal_en": null,
+ "year": 2010,
+ "volume": "88",
+ "issue": "5",
+ "pages_range": "799-812",
+ "keywords": [],
+ "abstract": {
+  "abstract": null,
+  "abstract_en": "We investigate the feasibility of dynamical seasonal predictions of the interannual variability of the mean location of typhoon formation in the western North Pacific (WNP) and its physical mechanisms during the active typhoon season from June to October. We performed seven-month integrations for 28 years starting from late April using the El Nin˜o Southern Oscillation (ENSO) prediction system of the Japan Meteorological Agency. Typhoons detected with an objective method using model outputs are verified with best track data from the Re gional Specialized Meteorological Center, Tokyo. The good overall deterministic skill in predicting the interannual variability of the mean location of typhoon formation fundamentally stems from the ability to predict the interannual variability of the atmospheric circulation in the WNP influenced by ENSO."
+ },
+ "abstract_en": null,
+ "body_excerpt": {
+  "body_excerpt": "The strong interannual variability of tropical cyclones (TCs) has been explored in previous studies (Landsea 2000). The interannual variability of TCs in the western North Pacific (WNP) region has been discussed in terms of its relationship to the El Nin˜o/discussed Southern Oscillation (ENSO)."
+ },
+ "citation_spans": [
+  "(Atkinson 1977; Chan 2000)",
+  "(Chan et al. 1988; Lander 1994; Chen et al. 1998)",
+  "(Chia and Ropelewski 2002)",
+  "(Wang and Chan 2002)",
+  "(Landsea 2000)",
+  "(Camargo et al. 2007)",
+  "(Onogi et al. 2007)",
+  "(Ishii et al. 2005)"
+ ],
+ "references": {
+  "references": [
+   {
+    "raw": "Atkinson, G. D., 1977: Forecasters guide to tropical meteorology. U.S. Air Force Tech. Rep., 240, Air Weather Service [Military Airlift Command (MAC)], 360 pp.",
+    "authors": [
+     "Atkinson, G. D."
+    ],
+    "year": 1977,
+    "title": "Forecasters guide to tropical meteorology",
+    "journal": "U.S. Air Force Tech. Rep.",
+    "volume": null,
+    "issue": null,
+    "pages": "360 pp.",
+    "doi": null
+   },
+   {
+    "raw": "Camargo, S. J., and A. G. Barnston, 2009: Experimental seasonal dynamical forecasts of tropical cyclone activity at IRI. Wea. Forecasting, 24, 472–491, doi: 10.1175/2008WAF2007099.1.",
+    "authors": [
+     "Camargo, S. J.",
+     "Barnston, A. G."
+    ],
+    "year": 2009,
+    "title": "Experimental seasonal dynamical forecasts of tropical cyclone activity at IRI",
+    "journal": "Wea. Forecasting",
+    "volume": "24",
+    "issue": null,
+    "pages": "472-491",
+    "doi": "10.1175/2008WAF2007099.1"
+   },
+   {
+    "raw": "Camargo, S. J., A. G. Barnston, and S. E. Zebiak, 2005: A statistical assessment of tropical cyclone activity in atmospheric general circulation models, Tellus, 57A, 589–604.",
+    "authors": [
+     "Camargo, S. J.",
+     "Barnston, A. G.",
+     "Zebiak, S. E."
+    ],
+    "year": 2005,
+    "title": "A statistical assessment of tropical cyclone activity in atmospheric general circulation models",
+    "journal": "Tellus",
+    "volume": "57A",
+    "issue": null,
+    "pages": "589-604",
+    "doi": null
+   },
+   {
+    "raw": "Camargo, S. J., A. G. Barnston, P. J. Klotzbach, and C. W. Landsea, 2007: Seasonal tropical cyclone forecasts. World Meteorological Organization Bulletin, 56, 297–309.",
+    "authors": [
+     "Camargo, S. J.",
+     "Barnston, A. G.",
+     "Klotzbach, P. J.",
+     "Landsea, C. W."
+    ],
+    "year": 2007,
+    "title": "Seasonal tropical cyclone forecasts",
+    "journal": "World Meteorological Organization Bulletin",
+    "volume": "56",
+    "issue": null,
+    "pages": "297-309",
+    "doi": null
+   },
+   {
+    "raw": "Chan, J. C. L., 2000: Tropical cyclone activity over the western North Pacific associated with El Nin˜o and La Nin˜a events. J. Climate, 13, 2960–2927.",
+    "authors": [
+     "Chan, J. C. L."
+    ],
+    "year": 2000,
+    "title": "Tropical cyclone activity over the western North Pacific associated with El Nin˜o and La Nin˜a events",
+    "journal": "J. Climate",
+    "volume": "13",
+    "issue": null,
+    "pages": "2960-2927",
+    "doi": null
+   },
+   {
+    "raw": "Chan, J. C. L., 2006: Comment on ''Changes in tropical cyclone number, duration, and intensity in a warming environment''. Science, 311, 1713.",
+    "authors": [
+     "Chan, J. C. L."
+    ],
+    "year": 2006,
+    "title": "Comment on ''Changes in tropical cyclone number, duration, and intensity in a warming environment''",
+    "journal": "Science",
+    "volume": "311",
+    "issue": null,
+    "pages": "1713",
+    "doi": null
+   },
+   {
+    "raw": "Chan, J. C. L., 2007: Interannual variations of intense typhoon activity. Tellus, 59A, 455–460.",
+    "authors": [
+     "Chan, J. C. L."
+    ],
+    "year": 2007,
+    "title": "Interannual variations of intense typhoon activity",
+    "journal": "Tellus",
+    "volume": "59A",
+    "issue": null,
+    "pages": "455-460",
+    "doi": null
+   },
+   {
+    "raw": "Chan, J. C. L., J. E. Shi, and C. M. Lam, 1998: Seasonal forecasting of tropical cyclone activity over the western North Pacific and the South China Sea. Wea. Forecasting, 13, 997–1004.",
+    "authors": [
+     "Chan, J. C. L.",
+     "Shi, J. E.",
+     "Lam, C. M."
+    ],
+    "year": 1998,
+    "title": "Seasonal forecasting of tropical cyclone activity over the western North Pacific and the South China Sea",
+    "journal": "Wea. Forecasting",
+    "volume": "13",
+    "issue": null,
+    "pages": "997-1004",
+    "doi": null
+   },
+   {
+    "raw": "Chen, T.-C., S.-P. Weng, N. Yamazaki, and S. Kiehne, 1998: Interannual variation in the tropical cyclone formation over the western North Pacific. Mon. Wea. Rev., 126, 1080–1090.",
+    "authors": [
+     "Chen, T.-C.",
+     "Weng, S.-P.",
+     "Yamazaki, N.",
+     "Kiehne, S."
+    ],
+    "year": 1998,
+    "title": "Interannual variation in the tropical cyclone formation over the western North Pacific",
+    "journal": "Mon. Wea. Rev.",
+    "volume": "126",
+    "issue": null,
+    "pages": "1080-1090",
+    "doi": null
+   },
+   {
+    "raw": "Chia, H. H., and C. F. Ropelewski, 2002: The interannual variability in the genesis location of tropical cyclones in the Northwest Pacific. J. Climate, 15, 2934–2994.",
+    "authors": [
+     "Chia, H. H.",
+     "Ropelewski, C. F."
+    ],
+    "year": 2002,
+    "title": "The interannual variability in the genesis location of tropical cyclones in the Northwest Pacific",
+    "journal": "J. Climate",
+    "volume": "15",
+    "issue": null,
+    "pages": "2934-2994",
+    "doi": null
+   },
+   {
+    "raw": "Efron, B., and R. J. Tibshirani, 1993: An introduction to the bootstrap. Chapman & Hall, 436 pp.",
+    "authors": [
+     "Efron, B.",
+     "Tibshirani, R. J."
+    ],
+    "year": 1993,
+    "title": "An introduction to the bootstrap",
+    "journal": "Chapman & Hall",
+    "volume": null,
+    "issue": null,
+    "pages": "436 pp.",
+    "doi": null
+   },
+   {
+    "raw": "Epstein, E. S., 1969: A scoring system for probability forecasts of ranked categories. J. Appl. Meteor., 8, 985–987.",
+    "authors": [
+     "Epstein, E. S."
+    ],
+    "year": 1969,
+    "title": "A scoring system for probability forecasts of ranked categories",
+    "journal": "J. Appl. Meteor.",
+    "volume": "8",
+    "issue": null,
+    "pages": "985-987",
+    "doi": null
+   },
+   {
+    "raw": "Fan, K., 2007: North Pacific sea ice cover, a predictor for the western North Pacific typhoon frequency?. Sci. China Ser. D-Earth Sci., 50, 1251–1257.",
+    "authors": [
+     "Fan, K."
+    ],
+    "year": 2007,
+    "title": "North Pacific sea ice cover, a predictor for the western North Pacific typhoon frequency?",
+    "journal": "Sci. China Ser. D-Earth Sci.",
+    "volume": "50",
+    "issue": null,
+    "pages": "1251-1257",
+    "doi": null
+   },
+   {
+    "raw": "Graham, N. E., and T. P. Barnett, 1987: Sea surface temperature, surface wind divergence, and convection over tropical oceans. Science, 238, 657–659.",
+    "authors": [
+     "Graham, N. E.",
+     "Barnett, T. P."
+    ],
+    "year": 1987,
+    "title": "Sea surface temperature, surface wind divergence, and convection over tropical oceans",
+    "journal": "Science",
+    "volume": "238",
+    "issue": null,
+    "pages": "657-659",
+    "doi": null
+   },
+   {
+    "raw": "Gray, W. M., 1968: Global view of the origin of tropical disturbances and storms. Mon. Wea. Rev., 96, 669–700.",
+    "authors": [
+     "Gray, W. M."
+    ],
+    "year": 1968,
+    "title": "Global view of the origin of tropical disturbances and storms",
+    "journal": "Mon. Wea. Rev.",
+    "volume": "96",
+    "issue": null,
+    "pages": "669-700",
+    "doi": null
+   },
+   {
+    "raw": "Guo, Q. Y., 1983: The summer monsoon intensity index in East Asia and its variation. Acta. Geogr. Sin., 38, 207–217, in Chinese.",
+    "authors": [
+     "Guo, Q. Y."
+    ],
+    "year": 1983,
+    "title": "The summer monsoon intensity index in East Asia and its variation",
+    "journal": "Acta. Geogr. Sin.",
+    "volume": "38",
+    "issue": null,
+    "pages": "207-217",
+    "doi": null
+   },
+   {
+    "raw": "Hatsushika, H., J. Tsutsui, M. Fiorino, and K. Onogi, 2006: Impact of wind profile retrievals on the analysis of tropical cyclones in the JRA-25 Reanalysis. J. Meteor. Soc. Japan, 84, 891–905.",
+    "authors": [
+     "Hatsushika, H.",
+     "Tsutsui, J.",
+     "Fiorino, M.",
+     "Onogi, K."
+    ],
+    "year": 2006,
+    "title": "Impact of wind profile retrievals on the analysis of tropical cyclones in the JRA-25 Reanalysis",
+    "journal": "J. Meteor. Soc. Japan",
+    "volume": "84",
+    "issue": null,
+    "pages": "891-905",
+    "doi": null
+   },
+   {
+    "raw": "Ho¤man, R. N., and E. Kalnay, 1983: Lagged average forecasting, an alternative to Monte-Carlo forecasting. Tellus, 35A, 100–118.",
+    "authors": [
+     "Hoffman, R. N.",
+     "Kalnay, E."
+    ],
+    "year": 1983,
+    "title": "Lagged average forecasting, an alternative to Monte-Carlo forecasting",
+    "journal": "Tellus",
+    "volume": "35A",
+    "issue": null,
+    "pages": "100-118",
+    "doi": null
+   },
+   {
+    "raw": "Ishikawa, I., H. Tsujino, M. Hirabara, H. Nakano, T. Yasuda, and H. Ishizaki, 2005: Meteorological Research Institute Community Ocean Model (MRI.COM) manual, Technical Reports of the Meteorological Research Institute, Meteorological Research Institute, 190 pp.",
+    "authors": [
+     "Ishikawa, I.",
+     "Tsujino, H.",
+     "Hirabara, M.",
+     "Nakano, H.",
+     "Yasuda, T.",
+     "Ishizaki, H."
+    ],
+    "year": 2005,
+    "title": "Meteorological Research Institute Community Ocean Model (MRI.COM) manual",
+    "journal": "Technical Reports of the Meteorological Research Institute",
+    "volume": null,
+    "issue": null,
+    "pages": "190 pp.",
+    "doi": null
+   },
+   {
+    "raw": "Ishii, M., A. Shouji, S. Sugimoto, and T. Matsumoto, 2005: Objective analyses of SST and marine meteorological variables for the 20th century using ICOADS and the Kobe collection. Intl. J. Climatol., 25, 865–879.",
+    "authors": [
+     "Ishii, M.",
+     "Shouji, A.",
+     "Sugimoto, S.",
+     "Matsumoto, T."
+    ],
+    "year": 2005,
+    "title": "Objective analyses of SST and marine meteorological variables for the 20th century using ICOADS and the Kobe collection",
+    "journal": "Intl. J. Climatol.",
+    "volume": "25",
+    "issue": null,
+    "pages": "865-879",
+    "doi": null
+   },
+   {
+    "raw": "Jin, E. K., J. L. Kinter III, B. Wang, C.-K. Park, I.-S. Kang, B. Kirtman, J.-S. Kug, A. Kumar, J.-J. Luo, J. Schemm, J. Shukla, and T. Yamagata, 2008: Current status of ENSO prediction skill in coupled ocean-atmosphere models. Climate Dyn., doi: 10.1007/s00382-008-0397-3.",
+    "authors": [
+     "Jin, E. K.",
+     "Kinter, J. L.",
+     "Wang, B.",
+     "Park, C.-K.",
+     "Kang, I.-S.",
+     "Kirtman, B.",
+     "Kug, J.-S.",
+     "Kumar, A.",
+     "Luo, J.-J.",
+     "Schemm, J.",
+     "Shukla, J.",
+     "Yamagata, T."
+    ],
+    "year": 2008,
+    "title": "Current status of ENSO prediction skill in coupled ocean-atmosphere models",
+    "journal": "Climate Dyn.",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1007/s00382-008-0397-3"
+   },
+   {
+    "raw": "JMA, 2007: Outline of the operational numerical weather prediction at the Japan Meteorological Agency, Tokyo, Japan, Numerical Prediction Division, Japan Meteorological Agency, Appendix to progress report on numerical weather prediction. 194 pp.",
+    "authors": [
+     "JMA"
+    ],
+    "year": 2007,
+    "title": "Outline of the operational numerical weather prediction at the Japan Meteorological Agency",
+    "journal": "Japan Meteorological Agency",
+    "volume": null,
+    "issue": null,
+    "pages": "194 pp.",
+    "doi": null
+   },
+   {
+    "raw": "Goddard, L., A. G. Barnston, and S. J. Mason, 2003: Evaluation of the IRI’s ‘‘Net Assessment’’ seasonal climate forecasts: 1997–2001. Bull. Amer. Meteor. Soc., 84, 1761–1781.",
+    "authors": [
+     "Goddard, L.",
+     "Barnston, A. G.",
+     "Mason, S. J."
+    ],
+    "year": 2003,
+    "title": "Evaluation of the IRI’s ‘‘Net Assessment’’ seasonal climate forecasts: 1997–2001",
+    "journal": "Bull. Amer. Meteor. Soc.",
+    "volume": "84",
+    "issue": null,
+    "pages": "1761-1781",
+    "doi": null
+   },
+   {
+    "raw": "Kirtman, B., and A. Pirani, 2009: The state of the art of seasonal prediction: Outcomes and recommendations from the first World Climate Research Pro gram workshop on Seasonal Prediction. Bull. Amer. Meteor. Soc., 90, 455–458.",
+    "authors": [
+     "Kirtman, B.",
+     "Pirani, A."
+    ],
+    "year": 2009,
+    "title": "The state of the art of seasonal prediction: Outcomes and recommendations from the first World Climate Research Program workshop on Seasonal Prediction",
+    "journal": "Bull. Amer. Meteor. Soc.",
+    "volume": "90",
+    "issue": null,
+    "pages": "455-458",
+    "doi": null
+   },
+   {
+    "raw": "Landsea, C. W., 2000: El Nin˜o–Southern Oscillation and the seasonal predictability of tropical cyclones. El Nin˜o: Impacts of multiscale variability on natural ecosystems and society, H. F. Diaz and V. Markgraf, Eds., Cambridge University Press, 149–181.",
+    "authors": [
+     "Landsea, C. W."
+    ],
+    "year": 2000,
+    "title": "El Nin˜o–Southern Oscillation and the seasonal predictability of tropical cyclones",
+    "journal": "Cambridge University Press",
+    "volume": null,
+    "issue": null,
+    "pages": "149-181",
+    "doi": null
+   },
+   {
+    "raw": "Murakami, H., and M. Sugi, 2010: E¤ect of model resolution on tropical cyclone climate projections. SOLA, 6, 73–76.",
+    "authors": [
+     "Murakami, H.",
+     "Sugi, M."
+    ],
+    "year": 2010,
+    "title": "Effect of model resolution on tropical cyclone climate projections",
+    "journal": "SOLA",
+    "volume": "6",
+    "issue": null,
+    "pages": "73-76",
+    "doi": null
+   },
+   {
+    "raw": "Mu¨ller, W. A., C. Appenzeller, F. J. Doblas-Reyes, and M. A. Liniger, 2005: A debiased ranked probability skill score to evaluate probabilistic ensemble forecasts with small ensemble sizes. J. Climate, 18, 1513–1523.",
+    "authors": [
+     "Müller, W. A.",
+     "Appenzeller, C.",
+     "Doblas-Reyes, F. J.",
+     "Liniger, M. A."
+    ],
+    "year": 2005,
+    "title": "A debiased ranked probability skill score to evaluate probabilistic ensemble forecasts with small ensemble sizes",
+    "journal": "J. Climate",
+    "volume": "18",
+    "issue": null,
+    "pages": "1513-1523",
+    "doi": null
+   },
+   {
+    "raw": "Nakaegawa, T., M. Kanamitsu, and T. M. Smith, 2004: Interdecadal trend of prediction skill in an ensemble AMIP-Type experiment, J. Climate, 17, 2881–2889.",
+    "authors": [
+     "Nakaegawa, T.",
+     "Kanamitsu, M.",
+     "Smith, T. M."
+    ],
+    "year": 2004,
+    "title": "Interdecadal trend of prediction skill in an ensemble AMIP-Type experiment",
+    "journal": "J. Climate",
+    "volume": "17",
+    "issue": null,
+    "pages": "2881-2889",
+    "doi": null
+   },
+   {
+    "raw": "Nakaegawa, T., T. Tokuhiro, A. Itoh, and M. Hosaka, 2007: Evaluation of seasonal cycles of hydrological processes in JMA land data analysis, Papers in Meteorology and Geophysics, 58, 73–83.",
+    "authors": [
+     "Nakaegawa, T.",
+     "Tokuhiro, T.",
+     "Itoh, A.",
+     "Hosaka, M."
+    ],
+    "year": 2007,
+    "title": "Evaluation of seasonal cycles of hydrological processes in JMA land data analysis",
+    "journal": "Papers in Meteorology and Geophysics",
+    "volume": "58",
+    "issue": null,
+    "pages": "73-83",
+    "doi": null
+   },
+   {
+    "raw": "Onogi, K., J. Tsutsui, H. Koide, M. Sakamoto, S. Kobayashi, H. Hatsushika, T. Matsumoto, N. Yamazaki, H. Kamahori, K. Takahashi, S. Kadokura, K. Wada, K. Kato, R. Oyama, T. Ose, N. Mannoji, and R. Taira, 2007: The JRA-25 Reanalysis. J. Meteor. Soc. Japan, 85, 369–432.",
+    "authors": [
+     "Onogi, K.",
+     "Tsutsui, J.",
+     "Koide, H.",
+     "Sakamoto, M.",
+     "Kobayashi, S.",
+     "Hatsushika, H.",
+     "Matsumoto, T.",
+     "Yamazaki, N.",
+     "Kamahori, H.",
+     "Takahashi, K.",
+     "Kadokura, S.",
+     "Wada, K.",
+     "Kato, K.",
+     "Oyama, R.",
+     "Ose, T.",
+     "Mannoji, N.",
+     "Taira, R."
+    ],
+    "year": 2007,
+    "title": "The JRA-25 Reanalysis",
+    "journal": "J. Meteor. Soc. Japan",
+    "volume": "85",
+    "issue": null,
+    "pages": "369-432",
+    "doi": null
+   },
+   {
+    "raw": "Schubert, S. D., M. J. Suarez, P. J. Pegion, M. A. Kistler, and A. Kumar, 2002: Predictability of zonal means during boreal summer. J. Climate, 15, 420–434.",
+    "authors": [
+     "Schubert, S. D.",
+     "Suarez, M. J.",
+     "Pegion, P. J.",
+     "Kistler, M. A.",
+     "Kumar, A."
+    ],
+    "year": 2002,
+    "title": "Predictability of zonal means during boreal summer",
+    "journal": "J. Climate",
+    "volume": "15",
+    "issue": null,
+    "pages": "420-434",
+    "doi": null
+   },
+   {
+    "raw": "Sugi, M., 2002: Usage of probabilistic forecast, in Climate variability and seasonal forecast, Training text for seasonal forecast, 2002 (in Japanese). JMA, 76–80.",
+    "authors": [
+     "Sugi, M."
+    ],
+    "year": 2002,
+    "title": "Usage of probabilistic forecast, in Climate variability and seasonal forecast, Training text for seasonal forecast, 2002 (in Japanese)",
+    "journal": "JMA",
+    "volume": null,
+    "issue": null,
+    "pages": "76-80",
+    "doi": null
+   },
+   {
+    "raw": "Stowasser, M., Y. Wang, and K. P. Hamilton, 2007: Tropical cyclone changes in the western North Pacific in a global warming scenario. J. Climate, 20, 2378–2396.",
+    "authors": [
+     "Stowasser, M.",
+     "Wang, Y.",
+     "Hamilton, K. P."
+    ],
+    "year": 2007,
+    "title": "Tropical cyclone changes in the western North Pacific in a global warming scenario",
+    "journal": "J. Climate",
+    "volume": "20",
+    "issue": null,
+    "pages": "2378-2396",
+    "doi": null
+   },
+   {
+    "raw": "Swets, J. A., 1986: Form of empirical ROCs in discrimination and diagnostic tasks: Implications for theory and measurement of performance. Psychol. Bull., 99, 181–198.",
+    "authors": [
+     "Swets, J. A."
+    ],
+    "year": 1986,
+    "title": "Form of empirical ROCs in discrimination and diagnostic tasks: Implications for theory and measurement of performance",
+    "journal": "Psychol. Bull.",
+    "volume": "99",
+    "issue": null,
+    "pages": "181-198",
+    "doi": null
+   },
+   {
+    "raw": "Trenberth, K. E., 1984: Signal versus noise in the southern oscillation. Mon. Wea. Rev., 112, 326–332.",
+    "authors": [
+     "Trenberth, K. E."
+    ],
+    "year": 1984,
+    "title": "Signal versus noise in the southern oscillation",
+    "journal": "Mon. Wea. Rev.",
+    "volume": "112",
+    "issue": null,
+    "pages": "326-332",
+    "doi": null
+   },
+   {
+    "raw": "Usui, N., S. Ishizaki, Y. Fujii, H. Tsujino, T. Yasuda, and M. Kamachi, 2006: Meteorological Research Institute multivariate ocean variational estimation (MOVE) system. Advances in Space Research, 37, 806–822.",
+    "authors": [
+     "Usui, N.",
+     "Ishizaki, S.",
+     "Fujii, Y.",
+     "Tsujino, H.",
+     "Yasuda, T.",
+     "Kamachi, M."
+    ],
+    "year": 2006,
+    "title": "Meteorological Research Institute multivariate ocean variational estimation (MOVE) system",
+    "journal": "Advances in Space Research",
+    "volume": "37",
+    "issue": null,
+    "pages": "806-822",
+    "doi": null
+   },
+   {
+    "raw": "Vitart, F., 2006: Seasonal forecasting of tropical storm frequency using a multi-model ensemble. Quart. J. Roy. Meteor. Soc., 132, 647–666.",
+    "authors": [
+     "Vitart, F."
+    ],
+    "year": 2006,
+    "title": "Seasonal forecasting of tropical storm frequency using a multi-model ensemble",
+    "journal": "Quart. J. Roy. Meteor. Soc.",
+    "volume": "132",
+    "issue": null,
+    "pages": "647-666",
+    "doi": null
+   },
+   {
+    "raw": "Vitart, F., D. Anderson, and T. Stockdale, 2003: Seasonal forecasting of tropical cyclone landfall over Mozambique. J. Climate, 2003, 3932–3945.",
+    "authors": [
+     "Vitart, F.",
+     "Anderson, D.",
+     "Stockdale, T."
+    ],
+    "year": 2003,
+    "title": "Seasonal forecasting of tropical cyclone landfall over Mozambique",
+    "journal": "J. Climate",
+    "volume": "2003",
+    "issue": null,
+    "pages": "3932-3945",
+    "doi": null
+   },
+   {
+    "raw": "Vitart, F. D., and Stockdale, T. N., 2001: Seasonal forecasting of tropical storms using coupled GCM integrations. Mon. Wea. Rev., 129, 2521–2537.",
+    "authors": [
+     "Vitart, F. D.",
+     "Stockdale, T. N."
+    ],
+    "year": 2001,
+    "title": "Seasonal forecasting of tropical storms using coupled GCM integrations",
+    "journal": "Mon. Wea. Rev.",
+    "volume": "129",
+    "issue": null,
+    "pages": "2521-2537",
+    "doi": null
+   },
+   {
+    "raw": "Walsh, K., M. Fiorino, C. Landsea, and K. McInnes, 2007: Objectively-determined resolution-dependent threshold criteria for detection of tropical cyclones in climate models and reanalyses, J. Climate, 20, 2307–2314.",
+    "authors": [
+     "Walsh, K.",
+     "Fiorino, M.",
+     "Landsea, C.",
+     "McInnes, K."
+    ],
+    "year": 2007,
+    "title": "Objectively-determined resolution-dependent threshold criteria for detection of tropical cyclones in climate models and reanalyses",
+    "journal": "J. Climate",
+    "volume": "20",
+    "issue": null,
+    "pages": "2307-2314",
+    "doi": null
+   },
+   "…(+8 条)"
+  ]
+ },
+ "funding": [],
+ "software": [],
+ "datasets": {
+  "datasets": [
+   "JRA-25/JCDAS",
+   "Besttrack data（Regional Specialized Meteorological Center, Tokyo）",
+   "Sea Surface Temperature (SST) analyses（Ishii et al. 2005）",
+   "MOVE/MRI.COM"
+  ]
+ },
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "present"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Predictability of the Mean Location of Typhoon Formation in a Seasonal Prediction Experiment with a Coupled General Circulation Model"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Yuhei TAKAYA"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Tamaki YASUDA, Tomoaki OSE, and Toshiyuki NAKAEGAWA"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Climate Prediction Division, Japan Meteorological Agency, Tokyo, Japan"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Climate Research Department, Meteorological Research Institute, Tsukuba, Japan"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Journal of the Meteorological Society of Japan, Vol. 88, No. 5, pp. 799–812, 2010."
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "pp. 799–812, 2010"
+   },
+   {
+    "page": 12,
+    "uid": "u12_0",
+    "kind": "quote",
+    "quote": "October 2010"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Vol. 88, No. 5"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Vol. 88, No. 5"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "pp. 799–812"
+   },
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "799"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "counter",
+    "quote": "Abstract",
+    "how": "全文 14 页扫描；p0 首页题名区→Abstract 段→「1. Introduction」直接进入正文，无「Key words/Keywords/キーワード/索引用語」任一标记行；JMSJ 体例本身不设关键词栏"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "Abstract"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "We investigate the feasibility of dynamical seasonal predictions of the interannual variability of the mean location of typhoon formation"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "1. Introduction"
+   },
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "The strong interannual variability of tropical cyclones (TCs) has been explored in previous studies (Landsea 2000)."
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "(Atkinson 1977; Chan 2000)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "(Chan et al. 1988; Lander 1994; Chen et al. 1998)"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 11,
+    "uid": "u11_7",
+    "kind": "quote",
+    "quote": "References"
+   },
+   {
+    "page": 11,
+    "uid": "u11_8",
+    "kind": "quote",
+    "quote": "Atkinson, G. D., 1977: Forecasters guide to tropical meteorology."
+   },
+   {
+    "page": 12,
+    "uid": "u12_4",
+    "kind": "quote",
+    "quote": "Schubert, S. D., M. J. Suarez, P. J. Pegion, M. A. Kistler, and A. Kumar, 2002: Predictability of zonal means during boreal summer."
+   }
+  ],
+  "基金": [
+   {
+    "page": 11,
+    "uid": "u11_6",
+    "kind": "counter",
+    "quote": "This study was conducted in an MRI project involving development research on a seasonal prediction system using a global atmosphere-ocean coupled general circulation model.",
+    "how": "致谢段（p11:u11_6）只写 MRI 项目与对同事/审稿人的致谢，未出现任何课题号或资助机关；全文 14 页无「科研費/科学研究費/JSPS/KAKENHI/課題番号/Grant(s)-in-Aid/supported by」任一形态"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_13",
+    "kind": "counter",
+    "quote": "The atmospheric component of JMA/MRI-CGCM, called the JMA/MRI Unified atmospheric GCM",
+    "how": "方法段只描述数值模式（JMA/MRI-CGCM、MRI.COM、MOVE）与初始场，未出现 GrADS/NCL/MATLAB/Python/R/IDL/Fortran 等解析或绘图软件名；模式名称按规范不计为软件"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_9",
+    "kind": "quote",
+    "quote": "Besttrack data compiled by the Regional Specialized Meteorological Center, Tokyo, are used as TC observations. The JRA-25/JCDAS and Sea Surface Temperature (SST) analyses (Ishii et al. 2005) are used in this study."
+   },
+   {
+    "page": 1,
+    "uid": "u1_6",
+    "kind": "quote",
+    "quote": "The atmospheric initial conditions are taken from the Japanese Re-Analysis 25 years (JRA-25; Onogi et al. 2007) and the Japan Climate Data Assimilation System (JCDAS)"
+   }
+  ]
+ },
+ "notes": [
+  "纯英文刊物（JMSJ）：无日文题名、无关键词栏，title 记英文题名、title_en=null，abstract=null、abstract_en 取 Abstract 段；关键词判 absent_in_source 属「结构反证」（Abstract→1. Introduction 直连）。",
+  "数据集判 present：p1:u1_9 明写 best track（RSMC Tokyo）+ JRA-25/JCDAS + SST analyses（Ishii et al. 2005）用于 TC 检测与验证，p1:u1_6 另载 MOVE/MRI.COM 海洋同化初始场，均属「用了某数据集」语境。",
+  "基金判 absent_in_source：致谢段只提 MRI 项目，无课题号、无资助机关名；与同类气象论文常有 KAKENHI 编号不同，此处确为无。",
+  "参考文献 OCR 在 p12 之后重复输出 p11 的同一批条目（u12_3 与 u11_8 重叠），去重后 45 条；末条 Weigel et al., 2007 的题名在 OCR 中被截断，raw 保留残文、title 记 null。",
+  "2026-12-01 仲裁：数据集（present）p1:u1_9「Besttrack data compiled by the Regional Specialized Meteorological Center, Tokyo, are used as TC observations. The JRA-25/JCDAS and Sea Surface Temperat"
+ ]
+}

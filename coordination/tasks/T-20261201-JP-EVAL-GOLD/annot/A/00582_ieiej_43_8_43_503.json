@@ -1,0 +1,393 @@
+{
+ "doc": "00582_ieiej_43_8_43_503",
+ "zone": "A",
+ "document_type": "article",
+ "title": "風力発電設備の雷保護",
+ "title_en": "Lightning Protection for Wind Power Generation Facilities",
+ "authors": [
+  "山吹 巧一"
+ ],
+ "affiliations": [
+  "和歌山工業高等専門学校電気情報工学科"
+ ],
+ "journal": "電気設備学会誌",
+ "journal_en": "J. IEIE Jpn.",
+ "year": 2023,
+ "volume": "43",
+ "issue": "8",
+ "pages_range": "503-506",
+ "keywords": [
+  "風力，雷保護，リスクマネジメント，着雷機構"
+ ],
+ "abstract": null,
+ "abstract_en": null,
+ "body_excerpt": "地球規模の気候変動を抑制するためのキーアクションの一つとして，化石燃料への依存から再生可能エネルギーへのシフトが求められている。",
+ "citation_spans": {
+  "citation_spans": [
+   "^{1)}",
+   "^{2)}",
+   "^{3)}",
+   "^{4}",
+   "^{5}",
+   "^{6)}",
+   "^{7}",
+   "^{8)~12)}"
+  ]
+ },
+ "references": [
+  {
+   "raw": "1) NEDO: 日本型風力発電ガイドライン 落雷対策編(2008)",
+   "authors": [
+    "NEDO"
+   ],
+   "year": 2008,
+   "title": "日本型風力発電ガイドライン 落雷対策編",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "2) NEDO: 風力等自然エネルギー技術研究開発/次世代風力発電技術研究開発/自然環境対応技術等(落雷保護対策)(2013)",
+   "authors": [
+    "NEDO"
+   ],
+   "year": 2013,
+   "title": "風力等自然エネルギー技術研究開発/次世代風力発電技術研究開発/自然環境対応技術等(落雷保護対策)",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "3) 「輪島コミュニティウィンドファーム7号風力発電寄付者ブレード破損事故に関する報告」経済産業省新エネルギー発電設備事故対応・構造強度ワーキンググループ資料(2021)",
+   "authors": [],
+   "year": 2021,
+   "title": "輪島コミュニティウィンドファーム7号風力発電寄付者ブレード破損事故に関する報告",
+   "journal": "経済産業省新エネルギー発電設備事故対応・構造強度ワーキンググループ資料",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "4) 夏野, 石井, 斎藤, 青柳: 「風力発電設備を対象とした落雷リスクマップの作成」電気学会研究会資料. 高電圧研究会 Vol.1, pp.79-84, (2013)",
+   "authors": [
+    "夏野",
+    "石井",
+    "斎藤",
+    "青柳"
+   ],
+   "year": 2013,
+   "title": "風力発電設備を対象とした落雷リスクマップの作成",
+   "journal": "電気学会研究会資料. 高電圧研究会",
+   "volume": "1",
+   "issue": null,
+   "pages": "79-84",
+   "doi": null
+  },
+  {
+   "raw": "5) E.Shulzhenko, M.Krapp, M.Rock, S.Thern, J.Birkl, \"Investigation of lightning parameters occurring on offshore wind farms,\" XIV SIPDA (2017)",
+   "authors": [
+    "E.Shulzhenko",
+    "M.Krapp",
+    "M.Rock",
+    "S.Thern",
+    "J.Birkl"
+   ],
+   "year": 2017,
+   "title": "Investigation of lightning parameters occurring on offshore wind farms",
+   "journal": "XIV SIPDA",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "6) 「風力発電設備 ブレード点検および補修ガイドライン」, 日本風力発電協会(2020)",
+   "authors": [
+    "日本風力発電協会"
+   ],
+   "year": 2020,
+   "title": "風力発電設備 ブレード点検および補修ガイドライン",
+   "journal": "日本風力発電協会",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "7) 山本: 「洋上風力のメンテナンス・監視で活用が見込まれる新技術」電気学会全国大会シンポジウム, S7-4 (2023)",
+   "authors": [
+    "山本"
+   ],
+   "year": 2023,
+   "title": "洋上風力のメンテナンス・監視で活用が見込まれる新技術",
+   "journal": "電気学会全国大会シンポジウム",
+   "volume": null,
+   "issue": "S7-4",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "8) 電気学会技術報告「風力発電設備の雷害様相ならびに対策の現状」, 第1126号(2008)",
+   "authors": [
+    "電気学会"
+   ],
+   "year": 2008,
+   "title": "風力発電設備の雷害様相ならびに対策の現状",
+   "journal": "電気学会技術報告",
+   "volume": null,
+   "issue": "1126",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "9) 電気学会技術報告「雷害対策のための風力発電接地システム」, 第1270号(2012)",
+   "authors": [
+    "電気学会"
+   ],
+   "year": 2012,
+   "title": "雷害対策のための風力発電接地システム",
+   "journal": "電気学会技術報告",
+   "volume": null,
+   "issue": "1270",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "10) 電気学会技術報告「雷性性状を考慮した風力発電設備の耐雷技術」, 第1335号(2015)",
+   "authors": [
+    "電気学会"
+   ],
+   "year": 2015,
+   "title": "雷性性状を考慮した風力発電設備の耐雷技術",
+   "journal": "電気学会技術報告",
+   "volume": null,
+   "issue": "1335",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "11) 電気学会技術報告「風力発電システムの雷リスクマネジメントの現状と今後のあるべき姿」, 第1422号(2018)",
+   "authors": [
+    "電気学会"
+   ],
+   "year": 2018,
+   "title": "風力発電システムの雷リスクマネジメントの現状と今後のあるべき姿",
+   "journal": "電気学会技術報告",
+   "volume": null,
+   "issue": "1422",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "12) 電気学会技術報告「風力発電設備の耐雷健全性維持と稼働率向上のための最新技術の動向」, 第1501号(2020)",
+   "authors": [
+    "電気学会"
+   ],
+   "year": 2020,
+   "title": "風力発電設備の耐雷健全性維持と稼働率向上のための最新技術の動向",
+   "journal": "電気学会技術報告",
+   "volume": null,
+   "issue": "1501",
+   "pages": null,
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "風力発電設備の雷保護"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "やま ぶき こう いち\n山 吹 巧 一*"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "*和歌山工業高等専門学校電気情報工学科教授"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "J. IEIE Jpn. Vol. 43 No. 8"
+   },
+   {
+    "page": 3,
+    "uid": "u3_12",
+    "kind": "quote",
+    "quote": "電気設備学会誌 2023 年 8 月"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 3,
+    "uid": "u3_12",
+    "kind": "quote",
+    "quote": "電気設備学会誌 2023 年 8 月"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "J. IEIE Jpn. Vol. 43 No. 8"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "J. IEIE Jpn. Vol. 43 No. 8"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "503 ( 39 )"
+   },
+   {
+    "page": 3,
+    "uid": "u3_11",
+    "kind": "quote",
+    "quote": "( 42 ) 506"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "キーワード：風力，雷保護，リスクマネジメント，着雷機構"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "counter",
+    "quote": "キーワード：風力，雷保護，リスクマネジメント，着雷機構",
+    "how": "全 4 页 0 处「要旨/概要/抄録/Abstract/Summary」标记；首页题名区（u0_2/u0_3/u0_4）之后直接是关键词行 u0_5，随后即「1. はじめに」，无摘要段，按结构反证判 absent"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "## 1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "地球規模の気候変動を抑制するためのキーアクションの一つとして，化石燃料への依存から再生可能エネルギーへのシフトが求められている。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "これは多くの産官学の関係諸氏の不断の努力によるものである  ^{1)} 。"
+   },
+   {
+    "page": 3,
+    "uid": "u3_3",
+    "kind": "quote",
+    "quote": "多くの知見が蓄積され,実用に供されている  ^{8)~12)} 。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 3,
+    "uid": "u3_7",
+    "kind": "quote",
+    "quote": "参 考 文 献"
+   },
+   {
+    "page": 3,
+    "uid": "u3_8",
+    "kind": "quote",
+    "quote": "1) NEDO: 日本型風力発電ガイドライン 落雷対策編(2008)"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "counter",
+    "quote": "1970年2月生まれ，大阪府出身。2000年同志社大学大学院電気工学専攻博士課程後期課程修了。",
+    "how": "首页脚注只有作者略歴与所属；全 4 页 0 处「謝辞」，无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态；文末止于参考文献 12) 与作者追悼文，无资助说明"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_4",
+    "kind": "counter",
+    "quote": "雷電流は高周波成分を多分に含むため，設備の電気長を考慮できる分布定数回路論や電磁界解析に基づく接地設計をしなければ耐雷効果が期待できない場合がある。",
+    "how": "文中只提「電磁界解析」「分布定数回路論」等方法名，未出现任何解析软件名（无 COMSOL/MATLAB/Python/R 等）；SCADA/CMS 是风车监视系统不是分析软件，故判 absent"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 2,
+    "uid": "u2_10",
+    "kind": "counter",
+    "quote": "このマップは，単純な落雷頻度データではなく，風力発電設備が受雷しやすいか，被害に至る可能性が高いかについての観点を加味して作成されている。",
+    "how": "「落雷頻度データ」「落雷位置評定システムの情報」只是叙述风技解釈中的风险地图与评定系统的性质，本文未使用任何具名数据集/数据库（无 PDB/NCBI/○○データベース/統計調査 名），故判 absent"
+   }
+  ]
+ },
+ "notes": [
+  "刊名与卷期取页脚「電気設備学会誌 2023 年 8 月」与页脚英文「J. IEIE Jpn. Vol. 43 No. 8」：journal=電気設備学会誌、journal_en=J. IEIE Jpn.、volume=43、issue=8、year=2023",
+  "页码 503～506 取每页页脚「503 ( 39 )」「( 40 ) 504」「505 ( 41 )」「( 42 ) 506」；括号内的 39～42 是特集内连番，不入 pages_range",
+  "作者署名区被 OCR 拆成读音行「やま ぶき こう いち」+ 汉字行「山 吹 巧 一*」，按一人拼回；机构取脚注「和歌山工業高等専門学校電気情報工学科」，末尾「教授」是职称未计入",
+  "无摘要：全篇 0 处要旨/Abstract 标记，题名区后直接是关键词行与「1. はじめに」，判 absent_in_source；另 u0_6 与 u0_12 同文重复，是「2. 風車への雷撃様相」段被 OCR 折到页首，未当摘要",
+  "参考文献 12 条逐条拆出（1)~3) 为 NEDO/经产省报告，4)~7) 为研究会资料与指南，8)~12) 为電気学会技術報告，号数记入 issue）",
+  "2026-12-01 仲裁：引文句（present）p0:u0_1「…不断の努力によるものである  ^{1)} 。」至 p3:u3_10「開発が進められており  ^{7} ，実現が待たれている」；原文第 7 处为「^{7}」无右括号，A 与原文形态一致，B 的「^{7)}」多一括号（§4.3 归一后同形，按「值写原文形态」取 A）；其余 7 条两方相同"
+ ]
+}

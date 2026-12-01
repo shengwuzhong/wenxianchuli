@@ -1,0 +1,744 @@
+{
+ "doc": "23_3_23_404",
+ "zone": "B",
+ "document_type": "article",
+ "title": "生命的コンピューティング",
+ "title_en": "Biocomputing",
+ "authors": [
+  "萩谷 昌己"
+ ],
+ "affiliations": [
+  "東京大学大学院情報理工学系研究科"
+ ],
+ "journal": "人工知能学会誌",
+ "journal_en": null,
+ "year": 2008,
+ "volume": "23",
+ "issue": "3",
+ "pages_range": "404-414",
+ "keywords": [
+  "biocomputing",
+  "bio-inspired computing",
+  "evolutionary computing",
+  "genetic algorithm",
+  "DNA computing",
+  "DNA nanotechnology",
+  "self-organization",
+  "bioinformatics",
+  "systems biology",
+  "synthetic biology",
+  "DNA nanorobotics"
+ ],
+ "abstract": null,
+ "abstract_en": null,
+ "body_excerpt": "「biocomputing」とは何であろうか。生命科学と情報科学の境界領域では，方向性が全く逆の研究が行われている。",
+ "citation_spans": [
+  "[NC]",
+  "[伊庭 08, 國吉 08]",
+  "[伊庭 08, 進化的計算]",
+  "[國吉 08]",
+  "[國吉08]",
+  "[分子プログラミング, DNA, 萩谷 01, 萩谷 04]",
+  "[分子プログラミング，DNA，萩谷01，萩谷04]",
+  "[Adleman 94]",
+  "[Wolfram 02]",
+  "[人工生命]",
+  "[Braich 02]",
+  "[萩谷 00]",
+  "[Sakamoto 05, 染谷 07]",
+  "[Winfree 98]",
+  "[阿久津 07, JSBi 06]",
+  "[Rothemund 04]",
+  "[Rothemund 06]",
+  "[萩谷08]",
+  "[萩谷 08]",
+  "[木賀 07]",
+  "[Sprinzak 05]",
+  "[Murata 08]",
+  "[カーツワイル 07]",
+  "[Yurke 00]",
+  "[Seelig 06]",
+  "[Nitta 04]",
+  "[Gibson 08]",
+  "[Endy 05]",
+  "[分子プログラミング, iGEM]",
+  "[Ayukawa 07]",
+  "[parts]",
+  "[梅田06,渡辺08]"
+ ],
+ "references": [
+  {
+   "raw": "[Murata 08] Murata, S. and Stojanovic, M. N.: DNA-based nanosystems, New Generation Computing (2008, to appear)",
+   "authors": [
+    "Murata, S.",
+    "Stojanovic, M. N."
+   ],
+   "year": 2008,
+   "title": "DNA-based nanosystems",
+   "journal": "New Generation Computing",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[NC] Natural Computing, http://www.springerlink.com/content/108905/",
+   "authors": [],
+   "year": null,
+   "title": "Natural Computing",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[Nitta 04] Nitta, N. and Suyama, A.: Autonomous biomolecular computer modeled after retroviral replication, Lect. Note Comp. Sci., Vol. 2943, pp. 203-212 (2004)",
+   "authors": [
+    "Nitta, N.",
+    "Suyama, A."
+   ],
+   "year": 2004,
+   "title": "Autonomous biomolecular computer modeled after retroviral replication",
+   "journal": "Lect. Note Comp. Sci.",
+   "volume": "2943",
+   "issue": null,
+   "pages": "203-212",
+   "doi": null
+  },
+  {
+   "raw": "[parts] Registry of Biological Standard Parts, http://parts.mit.edu",
+   "authors": [],
+   "year": null,
+   "title": "Registry of Biological Standard Parts",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[Rothemund 06] Rothemund, P. W. K.: Folding DNA to create nanoscale shapes and patterns, Nature, Vol. 440, pp. 297-302 (2006)",
+   "authors": [
+    "Rothemund, P. W. K."
+   ],
+   "year": 2006,
+   "title": "Folding DNA to create nanoscale shapes and patterns",
+   "journal": "Nature",
+   "volume": "440",
+   "issue": null,
+   "pages": "297-302",
+   "doi": null
+  },
+  {
+   "raw": "[Rothemund 04] Rothemund, P. W. K., Papadakis, N. and Winfree, E.: Algorithmic self-assembly of DNA Sierpinski triangles, PLoS Biol., Vol. 2, No. 12, p. e424 (2004) doi:10.1371/journal.pbio.0020424",
+   "authors": [
+    "Rothemund, P. W. K.",
+    "Papadakis, N.",
+    "Winfree, E."
+   ],
+   "year": 2004,
+   "title": "Algorithmic self-assembly of DNA Sierpinski triangles",
+   "journal": "PLoS Biol.",
+   "volume": "2",
+   "issue": "12",
+   "pages": "e424",
+   "doi": "10.1371/journal.pbio.0020424"
+  },
+  {
+   "raw": "[Sakamoto 05] Sakamoto, K., Yamamura, M. and Someya, H.: Toward “Wet” implementation of genetic algorithm for protein engineering, Lect. Note Comp. Sci., Vol. 3384, pp. 308-318 (2005)",
+   "authors": [
+    "Sakamoto, K.",
+    "Yamamura, M.",
+    "Someya, H."
+   ],
+   "year": 2005,
+   "title": "Toward “Wet” implementation of genetic algorithm for protein engineering",
+   "journal": "Lect. Note Comp. Sci.",
+   "volume": "3384",
+   "issue": null,
+   "pages": "308-318",
+   "doi": null
+  },
+  {
+   "raw": "[Seelig 06] Seelig, G., Soloveichik, D., Zhang, D. Y. and Winfree, E.: Enzyme-free nucleic acid logic circuits, Science, Vol. 314, 1585-1588 (2006)",
+   "authors": [
+    "Seelig, G.",
+    "Soloveichik, D.",
+    "Zhang, D. Y.",
+    "Winfree, E."
+   ],
+   "year": 2006,
+   "title": "Enzyme-free nucleic acid logic circuits",
+   "journal": "Science",
+   "volume": "314",
+   "issue": null,
+   "pages": "1585-1588",
+   "doi": null
+  },
+  {
+   "raw": "[進化的計算] 筒井茂義：私のブックマーク「進化的計算」, http://www.ai-gakkai.or.jp/jsai/jou/",
+   "authors": [
+    "筒井茂義"
+   ],
+   "year": null,
+   "title": "私のブックマーク「進化的計算」",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[染谷 07] 染谷博司，山村雅幸，坂本健作：分子計算のための一点から開始される探索法，人工知能学会論文誌，Vol. 22, No. 4, pp. 405-415 (2007) #DOI:10.1527/tjsai.22.405",
+   "authors": [
+    "染谷博司",
+    "山村雅幸",
+    "坂本健作"
+   ],
+   "year": 2007,
+   "title": "分子計算のための一点から開始される探索法",
+   "journal": "人工知能学会論文誌",
+   "volume": "22",
+   "issue": "4",
+   "pages": "405-415",
+   "doi": "10.1527/tjsai.22.405"
+  },
+  {
+   "raw": "[Sprinzak 05] Sprinzak, D. and Elowitz, M. B.: Reconstruction of genetic circuits, Nature, Vol. 438, pp. 443-448 (2005)",
+   "authors": [
+    "Sprinzak, D.",
+    "Elowitz, M. B."
+   ],
+   "year": 2005,
+   "title": "Reconstruction of genetic circuits",
+   "journal": "Nature",
+   "volume": "438",
+   "issue": null,
+   "pages": "443-448",
+   "doi": null
+  },
+  {
+   "raw": "[梅田 06] 梅田望夫：ウェブ進化論，ちくま新書（2006）",
+   "authors": [
+    "梅田望夫"
+   ],
+   "year": 2006,
+   "title": "ウェブ進化論",
+   "journal": "ちくま新書",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[Yurke 00] Yurke, B., Turberfield, A. J., Mills, Jr., A. P., Simmel, F. C. and Neumann, J. L.: A DNA-fuelled molecular machine made of DNA, Nature, Vol. 406, pp. 605-608 (2000)",
+   "authors": [
+    "Yurke, B.",
+    "Turberfield, A. J.",
+    "Mills, Jr., A. P.",
+    "Simmel, F. C.",
+    "Neumann, J. L."
+   ],
+   "year": 2000,
+   "title": "A DNA-fuelled molecular machine made of DNA",
+   "journal": "Nature",
+   "volume": "406",
+   "issue": null,
+   "pages": "605-608",
+   "doi": null
+  },
+  {
+   "raw": "[渡辺 08] 渡辺弘美：破壊的トレンド，SoftBank Creative (2008)",
+   "authors": [
+    "渡辺弘美"
+   ],
+   "year": 2008,
+   "title": "破壊的トレンド",
+   "journal": "SoftBank Creative",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[Winfree 98] Winfree, E., Liu, F., Wenzler, L. A. and Seeman, N. C.: Design and self-assembly of two-dimensional DNA crystals, Nature, Vol. 394, pp. 539-544 (1998)",
+   "authors": [
+    "Winfree, E.",
+    "Liu, F.",
+    "Wenzler, L. A.",
+    "Seeman, N. C."
+   ],
+   "year": 1998,
+   "title": "Design and self-assembly of two-dimensional DNA crystals",
+   "journal": "Nature",
+   "volume": "394",
+   "issue": null,
+   "pages": "539-544",
+   "doi": null
+  },
+  {
+   "raw": "[Wolfram 02] Wolfram, S.: A New Kind of Science, Wolfram Media (2002)",
+   "authors": [
+    "Wolfram, S."
+   ],
+   "year": 2002,
+   "title": "A New Kind of Science",
+   "journal": "Wolfram Media",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[Adleman 94] Adleman, L. M.: Molecular computation of solutions to combinatorial problems, Science, Vol. 266, pp. 1021-1024 (1994)",
+   "authors": [
+    "Adleman, L. M."
+   ],
+   "year": 1994,
+   "title": "Molecular computation of solutions to combinatorial problems",
+   "journal": "Science",
+   "volume": "266",
+   "issue": null,
+   "pages": "1021-1024",
+   "doi": null
+  },
+  {
+   "raw": "[阿久津 07] 阿久津達也：バイオインフォマティクスの数理とアルゴリズム，共立出版（2007）",
+   "authors": [
+    "阿久津達也"
+   ],
+   "year": 2007,
+   "title": "バイオインフォマティクスの数理とアルゴリズム",
+   "journal": "共立出版",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[Ayukawa 07] Ayukawa, S., Kobayashi, A., Nakashima, Y., Takagi, H., Hamada, S., Uchiyama, M., Yugi, K., Murata, S., Sakakibara, Y., Hagiya, M., Yamamura, M. and Kiga, D.: SYANAC: Synthetic biological automaton for noughts and crosses, IET Synth. Biol., Vol. 1, No. 1-2, pp. 64-67 (2007)",
+   "authors": [
+    "Ayukawa, S.",
+    "Kobayashi, A.",
+    "Nakashima, Y.",
+    "Takagi, H.",
+    "Hamada, S.",
+    "Uchiyama, M.",
+    "Yugi, K.",
+    "Murata, S.",
+    "Sakakibara, Y.",
+    "Hagiya, M.",
+    "Yamamura, M.",
+    "Kiga, D."
+   ],
+   "year": 2007,
+   "title": "SYANAC: Synthetic biological automaton for noughts and crosses",
+   "journal": "IET Synth. Biol.",
+   "volume": "1",
+   "issue": "1-2",
+   "pages": "64-67",
+   "doi": null
+  },
+  {
+   "raw": "[Braich 02] Braich, R. S., Chelyapov, N., Johnson, C., Rothemund, P. W. K. and Adleman, L.: Solution to a 20-variable 3-SAT problem on a DNA computer, Science, Vol. 296, pp. 499-502 (2002)",
+   "authors": [
+    "Braich, R. S.",
+    "Chelyapov, N.",
+    "Johnson, C.",
+    "Rothemund, P. W. K.",
+    "Adleman, L."
+   ],
+   "year": 2002,
+   "title": "Solution to a 20-variable 3-SAT problem on a DNA computer",
+   "journal": "Science",
+   "volume": "296",
+   "issue": null,
+   "pages": "499-502",
+   "doi": null
+  },
+  {
+   "raw": "[分子プログラミング] 特定領域研究「分子プログラミング」, http://hagi.is.s.u-tokyo.ac.jp/mp",
+   "authors": [],
+   "year": null,
+   "title": "特定領域研究「分子プログラミング」",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[DNA] DNA Computing, http://hagi.is.s.u-tokyo.ac.jp/dna/",
+   "authors": [],
+   "year": null,
+   "title": "DNA Computing",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[Endy 05] Endy, D.: Foundations for engineering biology, Nature, Vol. 438, pp. 448-453 (2005)",
+   "authors": [
+    "Endy, D."
+   ],
+   "year": 2005,
+   "title": "Foundations for engineering biology",
+   "journal": "Nature",
+   "volume": "438",
+   "issue": null,
+   "pages": "448-453",
+   "doi": null
+  },
+  {
+   "raw": "[Gibson 08] Gibson, D. G., et al.: Complete chemical synthesis, assembly, and cloning of a mycoplasma genitalium genome, Scienceexpress, www.sciencexpress.org (24 Jan. 2008) Page 1/10.1126/science.1151721",
+   "authors": [
+    "Gibson, D. G.",
+    "et al."
+   ],
+   "year": 2008,
+   "title": "Complete chemical synthesis, assembly, and cloning of a mycoplasma genitalium genome",
+   "journal": "Scienceexpress",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": "10.1126/science.1151721"
+  },
+  {
+   "raw": "[萩谷 00] 萩谷昌己，西川明男：DNA 計算，遺伝的アルゴリズム，Vol. 4，第 1 章，pp. 3-48，産業図書（2000）",
+   "authors": [
+    "萩谷昌己",
+    "西川明男"
+   ],
+   "year": 2000,
+   "title": "DNA 計算",
+   "journal": "遺伝的アルゴリズム（産業図書）",
+   "volume": "4",
+   "issue": null,
+   "pages": "3-48",
+   "doi": null
+  },
+  {
+   "raw": "[萩谷 01] 萩谷昌己, 横森 貴 共編: DNA コンピュータ, 培風館 (2001)",
+   "authors": [
+    "萩谷昌己",
+    "横森 貴"
+   ],
+   "year": 2001,
+   "title": "DNA コンピュータ",
+   "journal": "培風館",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[萩谷 04] 萩谷昌己 編：分子コンピュータの現状と展望—分子プログラミングへの展開，臨時別冊・数理科学，SGC ライブラリ 31, サイエンス社（2004）",
+   "authors": [
+    "萩谷昌己"
+   ],
+   "year": 2004,
+   "title": "分子コンピュータの現状と展望—分子プログラミングへの展開",
+   "journal": "臨時別冊・数理科学，SGC ライブラリ 31, サイエンス社",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[萩谷 08] 萩谷昌己，山本光晴：化学系・生物系の計算モデル，共立出版（2008，出版予定）",
+   "authors": [
+    "萩谷昌己",
+    "山本光晴"
+   ],
+   "year": 2008,
+   "title": "化学系・生物系の計算モデル",
+   "journal": "共立出版",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[伊庭 08] 伊庭斉志：進化的コンピューティング，本レクチャーシリーズ（9），人工知能学会誌，Vol. 23, No. 4（2008，掲載予定）",
+   "authors": [
+    "伊庭斉志"
+   ],
+   "year": 2008,
+   "title": "進化的コンピューティング",
+   "journal": "人工知能学会誌",
+   "volume": "23",
+   "issue": "4",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[iGEM] The international Genetically Engineered Machine competition, http://parts2.mit.edu/wiki/index.php/Main_Pagernal/mybookmark/19-3.html",
+   "authors": [],
+   "year": null,
+   "title": "The international Genetically Engineered Machine competition",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[人工生命] 人工生命の宝庫, http://www2.alife.cs.is.nagoya-u.ac.jp/~ari/stuff/alifesoft.html",
+   "authors": [],
+   "year": null,
+   "title": "人工生命の宝庫",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[JSBi 06] 日本バイオインフォマティクス学会（JSBi 学会）編集：バイオインフォマティクス事典，共立出版（2006）",
+   "authors": [
+    "日本バイオインフォマティクス学会"
+   ],
+   "year": 2006,
+   "title": "バイオインフォマティクス事典",
+   "journal": "共立出版",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[カーツワイル 07] レイ・カーツワイル: ポスト・ヒューマン誕生（原題：The Singularity Is Near），日本放送出版協会（2007）",
+   "authors": [
+    "レイ・カーツワイル"
+   ],
+   "year": 2007,
+   "title": "ポスト・ヒューマン誕生（原題：The Singularity Is Near）",
+   "journal": "日本放送出版協会",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[木賀 07] 木賀大介：“ありえた生物”から生命を探る合成生物学，日経サイエンス，2007年7月号，pp.56-66（2007）",
+   "authors": [
+    "木賀大介"
+   ],
+   "year": 2007,
+   "title": "“ありえた生物”から生命を探る合成生物学",
+   "journal": "日経サイエンス",
+   "volume": null,
+   "issue": "2007年7月号",
+   "pages": "56-66",
+   "doi": null
+  },
+  {
+   "raw": "[國吉 08] 國吉康夫：知的行動の発生原理，本レクチャーシリーズ (7)，人工知能学会誌，Vol. 23, No.2, pp. 283-293 (2008)",
+   "authors": [
+    "國吉康夫"
+   ],
+   "year": 2008,
+   "title": "知的行動の発生原理",
+   "journal": "人工知能学会誌",
+   "volume": "23",
+   "issue": "2",
+   "pages": "283-293",
+   "doi": null
+  }
+ ],
+ "funding": [],
+ "software": [],
+ "datasets": [],
+ "presence": {
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "present",
+  "出版年": "present",
+  "卷": "present",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
+  "数据集": "absent_in_source"
+ },
+ "evidence": {
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "生命的コンピューティング"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "萩谷 昌己"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "東京大学大学院情報理工学系研究科"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "人工知能学会誌 23 巻 3 号（2008 年 5 月）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "23 巻 3 号（2008 年 5 月）"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "23 巻 3 号"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "23 巻 3 号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "404"
+   },
+   {
+    "page": 10,
+    "uid": "u10_0",
+    "kind": "quote",
+    "quote": "414"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Keywords: biocomputing, bio-inspired computing, evolutionary computing, genetic algorithm, DNA computing, DNA nanotechnology, self-organization, bioinformatics, systems biology, synthetic biology, DNA nanorobotics."
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "counter",
+    "quote": "1. はじめに",
+    "how": "全 11 页 200 余块：首页结构为シリーズ名 (u0_2)→题名 (u0_3)→英文题名・著者 (u0_4)→所属・Keywords 行・連絡先 (u0_5)→«1. はじめに» (u0_6)，题名区与本文之间无 «要旨/抄録/梗概/Abstract/Summary» 任一行或段落；末页只有謝辞・参考文献・著者紹介，无摘要"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "「biocomputing」とは何であろうか。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "自然計算（natural computing）と呼ぶようになってきている [NC]。"
+   },
+   {
+    "page": 1,
+    "uid": "u1_5",
+    "kind": "quote",
+    "quote": "コンピュータによる最適化として実装する試みである [伊庭 08, 進化的計算]。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 10,
+    "uid": "u10_5",
+    "kind": "quote",
+    "quote": "◇ 参考文献 ◇"
+   },
+   {
+    "page": 10,
+    "uid": "u10_3",
+    "kind": "quote",
+    "quote": "[Murata 08] Murata, S. and Stojanovic, M. N.: DNA-based nanosystems, New Generation Computing (2008, to appear)"
+   },
+   {
+    "page": 10,
+    "uid": "u10_6",
+    "kind": "quote",
+    "quote": "[國吉 08] 國吉康夫：知的行動の発生原理，本レクチャーシリーズ (7)，人工知能学会誌，Vol. 23, No.2, pp. 283-293 (2008)"
+   }
+  ],
+  "基金": [
+   {
+    "page": 10,
+    "uid": "u10_4",
+    "kind": "counter",
+    "quote": "参考文献や図を提供していただき、また、有用なコメントをいただいた山村雅幸氏、木賀大介氏、庄田耕一郎氏、田中文昭氏、西川明男氏に感謝する。",
+    "how": "全 11 页扫描：末页 «謝 辞» 段 (u10_2/u10_4) 只感谢 5 位个人提供文献・图与评论，无经费来源；全文无 «科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/資金/Grants-in-Aid» 任一形态，也无 «本研究は…の助成を受けた» 类表述"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_5",
+    "kind": "counter",
+    "quote": "遺伝的アルゴリズム (genetic algorithm), 遺伝的プログラミング (genetic programming), evolutionary programming, particle swarm optimization, ant colony optimization などの進化的計算 (evolutionary computing) は、生命の進化による最適化の能力を、コンピュータによる最適化として実装する試みである",
+    "how": "全 11 页为解説記事，讨论的是算法与概念 (遺伝的アルゴリズム/PSO/セルオートマトン/マルチエージェント)，未指名任何实现软件；出现的 «ソフトウェア» 均指研究对象 (オープンソース開発・Web ベースのソフトウェア) 而非本文分析工具，u9_7 也只说 «進化的計算のツール» 未指名；MATLAB/R/SPSS/SAS/Python/ImageJ 均无命中"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 4,
+    "uid": "u4_5",
+    "kind": "counter",
+    "quote": "バイオインフォマティクスに属する技術は多種多様であるが，その中核的な技術としては，やはり，DNAおよびタンパク質の配列データベースとその検索技術がある．",
+    "how": "全 11 页无 PDB/NCBI/UniProt/GenBank/ 任何 accession；文中 «配列データベース» (u4_5) 是对生物信息学技术的泛述，«標準レジストリ» (u8_5/[parts]) 与 «クラウド上の遺伝子データベース» (u9_12) 分别是合成生物学部品登録サイト的介绍与假想未来场景，均非本文用于取得分析数据的观测/统计数据集；正文数据只有示意图"
+   }
+  ]
+ },
+ "notes": [
+  "刊名/年/卷/期取首页页眉 «人工知能学会誌 23 巻 3 号（2008 年 5 月）»，页码 404(首页)/414(末页) 合成 404-414；«レクチャーシリーズ〔第8回〕» 是連載区分，不是题名",
+  "本文属解説 (lecture series)，题名区下直接接 Keywords 行与 «1. はじめに»，无要旨段，故摘要按结构反证判 absent_in_source；关键词为英文 11 项按逗号拆分",
+  "引文为 [著者 年] 方括号制，citation_spans 记 32 种去重形态 (含 [NC]/[parts]/[DNA]/[iGEM]/[人工生命] 等 URL 型键)，含 OCR 的全半角与空格异写 ([國吉 08] 与 [國吉08]、[萩谷08] 与 [萩谷 08])，按原文未合并",
+  "参考文献 35 条分别落在 p10:u10_3 (16 条) 与 p10:u10_6 (19 条) 两块，已合并去重；谢辞只感谢个人提供文献与评论，软件/数据集均按全文结构反证判 absent_in_source",
+  "2026-12-01 仲裁：引文句（present）A(32 条) ⊇ B(28 条)，B 漏 4 条且均可逐字定位：[カーツワイル 07]（p6:u6_8「ナノボット (nanobot) に通じている [カーツワイル 07]」）、[國吉08]（p2:u2_2「詳述している[國吉08]」，与 p0:u0_15「[伊庭 08, 國吉 08]」是原文两种写法）、[萩谷08]"
+ ]
+}

@@ -1,0 +1,306 @@
+[
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "期刊",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "p0~p5 无刊头、无奥付：p0:u0_0 直接为题名块，p5 末块是「著者紹介」后接 {Page-number} 108。「図学研究」仅见于 p5:u5_10 参考文献行「[4] 村松俊夫, \"平面上を回転する立体造形\", 図学研究, (1992. 12)」，属被引文献不是本文刊物。抽印式版面（无刊名固定位）→ §4.4 三条反证均不成立，B 的 absent 无法指认反证位→unknown"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "出版年",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "全文无刊行年标记。带年处均非出版年：p1:u1_13/p3:u3_10/p4:u4_10 图注「2005 年」是作品完成年，p5:u5_24「2005 年 10 月に山梨県立美術館で展覧会」是活动年，p5:u5_22「1982 年 東京芸術大学大学院美術学科修了」是学历年。无奥付可作版面反证→unknown"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "卷",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "p0~p5 无「40」「第N巻」「Vol.」等卷号标记；唯一「Vol. 34」在 p5:u5_8 参考文献[1]（American Journal of Physics, Vol. 34 (1966)），不属本文。无卷号固定位→unknown"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "期",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "盲视图全文无「Supplement」「Suppl.」「第N号」「No.」任一形态（文件名含 Supplement1，但视图无对应文字，按 §0 只认盲视图）。该抽印页无期号固定位→unknown"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "关键词",
+  "verdict": "present",
+  "value": [
+   "造形論",
+   "キネティックアート",
+   "Tangible"
+  ],
+  "escalation": false,
+  "note": "p0:u0_5「キーワード：造形論／キネティックアート／Tangible」逐字命中。§4.1 明令禁止连写，全角分隔符「／」连成一串也必须拆成一条一个元素，B 整串一条不合规，采 A 三条"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "^{[4]}",
+   "[1][2]",
+   "[3]",
+   "[5]",
+   "[6]",
+   "[7]"
+  ],
+  "escalation": false,
+  "note": "首现顺序：p0:u0_3「筆者の先行研究  ^{[4]} では,」最早，其后 p0:u0_5「良く知られている[1][2]」「「Oloid(オロイド)」[3]」，再 [5] p2:u2_2「偶然この構造を発見した[5]」、[6] p3:u3_2「視覚的動きをつくりだした[6]」、[7] p5:u5_3「報告されている[7]」。§4.1 顺序按首次出现→B 序对，A 把 ^{[4]} 排第二位错"
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "zone": "A",
+  "field": "基金",
+  "verdict": "present",
+  "value": [
+   "平成15年度中山隼夫科学技術文化財団"
+  ],
+  "escalation": false,
+  "note": "p5:u5_20「この研究は、「平成15年度中山隼夫科学技術文化財団」の研究助成を受けておこなったものである。」A 取「」内逐字；B「平成15年度中山隼夫科学技術文化財団 研究助成」把原文「」の三字换成半角空格，不是原文连续子串（锚点校验会挂），且 §4 原文原样→取 A"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "期刊",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "p0:u0_0 页眉仅「{Page-header} The Physical Society of Japan (JPS)」，全页是 23pXK-7/8/9/10 四篇講演抄録拼版，无刊名行、无卷期页年行。予稿集/会议录类无刊名固定位（§4.4 关键分界 2）→unknown"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "出版年",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "全页无刊行年；「日本物理学会第 61 回年次大会」仅出现于 p0:u0_6 参考文献[3]行内（属被引会议），非本页刊行年；p0:u0_7 等的「2005」「2006」均为被引文献年。予稿集抄録页无年份固定位→unknown"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "卷",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "无「第N巻」「Vol.」字样；p0:u0_25 的 {Page-number} 349 是页码不是卷号；讲演番号 23pXK-7 等是发表番号。予稿集无卷号固定位→unknown"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "期",
+  "verdict": "unknown",
+  "value": null,
+  "escalation": false,
+  "note": "无「No.」「第N号」「Suppl.」字样；23pXK-7/8/9/10 是讲演番号（日期+会场+序号）不是期号。予稿集无期号固定位→unknown"
+ },
+ {
+  "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+  "zone": "B",
+  "field": "正文",
+  "verdict": "present",
+  "value": "ダイアモンド格子とは、4つの磁性イオンがダイアモンド（菱）型に配置し、それらがダイアモンドの対角線上にある2つの頂点をそれぞれ両隣と共有して鎖を形成する系を指す（図1）。",
+  "escalation": false,
+  "note": "p0:u0_3「ダイアモンド格子とは、4つの磁性イオンが…鎖を形成する系を指す（図1）。」逐字命中（英文题名 Syntheses and Magnetic Studies… 与作者行之后即正文起点）。A 的 absent_in_source 被 B 的原文片段推翻→present"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "机构",
+  "verdict": "present",
+  "value": [
+   "Department of Virology, Okayama University Graduate School of Medicine and Dentistry, Shikata 2-5-1, Okayama 700-8558, Japan"
+  ],
+  "escalation": false,
+  "note": "p0:u0_3 整行为「Department of Virology, Okayama University Graduate School of Medicine and Dentistry, Shikata 2-5-1, Okayama 700-8558, Japan」，与 A 逐字一致；B 只到 Dentistry 为止，是 A 的真前缀（截断）。按「一方是原文真子串另一方更全取更全」采 A；地址段落为该署名行原文组成部分，非另起机构"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "期",
+  "verdict": "absent_in_source",
+  "value": null,
+  "escalation": false,
+  "note": "版面反证成立：p0:u0_0 页眉即该刊固定书目行「Jpn. J. Infect. Dis., 54, 47-54, 2001」——刊名/卷/页/年四项齐全，唯「期」位空缺；全篇 8 页页脚依次为 {Page-number} 47..54，无 No./号/(N) 任一形态。§4.4 关键分界 1（固定位置存在但该位为空）→absent_in_source，A 对、B 的 unknown 过保守"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": null,
+   "abstract_en": "Human herpesvirus 6 (HHV-6) and human herpesvirus 7 (HHV-7) were recently discovered, and are known as etiologic agents of exanthem subitum (roseola). HHV-6 and HHV-7 are T-lymphotropic, and have been classified as betaherpesviruses. In monitoring of herpesviruses after hematopoietic stem cell transplantation, each herpesvirus had a unique temporal profile of detection. HHV-6 DNA was detected most frequently at 3 weeks, whereas cytomegalovirus and Epstein-Barr virus DNA were detected later. HHV-7 DNA was not detected throughout the observation period. In in vitro hematopoietic colony assays, HHV-6 suppressed all three lineages of hematopoiesis, i.e., erythroid, granulocyte/macrophage, and megakaryocyte, whereas HHV-7 did not have any suppressive effect. Molecular epidemiological analysis revealed that HHV-7 was transmitted horizontally from grandparents to parents to children through close contact within a household. Either parent could transmit HHV-7 to the children. Follow-up studies of the amount of viral DNA in saliva samples revealed that the amount of HHV-7 DNA was rather constant for each individual, and that \"high producers\" and \"low producers\" could be distinguished. Transferred antibodies against HHV-7 tended to be higher and remain longer after birth than those of HHV-6, and these findings are consistent with the clinical observation that HHV-6 infection occurs earlier than HHV-7 infection."
+  },
+  "escalation": false,
+  "note": "p0:u0_9「SUMMARY: Human herpesvirus 6 (HHV-6) and human herpesvirus 7 (HHV-7) were recently discovered…（全文见同一块）」为本篇唯一摘要，且全文为英文（p0:u0_2 为英文题名、p0:u0_12 起为 Introduction，无日文抄録）。本库惯例英文摘要入 abstract_en、abstract 置 null（同库 00066_internalmedicine / 00068_bpb / 00106_ajhs 均此落位），A 落位正确，B 塞进 abstract 错"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "(1)",
+   "(2,3)",
+   "(4)",
+   "(5)",
+   "(6)",
+   "(7-10)",
+   "(11-13)",
+   "(14,15)",
+   "(16-18)",
+   "(19)",
+   "(20,21)",
+   "(23-26)",
+   "(27-30)",
+   "(31-35)",
+   "(36,37)",
+   "(38-40)",
+   "$ ^{(41)} $",
+   "(4, 22)",
+   "(42)",
+   "(43)",
+   "(44,45)",
+   "(46)",
+   "(47)",
+   "(22,48)",
+   "(6,49,50)",
+   "(51)",
+   "(52)",
+   "(53)",
+   "(54-56)"
+  ],
+  "escalation": false,
+  "note": "逐条核验后两边都不全：A 缺 (4, 22)（p1:u1_6「are less apparent (4, 22)」）、(22,48)（p3:u3_1「in their childhood (22,48)」）、(6,49,50)（p3:u3_1「antibodies to HHV-7 (6,49,50)」）、(51)（p3:u3_1「transmission of HHV-7 (51)」）；B 缺 (19)（p0:u0_15「than the HHV-6 genome (19)」）。取并集按首次出现排序 29 条（≤40）。(41) 保留原文形态「$ ^{(41)} $」（p1:u1_5「lo-BMT) $ ^{(41)} $. Vira」），(4, 22) 的首现块 p1:u1_6 晚于 p1:u1_5，因此排在 (41) 之后。"
+ },
+ {
+  "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+  "zone": "A",
+  "field": "正文",
+  "verdict": "present",
+  "value": "半導体デバイスとして pn 接合を必要としないセルフスイッチングダイオード(SSD)が最近注目されている。SSD では伝導層が取り除かれた L 字型の溝が向い合せに形成され、2 本の溝の間の細線部をナノチャネルとして、電流-電圧特性がダイオード的特性を示す $ ^{1,2} $。",
+  "escalation": false,
+  "note": "p0:u0_3 该块原文为「【背景】半導体デバイスとして pn 接合を必要としないセルフスイッチングダイオード(SSD)が最近注目されている。SSD では…示す $ ^{1,2} $。また、…」。A 的起点「半導体デバイスとして」即正文首字符（「【背景】」相当于「1. はじめに」式节标签，§4.2 明令起于正文字符而非节标题），故不采 B 的带标签版本；A 值经核对为原文连续子串"
+ },
+ {
+  "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "$ ^{1,2} $",
+   "$ ^{1} $",
+   "<sup>3）</sup>"
+  ],
+  "escalation": false,
+  "note": "三处原文形态：p0:u0_3「電流-電圧特性がダイオード的特性を示す $ ^{1,2} $。」「電流-電圧特性を制御できる $ ^{1} $。」、p0:u0_8「以下のようになる<sup>3）</sup>。」。A 保留原文 $ … $ 包裹与空格，B 去掉 $ 并把「$ ^{1,2} $」写成「^{1,2}」，非原文形态（§4.3 值里写原文形态）→采 A"
+ },
+ {
+  "doc": "02225_jasmin_2010s_0_2010s_0_3",
+  "zone": "A",
+  "field": "摘要",
+  "verdict": "present",
+  "value": {
+   "abstract": "激しい環境の変化と増大する不確実性の中で競争優位を維持するために、経営にはダイナミックなポジショニングと組織能力の獲得が必須である。そのために組織は柔軟なプロセス、有能な人材、そしてそれらが最大価値を創出することが出来る枠組みの構築を求められている。PMI (プロジェクトマネジメント協会) は、ボートフォリオマネジメントの下で組織戦略と整合を持ってプログラムとプロジェクトのマネジメントを遂行するプロセス標準を提供した。これらを活用して組織戦略を実現するシステムを構築する、これを「戦略的 PMO」と称する。本稿は戦略的 PMO の機能体系、成熟度評価、組織構成について検討する。",
+   "abstract_en": "In radical environmental change and increasing uncertainty, business has to get dynamic positioning and organizational capability to sustain competitive advantage. Therefore organization is required to establish flexible processes, develop outstanding human resources, and build a framework for them to create maximum value. PMI (Project Management Institute) provides process standards to manage programs and projects in coordinated manner through portfolio management in alignment with the organizational strategies. Utilizing these processes, the system to realize the organizational strategies is established, that is \"Strategic PMO\". This paper proposes the function scheme, maturity model and organizational structure for the strategic PMO."
+  },
+  "escalation": false,
+  "note": "p0:u0_1 摘要原文作「PMI (プロジェクトマネジメント協会) は、ボートフォリオマネジメントの下で…」（OCR 如此，疑为 ポート 之误，但盲视图即原文）。B 逐字照录「ボート…」，A 改成「ポート…」属改字，§4 原文原样 + 锚点校验→B。其余 291 字两侧逐字全同（difflib 仅 1 处替换），abstract_en 746 字全同"
+ },
+ {
+  "doc": "02225_jasmin_2010s_0_2010s_0_3",
+  "zone": "A",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "[1: p.2-4]",
+   "[2: p.23, 27]",
+   "[3: p.8]",
+   "[4]",
+   "[1: p.13,18]",
+   "[1: p.167, 174]",
+   "[1: p.10]",
+   "[1: p. 233, 287]"
+  ],
+  "escalation": false,
+  "note": "8 条逐一命中：p0:u0_5「[1: p.2-4]」「[2: p.23, 27]」「[3: p.8]」、p1:u1_6「詳細説明は[4]を参照されたい」、p2:u2_6「[1: p.13,18]」、p2:u2_10「[1: p.167, 174]」、p3:u3_2「[1: p.10]」「[1: p. 233, 287]」。这 8 条页码/位置各不相同，不是重复，B 漏掉最后两条即截断→取 A（8 条，顺序与首现一致）"
+ },
+ {
+  "doc": "23_3_23_404",
+  "zone": "B",
+  "field": "正文",
+  "verdict": "present",
+  "value": "「biocomputing」とは何であろうか。生命科学と情報科学の境界領域では，方向性が全く逆の研究が行われている。",
+  "escalation": false,
+  "note": "p0:u0_6「1. はじめに」、p0:u0_7「2. 生命における情報処理を人為的な情報処理に応用」均为节标题块；正文首句为 p0:u0_8「「biocomputing」とは何であろうか。」，紧接 p0:u0_9「生命科学と情報科学の境界領域では，方向性が全く逆の研究が行われている。」。A 从首句起，B 丢掉首句从第二句起（属从中间挑句），§4.2 起于真实起点→A"
+ },
+ {
+  "doc": "23_3_23_404",
+  "zone": "B",
+  "field": "引文句",
+  "verdict": "present",
+  "value": [
+   "[NC]",
+   "[伊庭 08, 國吉 08]",
+   "[伊庭 08, 進化的計算]",
+   "[國吉 08]",
+   "[國吉08]",
+   "[分子プログラミング, DNA, 萩谷 01, 萩谷 04]",
+   "[分子プログラミング，DNA，萩谷01，萩谷04]",
+   "[Adleman 94]",
+   "[Wolfram 02]",
+   "[人工生命]",
+   "[Braich 02]",
+   "[萩谷 00]",
+   "[Sakamoto 05, 染谷 07]",
+   "[Winfree 98]",
+   "[阿久津 07, JSBi 06]",
+   "[Rothemund 04]",
+   "[Rothemund 06]",
+   "[萩谷08]",
+   "[萩谷 08]",
+   "[木賀 07]",
+   "[Sprinzak 05]",
+   "[Murata 08]",
+   "[カーツワイル 07]",
+   "[Yurke 00]",
+   "[Seelig 06]",
+   "[Nitta 04]",
+   "[Gibson 08]",
+   "[Endy 05]",
+   "[分子プログラミング, iGEM]",
+   "[Ayukawa 07]",
+   "[parts]",
+   "[梅田06,渡辺08]"
+  ],
+  "escalation": false,
+  "note": "A(32 条) ⊇ B(28 条)，B 漏 4 条且均可逐字定位：[カーツワイル 07]（p6:u6_8「ナノボット (nanobot) に通じている [カーツワイル 07]」）、[國吉08]（p2:u2_2「詳述している[國吉08]」，与 p0:u0_15「[伊庭 08, 國吉 08]」是原文两种写法）、[萩谷08]（p4:u4_14「課題の一つである[萩谷08]」，与「[萩谷 08]」并存）、[分子プログラミング，DNA，萩谷01，萩谷04]（p3:u3_2 全角写法，与 p1:u1_5「[分子プログラミング, DNA, 萩谷 01, 萩谷 04]」并存）。§4.3 形态差异保留原文形态→取更全的 A（32 条 ≤40）"
+ },
+ {
+  "doc": "02025_jsmezairiki_2004_0_2004_221",
+  "zone": "B",
+  "field": "页码",
+  "verdict": "present",
+  "value": "221-222",
+  "escalation": false,
+  "note": "p0:u0_22「{Page-number} -221」、p1:u1_17「{Page-number} -222-」：两页同位置（页脚 NII 行上方）连续印号，§3-8「-181-」「- 7 -」式破折号包页码照录并去破折号→221-222。A 的 407 出自 p0:u0_1 题名前的「407 プラズマ溶射 TBC…」，是行首讲演番号而非页脚页码，且 p1 无 408 呼应、只有 -222-，无法构成 407-408→取 B"
+ }
+]
