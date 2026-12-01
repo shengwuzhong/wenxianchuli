@@ -1,0 +1,151 @@
+{
+ "bugs": {
+  "authors_empty_body": {
+   "denom": 2270,
+   "docs": 452,
+   "rate": 0.1991
+  },
+  "citation_nonempty": {
+   "denom": 2270,
+   "docs": 1238,
+   "rate": 0.5454
+  },
+  "cite_foot_both_empty": {
+   "denom": 2270,
+   "docs": 946,
+   "rate": 0.4167
+  },
+  "footnote_nonempty": {
+   "denom": 2270,
+   "docs": 193,
+   "rate": 0.085
+  },
+  "journal_vol_residue": {
+   "denom": 2270,
+   "docs": 92,
+   "docs_tail": 65,
+   "rate": 0.0405,
+   "rate_tail": 0.0286
+  },
+  "keywords_empty_auto": {
+   "denom": 2270,
+   "docs": 1417,
+   "rate": 0.6242
+  },
+  "missing_issue": {
+   "denom": 2270,
+   "docs": 1257,
+   "rate": 0.5537
+  },
+  "missing_volume": {
+   "denom": 2270,
+   "docs": 1193,
+   "rate": 0.5256
+  },
+  "missing_volume_or_issue": {
+   "denom": 2270,
+   "docs": 1437,
+   "rate": 0.633
+  },
+  "pages_year_span": {
+   "denom": 2270,
+   "docs": 8,
+   "docs_net": 1,
+   "rate": 0.0035,
+   "rate_net": 0.0004,
+   "source_proven": 7
+  },
+  "volume_is_issue": {
+   "denom": 1612,
+   "docs": 4,
+   "journal_residue_in_bug_block": 0,
+   "journal_residue_in_bug_block_tail": 0,
+   "rate": 0.0025,
+   "source_proven": 0
+  }
+ },
+ "classes": {
+  "作者": {
+   "empty": 488,
+   "nonempty": 1782,
+   "rate": 0.785
+  },
+  "关键词": {
+   "empty": 1822,
+   "nonempty": 448,
+   "rate": 0.1974
+  },
+  "出版年": {
+   "empty": 659,
+   "nonempty": 1611,
+   "rate": 0.7097
+  },
+  "卷": {
+   "empty": 1193,
+   "nonempty": 1077,
+   "rate": 0.4744
+  },
+  "参考文献": {
+   "empty": 891,
+   "nonempty": 1379,
+   "rate": 0.6075
+  },
+  "基金": {
+   "empty": 1798,
+   "nonempty": 472,
+   "rate": 0.2079
+  },
+  "引文句/脚注": {
+   "empty": 946,
+   "nonempty": 1324,
+   "rate": 0.5833
+  },
+  "摘要": {
+   "empty": 754,
+   "nonempty": 1516,
+   "rate": 0.6678
+  },
+  "数据集": {
+   "empty": 2098,
+   "nonempty": 172,
+   "rate": 0.0758
+  },
+  "期": {
+   "empty": 1257,
+   "nonempty": 1013,
+   "rate": 0.4463
+  },
+  "期刊": {
+   "empty": 134,
+   "nonempty": 2136,
+   "rate": 0.941
+  },
+  "机构": {
+   "empty": 766,
+   "nonempty": 1504,
+   "rate": 0.6626
+  },
+  "标题": {
+   "empty": 51,
+   "nonempty": 2219,
+   "rate": 0.9775
+  },
+  "正文": {
+   "empty": 124,
+   "nonempty": 2146,
+   "rate": 0.9454
+  },
+  "软件": {
+   "empty": 1893,
+   "nonempty": 377,
+   "rate": 0.1661
+  },
+  "页码": {
+   "empty": 245,
+   "nonempty": 2025,
+   "rate": 0.8921
+  }
+ },
+ "label": "cite-after",
+ "n_docs": 2270
+}

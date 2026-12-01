@@ -1,0 +1,72 @@
+[
+ {
+  "doc": "01791_jsapmeeting_2012.2_0_2012.2_1984",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {"page": 1, "uid": "u0_2", "quote": "強磁性体/貴金属の積層膜[1]，MnAs:GaAs グラニュラー構造[2]や Au ナノ粒子と磁性ガーネットの複合構造膜[3]"},
+  "notes": "正文 4 处 [1]~[4]，逐条对应文末「参考文献」4 条；同块 ^{1}/^{2} 是作者机构序号，非引文。metadata body 为空（cite_blind view 亦空），判据取自 unified 原文块。形态属 NUM_LOOSE，却仍双空。"
+ },
+ {
+  "doc": "2005_0_2005_222_2",
+  "zone": "A",
+  "category": "paren_year",
+  "evidence": {"page": 1, "uid": "u0_5", "quote": "「生野」図幅地域の例では、生野層(吉川ほか、2005)は生野鉱山を中心に広く分布し"},
+  "notes": "正文 3 处作者+括号年份：（吉川ほか、2005）、（紺谷ほか、2004など）、(山元・星住, 1988)；半角/全角括号、『、』与半角逗号混用，另有「など」尾巴。本页是 P-29/P-30 两篇要旨合并。body 为空。"
+ },
+ {
+  "doc": "01821_jvss_2021_0_2021_2Ea10S",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {"page": 1, "uid": "u0_6", "quote": "ドメインごとに異なる格子歪みを持つことが示されたが、いくつかのドメインを平均化すると、LEED の結果$^{2)}$と一致する結果が得られた。"},
+  "notes": "正文上标数字引文 4 处：<sup>1,2)</sup>、$^{2)}$、^ { 3 ) }、^{2)}；另有 ^{1} 为作者机构上标，已剔除。文献表 1)~3)。HTML sup 与带空格 LaTeX 变体超出 SUP 正则。body 为空。"
+ },
+ {
+  "doc": "01278_jsmecmd_2006.19_0_2006.19_95",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {"page": 1, "uid": "u0_6", "quote": "内部の微視構造を合理的に平均化操作して, 均質な物質として扱う均質化法は, ミクロな構造内の挙動とマクロな変形の橋渡しを可能にしている  ^{(1)} ."},
+  "notes": "正文 3 处上标 ^{(1)} ^{(2)} ^{(3)}，对应文献表 1)~3)。形态为 ^{({n})}（括号在花括号内），现有 SUP 正则只认 ^{n} / ^{n)} / $^{n}$，不匹配 → 需扩规则。"
+ },
+ {
+  "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {"page": 2, "uid": "u1_4", "quote": "この幾何誤差を形状創成理論$^{3)}$やロボットの特性方程式の考え方を用いてモデル化する。"},
+  "notes": "上标引文 4 处：NAS979^{1)}（OCR 成 \\mathrm{NAS979^{1)}}、花括号嵌在 \\mathrm 内）、<sup>2)</sup>×2、$^{3)}$；文献表只列 2) 3)，1) 落在图表区。HTML sup 与花括号混用。"
+ },
+ {
+  "doc": "2016.91_0_2016.91_246",
+  "zone": "A",
+  "category": "no_citation",
+  "evidence": {"page": 1, "uid": "u0_6", "quote": "弾性体の共鳴周波数から二次弾性定数を求める方法を超音波共鳴法と言う。"},
+  "notes": "全文 0 处引证标记；(1)~(9e) 全是公式编号，pr^{(n)}、u^{(n)} 是数学符号。文末「参考文献」仅 1 条（Olver 1993）而正文无 1) 指认，属「有文献表无正文标记」，按定义记 no_citation。body 为空。"
+ },
+ {
+  "doc": "74_0_74_1PM042",
+  "zone": "A",
+  "category": "paren_year",
+  "evidence": {"page": 1, "uid": "u0_6", "quote": "思考の柔軟さや実行機能の反映でもあると指摘されている（石合，2003）。"},
+  "notes": "正文 2 处作者+括号年份：（石合，2003）用全角逗号，(藤原ら, 2006) 用半角逗号+ら；文末「引用文献」2 条一一对应。同页 (2010) 是大会年号，非引文。body 为空。"
+ },
+ {
+  "doc": "01696_soken_114_4_114_KJ00004541974",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {"page": 1, "uid": "u0_5", "quote": "Three years ago, authors of [1] proposed an interesting model which can fix"},
+  "notes": "英文稿，正文 4 处 [1]~[4]（『authors of [1]』『In [3]』『[4]』），对应 References 4 条。纯 NUM 形态。body 为空。"
+ },
+ {
+  "doc": "2025S_0_2025S_15",
+  "zone": "A",
+  "category": "rule_gap",
+  "evidence": {"page": 1, "uid": "u0_6", "quote": "このようなマルチマテリアル化を実現するためには異なる材料どうしを何らかの方法で接合する必要がある1)。"},
+  "notes": "正文 1 处行内裸 1)：紧贴汉字后、句号前（『ある1)。』），指向文末「参考文献」1) 田邊他。现有三规则只认 [n] / ^{n} / 作者括号年份，句末裸 N) 完全没覆盖 → 典型 rule_gap；且裸 N) 与「手順 1)」列举同形，需 lookahead 收窄。"
+ },
+ {
+  "doc": "01191_networkpolymer_33_6_33_336",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {"page": 1, "uid": "u0_8", "quote": "当社では誘電特性に優れるポリフェニレンエーテル（PPE）に着目した開発を進めてきた <sup>1）</sup>（Fig. 1，Table 1）。"},
+  "notes": "2 处上标数字 <sup>1）</sup>、<sup>2）</sup>（全角右括号），对应文献表 1) 2)。同篇 <sup>1</sup>H NMR 的 1 是同位素上标不是引文，取数时须排除（误报风险）。"
+ }
+]

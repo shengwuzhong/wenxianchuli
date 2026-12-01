@@ -1,0 +1,56 @@
+[
+  {
+    "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+    "zone": "A",
+    "dt": "article",
+    "class": "A_no_body_by_design",
+    "uid": "u0_3",
+    "basis": "整页为一篇 JSAP 单页会议摘要：u0_3 把標題+著者+一段英文摘要合并成一个 Text 块（abstract_en 即取自该块 uid_head=u0_3、from_tail=False，2359 字），u0_4 仅为 Fig.1 图注，u0_6 为 [1]-[3] 参考文献；全页无 緒言/実験/結果/Introduction 类节标题，也无第二段连续叙述，正文段落不存在。",
+    "advice": "无正文属版式使然，body 为空可接受（document_type 留 article 或改 abstract_only 即可）；但 abstract_en 越界吞掉了 Fig.1 图注与整个 References 段，应在图注/References 处截断。"
+  },
+  {
+    "doc": "00151_jpsgaiyo_57.1.4_0_57.1.4_887_3",
+    "zone": "A",
+    "dt": "multi_abstract",
+    "class": "A_no_body_by_design",
+    "uid": "u0_1,u0_4",
+    "basis": "整页是两篇講演要旨拼版：u0_1 为「24pXS-4 CsNO₃の構造相転移」標題+著者，u0_4 起为其要旨（abstract 值 86 字即 u0_4 全文，uid_head=u0_4），u0_5~u0_8 仍是要旨续述与結語；u0_15 起为第二篇「Single Crystal X-ray Diffraction at High Pressure and Low Temperature」要旨，u0_11/u0_12/u0_23 为两篇各自的参考文献。无独立正文段。",
+    "advice": "document_type 已是 multi_abstract，body 空正确，无需修；仅 abstract_en 取到了页眉残留的参考文献行「2) F. Shimizu et al.: Ferroelectrics 158 (1994) 181.」(uid_head u0_3)，建议 refs 命中行从 abstract_en 剔除。"
+  },
+  {
+    "doc": "00607_amjspp_20_0_20_132",
+    "zone": "A",
+    "dt": "article",
+    "class": "B_body_extract_failed",
+    "uid": "u0_8",
+    "basis": "u0_3 標題「難病患者を対象とした IQOL 調査—患者を取り巻く周囲の他者との相互作用からの検討—」、u0_4 所属、u0_5 キーワード之后，u0_8「昨今、保健医療分野では QOL 概念が注目されている…」即緒言段，u0_14「調査対象者 国立病院機構A病院の筋ジストロフィー病棟で…」为方法段，u0_10「筋ジストロフィー患者の IQOL 調査協力者の…Table 1 のとおりである」为結果段，u0_13「対話的自己理論からの検討」为考察段——连续多段叙述齐全，但 body 与 abstract 均为空。",
+    "advice": "本文小标题是行内式「調査対象者/手続き/対話的自己理論からの検討」，不是 Section-header，body 起点逻辑找不到节标题；建议看 metapy/entity.py 的 body 起点（允许无编号行内小标题或キーワード行之后的首个叙述段起 body）。"
+  },
+  {
+    "doc": "00821_jslim_72_0_72_0_66",
+    "zone": "A",
+    "dt": "article",
+    "class": "B_body_extract_failed",
+    "uid": "u0_6,u0_8",
+    "basis": "abstract（289 字）等于 u0_4 全文，以「本報告では…モニタリングした結果について報告する。」收尾，是完整独立摘要，未吃正文；但 u0_6「長期の降下量の変化を図1に示した。TN は 1990～2 年に…」为結果段，u0_8「大気降下物量の長期モニタリングは、滋賀県朽木麻生地先に…行った」为方法段，u0_10/u0_12/u0_15/u0_18 继续方法与結果叙述（含 u0_18 重复段），body 仍为空。",
+    "advice": "摘要终点已判对（u0_4 末「報告する」），是 body 起点未接续；建议 entity.py 在摘要终止后直接以紧邻的叙述段（u0_6）开 body，不强制要求节标题。"
+  },
+  {
+    "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+    "zone": "A",
+    "dt": "article",
+    "class": "C_zone_misplaced",
+    "uid": "u0_4,u0_14",
+    "basis": "abstract（150 字）等于 u0_4 全文，而 u0_4 从「きが負で、$I_c$、$I_{@17.2mV}$ ともに…」半个句子起头，是被截断的断片；同一段完整版在 u0_14（本文最末結論段，box y≈1577）。本文另有【実験方法】u0_6、【実験結果】u0_8、【背景】（在 u0_3 内）与式(1)+電流-電圧特性 u0_11，正文段齐备而 body 为空。",
+    "advice": "abstract 起点误落在右栏顶部的正文結論段 u0_4（半句开头），摘要实际应从 u0_3 的【背景】起、至 u0_11 止；同时在摘要终点加【実験方法】/【背景】截断，body 从 u0_3 的【背景】或 u0_6 起。"
+  },
+  {
+    "doc": "01565_geosocabst_2018_0_2018_357",
+    "zone": "A",
+    "dt": "article",
+    "class": "C_zone_misplaced",
+    "uid": "u0_8,u0_4",
+    "basis": "abstract（136 字）等于 u0_8 全文「XRFとICP-MSを用いた全岩化学組成分析の結果から…」，该块位于版心最下端（y≈1102），是本文結論段；同文 u0_1 也是这句话的残片，且 title 字段同样误取该句。真正的緒言在 u0_4「鉄マンガン(Fe-Mn) クラストは、周囲の海水から…」、u0_5「しかしながら…本研究では…議論する」，其后 u0_2 結果段、u0_3 結論段——整页为 緒言→結果→結論 的连续叙述，body 却为空。",
+    "advice": "abstract 起点把本文末段（結論）当摘要，应改为不取摘要（此版式无独立摘要）或取頁首短摘要；body 起点应为 u0_4 緒言段，摘要处加「緒言/本研究では/以上から」截断并限定摘要只在頁首前 1~2 段。"
+  }
+]

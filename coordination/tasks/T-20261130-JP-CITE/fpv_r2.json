@@ -1,0 +1,112 @@
+[
+ {
+  "doc": "00356_jscva_19_1_19_2014-3-009",
+  "zone": "B",
+  "n_spans": 13,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "13 条全真。p1 u0_9：上标被摊平为裸编号，「認められない1)」「とされる1)」「行われる2)」三处均指向文献表。p2 u1_5：確立した1)、行われる2)、している2)、報告もある3)、きている4)、点にある2) 六处上标；另两组 <sup>5,6)</sup> 拆出 5/6 各两对，均在「その役割は重要である」「変更すると良いとされる」句末。同块的 z score 6.24、24.7 mm、18 mm 等阿拉伯数字未被算子误抓。"
+ },
+ {
+  "doc": "00442_ekitou_2009_0_2009_0_173",
+  "zone": "B",
+  "n_spans": 4,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "4 条全真。u0_5：「伸縮を報告している 1)」「検討例は少ない 2,3)」（拆 2 与 3，句中「少ない」后指文献）。u0_8：「架橋反応させた 2)」。同段的 UV 照射 (365nm、9mW/cm$^2$) 中 cm 的平方上标未被抓，说明幂次规则未越界。"
+ },
+ {
+  "doc": "00699_jasj_66_4_66_KJ00006254174",
+  "zone": "B",
+  "n_spans": 6,
+  "n_false": 6,
+  "false_items": [
+   {"uid": "u1_12", "text": " 1)", "why": "清单项：正文「カテゴリ 1) “「力み」が聞き取れないもの”」，为实验分类标签，非文献编号"},
+   {"uid": "u1_12", "text": " 2)", "why": "清单项：「カテゴリ 2) “「力み」に聞こえるもの”」，分类标签"},
+   {"uid": "u1_13", "text": " 3)", "why": "清单项：「カテゴリ 3) “声としては不自然なノイズが聞こえるもの”」，分类标签"},
+   {"uid": "u2_7", "text": "1)", "why": "清单项：「カテゴリ1)“「力み」が聞き取れないもの”の典型例」，分类标签"},
+   {"uid": "u2_7", "text": "2)", "why": "清单项：「カテゴリ2)“「力み」に聞こえるもの”の典型例」，分类标签"},
+   {"uid": "u2_7", "text": "3)", "why": "清单项：「カテゴリ3)…」の典型例，分类标签"}
+  ],
+  "notes": "6 条全假，同一模式：全文以「カテゴリ N)」标记三个听取分类，裸编号算子把分类序号当成引文编号。该文正文无任何指向文献表的上标/编号引用（讨论段亦未见），本批 span 全属枚举型误报。"
+ },
+ {
+  "doc": "00930_ijoms_19_2_19_71",
+  "zone": "B",
+  "n_spans": 22,
+  "n_false": 22,
+  "false_items": [
+   {"uid": "u0_4", "text": "<sup>1</sup>", "why": "作者行：Hiroya Gotouda,<sup>1</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>2</sup>", "why": "作者行：Yasuhiro Okamoto,<sup>2</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者行：Akina Okamoto,<sup>3</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者行：Akemi Kadowaki,<sup>3</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者行：Hiromi Nakazawa,<sup>3</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者行：Mika Takasu,<sup>3</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者行：Fusami Shiina,<sup>4</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者行：Naomi Satou,<sup>4</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者行：Yoshie Masubuchi,<sup>4</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者行：Akie Kojima,<sup>4</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者行：Yoko Koyama,<sup>4</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>2</sup>", "why": "作者行：Seiko Osawa,<sup>2</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>5</sup>", "why": "作者行：Kensuke Matsune,<sup>5</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>6</sup>", "why": "作者行：Hiroyuki Okada,<sup>6</sup> 作者单位角标"},
+   {"uid": "u0_4", "text": "<sup>1</sup>", "why": "单位行：Departments of <sup>1</sup>Community Oral Health 单位编号"},
+   {"uid": "u0_4", "text": "<sup>2</sup>", "why": "单位行：and <sup>2</sup>Oral Diagnostics 单位编号"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "单位行：<sup>3</sup>Nihon University Dental Hygiene School 单位编号"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "单位行：<sup>4</sup>Kitahara Gakuin College of Dental Hygiene 单位编号"},
+   {"uid": "u0_4", "text": "<sup>5</sup>", "why": "单位行：<sup>5</sup>Division of Oral Function and Rehabilitation 单位编号"},
+   {"uid": "u0_4", "text": "⁴", "why": "单位行：⁴Kitahara Gakuin College of Dental Hygiene（该单位重复排印的上标）"},
+   {"uid": "u0_4", "text": "⁵", "why": "单位行：⁵Division of Oral Function and Rehabilitation 重复排印上标"},
+   {"uid": "u0_4", "text": "<sup>6</sup>", "why": "单位行：<sup>6</sup>Department of Histology 单位编号"}
+  ],
+  "notes": "22 条全假且集中在同一块 u0_4——该块整体是首页作者名+所属单位行（15 名作者 + 6 个单位 + 2 个重复排印单位），上标为 affiliation 角标，与文献表无关。此为该文唯一被抽中的块，说明规则在「标题页署名区未切走」时整块失守；建议对 role=title/author 或含 Departments of/University School 的块做前置屏蔽。"
+ },
+ {
+  "doc": "01329_jaem_44_1_44_93",
+  "zone": "B",
+  "n_spans": 1,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "1 条全真：「消化管穿孔をきたすことがある1)」，句中上标被摊平为裸编号，指向文献 1。同段 (methotrexate: 以下，MTX) 的括号缩写未被误抓。"
+ },
+ {
+  "doc": "01416_jseeja_2013_0_2013_132",
+  "zone": "B",
+  "n_spans": 2,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "2 条全真：范围引用「開催している1-3)」被拆为 1 与 3 两条（区间两端），均在句末指向文献表。年份 2008 年、通算 11 回 未被抓。"
+ },
+ {
+  "doc": "01885_use_37_0_37_2P1-8",
+  "zone": "B",
+  "n_spans": 4,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "4 条全真：challenge<sup>1-4</sup> 拆出 1 与 4（区间两端），photoelastic effect<sup>5</sup>、interferometry<sup>6</sup> 单编号，均为英文正文的文献引用上标。"
+ },
+ {
+  "doc": "02649_jsmeibaraki_2009_0_2009_253",
+  "zone": "B",
+  "n_spans": 2,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "2 条全真：「予防」の重要性が強く指摘されている ^{(1)} 、反射にもとづく受動的動作 ^{(2)} ，为讲演论文常用的 ^{(N)} 文献引用式，均在句中指代先行研究。同段的 3.3 人/1.3 人/2055 年、平成21年度 未被抓。"
+ },
+ {
+  "doc": "54_2_54_JJID.2001.47",
+  "zone": "B",
+  "n_spans": 1,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "1 条全真：(allo-BMT) $ ^{(41)} $ 为英文正文第 41 号文献引用上标。同段的 (38-40) 与本段 (Fig. 2) 未被误抓，图号未混入。"
+ },
+ {
+  "doc": "71_1_71_18",
+  "zone": "B",
+  "n_spans": 42,
+  "n_false": 0,
+  "false_items": [],
+  "notes": "42 条全真，为该批引文最密集的一篇（正文引用 1～35）。分布：p1 u0_8 的 1)2)3) 与 4)5)6) 组（本批只抽到 2)3)5)6)+7)8)）、p2 u1_3 的 13)14)15)16)17)、u1_4 的 9)10)11)12)、u1_6 的 18)19)20)、u1_7 的 13) 与 4)（原文 14)，OCR 掉「1」）、16)17)、p3 u2_3 的 21)～26)（「調査したもの21)の他」式）、u2_4 的 27)28)、u2_7 的 21)～26)、p4 u3_8 的 29)～33)、u3_10 的 34)。注意两处重复：u1_3 与 u1_7、u2_3 与 u2_7 为同段落的双份抽取（分别带上标/裸编号），导致 13)、21)～26) 各被计两次，span 数偏大但内容确为真引文；u3_10 的【表1】<sup>35）</sup> 未被抓，表号未混入。"
+ }
+]
