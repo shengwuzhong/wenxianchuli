@@ -35,8 +35,9 @@ def main(argv):
     for doc in docs:
         t0 = time.time()
         try:
-            product, audit = ner_lite.run_doc(doc, model, out_root=REAL_OUT,
-                                              echo=lambda s: None)
+            product, audit = ner_lite.run_doc(
+                doc, model, out_root=REAL_OUT, echo=lambda s: None,
+                include_ref=(os.environ.get('KCI_NER_INREF') == '1'))
         except Exception as exc:
             print('%s EXC %s: %s' % (doc, type(exc).__name__, exc))
             continue

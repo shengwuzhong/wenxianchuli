@@ -106,8 +106,14 @@ def _load_paddle_json(path):
     return blocks
 
 
-def load_blocks(doc, out_root=None):
-    """正文块(ner.py 口径): unified 取 Text/Footnote、剔文献页/跨页头/栏外; 13564165 用 paddle JSON。"""
+def load_blocks(doc, out_root=None, include_ref=False):
+    """正文块(ner.py 口径): unified 取 Text/Footnote、剔文献页/跨页头/栏外; 13564165 用 paddle JSON。
+
+    2026-12-01: 加 include_ref。致谢（謝辞/Acknowledgements）常与参考文献同页, 该页
+    被整页判为 in_ref 后原先被跳过, 导致 LLM 根本看不到致谢 —— 实测 41 篇英文致谢里
+    33 篇(80.5%)落在 in_ref 页。规则路径 entity.py 的 load_body_blocks(include_ref=True)
+    早已处理这一点, 这里补齐开关。默认 False, 保持既有行为与 token 成本不变。
+    """
     if doc in PADDLE_ONLY_DOCS:
         raw = _load_paddle_json(PADDLE_ONLY_DOCS[doc])
         return [{"uid": b["uid"], "page": b["page"], "type": b["type"], "text": (b["text"] or "").strip()}
@@ -116,7 +122,8 @@ def load_blocks(doc, out_root=None):
     root = out_root or OUT
     for p in sorted(glob.glob(os.path.join(root, doc, "unified", "page_*.json"))):
         j = json.load(io.open(p, encoding="utf-8"))
-        if j.get("in_ref"):
+        in_ref = bool(j.get("in_ref"))
+        if in_ref and not include_ref:
             continue
         W = j.get("w") or 0
         for u in j.get("unified") or []:
@@ -128,7 +135,8 @@ def load_blocks(doc, out_root=None):
             if not t:
                 continue
             blocks.append({"uid": u.get("uid"), "page": u.get("page"),
-                           "type": u.get("type"), "text": t, "box": u.get("box")})
+                           "type": u.get("type"), "text": t, "box": u.get("box"),
+                           "in_ref": in_ref})
     return blocks
 
 
@@ -306,11 +314,14 @@ def make_model(cfg=None):
 
 # ---------- 主流程 ----------
 
-def run_doc(doc, model, cfg=None, echo=print, blocks=None, out_root=None):
+def run_doc(doc, model, cfg=None, echo=print, blocks=None, out_root=None,
+            include_ref=False):
     """对外入口 = 名额闸 + 实际抽取。
 
     并发 5 篇时同一 key 会同时开 5 路模型调用, 限流命中后单批只记一条 nomination 就继续,
     表现为"跑完了但少抽了"(静默失败)。名额默认 2(KCI_LLM_PARALLEL 可调)。
+
+    include_ref=True 时把 in_ref 页(常含致谢)也纳入提名范围, 见 load_blocks 注释。
     """
     import crossproc
     try:
@@ -321,11 +332,13 @@ def run_doc(doc, model, cfg=None, echo=print, blocks=None, out_root=None):
         if s.waited > 1:
             echo(u"  ner_lite 排队 %.0fs(LLM 并发名额 %d 已满)" % (s.waited, n))
         return _run_doc(doc, model, cfg=cfg, echo=echo, blocks=blocks,
-                          out_root=out_root)
+                          out_root=out_root, include_ref=include_ref)
 
 
-def _run_doc(doc, model, cfg=None, echo=print, blocks=None, out_root=None):
-    blocks = blocks if blocks is not None else load_blocks(doc, out_root)
+def _run_doc(doc, model, cfg=None, echo=print, blocks=None, out_root=None,
+             include_ref=False):
+    blocks = blocks if blocks is not None else load_blocks(doc, out_root,
+                                                           include_ref=include_ref)
     tbl = DocTable(blocks)
     # 分批(按原始字符预算, 块不拆)
     batches, cur, cur_n = [], [], 0
@@ -437,6 +450,8 @@ def _run_doc(doc, model, cfg=None, echo=print, blocks=None, out_root=None):
     n_admit = sum(1 for n in nominations if n["verdict"] == "admitted")
     audit = {"doc": doc, "model": getattr(model, "model_name", None),
              "generated": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
+             # 2026-12-01: 记录是否收录了 in_ref 页, 便于区分"没看到"与"看到了没抽"
+             "include_ref": bool(include_ref),
              "counts": {"blocks": len(blocks), "batches": len(batches),
                         "blocks_succeeded": succeeded_blocks,
                         "batches_succeeded": len(batches) - failed_batches,
@@ -640,8 +655,10 @@ def main(argv):
         return 1
     cfg = json.load(io.open(os.path.join(HERE, "channels.json"), encoding="utf-8")).get("llm") or {}
     model = make_model(cfg)
+    # 2026-12-01: KCI_NER_INREF=1 时把 in_ref 页(致谢常与参考文献同页)也纳入提名范围
+    include_ref = os.environ.get("KCI_NER_INREF") == "1"
     for doc in docs:
-        product, audit = run_doc(doc, model)
+        product, audit = run_doc(doc, model, include_ref=include_ref)
         d = write_outputs(doc, product, audit)
         print("%s -> %s  %s" % (doc, d, json.dumps(audit["counts"], ensure_ascii=False)))
     return 0
