@@ -1,0 +1,326 @@
+{
+ "generated": "2026-12-01T13:53:28.326759",
+ "scope": 313,
+ "candidates": 7,
+ "docs": [
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "パワーアカデミー",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_4",
+         "page": 7,
+         "box": [
+          643.4,
+          645.2,
+          1149.2,
+          699.2
+         ],
+         "start": 11,
+         "end": 19,
+         "slice": "パワーアカデミー",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "特別推進研究",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_4",
+         "page": 7,
+         "box": [
+          643.4,
+          645.2,
+          1149.2,
+          699.2
+         ],
+         "start": 22,
+         "end": 28,
+         "slice": "特別推進研究",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u2_13",
+         "page": 3,
+         "slice": "Ministry of Education"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education",
+     "agencies": [
+      "Ministry of Education"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_8",
+         "page": 4,
+         "box": [
+          634.6,
+          1028.6,
+          1154.4,
+          1226.8
+         ],
+         "start": 33,
+         "end": 62,
+         "slice": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "挑戦的萌芽研究(24656171)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_8",
+         "page": 4,
+         "box": [
+          634.6,
+          1028.6,
+          1154.4,
+          1226.8
+         ],
+         "start": 133,
+         "end": 150,
+         "slice": "挑戦的萌芽研究(24656171)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "科研基盤 (A)(26249028)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_8",
+         "page": 4,
+         "box": [
+          634.6,
+          1028.6,
+          1154.4,
+          1226.8
+         ],
+         "start": 94,
+         "end": 112,
+         "slice": "科研基盤 (A)(26249028)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "18K06609",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_5",
+         "page": 5,
+         "slice": "18K06609"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "18K06609",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "愛知淑徳大学研究助成",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_8",
+         "page": 8,
+         "box": [
+          652.8,
+          1210.3,
+          1119.8,
+          1354.8
+         ],
+         "start": 101,
+         "end": 111,
+         "slice": "愛知淑徳大学研究助成",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00206_bpb_25_8_25_8_970",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education, Culture, Sports, Science and Technology",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_3",
+         "page": 4,
+         "slice": "Ministry of Education, Culture, Sports, Science and Technology"
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u3_9",
+         "page": 4,
+         "slice": "Ministry of Education, Culture, Sports, Science and Technology"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00217_jsmermd_2012_0_2012__2A2-A07_1",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」（代表者：中村仁彦）",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_3",
+         "page": 4,
+         "box": [
+          628.7,
+          299.4,
+          1107.2,
+          371.0
+         ],
+         "start": 7,
+         "end": 68,
+         "slice": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」（代表者：中村仁彦）",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  }
+ ]
+}

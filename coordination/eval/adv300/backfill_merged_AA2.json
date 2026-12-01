@@ -1,0 +1,815 @@
+{
+ "source": "A + A2 (official deepseek-flash)",
+ "candidates": 20,
+ "docs": [
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "パワーアカデミー",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_4",
+         "page": 7,
+         "box": [
+          643.4,
+          645.2,
+          1149.2,
+          699.2
+         ],
+         "start": 11,
+         "end": 19,
+         "slice": "パワーアカデミー",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "特別推進研究",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_4",
+         "page": 7,
+         "box": [
+          643.4,
+          645.2,
+          1149.2,
+          699.2
+         ],
+         "start": 22,
+         "end": 28,
+         "slice": "特別推進研究",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u2_13",
+         "page": 3,
+         "slice": "Ministry of Education"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education",
+     "agencies": [
+      "Ministry of Education"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_8",
+         "page": 4,
+         "box": [
+          634.6,
+          1028.6,
+          1154.4,
+          1226.8
+         ],
+         "start": 33,
+         "end": 62,
+         "slice": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "挑戦的萌芽研究(24656171)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_8",
+         "page": 4,
+         "box": [
+          634.6,
+          1028.6,
+          1154.4,
+          1226.8
+         ],
+         "start": 133,
+         "end": 150,
+         "slice": "挑戦的萌芽研究(24656171)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "科研基盤 (A)(26249028)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_8",
+         "page": 4,
+         "box": [
+          634.6,
+          1028.6,
+          1154.4,
+          1226.8
+         ],
+         "start": 94,
+         "end": 112,
+         "slice": "科研基盤 (A)(26249028)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "18K06609",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_5",
+         "page": 5,
+         "slice": "18K06609"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "18K06609",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "愛知淑徳大学研究助成",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_8",
+         "page": 8,
+         "box": [
+          652.8,
+          1210.3,
+          1119.8,
+          1354.8
+         ],
+         "start": 101,
+         "end": 111,
+         "slice": "愛知淑徳大学研究助成",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00206_bpb_25_8_25_8_970",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education, Culture, Sports, Science and Technology",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_3",
+         "page": 4,
+         "slice": "Ministry of Education, Culture, Sports, Science and Technology"
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u3_9",
+         "page": 4,
+         "slice": "Ministry of Education, Culture, Sports, Science and Technology"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00217_jsmermd_2012_0_2012__2A2-A07_1",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」（代表者：中村仁彦）",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_3",
+         "page": 4,
+         "box": [
+          628.7,
+          299.4,
+          1107.2,
+          371.0
+         ],
+         "start": 7,
+         "end": 68,
+         "slice": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」（代表者：中村仁彦）",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00487_jjapbot_92_1_92_92_1_10764",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Grants-in-Aid",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u0_1",
+         "page": 1,
+         "slice": "Grants-in-Aid"
+        }
+       ]
+      }
+     ],
+     "agency": "Grants-in-Aid",
+     "agencies": [],
+     "program": "Grants-in-Aid",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "C20590829",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_11",
+         "page": 5,
+         "slice": "C20590829"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education",
+     "agencies": [
+      "Ministry of Education"
+     ],
+     "program": "grant-in-aid for Scientific Research",
+     "grant_no": "C20590829",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00504_joh_59_5_59_17-0051-OA",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Occupational Health Research of the Japan Labour Health and Welfare Organization",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_8",
+         "page": 4,
+         "box": [
+          643.4,
+          1253.1,
+          1129.8,
+          1332.6
+         ],
+         "start": 66,
+         "end": 146,
+         "slice": "Occupational Health Research of the Japan Labour Health and Welfare Organization",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00515_sposun_33_2_33_2_183",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "最優秀・協賛社特別賞の研究奨励金",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_3",
+         "page": 4,
+         "box": [
+          553.9,
+          199.3,
+          960.3,
+          469.5
+         ],
+         "start": 32,
+         "end": 48,
+         "slice": "最優秀・協賛社特別賞の研究奨励金",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00518_jjace_34_0_34_34-03",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "文部科学省",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u11_4",
+         "page": 12,
+         "slice": "文部科学省"
+        }
+       ]
+      }
+     ],
+     "agency": "文部科学省",
+     "agencies": [
+      "文部科学省"
+     ],
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "明治大学大学院研究調査プログラム",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u14_7",
+         "page": 15,
+         "box": [
+          93.7,
+          536.2,
+          522.9,
+          1113.4
+         ],
+         "start": 176,
+         "end": 192,
+         "slice": "明治大学大学院研究調査プログラム",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00535_irdr_12_4_12_2023.01086",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "2022YQ058",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_4",
+         "page": 6,
+         "slice": "2022YQ058"
+        }
+       ]
+      }
+     ],
+     "agencies": [],
+     "grant_no": "2022YQ058",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00549_ijerd_12_1_12_60",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Nature-Life International through ViSCA Forest Reserved CO2 Conservation Project",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_7",
+         "page": 5,
+         "box": [
+          172.5,
+          1373.3,
+          1128.0,
+          1428.9
+         ],
+         "start": 31,
+         "end": 111,
+         "slice": "Nature-Life International through ViSCA Forest Reserved CO2 Conservation Project",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "National Natural Science Foundation of China (Project No. 31570014)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_6",
+         "page": 5,
+         "box": [
+          102.1,
+          359.4,
+          609.6,
+          502.0
+         ],
+         "start": 190,
+         "end": 257,
+         "slice": "National Natural Science Foundation of China (Project No. 31570014)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "Youth Innovation Promotion Association CAS (No. 2017240)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_6",
+         "page": 5,
+         "box": [
+          102.1,
+          359.4,
+          609.6,
+          502.0
+         ],
+         "start": 262,
+         "end": 318,
+         "slice": "Youth Innovation Promotion Association CAS (No. 2017240)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00790_networkpolymer_33_1_33_34",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "SiC等大電流パワーモジュール用実装材料評価プロジェクト (KAMOME-PJ)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_8",
+         "page": 7,
+         "box": [
+          120.8,
+          1356.5,
+          622.9,
+          1560.5
+         ],
+         "start": 35,
+         "end": 75,
+         "slice": "SiC等大電流パワーモジュール用実装材料評価プロジェクト (KAMOME-PJ)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "神奈川科学技術アカデミー(KAST) プロジェクト",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_8",
+         "page": 7,
+         "box": [
+          120.8,
+          1356.5,
+          622.9,
+          1560.5
+         ],
+         "start": 8,
+         "end": 33,
+         "slice": "神奈川科学技術アカデミー(KAST) プロジェクト",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00794_jos_71_6_71_ess21435",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "No. 51975560",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u9_4",
+         "page": 10,
+         "slice": "No. 51975560"
+        }
+       ]
+      }
+     ],
+     "agency": "National Natural Science Foundation of China",
+     "agencies": [
+      "National Natural Science Foundation of China"
+     ],
+     "grant_no": "No. 51975560",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "No. 2018YFB2000600",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u9_4",
+         "page": 10,
+         "slice": "No. 2018YFB2000600"
+        }
+       ]
+      }
+     ],
+     "agency": "National Natural Science Foundation of China",
+     "agencies": [
+      "National Natural Science Foundation of China"
+     ],
+     "grant_no": "No. 2018YFB2000600",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00799_jsmermd_2010_0_2010__2A2-D27_1",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "独立行政法人新エネルギー・産業技術総合開発機構(NEDO)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u2_4",
+         "page": 3,
+         "box": [
+          95.2,
+          530.5,
+          596.3,
+          975.4
+         ],
+         "start": 371,
+         "end": 400,
+         "slice": "独立行政法人新エネルギー・産業技術総合開発機構(NEDO)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "00839_bio1996_10_1-2_10_1-2_67",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "16760636",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u5_10",
+         "page": 6,
+         "slice": "16760636"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "16760636",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  }
+ ]
+}
