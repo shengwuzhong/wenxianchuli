@@ -242,9 +242,68 @@ def _is_front_matter(t):
     return bool(lines) and bool(re.match(r"^\^\{\d+\}", lines[0]))
 
 
+def _dedup_abstract(meta, body, armed=False):
+    """落盘断言：abstract/abstract_en 不得与正文块逐字相同。
+
+    2026-12-02[T-20261202-JP-BODYSTART] 24 篇 body=0 里 16 篇的摘要其实是正文
+    （C 类：摘要起点落在緒言/結果段上；或英文摘要顺阅读序把整篇正文吞进来）。
+    判据：折叠后 abstract ⊆ body，或与 body 重合度 >=0.9 → 判为非摘要，清空并记 basis。
+    宁可空（quality_flags 会出 abstract_missing），也不要错 —— 摘要里的参考文献片段
+    会污染引用解析。
+
+    **只在 armed 时生效**（= 走的是 in_ref 回退路径且找到正文起点标记）。
+    不能用它做全库清理：实测全库 2270 篇里 **1499 篇**的 abstract 本来就包含在 body 内
+    （常规版式下 body 从首页摘要段起算），无条件清空会毁掉三分之二的摘要。
+
+    返回被清空的字段数。
+    """
+    if not armed:
+        return 0
+    from .common import _fold
+    import difflib
+    fb = _fold(body or "")
+    if len(fb) < 40:
+        return 0
+    n = 0
+    for key in ("abstract", "abstract_en"):
+        v = meta.get(key)
+        if not isinstance(v, dict):
+            continue
+        fa = _fold(v.get("value") or "")
+        if len(fa) < 40:
+            continue
+        dup = fa in fb or (len(fa) >= 120 and
+                           difflib.SequenceMatcher(None, fa, fb).quick_ratio() >= 0.9)
+        if not dup:
+            continue
+        meta[key] = {"value": None, "page": v.get("page"), "box": v.get("box"),
+                     "confidence": {"level": "empty", "source": "regex",
+                                    "basis": "与正文块逐字相同，判为非摘要"
+                                             "(T-20261202-JP-BODYSTART)"}}
+        n += 1
+    return n
+
+
 def _build_body(blocks, pdata, doc, out_root):
+    """兼容入口：只返回正文串。"""
+    return _build_body_detail(blocks, pdata, doc, out_root)[0]
+
+
+def _build_body_detail(blocks, pdata, doc, out_root):
     """正文拼接: 页内按阅读序(栏→y→x), 页间按页序。仅取 Text 块(剔 Footnote=脚注属参考文献/注释实体),
-    剔除页眉页脚/页码/运行头/首页作者机构脚注等 front matter。"""
+    剔除页眉页脚/页码/运行头/首页作者机构脚注等 front matter。
+
+    2026-12-02[T-20261202-JP-BODYSTART] 两级策略（对应 body0_cause.csv 的 B/C 两类）：
+
+      ① 常规路径：只取**非 in_ref 页**。与改造前逐字节一致，全库已有正文的篇不受影响。
+      ② 回退路径：若①产出为空，而本页被整页判成 in_ref（文献区起点误判在页顶），
+         则把 in_ref 页也纳入，但**截断到文献区第一块之前**——用 `metadata.references`
+         的 (page, uid) 定位真实文献起点（比按行文本猜"是不是文献条目"可靠）。
+         同时：块内出现 `【緒言】/1. はじめに` 等正文起点标记时，从该标记处切开，
+         丢掉标记之前的标题/著者/Email（日文予稿常把三者塞进同一个 Text 块）。
+
+    实测 24 篇 body=0 的短文档**全部**是 `in_ref=True` 卡住了①，unified 里正文齐备。
+    """
     doc_dir = os.path.join(out_root, doc)
     pages = sorted(int(re.match(r"page_(\d+)\.json$", f).group(1))
                    for f in os.listdir(doc_dir + "/unified")
@@ -254,52 +313,187 @@ def _build_body(blocks, pdata, doc, out_root):
     from .common import _doc_heads, _clean_lines
     doc_heads = _doc_heads(pdata, pages)
     journal = ""
+    meta = {}
     _mfp = os.path.join(doc_dir, "metadata.json")
     if os.path.isfile(_mfp):
         try:
-            journal = ((json.load(io.open(_mfp, encoding="utf-8")).get("journal") or {})
-                       .get("value") or "")
+            meta = json.load(io.open(_mfp, encoding="utf-8")) or {}
+            journal = (meta.get("journal") or {}).get("value") or ""
         except Exception:
             journal = ""
-    paras = []
-    for p in pages:
-        j = pdata[p]
-        if j.get("in_ref"):
+    ref_cut = _ref_cut_point(pdata, pages, meta)
+    # 拼版要旨集/目次页无正文，不许回退（A 类 5 篇里有 3 篇是 multi_abstract）
+    allow_fallback = (meta.get("document_type") or "article") not in (
+        "multi_abstract", "toc", "cover", "announcement", "program")
+
+    def collect(use_ref_pages, cut, trim_front, skip=None):
+        paras = []
+        n_narr = 0          # 叙述段计数（回退路径的信号）
+        has_mark = False    # 是否出现正文起点标记
+        for p in pages:
+            j = pdata[p]
+            if j.get("in_ref") and not use_ref_pages:
+                continue
+            if cut is not None and p > cut[0]:
+                continue          # 文献区起点之后的页整页跳过
+            W = j.get("w") or 0
+            # 夹具/极少数页缺 w：不做栏切分（原来 in_ref 页直接 continue，走不到这里）
+            boundary = _page_col_boundary_local(j, W) if W else None
+            # 关键词行不进正文(2026-11-26)。52_230725 的关键词块版面 y 排在「I. はじめに」
+            # 之后、42_103/42_93 的关键词行夹在题录区, 都会混进 body。这条判据只看行文本,
+            # 与版面无关, 零误删风险。
+            # 注: 「首页正文起点之前一律跳过」的 cut-off 规则试过, 但双栏/通栏混排时会误删
+            # 正文(2025_1 右栏首段、00074 两段), 已回退 —— 只在回退路径(trim_front)启用。
+            ordered = []
+            for u in j.get("unified") or []:
+                if trim_front and u.get("type") == "Section-header" and \
+                        _BODY_MARK.search(u.get("main_text") or ""):
+                    has_mark = True          # 正文起点以独立节块出现（1. はじめに / ## 1. はじめに）
+                if u.get("type") != "Text":      # 正文只取 Text, 脚注/图/表/题注不混入
+                    continue
+                # 只跳 head(碎片), 保留 tail(缝合成品) —— 见 load_body_blocks 的说明
+                if (u.get("cross_page") or {}).get("role") == "head":
+                    continue
+                if _is_margin(u, W):
+                    continue
+                t = (u.get("main_text") or "").strip()
+                if not t:
+                    continue
+                if p == 0 and KW_LINE.match(t.split("\n")[0].strip()):
+                    continue
+                col = _col_of_b_local(u, boundary, W)
+                ordered.append((col, u["box"][1], u["box"][0], u.get("uid"), t))
+            ordered.sort()
+            if cut is not None and p == cut[0]:
+                pos = [i for i, o in enumerate(ordered) if o[3] == cut[1]]
+                ordered = ordered[:pos[0]] if pos else ordered
+            for col, y, x, uid, t in ordered:
+                if p == 0 and _is_front_matter(t):   # 首页作者区/机构脚注区不进正文
+                    continue
+                if trim_front and p == 0:
+                    t2 = _trim_at_body_mark(t)
+                    if t2 != t:
+                        has_mark = True
+                    t = t2
+                    if not t or _looks_front_line(t):
+                        continue
+                cleaned, _ = _clean_lines(t, set(), doc_heads)
+                if cleaned:
+                    lines = [ln for ln in cleaned.split("\n")
+                             if ln.strip() and not _is_masthead(ln, journal)]
+                    if lines:
+                        para = "\n".join(lines)
+                        if skip:
+                            from .common import _fold as _f
+                            if _f(para) in skip:
+                                continue      # 该块就是摘要本身，不当正文（B 类真摘要版式）
+                        if use_ref_pages and len(para) >= 120:
+                            n_narr += 1
+                        paras.append(para)
+        return paras, n_narr, has_mark
+
+    paras, _, _ = collect(False, None, False)
+    if paras:
+        return "\n\n".join(paras).strip(), False
+    # 回退：整页被误判 in_ref 且没有正文页 → 从文献区起点之前取。
+    # 信号闸：必须出现正文起点标记，或文献区之前有 >=2 个 >=120 字的叙述段。
+    # 单块文档（1 页会议英文摘要 = 00063/2015.2）两条件都不满足 → 保持 body 空（A 类保留）。
+    if not allow_fallback:
+        return "", False
+    paras, n_narr, has_mark = collect(True, ref_cut, True)
+    if not (has_mark or n_narr >= 2):
+        return "", False
+    from .common import _fold as _f2
+    if not has_mark:
+        # 无正文起点标记 → 这些"正文段"可能含真摘要本身；排除后再取一次，避免 body 里
+        # 混入摘要（00821 实证：abstract = u0_4，body 从 u0_8 起才是正文）。
+        skip = set()
+        for key in ("abstract", "abstract_en"):
+            v = meta.get(key)
+            va = v.get("value") if isinstance(v, dict) else v
+            if va and len(_f2(va)) >= 40:
+                skip.add(_f2(va))
+        if skip:
+            paras2, n2, _ = collect(True, ref_cut, True, skip=skip)
+            if paras2:
+                paras, n_narr = paras2, n2
+    body = "\n\n".join(paras).strip()
+    # 无正文起点标记时，若取到的"正文"就是摘要本身（整页只有摘要段），判为无正文。
+    # 2015.2_0_2015.2_2972 实证：u0_3+u0_4 合起来正是 abstract_en，回退会把它当 body。
+    if body and not has_mark:
+        from .common import _fold
+        import difflib
+        fb = _fold(body)
+        for key in ("abstract", "abstract_en"):
+            v = (meta.get(key) or {})
+            va = v.get("value") if isinstance(v, dict) else v
+            fa = _fold(va or "")
+            if len(fa) < 200 or len(fb) < 200:
+                continue
+            if fb in fa or fa in fb or difflib.SequenceMatcher(None, fb, fa).quick_ratio() >= 0.9:
+                return "", False
+    return body, has_mark
+
+
+# —— 体起点标记（日文予稿/短報的行内小标题，常与题名/著者同块） ——
+_BODY_MARK = re.compile(
+    u"(?:[【〔\\[]\\s*(?:緒言|序論|はじめに|まえがき|実験|實驗|実験方法|方法|結果|考察|"
+    u"目的|背景|結論|結言)\\s*[】〕\\]]"
+    u"|^[#＃ \\u3000]*[1１][ \\u3000]*[.．]?[ \\u3000]*(?:緒言|序論|はじめに|まえがき|目的|背景)"
+    u"|^[#＃ \\u3000]*(?:緒言|序論|はじめに|まえがき)[ \\u3000]*$)", re.M)
+
+# 首页题录/署名残行（回退路径才用）：短、无句末标点、含作者标记或机构词
+_FRONT_HINT = re.compile(u"[○〇]|大学|学部|研究科|研究所|株式会社|E-mail|@|\\bUniv")
+
+
+def _trim_at_body_mark(t):
+    """块内出现【緒言】/1. はじめに 等正文起点时，从该处切开（丢题名/著者/Email 前缀）。"""
+    m = _BODY_MARK.search(t or "")
+    if not m:
+        return t
+    return (t[m.start():] if m.start() > 0 else t).strip()
+
+
+def _looks_front_line(t):
+    """回退路径的题录残行：短、无句末标点、含作者标记○或机构词。"""
+    from .common import _fold
+    s = (t or "").strip()
+    if not s or len(_fold(s)) >= 60:
+        return False
+    if re.search(u"[。．！？]", s):
+        return False
+    return bool(_FRONT_HINT.search(s))
+
+
+def _ref_cut_point(pdata, pages, meta):
+    """文献区起点（回退路径的截断点）：references 里最靠前的 (page, uid)。
+
+    用参考文献自身的 uid 定位，比按行文本猜「像不像文献条目」可靠 ——
+    日文短報的文献表常无 `参考文献` 头、编号也可是 `1)` 或纯作者年份式。
+    返回 (page0based, uid)；无 references 或无定位时返回 None。
+    """
+    refs = meta.get("references") or []
+    if not refs:
+        return None
+    # 按 (页序, 该页 unified 中的位置) 取最靠前的一条 —— references 的列表顺序
+    # 不一定等于阅读序（跨栏/跨页缝合后常乱），用 uid 在页内的下标才算准。
+    def pos(pg, uid):
+        for i, u in enumerate(pdata[pg].get("unified") or []):
+            if u.get("uid") == uid:
+                return i
+        return 10 ** 6
+
+    first, key = None, None
+    for r in refs:
+        pg = (r.get("page") or 1) - 1
+        uid = r.get("uid")
+        if uid is None or pg not in pdata:
             continue
-        W = j.get("w") or 0
-        boundary = _page_col_boundary_local(j, W)
-        # 关键词行不进正文(2026-11-26)。52_230725 的关键词块版面 y 排在「I. はじめに」
-        # 之后、42_103/42_93 的关键词行夹在题录区, 都会混进 body。这条判据只看行文本,
-        # 与版面无关, 零误删风险。
-        # 注: 「首页正文起点之前一律跳过」的 cut-off 规则试过, 但双栏/通栏混排时会误删
-        # 正文(2025_1 右栏首段、00074 两段), 已回退, 摘要/题名混入 body 仍待单独处理。
-        ordered = []
-        for u in j.get("unified") or []:
-            if u.get("type") != "Text":      # 正文只取 Text, 脚注/图/表/题注不混入
-                continue
-            # 只跳 head(碎片), 保留 tail(缝合成品) —— 见 load_body_blocks 的说明
-            if (u.get("cross_page") or {}).get("role") == "head":
-                continue
-            if _is_margin(u, W):
-                continue
-            t = (u.get("main_text") or "").strip()
-            if not t:
-                continue
-            if p == 0 and KW_LINE.match(t.split("\n")[0].strip()):
-                continue
-            col = _col_of_b_local(u, boundary, W)
-            ordered.append((col, u["box"][1], u["box"][0], t))
-        ordered.sort()
-        for col, y, x, t in ordered:
-            if p == 0 and _is_front_matter(t):   # 首页作者区/机构脚注区不进正文
-                continue
-            cleaned, _ = _clean_lines(t, set(), doc_heads)
-            if cleaned:
-                lines = [ln for ln in cleaned.split("\n")
-                         if ln.strip() and not _is_masthead(ln, journal)]
-                if lines:
-                    paras.append("\n".join(lines))
-    return "\n\n".join(paras).strip()
+        k = (pg, pos(pg, uid))
+        if key is None or k < key:
+            first, key = (pg, uid), k
+    return first
+
 
 
 def _page_col_boundary_local(j, W):
@@ -641,7 +835,7 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
         meta = json.load(fh)
     blocks = load_body_blocks(doc, out_root, types=CONTENT_TYPES | {"Caption"})
     fblocks = load_body_blocks(doc, out_root, include_ref=True)
-    body = _build_body(blocks, None, doc, out_root)
+    body, body_has_mark = _build_body_detail(blocks, None, doc, out_root)
     funding = _dedup(_extract_funding(fblocks))
     software = _dedup(_extract_software(blocks))
     datasets = _dedup(_extract_datasets(blocks))
@@ -715,12 +909,14 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
         key = "datasets" if rec["kind"] == "dataset" else rec["kind"]
         if key in by_kind:
             by_kind[key].append(rec)
+    n_dedup = _dedup_abstract(meta, body, armed=body_has_mark)
     meta.update({"doc": doc, "generated": generated, "body": body,
                  "funding": by_kind["funding"], "software": by_kind["software"],
                  "datasets": by_kind["datasets"]})
     _write_json(meta_fp, meta)
     audit_meta = load_audit(doc_dir)
     audit_meta["entity"] = {"body_chars": len(body), "funding": len(by_kind["funding"]),
+                            "abstract_dropped_as_body": n_dedup,
                             "software": len(by_kind["software"]), "datasets": len(by_kind["datasets"]),
                             "source": audit["extraction_mode"],
                             "unified_sha256": fingerprint, "source_commit": audit["provenance"]["source_commit"]}
