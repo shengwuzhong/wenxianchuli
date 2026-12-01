@@ -10,10 +10,11 @@
   "metapy/entity.py",
   "ner_lite.py",
   "coordination/eval/",
-  "coordination/tasks/T-20261202-JP-DATASET-RECALL/"
+  "coordination/tasks/T-20261202-JP-DATASET-RECALL/",
+  "coordination/audit/"
  ],
  "base_commit": "1165344",
- "branch": "",
+ "branch": "agent/workbuddy/T-20261202-JP-DATASET-RECALL",
  "created_at": "2026-12-01T08:58:11+00:00",
  "depends_on": [],
  "forbidden": [
@@ -32,7 +33,7 @@
  "notes": "eval16_report: 数据集 P=78.7% R=52.9% F1=63.2%(33 FN + 10 FP); 归因 23 规则未选中 / 6 OCR未读 / 4 部分缺失",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "claimed",
+ "status": "review",
  "title": "数据集 recall 52.9% -> >=70%: 33 篇数据集未提名",
- "updated_at": "2026-12-01T08:58:11+00:00"
+ "updated_at": "2026-12-01T10:18:04+00:00"
 }
