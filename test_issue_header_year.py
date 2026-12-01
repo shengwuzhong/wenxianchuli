@@ -438,5 +438,82 @@ class EnglishVolumeFormTest(unittest.TestCase):
         self.assertEqual(res["volume"]["value"], 42)
 
 
+class PagesYearVsNumberTest(unittest.TestCase):
+    """T-20261201-JP-PAGES-2: 页号与年号/刊号/编号的区分(工单 §5)。"""
+
+    def test_year_lines_are_not_page_numbers(self):
+        for line in (u"2011 Vol. 47, No. 1",          # 00033/47_1 封面
+                     u"Vol. 36, No. 4, 2009",         # 01495
+                     u"Vol.3 No.2 February 2021",     # 02045
+                     u"2011 (平成23年)",               # 00524
+                     u"2016年3月11日(金) 映像情報メディア学会技術報告",  # 01708
+                     u"2007年度秋季研究発表会 ワークショップ報告 141",   # 02339
+                     u"Journal of the Ceramic Society, Vol. 112 [5] 2004"):
+            self.assertIsNone(issue._pageno_of(line), line)
+
+    def test_issn_and_code_lines_are_not_page_numbers(self):
+        # ISSN 尾号被当页号 3 篇实证; `OS-4`/`P-He-8` 是会议编号
+        for line in (u"ISSN 0549-4974", u"ISSN 1342-9914", u"ISBN 978-4-000",
+                     u"OS-4", u"P-He-8"):
+            self.assertIsNone(issue._pageno_of(line), line)
+
+    def test_real_page_numbers_still_parsed(self):
+        # 真四位数连续页码(化学/材料类刊)与补页页码不能被年号规则误伤
+        self.assertEqual(issue._pageno_of(u"2036"), 2036)
+        self.assertEqual(issue._pageno_of(u"S 163"), 163)
+        self.assertEqual(issue._pageno_of(u"S1332"), 1332)
+        self.assertEqual(issue._pageno_of(u"34 4"), 34)
+        self.assertEqual(issue._pageno_of(u"Page 2 of 16"), 2)
+        # WCP2018 是会议名: 两位以上字母前缀判否; 单字母前缀 S1332 放行
+        self.assertIsNone(issue._pageno_of(u"WCP2018"))
+
+    def test_real_four_digit_range_is_kept(self):
+        # 2031—2036 每页 +1, offset 一致 support=6 —— 真页码必须原样保留
+        pv = {p: 2031 + p for p in range(6)}
+        self.assertEqual(issue._derive_pages(pv), (2031, 2036, 6, 2031))
+        self.assertEqual(issue._pages_str(*issue._derive_pages(pv)[:2]), "2031-2036")
+
+    def test_single_page_four_digit_is_rejected(self):
+        # 单页 + 四位数: 分不清页码与年份(01116 页脚只有 `2018`, 年份是 2015)
+        self.assertIsNone(issue._derive_pages({0: 2018}))
+
+    def test_degenerate_range_renders_single_page(self):
+        # 起止相同 -> 单页号, 不出 `743-743`
+        d = issue._derive_pages({0: 743})
+        self.assertEqual(d[:2], (743, 743))
+        self.assertEqual(issue._pages_str(*d[:2]), "743")
+
+    def test_offset_tie_prefers_non_year(self):
+        # 00877: 页眉年份 2019 与真页码 144 各 1 票, 取 144 -> 143-144
+        d = issue._derive_pages({0: 2019, 1: 144})
+        self.assertEqual(d[:2], (143, 144))
+        self.assertEqual(issue._pages_str(*d[:2]), "143-144")
+        # 02469: 页眉 2017 与补页 `S 2` 同票, 取 2 -> 1-2
+        self.assertEqual(issue._derive_pages({0: 2017, 1: 2})[:2], (1, 2))
+
+    def test_footer_page_forms(self):
+        # 破折号包裹/前导: `-181-` `- 7 -` `-28` 都是日文刊的页脚页码写法
+        self.assertEqual(issue._pageno_of(u"-181-"), 181)     # 01300
+        self.assertEqual(issue._pageno_of(u"- 7 -"), 7)       # 01540
+        self.assertEqual(issue._pageno_of(u"-28"), 28)        # 00548 四页全此形态
+        # 字母前缀 + 破折号 + 三/四位: `S-212` 是補頁页码(00954 的 S-212—S-214)
+        self.assertEqual(issue._pageno_of(u"S-212"), 212)
+        # 一两位的字母破折号号段是発表番号: `IL-1`(00478) / `E-10`(02132) / `OS-4`
+        self.assertIsNone(issue._pageno_of(u"IL-1"))
+        self.assertIsNone(issue._pageno_of(u"E-10"))
+        # 多段编号 `OS7-1-02`(00099) 整行判否; 单段 `S163-167` 真页码不受影响
+        self.assertIsNone(issue._pageno_of(u"OS7-1-02"))
+        self.assertEqual(issue._pageno_of(u"S163-167"), 167)
+
+    def test_volume_line_year_is_not_page(self):
+        # 卷期行里的四位数是出版年(12 篇年号实证); 但 `第657号, 1991-1999` 的区间是真页码
+        self.assertIsNone(issue._pageno_of(u"Vol. 36, No. 4, 2009"))
+        self.assertIsNone(issue._pageno_of(u"2011 Vol. 47, No. 1"))
+        self.assertEqual(issue._pageno_of(u"第657号, 1991-1999"), 1999)   # 00715
+        # 页码与刊头同行时取行首: `706 心臓 Vol.47 No.6(2015)`
+        self.assertEqual(issue._pageno_of(u"706 心臓 Vol.47 No.6(2015)"), 706)
+        self.assertEqual(issue._pageno_of(u"精密工学会誌 Vol.75, No.1, 2009  89"), 89)
+
+
 if __name__ == "__main__":
     unittest.main()

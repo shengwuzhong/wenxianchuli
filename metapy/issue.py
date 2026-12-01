@@ -159,19 +159,101 @@ _KW_ITEM_NUM = re.compile(u"^[\\d\\s\\-\u2013\u2014\\)\\(]+$")
 _KW_TAIL_CITE = re.compile(u"\\s*[（(][^（()）]{0,60}[12]\\d{3}\\s*;\\s*[^）)]{0,30}[）)]\\s*$")
 
 
+# 2026-12-01[JP-PAGES-2] 页眉/页脚的**年份**不是印刷页码。旧写法只要行尾有四位数字就取,
+# 把 `Vol. 36, No. 4, 2009` / `2011 Vol. 47, No. 1` / `2016年3月11日(金)` / `WCP2018`
+# 当成页号, 再由 offset 推出 `2009-2009`、`2016-2019` 这种伪造区间(24 篇实证)。
+# 真四位连续页码(化学/材料类刊 2031—2036、药学年会要旨集 2054)不受影响。
+_YEAR_TOK = re.compile(u"年|年度|平成|昭和|令和|受理|発行|"
+                       u"(?i:\\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?)")
+_YEAR_LO, _YEAR_HI = 1900, 2099
+# 行尾数字紧跟在卷/期标记后面时, 它是卷号/期号, 不是页码:
+#   `ITE Technical Report Vol. 40, No. 14` -> 14 是期号(01708)
+#   `Jour.Jap.Drif. Soc. Vol. 11`          -> 11 是卷号(01002)
+#   `第11巻 201`                            -> 201 是卷内编号
+# 注意只判**紧邻**行尾的那一段: `精密工学会誌 Vol.75, No.1, 2009 89` 的 89 在年份之后,
+# `706 心臓 Vol.47 No.6(2015)` 的 706 在行首 —— 这两类都是真页码(01664/00533 实证)。
+_ISSUE_TAIL = re.compile(u"(?i:\\bvol\\.?|\\bno\\.?|\\bsuppl\\.?|号|期|巻)\\s*$")
+# 卷期行里的四位年份: `Vol. 36, No. 4, 2009`(行尾) / `2011 Vol. 47, No. 1`(行首) —— 是出版年。
+# 只认「带数字的 Vol./No./Suppl」, 不认「号/巻」：`第657号, 1991-1999`(00715) 的
+# 1991—1999 是**真页码**(目次行), 用 号 判会误杀。
+_VOLNO_LINE = re.compile(u"(?i:\\bvol\\.?\\s*\\d|\\bno\\.?\\s*\\d|\\bsuppl\\.?\\s*\\d)")
+# 刊号行不是页码行: `ISSN 0549-4974` 的行尾四位数被当页号过(00033/47_1 实证 4974;
+# 01709/01459/02068 三篇的 pages 都是 ISSN 尾号)。
+# 不做整行否决 —— 剥掉刊物号标签后, 若剩下的**只是编号本体**(纯数字/连字符/X) 才判空;
+# 若还剩别的词(如 `ISSN 0916-1234 第 25 頁`) 则拿剩下的部分继续判。
+_ISSN_LINE = re.compile(u"(?i)\\bissn\\b|\\bisbn\\b|\\bissn-?l\\b")
+_ISSN_BODY = re.compile(u"^[\\dXx][\\dXx\\s\\-–—/.()（）]*$")
+# 整行就是一个编号(`OS-4` / `P-He-8` / `OS7-1-02`): 短横前的字母是编号前缀, 不是页码。
+# 要求**至少有一个中间段**再跟末段 `-NN` —— 单段的 `S163-167`(补页真页码) 因此不受影响。
+_CODE_LINE = re.compile(
+    u"^[A-Za-z][A-Za-z0-9]{0,7}(?:[-–—][A-Za-z0-9]{1,6})+\\s*[-–—]\\s*\\d{1,4}$")
+# 破折号包起来的页脚页码: `-181-` / `- 7 -`(日本学会誌的常见写法, 01300/01540/01002 实证)
+_DASH_PAGE = re.compile(u"^[-–—]\\s*(\\d{1,4})\\s*[-–—]$")
+# 单侧前导破折号的页脚页码: `-28` / `−3`(頭注页码, 00548_jjloa 四页全此形态)。
+# 只在**行首**出现才算 —— `OS-4` 的 4 前面虽也是连字符, 但前面还有字母, 归 _CODE_LINE/_year_like。
+_LEAD_DASH_PAGE = re.compile(u"^[-–—−]\\s*(\\d{1,4})$")
+# 字母前缀 + 破折号 + **三/四位**数字: `S-212`(00954 補頁 212—214)。三位以上才算页码 ——
+# 一两位的 `IL-1`(00478) / `E-10`(02132) / `OS-4` 全是発表番号(实证)。
+_PREFIX_PAGE = re.compile(u"^[A-Za-z]{1,3}\\s*[-–—]\\s*(\\d{3,4})$")
+
+
+def _year_like(s, m):
+    """候选数字 m 落在行 s 里是不是"年份"或"编号的一部分"而非页码。"""
+    v = m.group(1) if m.groups() else m.group(0)
+    i = m.start(1) if m.groups() else m.start()
+    n = int(v) if v.isdigit() else -1
+    if i > 0:
+        prev = s[i - 1]
+        # ① 紧贴连字符且**连字符前是字母**: `OS-4` 的 4 是编号的一部分。
+        #    连字符前是数字的 `2031—2036`(00267 真页码) 与行首的 `-28`(00548 頭注页码)
+        #    都不在此列 —— 前者是区间尾、后者前面没东西可当编号前缀。
+        if prev in u"-–—−." and i > 1 and s[i - 2].isalpha():
+            return True
+        # ② 紧贴两个及以上字母且本身是四位数年份区间: `WCP2018`/`JAMSTEC2019` 是会议名。
+        #    非年份不判 —— 补页页码 `SE89`(00984)/`S1332`(00690) 前面都是字母。
+        if len(v) == 4 and _YEAR_LO <= n <= _YEAR_HI \
+                and prev.isascii() and prev.isalpha() and i > 1 \
+                and s[i - 2].isascii() and s[i - 2].isalpha():
+            return True
+    if len(v) == 4 and _YEAR_LO <= n <= _YEAR_HI and _YEAR_TOK.search(s):
+        return True
+    # ③ 卷期行里的四位数: `Vol. 36, No. 4, 2009` / `2011 Vol. 47, No. 1`(12 篇年号实证)
+    if len(v) == 4 and _YEAR_LO <= n <= _YEAR_HI and _VOLNO_LINE.search(s):
+        return True
+    return False
+
+
 def _pageno_of(text):
-    """单行的印刷页码: 'Page N of M' 取 N; 行首数字优先(防 '34 4' 尾号干扰), 无则行尾数字。"""
+    """单行的印刷页码: 'Page N of M' 取 N; 行首数字优先(防 '34 4' 尾号干扰), 无则行尾数字。
+
+    2026-12-01[JP-PAGES-2] 三类行整行否决 + 三类候选否决:
+      ① 刊号行 `ISSN 0549-4974` —— 先剥刊号本体, 尾数是刊号时自然判空(00033/47_1/01709/01459/02068);
+      ② 纯编号行 `OS-4` / `P-He-8` —— 短横前是编号前缀;
+      ③ 四位年份(见 `_year_like`)。
+    另外行尾数字若紧跟在 `Vol./No./巻/号` 后面, 判为卷期号而非页码(见 `_ISSUE_TAIL`)。
+    行首数字**照常取** —— 日文刊常把页码与刊头写在同一行(`706 心臓 Vol.47 No.6(2015)`)。
+    """
     s = (text or "").strip()
+    if _ISSN_LINE.search(s):
+        rest = _ISSN_LINE.sub("", s).strip(u" \t:：,，.-–—/")
+        if not rest or _ISSN_BODY.match(rest):
+            return None
+        s = rest
+    if _CODE_LINE.match(s):
+        return None
     m = _PAGE_OF.search(s)
+    if m:
+        return int(m.group(1))
+    m = _DASH_PAGE.match(s) or _LEAD_DASH_PAGE.match(s) or _PREFIX_PAGE.match(s)
     if m:
         return int(m.group(1))
     m = re.match(r"^(\d{1,4})(?![\d.])", s)
     if m:
-        return int(m.group(1))
+        return None if _year_like(s, m) else int(m.group(1))
     m = re.search(r"(?<![\d.])(\d{1,4})\s*$", s)
-    if m:
-        return int(m.group(1))
-    return None
+    if not m or _year_like(s, m) or _ISSUE_TAIL.search(s[:m.start(1)]):
+        return None
+    return int(m.group(1))
 
 
 def _clean_jname(c):
@@ -777,17 +859,43 @@ def extract(source, n_pages, excluded_folds):
     return res
 
 
+def _pages_str(first, last):
+    """页区间的字符串形态: 起止相同只写一个数(`743`, 不写 `743-743`)。"""
+    return ("%d" % first) if first == last else "%d-%d" % (first, last)
+
+
 def _derive_pages(page_values):
-    """页码推断: offset=印刷号-物理页序号 众数回填; 返回 (first, last, support, offset) 或 None。"""
+    """页码推断: offset=印刷号-物理页序号 众数回填; 返回 (first, last, support, offset) 或 None。
+
+    2026-12-01[JP-PAGES-2] 两处收紧:
+      R-平票: 多个 offset 同票时, 优先取**不像年份**的那个 —— 00877 的两页读数
+              `2019`(页眉年份)与 `144`(真页码)各 1 票, 旧写法按插入序取 2019, 推出
+              `2019-2020`; 改取 144 得 `143-144`。02469 同理(`2017` vs `2` -> `1-2`)。
+      R-退化: first == last 时输出**单页** `N` 而不是 `N-N`。
+              单页文献(全库 290 篇)原本都是 `743-743` 这种畸形区间, 值本身没错, 坏在形态;
+              直接拒掉会让页码非空率 89.75% -> 75% 以下, 删正确值比留畸形更糟。
+    没有加「support<2 就拒」的规则: 实测会连带清掉 00690(`S1332`~`S1337` 只读到 1 页 anchor)、
+    00229 等**真实**页码, 且清空 49 篇、页码非空率掉到 87.29%, 得不偿失。
+    """
     offs = collections.Counter()
     for p, v in page_values.items():
         if v is not None:
             offs[v - p] += 1
     if not offs:
         return None
-    offset, support = offs.most_common(1)[0]
+    mx = max(offs.values())
+    tops = [o for o, c in offs.items() if c == mx]
+    if len(tops) > 1:
+        non_year = [o for o in tops if not (_YEAR_LO <= o <= _YEAR_HI)]
+        if non_year:
+            tops = non_year
+    offset = tops[0]
     last_p = max(page_values)
-    return offset, offset + last_p, support, offset
+    # R-单页: 只有一页可观测时, 四位数读数无法区分"页码"与"年份"(01116 页脚只有一个 `2018`,
+    # 年份是 2015, 该数就是出版年) —— 宁可不填, 也不拿年份当页码。
+    if last_p == 0 and _YEAR_LO <= offset <= _YEAR_HI:
+        return None
+    return offset, offset + last_p, mx, offset
 
 
 # 2026-11-30[JP-KW] 共通 KW_LINE 只认「行首紧贴标记」, 但日文语料两种高频写法都漏:
@@ -1097,7 +1205,8 @@ def issue_doc(doc, out_root):
         d = _derive_pages(page_values)
         if d:
             first, last, support, offset = d
-            res["pages"]["value"] = "%d-%d" % (first, last)
+            # 2026-12-01[JP-PAGES-2] 单页文献只出单页号: `743-743` 是畸形区间不是页码范围
+            res["pages"]["value"] = _pages_str(first, last)
             res["pages"]["confidence"] = {"level": "mid" if support >= 3 else "low",
                                           "source": "regex"}
             audit["pages_derived"] = {"first": first, "last": last, "offset": offset,
