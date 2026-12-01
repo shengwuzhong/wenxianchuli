@@ -1,0 +1,32 @@
+{
+  "measured_at": "2026-12-01T13:00:00+08:00",
+  "purpose": "端到端抽样验证: 50 篇随机真实文档走完整 entity 阶段(规则 + funding 缺失兜底)",
+  "sample": {
+    "pool": "out/ 中 funding 为空且正文 >= 3000 字的全部文档 = 627 篇",
+    "picked": 50,
+    "method": "sha1(doc + '|e2e50') 排序取前 50 —— 确定性、与文档内容无关"
+  },
+  "run": {
+    "command": "python metadata.py <docs> --stage entity --out out_agent/deepseek/e2e50",
+    "elapsed_s": 117,
+    "per_doc_s": 2.3
+  },
+  "result": {
+    "funding_gained_docs": 5,
+    "gain_rate": "5 / 50 = 10.0%",
+    "unchanged": 45,
+    "other_field_changes": "0（除实体字段与 generated 时间戳，全部字段逐一对齐）"
+  },
+  "gained_detail": [
+    {"doc": "00110_sicejl_56_4_56_243", "n": 3,
+     "names": ["内閣府戦略的イノベーション創造プログラム革新的設計生産技術", "挑戦的萌芽研究(24656171)", "科研基盤 (A)(26249028)"]},
+    {"doc": "00492_circj_73_8_73_CJ-08-1146", "n": 1, "names": ["C20590829"]},
+    {"doc": "40_Supplement1_40_Supplement1_103", "n": 1, "names": ["平成15年度中山隼夫科学技術文化財団"]},
+    {"doc": "01550_jjapbot_88_1_88_88_1_10410", "n": 1, "names": ["No. 13375003"]},
+    {"doc": "00217_jsmermd_2012_0_2012__2A2-A07_1", "n": 1,
+     "names": ["平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」"]}
+  ],
+  "quality_note": "两条只有编号无机构名（C20590829 / No. 13375003），是 LLM 直接按原文抽的编号；对『有没有资助』有效，对『资助方是谁』信息不足。",
+  "extrapolation": "按 10% 计，627 篇池子约有 63 篇可获得资助增量。",
+  "rollout_decision": "未回刷 out/：GUI（pid 2680）与其 worker 正在跑管线，违反『同一时刻只允许一个写者』。留待 GUI 空闲窗口按 AGENTS.md §5.1 定点回刷。"
+}
