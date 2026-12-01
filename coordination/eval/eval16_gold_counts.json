@@ -1,0 +1,136 @@
+{
+ "task": "T-20261201-JP-EVAL-GOLD",
+ "sampled": 703,
+ "annotated": 295,
+ "generated_at": "2026-12-01T14:29:15",
+ "classes": {
+  "标题": {
+   "present": 286,
+   "absent_in_source": 7,
+   "missing": 0,
+   "unknown": 2,
+   "positive": 286,
+   "short_of_60": 0
+  },
+  "作者": {
+   "present": 276,
+   "absent_in_source": 16,
+   "missing": 0,
+   "unknown": 3,
+   "positive": 276,
+   "short_of_60": 0
+  },
+  "机构": {
+   "present": 269,
+   "absent_in_source": 22,
+   "missing": 0,
+   "unknown": 4,
+   "positive": 269,
+   "short_of_60": 0
+  },
+  "期刊": {
+   "present": 254,
+   "absent_in_source": 24,
+   "missing": 0,
+   "unknown": 17,
+   "positive": 254,
+   "short_of_60": 0
+  },
+  "出版年": {
+   "present": 242,
+   "absent_in_source": 32,
+   "missing": 0,
+   "unknown": 21,
+   "positive": 242,
+   "short_of_60": 0
+  },
+  "卷": {
+   "present": 190,
+   "absent_in_source": 81,
+   "missing": 0,
+   "unknown": 24,
+   "positive": 190,
+   "short_of_60": 0
+  },
+  "期": {
+   "present": 176,
+   "absent_in_source": 88,
+   "missing": 0,
+   "unknown": 31,
+   "positive": 176,
+   "short_of_60": 0
+  },
+  "页码": {
+   "present": 266,
+   "absent_in_source": 23,
+   "missing": 0,
+   "unknown": 6,
+   "positive": 266,
+   "short_of_60": 0
+  },
+  "关键词": {
+   "present": 187,
+   "absent_in_source": 106,
+   "missing": 1,
+   "unknown": 1,
+   "positive": 187,
+   "short_of_60": 0
+  },
+  "摘要": {
+   "present": 218,
+   "absent_in_source": 76,
+   "missing": 0,
+   "unknown": 1,
+   "positive": 218,
+   "short_of_60": 0
+  },
+  "正文": {
+   "present": 277,
+   "absent_in_source": 17,
+   "missing": 0,
+   "unknown": 1,
+   "positive": 277,
+   "short_of_60": 0
+  },
+  "引文句": {
+   "present": 236,
+   "absent_in_source": 58,
+   "missing": 0,
+   "unknown": 1,
+   "positive": 236,
+   "short_of_60": 0
+  },
+  "参考文献": {
+   "present": 234,
+   "absent_in_source": 60,
+   "missing": 0,
+   "unknown": 1,
+   "positive": 234,
+   "short_of_60": 0
+  },
+  "基金": {
+   "present": 74,
+   "absent_in_source": 220,
+   "missing": 0,
+   "unknown": 1,
+   "positive": 74,
+   "short_of_60": 0
+  },
+  "软件": {
+   "present": 89,
+   "absent_in_source": 205,
+   "missing": 0,
+   "unknown": 1,
+   "positive": 89,
+   "short_of_60": 0
+  },
+  "数据集": {
+   "present": 69,
+   "absent_in_source": 225,
+   "missing": 0,
+   "unknown": 1,
+   "positive": 69,
+   "short_of_60": 0
+  }
+ }
+}
