@@ -2353,6 +2353,52 @@ class CiteFormTest(unittest.TestCase):
         self.assertEqual([g for m in cspan.LIT_NUM.finditer(u"文献(12)の結果")
                           for g in m.groups() if g], [u"12"])
 
+    # ---- 三道守卫（2026-12-01 收尾整改：规则无条件生效后靠守卫防误报） ----
+
+    def test_enumeration_guard(self):
+        """守卫②：从 1 起连续 + 每项后接分隔符才算清单枚举；引文簇必须放过。"""
+        from metapy import cspan
+
+        def bars(sent):
+            return [(m.start(), m.end(), u"bare", m)
+                    for m in cspan.BARE_NUM.finditer(sent)]
+
+        # 清单枚举：1) 2) 3) 连排且每项后接空格/顿号
+        self.assertTrue(cspan._is_enumeration(
+            u"補助対象経費は 1) 人件費、2) 旅費、3) 外注費である。",
+            bars(u"補助対象経費は 1) 人件費、2) 旅費、3) 外注費である。")))
+        # 引文簇：从 21 起，不是从 1 连排
+        s = u"調査したもの21)の他、報告したもの22)がある。"
+        self.assertFalse(cspan._is_enumeration(s, bars(s)))
+        # 引文簇：1),2),3) 但紧跟「）」不是分隔符（00074 的 <sup>1）2）3）</sup>）
+        s2 = u"行っている 1）2）3）と述べた。"
+        self.assertFalse(cspan._is_enumeration(s2, bars(s2)))
+        # 不足 3 条不判枚举
+        s3 = u"1) 目的、2) 方法"
+        self.assertFalse(cspan._is_enumeration(s3, bars(s3)))
+
+    def test_enum_lead_single_label(self):
+        """分类标签单条即判（00699：三档标签被换行切成三句，凑不满 3 条）。"""
+        from metapy import cspan
+        self.assertTrue(bool(cspan._ENUM_LEAD.search(u"カテゴリ ")))
+        self.assertTrue(bool(cspan._ENUM_LEAD.search(u"Step ")))
+        self.assertFalse(bool(cspan._ENUM_LEAD.search(u"先行研究")))
+
+    def test_author_block_signature(self):
+        """守卫①：署名块整块排除。拉丁名+上标成串（00930）、名+编号成对（氏名1)）。"""
+        from metapy import cspan
+        latin = (u"Hiroya Gotouda,<sup>1</sup> Yasuhiro Okamoto,<sup>2</sup> "
+                 u"Akina Okamoto,<sup>3</sup> and Takanori Ito\n"
+                 u"Departments of <sup>1</sup>Community Oral Health, Nihon University")
+        self.assertTrue(cspan._author_block(latin, 4, 0, True))
+        self.assertFalse(cspan._author_block(latin, 4, 0, False),
+                         "严格路径不得启用新判据（保 15 篇 golden 逐字节不变）")
+        jp = u"山田太郎1) 鈴木花子1,2) 佐藤次郎2)\n東京大学大学院工学系研究科"
+        self.assertTrue(cspan._author_block(jp, 0, 3, True))
+        # 正文句（有句末标点）不得判成署名片
+        body = u"大学病院モデルは各都道府県の医療の中心であり，機能分化できるはずである ^{16,17}。"
+        self.assertFalse(cspan._author_block(body, 1, 0, True))
+
 
 if __name__ == "__main__":
     unittest.main()

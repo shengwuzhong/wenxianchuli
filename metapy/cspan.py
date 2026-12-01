@@ -139,7 +139,7 @@ LIT_NUM = re.compile(
 _SENT_CITE = (
     (u"narrative", NARR),
     (u"numeric", NUM_STRICT),
-    (u"superscript", SUP_STRICT),   # 实际用哪条由 expand_ok 决定（见 cspan_doc）
+    (u"superscript", SUP_STRICT),   # 占位；实际匹配用 SUP_ANY（见 cspan_doc 的 sup_use）
     (u"bare", BARE_NUM),            # 新形态，仅双空篇 + max_num>=3
     (u"lit", LIT_NUM),              # 新形态，仅双空篇 + max_num>=3
 )
@@ -150,33 +150,117 @@ _NEW_KINDS = (u"bare", u"lit")
 _ORG_TXT = re.compile(u"大学|大学院|研究科|学部|研究所|株式会社|会社|センター|"
                       u"(?i:Inc\\.|Ltd\\.|Univ|Institute|College|Corp)|㈱|（株）|\\(株\\)")
 
+# ===========================================================================
+# 2026-12-01[JP-CITE-GUARD] 守卫①: 署名/作者块整块排除。
+#
+# 误报抽检（两轮 40 篇）里 21 条假 span 有 12 条来自署名块：`氏名1) 氏名1,2) … 所属1)`
+# 这类行既没有机构词、也没有句读，原 _author_block 只认「≥2 个上标且短」，
+# 遇到 `<sup>` 形态（STRICT 计数为 0）或裸编号形态就漏判，整块当正文。
+# ===========================================================================
+_SIGN_PAIR = re.compile(u"[\\u4e00-\\u9fff\\u3040-\\u30ff]{1,12}[ \\u3000]*[0-9]{1,2}[)）]")
+# 拉丁署名行：`Gotouda,<sup>1</sup> Okamoto,<sup>2</sup> …` / `Departments of <sup>1</sup>…`
+# （00930 实证：整块 1308 字、15 作者 + 6 单位，CJK 判据全失效，一次灌 22 条假 span）
+_LATIN_SIGN = re.compile(u"[A-Za-z\\.]\\s*[,，]?\\s*(?:<sup[^>]{0,60}>|\\^\\{[^}]{0,12}\\})")
+# 分类/步骤标签前导词：`カテゴリ 1)` `Step 2)` —— 是正文内的分类标签，不是引文
+_ENUM_LEAD = re.compile(u"(?:カテゴリ|カテゴリー|区分|分類|項目|クラス|グループ|段階|"
+                        u"条件|パターン|タイプ|Case|Step|Phase)[ \\u3000]*$", re.I)
+_AFFIL_HINT = re.compile(u"大学|大学院|研究科|学部|学科|研究所|研究センター|"
+                         u"株式会社|会社|独立行政法人|機構|財団|協会|"
+                         u"(?i:Univ|Institute|College|Corp|Inc|Ltd|Dept|Laborator)")
+
+# 守卫③: 图号/表号/式号。`図2)` `表3)` `Photo. 1)` `Fig. 2` `Table 4)` `式(3)`
+# 都在正文里与引文同形，抽检 3 例全部误收。命中时该处不收 span。
+_FIG_TAB = re.compile(u"(?:図|表|式|写真|付表|付図|Photo|Fig|Tab|Table|Eq|Eqs|"
+                      u"Equation|Chart|Appendix|Ref)[\\.\\)]?[ \\u3000]*[0-9]{0,2}"
+                      u"[\\.\\)）]?[ \\u3000]*$", re.I)
+
 
 # 2026-12-01[JP-CITE-BLOCK] 公式句里的上标是数学指数(x^{2}/\frac 等), 不是引文 ——
 # 00945 抽检实证: `$$ \frac{\partial u_{i}}{\partial x_{i}}=0 $$` 里的 ^{2} 被当成引文。
 _MATH_SENT = re.compile(r"\\(?:frac|partial|sum|int|sqrt|left|right|mathrm|cdot)|\\$\\$")
 
 
-def _author_block(t, n_sup_blk):
-    """整块是否为作者行(块内上标是机构序号, 不是引文)。
+def _author_block(t, n_sup_blk, n_bare_blk=0, sig=False):
+    """整块是否为署名/作者行(块内编号是机构序号, 不是引文)。
 
-    两种形态: ①含机构词且块短(「（〒674-…）明石工業高等専門学校…」);
-    ②块内 ≥2 个上标且**无任何句读** —— 「前川 透 $^{1}$ 島田隆男 $^{2}$」这种多作者行
-    既没有机构词也没有标点, 只靠①会漏(00485/00635 实证, 抽检 20 篇里的 2 例误报)。
+    sig=False：**原判据**（①②），产物与改造前逐字节一致 —— 严格路径只走这一档。
+    sig=True ：追加③署名块、④列表形态，只给扩展路径用（新形态本来没有基线）。
 
-    前置闸: 块里有句末标点(`。．！？`)就**一定不是**作者行, 两种形态都不判。
-    作者行是名册不是句子, 不会以「。」收尾。42_103 实证: 正文句
-    「大学病院モデル：大学病院は各都道府県の医療の中心であり，…できるはずである ^{16,17}。」
-    因含「大学」被①误判成作者块, 一次吃掉 2 条真引文(16/17)。
+    ① 含机构词且块短（「（〒674-…）明石工業高等専門学校…」）
+    ② 多作者行：≥2 个标记且**无任何句读**（「前川 透 $^{1}$ 島田隆男 $^{2}$」）
+    ③ 署名块：名+编号成对 ≥2（`氏名1) 氏名1,2) … 所属1)`）——原判据对 `<sup>`（STRICT
+       计数 0）与裸编号完全失效，是两轮抽检 12/21 条误报的唯一来源
+    ④ 列表形态：≥3 行、过半行以 `编号)` 开头（署名/所属/项目清单）
+
+    前置闸: 块里有句末标点(`。．！？`)就**一定不是**署名行 —— 署名行是名册不是句子。
+    42_103 实证: 正文句「大学病院モデル：…できるはずである ^{16,17}。」因含「大学」被
+    ①误判成作者块, 一次吃掉 2 条真引文(16/17)。
     """
     if re.search(u"[。．！？]", t):
         return False
     if _ORG_TXT.search(t) and len(t) < 160:
         return True
-    return bool(n_sup_blk >= 2 and len(t) < 120 and not re.search(u"[。．，,、]", t))
+    n_mark = n_sup_blk + (n_bare_blk if sig else 0)
+    if sig and len(t) <= 600 and n_mark >= 2:
+        if len(_SIGN_PAIR.findall(t)) >= 2 and (_AFFIL_HINT.search(t) or n_mark >= 2):
+            return True
+    if n_mark >= 2 and len(t) < 120 and not re.search(u"[。．，,、]", t):
+        return True
+    if sig and not re.search(u"[。．！？]", t) and len(_LATIN_SIGN.findall(t)) >= 3:
+        return True   # 拉丁署名行：名+上标成串（00930）
+    if sig and n_mark >= 2:
+        lines = [x for x in t.split(u"\n") if x.strip()]
+        if len(lines) >= 3:
+            n_lead = sum(1 for x in lines if re.match(u"^[ \u3000]*[0-9]{1,2}[)）]", x))
+            if n_lead * 2 >= len(lines):
+                return True
+    return False
 
 
 def _year_ok(y):
     return y[:4].isdigit() and int(y[:4]) in YEAR_OK
+
+
+def _at_line_start(s, pos):
+    """句内 pos 是否处于行首（前面只有空白或换行）。用于排除清单项符号 `1) 目的`。"""
+    if pos == 0:
+        return True
+    j = pos - 1
+    while j >= 0 and s[j] in u" \u3000\t":
+        j -= 1
+    return j < 0 or s[j] == u"\n"
+
+
+def _is_enumeration(sent, bare_hits):
+    """守卫②：句内裸编号是否构成「清单枚举」而不是引文簇。
+
+    判据必须同时成立，缺一不可（否则会误伤真实引文簇）：
+      ① ≥3 个裸编号
+      ② 编号从 1 起**严格连续**（1,2,3…）——引文簇几乎不会恰好从 1 连排
+         （00074 实证：`もの21)の他…もの22)が` 是 21~26，`<sup>1）2）3）</sup>` 是 1,2,3
+          但紧跟 `）` 而非分隔符，见③）
+      ③ 每个编号后紧跟空格/顿号/逗号（`1) 人件費`、`2)、旅費`）——引文标记后面
+         直接接正文（`21)の他`、`12)では`），不插分隔符
+
+    正例（应判枚举）：`補助対象経費は 1) 人件費、2) 旅費、3) 外注費`
+    反例（应判引文）：`…を調査したもの21)の他、…もの22)がある`（21 起、无分隔符）
+    """
+    if len(bare_hits) < 3:
+        return False
+    vals = []
+    for h in bare_hits:
+        m = h[3]
+        grp = u"".join(_SUP_FW.get(c, c) for c in (m.group(1) or u""))
+        ds = re.findall(r"\d+", grp)
+        if len(ds) != 1:
+            return False
+        sep_after = sent[m.end():m.end() + 1] in (u" ", u"\u3000", u"\u3001", u",",
+                                                 u"\u201c", u"\u201d", u"\"")
+        lead_before = bool(_ENUM_LEAD.search(sent[:m.start()]))
+        if not (sep_after or lead_before):
+            return False
+        vals.append(int(ds[0]))
+    return vals == list(range(1, len(vals) + 1))
 
 
 def _strip_etal(s):
@@ -502,16 +586,10 @@ def cspan_doc(doc, out_root):
              for p in pages}
     ref_pages = set(_ref_pages(pdata, pages))
     ridx = _RefIndex(refs)
-    # 2026-12-01[JP-CITE-EXPAND] 扩展形态（HTML/括号/Unicode/裸编号/[注N]）**只在原本
-    # citation_spans 为空的篇上启用**。这是「不回退」的硬保证：已抽到引文的篇走原路径，
-    # 产物逐字节不变（golden 15 篇即靠这条保持全绿）；双空篇才用扩展形态去救。
-    # 幂等：回刷后再跑，prev 已非空 → 不再扩展，产物稳定。
-    prev_spans = meta.get("citation_spans") or []
-    # 幂等：回刷过的篇再跑时要继续用扩展路径，否则 prev 非空会让它回落 STRICT、
-    # 把 bare/lit 形态的新 span 全部抽空（golden 重跑 00074 实证：42 条 -> 0）。
-    # 判据 = 原本为空（首次救）或 prev 里已含新形态 kind（回刷后续跑）。
-    expand_ok = (not prev_spans) or any(
-        s.get("kind") in (u"bare", u"lit") for s in prev_spans)
+    # 2026-12-01[JP-CITE-UNCOND] 规则**无条件生效**：不再读 metadata 里的 citation_spans
+    # 来判断「这篇以前抽到过没有」。旧做法（expand_ok）让同一篇 PDF 的产物依赖历史状态，
+    # 从零重跑与增量回刷结果不同，也造成 golden 重跑把新 span 抽空（00074 实证 42→0）。
+    # 不回退改由三道守卫保证：①署名块排除 ②枚举守卫 ③图/表/式号守卫（见下）。
     # —— 数字式总开关: 正文分布决定, 与文献表格式解耦 ——
     # 日文文献上标数字引文(^{n}/^{n,m})也计入数字式信号, 与方括号[n]合并判定。
     n_num, n_sup, n_fn, blocks = 0, 0, 0, []
@@ -537,16 +615,15 @@ def cspan_doc(doc, out_root):
             n_sup_strict += n_sup_blk_strict
             n_sup_blk = len(SUP_ANY.findall(t))
             n_sup += n_sup_blk
-            n_bare += len(BARE_NUM.findall(t))
+            n_bare_blk = len(BARE_NUM.findall(t))
+            n_bare += n_bare_blk
             n_lit += len(LIT_NUM.findall(t))
-            # _author_block 的入参必须是 **本块的 SUP_STRICT 计数**（与原 SUP_LOOSE 等价）：
-            # ① 换成 SUP_ANY 会把含多个 unicode 上标(¹⁰)的正文块误判成作者块；
-            # ② 传累计值会把后段任意块在累计到 2 之后全判成作者块 ——
-            #    42_103 实证：u10_1 的 `$ ^{3} $` 因此被吃掉（15→14）。
-            # expand 时用本块 SUP_ANY 计数（HTML <sup> 在 STRICT 下计数为 0，
-            # 会把「Hiroya Gotouda,<sup>1</sup> …」整块作者行当正文，00930 实证 22 条全假）；
-            # 非 expand 时仍用 strict，保证 golden 15 篇逐字节不变。
-            blocks.append((p, u, t, _author_block(t, n_sup_blk if expand_ok else n_sup_blk_strict)))
+            # _author_block 入参：上标用**本块** SUP_ANY 计数（HTML <sup> 在 STRICT 下
+            # 计 0，会把「Hiroya Gotouda,<sup>1</sup> …」整块作者行当正文，00930 实证
+            # 22 条全假）；裸编号也计入（`氏名1) 氏名1,2)` 形态，见守卫①）。
+            # 注意必须传本块计数、不能传累计值：42_103 实证传累计值会把后段任意块
+            # 在累计到 2 之后全判成作者块（`$ ^{3} $` 被吃掉，15→14）。
+            blocks.append((p, u, t, n_sup_blk, n_bare_blk, n_sup_blk_strict))
     # 数字式开启 = (方括号 + 上标)候选足够多, 且超过脚注引用数
     numeric_on = (n_num + n_sup) >= NUMERIC_CITE_MIN and (n_num + n_sup) > n_fn
     # 2026-12-01[JP-CITE-BLOCK] 上标型单独开闸(工单 §4.2「挑占比最高的一类先做」)。
@@ -565,126 +642,158 @@ def cspan_doc(doc, out_root):
     # ridx.max_num 是本篇文献表最大编号，>=3 即「至少 3 条编号条目」；n_fn>0 说明脚注
     # 另有编号体系，混用会灌噪声，故一并排除。
     num_tail_ok = (ridx.max_num >= 3) and not n_fn
-    # 扩展形态总闸：**只有原本 citation_spans 为空的篇**才启用（expand_ok），
-    # 且文末编号条目 >=3。已抽到的篇走原 SU P_STRICT 路径，产物不变。
-    new_on = expand_ok and num_tail_ok
-    sup_use = SUP_ANY if expand_ok else SUP_STRICT
     ambiguous = (not numeric_on) and (not sup_on) and (not num_on) and (n_num + n_sup) > 0
-    spans = []
-    for p, u, t, author_blk in blocks:
-        for sent in _sentences(t):
-            # 公式句整句跳过: 里面的 ^{n} 是数学指数, 不是引文(见 _MATH_SENT)
-            math_sent = bool(_MATH_SENT.search(sent))
-            hits = []
-            for kind, rx in _SENT_CITE:
-                if kind == "numeric" and not (numeric_on or num_on):
-                    continue   # 方括号闸门: 见上 num_on 注释
-                if kind == "superscript":
-                    if not (numeric_on or sup_on or new_on):
-                        continue   # 上标闸门: 原形态看 sup_on, 扩展形态看 new_on
-                    rx = sup_use     # 双空篇用 SUP_ANY, 其余用 SUP_STRICT（产物不变）
-                if kind in _NEW_KINDS and not new_on:
-                    continue   # 裸编号/[注N] 只在双空篇 + 文末编号>=3 时收
-                for m in rx.finditer(sent):
-                    if kind == "superscript" and not _sup_unit_guard(m):
-                        continue   # km² / m³ / 10⁵ 这类单位/幂次上标不收
-                    hits.append((m.start(), m.end(), kind, m))
-            hits.extend(_paren_hits(sent))
-            hits.sort(key=lambda x: x[0])
-            last_end = -1
-            for s0, e0, kind, m in hits:
-                previous_end = last_end
-                if s0 < last_end:
-                    continue   # 重叠去重(取先出现者)
-                last_end = e0
-                authors, year, best, ncand = None, None, None, 0
-                if kind == "narrative":
-                    name = m.group(1)
-                    year = m.group(2).strip(u"()（）")[:5]
-                    if not _year_ok(year):
-                        continue
-                    reverse = _narrative_reverse(sent, m, ridx)
-                    if reverse:
-                        s0, name = reverse
-                        if s0 < previous_end:
-                            continue
-                        if not _narr_name_ok(name):
-                            continue
-                    elif not _author_ok(name):
-                        continue   # 无回链时按括注口径过滤 al./例如 等碎片
-                    authors = [name]
-                    best, ncand, ma, my = ridx.link_ay(name, year, p + 1)
-                    conf = "exact" if (best and ma and my and best in
-                                       [r for r in ridx.rows if _author_matches(name, r) and r["y4"] == year[:4]]) \
-                        else ("partial" if (best and (ma or my)) else "unlinked")
-                elif kind == "parenthetical":
-                    author_tok, year = m
-                    authors = [author_tok]
-                    best, ncand, ma, my = ridx.link_ay(author_tok, year, p + 1)
-                    conf = "exact" if (best and ma and my and best["y4"] == year[:4]
-                                       and _author_matches(author_tok, best)) \
-                        else ("partial" if (best and (ma or my)) else "unlinked")
-                else:
-                    # numeric([n]) / superscript(^{n,m}) / supvariant(HTML·括号·Unicode) /
-                    # bare(行内裸 1)) / lit([注N]·文献N)): 逐数字生成独立 span
-                    if math_sent and kind == "superscript":
-                        continue   # 公式里的 ^{2} 是指数
-                    if kind == "superscript" and author_blk:
-                        continue   # 作者机构上标, 不是引文(见 _ORG_TXT)
-                    if not ridx.max_num:
-                        continue   # 文献表无编号 → 数字/上标无可对号目标(不出 unlinked 噪声)
+
+    def _extract(extended):
+        """extended=False 走原路径（SUP_STRICT + 原 _author_block + 无新守卫）：
+        产物与改造前逐字节一致，已有引文的篇不被改动。
+        extended=True 才启用六形态 SUP_ANY、裸编号/[注N] 与三道守卫。
+        走不走扩展路径**只看本次严格路径的产物是否为空**，不读 metadata 历史。"""
+        new_on = extended and num_tail_ok
+        sup_use = SUP_ANY if extended else SUP_STRICT
+        out = []
+        for p, u, t, n_sup_any, n_bare_blk, n_sup_str in blocks:
+            author_blk = (_author_block(t, n_sup_any, n_bare_blk, True) if extended
+                          else _author_block(t, n_sup_str, 0, False))
+            for sent in _sentences(t):
+                # 公式句整句跳过: 里面的 ^{n} 是数学指数, 不是引文(见 _MATH_SENT)
+                math_sent = bool(_MATH_SENT.search(sent))
+                hits = []
+                for kind, rx in _SENT_CITE:
+                    if kind == "numeric" and not (numeric_on or num_on):
+                        continue   # 方括号闸门: 见上 num_on 注释
                     if kind == "superscript":
-                        nums = (_sup_nums(m) if expand_ok
-                                else [int(x) for x in re.findall(r"\d+", m.group(1) or u"")])
+                        if not (numeric_on or sup_on or new_on):
+                            continue   # 上标闸门: 原形态看 sup_on, 扩展形态看 new_on
+                        rx = sup_use     # 双空篇用 SUP_ANY, 其余用 SUP_STRICT（产物不变）
+                    if kind in _NEW_KINDS and not new_on:
+                        continue   # 裸编号/[注N] 只在双空篇 + 文末编号>=3 时收
+                    for m in rx.finditer(sent):
+                        if kind == "superscript" and not _sup_unit_guard(m):
+                            continue   # km² / m³ / 10⁵ 这类单位/幂次上标不收
+                        if extended and _FIG_TAB.search(sent[:m.start()]):
+                            continue   # 守卫③: 図2) 表3) Fig. 2 Photo. 1 式(3) 是图/表/式号
+                        hits.append((m.start(), m.end(), kind, m))
+                hits.extend(_paren_hits(sent))
+                # 守卫②: 枚举（仅扩展路径）。只在「清单式枚举」时整句丢弃裸编号，
+                # 判据见 _is_enumeration（从 1 连续 + 每项后接分隔符）；真实引文簇
+                # （`もの21)の他`、`<sup>1）2）3）</sup>`）保留。行首裸编号是清单项符号
+                # （「1) 目的」），一律不收。
+                if extended:
+                    bars = [h for h in hits if h[2] == "bare"]
+                    if _is_enumeration(sent, bars):
+                        hits = [h for h in hits if h[2] != "bare"]
                     else:
-                        grp = m.group(1)
-                        if grp is None:
-                            grp = next((g for g in m.groups() if g), u"")
-                        grp = u"".join(_SUP_FW.get(c, c) for c in grp)
-                        nums = [int(x) for x in re.findall(r"\d+", grp)]
-                    if not nums:
-                        continue
-                    if kind in (u"superscript", u"bare") and len(nums) > 1:
-                        # 多数字上标: 逐数字定位 offset(在 m 覆盖范围内找数字位置)
-                        base = m.start()
-                        for ni in nums:
-                            ds = m.group(0).find(str(ni))
-                            if ds < 0:
+                        hits = [h for h in hits
+                                if not (h[2] == "bare" and (
+                                    _at_line_start(sent, h[0]) or
+                                    # 分类/步骤标签：`カテゴリ 1)` `Step 2)` —— 单条即判，
+                                    # 不要求同句 ≥3（00699 实证：三档标签被换行切成三句）
+                                    _ENUM_LEAD.search(sent[:h[0]])))]
+                hits.sort(key=lambda x: x[0])
+                last_end = -1
+                for s0, e0, kind, m in hits:
+                    previous_end = last_end
+                    if s0 < last_end:
+                        continue   # 重叠去重(取先出现者)
+                    last_end = e0
+                    authors, year, best, ncand = None, None, None, 0
+                    if kind == "narrative":
+                        name = m.group(1)
+                        year = m.group(2).strip(u"()（）")[:5]
+                        if not _year_ok(year):
+                            continue
+                        reverse = _narrative_reverse(sent, m, ridx)
+                        if reverse:
+                            s0, name = reverse
+                            if s0 < previous_end:
                                 continue
-                            n0 = ni
-                            if ridx.max_num and n0 > ridx.max_num:
+                            if not _narr_name_ok(name):
                                 continue
-                            year, authors = None, None
-                            best, ncand = ridx.link_num(n0, p + 1)
-                            conf = "exact" if best else "unlinked"
-                            s_off, e_off = base + ds, base + ds + len(str(ni))
-                            spans.append({
-                                "page": p + 1, "uid": u["uid"], "kind": kind,
-                                "sentence": sent, "raw": sent,
-                                "citation_text": sent[s_off:e_off], "offset": [s_off, e_off],
-                                "authors": authors, "year": year,
-                                "linked_refs": ([{"index": best["index"], "num": best["num"],
-                                                  "uid": best["uid"]}] if best else []),
-                                "n_candidates": ncand, "confidence": conf,
-                            })
-                        continue
-                    n0 = int(nums[0]) if nums else None
-                    if n0 is None:
-                        continue
-                    if ridx.max_num and n0 > ridx.max_num:
-                        continue   # 超文献表编号上限
-                    year, authors = None, None
-                    best, ncand = ridx.link_num(n0, p + 1)
-                    conf = "exact" if best else "unlinked"
-                spans.append({
-                    "page": p + 1, "uid": u["uid"], "kind": kind,
-                    "sentence": sent, "raw": sent,
-                    "citation_text": sent[s0:e0], "offset": [s0, e0],
-                    "authors": authors, "year": year,
-                    "linked_refs": ([{"index": best["index"], "num": best["num"],
-                                      "uid": best["uid"]}] if best else []),
-                    "n_candidates": ncand, "confidence": conf,
-                })
+                        elif not _author_ok(name):
+                            continue   # 无回链时按括注口径过滤 al./例如 等碎片
+                        authors = [name]
+                        best, ncand, ma, my = ridx.link_ay(name, year, p + 1)
+                        conf = "exact" if (best and ma and my and best in
+                                           [r for r in ridx.rows if _author_matches(name, r) and r["y4"] == year[:4]]) \
+                            else ("partial" if (best and (ma or my)) else "unlinked")
+                    elif kind == "parenthetical":
+                        author_tok, year = m
+                        authors = [author_tok]
+                        best, ncand, ma, my = ridx.link_ay(author_tok, year, p + 1)
+                        conf = "exact" if (best and ma and my and best["y4"] == year[:4]
+                                           and _author_matches(author_tok, best)) \
+                            else ("partial" if (best and (ma or my)) else "unlinked")
+                    else:
+                        # numeric([n]) / superscript(^{n,m}) / supvariant(HTML·括号·Unicode) /
+                        # bare(行内裸 1)) / lit([注N]·文献N)): 逐数字生成独立 span
+                        if math_sent and kind == "superscript":
+                            continue   # 公式里的 ^{2} 是指数
+                        if kind == "superscript" and author_blk:
+                            continue   # 作者机构上标, 不是引文(见 _ORG_TXT)
+                        if not ridx.max_num:
+                            continue   # 文献表无编号 → 数字/上标无可对号目标(不出 unlinked 噪声)
+                        if kind == "superscript":
+                            # SUP_ANY 有命名组(s_html/s_tex/s_uni)；严格路径走 SUP_STRICT，
+                            # 只有 group(1)，必须直接取数字（用 _sup_nums 会因无命名组返回 []）。
+                            nums = _sup_nums(m) if extended else [
+                                int(x) for x in re.findall(r"\d+", m.group(1) or u"")]
+                        else:
+                            grp = m.group(1)
+                            if grp is None:
+                                grp = next((g for g in m.groups() if g), u"")
+                            grp = u"".join(_SUP_FW.get(c, c) for c in grp)
+                            nums = [int(x) for x in re.findall(r"\d+", grp)]
+                        if not nums:
+                            continue
+                        if kind in (u"superscript", u"bare") and len(nums) > 1:
+                            # 多数字上标: 逐数字定位 offset(在 m 覆盖范围内找数字位置)
+                            base = m.start()
+                            for ni in nums:
+                                ds = m.group(0).find(str(ni))
+                                if ds < 0:
+                                    continue
+                                n0 = ni
+                                if ridx.max_num and n0 > ridx.max_num:
+                                    continue
+                                year, authors = None, None
+                                best, ncand = ridx.link_num(n0, p + 1)
+                                conf = "exact" if best else "unlinked"
+                                s_off, e_off = base + ds, base + ds + len(str(ni))
+                                out.append({
+                                    "page": p + 1, "uid": u["uid"], "kind": kind,
+                                    "sentence": sent, "raw": sent,
+                                    "citation_text": sent[s_off:e_off], "offset": [s_off, e_off],
+                                    "authors": authors, "year": year,
+                                    "linked_refs": ([{"index": best["index"], "num": best["num"],
+                                                      "uid": best["uid"]}] if best else []),
+                                    "n_candidates": ncand, "confidence": conf,
+                                })
+                            continue
+                        n0 = int(nums[0]) if nums else None
+                        if n0 is None:
+                            continue
+                        if ridx.max_num and n0 > ridx.max_num:
+                            continue   # 超文献表编号上限
+                        year, authors = None, None
+                        best, ncand = ridx.link_num(n0, p + 1)
+                        conf = "exact" if best else "unlinked"
+                    out.append({
+                        "page": p + 1, "uid": u["uid"], "kind": kind,
+                        "sentence": sent, "raw": sent,
+                        "citation_text": sent[s0:e0], "offset": [s0, e0],
+                        "authors": authors, "year": year,
+                        "linked_refs": ([{"index": best["index"], "num": best["num"],
+                                          "uid": best["uid"]}] if best else []),
+                        "n_candidates": ncand, "confidence": conf,
+                    })
+        return out
+
+    spans = _extract(False)
+    if not spans and num_tail_ok:
+        # 严格路径为空 → 从零跑扩展路径（判据只看本次产物，与历史 metadata 无关）
+        spans = _extract(True)
+
     meta["citation_spans"] = spans
     meta["generated"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     io.open(meta_fp, "w", encoding="utf-8").write(json.dumps(meta, ensure_ascii=False, indent=1))
@@ -697,8 +806,8 @@ def cspan_doc(doc, out_root):
                      "max_num": ridx.max_num},
         "kind_dist": dict(collections.Counter(s["kind"] for s in spans)),
         "conf_dist": dict(collections.Counter(s["confidence"] for s in spans)),
-        "cross_page_blocks": sum(1 for _, u, _, _ in blocks
-                                 if (u.get("cross_page") or {}).get("spans")),
+        "cross_page_blocks": sum(1 for b in blocks
+                                 if (b[1].get("cross_page") or {}).get("spans")),
     }
     audit = load_audit(doc_dir)
     audit["cspan"] = cval
