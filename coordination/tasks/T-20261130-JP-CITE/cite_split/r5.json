@@ -1,0 +1,112 @@
+[
+ {
+  "doc": "02127_shasetaikai_2004.1_0_2004.1_273",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {
+   "page": 3,
+   "uid": "u2_7",
+   "quote": "1 作業あたりの電力消費量については、文献  ^{2)} で検討しており、機器の電力消費量と使用時間との相関が高い"
+  },
+  "notes": "上标数字 2 处：「文献  ^{2)}」（p3 u2_7）与「文献 $ ^{2} $では」（p4 u3_11），均指向文末【参考文献】1)2) 两条。无 [n]、无作者-年份。SUP 规则只认裸 ^{N}，此处带「文献」前缀且括号内含「)」，两条均未接住。"
+ },
+ {
+  "doc": "00149_jsmemecjo_V.01.1_0_V.01.1_79",
+  "zone": "A",
+  "category": "no_citation",
+  "evidence": {
+   "page": 2,
+   "uid": "u1_20",
+   "quote": "1) 丸山忠司、西村恭 TANSO [No. 152] 98-105 1992"
+  },
+  "notes": "正文零标记：无 [n]、无 ^{n}、无 <sup> 上标引文、无作者-年份。文末「5.参考文献」仅 1 条（1) 丸山…），正文从未回指。文中 (1) 为式(1) 公式编号，不是引证。"
+ },
+ {
+  "doc": "00545_lsj1973_29_Supplement_29_Supplement_141",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {
+   "page": 2,
+   "uid": "u1_3",
+   "quote": "媒質中におけるレーザー誘起複屈折を利用したフェムト秒偏光画像化法を用いて、媒質中に集光された高強度パルスの画像化を試みた[1]"
+  },
+  "notes": "講演予稿集合订本（多篇）：p2 用 [1][2] 并配 [1][2] 参考文献，p3 用 ^{1)} ^{2)} 并配 1)2) 参考文献，p5/p10 亦为编号文献表，另有 (1) 式列举。混合形态但主导为「编号→文末文献表」，共约 4 处正文编号。"
+ },
+ {
+  "doc": "01808_jime_55_4_55_504",
+  "zone": "A",
+  "category": "no_citation",
+  "evidence": {
+   "page": 4,
+   "uid": "u3_8",
+   "quote": "1) Comparison of measured torsional stress and excitation for steady state"
+  },
+  "notes": "正文零标记，全文 4 页无任何 [n]/上标/作者-年份。文末「参考文献」仅 1 条（1) 山田淳司, Torsional Vibration Symposium 2017），正文未回指；(表1)(表2)(図1) 均为图表引用。"
+ },
+ {
+  "doc": "2014_0_2014_542",
+  "zone": "A",
+  "category": "paren_year",
+  "evidence": {
+   "page": 1,
+   "uid": "u0_1",
+   "quote": "断層沿いには，左雁行配列する褶曲が分布する（青矢他，2013）"
+  },
+  "notes": "作者+括号年份约 7 处：（青矢他，2013）×3、（竹下，1993）、（Miyata et. al.，1980）、（愛媛県，2000）、(柴田他,1989)、Kubota and Takeshita（2008）。特征：全角括号内用全角逗号「，」分隔作者与年份、年份后无「a/b」后缀，文末为「引用文献」非编号表。"
+ },
+ {
+  "doc": "2015.2_0_2015.2_2972",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {
+   "page": 1,
+   "uid": "u0_4",
+   "quote": "Theoretical [1] and experimental [2] studies have shown that all the metal"
+  },
+  "notes": "单页予稿：正文 [1][2] 两处、References 3 条（[1][2][3]），第 3 条未被正文引用。纯方括号编号指向文末文献表，无脚注区、无作者-年份。"
+ },
+ {
+  "doc": "01653_nishiseisai_73_1_73_128",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {
+   "page": 2,
+   "uid": "u1_2",
+   "quote": "Pieracci ら<sup>9）</sup>は肋骨骨折患者の手術タイミングに注目し"
+  },
+  "notes": "上标数字 8 处：7 处以 HTML 标签+全角「）」承载（<sup>4）7）10）</sup>、<sup>2）3）6）</sup>、<sup>2－4）6）7）10）</sup>、Averyら<sup>1）</sup> 等），1 处为 LaTeX $ ^{8} $；文末文献表 1)～9)。SUP 规则只匹配 ^{N}，HTML 上标形态全部未接住。"
+ },
+ {
+  "doc": "02305_jiban_JGS39_0_JGS39_0_715",
+  "zone": "A",
+  "category": "rule_gap",
+  "evidence": {
+   "page": 1,
+   "uid": "u0_9",
+   "quote": "解析は、地盤、改良柱とも弾塑性体2)でモデル化し、底面固定"
+  },
+  "notes": "主导为行内裸「N)」：2)（弾塑性体2)、p1 u0_9）、3)（小さくなる3)ことから，同块）2 处，均实指文末文献表 2) Prevost 塑性論、3) 山田ら三次元解析；另有「文献(1)を参照」（u0_8，文献+圆括号数字）1 处、上标 $ ^{1} $（u0_6）1 处。三类规则只认 ^{N}/[n]/(作者,年)，裸 N)、文献(n) 均漏；同块 1)基本ケース/2)摩擦低減 为列举编号，不得计引文。"
+ },
+ {
+  "doc": "01724_jjscc_46_1_46_1_12",
+  "zone": "A",
+  "category": "numeric_footnote",
+  "evidence": {
+   "page": 1,
+   "uid": "u0_10",
+   "quote": "2005 年版乳癌診療ガイドライン<sup>1）</sup>では，N0 乳癌への SLN 生検による腋窩郭清省略は推奨グレード B とされ"
+  },
+  "notes": "上标数字 9 处：8 组 HTML <sup>（<sup>1）</sup>、<sup>2</sup>～<sup>6）</sup>、<sup>7）</sup>、<sup>4,8～11）</sup>、<sup>10）</sup>、<sup>12）</sup>）+ 1 处行内裸「7),」（p2 u1_6）；文末文献表 1)～12)。上标区间写法「2～6）」「4,8～11）」为连写区间，SUP 规则不支持区间与 HTML 标签。"
+ },
+ {
+  "doc": "02325_jcsir_2013_0_2013_163",
+  "zone": "A",
+  "category": "paren_year",
+  "evidence": {
+   "page": 1,
+   "uid": "u0_9",
+   "quote": "2009 年以降はカナダ沿岸警備隊”ルイ Sサンローラン”によって行われた（Shirasawa et al, 2008）"
+  },
+  "notes": "全篇仅 1 处正文引证，形态为作者+全角括号年份（Shirasawa et al, 2008）；文末「参考文献」1 条（1) Shirasawa…），正文未用该编号。上标 $ ^{1} $ $ ^{2} $ $ ^{3} $ 仅为作者所属机构标记，不得计引文。"
+ }
+]
