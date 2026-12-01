@@ -3,7 +3,7 @@
  "title": "正文/摘要边界: 修 references 有而 body 空(24 篇归因 B6+C13), 打通引文可抽取的前置",
  "priority": "P1",
  "owner": "workbuddy",
- "status": "review",
+ "status": "done",
  "depends_on": [
   "T-20261130-JP-CITE"
  ],
@@ -40,6 +40,6 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-01T15:55:00+08:00",
- "updated_at": "2026-12-01T16:52:00+08:00",
- "notes": "来源: T-20261130-JP-CITE 阶段2 的 body0_cause.md(24 篇: A5/B6/C13, B+C=19 篇修复点在 abs.py/entity.py, 不在 CITE 白名单)。CITE 已给出 4 个 patch 说明。与 CITE 收尾分开做: CITE 先回滚误报回刷并移除 expand_ok 历史依赖, 再开本任务, 避免同一时刻两个 out/ 写者。\n2026-12-01 16:52 Integrator 复审 approve: body 19/24 修复, 摘要重复 16->0, 测试 456 OK; 原 <=35% 前提被实证否定(cspan 读 unified 不读 body), 指标转 T-20261203-JP-CITE-RECALL。allowed_files 补 coordination/eval/。"
+ "updated_at": "2026-12-01T16:58:00+08:00",
+ "notes": "来源: T-20261130-JP-CITE 阶段2 的 body0_cause.md(24 篇: A5/B6/C13, B+C=19 篇修复点在 abs.py/entity.py, 不在 CITE 白名单)。CITE 已给出 4 个 patch 说明。与 CITE 收尾分开做: CITE 先回滚误报回刷并移除 expand_ok 历史依赖, 再开本任务, 避免同一时刻两个 out/ 写者。\n2026-12-01 16:52 Integrator 复审 approve: body 19/24 修复, 摘要重复 16->0, 测试 456 OK; 原 <=35% 前提被实证否定(cspan 读 unified 不读 body), 指标转 T-20261203-JP-CITE-RECALL。allowed_files 补 coordination/eval/。\n2026-12-01 16:58 合入 main(ab7f4cf), tag jp-bodystart-20261201; 任务 done。"
 }

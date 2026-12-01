@@ -1,0 +1,15 @@
+{
+ "task": "T-20261202-JP-BODYSTART",
+ "merge_commit": "ab7f4cf",
+ "merged_into": "main",
+ "main_before": "b88147c",
+ "integration_branch": "agent/deepseek/T-20261202-JP-BODYSTART-INTEG",
+ "source_branch": "agent/workbuddy/T-20261202-JP-BODYSTART",
+ "source_head": "48f20f7",
+ "review": "coordination/reviews/T-20261202-JP-BODYSTART.json (approve)",
+ "merge_check": "MERGE CHECK OK; test_pipeline 137 OK; 5 files",
+ "result": "body 非空 2146->2165; 24 篇 abstract 重复 16->0; 双空 946/2270=41.67% 不变(cspan 不读 body)",
+ "tag": "jp-bodystart-20261201",
+ "merged_at": "2026-12-01T16:58:00+08:00",
+ "notes": "<=35% 前提被实证否定, 指标转 T-20261203-JP-CITE-RECALL(阶段0 只读评估)"
+}
