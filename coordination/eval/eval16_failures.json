@@ -1,0 +1,5485 @@
+{
+ "作者": {
+  "counts": {
+   "fn": 47,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 47,
+   "fp": 4
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+    "gold_brief": "松下哲也",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+    "gold_brief": "金 江玟 | 反保 衆志 | 柴田 肇",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00095_scej_2007f_0_2007f_0_873",
+    "gold_brief": "井上義之 | 小川武人 | 酒井 清孝",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00099_japannctam_66_0_66_157",
+    "gold_brief": "門脇 廉 | 王 艺超 | 井上 卓見",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00150_circj_82_2_82_CJ-66-0148",
+    "gold_brief": "Toyoaki Murohara",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+    "gold_brief": "杉本 光浩 | 福泉 靖史 | 島内 智毅",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00165_jjsre_32_5_32_KJ00006628872",
+    "gold_brief": "森田純二",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00173_jjscc_58_2_58_87",
+    "gold_brief": "神原 雅巳 | 野田 大孝 | 増田 一吉",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00528_ssi_4_1_4_1",
+    "gold_brief": "後藤 晶",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00560_jspehss_70_0_70_178_2",
+    "gold_brief": "山田 浩貴 | 進矢 正宏",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00809_materia1994_41_10_41_10_668",
+    "gold_brief": "箕島 弘二 | 駒井 謙治郎",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00813_fstr_13_4_13_4_418",
+    "gold_brief": "Anuradha BHADRA | Yuko OOTAKE | Tomoko YAMAGUCHI",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+    "gold_brief": "国吉 実 | 村上 次雄 | 溝田 忠人",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00831_jasmin_2011f_0_2011f_0_26",
+    "gold_brief": "藤原 哲郎 | 村澤 隼人",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00837_jjsps_45_3_45_KJ00005746292",
+    "gold_brief": "荒井洋志 | 田浦康明 | 岡本光正",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00847_rtriqr_59_4_59_293",
+    "gold_brief": "Takenori YONEZU | Ken WATANABE | Takashi SASAKAWA",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00850_tits_26_1_26_1_3",
+    "gold_brief": "窪川かおる",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00864_jjapbot_88_2_88_88_2_10429",
+    "gold_brief": "金井弘夫",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00873_jpnjurol_102_2_102_KJ00007186935",
+    "gold_brief": "Robert C. Flanigan | Datta G. Wagle",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01207_jact_7_3_7_3_327",
+    "gold_brief": "Masaki Maeda | Dae Eon Kang",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01233_worksrev_4_3_4_1",
+    "gold_brief": "德永 英子",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01235_arerugi_58_8-9_58_KJ00006529919",
+    "gold_brief": "松永佳世子 | 千葉貴人 | 古江増隆",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+    "gold_brief": "Yoshimichi Sai | Takuya Chishu | Makiko Koase",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01510_jaibs_14_2_14_1",
+    "gold_brief": "藤田 正孝",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "gold_brief": "朱 碧蘭 | 古谷 雅理 | 中川 正樹",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+    "gold_brief": "守屋雅隆 | 新夕智啓 | 河原木槙二",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+    "gold_brief": "上内哲男 | 富樫早美 | 小松泰喜",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01681_jsmemsd_2011_0_2011_35",
+    "gold_brief": "大橋 功 | 西岡 靖之",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "大橋 鉄也 | 澤田 恒 | 佐藤 宗治",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02153_sci_SCI25_0_SCI25_800",
+    "gold_brief": "広辺恒 | 日高浩一",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02156_jjsre_23_3_23_KJ00001999161",
+    "gold_brief": "西尾 渉 | 松岡 英仁 | 阪本 俊彦",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+    "gold_brief": "喜古 典雄 | 下川 泰輔 | 河野 駿平",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02184_ieiej_25_11_25_866",
+    "gold_brief": "林 英人",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02217_agcjchikyukagaku_73_1_73_15",
+    "gold_brief": "佐藤ひかる | 宮地良典 | 平社定夫",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02254_jls_44_2_44_2_90",
+    "gold_brief": "高谷精二 | 鈴木恵三",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+    "gold_brief": "田中 基貴 | 近藤 和真 | 増田 花乃",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "10",
+    "gold_brief": "渡部鮎美",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "29_0_29_91",
+    "gold_brief": "新垣 和 | 鈴木 健 | 川越 清樹",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "31_1_31_KJ00009201115",
+    "gold_brief": "宮本 京子 | 吉本 圭一",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "40_Supplement1_40_Supplement1_103",
+    "gold_brief": "村松 俊夫",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00340_ieejeiss_123_3_123_3_623",
+    "gold_brief": "Kei Eguchi | Toru Tabata | Hongbing Zhu",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "gold_brief": "牛山素行",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00458_jfeskouen_138_0_138_103",
+    "gold_brief": "城澤広幸 | 大笹憲一 | 成田敏夫",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00938_amjsp_2011s_0_2011s_0_128",
+    "gold_brief": "大森みさき",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "gold_brief": "中島 淳 | 橋口康之 | 田中智佳子",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01162_ikakikaigaku_75_10_75_KJ00003953671",
+    "gold_brief": "森 信洋 | 近藤 敏哉 | 赤穂 靖貴",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01404_pjab_86_8_86_8_769",
+    "gold_brief": "Yoshibumi TOMODA",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00057_jjca1963_43_2_43_2_AP3",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "凡例",
+    "zone": "A"
+   },
+   {
+    "doc": "00579_sabo_75_1_75_Pict01_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "様子",
+    "zone": "A"
+   },
+   {
+    "doc": "01171_butsuri_68_5_68_KJ00008685941",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "行事予定 | 顕彰 賞状",
+    "zone": "A"
+   },
+   {
+    "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "画像処理",
+    "zone": "B"
+   }
+  ]
+ },
+ "关键词": {
+  "counts": {
+   "fn": 115,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 115,
+   "fp": 0
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00006_jasvet_33_1_33_17",
+    "gold_brief": "Cognitive Load, Cognitive Strategies, Expertise Reversal, Skill competition, and conducting skills",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00011_jacc_51_0_51_0_133",
+    "gold_brief": "Electroencephalogram analysis, subspace identification, sleep electroencephalogram, sleep diagnosis, EEG generating mode",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00038_tjem_208_3_208_3_261",
+    "gold_brief": "matrix metalloproteinase-9 | tumor necrosis factor α | C-reactive protein",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00052_jsmeiip_2001_0_2001_169",
+    "gold_brief": "Contact Problem | Micro-slip | Boundary-Element Method",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00066_internalmedicine_56_21_56_8968-17",
+    "gold_brief": "botulism | botulinum toxin A | Takotsubo syndrome",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00068_bpb_43_10_43_b20-00050",
+    "gold_brief": "propofol | caspase-1 | caspase-6",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+    "gold_brief": "Mental model | Individual differences | Usability",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+    "gold_brief": "Conductive Lapping Tape, Electro-abrasive Polishing, Polishing Characteristics, Pure titanium",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00102_jes_13_3_13_3_93",
+    "gold_brief": "Australian stringhalt, baclofen, electromyography, exercise, phenytoin",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00106_ajhs_6_0_6_59",
+    "gold_brief": "特別支援教育, 病弱児, 自立活動, HRQOL",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+    "gold_brief": "Soft actuator, Pneumatic walker, One-way valve",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00132_jappstat1971_33_1_33_1_51",
+    "gold_brief": "information criterion, local linear fitting, optimization, scedastic smoothing",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00133_dentalradiology_48_4_48_4_61",
+    "gold_brief": "CBCT (cone beam CT), Dental CT, Effective dose / コーンビーム CT, 歯科用 CT, 実効線量",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00138_jjsai_23_3_23_404",
+    "gold_brief": "biocomputing, bio-inspired computing, evolutionary computing, genetic algorithm, DNA computing, DNA nanotechnology, self",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00139_analsci_32_1_32_79",
+    "gold_brief": "Microfluidics, nanofluidics, nanostructure, Laplace valve, hydrophobic surface",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+    "gold_brief": "Nanostripe structure, Solid lubrication, Vacuum, Wear, Transfer film, Au, Ag, Cr, Mechanical polishing",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00173_jjscc_58_2_58_87",
+    "gold_brief": "Cerebrospinal fluid | Cytology | Acute promyelocytic leukemia",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00198_jhej_70_2_70_68",
+    "gold_brief": "Black Rice 黒米 | Processed Black Rice 黒米加工品 | Radical Scavenging Activity ラジカル捕捉活性",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00201_matertrans_53_7_53_M2012059",
+    "gold_brief": "chrysotile | carbon dioxide | carbonation",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00206_bpb_25_8_25_8_970",
+    "gold_brief": "glutathione transferase | tumor marker | transcription factor",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00211_jstroke_44_5_44_10993",
+    "gold_brief": "medullary infarction | cervical spinal cord infarction | vertebral artery occlusion",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00214_jjrt_66_11_66_11_1485",
+    "gold_brief": "reliability | inter-observer variability | diagnosis",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00222_ajg_2018s_0_2018s_000028",
+    "gold_brief": "噴火警戒範囲 | 災害危険区域 | 持続的な利用",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00228_sanjigen_12_0_12_181",
+    "gold_brief": "三次元 CG | 矯正歯科 | インタ-フェ-ス",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+    "gold_brief": "NOMA | random access | multi-packet reception",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00478_toxpt_52.1_0_52.1_IL-1",
+    "gold_brief": "toxicology | Malaysia | emerging pollutants",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00492_circj_73_8_73_CJ-08-1146",
+    "gold_brief": "Acute coronary syndrome | Directional coronary atherectomy | Immune system",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00530_jtsjs_133_0_133_43",
+    "gold_brief": "「納得」の概念 「納得の属性」 自分の考えの形成・拡充・深化",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00535_irdr_12_4_12_2023.01086",
+    "gold_brief": "rare diseases, China, disease list, health policy, definition",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00536_let_57_0_57_1",
+    "gold_brief": "shallow/perceptual processing | levels of cognition/processing | affective input enhancement",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00548_jjloa2008_2008_19_2008_19_28",
+    "gold_brief": "STb light lingual system, Bite control, anchorage control, Micro-screw,",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00563_ibk_66_3_66_1115",
+    "gold_brief": "Candrakīrti, Madhyamakāvatārabhāṣya, Dhāraṇīśvararājaparipṛcchā, Subitism, Buddha stage, 32 Tathāgata acts, Ratnagotravi",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00574_jjpm_51_10_51_KJ00007475749",
+    "gold_brief": "baPWV, 状態不安, 高齢者, 女性, 高血圧",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+    "gold_brief": "Optimization | Transmission system | Multi-objectives",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00600_cha1953_2004_97_2004_97_1",
+    "gold_brief": "steamed tamaryokucha | nitrogen fertilization amounts | steam levels",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00606_jsmeted_2005_0_2005_53",
+    "gold_brief": "heat recovery | DPF | PM",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00612_aijjse_68B_0_68B_207",
+    "gold_brief": "鉄筋コンクリートシェル | 耐荷力 | HPシェル",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00621_ijat_15_5_15_581",
+    "gold_brief": "industrial robot | robot calibration | machine learning",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00623_ihj_59_6_59_17-563",
+    "gold_brief": "Interatrial communication | Left ventricular dysfunction | Coronary artery revascularization",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00789_jscejoe_68_2_68_I_1291",
+    "gold_brief": "wave | maritime structure | breakwater",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00805_jecho_5_4_5_4_93",
+    "gold_brief": "Myocardial contrast echocardiography | Myocardial arterioles | Myocardial blood flow",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00809_materia1994_41_10_41_10_668",
+    "gold_brief": "micro machine | micro electro mechanical system | micromaterial",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00813_fstr_13_4_13_4_418",
+    "gold_brief": "radical-scavenging activity | fish | protein",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+    "gold_brief": "Water | Hydrated Salts | Fractional Determination",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00826_jsaeronbun_45_6_45_20144785",
+    "gold_brief": "heat engine | compression ignition engine | numerical calculation",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00847_rtriqr_59_4_59_293",
+    "gold_brief": "superconducting Maglev | gap | magnetomotive force",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00852_bpb_34_1_34_1_135",
+    "gold_brief": "LC/MS | linear ion trap | selected reaction monitoring",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00856_jscejhe_71_4_71_164",
+    "gold_brief": "sediment transport | deposition rate | tidal flat",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00872_jsmr_39_3_39_3_47",
+    "gold_brief": "rat ileum | cyclic GMP | cyclic AMP",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00874_ajbe_3_0_3_18",
+    "gold_brief": "Curriculum | experiment and observation | pre-service teacher",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00878_ibra_1_3_1_3_31",
+    "gold_brief": "Special education | discrimination | developing countries",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00881_ijwss_19_0_19_6",
+    "gold_brief": "Sericin | UV absorption Fagara | Eri silkworm",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01169_jjspm1947_49_11_49_11_1042",
+    "gold_brief": "Aluminum alloy powder | surface oxide | magnesium",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+    "gold_brief": "Wear | Bioceramics | Partially Stabilized Zirconia",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01201_sabo_76_4_76_3",
+    "gold_brief": "coseismic landslide | estimation formula | landslide cell percentage",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+    "gold_brief": "computer-aided diagnosis (CAD) | computed tomography | coronary angiography",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01273_geosoc_115_8_115_8_423",
+    "gold_brief": "Akiyoshi Belt | central Japan | Omi area",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01274_jsaeronbun_56_5_56_20254606",
+    "gold_brief": "Vibration, noise, and ride comfort | Exterior noise/noise regulation | Low frequency noise components",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+    "gold_brief": "Hyper Hospital | home care support | Wearable Computer",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01279_kansei_12_2_12_344",
+    "gold_brief": "Visible Function | Stylish Casual | Cosmetics",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01281_fms_56_1_56_1_1",
+    "gold_brief": "Cardiomyocytes | Fibroblast | Ischemia",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01282_jsms_66_9_66_682",
+    "gold_brief": "Low Cycle Fatigue | Multiaxial Loading | Crack Mode",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01304_ijerd_3_1_3_1",
+    "gold_brief": "animal manure | mungbean residue | organic rice",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01526_jar_24_3_24_3_201",
+    "gold_brief": "Aerosol Inlet, PM_{10} Impactor, Iso-Kinetic Splitter, Fly-Ash, Collection Efficiency, Coulter Counter Method.",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01536_ihj_62_5_62_21-054",
+    "gold_brief": "Acute myocardial infarction, SOD, GSH-PX, Apoptosis",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01550_jjapbot_88_1_88_88_1_10410",
+    "gold_brief": "Desmodiastrum parviflorum, Desmodieae, Leguminosae, Myanmar, new record",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01568_jcns_25_5_25_402",
+    "gold_brief": "diffusion weighted images, diffusion tensor images, non-Gaussian diffusion images, motion proving gradient, intra-voxel ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01574_ddt_18_1_18_2023.01102",
+    "gold_brief": "laboratory diagnosis, Entamoeba histolytica, lectin intermediate subunit, fluorescence immunochromatography",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01588_joh_51_2_51_N8007",
+    "gold_brief": "Fumigants | Methyl bromide | Neurotoxicity",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01597_koron_64_7_64_7_471",
+    "gold_brief": "Poly(4-vinylphenol) | Comb-Like Complex | Hydrogen-Bond",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+    "gold_brief": "転落 | Barthel Index | HDS-R",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01681_jsmemsd_2011_0_2011_35",
+    "gold_brief": "Knowledge Acquisition | Intelligent Robot Interface | Collaborative Learning",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "elastic stress | regular and irregular shaped grains | polycrystal model",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01770_jhbl_98_0_98_1",
+    "gold_brief": "Eastern Asia | floristics | Fossombronia",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01792_sfj_54_12_54_12_840",
+    "gold_brief": "Global Warming | Home Energy Management System | Information Technology",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01819_hct_5_2_5_27",
+    "gold_brief": "Mesenchymal stromal cell | graft-versus-host disease | graft failure",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02096_chikusan_82_2_82_2_147",
+    "gold_brief": "fluctuation | pork fat | sensory evaluation",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02118_bbb_74_7_74_100078",
+    "gold_brief": "ferrochelatase | iron-removal reaction | Zn-protoporphyrin",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02133_nmc_54_1_54_oa2013-0201",
+    "gold_brief": "spinal vascular lesion | endovascular treatment",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "gold_brief": "Red Blood Cell | Deformability | Micro-Channel",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02191_jcersjsuppl_112_0_112_0_S477",
+    "gold_brief": "Samarium sulfide, Thin films, rf magnetron sputtering, Femtosecond laser",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02193_jibs2001_70_2_70_2_105",
+    "gold_brief": "Central nervous system, Bombyx mori, brain protein, lipocalin family",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02217_agcjchikyukagaku_73_1_73_15",
+    "gold_brief": "Plio-Pleistocene | unconsolidated sand | channel",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02236_dmj_44_5_44_2025-028",
+    "gold_brief": "Carbon nanohorn | Dental implant | Macrophage",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02240_jstroke_41_2_41_10626",
+    "gold_brief": "prehospital stroke scale, emergent large vessel occlusion, stroke bypass, information technology",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02242_jbr_28_1_28_29",
+    "gold_brief": "ultrasound, non-invasive assessment of biological tissue, poroelastic model of living tissues, high frequency poroelasti",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02284_eaef_9_3_9_201",
+    "gold_brief": "Cow mastitis Small parlour Electrical conductivity Statistical analysis Optimisation",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02286_jscswabun_31_1_31_1",
+    "gold_brief": "Alternating renewal process, Window-censored, Weibull distribution",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02296_bpb_44_7_44_b20-00959",
+    "gold_brief": "Astragalus polysaccharide; cisplatin; combination therapy; nasopharyngeal carcinoma cell line",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02303_jjcvs_37_2_37_2_112",
+    "gold_brief": "慢性閉塞性肺疾患 | 弓部全置換術 | 陽・陰圧体外式人工呼吸器",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02329_analsci_30_2_30_257",
+    "gold_brief": "Fluorescence, sensor, Hg2+, mesoporous silica, naphthalimide",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "35_12_35_12_737",
+    "gold_brief": "Axial Flow Pump | Flow Control | Performance Curve Instability",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "51_3+4_51_3+4_21",
+    "gold_brief": "proteome | secretome | oxidative stress",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "53_4_53_53.1412",
+    "gold_brief": "malignant melanoma | unknown primary origin | bone marrow",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "59_3-4_59_79",
+    "gold_brief": "Osaka Bay | COD concentrations | river loads",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "5_55",
+    "gold_brief": "affinity proteomics | modified aptamer | large-scale proteome researches",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00256_taesj_7_4_7_J07.054",
+    "gold_brief": "fast reactor | sodium | carbon dioxide",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00319_jsaeronbun_46_4_46_20154489",
+    "gold_brief": "vibration | noise, and ride comfort | vehicle body",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00328_aija_66_540_66_KJ00004226029",
+    "gold_brief": "Latent heat thermal storage | Building thermal storage | Phase change material",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+    "gold_brief": "proteome | secretome | oxidative stress",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00340_ieejeiss_123_3_123_3_623",
+    "gold_brief": "DC-DC converters | switched-capacitor circuits | inductor-less circuits",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00697_biophysico_16_0_16_68",
+    "gold_brief": "coupling helix | differential map | pathogenic variation",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00724_fstr_23_2_23_237",
+    "gold_brief": "pasta | surface roughness | digital camera",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+    "gold_brief": "Compressible flow | Mixing | Numerical Simulation",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00930_ijoms_19_2_19_71",
+    "gold_brief": "social dentistry, transition and distribution, dental hygienists, nurses, dental technicians",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "gold_brief": "Testudines; Geoemydidae; Chinese pond turtle; control region; DNA barcoding; conservation; alien species",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01110_apg_69_2_69_201722",
+    "gold_brief": "Gastrodia | new locality | mycoheterotroph",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01113_jnms_80_1_80_25",
+    "gold_brief": "central blood pressure | direct renin inhibitor | augmentation index",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01372_jscejsp_71_1_71_32",
+    "gold_brief": "DMAT | survival rate | limited medical resources",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01404_pjab_86_8_86_8_769",
+    "gold_brief": "gravity measurement | pendulum | Vening Meinesz",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01978_jsppe_39_1_39_39-1-03",
+    "gold_brief": "grade stage | passage rate | appearance rate",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02019_jbr_34_2_34_71",
+    "gold_brief": "fibrinogen | calcium ion | fibrin gel",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02064_jjspm_65_10_65_629",
+    "gold_brief": "nanocubes | BaTiO_{3} | dielectric nanomaterials",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02561_bbb_70_7_70_50562",
+    "gold_brief": "ingestion and swallowing disorder | elderly food | mastication disorder",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "23_3_23_404",
+    "gold_brief": "biocomputing | bio-inspired computing | evolutionary computing",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": []
+ },
+ "出版年": {
+  "counts": {
+   "fn": 22,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 22,
+   "fp": 1
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00052_jsmeiip_2001_0_2001_169",
+    "gold_brief": "2001",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00102_jes_13_3_13_3_93",
+    "gold_brief": "2002",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00106_ajhs_6_0_6_59",
+    "gold_brief": "2014",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00182_vconf_2022_0_2022_108",
+    "gold_brief": "2022",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00222_ajg_2018s_0_2018s_000028",
+    "gold_brief": "2018",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00516_jjsei_17_1_17_KJ00002152691",
+    "gold_brief": "2001",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00575_lepid_67_1_67_Cover1",
+    "gold_brief": "2016",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+    "gold_brief": "2002",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00813_fstr_13_4_13_4_418",
+    "gold_brief": "2007",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00844_grass_48_2_48_KJ00001917649",
+    "gold_brief": "2002",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00845_grass_58_1_58_KJ00008075688",
+    "gold_brief": "2012",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+    "gold_brief": "2009",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+    "gold_brief": "2003",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01279_kansei_12_2_12_344",
+    "gold_brief": "2013",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01511_jscfw_14_0_14_35",
+    "gold_brief": "2014",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01681_jsmemsd_2011_0_2011_35",
+    "gold_brief": "2011",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "2001",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "gold_brief": "2009",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02286_jscswabun_31_1_31_1",
+    "gold_brief": "2018",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00722_jssxmeeting_37_0_37_2",
+    "gold_brief": "2022",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01907_jsr_74_3_74_469",
+    "gold_brief": "2023",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02025_jsmezairiki_2004_0_2004_221",
+    "gold_brief": "2004",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "09_漢文學會々報_1934_渡邊末吾",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "1934",
+    "zone": "A"
+   }
+  ]
+ },
+ "卷": {
+  "counts": {
+   "fn": 44,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 44,
+   "fp": 6
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00005_jjsrt_46_4_46_400",
+    "gold_brief": "46",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00011_jacc_51_0_51_0_133",
+    "gold_brief": "51",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00038_tjem_208_3_208_3_261",
+    "gold_brief": "208",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00102_jes_13_3_13_3_93",
+    "gold_brief": "13",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00129_jshuppan_52_0_52_1",
+    "gold_brief": "52",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00136_jjsps_42_5_42_KJ00004362624",
+    "gold_brief": "42",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00179_fpj_130_5_130_5_362",
+    "gold_brief": "130",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00214_jjrt_66_11_66_11_1485",
+    "gold_brief": "66",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00218_jjgs_54_5_54_2020.0020",
+    "gold_brief": "54",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+    "gold_brief": "E105–B",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00526_jjrs_9_2_9_09020093",
+    "gold_brief": "9",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00535_irdr_12_4_12_2023.01086",
+    "gold_brief": "12",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00575_lepid_67_1_67_Cover1",
+    "gold_brief": "67",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00623_ihj_59_6_59_17-563",
+    "gold_brief": "59",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00796_jjrs_10_3_10_10030229",
+    "gold_brief": "10",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00813_fstr_13_4_13_4_418",
+    "gold_brief": "13",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00881_ijwss_19_0_19_6",
+    "gold_brief": "19",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01304_ijerd_3_1_3_1",
+    "gold_brief": "3",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01536_ihj_62_5_62_21-054",
+    "gold_brief": "62",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01574_ddt_18_1_18_2023.01102",
+    "gold_brief": "18",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02084_kaiganrin_22_1_22_1",
+    "gold_brief": "22",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02096_chikusan_82_2_82_2_147",
+    "gold_brief": "82",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02118_bbb_74_7_74_100078",
+    "gold_brief": "74",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02133_nmc_54_1_54_oa2013-0201",
+    "gold_brief": "54",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02191_jcersjsuppl_112_0_112_0_S477",
+    "gold_brief": "112",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02193_jibs2001_70_2_70_2_105",
+    "gold_brief": "70",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02236_dmj_44_5_44_2025-028",
+    "gold_brief": "44",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02345_jcss_8_4_8_4_467",
+    "gold_brief": "8",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "10",
+    "gold_brief": "23",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "208_3_208_3_261",
+    "gold_brief": "208",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "35_12_35_12_737",
+    "gold_brief": "35",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "55_1_55_B12009",
+    "gold_brief": "55",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00660_asafas_20_2_20_195",
+    "gold_brief": "20",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00724_fstr_23_2_23_237",
+    "gold_brief": "23",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00930_ijoms_19_2_19_71",
+    "gold_brief": "19",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "gold_brief": "2024",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01113_jnms_80_1_80_25",
+    "gold_brief": "80",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+    "gold_brief": "2",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01433_jsdt_55_10_55_581",
+    "gold_brief": "55",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01907_jsr_74_3_74_469",
+    "gold_brief": "74",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01978_jsppe_39_1_39_39-1-03",
+    "gold_brief": "39",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02019_jbr_34_2_34_71",
+    "gold_brief": "34",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02561_bbb_70_7_70_50562",
+    "gold_brief": "70",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "54_2_54_JJID.2001.47",
+    "gold_brief": "54",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "01218_dncjournal_31_0_31_56",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "31",
+    "zone": "A"
+   },
+   {
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "125",
+    "zone": "A"
+   },
+   {
+    "doc": "01770_jhbl_98_0_98_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "98",
+    "zone": "A"
+   },
+   {
+    "doc": "2025_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "63",
+    "zone": "A"
+   },
+   {
+    "doc": "00277_cjpt_48S1_0_48S1_E-68_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "11",
+    "zone": "B"
+   },
+   {
+    "doc": "01048_uhs_2014_85_2014_15",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "85",
+    "zone": "B"
+   }
+  ]
+ },
+ "参考文献": {
+  "counts": {
+   "fn": 35,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 35,
+   "fp": 1
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00026_ieejpes_132_4_132_4_309",
+    "gold_brief": "（ 1 ）「低炭素社会づくり行動計画」, http://www.kantei.go.jp/jp/singi/ondanka/kaisai/080729/honbun.pdf (2008-7) | （ 2 ） T. Hirai and N. ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00046_nisshoshi_105_4_105_4_494",
+    "gold_brief": "1）Nakano S, Takeda I, Kitamura K, et al : Vanishing tumor of the abdomen in patient with Sjoegrenʼs syndrome. Digestive ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+    "gold_brief": "[1] M. Yano et al., Phys. Rev. Lett. 98, 036405 (2007). | [2] 矢野正雄 他，日本物理学会 2007 年春季大会 第 62 卷 第 4 分册 p.702. | [3] H. Yam",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00067_shogakushodoshi_2024_34_2024_1",
+    "gold_brief": "大柴清圓『『古今文字讚』の研究・翻刻・校訂を中心に付・人間文化研究機構国立国語研究所所蔵『古今文字讚』（影印本）」（『高野山大学密教文化研究所紀要』第二七号、密教文化研究所、二〇一四年） | 大槻幹郎「集篆金剛般若波羅蜜経について」（『集篆",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00084_jsis_2010_611_2010_611_157",
+    "gold_brief": "Breit, William=Spencer, Roger W. [1986], Lives of the Laureates Seven Novel Economists, Cambridge, The Massachusetts Ins",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+    "gold_brief": "Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+    "gold_brief": "(1) 日本トライボロジー協会, “固体潤滑ハンドブック”, 養賢堂, (1990), pp.53-55. | (2) Y Ando, K miyake, A Mizuno, A Korenaga, M Nakano and H Mano,",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00165_jjsre_32_5_32_KJ00006628872",
+    "gold_brief": "Cooper JD, Trulock EP, Triantafillou AN, et al. Bilateral pneumectomy (volume reduction) for chronic obstructive pulmona",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00506_jssep_31_0_31_183",
+    "gold_brief": "(1) 文部科学省 (2000): 高等学校学習指導要領解説『情報編』, 223pp. | (2) 総務省・統計局 http://www.stat.go.jp/ | (3) 「地図を描く！」 http://aoki2.si.gunma-u.",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00563_ibk_66_3_66_1115",
+    "gold_brief": "Conze, E[dward], trans. 1975. The Large Sutra on Perfect Wisdom with the Division of the Abhisamayālaṅkāra. Berkeley, Lo",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00593_itewac_2011_0_2011_3_4",
+    "gold_brief": "[1] 西本友成ほか:“ダウンローダブル CAS の開発”,映情学技報,Vol.32,No.42,pp.5-8(2008) | [2] 電波産業会（ARIB），“デジタル放送における映像符 号 化 、 音 声 符 号 化 及 び 多 重 化",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00606_jsmeted_2005_0_2005_53",
+    "gold_brief": "(1) “触媒式浄化デバイス” 特開 2000-189757",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00809_materia1994_41_10_41_10_668",
+    "gold_brief": "(1) μM フロンティア研究会編：マイクロマシン革命，日刊工業新聞社，(1999). | (2) 例えば W. Menz, J. Mohr and O. Paul: Microsystem Technology, WILEY-VCH Ve",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00826_jsaeronbun_45_6_45_20144785",
+    "gold_brief": "(1) 北田泰造, 口田征人, 林伸治: 一次元吸排気脈動計算と連成した実用的なディーゼル燃焼計算方法, マリーンエンジニアリング, Vol. 48, No. 5, p. 63-69 (2013) | (2) A. M. Douaud, P",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00881_ijwss_19_0_19_6",
+    "gold_brief": "Boyer R.F. 2006. Biochemistry laboratory: modern theories and techniques. San Francisco, USA. Pearson Education Inc. | D",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01167_timestudies_7_0_7_21",
+    "gold_brief": "1 拙稿「特攻戦跡の発明」福間良明・山口誠編『「知覧」の誕生』（柏書房、2015年）参照。 | 2 戦後の戦争体験論を俯瞰したものとしては、拙著『「戦争体験」の戦後史』（中公新書、2009年）および『焦土の記憶——沖縄・広島・長崎に映る戦後",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01212_ieejsmas_137_4_137_101",
+    "gold_brief": "(1) A. Kolin : “Approaches to blood-flow measurement by means of electromagnetic catheter flow meters”, IEEE Journals & ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01245_ieejpes_132_2_132_2_163",
+    "gold_brief": "(1) C.W. Gellings: The Smart Grid: Enabling Energy Efficiency and Demand Response, The Fairmont Press, Inc. (2009) | (2)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01297_jsapmeeting_2013.2_0_2013.2_3982",
+    "gold_brief": "1) K. Watanabe et al, Nature Photon. 3, 591 (2009); K. Hara et al, phys. stat. sol. (c) 8,2509 (2011). | 2) C. R. Dean e",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "gold_brief": "(1) Y. Zhong, K. Karu and A. K. Jain: Location Text in Complex Color Images, Proceedings of the Third International Conf",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01550_jjapbot_88_1_88_88_1_10410",
+    "gold_brief": "Backer C. A. and Bakhuizen van den Brink Jr. R. C. 1963. Flora of Java 1. Papilionaceae, pp. 565–645. N. V. P. Noordhoff",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01716_sanyor_21_0_21_KJ00009782639",
+    "gold_brief": "Clément, R. and B. G. Kruidenier (1983) Orientations in Second Language Acquisition: I. The Effects of Ethnicity, Milieu",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "(1) 大橋, 日本シミュレーション学会第 8 回シミュレーションテクノロジーカンファレンス会議録, (1989), 117 | (2) 岸田, 大橋, 佐々木, 宮崎, 竹中, 機論, 58-553, A, (1992-9) | (3) ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01770_jhbl_98_0_98_1",
+    "gold_brief": "[Afonina, O. M. & J. Duda.] 1983. [Contributions to the hepatic flora of the Anadyr River basin.] [Novosti Sistematiki N",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02096_chikusan_82_2_82_2_147",
+    "gold_brief": "Andersson K, Schaub A, Andersson K, Lundstrom K, Thomke S, Hansson I. 1997. The effects of feeding system, lysine level ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02138_faruawpsj_57_8_57_777",
+    "gold_brief": "1) 「小児集団における医薬品の臨床試験に関するガイダンスについて」, PMDAホームページ. | 2) Freerks L. et al., Eur. J. Pharm. Biopharm., 156, 11–19 (2020).",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "gold_brief": "(1) Hardeman M. R. and Goedhart P. T., Interrelationship of changes in hemorheological parameters induced by low osmolar",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+    "gold_brief": "[1] K. Matsuhira et al., J. Phys. Soc. Jpn., 78 (2009) 124601.",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+    "gold_brief": "[blender.org 21] blender.org, : Blender 公式サイト (2021), https://www.blender.org/ | [FaceBookAI 21] FaceBookAI, : Detectron",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "126_3_126_3_345",
+    "gold_brief": "（1） 寺田夏樹：「デジタル ATC」,日本鉄道電気技術協会,鉄道と電気技術,Vol.9, No.7, pp.16–17 (1998-7) | （2） ATACS システム評価委員会：「ATACS システム評価委員会　報告書」,日本鉄道電気",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00319_jsaeronbun_46_4_46_20154489",
+    "gold_brief": "(1) Noiseux, D.U.: Measurement of Power Flow in Uniform Beams and Plate, Journal of Acoustical Society of America, Vol.4",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "gold_brief": "日経 BP コンサルティング，2003: 自治体サイトユーザビリティ調査 2003，http://premium.nikkeibp.co.jp/e-gov/special/2003/sp031017a3.shtml.",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+    "gold_brief": "(1) Charwat, A.F. et al., An investigation of separated flows - part I: The pressure field, J. Aerospace Sci., 28 (1961)",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01110_apg_69_2_69_201722",
+    "gold_brief": "Carr, C. E. 1935. Two collections of orchids from British North Borneo, Part 1. Gardens’ Bulletin Straits Settlements. S",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01979_tak_46_4_46_KJ00005709359",
+    "gold_brief": "Blaschke, T.; and Hay, G.J. 2001. Object-oriented Image Analysis and Scale Space: Theory and Methods for Modeling and Ev",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "[1] D. Jonathan and M. B. Plenio, Phys. Rev. Lett. 83, 3566 (1999). | [2] F. Morikoshi, Phys. Rev. Lett. 84, 3189 (2000)",
+    "zone": "B"
+   }
+  ]
+ },
+ "基金": {
+  "counts": {
+   "fn": 8,
+   "fn_ocr_miss": 0,
+   "fn_partial": 1,
+   "fn_rule_miss": 7,
+   "fp": 19
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00201_matertrans_53_7_53_M2012059",
+    "gold_brief": "Utilization and Sequestration of CO2 by using Industrial Minerals program, KIGAM",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00569_pjsai_JSAI03_0_JSAI03_0_115",
+    "gold_brief": "通信・放送機構の行う通信・放送研究成果展開事業に基づく委託研究",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "部分缺失",
+    "doc": "00256_taesj_7_4_7_J07.054",
+    "gold_brief": "電源開発促進対策特別会計法に基づく文部科学省からの委託事業「超臨界CO₂ガスタービン発電高速炉の技術開発」（東京工業大学他）",
+    "presence_rate": 0.5,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+    "gold_brief": "Long-Term Research Project in TMIG",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "gold_brief": "大阪医科薬科大学医学研究支援センター共同研究プロジェクト研究費",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+    "gold_brief": "農林水産省委託プロジェクト研究「家畜の生涯生産性向上のための育種手法の開発」",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01345_jjasnaoe_12_0_12_0_43",
+    "gold_brief": "本研究は2009年に国土交通省から「船舶からのCO2削減技術開発支援事業」の補助対象事業として選定を受け，日本財団の助成ならびに日本海事協会による支援を受けて，日本郵船株式会社および株式会社MTIとの共同研究で実施中である「大型浅喫水二軸船",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02561_bbb_70_7_70_50562",
+    "gold_brief": "research project for utilizing advanced technologies in agriculture, forestry and fisheries",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00106_ajhs_6_0_6_59",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "(2012)",
+    "zone": "A"
+   },
+   {
+    "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "内閣府",
+    "zone": "A"
+   },
+   {
+    "doc": "00138_jjsai_23_3_23_404",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "特定領域「分子プログラミング」",
+    "zone": "A"
+   },
+   {
+    "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "CREST",
+    "zone": "A"
+   },
+   {
+    "doc": "00506_jssep_31_0_31_183",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "(MANDARA)",
+    "zone": "A"
+   },
+   {
+    "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "科研費 | 日本学術振興会",
+    "zone": "A"
+   },
+   {
+    "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "JSPS | 学振",
+    "zone": "A"
+   },
+   {
+    "doc": "00847_rtriqr_59_4_59_293",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "erc",
+    "zone": "A"
+   },
+   {
+    "doc": "01304_ijerd_3_1_3_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "(1995)",
+    "zone": "A"
+   },
+   {
+    "doc": "01511_jscfw_14_0_14_35",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "(2004) | (2013) | (2010)",
+    "zone": "A"
+   },
+   {
+    "doc": "10",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "科学研究費",
+    "zone": "A"
+   },
+   {
+    "doc": "00660_asafas_20_2_20_195",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "(Tables)",
+    "zone": "B"
+   },
+   {
+    "doc": "01061_johokanri_55_10_55_705",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "情報大航海 | 情報爆発 | 文部科学省特定領域研究",
+    "zone": "B"
+   },
+   {
+    "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "(CAD)",
+    "zone": "B"
+   },
+   {
+    "doc": "01372_jscejsp_71_1_71_32",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "科学研究費 | (DMAT)",
+    "zone": "B"
+   },
+   {
+    "doc": "01404_pjab_86_8_86_8_769",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Ministry of Education | Ocean Research Institute",
+    "zone": "B"
+   },
+   {
+    "doc": "01895_jachn_13_2_13_KJ00009468263",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "科学研究費 | 厚生労働省",
+    "zone": "B"
+   },
+   {
+    "doc": "01907_jsr_74_3_74_469",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "(RPDR)",
+    "zone": "B"
+   },
+   {
+    "doc": "23_3_23_404",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "特定領域「分子プログラミング」",
+    "zone": "B"
+   }
+  ]
+ },
+ "引文句": {
+  "counts": {
+   "fn": 56,
+   "fn_ocr_miss": 1,
+   "fn_partial": 0,
+   "fn_rule_miss": 55,
+   "fp": 1
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00026_ieejpes_132_4_132_4_309",
+    "gold_brief": "(1) | (2) | (3)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00043_geosocabst_2005_0_2005_222_2",
+    "gold_brief": "(山元・星住, 1988) | （紺谷ほか、2004など）",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00046_nisshoshi_105_4_105_4_494",
+    "gold_brief": "1) | 2) | 3)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+    "gold_brief": "[1] | [2] | [3]",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+    "gold_brief": "[1] | [2] | [3]",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00084_jsis_2010_611_2010_611_157",
+    "gold_brief": "^{2)} | ^{3)} | ^{4)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00099_japannctam_66_0_66_157",
+    "gold_brief": "<sup>1)</sup> | <sup>2)</sup>",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00129_jshuppan_52_0_52_1",
+    "gold_brief": "^{1)} | ^{2)} | ^{3)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00138_jjsai_23_3_23_404",
+    "gold_brief": "[NC] | [伊庭 08, 國吉 08] | [伊庭 08, 進化的計算]",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+    "gold_brief": "^{①} | ⁽²⁾ | ⁽³⁾",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00179_fpj_130_5_130_5_362",
+    "gold_brief": "（1） | （2） | （3）",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00183_pscjspe_2025S_0_2025S_15",
+    "gold_brief": "^{1)}",
+    "presence_rate": 0.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00222_ajg_2018s_0_2018s_000028",
+    "gold_brief": "（えびの市HP）",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00461_jssst_35_4_35_44",
+    "gold_brief": "†1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00506_jssep_31_0_31_183",
+    "gold_brief": "国勢調査 (2005)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00563_ibk_66_3_66_1115",
+    "gold_brief": "^{1)} | ^{2)} | ^{3)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00572_jkg_53_5_53_KJ00000980098",
+    "gold_brief": "^{1)} | ^{2)} | ^{3)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00593_itewac_2011_0_2011_3_4",
+    "gold_brief": "[1] | [2]",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00606_jsmeted_2005_0_2005_53",
+    "gold_brief": "^{1)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00607_amjspp_20_0_20_132",
+    "gold_brief": "中島(2006) | 大生・中島，2007",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00809_materia1994_41_10_41_10_668",
+    "gold_brief": "^{(1)} | ^{(2)(3)} | ^{(5)(6)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00826_jsaeronbun_45_6_45_20144785",
+    "gold_brief": "^{①} | ^{②} | ^{3)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00881_ijwss_19_0_19_6",
+    "gold_brief": "(Hanson et al., 2006; Sulayman et al., 2008) | (Elizbeth et al., 2002; Lewis, 2006) | Kaur et al. (2013)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01167_timestudies_7_0_7_21",
+    "gold_brief": "^{1} | ^{2} | ³",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01212_ieejsmas_137_4_137_101",
+    "gold_brief": "(1) | (2) | (3)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01242_jssst_35_1_35_1_86",
+    "gold_brief": "$ ^{1} $ | [Denis Baylor et al., TFX: A TensorFlow-Based Production-Scale Machine Learning Platform] | [Yanfang Ye et al",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01245_ieejpes_132_2_132_2_163",
+    "gold_brief": "^{(1)} | ^{(2)} | ^{(3)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01274_jsaeronbun_56_5_56_20254606",
+    "gold_brief": "⁽¹⁾ | ⁽²⁾ | ⁽³⁾",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01275_pacjpa_74_0_74_2PM141",
+    "gold_brief": "天谷(2005) | 天谷(2008) | 石毛・無藤，2006",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01297_jsapmeeting_2013.2_0_2013.2_3982",
+    "gold_brief": "1) | 2) | 3)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "gold_brief": "^{(1)(2)(3)(4)(5)(6)(7)(8)} | ^{(9)(10)(11)} | ^{(1)(2)(3)(4)(5)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01550_jjapbot_88_1_88_88_1_10410",
+    "gold_brief": "(Pramanik and Thothathri 1986, Kumar and Sane 2003, Ohashi 2005) | (Prain 1897) | (Kumar and Sane 2003)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+    "gold_brief": "$ ^{1,2} $ | $ ^{1} $ | <sup>3）</sup>",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "^{(1)-(6)} | (4)-(6) | (3)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01770_jhbl_98_0_98_1",
+    "gold_brief": "Schiffner 1899 | Horikawa (1934a) | Horikawa (1934b)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02096_chikusan_82_2_82_2_147",
+    "gold_brief": "(Loselら 2006) | （Hanssonら1980） | (Lundstromら1994)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02138_faruawpsj_57_8_57_777",
+    "gold_brief": "^{1)} | ^{2)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "gold_brief": "^{(1)} | ^{(2)} | ^{(3)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+    "gold_brief": "^{[1]}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+    "gold_brief": "[Ghiasi 20] | [He 17] | [He 15]",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "126_3_126_3_345",
+    "gold_brief": "^{(1)} | ^{(2)} | (3)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "2025S_0_2025S_15",
+    "gold_brief": "1)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "31_1_31_KJ00009201115",
+    "gold_brief": "(池上直己1992より改訂)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "35_12_35_12_737",
+    "gold_brief": "^{(1)} | ^{(2)} | ^{(3)}",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00319_jsaeronbun_46_4_46_20154489",
+    "gold_brief": "^{(1)} | ^{(2)} | ^{(3)}",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00340_ieejeiss_123_3_123_3_623",
+    "gold_brief": "[1] | [2]",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+    "gold_brief": "[1] | [2] | [3]",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+    "gold_brief": "(1~4) | (5~7) | (8)",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00903_jspfsm_66_5_66_386",
+    "gold_brief": "（Ikeda N et al. PLoS Med 2012 ; 9 :e1001160） | （Turki 2014）",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00930_ijoms_19_2_19_71",
+    "gold_brief": "（1,2） | （3–7） | （4,8）",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01016_jsmeapbio_2007.3_0_2007.3_S116",
+    "gold_brief": "[1] | [2] | [3]",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01110_apg_69_2_69_201722",
+    "gold_brief": "Cribb et al. 2010, Govaerts et al. 2017 | Ong & O'Byrne 2012, Ong 2015, Suetsugu 2013, 2014, 2016, 2017 | Wood 2011",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01150_stijournal_20_1_20_65",
+    "gold_brief": "[伊達 11] | [上原 12] | [Mikolov 13]",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01979_tak_46_4_46_KJ00005709359",
+    "gold_brief": "［鎌形 他 2006］ | ［臼田 他 2005］ | [長澤 他 1998; 内山 他 2006]",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+    "gold_brief": "[1] | [2] | [4]",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "23_3_23_404",
+    "gold_brief": "[NC] | [伊庭 08, 國吉 08] | [伊庭 08, 進化的計算]",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "29_0_29_91",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "[1]",
+    "zone": "A"
+   }
+  ]
+ },
+ "摘要": {
+  "counts": {
+   "fn": 71,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 31,
+   "fp": 53
+  },
+  "fn": [
+   {
+    "attribution": "无法判定",
+    "doc": "00006_jasvet_33_1_33_17",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00011_jacc_51_0_51_0_133",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00026_ieejpes_132_4_132_4_309",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00028_itetr_35.10_0_35.10_43",
+    "gold_brief": "NHK 放送技術研究所では，スーパーハイビジョンなどの大容量コンテンツの地上放送実現を目指し，次世代地上放送に向けた大容量伝送方式の研究を進めている．これまで，超多値(1024QAM)OFDM 技術，偏波 MIMO 技術を用いた野外実験の結",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00049_jsoft_28_6_28_952",
+    "gold_brief": "遠隔地を なぐ l i は近年急速に普及して るが 従来 対面型 授業形態と異なり 講師が受講者の状態を把握するのが容易ではない．受講者が講義を聞いているのか，与えられた課題に取り組んでいるか あ 何か別 作業 気を取られ かなど 受講者 ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00052_jsmeiip_2001_0_2001_169",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00067_shogakushodoshi_2024_34_2024_1",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00084_jsis_2010_611_2010_611_157",
+    "gold_brief": "自由化が保険研究に与えた影響について，保険関連の学会の動向を分析することによって考察する。保険研究を取り巻く大きな流れを経済学の動向として把握し，保険関連の学会の動向へと考察を進め，自由化によってリスクが重視され，米国化・金融化が生じる中，",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+    "gold_brief": "【要旨】原発性進行性失語症（以下、PPA=Primary Progressive Aphasia）の簡易評価検査である Mini Linguistic State Examination（以下、MLSE）の、日本語作成の過程について紹介する",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00133_dentalradiology_48_4_48_4_61",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00198_jhej_70_2_70_68",
+    "gold_brief": "我々は黒米及び黒米加工品の3種のラジカル捕捉活性（DPPH〈2,2-diphenyl-1-picrylhydrazyl〉）ラジカル捕捉活性，ヒドロキシルラジカル捕捉活性，スーパーオキシドラジカル捕捉活性）を分析した。後の2つは電子スピン共鳴",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00214_jjrt_66_11_66_11_1485",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00218_jjgs_54_5_54_2020.0020",
+    "gold_brief": "目的：当院の鼠径ヘルニア術後患者を調査し，鼠径ヘルニア術後慢性疼痛（chronic postoperative inguinalpain；以下，CPIP と略記）の発症率，治療希望患者について検討することを目的とした．方法：2010年4月～",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00228_sanjigen_12_0_12_181",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00543_jiebiomassronbun_15_0_15_77",
+    "gold_brief": "Bamboo is one of the fastest growing types of biomass and is attracting attention as a means of energy production in Jap",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00568_taiikushi_30_0_30_1",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00600_cha1953_2004_97_2004_97_1",
+    "gold_brief": "窒素施肥量と茶葉の蒸熱条件を変えて製造した荒茶を60℃，90℃蒸留水で1煎目，2煎目，3煎目と浸出させ，その浸出率を解析し，窒素施肥量や蒸熱条件と浸出液成分との関係を明らかにした。窒素施肥量，浸出液温度，蒸し度と関係なく，荒茶中からの遊離ア",
+    "presence_rate": 0.825,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00606_jsmeted_2005_0_2005_53",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00612_aijjse_68B_0_68B_207",
+    "gold_brief": "鉄筋コンクリートシェルは、 鉄筋とコンクリートから構成されている複合材料としての複雑さを考慮すると、 実験および数値解析に基づく耐力評価に対する精度を高めることは重要であると考えられる。",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00826_jsaeronbun_45_6_45_20144785",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00856_jscejhe_71_4_71_164",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00889_thpt_22_0_22_0_28",
+    "gold_brief": "呼吸筋力は一回換気量をはじめとする換気パラメーターに影響を与え、人工呼吸器離脱に大きく影響を及ぼしている。また侵襲の大きい手術の後、呼吸筋力が低下する症例は臨床ではよく経験する。手術侵襲から起きる呼吸筋力低下は生体反応として産出される炎症性",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01169_jjspm1947_49_11_49_11_1042",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01177_jacd_45_1_45_24",
+    "gold_brief": "顎関節内障と ICP-RCP ディスクレパンシーの関連性を解明することを目的に研究を行った。MRI を撮影した 71 名（男性 13 名：女性 58 名）を対象に顎関節の正常群と顎関節円板転位群および下顎頭骨変化群の 3 群に分類し，それぞ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+    "gold_brief": "In computed tomography coronary angiography (CTCA), calcification and stent make it difficult to evaluate intravascular ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01212_ieejsmas_137_4_137_101",
+    "gold_brief": "In recent years, miniaturization and higher performance have been increasingly required for the electronic devices in th",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01245_ieejpes_132_2_132_2_163",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01274_jsaeronbun_56_5_56_20254606",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+    "gold_brief": "我々はこれまでハイパーホスピタルと称するコンピュータネットワークを利用した介護支援システムの開発を行ってきた。ハイパーホスピタルではネットワーク上に、介護支援用インターフェースを配置することにより実現する患者中心の遠隔医療システムである。我",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01291_swsj_63_1_63_1_29",
+    "gold_brief": "熱水の移動・循環の指標であるマンガンと鉄の挙動を明らかにするため、明神海丘カルデラの東部 (H3) と西部 (H2)、伊豆小笠原海溝の H1 および四国海盆の H4 から 2004 年の 4 月に海水および懸濁粒子を集め、マンガン、鉄および",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+    "gold_brief": "The purpose of the present study was to characterize the mechanism involved in the nucleobase uptake from the maternal b",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01526_jar_24_3_24_3_201",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01568_jcns_25_5_25_402",
+    "gold_brief": "生体内の水分子の自己拡散を画像化する拡散画像には，早期梗塞の検出などに有用な拡散強調像のみではなく，拡散検出磁場のかけ方により，さまざまな情報を得ることができる。正規分布モデルによる拡散テンソル法はトラクトグラフィーとしての応用が広く行われ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01681_jsmemsd_2011_0_2011_35",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01859_jrps_4_1_4_57",
+    "gold_brief": "This paper examines the relationship between characteristics of action groups receiving the Multifunctionality Payment G",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02145_amjsphcs_19_0_19_316_2",
+    "gold_brief": "【目的】当院では、がん患者に安全化学療法を提供することを目的とし2007年7月に化学療法室を開設し、病床の完全予約制、レジメンの承認登録制のもと以外来患者への治療を開始した。この時に、レジメン登録機能を組み込んだ病床予約システムを構築し、合",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02235_jjsnr_33_2_33_20100114010",
+    "gold_brief": "本研究は，在宅介護において主介護者の行う褥瘡予防行動と介護負担感・肯定感との関連を明らかにすることを目的とし，アンケート調査を行った。その結果，褥瘡予防行動は専門的知識や技術を要するケアにおいて実施率・知識率が共に低い結果であった。また因子",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02303_jjcvs_37_2_37_2_112",
+    "gold_brief": "症例は 74 歳，男性．以前より遠位弓部大動脈瘤を指摘されていたが，拡大傾向を認めたため手術目的に紹介入院となった．画像上遠位弓部大動脈に頭側に突出する最大径 65 mm の囊状動脈瘤を認めた．また，入院時 Hugh-Jones 分類IV度",
+    "presence_rate": 0.962,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "126_3_126_3_345",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "2025_1",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "35_12_35_12_737",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "59_3-4_59_79",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "A"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00256_taesj_7_4_7_J07.054",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00277_cjpt_48S1_0_48S1_E-68_2",
+    "gold_brief": "高齢化に伴いパーキンソン病 (Parkinson's disease; 以下, PD) 者は増加傾向にある。診断後は多岐に渡る症状に対して服薬しながら在宅中心の生活となる。そのため生活にて PD 者は症状に合致した情報を選択し、理解する能力",
+    "presence_rate": 0.895,
+    "zone": "B"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00319_jsaeronbun_46_4_46_20154489",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00328_aija_66_540_66_KJ00004226029",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00658_haigan_47_4_47_4_327",
+    "gold_brief": "目的. 非小細胞肺癌患者は術後補助化学療法が有効であると示されつつある. IB期患者で再発に影響を与える因子を解析し、どのような患者について化学療法を省くことができるかを検討した. 対象と方法. 縦隔リンパ節郭清を行い完全切除した病理病期 ",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00660_asafas_20_2_20_195",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00722_jssxmeeting_37_0_37_2",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00777_reccej_62_2_62_19",
+    "gold_brief": "本研究では、認可保育所における保護者満足度に影響する要因について、福祉サービス第三者評価における利用者調査結果を用いて検討した。因子分析の結果、保護者満足度の構成因子として「職員に対する信頼感」「安全で快適な環境構成」「保護者都合への配慮」",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00938_amjsp_2011s_0_2011s_0_128",
+    "gold_brief": "【目的】日本歯科大学新潟キャンパスは平成19年4月より敷地内を全面禁煙とし，毎年新入生を対象として喫煙の為害性に関する講演会を行っている。教育の短期的および長期的効果と今後の教育内容を検討するため、第3学年を対象に1年次に実施した講義前後お",
+    "presence_rate": 0.912,
+    "zone": "B"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01049_ckg_19_1_19_169",
+    "gold_brief": "本研究では、神奈川県小田原市を対象にみかん畑の耕作放棄地を整備した農地を有効活用することを目的に、無農薬レモンを生産した際の柑橘生産の事業採算性をファイナンスの理論である正味現在価値法 NPV を用いて検証した。無農薬レモンと農薬を使用した",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01372_jscejsp_71_1_71_32",
+    "gold_brief": "近年，自然災害における被害は甚大であり，災害医療におけるDMAT (Disaster Medical Assistance Team)の役割が，人的被害最小化に大きく貢献する．しかし，情報が錯綜する災害時に医療活動を必要とする場所規模等を掌",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01433_jsdt_55_10_55_581",
+    "gold_brief": "千葉県透析研究会では2020年に千葉県内の血液透析患者のHCVの保有，検査，治療などの現状に関するアンケートを行い，HCV 感染治療の現状と課題について検討した。C 型肝炎ウイルス（HCV）感染透析患者は非感染患者より予後不良であるとされて",
+    "presence_rate": 0.964,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01907_jsr_74_3_74_469",
+    "gold_brief": "日本のクィア移民は多くの課題に直面している．それは，ヘテロセクシズム，シスジェンダー規範，ヘテロセクシュアル規範，外国人嫌悪など，偏見と排除を助長する言説と権力構造に起因する．本稿では，クィア移民がこうした支配的な規範や言説を「クィアする」",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01927_jasmin_2015s_0_2015s_25",
+    "gold_brief": "島根県では、ソフト系 IT 産業の振興を重点施策の一つに掲げている。近年、情報関連産業においても、不確実性がさらに高まる（＝顧客ニーズを的確に摀めない）なかで、従来からの下請け構造を打破するためにも、新たにサービスを開発することが求められて",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01978_jsppe_39_1_39_39-1-03",
+    "gold_brief": "本研究の目的は，中学年のゴール型ゲーム（侵入型）における学習可能な技能の指導内容を検討することであった。特に，通過率及び出現率の分析を通して行った。3年生及び4年生の4クラスを対象にゲーム中の児童の動きを分析した。",
+    "presence_rate": 0.818,
+    "zone": "B"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "01979_tak_46_4_46_KJ00005709359",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   },
+   {
+    "attribution": "无法判定",
+    "doc": "02064_jjspm_65_10_65_629",
+    "gold_brief": "",
+    "presence_rate": null,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00010_arepj_53_0_53_199",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "初等教育から高等教育まで，多様な教育実践の中で，「学習者同士に話し合い，教え合いをさせる」という活動は，よく取り入れられているものといえるだろう。ただし，単に話し合いや教え合いの機会（時間）を提供し，学習者に「さあ，話し合いなさい」と指示を",
+    "zone": "A"
+   },
+   {
+    "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "屋久島は，九州南端佐多岬から南へ約60 kmの所に位置する周囲約135 km，面積500 km²の円形の島である。1993年12月に世界自然遺産に指定され，その基準は，「他に比類のないほどすばらしい地形的な特徴を持った景観」であった。小さい",
+    "zone": "A"
+   },
+   {
+    "doc": "00064_chiikiigaku_31_6_31_27",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "当院は神奈川県の三浦半島にあり，人口約40万人の横須賀市の西側に位置している．横須賀市の高齢化率は29%に達し，人口の減少数はここ数年日本一を維持している．\n私は，1995年にかかりつけ医として地域住民の生活に即した医療を展開するために開業",
+    "zone": "A"
+   },
+   {
+    "doc": "00095_scej_2007f_0_2007f_0_873",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "臓器移植で用いられる免疫抑制剤は、過剰投与すると感染症などの副作用を引き起こす。したがって、患者の免疫機能を把握し、最適な量を投与しなければならない。この免疫機能の把握に、免疫センサの利用が期待される。しかし、免疫センサによる測定では、結合",
+    "zone": "A"
+   },
+   {
+    "doc": "00136_jjsps_42_5_42_KJ00004362624",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Study of Secondary Pulmonary Perfusion Abnormality in Long-Term Survivors of Biliary Atresia ......Hideyuki Sasaki, et a",
+    "zone": "A"
+   },
+   {
+    "doc": "00144_jjrt_73_5_73_2017_JSRT_73.5.411",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "がんの治療法は大きく「手術療法」、「化学療法」、「放射線治療」に分けられるが、その中で放射線治療は手術療法と同じ局所治療という特性を持つ。その特徴としては、①形態や臓器機能を温存しやすい、②身体的負担が少なく、合併症を有する人や高齢者にも適",
+    "zone": "A"
+   },
+   {
+    "doc": "00150_circj_82_2_82_CJ-66-0148",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "On behalf of the Circulation Journal, I am pleased to announce the editorial statistics for 2017, and the recipients of ",
+    "zone": "A"
+   },
+   {
+    "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "2001年の建設機械の国内需要は対前年度約18%の大幅な減少となり，各社生残りをかけたリストラと市場競争が行われた。そのようななかで，国土交通省の建設機械排出ガス2次規制時期が2003年10月に前倒しされることになった。4月からその認定手続",
+    "zone": "A"
+   },
+   {
+    "doc": "00165_jjsre_32_5_32_KJ00006628872",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Cooper の鬼才ぶりはだれもが認めるところで本論文を提出する 10 年以上前の 1983 年に彼が Toronto の Pearson のもとで仕事をしていた時に世界初の肺移植を成功させそれを 1986 年に N Engl J Med ",
+    "zone": "A"
+   },
+   {
+    "doc": "00183_pscjspe_2025S_0_2025S_15",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "CFRTP 製ブラインドリベットを試作し、そのリベットによってアルミ板と CFRP 板を接合できるかどうかの確認を行った。\n2.1 接合方法\n構想した CFRTP 製ブラインドリベットの接合方法について、模式図を図1に示す。3DCAD (S",
+    "zone": "A"
+   },
+   {
+    "doc": "00185_circj_79_9_79_CJ-15-0811",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "characteristics with 10-fold the axial and lateral resolution of IVUS.⁴ Recent studies showed the presence of thin-cap f",
+    "zone": "A"
+   },
+   {
+    "doc": "00191_jasj_57_7_57_KJ00001457723",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "こうした折，“光の「光速」一瞬止めた”（Nature 2001 年 1 月 25 日号）のニュースを日経新聞で見つけました。物理学も確実に進歩していて，いつの日か光と音の伝達時間を自由にコントロールできるようになると思います。",
+    "zone": "A"
+   },
+   {
+    "doc": "00213_jscstaikai_28_0_28_23",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "本研究の目的は工業製品の品質管理から得られた。この分野ではしばしば，製品上にある傷の長さ等を評価することが必要になる。しかし，計測機器の仕様により測定できる範囲が限られる場合がある。このとき，製品の全面を計測できれば問題は簡単だが，設備，工",
+    "zone": "A"
+   },
+   {
+    "doc": "00222_ajg_2018s_0_2018s_000028",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "では，えびの高原の「環境省所管地の旧えびの高原ホテル跡地」に上質な宿泊施設を誘致し，周辺地域を含めたエリア全体の魅力向上を図ることを目的とした事業者の公募を平成30年度中に実施することを予定している。2018年1月10日付で，宮崎県HP上に",
+    "zone": "A"
+   },
+   {
+    "doc": "00461_jssst_35_4_35_44",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "ソフトウェア工学の基礎ワークショップは，ソフトウェア工学の基礎技術を確立することを目指し，研究者・技術者の議論の場を提供している．大きな特色は，異なる組織に属する研究者・技術者が，3 日間にわたって寝食を共にしながら，自由闊達な意見交換と討",
+    "zone": "A"
+   },
+   {
+    "doc": "00530_jtsjs_133_0_133_43",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "本発表は、形成した自分の考えの拡充を図る指導を「納得」の概念を軸に考察および実践し、自分の考えを形成・拡充・深化する国語科授業のあり方を検討することを目的とする。",
+    "zone": "A"
+   },
+   {
+    "doc": "00539_cookeryscience1995_38_3_38_221",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "豆腐形成に関してタンパク質との関係が盛んに研究されており4)、その結果から、グリシニンおよびコングリシニンの組成や熱的挙動（タンパク質の加熱による構造変化）の密接な関与が示されている。そこで、このような現象の解明に向かうモデル系として、大豆",
+    "zone": "A"
+   },
+   {
+    "doc": "00560_jspehss_70_0_70_178_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "バレエの鉛直軸周りの回転動作では、上体の大きな角運動量を生成するために、回転数に応じてその両支持期の各関節トルク発揮が増加する。従来の研究では、各関節トルクによる上体の角運動量生成への影響は不明のままである。そこで本研究の目的は、上体の角運",
+    "zone": "A"
+   },
+   {
+    "doc": "00563_ibk_66_3_66_1115",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "In Candrakīrti's Madhyamakāvatārabhāṣya (MABh), various Mahāyāna sūtras are quoted as authoritative scriptures. One of t",
+    "zone": "A"
+   },
+   {
+    "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "マルコフ確率場 (MRF) を用いて、画像データからの情報抽出について議論する。MRF とは画像データの連続性や、観測ノイズの性質を確率で配述するモデルである。したがって、ベイズ推定の枠組みを用いて逆問題を解くことができる。我我は特にハイパ",
+    "zone": "A"
+   },
+   {
+    "doc": "00793_nihonbungaku_59_12_59_KJ00010169252",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "近世部会 12月19日（日）3時30分より（テーマ）鬼卵『浪華侠夫伝』巻五～六枕草子の会 1月23日（日）2時より\n(報告者) 糸川武志",
+    "zone": "A"
+   },
+   {
+    "doc": "00809_materia1994_41_10_41_10_668",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "図1  ^{(1)} に示すように，マイクロマシンの波及領域，あるいはその開発の特徴は，これを構成する技術が従来の機械工学だけではなく，材料工学，半導体産業などの電気・電子工学，医学，化学，物理・バイオなど多くの技術分野にまたがることである",
+    "zone": "A"
+   },
+   {
+    "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Application of Modified $k-\\varepsilon$ Models to Turbulent Swirling Flow in a Straight Pipe Kenji OKIMOTO, Yoji HIMENO ",
+    "zone": "A"
+   },
+   {
+    "doc": "00844_grass_48_2_48_KJ00001917649",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "5. 日本農学賞の英語表記について審議した。「Prize of Association of Japanese Agricultural Scientific Societies」,「Japanese Agricultural Scienc",
+    "zone": "A"
+   },
+   {
+    "doc": "00845_grass_58_1_58_KJ00008075688",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Touno, E., S. Uozumi, S. Deguchi and M. Kaneko Optimal Cultivation System of Festulolium (  \\times Festulolium Braunii) ",
+    "zone": "A"
+   },
+   {
+    "doc": "00850_tits_26_1_26_1_3",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "「国連海洋科学の10年」は、海洋科学を礎とした私たちのための10年である。海洋科学の推進は、海の現状を明らかにし、海の将来を予測し、海の危機を脱する科学的方策を生み出す。これを基に、多様な分野の研究者、行政・政策関係者、民間企業、市民が連携",
+    "zone": "A"
+   },
+   {
+    "doc": "00864_jjapbot_88_2_88_88_2_10429",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "□ N. ハーバード：塚谷裕一・南澤直子（訳）植物を考える. B5. 395 pp. 2012. ¥2,800+税. 八坂書房. ISBN 978-4-89694-926-1 C0045.\n「ハーバード教授とシロイヌナズナの365日」という",
+    "zone": "A"
+   },
+   {
+    "doc": "01167_timestudies_7_0_7_21",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "たとえば、旧陸軍特攻基地を記念してつくられた知覧特攻平和会館は、1987年の開館以来、入場者数は増加傾向にあり、年によっては長崎原爆資料館を上回るほどである。しかし、長崎や広島における被爆体験、あるいは沖縄における沖縄戦体験とは異なり、特攻",
+    "zone": "A"
+   },
+   {
+    "doc": "01171_butsuri_68_5_68_KJ00008685941",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "対象 大きなイノベーションを起こすことが期待される、先駆的で独創性のある研究プロジェクト。2013年の募集課題は『海』に関する研究。\n助成内容 新規採択総額約1億円、1件あたりの申請金額に上限は設けないが、目安は約5,000万円。助成期間は",
+    "zone": "A"
+   },
+   {
+    "doc": "01199_ringe1998_66_7_66_7_1517",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "教室での主な疾患の年度別入院患者数，手術例の推移と，現在では全手術例数の30%を超えている腹腔鏡下手術の実績についてまず触れる。次に，私共がこれまでに行ってきた胆石の基礎的研究と，肝胆道癌の外科手術の工夫点，治療成績について，当科の症例を中",
+    "zone": "A"
+   },
+   {
+    "doc": "01220_pscjspe_2022S_0_2022S_276",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "大口径光学素子の品質保証や半導体の欠陥検査などで，広域にわたる微小欠陥の位置検出が求められている．例えば，半導体ウエハの欠陥検査では，直径 300 mm のウエハから 10 nm の欠陥を検出する必要がある．これらの微小欠陥は非破壊・非接触",
+    "zone": "A"
+   },
+   {
+    "doc": "01242_jssst_35_1_35_1_86",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "多数のスポンサーがあり，本年は合計 54.4 万米ドルの提供が集まった (過去 2 番め，米国外では最多)．昨年に引き続き，中国のシェアライド企業である DiDi がダイヤモンドスポンサーであった．プラチナスポンサーはアマゾン，マイクロソフ",
+    "zone": "A"
+   },
+   {
+    "doc": "01259_todaibusseironshu_8_0_8_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "これら三者の思想を詳細に分析することは，全知者論の展開を知る上で欠かすことができない作業であり，すでに川崎1992がTS XXVI前主張部分の邦訳をなし，McClintock 2002 が後主張部分を含む研究成果をまとめている。また，TS ",
+    "zone": "A"
+   },
+   {
+    "doc": "01297_jsapmeeting_2013.2_0_2013.2_3982",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "【試料作製】試料作製装置は、水平配置のBN 製反応管(内径40 mm)と高温管状炉から構成される。原料として、 \\mathrm { B C l _ { 3 } } ~ ( 0 . 0 3 \\% ~ - ~ \\mathrm { N _ { 2",
+    "zone": "A"
+   },
+   {
+    "doc": "01298_lepid_56_2_56_KJ00005425785",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "All correspondence concerning manuscripts should be addressed to the Managing Editor\nEditorial Board\nEditor: Yutaka ARIT",
+    "zone": "A"
+   },
+   {
+    "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "きが負で、$I_c$、$I_{@17.2\\text{mV}}$ ともに負の $V_G$ 印加での増加、正の $V_G$ 印加での減少を示している。$I_c$ の変化は 10% 以内で小さいが、$V_G$ に対する変化の傾向はこれまで報告され",
+    "zone": "A"
+   },
+   {
+    "doc": "01588_joh_51_2_51_N8007",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Their jobs were principally to apply polyethylene films, remove films after fumigation and control the vaporiser. They a",
+    "zone": "A"
+   },
+   {
+    "doc": "01716_sanyor_21_0_21_KJ00009782639",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "The study reported here formed the second part of an investigation into L2 learning motivations of Japanese college stud",
+    "zone": "A"
+   },
+   {
+    "doc": "01801_jjlawpsychology_19_1_19_67",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "本書は、社会心理学者である板山昂氏の博士論文を基に刊行された単著である。裁判員裁判が施行されてから10年が経過し、これまでに多くの裁判員裁判が実施された。またそれに伴い、施行前から現在に至るまでに裁判員裁判に関する法心理学研究の知見も蓄積さ",
+    "zone": "A"
+   },
+   {
+    "doc": "02138_faruawpsj_57_8_57_777",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "2000年に合意された医薬品規制調和国際会議のICH-E11ガイドライン  ^{1)} では,「小児への使用が想定される医薬品については,小児集団における使用経験の情報の集積を図ることが急務であり,成人適応の開発と並行して小児適応の開発を行",
+    "zone": "A"
+   },
+   {
+    "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "地球環境などによる「環境・安全・健康」に関する問題意識の広がりに対して，規制だけで化学物質の環境・安全・健康を確保していくことは難しくなっており，化学製品を扱う事業者が責任ある自主的な行動をとることが今まで以上に求められる時代となった。",
+    "zone": "A"
+   },
+   {
+    "doc": "02345_jcss_8_4_8_4_467",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Cognitive Science Society の第 23 回大会が 8 月 1 日～4 日，Edinburgh 大学で行われた。北米以外で初の開催となったエジンバラの地は，連日快晴に恵まれ，ポスター発表の行われた Playfair L",
+    "zone": "A"
+   },
+   {
+    "doc": "29_0_29_91",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "我が国の水資源の利活用における主要の水源となる貯水池において，気候変動の影響を見積もること，影響を踏まえた水管理を計画していくことは，将来の社会基盤整備上の重点的な課題になりうる．こうした背景を踏まえて気候変動に対する貯水池の影響予測が積極",
+    "zone": "A"
+   },
+   {
+    "doc": "31_1_31_KJ00009201115",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "調査結果をみると、前述の法律に即して臨床検査技師、衛生検査技師が名称独占（一般の人がその名称を使用して業をなすことを禁じている）であることを知っている人は全体で42.1%にすぎず、自分の所持している免許の法的な位置について関心の低さが表れて",
+    "zone": "A"
+   },
+   {
+    "doc": "38_0_38_78",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "生産森林組合の多くは、昭和 41 年の入会林野近代化法制定以降、入会林野が整備されて設立されたものである。生産森林組合の設立後も、その運営実態が設立前と大きくは変わらない場合も多いとされる。センサスで示される生産森林組合の施業動向には、組合",
+    "zone": "A"
+   },
+   {
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "近年, 豪雨災害の分野では, 雨量・水位などのリアルタイム観測情報の提供を核とした防災情報ページの整備が進んでいる. 全国規模では, 2001年6月の国土交通省河川局所管雨量・水位観測所のほぼすべての公開, 2003年6月の国土交通省河川局",
+    "zone": "B"
+   },
+   {
+    "doc": "00458_jfeskouen_138_0_138_103",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "鋳造材の組織予測が可能になれば、目的とする組織を得るための鋳造方案を事前の計算機シミュレーションにより作成することが出来、鋳造工程全体の時間と費用が大きく削減される。しかし、凝固組織予測においては、結晶核を任意の場所に生成させる必要があり、",
+    "zone": "B"
+   },
+   {
+    "doc": "00903_jspfsm_66_5_66_386",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "松永俊樹（秋田大学医学部附属病院リハビリテーション科）平成27年のわが国の平均寿命は，厚生労働省の発表によると男性が80.79歳，女性が87.05歳で，ともに過去最高を更新した．一方で，日常生活に制限のない期間（健康寿命）は，内閣府公表の平",
+    "zone": "B"
+   },
+   {
+    "doc": "01045_cookeryscience_43_2_43_57",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "この度，日本調理科学会平成 \u0018\u0018 年度大会において，学会賞を戴くという身に余る栄誉に浴せたことは，これまで私の研究を様々な形で支えてくださった恩師を始め多くの先生方の支援があったからと，こころより感謝申しあげます。授賞対象となった研究を始め",
+    "zone": "B"
+   },
+   {
+    "doc": "01048_uhs_2014_85_2014_15",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "摘されているが、情報の問題は住宅リフォームの実施回数や規模だけではなく、他の側面にも深く影響していると考えられる。そこで、本稿では中古住宅市場における情報の非対称性が住宅リフォームに及ぼす影響について考察してみよう。",
+    "zone": "B"
+   },
+   {
+    "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "配布開始から5年以上経過した現在でも, このように多くの腫瘤陰影像を含む胸部単純X線像のデータベースは世界でも唯一のもので, コンピュータ支援診断(CAD)の研究などに, 世界中の研究施設で活用されています. これからも, コンピュータ・プ",
+    "zone": "B"
+   },
+   {
+    "doc": "01162_ikakikaigaku_75_10_75_KJ00003953671",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "国民の医療に対する不安を払拭させるためには，医療情報の透明性によって医療サービスの差別化を図る必要がある。この医療サービスの差別化を図るためには，医療機器の安全性の向上が必要であり，臨床工学技士による医療機器の定期的な保守点検と横断的かつ効",
+    "zone": "B"
+   },
+   {
+    "doc": "02025_jsmezairiki_2004_0_2004_221",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "荷駆動部から構成されている。主な特徴として、左右のモーターを連動させて左右均等な変位を試験片に負荷することにより試料中心位置の移動を防止し、また炉外に取付けたクリップゲージとロードセルから変位と荷重の計測が可能である。",
+    "zone": "B"
+   }
+  ]
+ },
+ "数据集": {
+  "counts": {
+   "fn": 33,
+   "fn_ocr_miss": 6,
+   "fn_partial": 4,
+   "fn_rule_miss": 23,
+   "fp": 10
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00067_shogakushodoshi_2024_34_2024_1",
+    "gold_brief": "早稲田大学図書館古典籍総合データベース",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00084_jsis_2010_611_2010_611_157",
+    "gold_brief": "Webcat Plus",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+    "gold_brief": "平成25年版消費者白書",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "部分缺失",
+    "doc": "00102_jes_13_3_13_3_93",
+    "gold_brief": "Utsunomiya Local Meteorological Observatory (monthly precipitation and average temperature, 2000 and 1971–2000)",
+    "presence_rate": 0.727,
+    "zone": "A"
+   },
+   {
+    "attribution": "部分缺失",
+    "doc": "00106_ajhs_6_0_6_59",
+    "gold_brief": "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録（文献抽出に用いたデータベース、全173件）",
+    "presence_rate": 0.5,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+    "gold_brief": "内閣府 平成25年版障害者白書（下肢機能障害児童数 約七千人）",
+    "presence_rate": 0.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00129_jshuppan_52_0_52_1",
+    "gold_brief": "『出版指標年報』の統計情報",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00228_sanjigen_12_0_12_181",
+    "gold_brief": "フリーの顔座標データ [3]",
+    "presence_rate": 0.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00568_taiikushi_30_0_30_1",
+    "gold_brief": "文部省年報 各年度版 | 埼玉県統計書 各年度版",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "01273_geosoc_115_8_115_8_423",
+    "gold_brief": "国土地理院 1:25,000 地形図「Kotaki」「Echigohiraiwa」",
+    "presence_rate": 0.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "部分缺失",
+    "doc": "01291_swsj_63_1_63_1_29",
+    "gold_brief": "Digital data from the Japan Coast Guard（海上保安庁水路部提供の海底地形デジタルデータ）",
+    "presence_rate": 0.6,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "gold_brief": "Nakayoshi と Kuchibue データベース | 朝日新聞 1993 年版・日本経済新聞 2002 年版（tri-gram 表作成用）",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02115_jieenermix_100_1_100_62",
+    "gold_brief": "E-Stat 木材統計調査 木材需給報告書（農林水産省） | 資源エネルギー庁 B表 市町村別認定・導入量",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+    "gold_brief": "日本産業機械工業会の統計",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02180_johokanri_45_11_45_11_798",
+    "gold_brief": "香港センサス統計局 | 総務省「平成14年度情報通信白書」 | 香港電訊管理局",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02191_jcersjsuppl_112_0_112_0_S477",
+    "gold_brief": "JCPDS 26-1479 (1995)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02240_jstroke_41_2_41_10626",
+    "gold_brief": "第2回東京都脳卒中救急搬送体制実態調査",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "10",
+    "gold_brief": "農林業センサス | 農業構造動態調査報告書 | 就業構造基本調査",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "2025_1",
+    "gold_brief": "国土地理院基盤地図情報数値標高モデル（10 mメッシュ・5 mメッシュ）",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "29_0_29_91",
+    "gold_brief": "水文水質データベース | ダム諸量データベース | 国土交通省が開示した堆砂データ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "51_3+4_51_3+4_21",
+    "gold_brief": "Swiss-Prot",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00256_taesj_7_4_7_J07.054",
+    "gold_brief": "熱力学データベース MALT for Windows",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+    "gold_brief": "Swiss-Prot",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00345_sangyoeisei_55_1_55_B12009",
+    "gold_brief": "公益財団法人東京都予防医学協会 定期健康診断データベース | 厚生労働省 定期健康診断結果報告",
+    "presence_rate": 0.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "gold_brief": "NTTレゾナント社のgooリサーチ",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00629_ajps_9_4_9_317",
+    "gold_brief": "社会医療診療行為別調査",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "部分缺失",
+    "doc": "00777_reccej_62_2_62_19",
+    "gold_brief": "東京都福祉サービス第三者評価における利用者調査結果（とうきょう福祉ナビゲーション）",
+    "presence_rate": 0.667,
+    "zone": "B"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "01061_johokanri_55_10_55_705",
+    "gold_brief": "Webページアーカイブ（1999年以降、200億ページ以上） | Twitter・ブログのクロールデータ | 地球環境に関するデータベース（約10ペタバイト）",
+    "presence_rate": 0.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "01150_stijournal_20_1_20_65",
+    "gold_brief": "Instagram投稿写真データ（清水寺・伊勢神宮・御殿場アウトレット・日光東照宮の4スポット） | 4観光スポットの公式サイト掲載写真・説明文",
+    "presence_rate": 0.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+    "gold_brief": "KGデータベース",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01433_jsdt_55_10_55_581",
+    "gold_brief": "日本透析医学会の統計調査",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01979_tak_46_4_46_KJ00005709359",
+    "gold_brief": "IKONOS パンシャープン画像",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02046_jans_40_0_40_40529",
+    "gold_brief": "病院データベース",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00057_jjca1963_43_2_43_2_AP3",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "兩八の橋部の1/12,500発生地（2004.10.24 編成） | 国土地理院調査の1/10,000発生地（2004.10.24 編成）",
+    "zone": "A"
+   },
+   {
+    "doc": "00138_jjsai_23_3_23_404",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "標準レジストリ",
+    "zone": "A"
+   },
+   {
+    "doc": "00179_fpj_130_5_130_5_362",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "EMBL-EBI",
+    "zone": "A"
+   },
+   {
+    "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "DDBJ",
+    "zone": "A"
+   },
+   {
+    "doc": "00864_jjapbot_88_2_88_88_2_10429",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "CD-ROM 地図で見る日本地名索引",
+    "zone": "A"
+   },
+   {
+    "doc": "01207_jact_7_3_7_3_327",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "1940 El Centro record (ELC) | 1978 Tohoku University record (TOH) | 1995 Fukiai record (FKI)",
+    "zone": "A"
+   },
+   {
+    "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "ImageNet",
+    "zone": "A"
+   },
+   {
+    "doc": "01259_todaibusseironshu_8_0_8_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "EMBL-EBI",
+    "zone": "A"
+   },
+   {
+    "doc": "02236_dmj_44_5_44_2025-028",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "GO",
+    "zone": "A"
+   },
+   {
+    "doc": "23_3_23_404",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "標準レジストリ",
+    "zone": "B"
+   }
+  ]
+ },
+ "期": {
+  "counts": {
+   "fn": 45,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 45,
+   "fp": 2
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00005_jjsrt_46_4_46_400",
+    "gold_brief": "4",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00038_tjem_208_3_208_3_261",
+    "gold_brief": "3",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00067_shogakushodoshi_2024_34_2024_1",
+    "gold_brief": "34",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00102_jes_13_3_13_3_93",
+    "gold_brief": "3",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00136_jjsps_42_5_42_KJ00004362624",
+    "gold_brief": "5",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00150_circj_82_2_82_CJ-66-0148",
+    "gold_brief": "2",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00211_jstroke_44_5_44_10993",
+    "gold_brief": "5",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00214_jjrt_66_11_66_11_1485",
+    "gold_brief": "11",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00218_jjgs_54_5_54_2020.0020",
+    "gold_brief": "5",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00492_circj_73_8_73_CJ-08-1146",
+    "gold_brief": "8",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00535_irdr_12_4_12_2023.01086",
+    "gold_brief": "4",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00568_taiikushi_30_0_30_1",
+    "gold_brief": "30",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00575_lepid_67_1_67_Cover1",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+    "gold_brief": "No.02-12",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00600_cha1953_2004_97_2004_97_1",
+    "gold_brief": "97",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00813_fstr_13_4_13_4_418",
+    "gold_brief": "4",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00850_tits_26_1_26_1_3",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01178_jcul_78_0_78_1231",
+    "gold_brief": "78",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+    "gold_brief": "4",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01197_kobunshi_73_4_73_141",
+    "gold_brief": "4",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01218_dncjournal_31_0_31_56",
+    "gold_brief": "31",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01304_ijerd_3_1_3_1",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01511_jscfw_14_0_14_35",
+    "gold_brief": "14",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "gold_brief": "125",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01574_ddt_18_1_18_2023.01102",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01681_jsmemsd_2011_0_2011_35",
+    "gold_brief": "11-7",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "01-16",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02084_kaiganrin_22_1_22_1",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02191_jcersjsuppl_112_0_112_0_S477",
+    "gold_brief": "5",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02236_dmj_44_5_44_2025-028",
+    "gold_brief": "5",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02240_jstroke_41_2_41_10626",
+    "gold_brief": "2",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02345_jcss_8_4_8_4_467",
+    "gold_brief": "4",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "2025_1",
+    "gold_brief": "63",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "208_3_208_3_261",
+    "gold_brief": "3",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "35_12_35_12_737",
+    "gold_brief": "12",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "55_1_55_B12009",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "59_3-4_59_79",
+    "gold_brief": "3-4",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00345_sangyoeisei_55_1_55_B12009",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00930_ijoms_19_2_19_71",
+    "gold_brief": "2",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+    "gold_brief": "2021年7月号",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01048_uhs_2014_85_2014_15",
+    "gold_brief": "85",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01433_jsdt_55_10_55_581",
+    "gold_brief": "10",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01978_jsppe_39_1_39_39-1-03",
+    "gold_brief": "1",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02019_jbr_34_2_34_71",
+    "gold_brief": "2",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "23_3_23_404",
+    "gold_brief": "3",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "4",
+    "zone": "A"
+   },
+   {
+    "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "16",
+    "zone": "A"
+   }
+  ]
+ },
+ "期刊": {
+  "counts": {
+   "fn": 5,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 5,
+   "fp": 38
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "10",
+    "gold_brief": "比較民俗研究",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "126_3_126_3_345",
+    "gold_brief": "電学論 D",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "2025S_0_2025S_15",
+    "gold_brief": "2025年度精密工学会春季大会学術講演会講演論文集",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "35_12_35_12_737",
+    "gold_brief": "ターボ機械",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "54_2_54_JJID.2001.47",
+    "gold_brief": "Jpn. J. Infect. Dis.",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00043_geosocabst_2005_0_2005_222_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本地質学会学術大会講演要旨",
+    "zone": "A"
+   },
+   {
+    "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "00057_jjca1963_43_2_43_2_AP3",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "地図",
+    "zone": "A"
+   },
+   {
+    "doc": "00067_shogakushodoshi_2024_34_2024_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "篆隷文体",
+    "zone": "A"
+   },
+   {
+    "doc": "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "00094_shogakushodoshi_2010_20_2010_20_81",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "書学書道史研究",
+    "zone": "A"
+   },
+   {
+    "doc": "00182_vconf_2022_0_2022_108",
+    "gold_presence": "unknown",
+    "pred_brief": "バーチャル学会発表概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "00186_toxpt_48.1_0_48.1_AWL2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本毒性学会学術年会",
+    "zone": "A"
+   },
+   {
+    "doc": "00207_jfsc_130_0_130_628",
+    "gold_presence": "unknown",
+    "pred_brief": "日本森林学会大会発表データベース",
+    "zone": "A"
+   },
+   {
+    "doc": "00213_jscstaikai_28_0_28_23",
+    "gold_presence": "unknown",
+    "pred_brief": "日本計算機統計学会大会論文集",
+    "zone": "A"
+   },
+   {
+    "doc": "00222_ajg_2018s_0_2018s_000028",
+    "gold_presence": "unknown",
+    "pred_brief": "日本地理学会発表要旨集",
+    "zone": "A"
+   },
+   {
+    "doc": "00478_toxpt_52.1_0_52.1_IL-1",
+    "gold_presence": "unknown",
+    "pred_brief": "日本毒性学会学術年会",
+    "zone": "A"
+   },
+   {
+    "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "00501_jpsgaiyo_68.2.3_0_68.2.3_395_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "00530_jtsjs_133_0_133_43",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "全国大学国語教育学会国語科教育研究：大会研究発表要旨集",
+    "zone": "A"
+   },
+   {
+    "doc": "00543_jiebiomassronbun_15_0_15_77",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "バイオマス科学会議発表論文集",
+    "zone": "A"
+   },
+   {
+    "doc": "00560_jspehss_70_0_70_178_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本体育学会大会予稿集",
+    "zone": "A"
+   },
+   {
+    "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+    "gold_presence": "unknown",
+    "pred_brief": "生物物理",
+    "zone": "A"
+   },
+   {
+    "doc": "00579_sabo_75_1_75_Pict01_2",
+    "gold_presence": "unknown",
+    "pred_brief": "はかる",
+    "zone": "A"
+   },
+   {
+    "doc": "00793_nihonbungaku_59_12_59_KJ00010169252",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "浪華侠夫伝",
+    "zone": "A"
+   },
+   {
+    "doc": "00831_jasmin_2011f_0_2011f_0_26",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "経営情報学会　全国研究発表大会要旨集",
+    "zone": "A"
+   },
+   {
+    "doc": "00857_jpsgaiyo_61.2.2_0_61.2.2_139_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "00878_ibra_1_3_1_3_31",
+    "gold_presence": "unknown",
+    "pred_brief": "バイオフィリア",
+    "zone": "A"
+   },
+   {
+    "doc": "00889_thpt_22_0_22_0_28",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "東海北陸理学療法学術大会誌",
+    "zone": "A"
+   },
+   {
+    "doc": "01235_arerugi_58_8-9_58_KJ00006529919",
+    "gold_presence": "unknown",
+    "pred_brief": "アレルギー",
+    "zone": "A"
+   },
+   {
+    "doc": "01259_todaibusseironshu_8_0_8_2",
+    "gold_presence": "unknown",
+    "pred_brief": "仏教文化研究論集",
+    "zone": "A"
+   },
+   {
+    "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本薬物動態学会年会講演要旨集",
+    "zone": "A"
+   },
+   {
+    "doc": "02225_jasmin_2010s_0_2010s_0_3",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "経営情報学会　全国研究発表大会要旨集",
+    "zone": "A"
+   },
+   {
+    "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "A"
+   },
+   {
+    "doc": "09_漢文學會々報_1934_渡邊末吾",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "漢文學會々報",
+    "zone": "A"
+   },
+   {
+    "doc": "00277_cjpt_48S1_0_48S1_E-68_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "健康増進・ヘルスプロモーション",
+    "zone": "B"
+   },
+   {
+    "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+    "gold_presence": "unknown",
+    "pred_brief": "日本物理学会講演概要集",
+    "zone": "B"
+   },
+   {
+    "doc": "00458_jfeskouen_138_0_138_103",
+    "gold_presence": "unknown",
+    "pred_brief": "鋳造工学 全国講演大会講演概要集",
+    "zone": "B"
+   },
+   {
+    "doc": "00938_amjsp_2011s_0_2011s_0_128",
+    "gold_presence": "unknown",
+    "pred_brief": "特定非営利活動法人　日本歯周病学会学術大会 プログラムおよび講演抄録集",
+    "zone": "B"
+   },
+   {
+    "doc": "01049_ckg_19_1_19_169",
+    "gold_presence": "unknown",
+    "pred_brief": "地域活性研究",
+    "zone": "B"
+   },
+   {
+    "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+    "gold_presence": "unknown",
+    "pred_brief": "画像通信",
+    "zone": "B"
+   },
+   {
+    "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "NTT Basic Research Laboratories Fumiaki Morikoshi",
+    "zone": "B"
+   }
+  ]
+ },
+ "机构": {
+  "counts": {
+   "fn": 84,
+   "fn_ocr_miss": 3,
+   "fn_partial": 1,
+   "fn_rule_miss": 80,
+   "fp": 7
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00006_jasvet_33_1_33_17",
+    "gold_brief": "NPO 法人ロッコ, 〒104-0061 東京都中央区銀座 6 丁目 13 番 16 号 銀座 wall ビル UCF5 階 | 職業能力開発総合大学校, 能力開発院, 情報通信ユニット, 〒187-0035 東京都小平市小川西町 2-32",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00010_arepj_53_0_53_199",
+    "gold_brief": "法政大学 | 東京大学 | 久留米大学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+    "gold_brief": "大阪府教育センター科学教育部（558-0011 大阪市住吉区苅田 4-13-23） | 美原町立さつき野小学校",
+    "presence_rate": 0.333,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00049_jsoft_28_6_28_952",
+    "gold_brief": "筑波大学図書館情報学系 | 筑波大学大学院図書館情報メディア研究科",
+    "presence_rate": 0.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00057_jjca1963_43_2_43_2_AP3",
+    "gold_brief": "国土地理院",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+    "gold_brief": "産総研 太陽光発電研究センター",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00064_chiikiigaku_31_6_31_27",
+    "gold_brief": "野村内科クリニック",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00084_jsis_2010_611_2010_611_157",
+    "gold_brief": "西南学院大学商学部",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00095_scej_2007f_0_2007f_0_873",
+    "gold_brief": "早大理工",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00102_jes_13_3_13_3_93",
+    "gold_brief": "Equine Research Institute, Japan Racing Association | Education Center of Japan Farriers Association",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+    "gold_brief": "滋賀県立大 | 滋賀県立大 | 滋賀県立大",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00133_dentalradiology_48_4_48_4_61",
+    "gold_brief": "日本大学歯学部放射線学教室 | 総合歯学研究所高度先端医療研究部門 | 放射線医学総合研究所重粒子医科学センター医学物理部",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00150_circj_82_2_82_CJ-66-0148",
+    "gold_brief": "Department of Cardiology, Nagoya University Graduate School of Medicine",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+    "gold_brief": "スズキ (株) | 三菱重工業 (株) | （株）IPA",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00165_jjsre_32_5_32_KJ00006628872",
+    "gold_brief": "木村内科・呼吸器科医院",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00179_fpj_130_5_130_5_362",
+    "gold_brief": "福岡大学 理学部 地球圏科学科 | 福岡大学大学院 地球圏科学専攻",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00185_circj_79_9_79_CJ-15-0811",
+    "gold_brief": "Second Department of Internal Medicine, School of Medicine, University of Occupational and Environmental Health, Kitakyu",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00214_jjrt_66_11_66_11_1485",
+    "gold_brief": "科学技術振興機構さきがけ | ユトレヒト大学理論疫学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00228_sanjigen_12_0_12_181",
+    "gold_brief": "長崎大学工学部 | 長崎大学大学院 | すずき矯正歯科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00461_jssst_35_4_35_44",
+    "gold_brief": "南山大学国際教養学部 | 和歌山大学システム工学部 | 岡山大学大学院自然科学研究科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+    "gold_brief": "Graduate School of Science and Technology, Tokyo University of Science | NTT DOCOMO, INC.",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+    "gold_brief": "北陸先端大 | JAIST",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00492_circj_73_8_73_CJ-08-1146",
+    "gold_brief": "Department of Cardiovascular Medicine, Graduate School of Medical Science, Kumamoto University | Health Care Center, Kum",
+    "presence_rate": 0.889,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00526_jjrs_9_2_9_09020093",
+    "gold_brief": "山形県立新庄病院内科 | 山形大学医学部内科学第一（循環・呼吸・腎臟内科学）講座",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00528_ssi_4_1_4_1",
+    "gold_brief": "山梨英和大学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00530_jtsjs_133_0_133_43",
+    "gold_brief": "京都教育大学附属桃山中学校",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00536_let_57_0_57_1",
+    "gold_brief": "Kwansei Gakuin University",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00548_jjloa2008_2008_19_2008_19_28",
+    "gold_brief": "イーライン矯正歯科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00563_ibk_66_3_66_1115",
+    "gold_brief": "Taisho University",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00572_jkg_53_5_53_KJ00000980098",
+    "gold_brief": "アクセンチュア(株) 官公庁本部",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00600_cha1953_2004_97_2004_97_1",
+    "gold_brief": "長崎県総合農林試験場東彼杵茶業支場",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00606_jsmeted_2005_0_2005_53",
+    "gold_brief": "産業技術総合研究所（産総研）",
+    "presence_rate": 0.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00612_aijjse_68B_0_68B_207",
+    "gold_brief": "武蔵野大学大学院工学研究科 | 岐阜工業高等専門学校 建築学科 | 徳山工業高等専門学校",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00623_ihj_59_6_59_17-563",
+    "gold_brief": "Department of Cardiovascular Medicine, National Cerebral and Cardiovascular Center, Suita, Japan | Department of Advance",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00796_jjrs_10_3_10_10030229",
+    "gold_brief": "国立病院機構大牟田病院呼吸器内科 | 国立病院機構大牟田病院検査科 | 国際医療福祉大学福岡保健医療学部医学検査学科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00811_pacjpa_73_0_73_WS092",
+    "gold_brief": "駒澤大学 | 浜松医科大学 | 神戸学院大学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00837_jjsps_45_3_45_KJ00005746292",
+    "gold_brief": "兵庫県立こども病院外科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00850_tits_26_1_26_1_3",
+    "gold_brief": "帝京大学SIRC",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00878_ibra_1_3_1_3_31",
+    "gold_brief": "Hope Worldwide Pakistan",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01167_timestudies_7_0_7_21",
+    "gold_brief": "立命館大学産業社会学部",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01178_jcul_78_0_78_1231",
+    "gold_brief": "関西学院大学図書館利用サービス課 | 関西学院大学非常勤講師 | 国際大学松下図書・情報センター",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01197_kobunshi_73_4_73_141",
+    "gold_brief": "産業技術総合研究所細胞分子工学研究部門",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01242_jssst_35_1_35_1_86",
+    "gold_brief": "東京大学生産技術研究所",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01245_ieejpes_132_2_132_2_163",
+    "gold_brief": "（財）電力中央研究所 電力技術研究所 | （財）電力中央研究所 システム技術研究所",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01258_kakyoshi_49_11_49_KJ00003522947",
+    "gold_brief": "岡崎国立共同研究機構 計算科学研究センター",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01282_jsms_66_9_66_682",
+    "gold_brief": "Ritsumeikan Univ., Nojihigashi, Kusatsu, 525-8577 Japan",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01290_jssst_27_1_27_1_1_37",
+    "gold_brief": "電気通信大学大学院情報システム学研究科 | 科学技術振興機構",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+    "gold_brief": "Kyoritsu University of Pharmacy, 1-5-30 Shiba-koen, Minato-ku 105-8512, Japan",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01511_jscfw_14_0_14_35",
+    "gold_brief": "新潟医療福祉大学博士課程",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01536_ihj_62_5_62_21-054",
+    "gold_brief": "Department of Ultrasound, Zhongshan Hospital Xiamen University, Xiamen, China | Department of Medicine, Fujian Medical U",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01568_jcns_25_5_25_402",
+    "gold_brief": "名古屋大学附属病院放射線科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+    "gold_brief": "東京厚生年金病院リハビリテーション室 | 介護老人保健施設シオン | 信州大学医療技術短期大学部理学療法学科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01716_sanyor_21_0_21_KJ00009782639",
+    "gold_brief": "山陽学園大学総合人間学部言語文化学科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "gold_brief": "北見工業大学 | 北見工業大学大学院 | （株）日東バイオン",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01801_jjlawpsychology_19_1_19_67",
+    "gold_brief": "立命館大学大学院文学研究科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01805_phlebol_31_1_31_19-28",
+    "gold_brief": "千葉県がんセンター脳神経外科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01827_jschn_33_0_33_33_106",
+    "gold_brief": "北海道医療大学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02115_jieenermix_100_1_100_62",
+    "gold_brief": "株式会社グリーン・エネルギー研究所",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02133_nmc_54_1_54_oa2013-0201",
+    "gold_brief": "Department of Neurosurgery, Faculty of Medicine, University of Tsukuba | Department of Endovascular Neurosurgery, Torano",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02138_faruawpsj_57_8_57_777",
+    "gold_brief": "大原薬品工業(株)",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02153_sci_SCI25_0_SCI25_800",
+    "gold_brief": "東京電機大学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02156_jjsre_23_3_23_KJ00001999161",
+    "gold_brief": "兵庫県立成人病センター呼吸器外科",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+    "gold_brief": "上海侍好味之素食品（方） | 石川島播磨重工業 (株) | （株） 石井鐵工所",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02180_johokanri_45_11_45_11_798",
+    "gold_brief": "日本政策投資銀行 シンガポール駐在員事務所",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02184_ieiej_25_11_25_866",
+    "gold_brief": "関西電力(株)地域共生・広報室都市再生プロジェクトチーム",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02225_jasmin_2010s_0_2010s_0_3",
+    "gold_brief": "PMI 日本支部",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02293_jse_43_3_43_201",
+    "gold_brief": "札幌医科大学医学部細胞生理学講座",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "2025S_0_2025S_15",
+    "gold_brief": "(地独) 東京都立産業技術研究センター",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "29_0_29_91",
+    "gold_brief": "福島大学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "38_0_38_78",
+    "gold_brief": "京都大学 | 滋賀県立大学",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "40_Supplement1_40_Supplement1_103",
+    "gold_brief": "山梨大学教育人間科学部生涯学習講座",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00383_jjws_90_6_90_415",
+    "gold_brief": "大阪大学",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "gold_brief": "東北大学災害制御研究センター",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00458_jfeskouen_138_0_138_103",
+    "gold_brief": "北海道大学（院） | 北海道大学工学研究科",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00629_ajps_9_4_9_317",
+    "gold_brief": "オアシス歯科医院東刈谷（東海支部） | 愛知学院大学歯学部附属病院歯科技工部 | 愛知学院大学歯学部有床義歯学講座",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00658_haigan_47_4_47_4_327",
+    "gold_brief": "愛知県がんセンター中央病院胸部外科",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00777_reccej_62_2_62_19",
+    "gold_brief": "法政大学大学院政策創造研究科 福祉経営・政策創造",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "部分缺失",
+    "doc": "00930_ijoms_19_2_19_71",
+    "gold_brief": "Departments of Community Oral Health, and Oral Diagnostics, Nihon University School of Dentistry at Matsudo, Mat sudo, C",
+    "presence_rate": 0.692,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01096_johokanri_45_9_45_9_613",
+    "gold_brief": "ユサコ（株）マーケティングセンター",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01110_apg_69_2_69_201722",
+    "gold_brief": "Department of Biology, Graduate School of Science, Kobe University | Herbarium Bogoriense (BO), Botany Division, Researc",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01447_photogrst_74_6_74_290",
+    "gold_brief": "光機能性材料研究室",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01907_jsr_74_3_74_469",
+    "gold_brief": "兵庫県立大学",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01979_tak_46_4_46_KJ00005709359",
+    "gold_brief": "近畿大学農学研究科",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02562_jseejaarc_2009_0_2009_358",
+    "gold_brief": "鳥取大学教育センター",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00804_ieejjia_9_1_9_L1_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "ZI-QIANG ZHU (The Univ. of Sheffield",
+    "zone": "A"
+   },
+   {
+    "doc": "00844_grass_48_2_48_KJ00001917649",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "日本農学会のホームページの維持管理を財団法人農学会へ委託する案について審議し，承認された。ホームページの活用について意見があった。 | 3) 平成14年度から農学会の事務を日本学会事務センターに委託すること，それに伴い事務所を東大農学部から",
+    "zone": "A"
+   },
+   {
+    "doc": "01171_butsuri_68_5_68_KJ00008685941",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "京都大学基礎物理学研究所 木村利栄理論物理学賞選考委員会 kimurasho@yukawa.kyoto-u.ac.jp | 内容 国際学会開催支援 | 対象 宇宙科学研究を推進している国内の学術団体（研究所，大学等）で，宇宙理学（地上観測除",
+    "zone": "A"
+   },
+   {
+    "doc": "01684_jcssjclayscience_15_4_15_KJ00007904383",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Correspondence concerning overseas subscriptions, back numbers and complaints of non-receipt should be sent to the Japan",
+    "zone": "A"
+   },
+   {
+    "doc": "00722_jssxmeeting_37_0_37_2",
+    "gold_presence": "unknown",
+    "pred_brief": "パシフィコ横浜 会議センター | 【年会 長】平林 英樹 武田薬品工業株式会社 | 薬物動態研究所",
+    "zone": "B"
+   },
+   {
+    "doc": "00903_jspfsm_66_5_66_386",
+    "gold_presence": "unknown",
+    "pred_brief": "鈴木一夫（本荘第一病院保健センター | 菅原慶勇（公益社団法人秋田県理学療法士会（市立秋田総合病院リハビリテーション科",
+    "zone": "B"
+   },
+   {
+    "doc": "00938_amjsp_2011s_0_2011s_0_128",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "【結論】学生が病院実習中に禁煙支援に関わる機会がないため，喫煙に関わる医学的知識および患者の禁煙支援に携わる意識の低下がみられた。病院スタッフの禁煙支援に携わる意識改革および学生の実習体制を整えることが必要と考えられた。",
+    "zone": "B"
+   }
+  ]
+ },
+ "标题": {
+  "counts": {
+   "fn": 3,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 3,
+   "fp": 6
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00850_tits_26_1_26_1_3",
+    "gold_brief": "表紙の画",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+    "gold_brief": "FUNCTIONAL CHARACTERIZATION OF NUCLEOBASE UPTAKE AT THE PLACENTA AND ITS RELEVANCE TO THE FETOPLACENTAL TOXICITY",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01351_faruawpsj_48_5_48_KJ00009750106",
+    "gold_brief": "2012 CALENDAR",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00136_jjsps_42_5_42_KJ00004362624",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Journal of the Japanese Society of Pediatric Surgeons Volume 42, Number 5, August 2006",
+    "zone": "A"
+   },
+   {
+    "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+    "gold_presence": "unknown",
+    "pred_brief": "9.8。建設機械および鉄道車両用機関",
+    "zone": "A"
+   },
+   {
+    "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Coastal Environments and the Expected Role Yusaku KYOZUKA (1)",
+    "zone": "A"
+   },
+   {
+    "doc": "00845_grass_58_1_58_KJ00008075688",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Uozumi, S., S. Deguchi, E. Tono and M. Kaneko Weed Suppression Utilizing Hairy Vetch (Vicia villosa Roth) Living Mulch i",
+    "zone": "A"
+   },
+   {
+    "doc": "01171_butsuri_68_5_68_KJ00008685941",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "■一般財団法人キャノン財団第5回 (2013年) 研究助成",
+    "zone": "A"
+   },
+   {
+    "doc": "01684_jcssjclayscience_15_4_15_KJ00007904383",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Clay Science will be published four times a year and four numbers will constitute a volume. Members of the Clay Science ",
+    "zone": "A"
+   }
+  ]
+ },
+ "正文": {
+  "counts": {
+   "fn": 8,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 8,
+   "fp": 17
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00043_geosocabst_2005_0_2005_222_2",
+    "gold_brief": "今回演者らは、間人小学校前の海岸につくられたプールの周辺にもドーム状構造が発達している事を確認した。この地点のドーム状構造は道路から海岸における斜面に多数見られるもので、直径数m～10m大のほぼ円形を呈する断面が密集している。",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+    "gold_brief": "compound semiconductor has attracted considerable attention as a more earth abundant, cheaper, and nontoxic alternative ",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00165_jjsre_32_5_32_KJ00006628872",
+    "gold_brief": "今回紹介する文献を見た人の中には、なんで今さら LVRS (lung volume reduction surgery) と思った人も多いと思われる。",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00593_itewac_2011_0_2011_3_4",
+    "gold_brief": "我々は，IC カードを用いずに，CAS 機能を受信機内に搭載し，放送経由でセキュアに更新可能なダウンローダブル CAS（以下，D-CAS）の研究を進めている[1]．",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01275_pacjpa_74_0_74_2PM141",
+    "gold_brief": "児童期後半から青年期初期にかけて「私はなぜ私なのか」「私はなぜ他の人ではなく私なのか」といった問い一自我体験一を経る人が約半数存在することが天谷(2005)により明らかとなっている。",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+    "gold_brief": "ダイアモンド格子とは、4つの磁性イオンがダイアモンド（菱）型に配置し、それらがダイアモンドの対角線上にある2つの頂点をそれぞれ両隣と共有して鎖を形成する系を指す（図1）。",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01016_jsmeapbio_2007.3_0_2007.3_S116",
+    "gold_brief": "The dual task paradigm is an often encountered situation in daily living[1]. The competition of attentional demands of b",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+    "gold_brief": "本分光法をRb原子に適用して励起状態の超微細構造単位間の共鳴周波数を測定し、超微細構造定数を精密に決定することを試みている。前回まで $ ^{87} $Rb原子の $ D_{2} $線の励起状態の超微細構造分裂信号に対して再帰励起分光を行い",
+    "presence_rate": 0.92,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00033_jje_47_1_47_Cover1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "仰臥位搬送時の加減速による血圧変動の解析\n小野貴彦，坂谷健治，齊藤充行，疋田真一，小林康秀……1\n視線入力システムによるポイント操作時のクリック方法と\nドラッグ&ドロップ方法の提案－若年者と高齢者の比較一\n村田厚生，三宅貴士，森若誠……10",
+    "zone": "A"
+   },
+   {
+    "doc": "00057_jjca1963_43_2_43_2_AP3",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "平成14年（2004年）新潟県中越地震二件発生地域を発生域に含めた発生地域の使用、利活化等を含む二件の調査を進めるに至るもので、また一 piece 地域については、国地震回答（平成16年10月24日-26日）の結果と similarly し",
+    "zone": "A"
+   },
+   {
+    "doc": "00136_jjsps_42_5_42_KJ00004362624",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Study of Secondary Pulmonary Perfusion Abnormality in Long-Term Survivors of Biliary Atresia ......Hideyuki Sasaki, et a",
+    "zone": "A"
+   },
+   {
+    "doc": "00186_toxpt_48.1_0_48.1_AWL2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "○黒川 雄二\n公益財団法人佐々木研究所\n\nAcademic Promotion of International Standards and Establishment of Toxicologist Certification Syste",
+    "zone": "A"
+   },
+   {
+    "doc": "00478_toxpt_52.1_0_52.1_IL-1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Malaysia faces significant challenges in toxicology due to industrialization, agricultural practices, environmental poll",
+    "zone": "A"
+   },
+   {
+    "doc": "00575_lepid_67_1_67_Cover1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "2016年5月23日\n蝶と蛾\n第67巻 第1号\n編集者 坂巻 祥孝\n発行人 岩野秀俊\n発行者 日本鱗翅学会\n113-0001 東京都文京区白山1-13-7 アクア白山ビル5F\n(振替口座 01030-2-15914)\n年会費 9,000 円",
+    "zone": "A"
+   },
+   {
+    "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "代表: 梅原 千慶 (科学技術振興機構), 長神 風二 (東北大学)\n\nOrganizer: Senkei Umehara (JST), Fuji Nagami (Tohoku Univ.)\n\nそもそも「科学コミュニケーション」とは、いった",
+    "zone": "A"
+   },
+   {
+    "doc": "00579_sabo_75_1_75_Pict01_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "（本文41－45頁参照）",
+    "zone": "A"
+   },
+   {
+    "doc": "00804_ieejjia_9_1_9_L1_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "EDITOR IN CHIEF TOMOKI YOKOYAMA (Tokyo Denki Univ.) VICE CHIEF YASUTAKA FUJIMOTO (Yokohama National Univ.)\n### « POWER E",
+    "zone": "A"
+   },
+   {
+    "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Coastal Environments and the Expected Role Yusaku KYOZUKA (1)\nfor Ocean Engineering\nApplication of Modified $k-\\varepsil",
+    "zone": "A"
+   },
+   {
+    "doc": "00845_grass_58_1_58_KJ00008075688",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Vol.58 No.1\nApril 2012\n\nUozumi, S., S. Deguchi, E. Tono and M. Kaneko Weed Suppression Utilizing Hairy Vetch (Vicia vill",
+    "zone": "A"
+   },
+   {
+    "doc": "00873_jpnjurol_102_2_102_KJ00007186935",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "JS-7\n20日(水) 名古屋能楽堂\n\nAUA Secretary / Loyola University Medical Center, Maywood, USA\nRobert C. Flanigan\nThe term renal cel",
+    "zone": "A"
+   },
+   {
+    "doc": "01171_butsuri_68_5_68_KJ00008685941",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "書類を添付し, admin@spss.or.jp宛に送付.\n問合せ先 252-5210相模原市中央区由野台3-1-1 公益財団法人宇宙科学振興会事務局 電話042-751-1126\nadmin@spss.or.jp http://www.s",
+    "zone": "A"
+   },
+   {
+    "doc": "01235_arerugi_58_8-9_58_KJ00006529919",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "特別プログラム\n抄録\n\n松永佳世子（藤田保健衛生大学 医学部 皮膚科学）\n\nパッチテスト（PT）はアレルギー性接触皮膚炎，薬剤アレルギーなどの遅延型アレルギーの原因を検査するin vivoの方法である。一方，卵白，牛乳などの食物や，ダニ抗原",
+    "zone": "A"
+   },
+   {
+    "doc": "01684_jcssjclayscience_15_4_15_KJ00007904383",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "222 Rosewood Drive, Danvers, MA 01923 USA\nPhone: (978) 750-8400 FAX: (978) 750-4744 Clay Science is published by the Cla",
+    "zone": "A"
+   },
+   {
+    "doc": "00938_amjsp_2011s_0_2011s_0_128",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "歯科衛生短大学生の喫煙に関する意識変化に関する調査\n大森みさき\n\n【対象および方法】対象：日本歯科大学新潟短期大学平成 22 年度第3学年（1年次57名，3年次58名），臨床実習6ヵ月経過調査時期：1年次5月に実施した喫煙の為害性に関する講",
+    "zone": "B"
+   },
+   {
+    "doc": "01351_faruawpsj_48_5_48_KJ00009750106",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "※ 開催日が変更されました。",
+    "zone": "B"
+   }
+  ]
+ },
+ "软件": {
+  "counts": {
+   "fn": 10,
+   "fn_ocr_miss": 0,
+   "fn_partial": 0,
+   "fn_rule_miss": 10,
+   "fp": 20
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00574_jjpm_51_10_51_KJ00007475749",
+    "gold_brief": "STAT FLEX VER 5.0",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00805_jecho_5_4_5_4_93",
+    "gold_brief": "Origin 6.0j",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00856_jscejhe_71_4_71_164",
+    "gold_brief": "MIKE by DHI ver.2014 MIKE11",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01245_ieejpes_132_2_132_2_163",
+    "gold_brief": "潮流計算プログラム L 法",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01716_sanyor_21_0_21_KJ00009782639",
+    "gold_brief": "SPSS 16.0 for Windows",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "59_3-4_59_79",
+    "gold_brief": "R",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00903_jspfsm_66_5_66_386",
+    "gold_brief": "SPSS21.0",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01096_johokanri_45_9_45_9_613",
+    "gold_brief": "S・F・X | OpenURL Generator | LinkFinderPlus",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01113_jnms_80_1_80_25",
+    "gold_brief": "SPSS Version 14.0",
+    "presence_rate": 1.0,
+    "zone": "B"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "01979_tak_46_4_46_KJ00005709359",
+    "gold_brief": "Definiens（旧称 eCognition）",
+    "presence_rate": 1.0,
+    "zone": "B"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00011_jacc_51_0_51_0_133",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "R",
+    "zone": "A"
+   },
+   {
+    "doc": "00179_fpj_130_5_130_5_362",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "VASP",
+    "zone": "A"
+   },
+   {
+    "doc": "00461_jssst_35_4_35_44",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "QAKE",
+    "zone": "A"
+   },
+   {
+    "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Gaussian",
+    "zone": "A"
+   },
+   {
+    "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "WIEN2k",
+    "zone": "A"
+   },
+   {
+    "doc": "00492_circj_73_8_73_CJ-08-1146",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "GraphPad Prism",
+    "zone": "A"
+   },
+   {
+    "doc": "00621_ijat_15_5_15_581",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "OpenNR-IF",
+    "zone": "A"
+   },
+   {
+    "doc": "00844_grass_48_2_48_KJ00001917649",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Excel",
+    "zone": "A"
+   },
+   {
+    "doc": "01171_butsuri_68_5_68_KJ00008685941",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "SPSS",
+    "zone": "A"
+   },
+   {
+    "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "R",
+    "zone": "A"
+   },
+   {
+    "doc": "01197_kobunshi_73_4_73_141",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "UMAP",
+    "zone": "A"
+   },
+   {
+    "doc": "01242_jssst_35_1_35_1_86",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "SAS | TensorFlow",
+    "zone": "A"
+   },
+   {
+    "doc": "01258_kakyoshi_49_11_49_KJ00003522947",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "R",
+    "zone": "A"
+   },
+   {
+    "doc": "01568_jcns_25_5_25_402",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Gaussian",
+    "zone": "A"
+   },
+   {
+    "doc": "01584_jmsj_88_5_88_5_799",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "JMA/MRI-CGCM | MOVE/MRI.COM",
+    "zone": "A"
+   },
+   {
+    "doc": "01770_jhbl_98_0_98_1",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "R | NIH Image 1.62",
+    "zone": "A"
+   },
+   {
+    "doc": "02184_ieiej_25_11_25_866",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "Excel",
+    "zone": "A"
+   },
+   {
+    "doc": "02240_jstroke_41_2_41_10626",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "SPSS",
+    "zone": "A"
+   },
+   {
+    "doc": "00256_taesj_7_4_7_J07.054",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "MALT for Windows | Mac Science YPRESS",
+    "zone": "B"
+   },
+   {
+    "doc": "01061_johokanri_55_10_55_705",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "socio-sense",
+    "zone": "B"
+   }
+  ]
+ },
+ "页码": {
+  "counts": {
+   "fn": 4,
+   "fn_ocr_miss": 1,
+   "fn_partial": 0,
+   "fn_rule_miss": 3,
+   "fp": 6
+  },
+  "fn": [
+   {
+    "attribution": "规则未选中",
+    "doc": "00043_geosocabst_2005_0_2005_222_2",
+    "gold_brief": "222",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00478_toxpt_52.1_0_52.1_IL-1",
+    "gold_brief": "IL-1",
+    "presence_rate": 1.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "OCR未读",
+    "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+    "gold_brief": "S22-S23",
+    "presence_rate": 0.0,
+    "zone": "A"
+   },
+   {
+    "attribution": "规则未选中",
+    "doc": "00579_sabo_75_1_75_Pict01_2",
+    "gold_brief": "41－45",
+    "presence_rate": 1.0,
+    "zone": "A"
+   }
+  ],
+  "fp": [
+   {
+    "doc": "00593_itewac_2011_0_2011_3_4",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "3-4",
+    "zone": "A"
+   },
+   {
+    "doc": "00811_pacjpa_73_0_73_WS092",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "216",
+    "zone": "A"
+   },
+   {
+    "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "10-55",
+    "zone": "A"
+   },
+   {
+    "doc": "00722_jssxmeeting_37_0_37_2",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "1-347",
+    "zone": "B"
+   },
+   {
+    "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "15-18",
+    "zone": "B"
+   },
+   {
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "gold_presence": "absent_in_source",
+    "pred_brief": "34-40",
+    "zone": "B"
+   }
+  ]
+ }
+}
