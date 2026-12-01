@@ -152,7 +152,43 @@ $py = 'D:\处理工具\2\multidoc-ocr-compare-main\.venv\Scripts\python.exe'
 
 ```powershell
 $env:KCI_ZJLAB_KEY = '<key>'          # 只在进程内，不落盘
+$env:KCI_NER_INREF = '1'              # 收录 in_ref 页（致谢常与参考文献同页）
 & $py 'coordination\eval\negative50\run_llm_ner.py' <doc>...
 ```
 
 产物落 `out_agent/deepseek/llm_neg/`，不碰 `out_llm_trial`。汇总见 `llm_eval_summary.json`。
+
+---
+
+## 开 in_ref 后的 LLM 真实误报率（2026-12-01 11:20，`T-20261201-NER-INREF`）
+
+`ner_lite.load_blocks()` 已加 `include_ref` 开关（默认关闭，`KCI_NER_INREF=1` 开启）。
+开启后重跑同一批样本：
+
+| 样本 | 篇数 | 耗时 | 产出记录 | 误报 |
+| --- | --- | --- | --- | --- |
+| 50 篇负例 | 50 | 108 s | 3（均为真实资助） | **0** |
+| 42 篇对抗样本 | 42 | 220 s | 10 | **1** |
+
+| 指标 | 数值 |
+| --- | --- |
+| 文档级误报（92 篇合计） | **1 / 92 = 1.1%** |
+| 记录级精确率（对抗样本） | **9 / 10 = 90%** |
+
+**唯一误报**：`00515_sposun` 的「スポーツ政策学生会議（SPJ）2022」——来自**页眉**（会议名＋奖项），
+不是资助。
+
+**典型真阳性**：
+- `00054` / `20_3`：`Grant-in-Aid for Scientific Research (C)`
+- `01509_river`：`Coastal Defense Database`、`National Levee Database`、`RMDIS`、`DigiSpectie`、`SIR Diagues`
+- `01532_jin`：`Nakayoshi`、`Kuchibue`（原文「収集した…データベースを利用した」）
+
+负例上那 3 条经核对**全部是真实资助**（`02127` 広島大学後援会助成金、`25_8` MEXT、
+`132_4` パワーアカデミー＋特別推進研究），属于本负例池的标注遗漏，不是模型误报。
+
+### 结论与建议
+
+- LLM 在能看见致谢的前提下，误报很低（1.1%），唯一错误来自**页眉文本被当正文**。
+- `include_ref` 默认关闭：生产中开启会让约 80% 文档的块数上升（token 成本约翻倍），
+  建议**只在 funding 缺失时按需对单篇开启**，而不是全库默认开。
+- 页眉类块可以在喂模型前过滤，或在 prompt 里加一句「页眉/会议名/奖项不算资助」，可消掉这唯一误报。

@@ -1,0 +1,23 @@
+{
+  "task": "T-20261201-NER-INREF",
+  "merge_commit": "909423a",
+  "merged_into": "main",
+  "main_before": "b06912a",
+  "source_branch": "agent/deepseek/T-20261201-NER-INREF",
+  "source_head": "909423a",
+  "review": "coordination/reviews/T-20261201-NER-INREF.json (approve, Integrator 自审)",
+  "merge_check": "MERGE CHECK OK (T-20261201-NER-INREF -> main), exit 0",
+  "files_changed": 3,
+  "files": ["ner_lite.py", "test_ner_inref.py", "coordination/eval/negative50/run_llm_ner.py"],
+  "tests": "test_ner_inref 3 OK; test_ner_paths + test_funding_en OK; ner_lite selfcheck 同基线(records 5)",
+  "tasks_closed": ["T-20261201-NER-INREF"],
+  "merged_at": "2026-12-01T11:25:00+08:00",
+  "llm_fp_measurement": {
+    "negatives_50": {"records": 3, "fp": 0},
+    "suspects_42": {"records": 10, "fp": 1},
+    "doc_level_fp": "1/92 = 1.1%",
+    "record_precision": "9/10 = 90%",
+    "fp_case": "00515_sposun 页眉中的会议名+奖项"
+  },
+  "notes": "默认 include_ref=False, 生产行为与 token 成本不变; 只增加能力。"
+}

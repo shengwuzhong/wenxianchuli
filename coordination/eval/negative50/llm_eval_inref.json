@@ -1,0 +1,31 @@
+{
+  "measured_at": "2026-12-01T11:20:00+08:00",
+  "model": "DeepSeek-V4.1-Flash (zjlab maas)",
+  "change": "ner_lite.load_blocks(include_ref=True): 收录 in_ref 页(致谢常与参考文献同页)",
+  "runs": {
+    "negatives_50_inref": {"docs": 50, "elapsed_s": 108, "docs_with_records": 3,
+                           "records": 3, "false_positives": 0,
+                           "note": "3 条经核对均为真实资助(02127 広島大学後援会助成金 / 25_8 MEXT / 132_4 パワーアカデミー+特別推進研究), 属负例池标注错误"},
+    "suspects_42_inref": {"docs": 42, "elapsed_s": 220, "docs_with_records": 5,
+                          "records": 10, "false_positives": 1,
+                          "fp_detail": "00515_sposun: 'スポーツ政策学生会議（SPJ）2022' 来自页眉(会议名+奖项), 非资助",
+                          "true_positives_detail": [
+                            "00054/20_3: Grant-in-Aid for Scientific Research (C)",
+                            "01509_river: Coastal Defense Database / National Levee Database / RMDIS / DigiSpectie / SIR Diagues",
+                            "01532_jin: Nakayoshi / Kuchibue ('収集した…データベース を利用した')"
+                          ]}
+  },
+  "rates": {
+    "doc_level_fp_negatives": "0/50 = 0.0%",
+    "doc_level_fp_suspects": "1/42 = 2.4%",
+    "doc_level_fp_all": "1/92 = 1.1%",
+    "record_level_precision_suspects": "9/10 = 90.0%"
+  },
+  "before_vs_after": {
+    "without_include_ref": {"suspects_records": 0, "note": "80.5% 致谢不可见, 无法评估真实误报"},
+    "with_include_ref": {"suspects_records": 10, "fp": 1}
+  },
+  "conclusion": "开 in_ref 后 LLM 能看见致谢, 92 篇上文档级误报 1.1%, 记录级精确率 90%。唯一误报来自页眉里的会议名/奖项。",
+  "cost": "92 篇累计约 330s, tokens 约翻倍(块数 17->24 量级)",
+  "next": "若接入生产, 建议默认关闭 include_ref(行为与成本不变), 由 pipeline 在 funding 缺失时按需开启。"
+}

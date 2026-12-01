@@ -1,0 +1,30 @@
+{
+  "task": "T-20261201-NER-INREF",
+  "reviewer": "deepseek (Integrator 自审)",
+  "branch": "agent/deepseek/T-20261201-NER-INREF",
+  "head": "909423a",
+  "base": "main@b06912a",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "scope": "ner_lite.py, test_ner_inref.py, coordination/eval/negative50/run_llm_ner.py",
+    "default_behavior": "include_ref=False, 与改前一致; selfcheck records 5 同基线",
+    "tests": "test_ner_inref 3 OK; test_ner_paths + test_funding_en OK",
+    "llm_fp": "负例 0/50; 对抗样本 1/42; 合计文档级 1/92 = 1.1%; 记录级精确率 9/10",
+    "fp_case": "00515_sposun 的会议名+奖项来自页眉"
+  },
+  "review_notes": {
+    "self_review": "Integrator 自审, 非独立评审",
+    "not_wired": "pipeline 未接入 include_ref, 生产中默认关闭",
+    "sample_size": "对抗样本仅 10 条记录, 记录级精确率样本偏小"
+  },
+  "notes": "补齐 LLM 路径的 in_ref 可见性; 开关默认关闭, 只增加能力不改现有成本。"
+}
