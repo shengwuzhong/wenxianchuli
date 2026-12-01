@@ -99,7 +99,25 @@ _DATASET_DICT = {
     "ImageNet": ["imagenet"],
     "COCO": ["ms-coco", "coco dataset"],
     "JPND": ["jpnd"],
+    # 2026-12-01[T-20261202-JP-DATASET-RECALL] 日文语料里高频、但旧词典没有的统计/数据库名
+    "E-Stat": ["e-stat"],
+    "Webcat Plus": ["webcat plus"],
+    "JCPDS": ["jcpds"],
+    "農林業センサス": ["農林業センサス"],
+    "就業構造基本調査": ["就業構造基本調査"],
+    "国勢調査": ["国勢調査"],
 }
+
+# 2026-12-01[T-20261202-JP-DATASET-RECALL] 统计·调查资料不是「固有名」，只能按**类别后缀**认:
+# 白書/年報/統計書/センサス/地形図/調査報告書/統計データ/研究集録/実態調査/統計調査(70 个 gold
+# 正例里 33 个漏抽, 绝大多数是这类"资料名")。要求 ±40 字内有数据上下文, 否则正文里随便提到的
+# 「調査結果」也会被当成数据集(实测: 无上下文守卫时 FP 20/49)。
+_DATASET_SUFFIX = re.compile(
+    u"[『「]?([\u4e00-\u9fff\u30a1-\u30f6A-Za-z0-9・\-ー\s]{2,28}?"
+    u"(?:白書|年報|統計書|センサス|地形図|調査報告書|統計データ|研究集録|実態調査|統計調査))")
+_DATASET_CTX = re.compile(u"統計|データ|観測|調査|集計|出典|引用|年報|報告|値|資料")
+# 机构名只有跟「统计/数据/观测/调查」共现时才算数据来源(気象庁/国土地理院 本身是机关, 不是数据集)
+_DATASET_ORG = (u"気象庁", u"国土地理院", u"海上保安庁", u"総務省統計局")
 
 # 基金: 资助声明触发词(命中后取整句或就近提取机构/编号)
 _FUNDING_TRIGGER = re.compile(
@@ -622,7 +640,7 @@ def _extract_software(blocks):
 
 
 def _extract_datasets(blocks):
-    """数据集: 词典匹配(全角归一 + 词边界)。"""
+    """数据集: 词典匹配(全角归一 + 词边界) + 资料名后缀 + 机关名(需数据上下文)。"""
     out = []
     for b in blocks:
         if b.get("in_ref"):        # 文献表里的库名/登录号属引用, 不入库
@@ -643,6 +661,25 @@ def _extract_datasets(blocks):
                     hit = True
                 if hit:
                     break
+        # 资料名后缀 + 机关名(2026-12-01[T-20261202-JP-DATASET-RECALL])
+        for m in _DATASET_SUFFIX.finditer(nt):
+            seg = nt[max(0, m.start() - 40):m.end() + 40]
+            if not _DATASET_CTX.search(seg):
+                continue
+            span = _orig_slice(t, idx, m.start(), m.end())
+            if span:
+                out.append({"kind": "dataset", "name": m.group(1).strip(),
+                            "evidence_span": span, "uid": b["uid"], "page": b["page"]})
+        for org in _DATASET_ORG:
+            i = nt.find(org)
+            if i < 0:
+                continue
+            if not _DATASET_CTX.search(nt[max(0, i - 40):i + len(org) + 40]):
+                continue
+            span = _orig_slice(t, idx, i, i + len(org))
+            if span:
+                out.append({"kind": "dataset", "name": org, "evidence_span": span,
+                            "uid": b["uid"], "page": b["page"]})
     return out
 
 
