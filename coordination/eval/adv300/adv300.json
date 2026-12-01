@@ -1,0 +1,1811 @@
+{
+ "purpose": "300 篇对抗样本: funding 为空但正文提到资助(adversarial) + 无资助线索对照(control)",
+ "pool": {
+  "adversarial": 209,
+  "control": 399
+ },
+ "picked": 300,
+ "method": "对抗层全取; 对照层固定步长补齐",
+ "docs": [
+  {
+   "doc": "00010_arepj_53_0_53_199",
+   "hit": "支援",
+   "ctx": "効果的という一般論があるわけではないので，むしろ，いろいろな集団を経験すること，うまくいっていない場合は，教師がそのつど支援していくとした。\"}, {\"cat\": \"Text\", \"box\": [115.5, 1343.8, 525.7, 1367.9], \"text\": \"次に，安",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "hit": "支援",
+   "ctx": "[272.7, 154.2, 968.9, 232.6], \"text\": \"脳波解析への部分空間同定法の適用—睡眠診断支援システムの実現を目指して—\"}, {\"cat\": \"Text\", \"box\": [227.6, 246.5, 1007.9, 277.9], \"text\": \"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "hit": "助成",
+   "ctx": "45.2, 1143.3, 699.2], \"text\": \"なお，本研究の一部は，パワーアカデミーからの特別推進研究の助成を受けてなされたものである。\"}, {\"cat\": \"Section-header\", \"box\": [850.6, 770.6, 938.4, 796.7],",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "hit": "support",
+   "ctx": "the machining accuracy of 5-axis machine tools. It does not support 5-axis machines with tilting table, and the location of a work piece is not def",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "hit": "This work was supported by",
+   "ctx": "t\": \"Text\", \"box\": [113.0, 1602.7, 612.9, 1649.7], \"text\": \"This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Cultur",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "hit": "support",
+   "ctx": "2, 1145.7, 1500.1], \"text\": \"Intensive care for circulatory support was initiated; left ventricular dysfunction was transiently improved, but he ha",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00074_jslis_71_1_71_18",
+   "hit": "補助",
+   "ctx": "。（1）と（2）を結び合わせる作業および（1）あるいは（2）のデータが欠落していても書目自体は存在するかの確認において，補助的に（3）各レーベルの出版目録を用いた。\"}, {\"cat\": \"Text\", \"box\": [554.2, 149.6, 972.8, 321.2], \"te",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00078_jsms_62_2_62_60",
+   "hit": "support",
+   "ctx": "na in terms of dislocation mobility and restructuring, with support from the SEM and TEM observation. This noncontact resonance-EMAT measurement ca",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00084_jsis_2010_611_2010_611_157",
+   "hit": "資金",
+   "ctx": "], \"text\": \"とになったと考える。この悪循環をもたらしたものは，実物経済に対する金融経済の肥大化という慢性的な資金余剰である。変動の激化に対応するためのヘッジ手段として商品市場に見られたデリバティブが金融市場にも導入されるが，さらにそこに投機が蔓延り，金融デリバティブは金融",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "hit": "資金",
+   "ctx": "x\": [122.8, 1564.5, 603.6, 1623.7], \"text\": \"船隊を確保する際の課題として、資金面や契約面などから次に示す。\"}, {\"cat\": \"Section-header\", \"box\": [650.0, 156.0, 761.0, 182.1],",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+   "hit": "支援",
+   "ctx": "とに気づき、検査に偏った臨床の時間の使い方を反省したことはないだろうか。言語聴覚士として病院勤務をしており、PPAの方の支援にも携わっていた頃の私はそうだった。そのような中、PPAの診断を受けた方や疑いのある方だけに特化したスクリーニング検査であるMini Linguistic St",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "hit": "支援",
+   "ctx": "1427.0], \"text\": \"力作業や不自然な姿勢維持が要求される場面での身体サポート，あるいは運動機能が低い人の支援に使えないだろうか．外骨格型パワースーツに比べると大きな力サポートは行えないが，その代わり身体に柔らかくフィットし，軽量で着心地のよい身体サポートスーツが実現で",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00127_ajames_28_2_28_KJ00008584604",
+   "hit": "support",
+   "ctx": " maintained its transnational Islamist activities under the support of the Iranian regime on one hand, and the Da‘wa\"}, {\"cat\": \"Page-footer\", \"box",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00134_jiep_21_2_21_130",
+   "hit": "補助",
+   "ctx": "クに使われている温度測定手段である。最近，安価になったIRTも多点同時観測が容易であるため多用されるようになったが，まだ補助的な役割の域を出ない。被測定物である電子部品やプリント配線板は実際の製品になれば筐体の中に設置されるため，直視できないからである。配線さえ接続できれば使用できる",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00153_ijshs_3_Special_Issue_2005_3_Special_Issue_2005_245",
+   "hit": "support",
+   "ctx": " myosin and actin filaments within the sarcomere, providing support to the cross-bridge theory of muscle contraction suggested by Huxley (1957).\"},",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "hit": "support",
+   "ctx": "aaortic balloon pumping; PCPS: percutaneous cardiopulmonary support; ECMO: extracorporeal membrane oxygenation.\"}, {\"cat\": \"Page-footer\", \"box\": [7",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "hit": "supported",
+   "ctx": "13.4, 1533.3], \"text\": \"Furthermore, the result of XRC also supported the structure of (V) (Fig. 5). The crystallographic data were deposited with th",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00166_jtsjs_130_0_130_247",
+   "hit": "支援",
+   "ctx": "読む営みに中で「書き手」として振舞うように学習者に促す必要がある（筆者との対話）。\\n○小集団の協働活動を組織し、それを支援する思考の可視化／共有デバイスや交流の形式を工夫すること（社会的実践の支援）。\"}, {\"cat\": \"Text\", \"box\": [115.5, 824.1,",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00174_jjps1957_46_2_46_2_185",
+   "hit": "Support",
+   "ctx": "408.7, 1082.0, 478.2], \"text\": \"Effects of Loss of Occlusal Support on the Central Nervous System in Rats —Comparison of Extraction of Molar Tooth ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "hit": "研究助成",
+   "ctx": " \"box\": [668.3, 1330.5, 1107.6, 1354.8], \"text\": \"本研究は愛知淑徳大学研究助成を受けたものである\"}, {\"cat\": \"Section-header\", \"box\": [809.8, 1382.7, 962.4, 1410.5], \"t",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00201_matertrans_53_7_53_M2012059",
+   "hit": "This work was supported by",
+   "ctx": "at\": \"Text\", \"box\": [628.7, 596.5, 1140.8, 697.5], \"text\": \"This work was supported by the “Utilization and Sequestration of \\\\mathrm { C O } _ { 2 }by Using Industri",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00206_bpb_25_8_25_8_970",
+   "hit": "This work was supported in part by",
+   "ctx": "-LKLF), and human TIEG1 (pcDNA3.1HisA-TIEG1), respectively. This work was supported in part by grants from the Ministry of Education, Culture, Sports, Science and Technology,",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00210_jmr1988_17_1_17_1_37",
+   "hit": "資金",
+   "ctx": "  ^{8} 、民営化のタイミングや順序も必ずしも最適化されたものではなかったこと、財政的に行き詰まった政府に代わる民間資金の導入を主要な目的として改革が行われたため、民営化や自由化に焦点が当てられ、自由化後の競争環境の確保に対する配慮が不十分であった。チリにおいてはアンバンドリング",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00217_jsmermd_2012_0_2012__2A2-A07_1",
+   "hit": "支援",
+   "ctx": "大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」（代表者：中村仁彦）の支援を受けて行われた。\"}, {\"cat\": \"Section-header\", \"box\": [844.5, 405.0, 889.7, 429.3], \"tex",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00232_wildlifeforum_14_2_14_KJ00005878237",
+   "hit": "支援",
+   "ctx": "域づくりから市民主導行政サポート型の地域づくりへの転換、そして結果としてヤマネコ保護につながることを期待して、佐護区への支援を行った。\"}, {\"cat\": \"Text\", \"box\": [1028.7, 1003.9, 1133.5, 1026.5], \"text\": \"千俵蒔山の",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00234_hirosakiigaku_62_1_62_72",
+   "hit": "支援",
+   "ctx": "であり，その意味では，女性が子供を産み育て，閉経後も健康に過ごすためには妊産婦の時期だけでなく長期的に継続した健康管理と支援が必要と考えられた\"}, {\"cat\": \"Text\", \"box\": [128.8, 760.1, 595.8, 946.4], \"text\": \"一方，分娩",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00461_jssst_35_4_35_44",
+   "hit": "支援",
+   "ctx": "氏らによる「OSS 事前品質評価における重み付け手法の実証実験」では，企業におけるオープンソースソフトウェアの事前評価を支援する手法の提案と評価実験の結果が報告された．発表後，評価基準の決定方法やソフトウェアの比較方法，企業でのオープンソース利用の現状との関係等について議論がなされた",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00471_jjgs1969_41_3_41_3_283",
+   "hit": "補助",
+   "ctx": "険因子である可能性が高い<sup>14）</sup>．また，今回の検討では，当科での全身麻酔手術症例における正確な腹腔鏡補助下手術症例数が不明であったため，開腹手術症例とのPTE発症率の比較は困難であったが，腹腔鏡下手術での術後PTE発症率が高いとする報告では，その原因として気腹や長",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+   "hit": "grant",
+   "ctx": ", 510.1, 1138.1, 923.6], \"text\": \"Since random access-based grant-free data transmission [4] is considered in this investigation, users transmit ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00477_grass_64_3_64_201",
+   "hit": "支援",
+   "ctx": "], \"text\": \"図 1. 経産牛頭数とクミカン農業所得との相関図（2013年）.\\n資料：A 農協，酪農経営分析支援プログラムで出力した組合員勘定と営農計画データによる．ただし経産牛 300 頭以上，農業所得 70,000 千円以上を省略した．N=523．TMR センター参加",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00487_jjapbot_92_1_92_92_1_10764",
+   "hit": "補助金",
+   "ctx": "．脚注は用いない注を必要とする箇所には片括弧つき数字を付し，本文末尾に一括して説明を記す．序論と謝辞の見出しはつけない．補助金関係は謝辞の中に記す\"}, {\"cat\": \"Text\", \"box\": [105.0, 541.1, 523.5, 661.6], \"text\": \"5．（原",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "hit": "support",
+   "ctx": "rom monocytes in the circulating blood. These results could support the theory that TLR2 and TLR4 are associated with atherosclerosis.\"}, {\"cat\": \"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00498_jasmin_2010s_0_2010s_0_49",
+   "hit": "資金",
+   "ctx": "出店を遂に実行することにした．新規出店は3つの点で挑戦的目標であった．ひとつに事業規模からすると失敗は許されない大きな投資金額であること．次に土地勘やつながりもない立地への出店という非効率性と心理的不安があること．最後に厳しい経済環境の中，繁盛店をつくるのは難易度が高いことであったコ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00504_joh_59_5_59_17-0051-OA",
+   "hit": "supported",
+   "ctx": "nd take less preventive measures than the elder workers was supported partially. Young workers tended not to consume an adequate amount of water, not",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00511_jcbd_11_1_11_28",
+   "hit": "支援",
+   "ctx": "r\", \"box\": [414.5, 126.9, 1119.8, 257.0], \"text\": \"コミュニティーでの支援を 実現するJASPERプログラム\"}, {\"cat\": \"Text\", \"box\": [459.6, 348.5, 568.2, 379.0], \"text\"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00513_jjcvs_42_4_42_344",
+   "hit": "研究資金",
+   "ctx": "\": [611.6, 1446.6, 1113.0, 1540.6], \"text\": \"本研究において一切の利益相反や研究資金の提供はない None of the authors of this manuscript has any financial or personal rela",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00515_sposun_33_2_33_2_183",
+   "hit": "資金",
+   "ctx": "検査は義務と課し，①安全講習②知的活動・コミュニケーション③運動のワンストップ型事業を，基準に満たない受検者に展開する．資金の流れは，国からの補助金が 5 割，スポンサードが4割，受益者が 1 割負担とし，参加費は年間で4,500円とする．各組織の関係図は図 1 の通りである\"}, ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00518_jjace_34_0_34_34-03",
+   "hit": "奨学金",
+   "ctx": ".0], \"text\": \"経済的な側面から大学生の現状を見ると，大学進学に向けた教育費の準備に関しては，1999 年に奨学金制度の貸与型の第二種奨学金の採用基準が緩和されてから，奨学金利用者は飛躍的に増大し，現在は大学学部（昼間部）で50.7%（日本学生支援機構2012）であり，大学",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00526_jjrs_9_2_9_09020093",
+   "hit": "補助",
+   "ctx": "ができず performance status（PS）4の状態であった。呼吸状態改善のため第3病日に全身麻酔と経皮的心肺補助下に気管ステントを留置した。術中に腫瘍生検も行う予定であったが呼吸状態が不安定であったため行わなかった。その後も呼吸循環の状態が不安定であり，第7病日に病室内で",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "hit": "助成",
+   "ctx": "，本論文に反映させていただきました。ここに記して感謝いたします。なお，本研究は「明治大学大学院研究調査プログラム」による助成を受けました。本研究の一部は「損失の「予告」は協力行動を促進するか：カタストロフゲームによる実験的アプローチ」として，第8回日本計画行政学会関東支部／社会情報学",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00531_jscejhe_72_4_72_I_313",
+   "hit": "補助",
+   "ctx": "ざまなグレーチングの形状に対して，最も排水能力の高いものとして，図-4の構造を考案した．すなわち，細目従来構造の主部材と補助部材を交互に配置する構造が，流れに平行，直角の両ケースにおいて高い排水能力を示すことを見出した．以下にそれを裏付ける実験結果を説明する\"}, {\"cat\": \"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00535_irdr_12_4_12_2023.01086",
+   "hit": "support",
+   "ctx": "of more rare disease medications, establish a comprehensive support system for patients with rare diseases, and ultimately benefit a larger number ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00549_ijerd_12_1_12_60",
+   "hit": "Fund",
+   "ctx": " it functions as a carbon sink. According to World Wildlife Fund (2018), without forest areas, excessive carbon would contribute to the carbon p",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00552_jaem_31_1_31_1_37",
+   "hit": "補助",
+   "ctx": "8, 1105.1, 815.4], \"text\": \"9）仁尾正記，中村潤，吉田茂彦，ほか：メッケル憩室に対する腹腔鏡補助下手術の検討．日小外学会誌2003；39：929-933.\"}, {\"cat\": \"Text\", \"box\": [648.8, 818.9, 1103.9, 8",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "hit": "supported",
+   "ctx": " 2009). However, no comprehensive molecular phylogeny fully supported these morphology-based taxonomic changes. The latest phylogenetic study on Hyph",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00568_taiikushi_30_0_30_1",
+   "hit": "Ministry of Education",
+   "ctx": "box\": [127.3, 427.6, 922.9, 483.3], \"text\": \"A Study on the Ministry of Education's Teacher Certification Examination in Gymnastics for Secondary Schools\"}, {\"ca",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00572_jkg_53_5_53_KJ00000980098",
+   "hit": "支援",
+   "ctx": " for Standardization)）から発行された，プロジェクト管理における品質の指針。ISO9000シリーズを支援する「ガイドライン」。\"}, {\"cat\": \"Text\", \"box\": [628.7, 575.6, 1112.8, 653.9], \"text\": \"2）",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00580_mgkk_10_0_10_KJ00008993757",
+   "hit": "支援",
+   "ctx": "い調子で批判を加えていることは注目される。花園の直臣、故藤原長嗣の遺領の相伝をめぐって、近衛家平が後宇多院・後醍醐天皇の支援を受けて花園に対抗した時、花園は次のように日記に記している。\"}, {\"cat\": \"Text\", \"box\": [134.9, 159.5, 254.4, 8",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00582_ieiej_43_8_43_503",
+   "hit": "支援",
+   "ctx": "DSによる落雷検知により，自動停止した後の再稼働までの逸失損益は事業者が負担することになるが，固定価格買取制度等の政策的支援により，現時点では事業健全性を脅かすには至っていないように思われる。しかしながら，再生可能エネルギー導入のための優遇措置が縮小し，一層の市場原理の導入が進めば看",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00610_jsei_29_5_29_313",
+   "hit": "研究支援",
+   "ctx": " [565.8, 748.0, 1084.4, 772.3], \"text\": \"藤田 烈（東京大学医学部附属病院 臨床研究支援センター）\"}, {\"cat\": \"Section-header\", \"box\": [135.0, 840.2, 453.5, 873.3], \"text\": ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00794_jos_71_6_71_ess21435",
+   "hit": "support",
+   "ctx": "4.9], \"text\": \"The authors gratefully acknowledge financial support from the National Natural Science Foundation of China (Grant No. 51975560) and ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00796_jjrs_10_3_10_10030229",
+   "hit": "補助金",
+   "ctx": "031.9, 1099.0, 1191.1], \"text\": \"16）加藤康幸，他．令和2年度厚生労働行政推進調査事業補助金/新興・再興感染症及び予防接種政策推進研究事業，一類感染症等の患者発生時に備えた臨床的対応に関する研究「新型コロナウイルス感染症の診断における鼻かみ鼻汁及び唾液",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00797_iwateshigakukaishi_45_2_45_71",
+   "hit": "奨励",
+   "ctx": "デント・アクシデントの発生しやすい環境，要因について事前に改善するように努め，また今後もインシデント・アクシデント報告を奨励し，医療安全の向上に取り組みたいと考えている\"}, {\"cat\": \"Section-header\", \"box\": [691.6, 1001.9, 829.0",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00802_jsmermd_2012_0_2012__2A2-U10_1",
+   "hit": "補助",
+   "ctx": "137.2, 262.2], \"text\": \"- ロボットの内外界センサから周囲障害物や段差等を検知し，搭乗者の操作を補助する半自動モード，\"}, {\"cat\": \"Text\", \"box\": [628.7, 263.9, 1133.5, 314.4], \"text\": \"- ロボ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00822_chiikiigaku_33_6_33_40",
+   "hit": "支援",
+   "ctx": ".1], \"text\": \"図1 「人生の最終段階における医療・ケアの決定プロセスに関するガイドライン」における意思決定支援や方針決定の流れ(イメージ図)(平成30年版)\\n〔厚生労働省ホームページより引用 https://www.mhlw.go.jp/content/1080200",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00839_bio1996_10_1-2_10_1-2_67",
+   "hit": "support",
+   "ctx": "5.8, 1188.3, 1142.0, 1267.2], \"text\": \"These considerations support the view that the parameters,   \\\\Delta U  and   Y_{N_{1,273}} , proposed in th",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00844_grass_48_2_48_KJ00001917649",
+   "hit": "基金",
+   "ctx": "><td>81,892</td><td></td></tr><tr><td colspan=\\\"2\\\">50周年記念事業基金等</td><td>2,000,000</td><td>0</td><td></td></tr><tr><td colspan=\\\"5\\\">2.管理費</td>",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00852_bpb_34_1_34_1_135",
+   "hit": "support",
+   "ctx": "cation even in the presence of plasma matrix (Fig. 3) might support the applicability of this method in the presence of complex biological matrix. ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00874_ajbe_3_0_3_18",
+   "hit": "Ministry of Education",
+   "ctx": "n some senior high school biology courses (IA, IB, and II) (Ministry of Education, Science, Sports and Culture 1999), and the rest had not taken any of the cours",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00880_yakushi_121_12_121_12_995",
+   "hit": "Support",
+   "ctx": "00 the next morning).·Manage the urinary catheter.</td><td>·Support the patient to take the sitting position in the morning and to start walking du",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "hit": "support",
+   "ctx": "networked with city information, all connecting together to support a smart living pattern. A smart living environment should be both green and hum",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00891_johokanri_54_12_54_12_788",
+   "hit": "支援",
+   "ctx": "ion-header\", \"box\": [141.1, 295.1, 1074.6, 420.4], \"text\": \"支援・受援のパラダイムを超えた新たな図書館連携に向けて\"}, {\"cat\": \"Text\", \"box\": [139.9, 443.0, 1038.0, 476.1",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00893_tja1948_58_1_58_1_35",
+   "hit": "補助",
+   "ctx": "ひどくなったということもあり、それは今後とも変わらないでしょう。家族が増えれば、それに輪をかけることになります。外からの補助「つまり、正教授としての俸給」がありさえすれば、この混乱は収まります。だから、この尤もな望みは、私が心底からやりたいこととぴったり一致するのです。\"}, {\"c",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01173_jpte_4_2_4_2_18",
+   "hit": "補助",
+   "ctx": "1034.6, 607.3, 1347.9], \"text\": \"装具とは四肢，体幹の機能障害の軽減を目的として使用する補助器具として，ヒトの疾患や障害により運動機能の欠損，低下に対して，装着することでその機能の代替，補助，異常の抑制をするためのデバイスである。リハビリテーション医療",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01178_jcul_78_0_78_1231",
+   "hit": "補助",
+   "ctx": ".1], \"text\": \"UIUC図書館のサービス対象者は，学部生約3万人，院生約1万1千人，教員・研究者・専門職員・補助スタッフなど約1万人である。約40の部門別図書館が存在する。蔵書数は1千万点超で，全米ではハーバード大，イエール大に次ぐ第3位の大規模大学図書館である。\"}, ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01196_jasi_24_0_24_0_90",
+   "hit": "支援",
+   "ctx": " 1317.3, 1092.1, 1519.2], \"text\": \"一般に共同体や組織が行う共同作業は、ソフトウェアで支援可能である。これは1990年代にCSCW(Computer Supported Cooperative Work)と呼ばれ、地域社会でも使われた。例えば社会福祉",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01199_ringe1998_66_7_66_7_1517",
+   "hit": "補助",
+   "ctx": "ader\", \"box\": [598.5, 218.4, 851.1, 242.4], \"text\": \"a) 腹腔鏡（補助）下肝切除術\"}, {\"cat\": \"Text\", \"box\": [581.8, 242.4, 1019.2, 330.0], \"text\": \"現在は低侵襲手",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01202_aija_75_657_75_657_2537",
+   "hit": "支援",
+   "ctx": "）を条例等に定められた方針や基準及び実態をもとに整理した。その結果、市町村レベルでの公民館系施設の役割として、①生涯学習支援型、②文化機能複合型、③行政機能複合型、④まちづくり拠点機能複合型、⑤混在型の5つの型に分類可能であった（表2）。その構成比の変化を図4に示す。図4において20",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01204_jhsj_48_251_48_142",
+   "hit": "補助",
+   "ctx": "解析学教程』と『無限小解析』のなかでは，先にあげた定理周辺と『無限小解析学概要』第7講で，今日の平均値の定理を導くための補助定理を証明する箇所だけである。そこでは Cauchy は，「  \\\\delta と  \\\\varepsilon を2つの十分小さい数とし，  \\\\delta よ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+   "hit": "支援",
+   "ctx": "識する研究は行われていない．そこでわれわれは，冠動脈の異常部を自動で検出し，更に冠動脈内の狭窄を自動解析するコンピュータ支援診断(computer-aided diagnosis: CAD)システム<sup>12)</sup> の開発を目指している．本論文ではその要素技術の一つとして",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01218_dncjournal_31_0_31_56",
+   "hit": "支援",
+   "ctx": ".0, 603.1], \"text\": \"鳥取大学入学センターは地方国立大学の立場から，「高校教員」が抱える課題を解決・支援するために，高校生の「保護者」を対象にした『地方の国立大の魅力』冊子の制作を，2017 年度より開始した。『概要編』『就職編』『金銭編』『生活編』の 4 種類を",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01222_antibiotics_62_5_62_452",
+   "hit": "support",
+   "ctx": "acy of a humanized dosing regimen, provide good evidence to support the use of LVFX at 500 mg once a day for treating patient with legionnaires dis",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01233_worksrev_4_3_4_1",
+   "hit": "支援",
+   "ctx": "/td><td>28.6%</td><td>71.4%</td><td>—</td></tr><tr><td>教育・学習支援業</td><td>16</td><td>100.0%</td><td>31.3%</td><td>68.8%</td><td>—</td></tr><tr><",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01238_jssssw_5_0_5_68",
+   "hit": "奨学金",
+   "ctx": "る。これは教育機関の側に差別があるからというより，財政の地域間格差や市場主義的な財政配分，そして高等教育における高学費と奨学金競争の激化により，不利な環境の作用をより強く受けて育ってきた若者が結局のところ競争上不利な立場に追いやられているということである。例えば2001年のニューヨーク",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01242_jssst_35_1_35_1_86",
+   "hit": "補助",
+   "ctx": "117.6, 770.0, 527.8, 825.7], \"text\": \"学生に加えて，スタートアップ企業のための旅費補助グラントが設けられた\"}, {\"cat\": \"Text\", \"box\": [117.6, 836.3, 527.8, 1110.4], \"text\": \"Job",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01252_tjsai_36_5_36_36-5_AG21-F",
+   "hit": "支援",
+   "ctx": "あり，コミュニケーションの形態が多様化している．例えば，ZoomやSkypeなど，人同士のオンラインコミュニケーションを支援するシステムだけでなく，コミュニケーションを媒介するインタフェースとして対話エージェントを用いた人と社会をつなぐことを目的としたシステムも提案されている[冨永 ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01253_kotsushi_53_0_53_KJ00010037151",
+   "hit": "助成",
+   "ctx": "\", \"box\": [649.5, 154.2, 686.0, 622.6], \"text\": \"右出銭諸掛り舩賃銭之以助成差出し候事、\"}, {\"cat\": \"Text\", \"box\": [905.5, 450.2, 1112.8, 612.2], \"text\": \"\", \"xme",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01268_aija_67_561_67_KJ00004226626",
+   "hit": "補助金",
+   "ctx": ", \"box\": [102.0, 697.5, 595.8, 741.0], \"text\": \"② 公的機関により協定・補助金・助成金・貸し付けなどの補助を受ける行為。\\n③ 公的機関からの賃借・許可・免許・資格の付与等を受ける行為。\"}, {\"cat\": \"Text\", \"box\":",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "hit": "supported by",
+   "ctx": ", Zn-depleted spinel phase detected by EDS. This is further supported by the shift to lower 2ª values of the peak belonging to the spinel impurity phase",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01277_jscej1984_2004_763_2004_763_53",
+   "hit": "supported by",
+   "ctx": "ulate the ground deformation and stress, and the beam model supported by ground springs to calculate the deformation and section forces of the tunnel. T",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01291_swsj_63_1_63_1_29",
+   "hit": "支援",
+   "ctx": "おいて用いた試料は，東海大学所属望星丸の航海において採取された．試料の採取に関しては，守屋洋氏および同船乗組員の皆様のご支援をいただいた．また，試料の分析にあたっては，当時，大学院生だった林丈博氏および遠藤太郎氏の協力をいただいた．心より感謝します\"}, {\"cat\": \"Secti",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "hit": "support",
+   "ctx": "glutathione cleaves the intermolecular disulfide bonds that support the barrier, improving starch hydration.\", \"img\": \"raw/mineru_api/images/bd092f",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01310_pasj_11_1_11_24",
+   "hit": "支援",
+   "ctx": "して，外交交渉で使われるcouched（外交辞令）と呼ばれる表現を用いて「理事会はフランスとスイスがLHCプロジェクトを支援し加速するために好意的な貢献をするという約束に感謝の意を表す」という文言が織り込まれた\"}, {\"cat\": \"Text\", \"box\": [634.1, 14",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01319_jsms_74_1_74_9",
+   "hit": "研究助成",
+   "ctx": " [643.9, 472.6, 1113.7, 552.6], \"text\": \"本研究の一部は，公益財団法人立松財団の研究助成の支援を受けて実施されました．この場を借りて，感謝申し上げます\"}, {\"cat\": \"Section-header\", \"box\": [812.3, 585.",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01490_softscis_2010_0_2010_0_373",
+   "hit": "support",
+   "ctx": "bal warming. This paper proposes a home energy conservation support system by using ubiquitous sensors. This system encourages energy conservation ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01502_jdsa_6_1_6_1_127",
+   "hit": "supported by",
+   "ctx": ", \"text\": \"An increase in agricultural productivity must be supported by building personal character. Character is clearly related to both values and be",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01509_river_22_0_22_239",
+   "hit": "補助",
+   "ctx": "発表した. 当提言では「包括的・一貫性のある国のリーダーシップ」, 「州政府管理の堤防安全プログラムの開発・維持のための補助」, 「既存の連邦プログラムの連携」という 3 つの基本方針の下, 20 の提案を行っている.\"}, {\"cat\": \"Section-header\", \"bo",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01510_jaibs_14_2_14_1",
+   "hit": "支援",
+   "ctx": "バイヤーの多様化には必ずしもつながらないが、GVCの上流部門・下流部門での過度の集中を軽減し、バリュー・チェーン自体への支援につながる。ASEANの施策をうまく企業側は使っていくということが必要である。重要なことはこのような情報が日本などの外資系企業にうまく行き渡ることである。一つに",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01512_jsaeijae_2_4_2_20114631",
+   "hit": "support",
+   "ctx": "he near-crash data recorded by the VDR, which could provide support to the design and improvement of safety assistant systems (e.g., PCS).\"}, {\"cat",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "hit": "Support",
+   "ctx": "成する。各色分解画像をラベリング後に最小連結成分を作成し、最小連結成分から文字列パターン候補を構築する。そして、SVM（Support Vector Machine）により文字列パターン候補を文字列パターンと非文字列パターンの2クラスに分類する。続いて、全ての色分解画像の文字列パターンを重畳し",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01535_pasj_2_3_2_363",
+   "hit": "支援",
+   "ctx": "34.8, 1063.1, 1139.6, 1526.2], \"text\": \"KEK では最近，大学などの加速器施設を支援するプロジェクトを始めたと聞いている．SPring-8 も兵庫県立大学や広島大学の放射光施設に技術的な支援を行っている．こういったことは，我々のような小さな施設",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01546_jasea_50_0_50_KJ00004961829",
+   "hit": "支援",
+   "ctx": "t\": \"今年度の研究推進委員会では、この「臨床的アプローチ」を継承する立場として、学校経営研究の学校に対する①学校改善支援（コンサルテーション）の可能性の共有と②その際に必要とされる知識・知恵・技法・倫理の明確化と共有化、③学校改善支援（コンサルテーション）を通した研究知の蓄積と効",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01548_analsci_20_11_20_11_1533",
+   "hit": "supported by",
+   "ctx": "from associating by a steric hindrance. This explanation is supported by the fact that the aggregate formation was not observed even in the case of tetr",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01549_jphs_95_2_95_2_240",
+   "hit": "support",
+   "ctx": "cking this group are still able to inhibit R-type VSCCs. In support of a mechanistic dissociation between CAI and VSCC inhibition is lack of a good",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01550_jjapbot_88_1_88_88_1_10410",
+   "hit": "support",
+   "ctx": "n the pericarp and joint structures of loments that further support the generic separation of Desmodiastrum from Alysicarpus.\"}, {\"cat\": \"Text\", \"b",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01558_jjsps_59_5_59_899",
+   "hit": "jsps",
+   "ctx": "{\"doc\": \"01558_jjsps_59_5_59_899\", \"generated\": \"2026-11-24 15:24\", \"space\": \"150dpi 页图像素, 左上原点\", \"p",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01572_jtappij_70_12_70_70.1228",
+   "hit": "support",
+   "ctx": "permeation system, air microbubbles were shown to be a good support for aerobic condition keeping of the system and taking a new lease of the life ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01588_joh_51_2_51_N8007",
+   "hit": "support",
+   "ctx": "n in order to obtain a diagnosis of occupational disease to support an application for compensation.\"}, {\"cat\": \"Text\", \"box\": [640.9, 471.1, 1118.",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "hit": "support",
+   "ctx": "ightGBM model with traditional modeling techniques (such as support vector machine (SVR) and multilayer perceptron (MLP)).\"}, {\"cat\": \"Section-head",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01598_jans1981_24_1_24_53",
+   "hit": "支援",
+   "ctx": "0.2, 499.0, 1125.0, 706.2], \"text\": \"また，退院後の喉頭摘出者の失声に対する受容への支援は，非常に重要であるにもかかわらず，心理的，社会的側面からリハビリテーションのアプローチをした研究は少ない。本研究は，喉頭摘出者の心理的適応の状況を多面的に把握",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01620_joh_61_1_61_121",
+   "hit": "support",
+   "ctx": "cally incorrect sitting postures (eg, insufficient low back support) can eventually lead to musculoskeletal discomfort.<sup>14</sup> In this respec",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01628_jjrm_65_2_65_144",
+   "hit": "支援",
+   "ctx": "t\", \"box\": [179.0, 605.3, 1062.4, 805.5], \"text\": \"これまで医療と地域支援者のあいだで共有できていなかった，入院の適応や入院治療の目的を明瞭にすることが重要であると考えた。また，入院の長期化を防ぐためには，症状の改善が医療的に適切にな",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01633_jat_17_8_17_4051",
+   "hit": "supported by",
+   "ctx": "PPAR  \\\\gamma  in 3T3-L1 adipocytes. This conclusion may be supported by the finding of Wright et al.  ^{34)}  that BPA does not bind to PPAR  \\\\gamma .",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01640_jpsa_54_1_54_0160012",
+   "hit": "support",
+   "ctx": " 606.8, 767.8], \"text\": \"This work was carried out with the support of “Cooperative Research Program for Agriculture Science & Technology Developme",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01645_jnet_10_4_10_tn.2016-0047",
+   "hit": "support",
+   "ctx": "iding into the aortic arch. Furthermore, it provided strong support which contributed substantially to the stable insertion of the JB2 inner cathet",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01663_jjspe_82_1_82_31",
+   "hit": "支援",
+   "ctx": "験研究部研究員．博士（工学）．信州大学で感性工学を専攻し 2015 年から現職．感性工学および人間工学の視点から地場産業支援を目的とした試験研究業務に従事現在は子どもの家具に関する研究を行っている\", \"img\": \"raw/mineru_api/images/bc860fb6fc7",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "hit": "This work was supported by",
+   "ctx": "\"cat\": \"Text\", \"box\": [98.3, 445.0, 606.8, 570.4], \"text\": \"This work was supported by Korloy, Inc., Chongju, Korea, as a part of the Brain Korea (BK) program, which ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01671_gee_61_8_61_1513",
+   "hit": "支援",
+   "ctx": "システムの開発も望まれる．近年発達がめざましいartificial intelligence（AI）による ECS 診断支援システムが開発されている．Misawa らは大腸 ECS検査において診断支援 AIをはじめて開発し高い正診率を報告している35）．筆者らも Deep learn",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01689_procm1993_14_0_14_0_155",
+   "hit": "支援",
+   "ctx": "会基盤整備をめぐる対立や衝突は社会的関心を呼び，次第に市民参加や合意形成の必要性が認知されてきたが，制度的枠組みや技術的支援手法は未だ十分に確立されていない。本研究では，交渉スタイル，戦略，戦術を道路整備事業に適用し，プロセスに内包する問題について考察した。その結果，県と住民は立場駆",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01713_jjsnr_31_2_31_20080407006",
+   "hit": "補助",
+   "ctx": "5.5], \"text\": \"「外来看護」とは，外来部門の看護実践領域を表わす名称であり，従来，外来看護は，医師の診療の補助を中心とし，これに加え様々な連携業務などを，ごく少数の人員と時間制約の中で，こなさなければならない繁忙な部門である。それゆえ，外来患者を看護独自の視点や方法で継",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01741_riim_18_0_18_187",
+   "hit": "Funding",
+   "ctx": "0.3, 1053.9, 242.9], \"text\": \"Hamel, G., and Getz, G. 2004. Funding Growth in an Age of Austerity. Harvard Business Review, Vol.82, No.7–8, pp.76–8",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01779_jssdr_17_1_17_33",
+   "hit": "補助",
+   "ctx": "age-header\", \"box\": [867.2, 41.1, 1074.6, 63.7], \"text\": \"日本補助犬科学研究 Vol. 17 No. 1\"}, {\"cat\": \"Page-header\", \"box\": [152.1, 121.1, 281.5, 159.4",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01785_mededjapan_55_2_55_83",
+   "hit": "補助",
+   "ctx": " 診断書（裏面）は, 「1. 現在の具体的な治療内容（治療期間, 服薬名及び量）」, 「2. 症状の安定性」, 「3. 補助的又は代替的手段があればその具体的内容」, 「4. 業務への支障の程度」, 「5. その他の特記事項」という5項目からなる. 多くの医療職の法律は医師法をコピー",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01786_jjscc_59_5_59_209",
+   "hit": "支援",
+   "ctx": ", 245.9, 598.7, 611.8], \"text\": \"シスメックス社は子宮頸癌スクリーニング検査の細胞診診断支援としての活用を目的とし，フローサイトメトリーを用いた細胞分析技術を原理とする自動化システムである「剥離細胞分析装置 LC-1000」を開発した1）．これはアルコ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01803_rehaaba_6_0_6_6",
+   "hit": "補助",
+   "ctx": ".8], \"text\": \"疾患の影響により，日時の見当識を中心とした記憶力障害（短期記憶）がみられたものの，移動は歩行補助具を使用せず，屋内・屋外共に独歩で自立していた．受傷直後より一時臥床期間があったため，両肩関節屈曲の可動範囲が自動運動90°に満たない程度に減少していたが，当院",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01806_sjms_37_2_37_57",
+   "hit": "support",
+   "ctx": "fficacy and economic assessment of conventional ventilatory support versus extracorporeal membrane oxygenation for severe adult respiratory failure",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01813_rdj_2_0_2_102",
+   "hit": "support",
+   "ctx": "451.7, 1091.7, 519.6], \"text\": \"- Cite previous research to support your points, but don’t merely list the references; analyze and compare them to ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01819_hct_5_2_5_27",
+   "hit": "support",
+   "ctx": "ment. Because MSCs form a bone marrow micro-environment and support hematopoiesis, they have been employed in clinical studies to facilitate hemato",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01820_jsswc_11_2_11_53",
+   "hit": "補助",
+   "ctx": "皮弁手術も不要かもしれないと述べている <sup>8）</sup>。ただし，二次治癒の期間は長くなることが予想され，術後補助療法を行う必要がある場合は，早期の創閉鎖を試みるべきであると考える。今回の症例では術中体位変換が必要であり全手術時間が長くなったが，一回の手術で外科的治療が済み",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01832_ceispapers_ceis25_0_ceis25_347",
+   "hit": "資金",
+   "ctx": "ext\", \"box\": [556.3, 512.5, 979.1, 584.8], \"text\": \"6) 英国政府の資金的支援によって開始された、各国の機関投資家の支持を得て実施されているプロジェクト。主要企業への質問票を通じて気候変動への取組み状況を把握・分析し、分析結果を開示",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01842_jsceje_64_1_64_1_122",
+   "hit": "supported",
+   "ctx": ".6, 609.7, 1312.1], \"text\": \"Experimental program of simply supported sandwich beam with a symmetric loading system was conducted with the aim of stu",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "01857_jmicrowavesurg_22_0_22_0_73",
+   "hit": "研究助成",
+   "ctx": "589.2, 601.2, 643.1], \"text\": \"※本研究は，財団法人・内視鏡医学研究振興財団の平成15年度研究助成を受けた。\"}, {\"cat\": \"Section-header\", \"box\": [122.8, 672.7, 219.2, 695.3], \"text\": ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02079_gyokei_57_2_57_39",
+   "hit": "基金",
+   "ctx": "紹介すると，秋サケ，ホタテもともに生産者（漁協）が水揚げ，生産量に応じて拠出し，道漁連もこれに上積み負担する形で流通対策基金を造成し，それによって秋サケは中国，ホタテはアメリカに内外価格差を補いながら輸出を促進したのである。秋サケは1995年以降，毎年2億円の基金を造成し，ホタテは7",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02080_ukiyoeart_141_0_141_1310",
+   "hit": "奨励",
+   "ctx": ", 183.6], \"text\": \"12：00～13：20 昼食休憩\\n13：20～13：45\\n第19回内山晉浮世絵奨励賃贈呈式\"}, {\"cat\": \"Text\", \"box\": [53.9, 183.6, 183.0, 243.8], \"text\": \"14:00～14:40",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02083_mscom_89_0_89_103",
+   "hit": "奨励",
+   "ctx": "東京朝日新聞』1938年3月17日）されたことが新聞各紙で報じられており，宮内省は「国粋料理として郷土料理」をこれを機に奨励することとなった，とする（『読売新聞』1938年3月3日）。ここで発見された「郷土料理」の「郷土」は、ナショナルな統合へと接合されている。\"}, {\"cat\":",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02087_jact_1_3_1_3_265",
+   "hit": "support",
+   "ctx": "589.7, 556.4], \"text\": \"The authors wish to acknowledge the support of the\"}, {\"cat\": \"Text\", \"box\": [651.9, 199.5, 981.1, 225.6], \"text\": \"Analyti",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02095_kenkouigaku_21_2_21_KJ00008157577",
+   "hit": "支援",
+   "ctx": "ext\": \"本研究により，地域づくりのプロセスにおける，関係機関（者）の役割を明確にしたことで，高齢者対策における住民支援の方法が明らかとなった。\"}, {\"cat\": \"Text\", \"box\": [198.3, 977.8, 679.9, 1003.9], \"text\": \"キ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "hit": "supported by",
+   "ctx": ", 596.5, 611.7, 744.5], \"text\": \"This study was financially supported by the Grant-in-Aid for Scientific Research on Innovative Area, “Bulk Nanostructur",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "hit": "supported",
+   "ctx": "7, 1612.4], \"text\": \"To conclude, the described experiments supported the evaluation of the properties of the HBW Ultrasonic Ring, a device that func",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02107_namjournal_2022_1_2022_5",
+   "hit": "支援",
+   "ctx": "sage)、3) 自文化への自覚、4) 多文化共生への意識を持つこと、であり、これらの点を伝えるため、博物館体験を通じて支援することが挙げられるであろう。ツールによっては、ひとつの教育普及ツールでこれらの要件を全て満たすことが難しい場合があるが、大きな目的としてはこれらを念頭に置いて",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02115_jieenermix_100_1_100_62",
+   "hit": "支援",
+   "ctx": ", 1128.3, 796.3], \"text\": \"5）株式会社森のエネルギー研究所，平成 29年度木質バイオマス利用支援体制構築事業のうち発電・熱電併給等推進のための調査報告書，pp. 54(2018)\"}, {\"cat\": \"Text\", \"box\": [658.5, 805.",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02127_shasetaikai_2004.1_0_2004.1_273",
+   "hit": "助成",
+   "ctx": "5.8, 1386.9, 1133.5, 1468.8], \"text\": \"本研究は、平成15年度（財）広島大学後援会助成金（サタケ教育研究助成）によったことを記す。また、本研究を進めるにあたり、東広島市教育委員会から多大なご協力をいただいている。本給食センター所長（当時）の角本勝",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "hit": "supported by",
+   "ctx": "x\": [102.3, 1075.2, 604.8, 1151.0], \"text\": \"This study was supported by research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02136_dojo_93_5_93_930516",
+   "hit": "研究費",
+   "ctx": "向は大きく応用研究側にシフトしている。化石燃料に依存した農業からの脱却に向けた研究が活発になっていることに加え，そこへの研究費の重点配分が（特に先進国において）行われていることが大きな理由と考えられる。もちろん，基礎的にはまだまだ取り組むべき研究テーマは山積しているものの，応用研究の過",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02143_jibiinkoka_124_4_124_691",
+   "hit": "補助",
+   "ctx": "の薬効成分である Cannabinoidには、鎮痛・鎮静作用、抗炎症作用のほか、抗腫瘍効果も報告され、新たな抗癌剤・治療補助剤としての役割も期待されている。ところが、HPV関連頭頸部に対しては、大麻の常用が独立した危険因子である。Cannabinoid のうち、精神依存性を持つΔ9―",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02151_jjsa_72_10_72_10_2718",
+   "hit": "補助",
+   "ctx": "がらこれらの検体が得られない場合も多く，血清 β-Dグルカンによる生化学診断および MRI・骨シンチによる画像診断による補助診断が有用である\"}, {\"cat\": \"Page-number\", \"box\": [474.4, 1340.1, 505.6, 1358.5], \"text\"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02152_radiatenvironmed_5_2_5_33",
+   "hit": "Ministry of Education",
+   "ctx": ": \"Text\", \"box\": [648.8, 210.7, 1132.0, 285.9], \"text\": \"4. Ministry of Education in Japan [Internet]. Monitoring data in Fukushima prefecture by plane. [cited 2",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02153_sci_SCI25_0_SCI25_800",
+   "hit": "補助",
+   "ctx": ".1, 189.0, 908.7, 267.3], \"text\": \"燃費改善のための一次遅れ系応答を用いたアクセル動作補助システムの検討\"}, {\"cat\": \"Section-header\", \"box\": [153.3, 277.7, 1101.5, 356.0], \"text",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02157_jjsss1993_15_0_15_0_55",
+   "hit": "supported by",
+   "ctx": "s divided into these four dimensions and, at the same time, supported by the interrelationship among these four, which occurs as a result of a multi-dim",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02161_ceispapers_ceis34_0_ceis34_127",
+   "hit": "支援",
+   "ctx": "て分析することで，農村起業における地理的立地のもつ意味（制約性や可能性）について考察し，立地不利な地域の振興可能性とその支援策を見出すことも目的とした。\"}, {\"cat\": \"Text\", \"box\": [562.7, 1176.6, 991.8, 1254.9], \"text\":",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02171_amjsphcs_24_0_24_456_3",
+   "hit": "支援",
+   "ctx": "ことが必要である。現在、看護師や管理栄養士による療養指導は外来でも継続に行われている。今後は他職種への情報提供による継続支援、そして薬剤師の外来療養指導への参画も必要であると考える。\"}, {\"cat\": \"Section-header\", \"box\": [131.3, 1160.6",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02179_apcche_2004_0_2004_0_178",
+   "hit": "support",
+   "ctx": "t\", \"box\": [92.3, 934.2, 1148.1, 993.4], \"text\": \"Financial support from the Korea Science and Engineering Foundation and Korea Research Foundation",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02180_johokanri_45_11_45_11_798",
+   "hit": "補助金",
+   "ctx": " \"人材不足に悩む香港は，中国からの研究者，技術者等，海外からの人材誘致を強化するとともに，企業による技術者育成に対する補助金の支給や教育制度の整備等により，人材不足を補完しようとしている。具体的には，2000年に「優秀人材輸入計画」が実施された。これは，家族の帯同条件等，入境・滞在条",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02184_ieiej_25_11_25_866",
+   "hit": "支援",
+   "ctx": "性の高いExcelにて自動的に作成できる機能，翌日負荷予測機能，簡易消費エネルギー予測機能，省エネ法の中長期計画書の作成支援機能などをもっている。\"}, {\"cat\": \"Section-header\", \"box\": [670.2, 758.4, 854.3, 788.0], \"t",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "hit": "supported by",
+   "ctx": " for supplying the pupal brain cDNA library. This study was supported by grants from the Ministry of Education, Science, Sports and Culture of Japan (No",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02198_sangakukanjournal_1_11_1_28",
+   "hit": "支援",
+   "ctx": "した言葉は、産学連携ではなく、「産官連携」であった。「産」と「官」が連携することが重要であり、「学」は有識者としてそれを支援する立場とされていた。\"}, {\"cat\": \"Text\", \"box\": [900.1, 429.1, 1146.6, 472.6], \"text\": \"(独",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02225_jasmin_2010s_0_2010s_0_3",
+   "hit": "支援",
+   "ctx": "に期待される可能性がある機能は図2のように多岐にわたるが，必ずしもすべての機能を持つ必要はない．その時々の経営戦略の実行支援のために必要な機能を選択し，その時点で最適なPMOを構成することが肝要である\"}, {\"cat\": \"Picture\", \"box\": [658.5, 549.",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02234_jjsps_57_7_57_1049",
+   "hit": "jsps",
+   "ctx": "{\"doc\": \"02234_jjsps_57_7_57_1049\", \"generated\": \"2026-11-26 15:42\", \"space\": \"150dpi 页图像素, 左上原点\", \"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02235_jjsnr_33_2_33_20100114010",
+   "hit": "支援",
+   "ctx": "護者が褥瘡の予防・治療に積極的に取り組むために，専門職として療養者及び介護者，介護職者に対し，ケアの具体的な指導や精神的支援を行うことと言える。一方，在宅介護においては介護者の負担感の研究が盛んに行われてきた。その中で，介護者の主観的な負担感を評価する方法についてはZarit  ^{",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02240_jstroke_41_2_41_10626",
+   "hit": "Support",
+   "ctx": "京消防庁救急活動基準（以下，東消基準），脳卒中病院前救護のプロトコール Prehospital Stroke Life Support(PSLS) を分析し stroke bypass の方法を考察した。【結果】各種スケール，東消基準と PSLS の分析で，東京都では PSLS に近い病院前救",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02247_jjshwr_17_5_17_5_572",
+   "hit": "補助金",
+   "ctx": "的にも経済的にも不可能であるとの認識から，EUが共同研究を行なうためのシステム構築を行なっている．EUの科学研究に対する補助金を出す機構の責任者がフランスの首相経験者であったことからもわかるように，EUとして最重要課題として取り扱われている．そのビッグサイエンスの一つに「水問題」が入っ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02264_elex_19_6_19_19.20210535",
+   "hit": "This work was supported by",
+   "ctx": "at\": \"Text\", \"box\": [650.0, 639.6, 1144.2, 691.9], \"text\": \"This work was supported by National Science and Technology Major Project of China under Grant No.21-02.\"},",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02270_shinzo_46_SUPPL.2_46_S2_26",
+   "hit": "補助",
+   "ctx": "<td>BLS の場合,AED 以外の処置として,単なる胸骨圧迫だけだったのか,それともアンビューバックとかそういう呼吸補助ですね.器具を使ったのか,その辺はどうなんでしょうかね.</td></tr><tr><td>住居</td><td>口対口人工呼吸に関しては,以前の BLS 講習",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02272_atemnew_27_0_27_45",
+   "hit": "support",
+   "ctx": "in Europe—due to the rise of the Nazis—and drove passionate support of US participation in the war. Among these four propaganda movies, only Hitchc",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02282_amjsphcs_21_0_21_186_1",
+   "hit": "支援",
+   "ctx": "\"text\": \"【目的】平成23年3月11日に発生した東日本大震災において、済生会横浜市東部病院（以下、当院）では医療支援チームを結成し医療支援活動を行った。本報告では、当院の医療支援チームが担当した宮城県南三陸地区の避難所における医薬品の管理に関する問題点並びに医薬品情報の活用に",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "hit": "support",
+   "ctx": "nformation that can be used by the farmer, or by a decision support system; though the transformation is complex.\"}, {\"cat\": \"Text\", \"box\": [71.6, ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02285_arr_5_3_5_1199",
+   "hit": "support",
+   "ctx": " big data technology provides new theoretical and practical support for optimizing oilfield water injection strategies. This paper systematically e",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02289_seikatsukeizaigaku_31_0_31_KJ00006325550",
+   "hit": "資金",
+   "ctx": "、第9章、第10章で、間接金融における中心的な役割を担う主体である銀行（預金取扱機関）について考察する。すなわち、銀行は資金決済を行う機能を有しており、このことが預金という形態の決済通貨を生むことになる。個々の銀行は、預金者から預かった額（預金）以上の貸出を行うことはできない。しかし",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02290_jssoilphysics_150_0_150_5",
+   "hit": "funding",
+   "ctx": "results may also encourage your employer to offer increased funding to continue on your chosen path. Very few researchers can escape some regrettab",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02295_iesj_41_0_41_144",
+   "hit": "支援",
+   "ctx": "ン・リサーチの方法を用いる研究が推進されてきている。本研究とはテーマを異にするが、このような研究の一つに酒井朗編著『進学支援の教育臨床社会学―商業高校におけるアクションリサーチ―』（勁草書房、2007年）がある。そのなかで、生徒の進路形成を支援するアクション・リサーチが、教師や生徒の",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "hit": "supported by",
+   "ctx": "2, 1143.0, 1321.1], \"text\": \"Acknowledgments This study was supported by National Natural Science Foundation of China (No. 81703662), Science and Techno",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02303_jjcvs_37_2_37_2_112",
+   "hit": "補助",
+   "ctx": "術期呼吸不全をのりきった．重症COPD を合併した症例に対する TAR 後呼吸不全に対して，RTXと NPPVを併用した補助呼吸療法は有効であり，周術期管理に役立つと考えられた．日心外会誌37巻 2号：112-11（2008)\"}, {\"cat\": \"Text\", \"box\": [2",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "hit": "支援",
+   "ctx": "いる（図 1）．減災にむけた手法は当該国が置かれている地理的な状況を踏まえたものが必要であるが，同時に災害予知・災害復旧支援・減災・防災に向けた隣接諸国との連携活動も必要とされている．特に，明治以来近代的な大規模土木事業による治水の長い経験がある日本では，大規模構造物に頼る被害軽減の",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02310_jjahca_16_2_16_26",
+   "hit": "support",
+   "ctx": ", 1112.8, 474.6], \"text\": \"Effects of resiliency and social support on stress process in children prior to elementary school graduation\"}, {\"cat\": ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02328_jasvet_31_1_31_15",
+   "hit": "支援",
+   "ctx": "となり、指導員として成長していくにあたってどのような困難さが待ち受けているのかといった諸要因の解明は、指導員を支える各種支援施策の立案・展開とも連動した重要課題であり、欠くことの出来ない基礎的な研究領域の一つと考えられる。しかし、指導員の成長過程やライフコースを対象化した研究は管見の",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "hit": "support",
+   "ctx": "thalimide attached SBA-15, respectively. These results also support the presence of the fluorescent naphthalimide in the hybrid material SBA-15-1. ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02343_jsee_70_2_70_2_94",
+   "hit": "支援",
+   "ctx": ": \"Text\", \"box\": [94.8, 1318.3, 596.3, 1546.2], \"text\": \"経済的支援や学生相談など国や大学による支援の継続が進められる一方で，オンライン授業が普及し，通学する機会が減って乱れがちな学生の生活リズムを整え，学生が学ぶモチベーション",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02350_oukan_2015_0_2015_E-5",
+   "hit": "support",
+   "ctx": "efore, we suggest the control method of the seat setting to support decision making for the schedulers in accordance with the equation of more real",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "hit": "support",
+   "ctx": ".3, 694.0], \"text\": \"MAW and VGH gratefully acknowledge the support of the Office of Naval Research. MEM and FJ gratefully acknowledge the support ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02369_jjsa_78_10_78_2366",
+   "hit": "補助",
+   "ctx": "der\", \"box\": [119.0, 888.3, 546.1, 929.9], \"text\": \"7 単孔式腹腔鏡補助下に手術を施行した胆石イレウスの一例\"}, {\"cat\": \"Text\", \"box\": [119.0, 933.0, 244.6, 951.5], \"text",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02372_jat_16_6_16_1503",
+   "hit": "supported by",
+   "ctx": "x\": [641.4, 781.8, 1144.2, 1058.7], \"text\": \"This study was supported by the Research on Risk Factors for Lyfestyle-Related Diseases in 47 Prefecturers-",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02378_amjsphcs_13_0_13_258_3",
+   "hit": "補助",
+   "ctx": "ox\": [141.0, 916.8, 610.4, 958.6], \"text\": \"P-399 インスリン自己注射用補助器具の開発-片麻痺患者での検討-\"}, {\"cat\": \"Text\", \"box\": [215.4, 962.1, 610.4, 1003.9], \"text\"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02380_jsamfe_81_2_81_64",
+   "hit": "支援",
+   "ctx": ", \"box\": [656.1, 1588.9, 1113.7, 1615.0], \"text\": \"3）切片へイオン化支援剤（マトリクス）塗布（マトリクス支援型レーザー脱離イオン化（MALDI 法の場合））\"}], \"dots\": [{\"cat\": \"Page-header\", \"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02382_aije_80_716_80_953",
+   "hit": "補助",
+   "ctx": "院、車椅子トイレ用コントローラーの内部不良のため交換が必要.部品入荷次第交換予定.7/30:メーカー来院、車椅子トイレ用補助コントローラーを交換し正常化.</td></tr></table>\", \"img\": \"raw/mineru_api/images/449e57c3260a69",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "02383_photopolymer_23_5_23_5_749",
+   "hit": "support",
+   "ctx": "despite the positive outlook, SFIL has very little industry support. Concerns about defectivity, throughput, overlay, template cost, infrastructure",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "10_平家部会論集_2002_千草聡",
+   "hit": "支援",
+   "ctx": "同母兄弟にあたり（紹運録他）、保元の乱で父親崇徳院らの失脚後、元性は仁和寺に入り、覚性や上西門院、実定ら閑院藤家の経済的支援や保護を得ていたことが、これら史料的事実から窺える。\"}, {\"cat\": \"Text\", \"box\": [755.0, 114.6, 905.1, 709.0",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "11_1_11_31",
+   "hit": "補助",
+   "ctx": "記録から，70 歳以上，転倒歴，運動麻痺（Brunnstrom Recovery Stage IV 以下），車椅子・歩行補助具の使用，座位監視，立位バランス低下（立位で床に落ちた物を拾えない），見当識障害の有無を確認した。\"}, {\"cat\": \"Page-number\", \"box",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "11_3_11_3_97",
+   "hit": "supported by",
+   "ctx": "al Health, Japan for their assistance. This work was partly supported by a Grant-in-Aid from the Ministry of Education, Culture, Sports, Science and Tec",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "12_漢文學會々報_1934_市川本太郎",
+   "hit": "奨励",
+   "ctx": "し、社會的にも國家的にも非常に複雑となり、思想界に於ても佛教の傳來あり、道教の勃興ありて益、複雑となり、單なる家庭道德の奨励のみにして天下の太平を保つ事は不可能である。必ずや社會道德國家道德の必要を認めてゐた事は明かである。又我國に於ても既に聖徳太子十七箇條憲法に於て君臣道德社會道德",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "132_4_132_4_309",
+   "hit": "助成",
+   "ctx": "45.2, 1143.3, 699.2], \"text\": \"なお，本研究の一部は，パワーアカデミーからの特別推進研究の助成を受けてなされたものである。\"}, {\"cat\": \"Section-header\", \"box\": [850.6, 770.6, 938.4, 796.7],",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "15517_11",
+   "hit": "補助",
+   "ctx": " colspan=\\\"15\\\"></td><td></td></tr><tr><td>5</td><td>留学生情報入力補助</td><td>2007/09/03</td><td>2007/09/06</td><td>4d</td><td colspan=\\\"16\\\"></td><t",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "18_2_18_cr.11.01688",
+   "hit": "support",
+   "ctx": "rmone treatment, and the exclusive occurrence in women also support this hypothesis.<sup>1,2,7)</sup> The findings of recent cytogenetic studies ar",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "19_2_19_19-2_03",
+   "hit": "support",
+   "ctx": "althy” and “eliminating starvation” received high levels of support\"}, {\"cat\": \"Picture\", \"box\": [98.4, 566.6, 1020.9, 1575.8], \"text\": \"Question: ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "19_平家部会論集_2002_千草聡",
+   "hit": "支援",
+   "ctx": "同母兄弟にあたり（紹運録他）、保元の乱で父親崇徳院らの失脚後、元性は仁和寺に入り、覚性や上西門院、実定ら閑院藤家の経済的支援や保護を得ていたことが、これら史料的事実から窺える。\"}, {\"cat\": \"Text\", \"box\": [755.0, 114.6, 905.1, 709.0",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "2007S_0_2007S_0_187",
+   "hit": "support",
+   "ctx": "the machining accuracy of 5-axis machine tools. It does not support 5-axis machines with tilting table, and the location of a work piece is not def",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "2011_13_2011_02",
+   "hit": "奨励",
+   "ctx": "及んでいる。  ^{27} 」とあるように独自の運営方針を打ち上げていた。江口と梅野は特に野球に興味を持ち，盛んに野球を奨励した結果，「鐵團」（花蓮港鉄道部）をはじめ，「廳團」（花蓮港庁），「鹽糖」（鹽水港製糖会社花蓮港製糖所），「商工」（花蓮商工）などの強力なチームが現れるようにな",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "20_3_20_3_575",
+   "hit": "This work was supported by",
+   "ctx": "t\": \"Text\", \"box\": [113.0, 1602.7, 612.9, 1649.7], \"text\": \"This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Cultur",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "21_20_21_21.20240479",
+   "hit": "support",
+   "ctx": "ng the CoB to the molybdenum copper carrier is suficient to support its heat dissipation requirements; thus, no additional heat dissipation techniq",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "23_1_23_13",
+   "hit": "資金",
+   "ctx": "text\": \"中小企業は，国際化（輸出や直接投資）により労働生産性が上昇する．しかし，国際化にあたっては“情報，人材，資金”等の問題を抱えており，これら課題の解決により国外の成長機会を取り込む\"}, {\"cat\": \"Text\", \"box\": [88.6, 258.7, 589.",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "25_8_25_8_970",
+   "hit": "This work was supported in part by",
+   "ctx": "-LKLF), and human TIEG1 (pcDNA3.1HisA-TIEG1), respectively. This work was supported in part by grants from the Ministry of Education, Culture, Sports, Science and Technology,",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "30_11_30_11_2031",
+   "hit": "supported by",
+   "ctx": "r follicle melanogenesis.<sup>22,33)</sup> This evidence is supported by our findings that hydroquinone showed a hypopigmenting effect that was mediated",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "31_6_31_27",
+   "hit": "支援",
+   "ctx": " [237.6, 732.7, 764.5, 765.7], \"text\": \"③ 医療的ケア時の小児・障害児者在宅医療支援を学ぶ\"}, {\"cat\": \"Text\", \"box\": [240.1, 774.0, 559.7, 807.0], \"text\": \"④ 小児の在宅看取りを",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "34_3_34_2015.003",
+   "hit": "支援",
+   "ctx": "を期待させるものだった。筆者が経営する株式会社エイベック研究所は, 消費者コミュニティの設計と運営, そしてマネタイズの支援を2000年から続けている。この分野では日本で最も大きく（矢野経済研究所調べ），今までお手伝いしてきた企業は累積300社（東証1部上場to C企業売上Top10",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "34_3_34_3_335",
+   "hit": "supported",
+   "ctx": "ad no effects on rat growth, and all the experimental diets supported adequate growth.\"}, {\"cat\": \"Text\", \"box\": [119.2, 1470.5, 609.7, 1547.1], \"tex",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "37_6_37_KJ00010120016",
+   "hit": "補助",
+   "ctx": "．川村ら9は骨膜外air-plombage法により治癒した症例を報告したが，手術による出血の危険性に変わりはない．止血を補助するため周囲から流入する動脈の塞栓術は有効である10．本症例では右内胸動脈，肩甲背動脈，側胸動脈，肋間動脈を出血源として塞栓術を施行した．この操作は術中出血を減",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "40_10588",
+   "hit": "補助",
+   "ctx": "スク群に分けた場合，低リスク群では経過観察のみで予後良好とされるが，高リスク群では大動脈内バルーンパンピングや経皮的心肺補助装置を含む集学的治療が必要になる機会が増加することが指摘されている  ^{18)} ．症例1，3はともに高リスク群に相当するため，たこつぼ型心筋症に対する治療を",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "40_Supplement1_40_Supplement1_103",
+   "hit": "研究助成",
+   "ctx": "280.2, 1116.8, 1389.8], \"text\": \"この研究は,「平成15年度中山隼夫科学技術文化財団」の研究助成を受けておこなったものである. 財団ならびに関係各位に心より感謝を申し上げる.\"}, {\"cat\": \"Section-header\", \"box\": [637",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "42_103",
+   "hit": "support",
+   "ctx": "ollaboration with a regional hospital for cancer treatment, support from a hospital branch clinic of pathology in Tokyo, and collaboration with ano",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "4_1_4_1",
+   "hit": "supported by",
+   "ctx": "lenty of modeling analyses to do precise demand forecasting supported by retailers (Cohen et al., 2005), such modeling analyses mostly fail to meet the ",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "51_0_51_0_133",
+   "hit": "支援",
+   "ctx": "[272.7, 154.2, 968.9, 232.6], \"text\": \"脳波解析への部分空間同定法の適用—睡眠診断支援システムの実現を目指して—\"}, {\"cat\": \"Text\", \"box\": [227.6, 246.5, 1007.9, 277.9], \"text\": \"",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "hit": "This work was supported by",
+   "ctx": "t\": \"Text\", \"box\": [113.0, 1437.4, 604.3, 1599.3], \"text\": \"This work was supported by the budget for Long-Term Research Project in TMIG. The authors thank Dr. Sakaki",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "53_0_53_199",
+   "hit": "支援",
+   "ctx": "効果的という一般論があるわけではないので，むしろ，いろいろな集団を経験すること，うまくいっていない場合は，教師がそのつど支援していくとした。\"}, {\"cat\": \"Text\", \"box\": [115.5, 1343.8, 525.7, 1367.9], \"text\": \"次に，安",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "53_7_53_M2012059",
+   "hit": "This work was supported by",
+   "ctx": "at\": \"Text\", \"box\": [628.7, 596.5, 1140.8, 697.5], \"text\": \"This work was supported by the “Utilization and Sequestration of \\\\mathrm { C O } _ { 2 }by Using Industri",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "56_21_56_8968-17",
+   "hit": "support",
+   "ctx": "2, 1145.7, 1500.1], \"text\": \"Intensive care for circulatory support was initiated; left ventricular dysfunction was transiently improved, but he ha",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "61_5_61_610506",
+   "hit": "Grant",
+   "ctx": "598.7, 1438.8], \"text\": \"35) N. Tissot, K. Robe, F. Gao, S. Grant-Grant, J. Boucherez, F. Bellegarde, A. Maghiaoui, R. Marcelin, E. Izquierdo, M.",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "66_540_66_KJ00004226029",
+   "hit": "Support",
+   "ctx": "x\": [119.1, 718.4, 619.0, 801.9], \"text\": \"7) Activities in Support of the Wax-Impregnated Wallboard Concept., R.J. Kedl and T.K. Stovall Engineeri",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "70_2_70_68",
+   "hit": "研究助成",
+   "ctx": " \"box\": [668.3, 1330.5, 1107.6, 1354.8], \"text\": \"本研究は愛知淑徳大学研究助成を受けたものである\"}, {\"cat\": \"Section-header\", \"box\": [809.8, 1382.7, 962.4, 1410.5], \"t",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "8",
+   "hit": "補助",
+   "ctx": "りも減少する。しかし、「はじめに」でも述べたように、第2言語学習者の場合、自力でモニター能力を高めるのは難しく、何らかの補助が必要となる。その補助の1つとして、学習者自身が自らの誤りに気づかない場合には他者からのフィードバックが効果的だと言われているが、筆者は、それだけでなく、自分が",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "育種学研究_6-4",
+   "hit": "支援",
+   "ctx": "は，学術，法的配慮，行政上の取扱い及び政治的認識の観点から多角的に検討する必要が有り，これまでの農業技術協力における技術支援材料の一部である種苗として認識するだけでは，非常に不適切になってきている。21世紀を迎え，種苗はあげるまでもなく，遺伝子そのものだけでなくそれらから得られる多様",
+   "stratum": "adversarial"
+  },
+  {
+   "doc": "00005_jjsrt_46_4_46_400",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00028_itetr_35.10_0_35.10_43",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00061_jsr1950_52_4_52_4_573",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00088_kazekosymp_19_0_19_0_247",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00103_jslsm_42_1_42_jslsm-42_0005",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00148_yoken_54_2_54_JJID.2001.47",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00162_epstemindsci_3_1_3_5",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00178_jssvte_31_1_31_KJ00009201115",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00195_jpsgaiyo_56.2.4_0_56.2.4_678_3",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00209_marketing_36_2_36_2016.041",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00218_jjgs_54_5_54_2020.0020",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00237_tigg_33_193_33_2107.2J",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00486_isijinternational_54_4_54_970",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00502_oleoscience_19_8_19_315",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00530_jtsjs_133_0_133_43",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00563_ibk_66_3_66_1115",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00581_itetr_27.8_0_27.8_35",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00597_jjsre_35_2_35_KJ00008612235",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00616_jsmemecjo_2003.2_0_2003.2_159",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00790_networkpolymer_33_1_33_34",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00808_ieejjia_5_2_5_184",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00826_jsaeronbun_45_6_45_20144785",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00849_jsma_69_2_69_2_166",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00863_jmsesdm_2012.8_0_2012.8_422",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00872_jsmr_39_3_39_3_47",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "00886_jpstj_66_1_66_28",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01167_timestudies_7_0_7_21",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01186_jscejhe_77_2_77_I_439",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01205_asazoo_44_0_44_19",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01212_ieejsmas_137_4_137_101",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01245_ieejpes_132_2_132_2_163",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01261_lifology_43_0_43_1",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01279_kansei_12_2_12_344",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01285_jse_30_4_30_4_289",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01299_jpnjnephrol1959_46_8_46_8_781",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01308_nihonbungaku_50_10_50_KJ00009755673",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01320_jsaeronbun_52_2_52_20214207",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01497_jjcvs1975_31_1_31_1_61",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01515_shinzo_42_SUPPL.2_42_S2_12",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01528_jscssymo_19_0_19_67",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01562_aohc_67_5_67_5_411",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01614_jamdsm_4_5_4_5_1076",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01655_itakon_3_0_3_21",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01684_jcssjclayscience_15_4_15_KJ00007904383",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01697_jshet2005_47_1_47_1_105",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01711_jsei_26_4_26_4_239",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01724_jjscc_46_1_46_1_12",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01739_jlve_34_3_34_3_138",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01751_jsmetokai_2013.62_0_2013.62_219",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01783_ger_17_2_17_17-2_00",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01802_jspmee_4_1_4_16",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01816_ieejias_136_5_136_328",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01843_tetsutohagane1955_87_4_87_4_190",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01852_kaigan_71_2_71_I_115",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "01_文藝言語研究_1984_犬井善壽",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02098_ojjscn_55_6_55_438",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02111_jsceiii_6_3_6_77",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02119_jsmekansai_2015.90_0_2015.90_199",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02134_jcs_75_1_75_1_82",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02147_jsvs_27_3_27_18-00016",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02165_jnohs_12_1_12_62",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02182_jjsre_26_6_26_KJ00003354270",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02194_atcs_19_4_19_cr.12.01956",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02202_jjsai_33_6_33_771",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02217_agcjchikyukagaku_73_1_73_15",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02221_jpsgaiyo_59.1.3_0_59.1.3_495_3",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02227_biophys_49_supplement_49_KJ00006866332",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02242_jbr_28_1_28_29",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02259_materia_63_4_63_269",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02293_jse_43_3_43_201",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02320_designresearch_78_0_78_12",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02355_matertrans_47_8_47_8_2038",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02365_prohe1990_47_0_47_0_1243",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02381_stmlib_36_0_36_KJ00002425166",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "02393_kaigan_68_1_68_29",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "03_中国文化_1980_小谷一郎",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "06_漢文學會々報_1934_上島一夫",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "105_4_105_4_494",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "11_漢文學會々報_1934_上島一夫",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "12_2_12_34",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "16_東大国文学論集_2016_宋晗",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "2001_0_2001_169",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "20_日本語と日本文学_2010_隋源遠",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "26_2_26_2_156",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "31_1_31_KJ00009201115",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  },
+  {
+   "doc": "40_10569",
+   "hit": null,
+   "ctx": null,
+   "stratum": "control"
+  }
+ ]
+}

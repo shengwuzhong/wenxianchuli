@@ -1,0 +1,30 @@
+{
+  "task": "T-20261201-FUNDING-FALLBACK",
+  "reviewer": "deepseek (Integrator 自审)",
+  "branch": "agent/deepseek/T-20261201-FUNDING-FALLBACK",
+  "head": "7e18302",
+  "base": "main@4b7215f",
+  "verdict": "approve",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "no_frozen_changes": true,
+    "no_generated_changes": true,
+    "no_secrets": true,
+    "merge_clean": true,
+    "data_consistency": true
+  },
+  "verified": {
+    "scope": "metapy/entity.py, test_entity_fallback.py (+102)",
+    "gates": "env 开关 / 密钥存在 / 模型可造; 三者不满足时返回 (None, None)",
+    "filter": "只取 kind==funding; audit.fallback=funding_missing",
+    "failure_mode": "异常全部吞掉, 不冒泡",
+    "tests": "test_entity_fallback 5 OK; test_funding_en + test_ner_inref + test_pipeline 132 OK"
+  },
+  "review_notes": {
+    "self_review": "Integrator 自审, 非独立评审",
+    "cost": "开启后单篇多一次 LLM 调用(2-6s, token 翻倍), 仅 funding 为空时触发",
+    "residual_fp": "LLM 约 1.1% 文档级误报(页眉会议名), 已在 NER-INREF 记录"
+  },
+  "notes": "兜底是加成: 无密钥/显式关闭/任何异常时与改前完全一致。"
+}
