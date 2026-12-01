@@ -100,3 +100,6 @@ coordination/stale_runlocks.txt
 coordination/backups/
 coordination/tasks/*/fetch_log*.jsonl
 
+
+# 盲评页图(46MB, 可由 blind_view.py 重建)
+coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/
