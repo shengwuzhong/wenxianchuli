@@ -118,7 +118,15 @@ _ACK = re.compile(u"助成|研究助成|支援|研究費|補助金|交付|grant|
 _FUNDING_PROGRAM = re.compile(
     u"科学研究費助成事業|科学研究費補助金|科学研究費|科研費|KAKENHI|学術研究助成基金|"
     u"特別研究員奨励費|科学技術振興機構|国立研究開発法人|GteX|GX\\s*技術創出事業|"
-    u"基盤研究\\s*\\(?[SABC]\\)?|若手研究|挑戦的研究|厚生労働科学研究", re.I)
+    u"基盤研究\\s*\\(?[SABC]\\)?|若手研究|挑戦的研究|厚生労働科学研究|"
+    # 2026-12-01 补英文致谢(全库 45 篇英文致谢中 20 篇 funding 为空, 见
+    # coordination/eval/negative50/README.md): "This work was supported by
+    # Grant-in-Aid for Scientific Research (C) from the Ministry of Education" 这类
+    # 句子原先只命中 _ACK(supported) 而没有机构/项目/编号, 被当普通正文丢弃。
+    u"Grants?[\\s-]*in[\\s-]*Aid(?:\\s+for\\s+Scientific\\s+Research)?|"
+    u"JSPS\\s+KAKENHI(?:\\s+Grant(?:\\s+Number)?)?|KAKENHI\\s+Grant(?:\\s+Number)?|"
+    u"(?:Research|Science)\\s+Fellowship",
+    re.I)
 
 # 基金编号模式(强约束优先: 科研費 JP / JST JPMJ / 奨励費 22J / 課題番号 / NRF)
 _FUNDING_NO_STRICT = re.compile(
@@ -130,8 +138,12 @@ _FUNDING_NO_STRICT = re.compile(
 
 # 基金编号模式(兜底: 括号内课题号 / No. 编号)
 _FUNDING_NO = re.compile(
-    r"\((?:NRF|JSPS|KAKENHI|Grant|No\.?|과제번호|사업번호|課題番号)?\s*[A-Z0-9][A-Z0-9\-\./]{2,}\s*\)"
-    r"|(?:No\.?)\s*[0-9][A-Z0-9\-]{3,}", re.I)
+    # 2026-12-01: 排除纯年份括号 —— 英文致谢里 "(1979)"/"(2013)" 常是年份, 原先被当课题号,
+    # 造成 funding 误报(neg50 实测 01291/00518 两例)。
+    r"\((?!\s*(?:19|20)\d{2}\s*\))(?:NRF|JSPS|KAKENHI|Grant|No\.?|과제번호|사업번호|課題番号)?"
+    r"\s*[A-Z0-9][A-Z0-9\-\./]{2,}\s*\)"
+    # 2026-12-01: 英文课题号常带字母前缀('grant-in-aid for Scientific Research (No. C20590829)')
+    r"|(?:No\.|\bNo\b)\s*[A-Z]?[0-9][A-Z0-9\-\./]{3,}", re.I)
 
 # 基金机构词典(闭合)
 _FUNDING_AGENCY = re.compile(
@@ -142,6 +154,15 @@ _FUNDING_AGENCY = re.compile(
     u"日本医療研究開発機構|AMED|新エネルギー・産業技術総合開発機構|NEDO|"
     u"National\\s+Science\\s+Foundation|NSF|National\\s+Institutes\\s+of\\s+Health|NIH|"
     u"European\\s+Research\\s+Council|ERC|Wellcome\\s+Trust|"
+    # 2026-12-01 补英文致谢机构别名(同上): MEXT/Ministry of Education 是日文英文致谢里
+    # 最常见的资助方, 原词典只有「文部科学省」, 英文写法一律漏掉。
+    u"Ministry\\s+of\\s+Education(?:\\s*,\\s*(?:Culture\\s*,\\s*Sports\\s*,\\s*Science\\s+and\\s+Technology|"
+    u"Science\\s+and\\s+Technology))?|\\bMEXT\\b|National\\s+Science\\s+Council|\\bNSC\\b|"
+    u"\\bDFG\\b|\\bANR\\b|\\bEPSRC\\b|\\bBBSRC\\b|"
+    # 2026-12-01: 中文/中国基金在英文致谢里也常见("supported by the National Natural
+    # Science Foundation of China (No. 21276217)"), 原词典只有英文 NSF。
+    u"国家自然科学基金|National\\s+Natural\\s+Science\\s+Foundation(?:\\s+of\\s+China)?|\\bNSFC\\b|"
+    u"国家重点研发计划|National\\s+Key\\s+R\\s*&\\s*D\\s+Program|"
     u"교내연구비|교내\\s*연구비|校内\\s*研究費", re.I)
 
 
@@ -327,6 +348,9 @@ def _extract_funding(blocks):
                 # IndexError: no such group(00009_use 实证, 全库重跑首篇即炸)。
                 # 有捕获组也可能没匹配(可选组), 取到 None 要能回落到 group(0)
                 value = ((m.group(1) if m.re.groups else None) or m.group(0) or "").strip()
+                # 2026-12-01: 去掉编号外层的 "(No. ...)" 包装, 名字只留编号本身
+                value = re.sub(r"^\(\s*(?:No\.?\s*)?", "", value)
+                value = re.sub(r"\s*\)$", "", value).strip()
                 if value and value not in grants:
                     grants.append(value)
             agency = agencies[0] if agencies else None
@@ -428,9 +452,28 @@ def _extract_datasets(blocks):
     return out
 
 
+_ABBR_HOLD = ("No.", "no.", "Inc.", "Ltd.", "Co.", "Corp.", "et al.", "e.g.", "i.e.",
+              "Fig.", "Figs.", "Dr.", "Prof.", "vs.", "approx.", "Dept.", "Univ.",
+              "Ref.", "Vol.", "pp.", "p.", "Sci.", "Tech.")
+
+
 def _split_sents(t):
-    """切句(粗切, 供基金触发词定位用)。"""
-    return re.split(r"(?<=[.。])", t or "")
+    """切句(粗切, 供基金触发词定位用)。
+
+    2026-12-01: 原实现按每个 "." 硬切, 把英文致谢里的课题号切断 ——
+    "supported by ... (No. 2022YQ058)" 被切成 "(No." + " 2022YQ058)", 编号模式随后失效
+    (实测 8 篇英文致谢仍为空, 其中 3 篇是这个原因)。此处先把常见缩写的句点换成
+    U+2024 暂存, 切完再还原, 不影响其余切分粒度。
+    """
+    t = t or ""
+    if not t:
+        return []
+    held = t
+    for a in _ABBR_HOLD:
+        if a in held:
+            held = held.replace(a, a[:-1] + u"\u2024")
+    parts = re.split(r"(?<=[.。])", held)
+    return [p.replace(u"\u2024", ".") for p in parts]
 
 
 # ================= 去重 =================
