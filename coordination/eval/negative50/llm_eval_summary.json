@@ -1,0 +1,27 @@
+{
+  "measured_at": "2026-12-01T10:56:00+08:00",
+  "model": "DeepSeek-V4.1-Flash (zjlab maas)",
+  "endpoint": "http://i-nhi.zhejianglab.org/maas/v1/chat/completions",
+  "runs": {
+    "negatives_50": {"docs": 50, "elapsed_s": 117, "docs_with_records": 0,
+                     "records": 0, "false_positive_rate": "0/50 = 0.0%",
+                     "errors_network": 0},
+    "suspects_42": {"docs": 42, "elapsed_s": 201, "docs_with_records": 0,
+                    "records": 0, "errors_network": 0},
+    "pilot_00022": {"doc": "00022_jietaikaiyoushi_33_0_33_38",
+                    "note": "该篇不在最终 50 篇名单内(旧名单试点)",
+                    "records": 1,
+                    "record": "経済産業省「国内石油天然ガス地質調査・メタンハイドレート研究開発等事業（メタンハイドレートの研究開発）」",
+                    "anchor": "page 2 / uid u1_4 / 原文切片一致"}
+  },
+  "blindness_check": {
+    "method": "对含英文致谢句式的文档, 定位命中所在的 unified 页, 读该页 in_ref",
+    "en_ack_docs": 41,
+    "ack_on_ref_page_llm_cannot_see": 33,
+    "ack_on_normal_page_llm_sees": 8,
+    "blind_ratio": "33/41 = 80.5%"
+  },
+  "root_cause": "ner_lite.load_blocks() 第 119-120 行对 in_ref 页整页 continue, 而致谢常与参考文献同页; 规则路径 entity.py 的 load_body_blocks(include_ref=True) 专门处理了这一点(注释见 entity.py:152-155)。",
+  "conclusion": "LLM 在 92 篇上误报 0, 但这不是干净的精确率测量: 80% 的致谢它看不见, 因此'没抽'里混着'没看到'。",
+  "next_step": "给 ner_lite.load_blocks 加 include_ref 参数(与 entity.py 同口径), 再重测 42 篇对抗样本 —— 那时模型能看见致谢, 误报率才是真实值。"
+}

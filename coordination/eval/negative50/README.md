@@ -126,3 +126,33 @@ $py = 'D:\处理工具\2\multidoc-ocr-compare-main\.venv\Scripts\python.exe'
 
 回归：`test_funding_en` 7 项、`test_pipeline` 122 项全部通过。
 仍空的 3 篇属于「引号内项目名」「budget for …」句式，需要通用规则，未做以免误报。
+
+---
+
+## LLM 路径实测（2026-12-01 11:00，`DeepSeek-V4.1-Flash` @ zjlab）
+
+| 样本 | 篇数 | 耗时 | 产出记录 | 误报 |
+| --- | --- | --- | --- | --- |
+| 50 篇负例 | 50 | 117 s | 0 | **0 / 50** |
+| 42 篇对抗样本（正文提到资助词） | 42 | 201 s | 0 | **0 / 42** |
+| 试点 `00022`（不在 50 篇内） | 1 | 2.6 s | 1 | 真实资助，锚点校验通过 |
+
+### 但这个 0 不能当精确率用
+
+`ner_lite.load_blocks()`（第 119–120 行）对 `in_ref` 页**整页跳过**，而致谢常与参考文献同页。
+实测 41 篇含英文致谢的文档中，**33 篇（80.5%）的致谢落在 `in_ref` 页上——LLM 根本看不到**。
+
+规则路径 `entity.py` 的 `load_body_blocks(include_ref=True)` 专门处理了这一点（注释见
+`entity.py:152-155`），LLM 路径没有对应开关。
+
+所以「LLM 没抽出来」里混着两种情况：**没看到**（80%）和**看到了但没提**。要测真实误报率，
+必须先给 `load_blocks` 加 `include_ref`，再重跑 42 篇对抗样本。
+
+### 复现
+
+```powershell
+$env:KCI_ZJLAB_KEY = '<key>'          # 只在进程内，不落盘
+& $py 'coordination\eval\negative50\run_llm_ner.py' <doc>...
+```
+
+产物落 `out_agent/deepseek/llm_neg/`，不碰 `out_llm_trial`。汇总见 `llm_eval_summary.json`。
