@@ -1,0 +1,56 @@
+[
+ {
+  "doc": "01672_internalmedicine_64_18_64_5125-24",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_4",
+  "basis": "abstract 为空，abstract_en 2240 字以 u0_4 开头「Device-related thrombus formation after LAAO has been observed in some patients (2).」——该块是右栏顶部的函件正文第二段（首段实为 u0_6「To the Editor Transcatheter edge-to-edge repair (TEER)…」）；abstract_en 顺着阅读序把 u0_5(DOI 行)、u0_6、u0_7、u0_8、u0_9(COI)、u0_10(作者)、u0_11「References」全部吞入，正文被整块并进英文摘要槽。整页是一封 LETTERS TO THE EDITOR（u0_2 標題），本无独立摘要段。",
+  "advice": "abstract_en 应清空（letter 版式无摘要），摘要槽不应从 u0_4 起；body 从 u0_6「To the Editor」起贯通 u0_7→u0_4→u0_8→u0_15→u0_13（u0_3 是 u0_15 末句的重出残片，去重），u0_11「References」起入 references，u0_5 的 DOI 行两类都不入。"
+ },
+ {
+  "doc": "01696_soken_114_4_114_KJ00004541974",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_4",
+  "basis": "abstract 为空，abstract_en 2415 字起点是 u0_4 第二行「Many people have been building models toward the realistic world in string theory.」（u0_4 首行仅是「Tetsutaro Higaki (Tohoku University) e-mail…」著者行），随后把 u0_5/u0_7/u0_8/u0_9 的公式段与 u0_10「References」、u0_11 的 [1]-[4] 文献一并收入。全页单篇講演報告，正文为连续多段叙述+3 组公式，并无独立摘要段。",
+  "advice": "abstract_en 应清空或只留首段概述句，不得从正文首段起一路铺到 References；body 从 u0_4 的「Many people…」起贯通到 u0_9 末「…SUSY little hierarchy problems in MSSM [4].」，u0_4 首行著者/邮箱归 authors，u0_10/u0_11 归 references。"
+ },
+ {
+  "doc": "01772_jsapmeeting_2015.2_0_2015.2_2246",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_5",
+  "basis": "abstract 244 字与 u0_5 全文逐字相同，而 u0_5 是半句起头的断片「で柔軟で加工しやすく、高い屈曲弾性を有する。」——它是【緒言】段的后半，前半在 u0_3 末「ポリウレタン(PU)はゴム弾性を発現する柔軟部分のソフトセグメント(SS)と…ハードセグメント(HS)をもつこと」；u0_6 含【実験】与【結果・考察】两大段正文，body 仍为空。abstract_en 59 字取的是 u0_10 的文献 1)。",
+  "advice": "摘要起点误落在緒言段后半，abstract 应清空（本篇无独立摘要）或把终点截在【緒言】之前；body 从 u0_3 内【緒言】切起贯通 u0_5→u0_6（【実験】/【結果・考察】），u0_10 文献行移入 references，abstract_en 不应等于文献条。"
+ },
+ {
+  "doc": "01791_jsapmeeting_2012.2_0_2012.2_1984",
+  "zone": "A",
+  "dt": "article",
+  "class": "B_body_extract_failed",
+  "uid": "u0_2,u0_3",
+  "basis": "abstract 与 abstract_en 均未吃正文：abstract 为 None，abstract_en 115 字只取了 u0_5 开头两条文献「[1] T. Katayama et al., Phys. Rev. Lett., 60, 1426 (1988). [2] H. Akinaga et al., Appl. Phys. Lett., 76, 97 (2000).」。而 unified 正文齐备：u0_2（832 字，標題/著者/Email 之后紧接【はじめに】与【強磁性金属ナノ粒子の電場増強度】两段叙述），u0_3（337 字，【強磁性金属ナノ粒子の磁気光学効果の測定】方法+結果段），body 却为 0 字。",
+  "advice": "属正文抽取失败而非分区越界：body 应从 u0_2 内【はじめに】处切开（標題/日英著者/Email 行剥离，不进 body），贯通到 u0_3 末；u0_4/u0_5 入 references，abstract_en 不应取文献行。行内【】小标题需作为 body 起点的可选信号。"
+ },
+ {
+  "doc": "01821_jvss_2021_0_2021_2Ea10S",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_6",
+  "basis": "abstract 191 字与 u0_6 全文逐字相同，u0_6 从半句「ことが難しかったものの、AFM では分子分解能を達成した。」起头，内容与 u0_13（「2. 結果」下的正文段「冷却された Ag(111)基板を…」）重复，是右栏顶部的结果段残片，不是摘要。同页 u0_7「1. はじめに」+u0_8（893 字緒言）、u0_12「2. 結果」+u0_13 均为完整正文，body 仍为空；abstract_en 231 字取的是 u0_11 的文献 1)-3) 外加两个「2. 结果/2. 結果」标题。",
+  "advice": "abstract 应清空（本篇无独立摘要）；body 从 u0_7「1. はじめに」起贯通 u0_8→u0_12「2. 結果」→u0_13，u0_6 与 u0_13 重复只保留 u0_13，u0_11 入 references，abstract_en 不得把节标题当摘要尾。"
+ },
+ {
+  "doc": "01836_scej_2008_0_2008_0_13",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_5",
+  "basis": "abstract 122 字与 u0_5 全文逐字相同「Fig. 2 に伝熱実験の結果を示した．図には Newton 流体の経験式である Dittus-Beolter の式を示した…」，这是【実験結果】的伝熱段（与 u0_14「【実験結果】Fig. 1 に流動実験の結果を…」同节），属正文中段。同页正文齐备：u0_1 内含【緒言】（236 字）、u0_7 緒言续、u0_11【実験方法】、u0_12 実験装置、u0_14【実験結果】，body 为 0 字；abstract_en 70 字只取到 u0_8 的第 2 条文献。",
+  "advice": "abstract 应清空（1 页要旨版式无独立摘要）；body 从 u0_1 的【緒言】切起，按 u0_1→u0_7→u0_10→u0_11→u0_12→u0_14 贯通，右栏 u0_4/u0_5 为結果段须与 u0_14 拼接去重，u0_8 文献入 references。"
+ }
+]

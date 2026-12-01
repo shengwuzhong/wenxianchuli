@@ -1,0 +1,56 @@
+[
+ {
+  "doc": "02188_jpsgaiyo_62.1.2_0_62.1.2_358_2",
+  "zone": "A",
+  "dt": "multi_abstract",
+  "class": "A_no_body_by_design",
+  "uid": "u0_1",
+  "basis": "单页并列 4 篇 20pPSA-7/8/9/10 要旨（三个 Section-header u0_1/u0_13/u0_14 分属不同会议号），每篇只有 2~3 段要旨，无 1./2./3. 式正文节；abstract(u0_6, 235字) 是 20pPSA-7 的要旨段，abstract_en(u0_5 开头) 却是 20pPSA-8 的作者/题名块，两者分属不同篇，均非正文",
+  "advice": "document_type 已正确，无需修；建议 multi_abstract 下按会议号切成多篇，避免 abstract/abstract_en 跨篇串取（当前 ja 取 7 号、en 取 8 号）"
+ },
+ {
+  "doc": "02305_jiban_JGS39_0_JGS39_0_715",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_9",
+  "basis": "abstract 425 字与 u0_9 全文 425 字逐字相同，该块夹在『2. 解析方法』(u0_7) 与『3. 解析結果』(u0_10) 之间，是正文中段（讲解析模型与边界条件），不是摘要；同页 u0_6(はじめに 300)、u0_11(解析結果 803)、u0_13(おわりに 157) 均为完整正文段，body 却为 0 字",
+  "advice": "abstract 应清空或改取真正的概要（本篇无独立摘要）；分区起点应从 u0_9 上移到 u0_5『1. はじめに』之前，body 从 u0_6 起贯通到 u0_13"
+ },
+ {
+  "doc": "02325_jcsir_2013_0_2013_163",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_5",
+  "basis": "abstract 417 字即 u0_5 整块，紧跟『## 1. はじめに』(u0_3)，末句『本研究は…解析を行い，減少過程について検証する．』是正文首段；abstract_en 204 字命中的是 u0_6，实为参考文献第 1 条(Shirasawa K. 2008)；正文 u0_9(698, 『2. 観測海域と観測方法』)、u0_13(謝辞前) 未被收进 body",
+  "advice": "abstract/abstract_en 都应清空（本文为 1 页要旨式短文，无独立英文摘要）；body 至少应含 u0_5+u0_9+u0_13，references 从 u0_6 起独立收"
+ },
+ {
+  "doc": "02410_faruawpsj_45_11_45_KJ00009581189",
+  "zone": "A",
+  "dt": "article",
+  "class": "C_zone_misplaced",
+  "uid": "u0_11",
+  "basis": "abstract 仅 52 字即 u0_11『これらの成績をもとに承認申請し…』，位置在『臨床成績』节中间（u0_10 与 u0_14 之间），是正文中段一句而非摘要；本文 2 页药品プロフィール，正文段 u0_6(開発の経緯 314)、u0_10(267)、u0_14(208)、u0_15(247)、u0_20(172) 全在 unified 而 body 为 0 字",
+  "advice": "abstract 应清空（PROFILE 类无摘要字段）；body 按阅读序从 u0_6 起收 u0_10/u0_11/u0_14/u0_15/u0_20，第 2 页 u1_7 大表(2764) 归 table 不入 body"
+ },
+ {
+  "doc": "02432_jenvpsy_4_1_4_23",
+  "zone": "A",
+  "dt": "article",
+  "class": "B_body_extract_failed",
+  "uid": "u0_5",
+  "basis": "abstract 与 abstract_en 均为 None，不存在被摘要把正文吃掉的情况；但 unified 有完整小节化正文：『## 背景・目的』(u0_4)+u0_5(240)、『方法』(u0_9)+u0_10(214)、『結論』(u0_12)+u0_13(93)、『結果』(u0_14)+u0_15(389)，且 u0_3(246, 结果叙述) 悬空在背景节之前，body 却为 0 字",
+  "advice": "属正文抽取/分区链路失败，非 document_type 问题；body 应从 u0_3 或 u0_5 起贯通到 u0_15，u0_17 引用文献单独入 references"
+ },
+ {
+  "doc": "2005_0_2005_222_2",
+  "zone": "A",
+  "dt": "article",
+  "class": "A_no_body_by_design",
+  "uid": "u0_1",
+  "basis": "单页并列 P-29(u0_1, 近畿地方西部後期白亜紀火山岩類) 与 P-30(u0_16, 間人小学校付近の液状化現象) 两篇講演要旨；abstract 223 字即 u0_5，是 P-29 要旨首段，u0_6(237) 为其续段；全页无独立正文节，要旨内的小标题(1.デイサイト～流紋岩…、2.結晶片に富む…) 仍是摘要内部列举，u0_15 末还串入了 P-30 的题名",
+  "advice": "document_type 应由 article 改为 multi_abstract；改类型后 abstract 只保留单篇、避免 u0_15 跨篇串行"
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "doc": "56_4_56_243",
+  "zone": "B",
+  "n_spans": 11,
+  "n_false": 1,
+  "false_items": [
+   {"uid": "u0_9", "text": "2)", "why": "图号：「…量産化に成功した(図2)4)」中 2 属「図2」，同处 4) 才是引文"}
+  ],
+  "note": "u0_7 的 <sup>2)</sup>/<sup>3)</sup>、u0_10 5)、u1_2 ⁵⁶（跨页重复句的 Unicode 上标）、u2_0 7)、u2_5 8)、u2_6 9)、u2_7 10) 均为句末真文献编号，与 7 条文献表对应；仅図2 的 2) 误切"
+ },
+ {
+  "doc": "01885_use_37_0_37_2P1-8",
+  "zone": "B",
+  "n_spans": 4,
+  "n_false": 0,
+  "false_items": [],
+  "note": "<sup>1-4</sup> 区间被拆成端点 1 与 4，均为真引文编号（1–4）；<sup>5</sup>/<sup>6</sup> 为句末引文，4 条全真"
+ },
+ {
+  "doc": "00626_jinnavi_185_0_185_KJ00008761807",
+  "zone": "B",
+  "n_spans": 7,
+  "n_false": 0,
+  "false_items": [],
+  "note": "7 处均为句末 ^{(n)} 文献上标（1)(2)(3)(4)，(4) 跨 3 页重复出现），与 4 条文献表逐一对应，全真"
+ },
+ {
+  "doc": "02455_faruawpsj_57_3_57_204",
+  "zone": "B",
+  "n_spans": 3,
+  "n_false": 2,
+  "false_items": [
+   {"uid": "u1_0", "text": "2)", "why": "图号：「…抗不安効果が消失した(図2).」中的 2 属「図2」"},
+   {"uid": "u1_4", "text": "3)", "why": "图号：「…抗不安効果を検証した(図3).」中的 3 属「図3」"}
+  ],
+  "note": "u0_9 段末「…検証した。1)」是真文献标记（文献1 Harada et al.），保留为真；另 2 条由 linked_refs 按编号巧合挂到文献 2/3"
+ },
+ {
+  "doc": "01927_jasmin_2015s_0_2015s_25",
+  "zone": "B",
+  "n_spans": 14,
+  "n_false": 11,
+  "false_items": [
+   {"uid": "u0_17", "text": "¹", "why": "作者单位上标：丹生 晃隆¹"},
+   {"uid": "u0_17", "text": "²", "why": "作者单位上标：堤 孝志²"},
+   {"uid": "u0_17", "text": "³", "why": "作者单位上标：杉原 健司³"},
+   {"uid": "u0_17", "text": "⁴", "why": "作者单位上标：渡部 明⁴"},
+   {"uid": "u0_17", "text": "⁴", "why": "作者单位上标：槇原 由文⁴"},
+   {"uid": "u1_5", "text": "1)", "why": "列举编号：「本支援事業の対象者は、1) 島根県内の…」"},
+   {"uid": "u1_5", "text": "2)", "why": "列举编号：「もしくは、2) 島根県内の…」"},
+   {"uid": "u1_5", "text": "1)", "why": "列举编号：「補助対象経費は、1) 本事業に直接関与する者の人件費」"},
+   {"uid": "u1_5", "text": "2)", "why": "列举编号：「2) 本事業に係る旅費」"},
+   {"uid": "u1_5", "text": "3)", "why": "列举编号：「3) 事業に要する開発及び実地検証に…」"},
+   {"uid": "u1_5", "text": "4)", "why": "列举编号：「4) サービス開発に必要な外注費等」"}
+  ],
+  "note": "u0_17 整块是作者姓名行，5 个上标全是单位角标；u1_5 整段是「対象者」「補助対象経費」两处枚举，6 个编号无一是引文；真引文仅 u1_4 的 5)（リーン・スタートアップ手法）、6)（顧客開発）与 u1_11 的 7)（ビジネスモデルキャンパス）"
+ },
+ {
+  "doc": "01040_jsmeatemapcfs_2.01.03_0_2.01.03_800",
+  "zone": "B",
+  "n_spans": 1,
+  "n_false": 0,
+  "false_items": [],
+  "note": "「Erdogan and Sih $ ^{(1)} $ suggested…」为作者+编号式引用，真；同段 (2)~(6) 未抽出，属漏抽不属误报"
+ },
+ {
+  "doc": "00930_ijoms_19_2_19_71",
+  "zone": "B",
+  "n_spans": 22,
+  "n_false": 22,
+  "false_items": [
+   {"uid": "u0_4", "text": "<sup>1</sup>", "why": "作者单位上标：Hiroya Gotouda,1"},
+   {"uid": "u0_4", "text": "<sup>2</sup>", "why": "作者单位上标：Yasuhiro Okamoto,2"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者单位上标：Akina Okamoto,3"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者单位上标：Akemi Kadowaki,3"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者单位上标：Hiromi Nakazawa,3"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "作者单位上标：Mika Takasu,3"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者单位上标：Fusami Shiina,4"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者单位上标：Naomi Satou,4"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者单位上标：Yoshie Masubuchi,4"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者单位上标：Akie Kojima,4"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "作者单位上标：Yoko Koyama,4"},
+   {"uid": "u0_4", "text": "<sup>2</sup>", "why": "作者单位上标：Seiko Osawa,2"},
+   {"uid": "u0_4", "text": "<sup>5</sup>", "why": "作者单位上标：Kensuke Matsune,5"},
+   {"uid": "u0_4", "text": "<sup>6</sup>", "why": "作者单位上标：Hiroyuki Okada,6"},
+   {"uid": "u0_4", "text": "<sup>1</sup>", "why": "机构行上标：「Departments of 1Community Oral Health」"},
+   {"uid": "u0_4", "text": "<sup>2</sup>", "why": "机构行上标：「and 2Oral Diagnostics」"},
+   {"uid": "u0_4", "text": "<sup>3</sup>", "why": "机构行上标：「3Nihon University Dental Hygiene School」"},
+   {"uid": "u0_4", "text": "<sup>4</sup>", "why": "机构行上标：「4Kitahara Gakuin College of Dental Hygiene」"},
+   {"uid": "u0_4", "text": "<sup>5</sup>", "why": "机构行上标：「5Division of Oral Function and Rehabilitation」"},
+   {"uid": "u0_4", "text": "⁴", "why": "机构行上标（Unicode）：「⁴Kitahara Gakuin College…」重复行"},
+   {"uid": "u0_4", "text": "⁵", "why": "机构行上标（Unicode）：「⁵Division of Oral Function…」重复行"},
+   {"uid": "u0_4", "text": "<sup>6</sup>", "why": "机构行上标：「6Department of Histology」"}
+  ],
+  "note": "22 条全部落在同一块 u0_4，即作者姓名行 + 机构行（含 <sup>1</sup>–<sup>6</sup> 与 Unicode ⁴⁵），无一指向文末 20 条文献表；本篇是「整块作者/机构信息被当作引文」的最极端例子，22/22 全假"
+ },
+ {
+  "doc": "01359_shasetaikai_2014.4_0_2014.4_45",
+  "zone": "B",
+  "n_spans": 3,
+  "n_false": 2,
+  "false_items": [
+   {"uid": "u0_9", "text": "1", "why": "列举编号/编号区间：「南面3ヵ所 (窓開口1~3)」的起始号"},
+   {"uid": "u0_9", "text": "3", "why": "列举编号/编号区间：「(窓開口1~3)」的终止号"}
+  ],
+  "note": "u0_9 的 1、3 来自「窓開口1~3」，既非图号也非引文，属列举区间误切；u1_0 的 <sup>1)</sup>（原文「実験室<sup>文</sup> <sup>1)</sup>」）是真文献标记，对应【文献】1) 村江ほか，保留为真"
+ },
+ {
+  "doc": "02742_kikaic1979_69_680_69_680_850",
+  "zone": "B",
+  "n_spans": 5,
+  "n_false": 1,
+  "false_items": [
+   {"uid": "u2_19", "text": "3）", "why": "图号：「任意の境界条件を持つはり（図3）に外乱…」中的 3 属「図3」"}
+  ],
+  "note": "u0_10/u0_11 的 ^{(1)}（ABC 法）、u0_11 的 ^{(6)}（伝達マトリクス法）、u5_4 的 ^{(7)}（実現不能）均与 7 条文献表对应，为真"
+ },
+ {
+  "doc": "00042_taikaip_70_0_70_KJ00007752777",
+  "zone": "A",
+  "n_spans": 3,
+  "n_false": 0,
+  "false_items": [],
+  "note": "「上道 ^{(1)} の研究」「石田 ^{(6)}」「科学コミュニケーション論 ^{(7)}」均为「文献名+编号」式真引文，与 6 条文献表对应"
+ }
+]
