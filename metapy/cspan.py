@@ -60,11 +60,90 @@ NUM_STRICT = re.compile(r"(?<![\[\d])\[\s*(\d{1,3})\s*\]")
 SUP_LOOSE = re.compile(r"(?<!\d)(?:\$[ ]?)?\^\{(\d{1,3}(?:[,\-\s]\d{1,3})*)\)?\}(?:[ ]?\$)?")
 SUP_STRICT = re.compile(r"(?<!\d)(?:\$[ ]?)?\^\{(\d{1,3}(?:[,\-\s]\d{1,3})*)\)?\}(?:[ ]?\$)?")
 
+# ===========================================================================
+# 2026-12-01[JP-CITE-SUP] 上标形态扩展（T-20261130-JP-CITE 阶段2 · 提案 A）
+#
+# 实测：双空篇里 SUP_STRICT 只认 '^{n}'，而 MinerU 输出的上标残留有 5 种写法：
+#   ① HTML      <sup>1)</sup> / <sup>1,2)</sup> / <sup>2～6）</sup>
+#   ② 括号入花括号  ^{(1)} / ^{(1-3)}
+#   ③ $ 与 ^ 带空格  $ ^{1,2} $ / $ ^{12} $
+#   ④ 松散花括号     ^ { 3 ) }
+#   ⑤ Unicode   ¹ / ⁶） / ⁽²⁾ / ①（带圈）
+# 做法：一条 SUP_ANY 覆盖五形态 + 原 '^{n}'；原 SUP_STRICT 保留在 _SENT_CITE 最前，
+# 同位置命中时按「先加入者胜」的重叠去重保留 STRICT，从而**原形态的守卫完全不变**，
+# 只有新增形态受下面的 >=3 条守卫（见 num_tail_ok），不会造成回退。
+# ===========================================================================
+SUP_ANY = re.compile(
+    u"(?<![\\d])"
+    u"(?:"
+    u"<sup[^>]{0,40}>[ \\u3000]*[\\(（]?[ \\u3000]*"
+    u"(?P<s_html>[0-9０-９][0-9０-９,，、\\-\u2013~\uff5e \\u3000]*?)"
+    u"[ \\u3000]*[\\)）]?[ \\u3000]*</sup>"
+    u"|\\$?[ \\u3000]*\\^[ \\u3000]*\\{[ \\u3000]*\\(?[ \\u3000]*"
+    u"(?P<s_tex>[0-9０-９][0-9０-９,，、\\-\u2013~\uff5e \\u3000]*?)"
+    u"[ \\u3000]*\\)?[ \\u3000]*\\}[ \\u3000]*\\$?"
+    u"|(?P<s_uni>[⁰¹²³⁴⁵⁶⁷⁸⁹]+)"
+    u")")
+_SUP_FW = dict(zip(u"０１２３４５６７８９", u"0123456789"))
+_SUP_UNI = dict(zip(u"⁰¹²³⁴⁵⁶⁷⁸⁹", u"0123456789"))
+# 带圈数字 ①=1 … ⑨=9、⑩=10（显式写，不能用 zip 对齐：① 不是 0）
+_SUP_CIRCLED = {u"①": u"1", u"②": u"2", u"③": u"3", u"④": u"4", u"⑤": u"5",
+                u"⑥": u"6", u"⑦": u"7", u"⑧": u"8", u"⑨": u"9", u"⑩": u"10"}
+
+
+def _sup_nums(m):
+    """SUP_ANY 匹配 → 编号 int 列表；不合法的形态返回 []。"""
+    g = m.groupdict()
+    if g.get("s_uni"):
+        out = []
+        for c in g["s_uni"]:
+            v = _SUP_CIRCLED.get(c) or _SUP_UNI.get(c)
+            if v is None:
+                return []
+            out.append(int(v))
+        return out
+    s = g.get("s_html") or g.get("s_tex") or u""
+    s = u"".join(_SUP_FW.get(c, c) for c in s)
+    return [int(x) for x in re.findall(r"\d+", s)]
+
+
+def _sup_unit_guard(m):
+    """Unicode 上标紧跟在 ASCII 字母/数字之后时不收：km² / m³ / 10⁵。
+    汉字（cm³ 之外的日文）、假名之后的上标不做此限制。"""
+    if not m.groupdict().get("s_uni"):
+        return True
+    if m.start() == 0:
+        return True
+    prev = m.string[m.start() - 1]
+    return not (prev.isascii() and (prev.isalpha() or prev.isdigit()))
+
+
+# ===========================================================================
+# 2026-12-01[JP-CITE-BARE] 裸编号引文（提案 B）
+# 日文理工科正文大量用行内裸编号 `1)` `2)`，无方括号、无上标。三规则全不覆盖。
+# 收窄靠三重条件：① 1~2 位（排除年份）② 前接必须是汉字/假名/句读/右括号
+# （排除行首列举「1) 目的」与公式号「(1)」）③ 文末编号条目 >=3（见 num_tail_ok）。
+# 另收带前缀形态：[注12] / 文献3) / 文献(1)
+# ===========================================================================
+BARE_NUM = re.compile(
+    u"(?<![\\u56f3\\u8868\\u5f0f])"   # 排除 図N) 表N) 式N)：图号/式号不是引文
+    u"(?<=[\\u4e00-\\u9fff\\u3040-\\u30ff\\u3001\\u3002\\uff0c\\uff0e\\)\\uff09])"
+    u"[ \\u3000]?"
+    u"([0-9０-９]{1,2}(?:[ \\u3000]*[,，、][ \\u3000]*[0-9０-９]{1,2})*"
+    u"(?:[ \\u3000]*[\\-\u2013~\uff5e][ \\u3000]*[0-9０-９]{1,2})?)"
+    u"[ \\u3000]*[\\)）]")
+LIT_NUM = re.compile(
+    u"\\[\\s*注\\s*([0-9０-９]{1,3})\\s*\\]"
+    u"|文献\\s*[\\(（]?\\s*([0-9０-９]{1,3})\\s*[\\)）]")
+
 _SENT_CITE = (
     (u"narrative", NARR),
     (u"numeric", NUM_STRICT),
-    (u"superscript", SUP_STRICT),
+    (u"superscript", SUP_STRICT),   # 实际用哪条由 expand_ok 决定（见 cspan_doc）
+    (u"bare", BARE_NUM),            # 新形态，仅双空篇 + max_num>=3
+    (u"lit", LIT_NUM),              # 新形态，仅双空篇 + max_num>=3
 )
+_NEW_KINDS = (u"bare", u"lit")
 # 2026-12-01[JP-CITE-BLOCK] 作者机构上标不是引文: 「前川 透 $^{1}$ 島田隆男 $^{2}$」
 # 的 1/2 是机构序号。整块含机构词且短(<160 字)时判作者块, 块内上标不出 span。
 # 实测 96 篇双空篇的上标共 221 条, 其中 218 条在正文块、3 条在作者块(仅 2 篇)。
@@ -423,9 +502,18 @@ def cspan_doc(doc, out_root):
              for p in pages}
     ref_pages = set(_ref_pages(pdata, pages))
     ridx = _RefIndex(refs)
+    # 2026-12-01[JP-CITE-EXPAND] 扩展形态（HTML/括号/Unicode/裸编号/[注N]）**只在原本
+    # citation_spans 为空的篇上启用**。这是「不回退」的硬保证：已抽到引文的篇走原路径，
+    # 产物逐字节不变（golden 15 篇即靠这条保持全绿）；双空篇才用扩展形态去救。
+    # 幂等：回刷后再跑，prev 已非空 → 不再扩展，产物稳定。
+    prev_spans = meta.get("citation_spans") or []
+    expand_ok = not prev_spans
     # —— 数字式总开关: 正文分布决定, 与文献表格式解耦 ——
     # 日文文献上标数字引文(^{n}/^{n,m})也计入数字式信号, 与方括号[n]合并判定。
     n_num, n_sup, n_fn, blocks = 0, 0, 0, []
+    # 2026-12-01[JP-CITE-SUP] 分开计：strict=原 '^{n}' 形态（守卫不变），
+    # any=含新增 5 形态（守卫要求文末编号条目 >=3）。
+    n_sup_strict, n_bare, n_lit = 0, 0, 0
     for p in pages:
         if p in ref_pages:
             continue
@@ -441,21 +529,42 @@ def cspan_doc(doc, out_root):
             if not t:
                 continue
             n_num += len(NUM_LOOSE.findall(t))
-            n_sup_blk = len(SUP_LOOSE.findall(t))
+            n_sup_blk_strict = len(SUP_STRICT.findall(t))
+            n_sup_strict += n_sup_blk_strict
+            n_sup_blk = len(SUP_ANY.findall(t))
             n_sup += n_sup_blk
-            blocks.append((p, u, t, _author_block(t, n_sup_blk)))
+            n_bare += len(BARE_NUM.findall(t))
+            n_lit += len(LIT_NUM.findall(t))
+            # _author_block 的入参必须是 **本块的 SUP_STRICT 计数**（与原 SUP_LOOSE 等价）：
+            # ① 换成 SUP_ANY 会把含多个 unicode 上标(¹⁰)的正文块误判成作者块；
+            # ② 传累计值会把后段任意块在累计到 2 之后全判成作者块 ——
+            #    42_103 实证：u10_1 的 `$ ^{3} $` 因此被吃掉（15→14）。
+            # expand 时用本块 SUP_ANY 计数（HTML <sup> 在 STRICT 下计数为 0，
+            # 会把「Hiroya Gotouda,<sup>1</sup> …」整块作者行当正文，00930 实证 22 条全假）；
+            # 非 expand 时仍用 strict，保证 golden 15 篇逐字节不变。
+            blocks.append((p, u, t, _author_block(t, n_sup_blk if expand_ok else n_sup_blk_strict)))
     # 数字式开启 = (方括号 + 上标)候选足够多, 且超过脚注引用数
     numeric_on = (n_num + n_sup) >= NUMERIC_CITE_MIN and (n_num + n_sup) > n_fn
     # 2026-12-01[JP-CITE-BLOCK] 上标型单独开闸(工单 §4.2「挑占比最高的一类先做」)。
     # ^{n} 是 LaTeX 上标残渣, 日文正文用它标「文献n」而非脚注(脚注块由 FOOTNOTE_CITE
     # 单独计, 所以要求 n_fn==0), 因此不该被「候选 >=3」的总开关卡住 —— 实测 96 篇双空篇
     # 的正文上标全是 1~2 条, 全被压成双空。文献表无编号(max_num=0)时不开: 对号无目标。
-    sup_on = bool(n_sup) and not n_fn and bool(ridx.max_num)
+    # 2026-12-01[JP-CITE-SUP] 守卫分两档：原 strict 形态沿用 max_num>=1（**不许回退**），
+    # 新增 5 形态额外要求 num_tail_ok（文末编号条目 >=3）。
+    sup_on = not n_fn and bool(ridx.max_num) and bool(n_sup_strict)
     # 2026-12-01[JP-CITE-BLOCK] 方括号型同理单独开闸: `[n]` 是明确引文标记(不像日文
     # 「N)」会与「手順 1) 2)」列举混淆), 29 篇双空篇的正文只有 1~2 条 `[n]`, 同样被
     # 「候选 >=3」压掉。条件与 sup_on 同构: 有候选 + 无脚注候选 + 文献表有编号。
     # span 侧仍受 `n0 > ridx.max_num` 上限保护, 超表编号不会出。
     num_on = bool(n_num) and not n_fn and bool(ridx.max_num)
+    # 提案 B 的跨页守卫：文末存在 >=3 条编号条目才收新形态（裸编号/带前缀/上标变体）。
+    # ridx.max_num 是本篇文献表最大编号，>=3 即「至少 3 条编号条目」；n_fn>0 说明脚注
+    # 另有编号体系，混用会灌噪声，故一并排除。
+    num_tail_ok = (ridx.max_num >= 3) and not n_fn
+    # 扩展形态总闸：**只有原本 citation_spans 为空的篇**才启用（expand_ok），
+    # 且文末编号条目 >=3。已抽到的篇走原 SU P_STRICT 路径，产物不变。
+    new_on = expand_ok and num_tail_ok
+    sup_use = SUP_ANY if expand_ok else SUP_STRICT
     ambiguous = (not numeric_on) and (not sup_on) and (not num_on) and (n_num + n_sup) > 0
     spans = []
     for p, u, t, author_blk in blocks:
@@ -466,9 +575,15 @@ def cspan_doc(doc, out_root):
             for kind, rx in _SENT_CITE:
                 if kind == "numeric" and not (numeric_on or num_on):
                     continue   # 方括号闸门: 见上 num_on 注释
-                if kind == "superscript" and not (numeric_on or sup_on):
-                    continue   # 上标闸门: 见上 sup_on 注释
+                if kind == "superscript":
+                    if not (numeric_on or sup_on or new_on):
+                        continue   # 上标闸门: 原形态看 sup_on, 扩展形态看 new_on
+                    rx = sup_use     # 双空篇用 SUP_ANY, 其余用 SUP_STRICT（产物不变）
+                if kind in _NEW_KINDS and not new_on:
+                    continue   # 裸编号/[注N] 只在双空篇 + 文末编号>=3 时收
                 for m in rx.finditer(sent):
+                    if kind == "superscript" and not _sup_unit_guard(m):
+                        continue   # km² / m³ / 10⁵ 这类单位/幂次上标不收
                     hits.append((m.start(), m.end(), kind, m))
             hits.extend(_paren_hits(sent))
             hits.sort(key=lambda x: x[0])
@@ -506,16 +621,26 @@ def cspan_doc(doc, out_root):
                                        and _author_matches(author_tok, best)) \
                         else ("partial" if (best and (ma or my)) else "unlinked")
                 else:
-                    # numeric([n]) 与 superscript(^{n,m}) 数字式: 上标可含多数字, 逐数字生成独立 span
+                    # numeric([n]) / superscript(^{n,m}) / supvariant(HTML·括号·Unicode) /
+                    # bare(行内裸 1)) / lit([注N]·文献N)): 逐数字生成独立 span
                     if math_sent and kind == "superscript":
                         continue   # 公式里的 ^{2} 是指数
                     if kind == "superscript" and author_blk:
                         continue   # 作者机构上标, 不是引文(见 _ORG_TXT)
                     if not ridx.max_num:
                         continue   # 文献表无编号 → 数字/上标无可对号目标(不出 unlinked 噪声)
-                    num_grp = m.group(1)
-                    nums = [int(x) for x in re.findall(r"\d+", num_grp)]
-                    if kind == "superscript" and len(nums) > 1:
+                    if kind == "superscript":
+                        nums = (_sup_nums(m) if expand_ok
+                                else [int(x) for x in re.findall(r"\d+", m.group(1) or u"")])
+                    else:
+                        grp = m.group(1)
+                        if grp is None:
+                            grp = next((g for g in m.groups() if g), u"")
+                        grp = u"".join(_SUP_FW.get(c, c) for c in grp)
+                        nums = [int(x) for x in re.findall(r"\d+", grp)]
+                    if not nums:
+                        continue
+                    if kind in (u"superscript", u"bare") and len(nums) > 1:
                         # 多数字上标: 逐数字定位 offset(在 m 覆盖范围内找数字位置)
                         base = m.start()
                         for ni in nums:
