@@ -29,6 +29,12 @@ TASK = "T-20261201-JP-CITE"
 BK = os.path.join(WT, "coordination", "backups", TASK)
 ZROOT = [("A", os.path.join(WT, "out")), ("B", os.path.join(WT, "zones", "zone_b", "out"))]
 
+# 2026-12-01 去重：A 区 00074_jslis_71_1_71_18 与 B 区 71_1_71_18 是同一篇
+# （题名/刊/71(1)/18 页/32 条文献全同，正文仅全半角标点差 3 字；A 的 raw 产物生成于
+#  11-20 晚于 B 的 11-19，且 A 带标准 00074_ docid 并已入 golden 基线），按「取最新
+#  那篇」保留 A，B 的副本不回刷（否则同一篇在库里被计两次）。
+SKIP = {("B", "71_1_71_18"): "duplicate_of A/00074_jslis_71_1_71_18"}
+
 
 def sha256(p):
     h = hashlib.sha256()
@@ -55,6 +61,8 @@ def scan():
                 continue          # 只做双空篇
             if not (d.get("references") or []):
                 continue          # 无文献表则对号无目标
+            if (z, md) in SKIP:
+                continue          # 跨区重复篇，保留另一区那份
             out.append((z, md, fp))
     return out
 
@@ -80,8 +88,11 @@ def run_one(z, doc, fp):
         after = json.load(io.open(os.path.join(dst, "metadata.json"), encoding="utf-8"))
         spans = after.get("citation_spans") or []
         # 违例检查：除 citation_spans/generated 外任何字段变化 -> 整篇放弃
-        diff = [k for k in before if k not in ("citation_spans", "generated")
-                and before.get(k) != after.get(k)]
+        ALLOWED = ("citation_spans", "footnote_refs", "generated")
+        diff = [k for k in before if k not in ALLOWED and before.get(k) != after.get(k)]
+        added = [k for k in after if k not in before]
+        if added:
+            diff.append("+新增字段:%s" % ",".join(added))
         return spans, diff
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
@@ -125,6 +136,9 @@ def main(argv=None):
         if i % 100 == 0:
             print("  ... %d/%d  命中 %d 违例 %d" % (i, len(pool), len(hits), len(viol)))
 
+    if SKIP:
+        print("去重跳过 %d 篇：%s" % (len(SKIP), "; ".join("%s/%s(%s)" % (z, d, why)
+                                                     for (z, d), why in sorted(SKIP.items()))))
     print("\n命中（能救回）%d 篇；仍空 %d 篇；违例放弃 %d 篇"
           % (len(hits), empty, len(viol)))
     if viol:
