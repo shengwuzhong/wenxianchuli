@@ -67,3 +67,39 @@ $py = 'D:\处理工具\2\multidoc-ocr-compare-main\.venv\Scripts\python.exe'
 ```
 
 改触发词后重跑即可，采样是确定性的（同一份 `out/` 得到同一批 50 篇）。
+
+---
+
+## 重跑实体抽取后的结论（2026-12-01 补）
+
+对 50 篇负例 + 42 篇疑似做了隔离重跑（`out_agent/deepseek/neg50`，`--stage entity`，纯规则、离线、8 秒）：
+
+| 指标 | 结果 | 解读 |
+| --- | --- | --- |
+| 负例上的误报 | **0 / 50** | 规则路径不会在「原文无」的文档上凭空产出实体 |
+| 疑似漏抽被规则捞回 | **0 / 42** | 这 42 篇一条都没抽出来 |
+| 42 篇里真正属于论文自身实体的 | **约 5 篇** | 逐条读上下文：`補助金`多是研究对象、`corpus luteum`是解剖词、`Origin of…`是标题 |
+| 42 篇里属于检测器误报的 | **约 37 篇** | 我的触发词过宽，9.9% 是**上限**，真实漏抽约 1.2%（5/423） |
+
+### 但发现一个系统性缺口：英文致谢
+
+用全库 `merged.json`（含页脚/致谢块，不只是 `metadata.body`）扫描英文致谢句式：
+
+| 指标 | 结果 |
+| --- | --- |
+| 含英文致谢句式（`this work was supported by` / `Grant-in-Aid` / `JSPS KAKENHI` …）的文档 | **45 篇** |
+| 其中 funding 已抽出 | 25 篇 |
+| 其中 funding 为空 | **20 篇（44.4%）** |
+
+**根因**（`metapy/entity.py:105`）：`_FUNDING_TRIGGER` 只匹配「本研究/이 논문 … 助成」这类韩日句式与 JSPS/科研費等关键词；
+英文 `Grant-in-Aid`、`supported by a grant from`、`Ministry of Education` 都不在机构/项目/编号词典里，
+所以整句被当普通正文丢弃。
+
+**建议**：给 `_FUNDING_TRIGGER` / `_FUNDING_PROGRAM` / `_FUNDING_AGENCY` 补英文句式与机构别名
+（`Grant-in-Aid for Scientific Research`、`MEXT`、`This work was supported by`、`grant No.` 等），
+预期直接回收这 20 篇。
+
+### 仍未验证
+
+- LLM 提名路径（`ner_lite`）未参与本轮，只在 `rules_only` 模式下测过；LLM 的误报率仍未知。
+- 负例的 0 误报只代表本批 50 篇，不能外推为整体精确率。

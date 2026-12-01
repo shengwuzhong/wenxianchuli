@@ -1,0 +1,24 @@
+{
+ "negative_set": {
+  "n": 50,
+  "false_positive_docs": 0,
+  "fp_rate": 0.0,
+  "per_field": {
+   "funding": 0,
+   "software": 0,
+   "datasets": 0
+  },
+  "examples": []
+ },
+ "suspect_set": {
+  "n": 42,
+  "recovered_by_rules": 0,
+  "recovery_rate": 0.0,
+  "per_field": {
+   "funding": 0,
+   "software": 0,
+   "datasets": 0
+  },
+  "examples": []
+ }
+}
