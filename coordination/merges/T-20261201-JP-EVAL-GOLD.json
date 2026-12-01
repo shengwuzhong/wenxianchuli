@@ -1,0 +1,15 @@
+{
+ "task": "T-20261201-JP-EVAL-GOLD",
+ "merge_commit": "269f59d",
+ "merged_into": "main",
+ "main_before": "eac3f7d",
+ "integration_branch": "agent/deepseek/T-20261201-JP-EVAL-INTEG",
+ "source_branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "source_head": "ef215cd",
+ "review": "coordination/reviews/T-20261201-JP-EVAL-GOLD.json (approve, round3)",
+ "merge_check": "MERGE CHECK OK (integration -> main), exit 0; test_pipeline 122 OK; ner selfcheck 0",
+ "gold": "sha256 78a24f2d… 295 篇 5,269,777B; 16 类 short_of_60 全 0(最低 70)",
+ "tag": "jp-eval-gold-20261201",
+ "merged_at": "2026-12-01T15:30:00+08:00",
+ "notes": "gold 为 16 类 P/R/F1 基准; 179 处注释/证据已核; 仲裁 239 条全裁; 标注源 355 文件入库"
+}

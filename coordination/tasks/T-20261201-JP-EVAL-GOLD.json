@@ -33,10 +33,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261201-JP-EVAL-GOLD",
- "notes": "工作量修正: 703 篇 × 12 分钟 ≈ 141 小时 ≈ **17.6 人天**(扣已有 56 篇资产后约 16.9 人天)。原 522 篇口径无法让 datasets 达到 60 正例(522×0.0854≈45), 若另开 570 篇专项总量反而更大, 故改为单次 703 篇分层。必须在 JP-FIX 合并之后跑(基线 1009827), 否则评的是旧规则。\n2026-12-01 14:10 Integrator 收口口径补充: 16 类正例达标(short_of_60 全 0)即可按验收收口, 不强制 703 全标; 未标篇列 untagged.txt 留作增量; allowed_files 补 coordination/audit/(审计台账需入库)。\n2026-12-01 14:12 就地收口: 在当前分支 agent/workbuddy/T-20261130-JP-FIX(bb8b2a7, 已是 main 祖先)追加提交, 不 rebase 不切分支(工作树有 50MB 未跟踪产物); 由 Integrator 合入 main。\n2026-12-01 14:40 Integrator 评审 request_changes(见 coordination/reviews/T-20261201-JP-EVAL-GOLD.md): 双标 75.21% 未达 90%, 238 条仲裁未处理, verify_gold c6 依赖 PATH 里的 git, annot/annot_dual 未入库, 4 篇 dt 与 2 篇异常文档未处理。退回 in_progress 整改。\n2026-12-01 15:20 Integrator round3 复审 approve(gold sha 78a24f2d, 类型 0 例外, verify 6/6), 进入合并闸门。",
+ "notes": "工作量修正: 703 篇 × 12 分钟 ≈ 141 小时 ≈ **17.6 人天**(扣已有 56 篇资产后约 16.9 人天)。原 522 篇口径无法让 datasets 达到 60 正例(522×0.0854≈45), 若另开 570 篇专项总量反而更大, 故改为单次 703 篇分层。必须在 JP-FIX 合并之后跑(基线 1009827), 否则评的是旧规则。\n2026-12-01 14:10 Integrator 收口口径补充: 16 类正例达标(short_of_60 全 0)即可按验收收口, 不强制 703 全标; 未标篇列 untagged.txt 留作增量; allowed_files 补 coordination/audit/(审计台账需入库)。\n2026-12-01 14:12 就地收口: 在当前分支 agent/workbuddy/T-20261130-JP-FIX(bb8b2a7, 已是 main 祖先)追加提交, 不 rebase 不切分支(工作树有 50MB 未跟踪产物); 由 Integrator 合入 main。\n2026-12-01 14:40 Integrator 评审 request_changes(见 coordination/reviews/T-20261201-JP-EVAL-GOLD.md): 双标 75.21% 未达 90%, 238 条仲裁未处理, verify_gold c6 依赖 PATH 里的 git, annot/annot_dual 未入库, 4 篇 dt 与 2 篇异常文档未处理。退回 in_progress 整改。\n2026-12-01 15:20 Integrator round3 复审 approve(gold sha 78a24f2d, 类型 0 例外, verify 6/6), 进入合并闸门。\n2026-12-01 15:30 合并到 main(269f59d), tag jp-eval-gold-20261201; 任务 done。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "review",
+ "status": "done",
  "title": "16 类实体评估标注集: 分层抽样 522 篇 + datasets 专项, 产出冻结 gold 与标注规范",
- "updated_at": "2026-12-01T15:20:00+08:00"
+ "updated_at": "2026-12-01T15:30:00+08:00"
 }
