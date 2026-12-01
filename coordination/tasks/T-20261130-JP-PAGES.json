@@ -3,7 +3,7 @@
  "title": "pages 被抽成年份区间(24 篇/1.2%)",
  "priority": "P1",
  "owner": "workbuddy",
- "status": "blocked",
+ "status": "abandoned",
  "depends_on": [
   "T-20261130-JP-METRICS"
  ],
@@ -29,8 +29,8 @@
   "pages 形如年份比例 1.2% -> 0",
   "页码非空率不低于 89.7%"
  ],
- "handoff_to": "deepseek",
- "notes": "命中 (19|20)xx-(19|20)xx 即拒绝并回退其他来源",
+ "handoff_to": "",
+ "notes": "命中 (19|20)xx-(19|20)xx 即拒绝并回退其他来源\n2026-12-01 15:15 Integrator 关闭(人类批准): 该卡已被 T-20261201-JP-PAGES-2 取代(验收口径更正为「假区间 8 + 年号 12 = 20 篇 -> 0, 4 篇真页码保留」); 保留记录不再执行。",
  "created_at": "2026-11-30T08:34:34+00:00",
- "updated_at": "2026-12-01T00:49:18+00:00"
+ "updated_at": "2026-12-01T15:15:00+08:00"
 }
