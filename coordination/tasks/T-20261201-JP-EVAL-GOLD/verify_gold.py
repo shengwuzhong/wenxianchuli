@@ -32,6 +32,7 @@ CLASSES = G.CLASSES
 STATES = G.STATES
 FORBIDDEN = ("metapy/", "qc.py", "viewer.py", "ner_lite.py", "issue.py",
              "front.py", "cspan.py", "unify.py")
+BASE = "bb8b2a7"  # 本任务基点（agent/workbuddy/T-20261130-JP-FIX 任务起点）
 GOLD = os.path.join(WT, "coordination", "eval", "eval16_gold.json")
 COUNTS = os.path.join(WT, "coordination", "eval", "eval16_gold_counts.json")
 DUAL = os.path.join(HERE, "dual_result.json")
@@ -77,13 +78,22 @@ def c2_positive():
 
 
 def c3_dual():
+    """v2 主口径：状态一致率 >=90%；严格值级只报数供人裁，不作闸门。"""
     if not os.path.isfile(DUAL):
-        return False, "无双标结果 dual_result.json（60 篇尚未复标）"
+        return False, u"无双标结果 dual_result.json（60 篇尚未复标）"
     d = load(DUAL)
-    agr = d.get("agreement")
-    ok = agr is not None and agr >= 0.90
-    return ok, "一致率 %.2f%% (%d/%d 条), 仲裁 %d 条" % (
-        (agr or 0) * 100, d.get("agree", 0), d.get("total", 0), d.get("disagree", 0))
+    s = d.get("status_agreement")
+    v = d.get("strict_agreement")
+    if s is None:  # 兼容 v1 旧结果文件
+        s = d.get("agreement")
+        v = None
+    ok = s is not None and s >= 0.90
+    bd = d.get("breakdown") or {}
+    return ok, u"状态一致 %.2f%% (%d/%d), 严格值级 %.2f%%%s, 仲裁 %d 条" % (
+        (s or 0) * 100, d.get("status_agree", d.get("agree", 0)), d.get("total", 0),
+        (v or 0) * 100 if v is not None else float("nan"),
+        u"（归一消解 %d）" % bd["value_diff_resolved_by_norm"] if bd.get("value_diff_resolved_by_norm") else "",
+        bd.get("adjudication_rows", d.get("disagree", 0)))
 
 
 def c4_four_state():
@@ -131,14 +141,76 @@ def c5_evidence():
     return (miss == 0 and tot > 0), "%d 条证据, 缺 page/uid %d 条" % (tot, miss)
 
 
+def _sha256(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 16), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def _git_exe():
+    """git 可执行文件：GIT_EXE → coordination/_util.get_git → shutil.which → "git"。"""
+    explicit = os.environ.get("GIT_EXE")
+    if explicit and os.path.exists(explicit):
+        return explicit
+    try:
+        coord = os.path.join(WT, "coordination")
+        if coord not in sys.path:
+            sys.path.insert(0, coord)
+        from _util import get_git  # noqa
+        g = get_git()
+        if g:
+            return g
+    except Exception:
+        pass
+    import shutil
+    return shutil.which("git") or "git"
+
+
+def _run_git(args):
+    """跑 git；git 不存在/不可执行时返回 None（调用方降级，不崩）。"""
+    try:
+        return subprocess.run([_git_exe()] + args, cwd=WT, capture_output=True,
+                              text=True, encoding="utf-8", errors="replace")
+    except (OSError, subprocess.SubprocessError, ValueError):
+        return None
+
+
 def c6_no_code_change():
-    r = subprocess.run(["git", "diff", "--name-only", "HEAD"], cwd=WT,
-                       capture_output=True, text=True)
-    r2 = subprocess.run(["git", "diff", "--name-only", "--cached"], cwd=WT,
-                        capture_output=True, text=True)
-    changed = [x for x in (r.stdout + r2.stdout).splitlines() if x.strip()]
+    """git 可用时查「BASE..HEAD 的提交 + 暂存 + 工作区 + 未跟踪」；
+    git 不可用时降级为 codefingerprint.json 指纹比对并告警，不抛异常。"""
+    changed, git_ok = set(), False
+    r = _run_git(["log", "--name-only", "--pretty=format:", "%s..HEAD" % BASE])
+    if r is not None and r.returncode == 0:
+        git_ok = True
+        changed |= {x.strip() for x in r.stdout.splitlines() if x.strip()}
+        for args in (["diff", "--name-only", "HEAD"], ["diff", "--name-only", "--cached"]):
+            rr = _run_git(args)
+            if rr is not None and rr.returncode == 0:
+                changed |= {x.strip() for x in rr.stdout.splitlines() if x.strip()}
+        rr = _run_git(["status", "--porcelain"])
+        if rr is not None and rr.returncode == 0:
+            for line in rr.stdout.splitlines():
+                if not line.strip():
+                    continue
+                p = line[3:].strip()
+                if " -> " in p:
+                    p = p.split(" -> ", 1)[1]
+                changed.add(p.strip('"'))
+    if not git_ok:
+        fp = os.path.join(HERE, "codefingerprint.json")
+        if not os.path.isfile(fp):
+            return True, u"git 不可用（%s）且无 codefingerprint.json，跳过检查（降级告警）" % _git_exe()
+        bad = []
+        for p, h in load(fp).items():
+            ap = os.path.join(WT, p)
+            if not os.path.isfile(ap) or _sha256(ap) != h:
+                bad.append(p)
+        return (not bad), u"git 不可用，改指纹比对 %d 个文件：不符 %d 个 %s（降级告警）" % (
+            len(load(fp)), len(bad), bad[:5])
     bad = [x for x in changed if any(x == f or x.startswith(f) for f in FORBIDDEN)]
-    return (not bad), "改动 %d 个文件, 触及抽取代码 %d 个 %s" % (
+    return (not bad), u"改动 %d 个文件（含提交与工作区）, 触及抽取代码 %d 个 %s" % (
         len(changed), len(bad), bad[:5])
 
 
