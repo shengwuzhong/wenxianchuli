@@ -1,26 +1,34 @@
 {
- "branch": "agent/workbuddy/T-20261130-JP-FIX",
- "checks": {
-  "no_frozen_changes": true,
-  "no_generated_changes": true,
-  "no_secrets": true,
-  "scope_match": true,
-  "tests_pass": true
- },
- "commits": [
-  "878456f"
- ],
- "evidence": "仅交 60 篇四类归因表, 未改任何规则: 双空 944/1990=47.44% 与基线逐位相同; 任务却置 review, 与验收 <=35% 不符",
- "follow_up": [
-  "ja_tokenize 对引文实测 0 变化, 不能指望分词器"
- ],
- "head": "f4751d5",
- "must_fix": [
-  "状态应改回 blocked/progress, 不得以 review 收口",
-  "按归因表挑占比最高一类先做(建议: 原文有括号年份引用但未抽 citation_spans)"
- ],
- "reviewed_at": "2026-12-01T00:45:15+00:00",
- "reviewer": "deepseek",
- "task": "T-20261130-JP-CITE",
- "verdict": "changes_requested"
+  "task": "T-20261130-JP-CITE",
+  "reviewer": "deepseek",
+  "branch": "agent/workbuddy/T-20261201-JP-CITE",
+  "head": "058c05e",
+  "base": "bb8b2a7",
+  "review_round": 2,
+  "verdict": "request_changes",
+  "checks": {
+    "scope_match": true,
+    "tests_pass": true,
+    "metric_verified": true,
+    "acceptance_met": false,
+    "false_positive_acceptable": false,
+    "deterministic_extraction": false,
+    "backfill_compliance_s51": false,
+    "golden_change_reviewed": true
+  },
+  "verified": {
+    "tests": "unittest discover 431 OK (skipped 33), 本机实跑",
+    "dual_empty": "2270 篇独立复算: citation_spans 非空 1247 / footnote 193 / 双空 937 = 41.28%, 与自报一致",
+    "scope": "只改 metapy/cspan.py + test_pipeline.py + golden/main/00074; refs.py 未改; m3/unify 未动",
+    "golden_00074": "42 条 span(22 superscript + 20 bare), 编号 2)–34) 多数 linked_refs 指向 u16_2/u16_6/u17_2; 2 条未链(11)、27)); 判为真实引文, 重冻结可接受",
+    "backfill_manifest": "61 篇, MANIFEST sha_before 抽检 1/1 一致; --restore 已实现",
+    "backup_location": "备份与快照都在 .worktrees/workbuddy/coordination 下, 主工作区 coordination/backups 为空"
+  },
+  "blocking": [
+    "验收未达: 双空率 41.28% > 35%(差 62 篇反向, 目标需再消 143 篇); 已在 handoff §五如实上报",
+    "定點回刷写入 61 篇/422 span, 而 v2 误报率 25.0%(21/84 抽查), 按比例约 105 条可疑 span 已进 out/; 高于可接受线",
+    "expand_ok = not prev_spans 使抽取结果依赖历史产物: 同一文档有无旧 metadata 会得到不同 span, 生产路径不可复现",
+    "§5.1 违规: 备份(coordination/backups/T-20261201-JP-CITE 61 篇 + MANIFEST)与 before/after 快照都只在 worktree, 主工作区没有; RESTORE.md 缺"
+  ],
+  "notes": "规则方向正确(六类上标归一 + 裸编号 + ≥3 条文末守卫), 00074 的 42 条经抽查是真实引文 2)–34); 测试 431 OK 也实跑通过。不通过不是因为没干活, 而是三件事叠加: 指标没到、写完的 25% 误报进了 out/、备份和快照不在主工作区, 且 expand_ok 这种'看历史状态'的开关不能进生产抽取路径。"
 }
