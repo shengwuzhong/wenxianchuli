@@ -1,0 +1,33 @@
+{
+  "measured_at": "2026-12-01T13:05:00+08:00",
+  "purpose": "端到端验证: 真实文档走完整 entity 阶段(规则 + funding 缺失兜底 + 合并 + 落盘)",
+  "path": [
+    "out_agent/deepseek/e2e/<doc>/  ← 复制自 out/ 的 JSON 输入",
+    "python metadata.py <doc>... --stage entity --out <iso>",
+    "entity_doc(): _extract_funding → 若为空则 _llm_funding_fallback(include_ref=True)",
+    "合并 records → 写 metadata.json + out_agent/.../out_llm_trial/.../ner_lite.json + audit"
+  ],
+  "docs": [
+    {"doc": "00201_matertrans_53_7_53_M2012059", "before": 0, "after": 1,
+     "mode": "rules+llm", "fallback": "funding_missing",
+     "value": "Utilization and Sequestration of CO2 by Using Industrial Minerals (KIGAM 项目)"},
+    {"doc": "51_3+4_51_3+4_21", "before": 0, "after": 1,
+     "mode": "rules+llm", "fallback": "funding_missing",
+     "value": "Long-Term Research Project in TMIG"},
+    {"doc": "00790_networkpolymer_33_1_33_34", "before": 0, "after": 2,
+     "mode": "rules+llm", "fallback": "funding_missing",
+     "value": "KAMOME-PJ / 神奈川科学技術アカデミー(KAST) プロジェクト"},
+    {"doc": "01584_jmsj_88_5_88_5_799", "before": 0, "after": 1,
+     "mode": "rules+llm", "fallback": "funding_missing",
+     "value": "MRI project (seasonal prediction system)"},
+    {"doc": "02259_materia_63_4_63_269", "before": 0, "after": 0,
+     "mode": "rules_only", "fallback": null,
+     "note": "负例: 兜底没有凭空产出资助"},
+    {"doc": "00054_analsci_20_3_20_3_575", "before": 0, "after": 1,
+     "mode": "rules_only", "fallback": null,
+     "note": "规则已抽到(Grant-in-Aid), 兜底未触发 —— 没有重复调用 LLM"}
+  ],
+  "regression": "6 篇都与原 metadata 对比: 除实体字段与 generated 时间戳外, 其余字段 0 改动",
+  "elapsed_s": 13,
+  "conclusion": "兜底链路端到端可用: 4 篇规则漏抽全部补上(共 5 条资助), 负例不误产, 规则已命中的不重复调 LLM, 其它字段零影响。"
+}
