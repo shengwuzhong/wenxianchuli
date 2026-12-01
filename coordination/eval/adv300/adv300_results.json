@@ -1,0 +1,2492 @@
+{
+ "summary": {
+  "adversarial": {
+   "docs": 209,
+   "docs_with_records": 90,
+   "records": 230,
+   "suspects": 15,
+   "fp_rate": "90/209 = 43.1%"
+  },
+  "control": {
+   "docs": 91,
+   "docs_with_records": 23,
+   "records": 41,
+   "suspects": 1,
+   "fp_rate": "23/91 = 25.3%"
+  }
+ },
+ "records": [
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "PhysioBank",
+   "slice": "PhysioBank",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "sc4002e0",
+   "slice": "sc4002e0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "sc4012e0",
+   "slice": "sc4012e0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "sc4102e0",
+   "slice": "sc4102e0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "sc4112e0",
+   "slice": "sc4112e0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "パワーアカデミー",
+   "slice": "パワーアカデミー",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "特別推進研究",
+   "slice": "特別推進研究",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (C)",
+   "slice": "Grant-in-Aid for Scientific Research (C)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00078_jsms_62_2_62_60",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SNAP",
+   "slice": "SNAP",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "LMIU'S",
+   "slice": "LMIU'S",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "中国海関",
+   "slice": "中国海関",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "中国石油化学工業聯合会",
+   "slice": "中国石油化学工業聯合会",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "BLM-Shipping",
+   "slice": "BLM-Shipping",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "iweb",
+   "slice": "iweb",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "筑波コーパス",
+   "slice": "筑波コーパス",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+   "slice": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "挑戦的萌芽研究(24656171)",
+   "slice": "挑戦的萌芽研究(24656171)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "科研基盤 (A)(26249028)",
+   "slice": "科研基盤 (A)(26249028)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Japanese Cardiovascular Surgery Database (JCVSD)",
+   "slice": "Japanese Cardiovascular Surgery Database (JCVSD)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "NCD",
+   "slice": "NCD",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "NCD registry data",
+   "slice": "NCD registry data",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "National Clinical Database (NCD)",
+   "slice": "National Clinical Database (NCD)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "CCDC 2288479",
+   "slice": "CCDC 2288479",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Cambridge Crystallographic Data Center",
+   "slice": "Cambridge Crystallographic Data Center",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research from the Ministry of Education, Culture, Sports, Science and Technology of Japan (Grant No. 18K06609)",
+   "slice": "Grant-in-Aid for Scientific Research from the Ministry of Education, Culture, Sports, Science and Technology of Japan (Grant No. 18K06609)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "愛知淑徳大学研究助成",
+   "slice": "愛知淑徳大学研究助成",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Win-RAD 演算ソフトウェア",
+   "slice": "Win-RAD 演算ソフトウェア (ラジカルリサーチ社製)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "エクセル統計₂₀₁₀",
+   "slice": "エクセル統計₂₀₁₀",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00201_matertrans_53_7_53_M2012059",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "“Utilization and Sequestration of \\mathrm { C O } _ { 2 }by Using Industrial Minerals” program, KIGAM",
+   "slice": "“Utilization and Sequestration of \\mathrm { C O } _ { 2 }by Using Industrial Minerals” program, KIGAM",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00206_bpb_25_8_25_8_970",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00210_jmr1988_17_1_17_1_37",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Energy Prices and Taxes",
+   "slice": "Energy Prices and Taxes",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00210_jmr1988_17_1_17_1_37",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "World Development Indicators",
+   "slice": "World Development Indicators",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00217_jsmermd_2012_0_2012__2A2-A07_1",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」",
+   "slice": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00234_hirosakiigaku_62_1_62_72",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "岩木健康増進プロジェクト健診",
+   "slice": "岩木健康増進プロジェクト健診",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00461_jssst_35_4_35_44",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "QAKE",
+   "slice": "QAKE",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Japan Arteriosclerosis Prevention Fund",
+   "slice": "Japan Arteriosclerosis Prevention Fund",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan",
+   "slice": "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "grant-in-aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+   "slice": "grant-in-aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00504_joh_59_5_59_17-0051-OA",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Occupational Health Research of the Japan Labour Health and Welfare Organization",
+   "slice": "Occupational Health Research of the Japan Labour Health and Welfare Organization",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00504_joh_59_5_59_17-0051-OA",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SPSS ver. 23",
+   "slice": "SPSS ver. 23",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00515_sposun_33_2_33_2_183",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "スポーツ政策学生会議（SPJ）2022",
+   "slice": "スポーツ政策学生会議（SPJ）2022",
+   "block_cat": "Page-header",
+   "flags": [
+    "header_block",
+    "conference_or_award"
+   ]
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "明治大学大学院研究調査プログラム",
+   "slice": "明治大学大学院研究調査プログラム",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "R",
+   "slice": "R",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "ggplot2",
+   "slice": "ggplot2",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "lme4",
+   "slice": "lme4",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "lmerTest",
+   "slice": "lmerTest",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00535_irdr_12_4_12_2023.01086",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)",
+   "slice": "Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00549_ijerd_12_1_12_60",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Nature-Life International through ViSCA Forest Reserved CO2 Conservation Project",
+   "slice": "Nature-Life International through ViSCA Forest Reserved CO2 Conservation Project",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00549_ijerd_12_1_12_60",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "MSExcel 2016",
+   "slice": "MSExcel 2016",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00549_ijerd_12_1_12_60",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Statistical Package for Social Sciences (SPSS) version 25",
+   "slice": "Statistical Package for Social Sciences (SPSS) version 25",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "GenBank",
+   "slice": "GenBank",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "TreeBASE",
+   "slice": "TreeBASE",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (Project No. 31570014)",
+   "slice": "National Natural Science Foundation of China (Project No. 31570014)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Youth Innovation Promotion Association CAS (No. 2017240)",
+   "slice": "Youth Innovation Promotion Association CAS (No. 2017240)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "MAFFT 7",
+   "slice": "MAFFT 7",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "MrBayes 3.2",
+   "slice": "MrBayes 3.2",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Tracer 1.5",
+   "slice": "Tracer 1.5",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "jModelTest 2.1.4",
+   "slice": "jModelTest 2.1.4",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "raxmlGUI 1.2",
+   "slice": "raxmlGUI 1.2",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00568_taiikushi_30_0_30_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "中等教育諸学校職員録",
+   "slice": "中等教育諸学校職員録",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00568_taiikushi_30_0_30_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "埼玉県学事関係職員録",
+   "slice": "埼玉県学事関係職員録",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00568_taiikushi_30_0_30_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "埼玉県職員録",
+   "slice": "埼玉県職員録",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00794_jos_71_6_71_ess21435",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Key Research and Development Program of China (Grant No. 2018YFB2000600)",
+   "slice": "National Key Research and Development Program of China (Grant No. 2018YFB2000600)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00794_jos_71_6_71_ess21435",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (Grant No. 51975560)",
+   "slice": "National Natural Science Foundation of China (Grant No. 51975560)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00796_jjrs_10_3_10_10030229",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "エクセル統計Bell-Curve for Excel",
+   "slice": "エクセル統計Bell-Curve for Excel",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00839_bio1996_10_1-2_10_1-2_67",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Genobase ID: JW2889",
+   "slice": "Genobase ID: JW2889",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00839_bio1996_10_1-2_10_1-2_67",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (No. 16760636) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Grant-in-Aid for Scientific Research (No. 16760636) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00852_bpb_34_1_34_1_135",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "UniProtKB/Swiss-Prot",
+   "slice": "UniProtKB/Swiss-Prot",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00852_bpb_34_1_34_1_135",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Xcalibur",
+   "slice": "Xcalibur",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Taiwan National Science Council, grant No. NSC 100-2221-E-006 -224",
+   "slice": "Taiwan National Science Council, grant No. NSC 100-2221-E-006 -224",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Arduino",
+   "slice": "Arduino",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Max/ MSP",
+   "slice": "Max/ MSP",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Max/MSP",
+   "slice": "Max/ MSP",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Processing",
+   "slice": "Processing",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Python",
+   "slice": "Python",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01173_jpte_4_2_4_2_18",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "KH Coder",
+   "slice": "KH Coder",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01178_jcul_78_0_78_1231",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "日本の図書館統計",
+   "slice": "日本の図書館統計",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01204_jhsj_48_251_48_142",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "立教大学学術推進特別基金",
+   "slice": "立教大学学術推進特別基金",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "AlexNet",
+   "slice": "AlexNet",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "GoogLeNet",
+   "slice": "GoogLeNet",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "LeNet",
+   "slice": "LeNet",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01222_antibiotics_62_5_62_452",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SAG-CP",
+   "slice": "SAG-CP",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01233_worksrev_4_3_4_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "ワーキングパーソン調査2008",
+   "slice": "ワーキングパーソン調査2008",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01233_worksrev_4_3_4_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "在日外国人の就業意識に関する調査",
+   "slice": "在日外国人の就業意識に関する調査",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01233_worksrev_4_3_4_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "外国人雇用に関する特別調査",
+   "slice": "外国人雇用に関する特別調査",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01233_worksrev_4_3_4_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "外国人雇用状況の届出状況",
+   "slice": "外国人雇用状況の届出状況",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research on Innovative Areas “Nano Informatics” (Grant No. 25106003)",
+   "slice": "Grant-in-Aid for Scientific Research on Innovative Areas “Nano Informatics” (Grant No. 25106003)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Japan Society for the Promotion of Science (JSPS)",
+   "slice": "Japan Society for the Promotion of Science (JSPS)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology in Japan (MEXT)",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology in Japan (MEXT)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "“Nanotechnology Platform” (Project No. 12024046)",
+   "slice": "“Nanotechnology Platform” (Project No. 12024046)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "22113518",
+   "slice": "22113518",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "22500752",
+   "slice": "22500752",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "22501035",
+   "slice": "22501035",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grantin-Aid for Scientific Research (C)",
+   "slice": "Grantin-Aid for Scientific Research (C)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01319_jsms_74_1_74_9",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "公益財団法人立松財団",
+   "slice": "公益財団法人立松財団",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01509_river_22_0_22_239",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Coastal Defense Database",
+   "slice": "Coastal Defense Database",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01509_river_22_0_22_239",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "National Levee Database",
+   "slice": "National Levee Database",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01509_river_22_0_22_239",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "河川維持管理データベースシステム（RMDIS）",
+   "slice": "河川維持管理データベースシステム（RMDIS）",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01509_river_22_0_22_239",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "DigiSpectie",
+   "slice": "DigiSpectie",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01509_river_22_0_22_239",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SIR Diagues",
+   "slice": "SIR Diagues",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01510_jaibs_14_2_14_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Eora（オーストラリア）",
+   "slice": "Eora（オーストラリア）",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01510_jaibs_14_2_14_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ",
+   "slice": "UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ",
+   "block_cat": "Text",
+   "flags": [
+    "conference_or_award"
+   ]
+  },
+  {
+   "doc": "01510_jaibs_14_2_14_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "我が国企業の海外事業活動基本調査",
+   "slice": "我が国企業の海外事業活動基本調査",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01512_jsaeijae_2_4_2_20114631",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Fundamental Research Funds for the Central Universities",
+   "slice": "Fundamental Research Funds for the Central Universities",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01512_jsaeijae_2_4_2_20114631",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Toyota Motor Corporation",
+   "slice": "Toyota Motor Corporation",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Kuchibue",
+   "slice": "Kuchibue",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Nakayoshi",
+   "slice": "Nakayoshi",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01548_analsci_20_11_20_11_1533",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (No. 13650865) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Grant-in-Aid for Scientific Research (No. 13650865) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01549_jphs_95_2_95_2_240",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "pClamp8",
+   "slice": "pClamp8",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01550_jjapbot_88_1_88_88_1_10410",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)",
+   "slice": "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "D1",
+   "slice": "D1",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "D2",
+   "slice": "D2",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Hebei province high-end iron and steel metallurgical joint research fund project (E2019209314)",
+   "slice": "Hebei province high-end iron and steel metallurgical joint research fund project (E2019209314)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "key program of national nature science foundation of China (U1360205)",
+   "slice": "key program of national nature science foundation of China (U1360205)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "science and technology project of Hebei education department (BJ2021099)",
+   "slice": "science and technology project of Hebei education department (BJ2021099)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Hyperopt",
+   "slice": "Hyperopt",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "LightGBM",
+   "slice": "LightGBM",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SQL Server",
+   "slice": "SQL Server",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01620_joh_61_1_61_121",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "ASA app",
+   "slice": "ASA app",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01620_joh_61_1_61_121",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "IBM spss Statistics",
+   "slice": "IBM spss Statistics",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01620_joh_61_1_61_121",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "activPAL3 software",
+   "slice": "activPAL3 software",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01640_jpsa_54_1_54_0160012",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Cooperative Research Program for Agriculture Science & Technology Development (Project No. Pj009949012016)",
+   "slice": "Cooperative Research Program for Agriculture Science & Technology Development (Project No. Pj009949012016)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01640_jpsa_54_1_54_0160012",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SAS 9.1",
+   "slice": "SAS 9.1",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Brain Korea (BK) program",
+   "slice": "Brain Korea (BK) program",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korean Ministry of Education",
+   "slice": "Korean Ministry of Education",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korloy, Inc.",
+   "slice": "Korloy, Inc.",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01713_jjsnr_31_2_31_20080407006",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SPSS version 14.0",
+   "slice": "SPSS version 14.0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01786_jjscc_59_5_59_209",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "R",
+   "slice": "R",
+   "block_cat": "Footnote",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "01842_jsceje_64_1_64_1_122",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "WCOMR",
+   "slice": "WCOMR",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01857_jmicrowavesurg_22_0_22_0_73",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "財団法人・内視鏡医学研究振興財団の平成15年度研究助成",
+   "slice": "財団法人・内視鏡医学研究振興財団の平成15年度研究助成",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02087_jact_1_3_1_3_265",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Adobe Photoshop 5.0J",
+   "slice": "Adobe Photoshop 5.0J",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02087_jact_1_3_1_3_265",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Image–Pro Plus",
+   "slice": "Image–Pro Plus",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Elements Strategy Initiative for Structural Materials (ESISM)",
+   "slice": "Elements Strategy Initiative for Structural Materials (ESISM)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (A) (No. 24246114)",
+   "slice": "Grant-in-Aid for Scientific Research (A) (No. 24246114)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research on Innovative Area, “Bulk Nanostructured Metals” (area No. 2201)",
+   "slice": "Grant-in-Aid for Scientific Research on Innovative Area, “Bulk Nanostructured Metals” (area No. 2201)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan (contact No. 22102002)",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan (contact No. 22102002)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "TSL-OIM (Data Collection ver.5.31)",
+   "slice": "TSL-OIM (Data Collection ver.5.31)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Master in Endodontics, Faculty of Dentistry, San Luis Potosi University",
+   "slice": "Master in Endodontics, Faculty of Dentistry, San Luis Potosi University",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "PFCE UASLP grant",
+   "slice": "PFCE UASLP grant",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "AutoCAD 2015 for Mac",
+   "slice": "AutoCAD 2015 for Mac",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "GraphPad Prism version 5.0",
+   "slice": "GraphPad Prism version 5.0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02107_namjournal_2022_1_2022_5",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "国立アイヌ民族博物館 2020 年度調査研究プロジェクト個別研究 B10「国立アイヌ民族博物館基本展示室における展示体験深化のための、ワークシート開発機能の研究」",
+   "slice": "国立アイヌ民族博物館 2020 年度調査研究プロジェクト個別研究 B10「国立アイヌ民族博物館基本展示室における展示体験深化のための、ワークシート開発機能の研究」",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02127_shasetaikai_2004.1_0_2004.1_273",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "平成15年度（財）広島大学後援会助成金（サタケ教育研究助成）",
+   "slice": "平成15年度（財）広島大学後援会助成金（サタケ教育研究助成）",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "JR-NET",
+   "slice": "JR-NET",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "JR-NET2",
+   "slice": "JR-NET2",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+   "slice": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SPSS Statistics Version 20",
+   "slice": "SPSS Statistics Version 20",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "StatView 5.0",
+   "slice": "StatView 5.0 (SAS)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02153_sci_SCI25_0_SCI25_800",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "HEV Input Power-Split Reference Application",
+   "slice": "HEV Input Power-Split Reference Application",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02153_sci_SCI25_0_SCI25_800",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Longitudinal Driver",
+   "slice": "Longitudinal Driver",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02153_sci_SCI25_0_SCI25_800",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "MATLAB/Simulink",
+   "slice": "MATLAB/Simulink",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02153_sci_SCI25_0_SCI25_800",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Unreal Engin 4",
+   "slice": "Unreal Engin 4",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02161_ceispapers_ceis34_0_ceis34_127",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "2015年の国勢調査",
+   "slice": "2015年の国勢調査",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02161_ceispapers_ceis34_0_ceis34_127",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "2015年の国勢調査結果",
+   "slice": "2015年の国勢調査結果",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02161_ceispapers_ceis34_0_ceis34_127",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "国土数値情報振興山村データ",
+   "slice": "国土数値情報振興山村データ",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02161_ceispapers_ceis34_0_ceis34_127",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "統計GIS",
+   "slice": "統計GIS",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02161_ceispapers_ceis34_0_ceis34_127",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "ArcGIS Online",
+   "slice": "ArcGIS Online",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02161_ceispapers_ceis34_0_ceis34_127",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "ArcGIS Pro 2.5.1",
+   "slice": "ArcGIS Pro 2.5.1",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02179_apcche_2004_0_2004_0_178",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korea Research Foundation",
+   "slice": "Korea Research Foundation",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02179_apcche_2004_0_2004_0_178",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korea Science and Engineering Foundation",
+   "slice": "Korea Science and Engineering Foundation",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02184_ieiej_25_11_25_866",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Excel",
+   "slice": "Excel",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "AB050439",
+   "slice": "AB050439",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "DDBJ/GenBank/EMBL sequence data banks",
+   "slice": "DDBJ/GenBank/EMBL sequence data banks",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+   "slice": "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)",
+   "slice": "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Clustal W",
+   "slice": "Clustal W",
+   "block_cat": "Picture",
+   "flags": []
+  },
+  {
+   "doc": "02235_jjsnr_33_2_33_20100114010",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SPSS Ver.15.0J",
+   "slice": "SPSS Ver.15.0J",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02264_elex_19_6_19_19.20210535",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Science and Technology Major Project of China under Grant No.21-02",
+   "slice": "National Science and Technology Major Project of China under Grant No.21-02",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "90AS-5.1.1-AD-U1",
+   "slice": "90AS-5.1.1-AD-U1",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "91AS-5.1.1-AD-U1",
+   "slice": "91AS-5.1.1-AD-U1",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Council of Agriculture of Taiwan",
+   "slice": "Council of Agriculture of Taiwan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SAS",
+   "slice": "SAS",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Visual Basic",
+   "slice": "Visual Basic",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)",
+   "slice": "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (No. 81703662)",
+   "slice": "National Natural Science Foundation of China (No. 81703662)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+   "slice": "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Image J",
+   "slice": "Image J",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SPSS 19.0",
+   "slice": "SPSS 19.0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "DEM",
+   "slice": "DEM",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "GPCP",
+   "slice": "GPCP",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "IKONOS",
+   "slice": "IKONOS",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Quick Bird",
+   "slice": "Quick Bird",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "SPOT5",
+   "slice": "SPOT5",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "土地条件図",
+   "slice": "土地条件図",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "火山土地条件図",
+   "slice": "火山土地条件図",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02307_ejgeo_5_1_5_1_78",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "GIS",
+   "slice": "GIS",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "02310_jjahca_16_2_16_26",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "あさお賞",
+   "slice": "あさお賞",
+   "block_cat": "Text",
+   "flags": [
+    "conference_or_award"
+   ]
+  },
+  {
+   "doc": "02310_jjahca_16_2_16_26",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "IBM SPSS Amos Version 27.0",
+   "slice": "IBM SPSS Amos Version 27.0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02310_jjahca_16_2_16_26",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "IBM SPSS Version 26.0",
+   "slice": "IBM SPSS Version 26.0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+   "slice": "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (No. 21276217)",
+   "slice": "National Natural Science Foundation of China (No. 21276217)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Scientific Research Fund of Hunan Provincial Education Department (12C0393)",
+   "slice": "Scientific Research Fund of Hunan Provincial Education Department (12C0393)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+   "slice": "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+   "slice": "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "SigmaPlot",
+   "slice": "SigmaPlot",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02343_jsee_70_2_70_2_94",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Zoom",
+   "slice": "Zoom",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02350_oukan_2015_0_2015_E-5",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Excel macro",
+   "slice": "Excel macro",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "ABB Corporation",
+   "slice": "ABB Corporation",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Air Force Office of Scientific Research, Air Force Materiel Command, USAF",
+   "slice": "Air Force Office of Scientific Research, Air Force Materiel Command, USAF",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant No. F49620-96-1-0454",
+   "slice": "Grant No. F49620-96-1-0454",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant No. NGT3-52379",
+   "slice": "Grant No. NGT3-52379",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "NASA Graduate Student Researcher Fellowship program",
+   "slice": "NASA Graduate Student Researcher Fellowship program",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Research Council Research Associateship program",
+   "slice": "National Research Council Research Associateship program",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Office of Naval Research",
+   "slice": "Office of Naval Research",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02372_jat_16_6_16_1503",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Research on Risk Factors for Lyfestyle-Related Diseases in 47 Prefecturers-Analyses on Diversity and Methodology for Monitoring Surveys from the Ministry of Health, Labor and Welfare",
+   "slice": "Research on Risk Factors for Lyfestyle-Related Diseases in 47 Prefecturers-Analyses on Diversity and Methodology for Monitoring Surveys from the Ministry of Health, Labor and Welfare",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02372_jat_16_6_16_1503",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "CDC spreadsheet",
+   "slice": "CDC spreadsheet",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "11_1_11_31",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "R Ver.4.2.0",
+   "slice": "R Ver.4.2.0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "11_3_11_3_97",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid from the Ministry of Education, Culture, Sports, Science and Technology, Japan (15590527 and 16590492)",
+   "slice": "Grant-in-Aid from the Ministry of Education, Culture, Sports, Science and Technology, Japan (15590527 and 16590492)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "11_3_11_3_97",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Research Grant for the Promotion of Occupational Health from the University of Occupational and Environmental Health, Japan",
+   "slice": "Research Grant for the Promotion of Occupational Health from the University of Occupational and Environmental Health, Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "パワーアカデミー",
+   "slice": "パワーアカデミー",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "特別推進研究",
+   "slice": "特別推進研究",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "20_3_20_3_575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (C)",
+   "slice": "Grant-in-Aid for Scientific Research (C)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "25_8_25_8_970",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "30_11_30_11_2031",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Scion Image Beta 4.0.2",
+   "slice": "Scion Image Beta 4.0.2",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "34_3_34_3_335",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Statistical Systems for Personal Computers",
+   "slice": "Statistical Systems for Personal Computers",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "40_Supplement1_40_Supplement1_103",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "平成15年度中山隼夫科学技術文化財団",
+   "slice": "平成15年度中山隼夫科学技術文化財団",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "42_103",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "厚生労働省令和5年医療施設調査全国編第6表「病院数・構成割合，年次・病床の規模・精神科病院－一般病院（再掲）別」",
+   "slice": "厚生労働省令和5年医療施設調査全国編第6表「病院数・構成割合，年次・病床の規模・精神科病院－一般病院（再掲）別」",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "42_103",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "日本病理学会認定施設，登録施設令和5年年報",
+   "slice": "日本病理学会認定施設，登録施設令和5年年報",
+   "block_cat": "Text",
+   "flags": [
+    "conference_or_award"
+   ]
+  },
+  {
+   "doc": "42_103",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Skype",
+   "slice": "Skype",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "GFK data",
+   "slice": "GFK data",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "Retailer F’s dossiers",
+   "slice": "Retailer F’s dossiers",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "51_0_51_0_133",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "PhysioBank",
+   "slice": "PhysioBank",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Long-Term Research Project in TMIG",
+   "slice": "Long-Term Research Project in TMIG",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Mascot",
+   "slice": "Mascot",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "PDQuest",
+   "slice": "PDQuest",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "66_540_66_KJ00004226029",
+   "stratum": "adversarial",
+   "kind": "dataset",
+   "name": "標準気象データ（東京）",
+   "slice": "標準気象データ（東京）",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "愛知淑徳大学研究助成",
+   "slice": "愛知淑徳大学研究助成",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "Win-RAD 演算ソフトウェア",
+   "slice": "Win-RAD 演算ソフトウェア (ラジカルリサーチ社製)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "software",
+   "name": "エクセル統計2010",
+   "slice": "エクセル統計2010",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "育種学研究_6-4",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "平和中島財団",
+   "slice": "平和中島財団",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00178_jssvte_31_1_31_KJ00009201115",
+   "stratum": "control",
+   "kind": "software",
+   "name": "SPSS 9.0J",
+   "slice": "SPSS 9.0J",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00218_jjgs_54_5_54_2020.0020",
+   "stratum": "control",
+   "kind": "software",
+   "name": "EZR",
+   "slice": "EZR",
+   "block_cat": "Text",
+   "flags": [
+    "short_or_numeric"
+   ]
+  },
+  {
+   "doc": "00502_oleoscience_19_8_19_315",
+   "stratum": "control",
+   "kind": "software",
+   "name": "ProteinDF",
+   "slice": "ProteinDF",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00790_networkpolymer_33_1_33_34",
+   "stratum": "control",
+   "kind": "funding",
+   "name": "SiC等大電流パワーモジュール用実装材料評価プロジェクト (KAMOME-PJ)",
+   "slice": "SiC等大電流パワーモジュール用実装材料評価プロジェクト (KAMOME-PJ)",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00790_networkpolymer_33_1_33_34",
+   "stratum": "control",
+   "kind": "funding",
+   "name": "神奈川科学技術アカデミー(KAST) プロジェクト",
+   "slice": "神奈川科学技術アカデミー(KAST) プロジェクト",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+   "stratum": "control",
+   "kind": "software",
+   "name": "eXPFit",
+   "slice": "eXPFit",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00826_jsaeronbun_45_6_45_20144785",
+   "stratum": "control",
+   "kind": "software",
+   "name": "KIVAコード",
+   "slice": "KIVA コード",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00863_jmsesdm_2012.8_0_2012.8_422",
+   "stratum": "control",
+   "kind": "software",
+   "name": "KIVA 3",
+   "slice": "KIVA 3",
+   "block_cat": "Caption",
+   "flags": []
+  },
+  {
+   "doc": "00863_jmsesdm_2012.8_0_2012.8_422",
+   "stratum": "control",
+   "kind": "software",
+   "name": "KIVA-3",
+   "slice": "KIVA-3",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "00863_jmsesdm_2012.8_0_2012.8_422",
+   "stratum": "control",
+   "kind": "software",
+   "name": "KIVA-3V",
+   "slice": "KIVA-3V",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01205_asazoo_44_0_44_19",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "国内血統登録簿",
+   "slice": "国内血統登録簿",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01212_ieejsmas_137_4_137_101",
+   "stratum": "control",
+   "kind": "software",
+   "name": "IntelliSuite",
+   "slice": "IntelliSuite",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01279_kansei_12_2_12_344",
+   "stratum": "control",
+   "kind": "software",
+   "name": "Adobe Photoshop",
+   "slice": "Adobe Photoshop",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01320_jsaeronbun_52_2_52_20214207",
+   "stratum": "control",
+   "kind": "software",
+   "name": "Autoware",
+   "slice": "Autoware",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01515_shinzo_42_SUPPL.2_42_S2_12",
+   "stratum": "control",
+   "kind": "software",
+   "name": "CARTO",
+   "slice": "CARTO",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "Besttrack data",
+   "slice": "Besttrack data",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "JCDAS",
+   "slice": "JCDAS",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "JRA-25",
+   "slice": "JRA-25",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "JRA-25/JCDAS",
+   "slice": "JRA-25/JCDAS",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "MOVE/MRI.COM",
+   "slice": "MOVE/MRI.COM",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "Sea Surface Temperature (SST) analyses",
+   "slice": "Sea Surface Temperature (SST) analyses",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "besttrack data",
+   "slice": "best track data",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "stratum": "control",
+   "kind": "software",
+   "name": "JMA/MRI-CGCM",
+   "slice": "JMA/MRI-CGCM",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "01852_kaigan_71_2_71_I_115",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "SDP風資料",
+   "slice": "SDP風資料",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02111_jsceiii_6_3_6_77",
+   "stratum": "control",
+   "kind": "software",
+   "name": "ChatGPT-4o",
+   "slice": "ChatGPT-4o",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02111_jsceiii_6_3_6_77",
+   "stratum": "control",
+   "kind": "software",
+   "name": "Gemini 1.5 Flash",
+   "slice": "Gemini 1.5 Flash",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02111_jsceiii_6_3_6_77",
+   "stratum": "control",
+   "kind": "software",
+   "name": "llava-calm2-siglip",
+   "slice": "llava-calm2-siglip",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02111_jsceiii_6_3_6_77",
+   "stratum": "control",
+   "kind": "software",
+   "name": "llavallava-calm2-siglip",
+   "slice": "llavallava-calm2-siglip",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02242_jbr_28_1_28_29",
+   "stratum": "control",
+   "kind": "software",
+   "name": "LabView™",
+   "slice": "LabView™",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02242_jbr_28_1_28_29",
+   "stratum": "control",
+   "kind": "software",
+   "name": "MATLAB® 7.0",
+   "slice": "MATLAB® 7.0",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "COCO データセット",
+   "slice": "COCO データセット",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+   "stratum": "control",
+   "kind": "software",
+   "name": "Blender",
+   "slice": "Blender",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+   "stratum": "control",
+   "kind": "software",
+   "name": "Detectron2",
+   "slice": "Detectron2",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02355_matertrans_47_8_47_8_2038",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "FToxid53",
+   "slice": "FToxid53",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02355_matertrans_47_8_47_8_2038",
+   "stratum": "control",
+   "kind": "software",
+   "name": "FactSage5.4",
+   "slice": "FactSage5.4",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02365_prohe1990_47_0_47_0_1243",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "アメダスデータ",
+   "slice": "アメダスデータ",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "02393_kaigan_68_1_68_29",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "ETOPO1 Global Relief Model",
+   "slice": "ETOPO1 Global Relief Model",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "20_日本語と日本文学_2010_隋源遠",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "『新編国歌大観』CD・ROM版",
+   "slice": "『新編国歌大観』CD・ROM版",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "31_1_31_KJ00009201115",
+   "stratum": "control",
+   "kind": "software",
+   "name": "SPSS 9.0J",
+   "slice": "SPSS 9.0J",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "40_10569",
+   "stratum": "control",
+   "kind": "dataset",
+   "name": "熊本脳卒中地域連携バス",
+   "slice": "熊本脳卒中地域連携バス",
+   "block_cat": "Text",
+   "flags": []
+  },
+  {
+   "doc": "40_10569",
+   "stratum": "control",
+   "kind": "software",
+   "name": "4 Steps エクセル統計",
+   "slice": "4 Steps エクセル統計",
+   "block_cat": "Text",
+   "flags": []
+  }
+ ]
+}

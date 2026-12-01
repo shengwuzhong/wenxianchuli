@@ -1,0 +1,775 @@
+{
+ "by_kind": {
+  "adversarial/funding": {
+   "docs": 51,
+   "records": 91
+  },
+  "adversarial/software": {
+   "docs": 45,
+   "records": 77
+  },
+  "adversarial/dataset": {
+   "docs": 25,
+   "records": 62
+  },
+  "control/funding": {
+   "docs": 1,
+   "records": 2
+  },
+  "control/software": {
+   "docs": 17,
+   "records": 24
+  },
+  "control/dataset": {
+   "docs": 9,
+   "records": 15
+  }
+ },
+ "funding_records": [
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "パワーアカデミー",
+   "slice": "パワーアカデミー",
+   "suspect_name": false
+  },
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "特別推進研究",
+   "slice": "特別推進研究",
+   "suspect_name": false
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (C)",
+   "slice": "Grant-in-Aid for Scientific Research (C)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+   "slice": "内閣府戦略的イノベーション創造プログラム革新的設計生産技術",
+   "suspect_name": false
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "挑戦的萌芽研究(24656171)",
+   "slice": "挑戦的萌芽研究(24656171)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "科研基盤 (A)(26249028)",
+   "slice": "科研基盤 (A)(26249028)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research from the Ministry of Education, Culture, Sports, Science and Technology of Japan (Grant No. 18K06609)",
+   "slice": "Grant-in-Aid for Scientific Research from the Ministry of Education, Culture, Sports, Science and Technology of Japan (Grant No. 18K06609)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "愛知淑徳大学研究助成",
+   "slice": "愛知淑徳大学研究助成",
+   "suspect_name": false
+  },
+  {
+   "doc": "00201_matertrans_53_7_53_M2012059",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "“Utilization and Sequestration of \\mathrm { C O } _ { 2 }by Using Industrial Minerals” program, KIGAM",
+   "slice": "“Utilization and Sequestration of \\mathrm { C O } _ { 2 }by Using Industrial Minerals” program, KIGAM",
+   "suspect_name": false
+  },
+  {
+   "doc": "00206_bpb_25_8_25_8_970",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "00217_jsmermd_2012_0_2012__2A2-A07_1",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」",
+   "slice": "東京大学と株式会社不二越との平成23年度共同研究「力感受性を飛躍的に高める静油圧アクチュエータの開発」",
+   "suspect_name": false
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Japan Arteriosclerosis Prevention Fund",
+   "slice": "Japan Arteriosclerosis Prevention Fund",
+   "suspect_name": false
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan",
+   "slice": "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "grant-in-aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+   "slice": "grant-in-aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "00504_joh_59_5_59_17-0051-OA",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Occupational Health Research of the Japan Labour Health and Welfare Organization",
+   "slice": "Occupational Health Research of the Japan Labour Health and Welfare Organization",
+   "suspect_name": false
+  },
+  {
+   "doc": "00515_sposun_33_2_33_2_183",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "スポーツ政策学生会議（SPJ）2022",
+   "slice": "スポーツ政策学生会議（SPJ）2022",
+   "suspect_name": true
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "明治大学大学院研究調査プログラム",
+   "slice": "明治大学大学院研究調査プログラム",
+   "suspect_name": false
+  },
+  {
+   "doc": "00535_irdr_12_4_12_2023.01086",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)",
+   "slice": "Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00549_ijerd_12_1_12_60",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Nature-Life International through ViSCA Forest Reserved CO2 Conservation Project",
+   "slice": "Nature-Life International through ViSCA Forest Reserved CO2 Conservation Project",
+   "suspect_name": false
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (Project No. 31570014)",
+   "slice": "National Natural Science Foundation of China (Project No. 31570014)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00559_mycosci_58_4_58_MYC58297",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Youth Innovation Promotion Association CAS (No. 2017240)",
+   "slice": "Youth Innovation Promotion Association CAS (No. 2017240)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00794_jos_71_6_71_ess21435",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Key Research and Development Program of China (Grant No. 2018YFB2000600)",
+   "slice": "National Key Research and Development Program of China (Grant No. 2018YFB2000600)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00794_jos_71_6_71_ess21435",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (Grant No. 51975560)",
+   "slice": "National Natural Science Foundation of China (Grant No. 51975560)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00839_bio1996_10_1-2_10_1-2_67",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (No. 16760636) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Grant-in-Aid for Scientific Research (No. 16760636) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Taiwan National Science Council, grant No. NSC 100-2221-E-006 -224",
+   "slice": "Taiwan National Science Council, grant No. NSC 100-2221-E-006 -224",
+   "suspect_name": false
+  },
+  {
+   "doc": "01204_jhsj_48_251_48_142",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "立教大学学術推進特別基金",
+   "slice": "立教大学学術推進特別基金",
+   "suspect_name": false
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research on Innovative Areas “Nano Informatics” (Grant No. 25106003)",
+   "slice": "Grant-in-Aid for Scientific Research on Innovative Areas “Nano Informatics” (Grant No. 25106003)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Japan Society for the Promotion of Science (JSPS)",
+   "slice": "Japan Society for the Promotion of Science (JSPS)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology in Japan (MEXT)",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology in Japan (MEXT)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "“Nanotechnology Platform” (Project No. 12024046)",
+   "slice": "“Nanotechnology Platform” (Project No. 12024046)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "22113518",
+   "slice": "22113518",
+   "suspect_name": false
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "22500752",
+   "slice": "22500752",
+   "suspect_name": false
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "22501035",
+   "slice": "22501035",
+   "suspect_name": false
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grantin-Aid for Scientific Research (C)",
+   "slice": "Grantin-Aid for Scientific Research (C)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01319_jsms_74_1_74_9",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "公益財団法人立松財団",
+   "slice": "公益財団法人立松財団",
+   "suspect_name": false
+  },
+  {
+   "doc": "01512_jsaeijae_2_4_2_20114631",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Fundamental Research Funds for the Central Universities",
+   "slice": "Fundamental Research Funds for the Central Universities",
+   "suspect_name": false
+  },
+  {
+   "doc": "01512_jsaeijae_2_4_2_20114631",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Toyota Motor Corporation",
+   "slice": "Toyota Motor Corporation",
+   "suspect_name": false
+  },
+  {
+   "doc": "01548_analsci_20_11_20_11_1533",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (No. 13650865) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Grant-in-Aid for Scientific Research (No. 13650865) from the Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "01550_jjapbot_88_1_88_88_1_10410",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)",
+   "slice": "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Hebei province high-end iron and steel metallurgical joint research fund project (E2019209314)",
+   "slice": "Hebei province high-end iron and steel metallurgical joint research fund project (E2019209314)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "key program of national nature science foundation of China (U1360205)",
+   "slice": "key program of national nature science foundation of China (U1360205)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "science and technology project of Hebei education department (BJ2021099)",
+   "slice": "science and technology project of Hebei education department (BJ2021099)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01640_jpsa_54_1_54_0160012",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Cooperative Research Program for Agriculture Science & Technology Development (Project No. Pj009949012016)",
+   "slice": "Cooperative Research Program for Agriculture Science & Technology Development (Project No. Pj009949012016)",
+   "suspect_name": false
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Brain Korea (BK) program",
+   "slice": "Brain Korea (BK) program",
+   "suspect_name": false
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korean Ministry of Education",
+   "slice": "Korean Ministry of Education",
+   "suspect_name": false
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korloy, Inc.",
+   "slice": "Korloy, Inc.",
+   "suspect_name": false
+  },
+  {
+   "doc": "01857_jmicrowavesurg_22_0_22_0_73",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "財団法人・内視鏡医学研究振興財団の平成15年度研究助成",
+   "slice": "財団法人・内視鏡医学研究振興財団の平成15年度研究助成",
+   "suspect_name": false
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Elements Strategy Initiative for Structural Materials (ESISM)",
+   "slice": "Elements Strategy Initiative for Structural Materials (ESISM)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (A) (No. 24246114)",
+   "slice": "Grant-in-Aid for Scientific Research (A) (No. 24246114)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research on Innovative Area, “Bulk Nanostructured Metals” (area No. 2201)",
+   "slice": "Grant-in-Aid for Scientific Research on Innovative Area, “Bulk Nanostructured Metals” (area No. 2201)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02102_matertrans_54_3_54_MBW201212",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan (contact No. 22102002)",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan (contact No. 22102002)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Master in Endodontics, Faculty of Dentistry, San Luis Potosi University",
+   "slice": "Master in Endodontics, Faculty of Dentistry, San Luis Potosi University",
+   "suspect_name": false
+  },
+  {
+   "doc": "02106_josnusd_62_4_62_19-0399",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "PFCE UASLP grant",
+   "slice": "PFCE UASLP grant",
+   "suspect_name": false
+  },
+  {
+   "doc": "02107_namjournal_2022_1_2022_5",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "国立アイヌ民族博物館 2020 年度調査研究プロジェクト個別研究 B10「国立アイヌ民族博物館基本展示室における展示体験深化のための、ワークシート開発機能の研究」",
+   "slice": "国立アイヌ民族博物館 2020 年度調査研究プロジェクト個別研究 B10「国立アイヌ民族博物館基本展示室における展示体験深化のための、ワークシート開発機能の研究」",
+   "suspect_name": false
+  },
+  {
+   "doc": "02127_shasetaikai_2004.1_0_2004.1_273",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "平成15年度（財）広島大学後援会助成金（サタケ教育研究助成）",
+   "slice": "平成15年度（財）広島大学後援会助成金（サタケ教育研究助成）",
+   "suspect_name": false
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+   "slice": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "02179_apcche_2004_0_2004_0_178",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korea Research Foundation",
+   "slice": "Korea Research Foundation",
+   "suspect_name": false
+  },
+  {
+   "doc": "02179_apcche_2004_0_2004_0_178",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Korea Science and Engineering Foundation",
+   "slice": "Korea Science and Engineering Foundation",
+   "suspect_name": false
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+   "slice": "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)",
+   "slice": "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02264_elex_19_6_19_19.20210535",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Science and Technology Major Project of China under Grant No.21-02",
+   "slice": "National Science and Technology Major Project of China under Grant No.21-02",
+   "suspect_name": false
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "90AS-5.1.1-AD-U1",
+   "slice": "90AS-5.1.1-AD-U1",
+   "suspect_name": false
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "91AS-5.1.1-AD-U1",
+   "slice": "91AS-5.1.1-AD-U1",
+   "suspect_name": false
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Council of Agriculture of Taiwan",
+   "slice": "Council of Agriculture of Taiwan",
+   "suspect_name": false
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)",
+   "slice": "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (No. 81703662)",
+   "slice": "National Natural Science Foundation of China (No. 81703662)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+   "slice": "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02310_jjahca_16_2_16_26",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "あさお賞",
+   "slice": "あさお賞",
+   "suspect_name": true
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+   "slice": "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Natural Science Foundation of China (No. 21276217)",
+   "slice": "National Natural Science Foundation of China (No. 21276217)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Scientific Research Fund of Hunan Provincial Education Department (12C0393)",
+   "slice": "Scientific Research Fund of Hunan Provincial Education Department (12C0393)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+   "slice": "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+   "slice": "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+   "suspect_name": false
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "ABB Corporation",
+   "slice": "ABB Corporation",
+   "suspect_name": false
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Air Force Office of Scientific Research, Air Force Materiel Command, USAF",
+   "slice": "Air Force Office of Scientific Research, Air Force Materiel Command, USAF",
+   "suspect_name": false
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant No. F49620-96-1-0454",
+   "slice": "Grant No. F49620-96-1-0454",
+   "suspect_name": false
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant No. NGT3-52379",
+   "slice": "Grant No. NGT3-52379",
+   "suspect_name": false
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "NASA Graduate Student Researcher Fellowship program",
+   "slice": "NASA Graduate Student Researcher Fellowship program",
+   "suspect_name": false
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "National Research Council Research Associateship program",
+   "slice": "National Research Council Research Associateship program",
+   "suspect_name": false
+  },
+  {
+   "doc": "02359_matertrans_43_8_43_8_2000",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Office of Naval Research",
+   "slice": "Office of Naval Research",
+   "suspect_name": false
+  },
+  {
+   "doc": "02372_jat_16_6_16_1503",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Research on Risk Factors for Lyfestyle-Related Diseases in 47 Prefecturers-Analyses on Diversity and Methodology for Monitoring Surveys from the Ministry of Health, Labor and Welfare",
+   "slice": "Research on Risk Factors for Lyfestyle-Related Diseases in 47 Prefecturers-Analyses on Diversity and Methodology for Monitoring Surveys from the Ministry of Health, Labor and Welfare",
+   "suspect_name": false
+  },
+  {
+   "doc": "11_3_11_3_97",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid from the Ministry of Education, Culture, Sports, Science and Technology, Japan (15590527 and 16590492)",
+   "slice": "Grant-in-Aid from the Ministry of Education, Culture, Sports, Science and Technology, Japan (15590527 and 16590492)",
+   "suspect_name": false
+  },
+  {
+   "doc": "11_3_11_3_97",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Research Grant for the Promotion of Occupational Health from the University of Occupational and Environmental Health, Japan",
+   "slice": "Research Grant for the Promotion of Occupational Health from the University of Occupational and Environmental Health, Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "パワーアカデミー",
+   "slice": "パワーアカデミー",
+   "suspect_name": false
+  },
+  {
+   "doc": "132_4_132_4_309",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "特別推進研究",
+   "slice": "特別推進研究",
+   "suspect_name": false
+  },
+  {
+   "doc": "20_3_20_3_575",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Grant-in-Aid for Scientific Research (C)",
+   "slice": "Grant-in-Aid for Scientific Research (C)",
+   "suspect_name": false
+  },
+  {
+   "doc": "25_8_25_8_970",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "slice": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+   "suspect_name": false
+  },
+  {
+   "doc": "40_Supplement1_40_Supplement1_103",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "平成15年度中山隼夫科学技術文化財団",
+   "slice": "平成15年度中山隼夫科学技術文化財団",
+   "suspect_name": false
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "Long-Term Research Project in TMIG",
+   "slice": "Long-Term Research Project in TMIG",
+   "suspect_name": false
+  },
+  {
+   "doc": "70_2_70_68",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "愛知淑徳大学研究助成",
+   "slice": "愛知淑徳大学研究助成",
+   "suspect_name": false
+  },
+  {
+   "doc": "育種学研究_6-4",
+   "stratum": "adversarial",
+   "kind": "funding",
+   "name": "平和中島財団",
+   "slice": "平和中島財団",
+   "suspect_name": false
+  },
+  {
+   "doc": "00790_networkpolymer_33_1_33_34",
+   "stratum": "control",
+   "kind": "funding",
+   "name": "SiC等大電流パワーモジュール用実装材料評価プロジェクト (KAMOME-PJ)",
+   "slice": "SiC等大電流パワーモジュール用実装材料評価プロジェクト (KAMOME-PJ)",
+   "suspect_name": false
+  },
+  {
+   "doc": "00790_networkpolymer_33_1_33_34",
+   "stratum": "control",
+   "kind": "funding",
+   "name": "神奈川科学技術アカデミー(KAST) プロジェクト",
+   "slice": "神奈川科学技術アカデミー(KAST) プロジェクト",
+   "suspect_name": false
+  }
+ ],
+ "funding_docs": 52
+}

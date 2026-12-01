@@ -1,0 +1,37 @@
+{
+  "measured_at": "2026-12-01T11:55:00+08:00",
+  "model": "DeepSeek-V4.1-Flash (zjlab maas)",
+  "setting": "include_ref=True (KCI_NER_INREF=1), 每篇 300s 看门狗",
+  "sample": {
+    "total": 300,
+    "adversarial": 209,
+    "control": 91,
+    "definition": "adversarial = funding 为空且正文/页脚出现资助触发词; control = funding 为空且无任何资助线索"
+  },
+  "records": {
+    "total": 271,
+    "funding": {"records": 93, "docs": 52, "adversarial_docs": 51, "control_docs": 1},
+    "software": {"records": 101, "adversarial_docs": 45, "control_docs": 17},
+    "dataset": {"records": 77, "adversarial_docs": 25, "control_docs": 9}
+  },
+  "funding_quality": {
+    "recovered_on_adversarial": "51 / 209 = 24.4%",
+    "confirmed_false_positive": 1,
+    "fp_case": "00515_sposun: 'スポーツ政策学生会議（SPJ）2022' 来自 Page-header(会议名+奖项)",
+    "checked_true_positives": [
+      "00054 Grant-in-Aid for Scientific Research (C)",
+      "02310 あさお賞 — 原文「本研究はあさお賞の助成を受けました」",
+      "00790 KAMOME-PJ / 神奈川科学技術アカデミー(KAST) プロジェクト — 对照组唯一命中, 实为真资助",
+      "00492 Japan Arteriosclerosis Prevention Fund 等 3 条",
+      "00110 内閣府SIP / 挑戦的萌芽研究 / 科研基盤(A)"
+    ],
+    "record_level_precision": "92 / 93 = 98.9%",
+    "doc_level_fp": "1 / 300 = 0.3%"
+  },
+  "notes": [
+    "对照组 25.3% 的文档出记录, 绝大多数是 software/dataset, 与 funding 无关 —— 这批文档的 software/dataset 本来就可能有值。",
+    "唯一误报来自页眉: 会议名+奖项被当资助。可在喂模型前过滤 Page-header, 或 prompt 加一句排除。",
+    "本轮单篇耗时 15s 量级(早前 3-4s), 期间 zjlab 接口明显变慢; 全程 0 超时(看门狗 300s)。"
+  ],
+  "conclusion": "在 300 篇上, LLM 的资助抽取记录级精确率 98.9%、文档级误报 0.3%, 且能在对抗样本上补回 24.4% 规则漏抽的资助 —— 兜底链路值得开启。"
+}

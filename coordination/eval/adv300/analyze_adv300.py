@@ -24,7 +24,10 @@ HEADER_CATS = {'Page-header', 'Page-footer', 'Page-number'}
 
 
 def block_cat(doc, slice_text):
-    """在 merged.json 里找包含该切片的块，返回 cat。"""
+    """在 merged.json 里找包含该切片的块，返回 cat。
+
+    merged.json 结构: page_data[i]["channels"][<channel>] = [block...]，block 含 cat/text。
+    """
     fp = os.path.join(ROOT, 'out', doc, 'merged.json')
     if not os.path.isfile(fp):
         return None
@@ -32,12 +35,14 @@ def block_cat(doc, slice_text):
         j = json.load(io.open(fp, encoding='utf-8-sig'))
     except Exception:
         return None
-    for page in j.get('pages') or []:
-        for b in page.get('blocks') or []:
-            t = b.get('text') or ''
-            if slice_text and slice_text in t:
-                return b.get('cat')
-    # 兼容 pages 平铺结构
+    for page in j.get('page_data') or []:
+        for blocks in (page.get('channels') or {}).values():
+            if not isinstance(blocks, list):
+                continue
+            for b in blocks:
+                if isinstance(b, dict) and slice_text and slice_text in (b.get('text') or ''):
+                    return b.get('cat')
+    # 兼容其它结构
     for b in j.get('blocks') or []:
         if slice_text and slice_text in (b.get('text') or ''):
             return b.get('cat')
