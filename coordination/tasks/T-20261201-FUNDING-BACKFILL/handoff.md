@@ -12,10 +12,17 @@
 
 | 路 | 通道 | 范围 | 结果 |
 | --- | --- | --- | --- |
-| A | 官方 `deepseek-flash`（限时 key，13:47–13:59） | 313 篇 | 处理 156 篇（两批 73+83），命中 20 篇 |
-| B | zjlab `DeepSeek-V4.1-Flash` | 314 篇 | 全部处理完，命中 31 篇 |
+| A | 官方 `deepseek-flash`（限时 key，13:47–13:59） | 313 篇 | 处理 156 篇（73+83），命中 20 篇 |
+| B | zjlab `DeepSeek-V4.1-Flash` | 314 篇 | 314 篇全跑完，命中 31 篇 |
+| A3 | zjlab | 剩余 157 篇 | 157 篇全跑完，命中 11 篇 |
 
-**合计回刷 51 篇，写入 71 条资助记录，0 跳过、0 断言失败。**
+**合计回刷 62 篇，写入 90 条资助记录，0 跳过、0 断言失败。**
+
+## sidecar 不需要同步（已核实）
+
+`metadata_normalized.json` 的 `fields` 只含 title/pages/abstract/authors/affiliations/
+keywords/body/journal，`SCALAR` 里没有 funding，`normalize_meta.py` 全文也没有 funding。
+回刷只改 `metadata.json`，**不会让 sidecar 过期**。
 
 ## §5.1 合规项
 

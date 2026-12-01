@@ -1,0 +1,633 @@
+{
+ "generated": "2026-12-01T14:36:41.002987",
+ "scope": 157,
+ "candidates": 11,
+ "docs": [
+  {
+   "doc": "00887_ijae_12_2_12_155",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "National Science Council",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_15",
+         "page": 5,
+         "slice": "National Science Council"
+        }
+       ]
+      }
+     ],
+     "agency": "National Science Council",
+     "agencies": [
+      "National Science Council",
+      "NSC"
+     ],
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "NSC",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u4_15",
+         "page": 5,
+         "slice": "NSC"
+        }
+       ]
+      }
+     ],
+     "agency": "NSC",
+     "agencies": [
+      "National Science Council",
+      "NSC"
+     ],
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01204_jhsj_48_251_48_142",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "立教大学学術推進特別基金",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_5",
+         "page": 7,
+         "box": [
+          641.8,
+          563.9,
+          1149.4,
+          1217.8
+         ],
+         "start": 414,
+         "end": 426,
+         "slice": "立教大学学術推進特別基金",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01271_jcersj2_124_5_124_15282",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "No. 25106003",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_6",
+         "page": 8,
+         "slice": "No. 25106003"
+        }
+       ]
+      }
+     ],
+     "agency": "JSPS",
+     "agencies": [
+      "JSPS",
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "No. 25106003",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "JSPS",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_6",
+         "page": 8,
+         "slice": "JSPS"
+        }
+       ]
+      }
+     ],
+     "agency": "JSPS",
+     "agencies": [
+      "JSPS",
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "JSPS",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "No. 12024046",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_6",
+         "page": 8,
+         "slice": "No. 12024046"
+        }
+       ]
+      }
+     ],
+     "agency": "JSPS",
+     "agencies": [
+      "JSPS",
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "No. 12024046",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "MEXT",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_6",
+         "page": 8,
+         "slice": "MEXT"
+        }
+       ]
+      }
+     ],
+     "agency": "JSPS",
+     "agencies": [
+      "JSPS",
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "MEXT"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "MEXT",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01303_jarq_46_4_46_277",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Grantin-Aid for Scientific Research",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_4",
+         "page": 7,
+         "slice": "Grantin-Aid for Scientific Research"
+        }
+       ]
+      }
+     ],
+     "agency": "Grantin-Aid for Scientific Research",
+     "agencies": [],
+     "program": "Grantin-Aid for Scientific Research",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01319_jsms_74_1_74_9",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "公益財団法人立松財団",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_5",
+         "page": 7,
+         "box": [
+          644.5,
+          296.9,
+          1119.5,
+          552.0
+         ],
+         "start": 165,
+         "end": 175,
+         "slice": "公益財団法人立松財団",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01512_jsaeijae_2_4_2_20114631",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Fundamental Research Funds for the Central Universities",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_3",
+         "page": 8,
+         "box": [
+          101.3,
+          326.3,
+          609.6,
+          450.2
+         ],
+         "start": 258,
+         "end": 313,
+         "slice": "Fundamental Research Funds for the Central Universities",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "Toyota Motor Corporation",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u0_4",
+         "page": 1,
+         "box": [
+          324.2,
+          358.5,
+          919.8,
+          446.8
+         ],
+         "start": 459,
+         "end": 483,
+         "slice": "Toyota Motor Corporation",
+         "extended": false
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u7_3",
+         "page": 8,
+         "box": [
+          101.3,
+          326.3,
+          609.6,
+          450.2
+         ],
+         "start": 52,
+         "end": 76,
+         "slice": "Toyota Motor Corporation",
+         "extended": false
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u7_3",
+         "page": 8,
+         "box": [
+          101.3,
+          326.3,
+          609.6,
+          450.2
+         ],
+         "start": 123,
+         "end": 147,
+         "slice": "Toyota Motor Corporation",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [
+      "multi_block",
+      "multi_occurrence"
+     ],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01548_analsci_20_11_20_11_1533",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "13650865",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u3_5",
+         "page": 4,
+         "slice": "13650865"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+     "agencies": [
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ],
+     "program": "Grant-in-Aid for Scientific Research",
+     "grant_no": "13650865",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01550_jjapbot_88_1_88_88_1_10410",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "No. 13375003",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u7_6",
+         "page": 8,
+         "slice": "No. 13375003"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education",
+     "agencies": [
+      "Ministry of Education"
+     ],
+     "program": "Grant-in-Aid",
+     "grant_no": "No. 13375003",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01591_isijinternational_61_8_61_ISIJINT-2020-522",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Hebei province high-end iron and steel metallurgical joint research fund project (E2019209314)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u11_5",
+         "page": 12,
+         "box": [
+          637.8,
+          441.0,
+          1150.2,
+          569.7
+         ],
+         "start": 127,
+         "end": 221,
+         "slice": "Hebei province high-end iron and steel metallurgical joint research fund project (E2019209314)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "key program of national nature science foundation of China (U1360205)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u11_5",
+         "page": 12,
+         "box": [
+          637.8,
+          441.0,
+          1150.2,
+          569.7
+         ],
+         "start": 52,
+         "end": 121,
+         "slice": "key program of national nature science foundation of China (U1360205)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "science and technology project of Hebei education department (BJ2021099)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u11_5",
+         "page": 12,
+         "box": [
+          637.8,
+          441.0,
+          1150.2,
+          569.7
+         ],
+         "start": 227,
+         "end": 299,
+         "slice": "science and technology project of Hebei education department (BJ2021099)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01640_jpsa_54_1_54_0160012",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Cooperative Research Program for Agriculture Science & Technology Development (Project No. Pj009949012016)",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_7",
+         "page": 7,
+         "box": [
+          115.6,
+          671.0,
+          606.5,
+          766.2
+         ],
+         "start": 47,
+         "end": 153,
+         "slice": "Cooperative Research Program for Agriculture Science & Technology Development (Project No. Pj009949012016)",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "kind": "funding",
+     "name_model": "Rural Development Administration",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_7",
+         "page": 7,
+         "box": [
+          115.6,
+          671.0,
+          606.5,
+          766.2
+         ],
+         "start": 155,
+         "end": 187,
+         "slice": "Rural Development Administration",
+         "extended": false
+        }
+       ]
+      },
+      {
+       "segments": [
+        {
+         "uid": "u6_3",
+         "page": 7,
+         "box": [
+          634.8,
+          845.2,
+          1121.2,
+          908.9
+         ],
+         "start": 988,
+         "end": 1020,
+         "slice": "Rural Development Administration",
+         "extended": false
+        }
+       ]
+      }
+     ],
+     "annotations": [
+      "multi_block"
+     ],
+     "source": "llm",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "doc": "01669_matertrans_42_8_42_8_1575",
+   "funding": [
+    {
+     "kind": "funding",
+     "name_model": "Ministry of Education",
+     "source": "rule",
+     "locations": [
+      {
+       "segments": [
+        {
+         "uid": "u6_15",
+         "page": 7,
+         "slice": "Ministry of Education"
+        }
+       ]
+      }
+     ],
+     "agency": "Ministry of Education",
+     "agencies": [
+      "Ministry of Education"
+     ],
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  }
+ ]
+}
