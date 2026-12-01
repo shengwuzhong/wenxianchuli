@@ -1,0 +1,1415 @@
+{
+ "purpose": "三类实体(funding/software/datasets)的负样本候选池；机器初筛，需人工复核 verdict",
+ "definition": "负样本 = 原文确实没有该实体。confirmed_negative 才可计入精确率分母。",
+ "generated_at": "2026-12-01T10:37:08",
+ "sampling": {
+  "pool_all3_absent_with_body": 423,
+  "pool_clean_no_trigger": 381,
+  "pool_suspect_has_trigger": 42,
+  "picked": 50,
+  "min_body_chars": 3000,
+  "method": "正文长度升序分层 + 固定步长"
+ },
+ "docs": [
+  {
+   "doc": "02259_materia_63_4_63_269",
+   "body_chars": 3008,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00897_use_36_0_36_KJ00010116265",
+   "body_chars": 3144,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01725_jibi_62_2_62_48",
+   "body_chars": 3374,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00028_itetr_35.10_0_35.10_43",
+   "body_chars": 3482,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01783_ger_17_2_17_17-2_00",
+   "body_chars": 3603,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02147_jsvs_27_3_27_18-00016",
+   "body_chars": 3659,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00150_circj_82_2_82_CJ-66-0148",
+   "body_chars": 3789,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02231_jsem_20_4_20_588",
+   "body_chars": 3855,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02151_jjsa_72_10_72_10_2718",
+   "body_chars": 4014,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00523_jtm_21_5_21_5_241",
+   "body_chars": 4137,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02112_qjjws_42_2_42_89",
+   "body_chars": 4235,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02289_seikatsukeizaigaku_31_0_31_KJ00006325550",
+   "body_chars": 4434,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01535_pasj_2_3_2_363",
+   "body_chars": 4658,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02127_shasetaikai_2004.1_0_2004.1_273",
+   "body_chars": 4760,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01283_fgtb_2_4_2_128",
+   "body_chars": 5063,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+   "body_chars": 5328,
+   "document_type": "toc",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "37_6_37_KJ00010120016",
+   "body_chars": 5474,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01263_jbrewsocjapan1988_100_12_100_12_877",
+   "body_chars": 5559,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00618_soken_107_1_107_KJ00004711712",
+   "body_chars": 5742,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02104_jime_55_5_55_613",
+   "body_chars": 5809,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01301_tando_39_4_39_661",
+   "body_chars": 6000,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "52_4_52_4_573",
+   "body_chars": 6273,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00526_jjrs_9_2_9_09020093",
+   "body_chars": 6565,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01764_msb_27_3_27_98",
+   "body_chars": 6791,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00466_jinstmet1952_66_9_66_9_925",
+   "body_chars": 6953,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01256_jjphcs2001_29_3_29_3_391",
+   "body_chars": 7207,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "56_21_56_8968-17",
+   "body_chars": 7453,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01799_sfj_74_12_74_608",
+   "body_chars": 7787,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00574_jjpm_51_10_51_KJ00007475749",
+   "body_chars": 8103,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01624_jhep2002_31_3_31_3_490",
+   "body_chars": 8434,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02194_atcs_19_4_19_cr.12.01956",
+   "body_chars": 8792,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "15509_3",
+   "body_chars": 9181,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01248_jvsj2_60_2_60_16-LC-063",
+   "body_chars": 9484,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+   "body_chars": 9718,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "02224_cookeryscience1995_34_3_34_252",
+   "body_chars": 10385,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "42_1_42_2022-048",
+   "body_chars": 10767,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01608_jjps1957_48_1_48_1_30",
+   "body_chars": 11144,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "25_8_25_8_970",
+   "body_chars": 11612,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "42_93",
+   "body_chars": 12114,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00164_hikakuseiriseika1990_20_2_20_2_96",
+   "body_chars": 12584,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01310_pasj_11_1_11_24",
+   "body_chars": 12863,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00623_ihj_59_6_59_17-563",
+   "body_chars": 13644,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "132_4_132_4_309",
+   "body_chars": 14299,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01291_swsj_63_1_63_1_29",
+   "body_chars": 14780,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01289_bigaku_64_1_64_KJ00008760990",
+   "body_chars": 15440,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "教育心理学研究_52-2",
+   "body_chars": 16475,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01576_kampomed_58_3_58_3_413",
+   "body_chars": 17800,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "00132_jappstat1971_33_1_33_1_51",
+   "body_chars": 18507,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "09_漢文學會々報_1934_渡邊末吾",
+   "body_chars": 19147,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "doc": "01588_joh_51_2_51_N8007",
+   "body_chars": 20006,
+   "document_type": "article",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {},
+   "clean": true,
+   "verdict": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "note": ""
+  }
+ ],
+ "suspects_excluded": [
+  {
+   "doc": "00053_jjsai_17_5_17_553",
+   "hits": {
+    "funding": 0,
+    "software": 1,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "ソフトウェア"
+    ]
+   }
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "Grant-in-Aid"
+    ]
+   }
+  },
+  {
+   "doc": "00127_ajames_28_2_28_KJ00008584604",
+   "hits": {
+    "funding": 0,
+    "software": 3,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "origin",
+     "origin",
+     "origin"
+    ]
+   }
+  },
+  {
+   "doc": "00211_jstroke_44_5_44_10993",
+   "hits": {
+    "funding": 0,
+    "software": 1,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "origin"
+    ]
+   }
+  },
+  {
+   "doc": "00213_jscstaikai_28_0_28_23",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 3
+   },
+   "evidence": {
+    "datasets": [
+     "データセット",
+     "データセット",
+     "データセット"
+    ]
+   }
+  },
+  {
+   "doc": "00471_jjgs1969_41_3_41_3_283",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 1
+   },
+   "evidence": {
+    "datasets": [
+     "データベース"
+    ]
+   }
+  },
+  {
+   "doc": "00515_sposun_33_2_33_2_183",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "補助金"
+    ]
+   }
+  },
+  {
+   "doc": "00518_jjace_34_0_34_34-03",
+   "hits": {
+    "funding": 3,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "奨学金",
+     "奨学金",
+     "奨学金"
+    ]
+   }
+  },
+  {
+   "doc": "00610_jsei_29_5_29_313",
+   "hits": {
+    "funding": 0,
+    "software": 2,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "ソフトウェア",
+     "ソフトウェア"
+    ]
+   }
+  },
+  {
+   "doc": "00615_rheology_32_5_32_5_303",
+   "hits": {
+    "funding": 0,
+    "software": 3,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "origin",
+     "origin",
+     "origin"
+    ]
+   }
+  },
+  {
+   "doc": "00809_materia1994_41_10_41_10_668",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 2
+   },
+   "evidence": {
+    "datasets": [
+     "データベース",
+     "データベース"
+    ]
+   }
+  },
+  {
+   "doc": "00820_jpsgaiyo_63.2.3_0_63.2.3_548_3",
+   "hits": {
+    "funding": 0,
+    "software": 1,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "Origin"
+    ]
+   }
+  },
+  {
+   "doc": "01196_jasi_24_0_24_0_90",
+   "hits": {
+    "funding": 0,
+    "software": 3,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "ソフトウェア",
+     "ソフトウェア",
+     "ソフトウェア"
+    ]
+   }
+  },
+  {
+   "doc": "01218_dncjournal_31_0_31_56",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "奨学金"
+    ]
+   }
+  },
+  {
+   "doc": "01238_jssssw_5_0_5_68",
+   "hits": {
+    "funding": 3,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "奨学金",
+     "奨学金",
+     "奨学金"
+    ]
+   }
+  },
+  {
+   "doc": "01252_tjsai_36_5_36_36-5_AG21-F",
+   "hits": {
+    "funding": 0,
+    "software": 3,
+    "datasets": 2
+   },
+   "evidence": {
+    "software": [
+     "ソフトウェア",
+     "ソフトウェア",
+     "ソフトウェア"
+    ],
+    "datasets": [
+     "データセット",
+     "データベース"
+    ]
+   }
+  },
+  {
+   "doc": "01253_kotsushi_53_0_53_KJ00010037151",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "助成"
+    ]
+   }
+  },
+  {
+   "doc": "01268_aija_67_561_67_KJ00004226626",
+   "hits": {
+    "funding": 2,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "補助金",
+     "助成"
+    ]
+   }
+  },
+  {
+   "doc": "01509_river_22_0_22_239",
+   "hits": {
+    "funding": 2,
+    "software": 1,
+    "datasets": 3
+   },
+   "evidence": {
+    "funding": [
+     "補助金",
+     "補助金"
+    ],
+    "software": [
+     "ソフトウェア"
+    ],
+    "datasets": [
+     "データベース",
+     "データベース",
+     "データベース"
+    ]
+   }
+  },
+  {
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 3
+   },
+   "evidence": {
+    "datasets": [
+     "データベース",
+     "データベース",
+     "データベース"
+    ]
+   }
+  },
+  {
+   "doc": "01538_jsatj_5_1_5_19",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 2
+   },
+   "evidence": {
+    "datasets": [
+     "調査データ",
+     "調査データ"
+    ]
+   }
+  },
+  {
+   "doc": "01562_aohc_67_5_67_5_411",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 1
+   },
+   "evidence": {
+    "datasets": [
+     "corpus"
+    ]
+   }
+  },
+  {
+   "doc": "01645_jnet_10_4_10_tn.2016-0047",
+   "hits": {
+    "funding": 0,
+    "software": 3,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "origin",
+     "origin",
+     "origin"
+    ]
+   }
+  },
+  {
+   "doc": "01663_jjspe_82_1_82_31",
+   "hits": {
+    "funding": 0,
+    "software": 1,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "ソフトウェア"
+    ]
+   }
+  },
+  {
+   "doc": "01689_procm1993_14_0_14_0_155",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "補助金"
+    ]
+   }
+  },
+  {
+   "doc": "01741_riim_18_0_18_187",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 1
+   },
+   "evidence": {
+    "datasets": [
+     "データセット"
+    ]
+   }
+  },
+  {
+   "doc": "01822_jajls_22_1_22_267",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 2
+   },
+   "evidence": {
+    "datasets": [
+     "データベース",
+     "データベース"
+    ]
+   }
+  },
+  {
+   "doc": "02079_gyokei_57_2_57_39",
+   "hits": {
+    "funding": 3,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "基金",
+     "基金",
+     "基金"
+    ]
+   }
+  },
+  {
+   "doc": "02080_ukiyoeart_141_0_141_1310",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "基金"
+    ]
+   }
+  },
+  {
+   "doc": "02095_kenkouigaku_21_2_21_KJ00008157577",
+   "hits": {
+    "funding": 3,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "助成",
+     "助成",
+     "助成"
+    ]
+   }
+  },
+  {
+   "doc": "02136_dojo_93_5_93_930516",
+   "hits": {
+    "funding": 2,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "研究費",
+     "研究費"
+    ]
+   }
+  },
+  {
+   "doc": "02180_johokanri_45_11_45_11_798",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "補助金"
+    ]
+   }
+  },
+  {
+   "doc": "02215_ieejeiss_137_10_137_1414",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 3
+   },
+   "evidence": {
+    "datasets": [
+     "データセット",
+     "データセット",
+     "データセット"
+    ]
+   }
+  },
+  {
+   "doc": "02234_jjsps_57_7_57_1049",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 1
+   },
+   "evidence": {
+    "datasets": [
+     "データベース"
+    ]
+   }
+  },
+  {
+   "doc": "02286_jscswabun_31_1_31_1",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 2
+   },
+   "evidence": {
+    "datasets": [
+     "データセット",
+     "データセット"
+    ]
+   }
+  },
+  {
+   "doc": "02293_jse_43_3_43_201",
+   "hits": {
+    "funding": 0,
+    "software": 1,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "Origin"
+    ]
+   }
+  },
+  {
+   "doc": "17_5_17_553",
+   "hits": {
+    "funding": 0,
+    "software": 1,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "ソフトウェア"
+    ]
+   }
+  },
+  {
+   "doc": "18_2_18_cr.11.01688",
+   "hits": {
+    "funding": 0,
+    "software": 3,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "origin",
+     "origin",
+     "origin"
+    ]
+   }
+  },
+  {
+   "doc": "20_0_20_5",
+   "hits": {
+    "funding": 0,
+    "software": 1,
+    "datasets": 2
+   },
+   "evidence": {
+    "software": [
+     "origin"
+    ],
+    "datasets": [
+     "benchmark",
+     "benchmark"
+    ]
+   }
+  },
+  {
+   "doc": "20_3_20_3_575",
+   "hits": {
+    "funding": 1,
+    "software": 0,
+    "datasets": 0
+   },
+   "evidence": {
+    "funding": [
+     "Grant-in-Aid"
+    ]
+   }
+  },
+  {
+   "doc": "53_4_53_53.1412",
+   "hits": {
+    "funding": 0,
+    "software": 3,
+    "datasets": 0
+   },
+   "evidence": {
+    "software": [
+     "Origin",
+     "origin",
+     "origin"
+    ]
+   }
+  },
+  {
+   "doc": "84_1_84_59",
+   "hits": {
+    "funding": 0,
+    "software": 0,
+    "datasets": 1
+   },
+   "evidence": {
+    "datasets": [
+     "データベース"
+    ]
+   }
+  }
+ ]
+}
