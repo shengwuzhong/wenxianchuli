@@ -1,0 +1,26 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "878456f"
+ ],
+ "evidence": "仅交 60 篇四类归因表, 未改任何规则: 双空 944/1990=47.44% 与基线逐位相同; 任务却置 review, 与验收 <=35% 不符",
+ "follow_up": [
+  "ja_tokenize 对引文实测 0 变化, 不能指望分词器"
+ ],
+ "head": "f4751d5",
+ "must_fix": [
+  "状态应改回 blocked/progress, 不得以 review 收口",
+  "按归因表挑占比最高一类先做(建议: 原文有括号年份引用但未抽 citation_spans)"
+ ],
+ "reviewed_at": "2026-12-01T00:45:15+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-CITE",
+ "verdict": "changes_requested"
+}

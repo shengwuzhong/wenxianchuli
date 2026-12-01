@@ -1,0 +1,26 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "c1d8867",
+  "5ef1ab2"
+ ],
+ "evidence": "用其分支 qc 跑全量 1990 篇: article 类 volume/issue 判 ABSENT = 0(符合'article 不得判 absent'); multi_abstract 114 字段 absent、announcement 10、magazine 6, 合计约 65 篇带反证(与自述 66 篇一致); 缺卷或缺期 1391->1258(63.22%)",
+ "follow_up": [
+  "11 篇 cover 判 UNKNOWN(22 字段)但 qc_of().label 不提示, 汇总层不可见; 建议 label 增'待定'",
+  "toc 26 篇里 18 篇仍 MISSING(未识别目次结构)",
+  "qc.py 属 Integrator 文件, 本 review 即为其复核凭据"
+ ],
+ "head": "f4751d5",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T00:45:15+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-QC-ABSENT",
+ "verdict": "approve"
+}

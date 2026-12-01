@@ -1,0 +1,27 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "7737d10"
+ ],
+ "evidence": "代码新增 `KW_EXT`(行首装饰/包裹/索引用語/续行跨块)与 7 例单测; 但 **数据零变化**: keywords 273/1990=13.72% 与基线逐位相同(未回刷), golden 的 keywords 未变",
+ "follow_up": [
+  "未回刷导致 0 收益, 需在验收里区分'代码就绪'与'数据落地'"
+ ],
+ "head": "f4751d5",
+ "must_fix": [
+  "恢复 `kw_loc.uid`(或同步改 viewer.py) — 当前删除后非首页关键词失去定位锚点, 且提交说明未提",
+  "标记独占一行时不得无条件吞下一行(正文句子可成关键词); 补'下一行是正文/标题/机构行'的反向测试",
+  "补 20-30 篇'新抽关键词是否真关键词'的抽检, 给出假阳性率; 否则'非空率上升'不可作为达成依据"
+ ],
+ "reviewed_at": "2026-12-01T00:45:09+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-KW",
+ "verdict": "changes_requested"
+}

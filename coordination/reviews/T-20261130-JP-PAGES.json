@@ -1,0 +1,23 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "06a893e"
+ ],
+ "evidence": "24 篇逐篇溯源: 4 篇是原文真实页码(如 `日本建築学会構造系論文集 第657号, 1991-1999`)、8 篇起止相同的退化区间、12 篇 offset=年号; 根因 `_pageno_of` 不区分页码与年号",
+ "follow_up": [
+  "**评审结论: 原验收'1.21%→0'错误**, 强行归零会删掉 4 篇正确页码. 改为'假区间 8 + 年号 12 = 20 篇 → 0, 真页码 4 篇保留', 并把 METRICS 的 pages 指标改为排除原文可证页码"
+ ],
+ "head": "f4751d5",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T00:45:09+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-PAGES",
+ "verdict": "blocked"
+}

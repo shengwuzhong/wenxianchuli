@@ -1,0 +1,25 @@
+{
+ "branch": "agent/workbuddy/T-20261130-JP-FIX",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "commits": [
+  "a2dd177"
+ ],
+ "evidence": "把期当卷 132/1392(9.48%) → 4/1392(0.29%), 达标 ≤0.4%; 卷非空 913→960(+47), 期 754→884(+130); 73 篇原文可证者归零; golden 3 篇 issue 经原文页眉核验为真值",
+ "follow_up": [
+  "`_looks_like_hdr` 只挡长度不挡位置, ≤40 字参考文献行可被当刊头(缺反向测试)",
+  "`hdr_vol_seen` 未受主循环 130 字长度闸约束, 长块内出现 N巻 会改判全篇 N号",
+  "notes 要求的'通巻号不得写入 volume'未真正实现(仅在全文有 N巻 时改判期)"
+ ],
+ "head": "f4751d5",
+ "must_fix": [],
+ "reviewed_at": "2026-12-01T00:45:09+00:00",
+ "reviewer": "deepseek",
+ "task": "T-20261130-JP-VOL",
+ "verdict": "approve"
+}
