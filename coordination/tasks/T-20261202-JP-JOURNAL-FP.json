@@ -31,7 +31,7 @@
  "notes": "eval16_report: 期刊 P=86.8% R=98.0% F1=92.1%(38 FP); JSTAGE 抽检 91.7% 正确, 但 295 篇 gold 里仍有 38 篇误填, 需按刊代码/别名逐条查",
  "owner": "workbuddy",
  "priority": "P2",
- "status": "claimed",
+ "status": "blocked",
  "title": "期刊 precision 86.8% -> >=93%: 38 篇填了原文没有的刊名",
- "updated_at": "2026-12-01T08:58:11+00:00"
+ "updated_at": "2026-12-01T10:19:04+00:00"
 }
