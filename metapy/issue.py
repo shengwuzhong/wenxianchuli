@@ -134,7 +134,29 @@ _BOUNDARY = re.compile(
     r"|\b(?:AUTUMN|SPRING|SUMMER|WINTER|FALL)\b\s*(?=\d|$)", re.I)
 _ENKEY = re.compile(r"Journal|Review|Quarterly|Bulletin|Annals|Proceedings|Studies|Research|Letters")
 _FUNC = {"of", "and", "the", "for", "in", "on", "de", "des", "la", "le", "y", "di", "del", "&", "et"}
-_KW_SPLIT = re.compile(u"[,，;；]")
+# 2026-12-01[JP-KW-FIX] 补「、」(日文顿号): 日文关键词行常用「、」而非「，」,
+# 只认半/全角逗号会把整行当成一个词条(00104/00109/00210 实证)。
+# 「・」同理(01026 '関節炎・持続的他動運動・病所の影響')。
+# 「/」不能进这张表: 英文缩写的斜杠是词内符号('LMD-LCMS/MS'、'HILIC/AEX'),
+# 拆开会把 golden 样本拆坏; 只对纯 CJK 词条按「/」再切(01334 日文行用法)。
+_KW_SPLIT = re.compile(u"[,，;；、・]")
+# 词条内的排版残渣/超长句: 不是关键词
+# '<'/'>' 不进这张表: golden 样本自身就带 '… <Abstract>' 这类 OCR 残尾(42_93/42_103),
+# 剔掉会改坏已验证值; 只挡上下标与公式残渣。
+_KW_ITEM_BAD = re.compile(u"\\^\\{|</?su[bp]>|\\$")
+_KW_ITEM_MAX = 60
+# 2026-12-01[JP-KW-FIX] 抽检实证的三类假阳性: 小节标题被吞(67_2 '1 緒 言')、
+# 摘要标题被吞(02551 '要旨')、编号清单项被吞(01675 '3) 介護老人保健施設…')。
+_KW_ITEM_HEAD = re.compile(
+    u"^(?:要\\s*旨|概\\s*要|抄\\s*録|Abstract|要\\s*約|緒\\s*言|はじめに|引\\s*き|"
+    u"目\\s*的|方\\s*法|結\\s*果|考\\s*察|結\\s*論|参考文献|文\\s*献|謝\\s*辞)$"
+    u"|^\\d*\\s*(?:緒\\s*言|目\\s*的|方\\s*法|結\\s*果|考\\s*察|結\\s*論|謝\\s*辞)$"
+    u"|^\\d+\\s*[\\)\\.、]"
+    u"|^[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]\\s*[\\.．]", re.I)
+# 纯页码/编号残片('1145-1152)' '780' 这类不能当词条)
+_KW_ITEM_NUM = re.compile(u"^[\\d\\s\\-\u2013\u2014\\)\\(]+$")
+# 关键词行尾粘进来的引文括号('(Int Heart J 2021; 62: 1145-1152)')
+_KW_TAIL_CITE = re.compile(u"\\s*[（(][^（()）]{0,60}[12]\\d{3}\\s*;\\s*[^）)]{0,30}[）)]\\s*$")
 
 
 def _pageno_of(text):
@@ -764,36 +786,197 @@ KW_EXT = re.compile(
     u"(?:[:：\\-—–$*]|\\s)*", re.I)
 
 
+# 2026-12-01[JP-KW-FIX] 标记独占一行(acc=="")时不得无条件吞下一行。
+# 实证: plines 跨块后, "キーワード" 独占一块, 下一块常是正文「本研究では…」/「【目的】…」
+# 或标题/机构行, 旧写法把整句当词条入库。判据只用于 acc=="" 这一支;
+# acc 以逗号/分号/中点结尾时是明确的列表续行, 不受此闸限制。
+_KW_SENT_END = re.compile(u"[。．]")
+_KW_SEP = re.compile(u"[,，;；、/・·]")
+# 机构/单位行: 关键词里不会出现「大学/株式会社/研究所…」这类单位名
+_KW_ORG = re.compile(u"(?:大学|大学院|研究科|学部|研究所|研究院|株式会社|有限会社|"
+                     u"センター|学会|協会|機構|省|庁|Inc\\.|Ltd\\.|University|"
+                     u"Institute|College|Corporation|Co\\.)", re.I)
+_KW_CONT_MAX = 30        # 无分隔符的续行: 单条词条不会超过 30 字
+_KW_CONT_MAX_SEP = 200   # 有分隔符的续行(整行多条词)放宽
+# 出版元信息行(卷期/页码/ISSN/年月): 标记下一行碰到它必须停, 否则
+# 01870 'Key words' → 'Vol. 52, No. 5 (2017 年 5 月)' 会被拆成 ['Vol. 52','No.','月)']
+_KW_PUBMETA = re.compile(u"(?i:\\bvol\\.?\\s*\\d|\\bno\\.?\\s*\\d|\\bpp\\.?\\s*\\d|"
+                         u"issn|doi|第\\s*\\d+\\s*[巻号]|\\d{4}\\s*年\\s*\\d{1,2}\\s*月)")
+
+
+def _kw_entry_like(s):
+    """acc=="" 时的续行闸: 下一行必须「像词条」, 否则视为正文/标题/机构行, 不入库。
+
+    - 含句末标点 。/． → 正文, 拒;
+    - 含机构/单位词 → 拒;
+    - 含分隔符(,，;；、/・·) → 视为整行多条词, 限 ≤200 字;
+    - 无分隔符 → 视为单条词, 限 ≤30 字。
+    """
+    t = (s or "").strip()
+    if not t:
+        return False
+    if _KW_SENT_END.search(t):
+        return False
+    if _KW_ORG.search(t):
+        return False
+    # 小节/摘要标题与编号清单项不是词条(要旨 / 1 緒 言 / 3) xxx)
+    if _KW_ITEM_HEAD.match(t) or _KW_ITEM_NUM.match(t):
+        return False
+    # 出版元信息行不是词条('Vol. 52, No. 5 (2017 年 5 月)')
+    if _KW_PUBMETA.search(t):
+        return False
+    if _KW_SEP.search(t):
+        return len(t) <= _KW_CONT_MAX_SEP
+    return len(t) <= _KW_CONT_MAX
+
+
 def _kw_parse(s, lines, i):
     """单条关键词行 → (en, items, raw) 或 None。en=头词含 ASCII 字母(英文组);
     有冒号取冒号后, 无冒号剥头词尾部/空白; 剥 '(Key Words)' 式标签残留(B3);
     续行(行尾逗/分号/· 未完结, ≤4 行, 遇头词/摘要头/목차行停); 逗号/分号切分。
+    标记独占一行时续行须过 _kw_entry_like 闸(2026-12-01 补, 防吞正文)。
     items 长度>1、≤15; raw=命中行+续行原文(审计留痕)。"""
     m = KW_EXT.match(s)
     if not m:
         return None
     en = bool(re.search(r"[A-Za-z]", m.group(1) or ""))
     rest = s[m.end():]
-    if ":" in rest or u"：" in rest:
-        rest = re.split(r"[:：]", rest, maxsplit=1)[1]
+    # 2026-12-01[JP-KW-FIX] 只在行首附近认「标签冒号」: 关键词行常与正文粘连
+    # (01122 '…身体所見：表皮静脈の側副血行路…'), 旧写法按任意冒号切会把正文当词条。
+    _cm = re.match(u"\\s*(?:[(（][^)）]{0,20}[)）])?\\s*[:：]", rest)
+    if _cm:
+        rest = rest[_cm.end():]
     rest = re.sub(r"^\s*[(（]\s*Key\s*words?\s*[)）]\s*", "", rest, flags=re.I)
     acc = rest.strip()
     jj = i + 1
-    while (not acc or acc.endswith((",", u"，", ";", u"；", u"·"))) and \
-            jj < len(lines) and jj <= i + 4:
+    while jj < len(lines) and jj <= i + 4:
+        if acc and not acc.endswith((",", u"，", ";", u"；", u"·")):
+            break
         nxt = lines[jj].strip()
         if KW_LINE.match(nxt) or KW_EXT.match(nxt) \
                 or ABS_HEAD_KO.match(nxt) or ABS_HEAD_EN.match(nxt) \
                 or re.match(r"^(요\s*약|서\s*론|Ⅰ\.|Abstract$)", nxt):
             break
+        if not acc and not _kw_entry_like(nxt):
+            break
+        # 2026-12-01[JP-KW-FIX] 标记与词条要同语种: 英文头词的下一行若是纯日文
+        # (01870 'Key words' 紧跟跑马刊名 '設計工学'), 不能当词条; 向后找同语种行,
+        # 最多看到 i+4, 找不到就放弃本组(宁可留空, 不写错词)。
+        if not acc:
+            if en and not re.search(r"[A-Za-z]{2,}", nxt):
+                jj += 1
+                continue
+            if (not en) and not re.search(u"[\\u3040-\\u30ff\\u4e00-\\u9fff]", nxt):
+                jj += 1
+                continue
         acc += " " + nxt
         jj += 1
     raw = [s] + [lines[k].strip() for k in range(i + 1, jj) if lines[k].strip()]
-    items = [x.strip().strip(".").strip() for x in _KW_SPLIT.split(acc)]
+    acc = _KW_TAIL_CITE.sub("", acc)
+    # 每条前后剥分隔/装饰残渣: 'Key words: · intracerebral hemorrhage' 的 '·'
+    # 与 '［1］xxx' 的括号都是排版装饰, 不是词条内容(2026-12-01 抽检发现)
+    items = [x.strip().strip(u".。,，、·・;；:：/|").strip()
+             for x in _KW_SPLIT.split(acc)]
+    # 2026-12-01[JP-KW-FIX] 空格分隔的日文词条行('上級 読解 内容 考える 哲学'):
+    # 逐条按空白再切。三个前提缺一不可, 否则会切坏别的语种:
+    #   - 词条是 CJK 文本(有汉字或假名), 纯汉字日文也要覆盖('慢性閉塞性肺疾患 · 生活範囲');
+    #   - 词条里没有谚文(韩文关键词 '간이 온도계' 的空格是词组内空格, 不能切);
+    #   - 词条里没有 3 字母以上的拉丁词('Undertone Life Stories' 是多词术语);
+    #     单字母/两字母的上下标残片('バソプレシンV_{2}受容体') 不拦。
+    _sp = []
+    for x in items:
+        # 纯 CJK 词条里用「/」分隔的词条(01334 '高次脳機能障害/モチベーション/…'):
+        # 只有不含拉丁字母时才拆, 否则 'LMD-LCMS/MS' 会被拆成两条。
+        if x and u"/" in x and not re.search(r"[A-Za-z]", x):
+            _parts = [p for p in x.split(u"/") if len(p) > 1]
+            if len(_parts) > 1:
+                x_parts = _parts
+            else:
+                x_parts = [x]
+        else:
+            x_parts = [x]
+        for y in x_parts:
+            if (re.search(u"[\\u3040-\\u30ff\\u4e00-\\u9fff]", y)
+                    and not re.search(u"[\\uac00-\\ud7af]", y)
+                    and not re.search(r"[A-Za-z]{3,}", y)
+                    and re.search(u"[\\s\\u3000]", y)):
+                _parts = [p for p in re.split(u"[\\s\\u3000]+", y) if len(p) > 1]
+                _sp.extend(_parts or [y])
+            else:
+                _sp.append(y)
+    items = _sp
     # 装饰残渣('$$' '<' '**') 不是词条: 至少要有一个字母/数字/假名
     items = [x for x in items
-             if x and len(x) > 1 and re.search(u"[0-9A-Za-z\\u3040-\\u30ff\\u4e00-\\u9fff가-힣]", x)][:15]
+             if x and len(x) > 1 and re.search(u"[0-9A-Za-z\\u3040-\\u30ff\\u4e00-\\u9fff가-힣]", x)]
+    # 2026-12-01[JP-KW-FIX] 再滤四类假阳性(30 篇抽检实证):
+    # ① 关键词行粘进作者机构行时带脚注上标/上下标标记(00532 '…がん検診センター  ^{1}');
+    # ② 超长「词条」其实是被吞进来的句子(>40 字);
+    # ③ 小节/摘要标题被当词条(67_2 '1 緒 言'、02551 '要旨'、01675 '3) …');
+    # ④ 纯页码/编号残片(01536 '1145-1152)')。
+    items = [x for x in items
+             if not _KW_ITEM_BAD.search(x) and len(x) <= _KW_ITEM_MAX
+             and not _KW_ITEM_HEAD.match(x) and not _KW_ITEM_NUM.match(x)][:15]
     return en, items, raw
+
+
+def scan_keywords(pdata, pages):
+    """页序扫描关键词: → (kws, kws_en, raw, raw_en, loc, loc_en)。
+
+    页序各取首个关键词组: 日/韩文头词→kws[], 英文头词(Key words/Keywords)→kws_en[];
+    与 abstract/abstract_en 双字段对齐, 字段语言不再由版式先后决定
+    (895567 英先页1→旧口径只收英; 13563525 韩先→只收韩)。
+    loc = {"page": 第几页(1 起), "uid": 命中块 uid} —— viewer「点击跳到关键词块」的锚点。
+
+    2026-12-01[JP-KW-FIX] 独立成函数: issue_doc 与回刷脚本共用同一路径, 避免两套口径。
+    """
+    kws, kws_en, kw_raw, kw_raw_en = [], [], [], []
+    kw_loc = kw_loc_en = None
+    # 2026-12-01[JP-KW-FIX] 不设页界: 日文论文的英文摘要/关键词常在文末页
+    # (9_1 在 page_10 'Keywords: absolute quantification; …'), 限页会把它们全丢掉
+    # (golden 6 篇 keywords_en 归零实证)。误命中改由词条级过滤兜住:
+    # 纯数字/页码残片、出版元信息、脚注上标、超长句都在 _kw_parse 里被剔。
+    for p in pages:
+        if kws and kws_en:
+            break
+        j = pdata[p]
+        blocks = [u for u in j["unified"] if (u["main_text"] or "").strip()]
+        blocks.sort(key=lambda u: (u["box"][1], u["box"][0]))
+        # 2026-11-30[JP-KW] 续行范围从「同块」放宽到「同页」: 标记独占一块、词条在下一块
+        # 是常态(00120 'Key words:' / 00212 'Keywords' / 00528 'キーワード：' 实证),
+        # 只认同块续行时这些篇的 items 恒为空, 27 篇被记为「原文有但未抽」。
+        # 2026-12-01[JP-KW-FIX] 展平后必须同时记住每行来自哪个块: 漏 uid 会让 viewer
+        # 的「点击跳到关键词块」退化成「只在第 1 页文本里回找」, 第 2 页及以后失去锚点。
+        plines, puids = [], []
+        for u in blocks:
+            for ln in (u["main_text"] or "").split("\n"):
+                if ln.strip():
+                    plines.append(ln.strip())
+                    puids.append(u.get("uid"))
+        for i, ln in enumerate(plines):
+            if kws and kws_en:
+                break
+            got = _kw_parse(ln, plines, i)
+            if not got:
+                continue
+            en, items, raw = got
+            if not items:
+                continue
+            # 2026-12-01[JP-KW-FIX] 英文头词 + 全 CJK 词条 = 双语刊的「英文标签挂日文词条」
+            # (00122 '〔Key Words〕 内視鏡的胆管ステント，…'), 不能塞进 keywords_en;
+            # 判据取「一个拉丁词都没有」的极端情形, 混合列表保持原有归属不动。
+            if en and not any(re.search(r"[A-Za-z]", x) for x in items):
+                en = False
+            if en:
+                if kws_en:
+                    continue
+                kws_en, kw_raw_en = items, raw
+                kw_loc_en = {"page": p + 1, "uid": puids[i]}
+            else:
+                if kws:
+                    continue
+                kws, kw_raw = items, raw
+                kw_loc = {"page": p + 1, "uid": puids[i]}
+    return kws, kws_en, kw_raw, kw_raw_en, kw_loc, kw_loc_en
 
 
 def issue_doc(doc, out_root):
@@ -883,42 +1066,7 @@ def issue_doc(doc, out_root):
                                       "support": support,
                                       "per_page": {str(k): v for k, v in page_values.items()}}
     # —— 关键词: 韩/英双字段(2026-11-09 用户拍板: 有韩英双板的都提取)——
-    # 页序各取首个 KW_LINE 组: 韩文头词(키워드/중심어/핵심어/주요어/주제어)→keywords[],
-    # 英文头词(Key words/Keywords)→keywords_en[]; 与 abstract/abstract_en 双字段对齐,
-    # 字段语言不再由版式先后决定(895567 英先页1→旧口径只收英; 13563525 韩先→只收韩)。
-    kws, kws_en, kw_raw, kw_raw_en = [], [], [], []
-    kw_loc = kw_loc_en = None
-    for p in pages:
-        if kws and kws_en:
-            break
-        j = pdata[p]
-        blocks = [u for u in j["unified"] if (u["main_text"] or "").strip()]
-        blocks.sort(key=lambda u: (u["box"][1], u["box"][0]))
-        # 2026-11-30[JP-KW] 续行范围从「同块」放宽到「同页」: 标记独占一块、词条在下一块
-        # 是常态(00120 'Key words:' / 00212 'Keywords' / 00528 'キーワード：' 实证),
-        # 只认同块续行时这些篇的 items 恒为空, 27 篇被记为「原文有但未抽」。
-        plines = []
-        for u in blocks:
-            for ln in (u["main_text"] or "").split("\n"):
-                if ln.strip():
-                    plines.append(ln.strip())
-        for i, ln in enumerate(plines):
-            if kws and kws_en:
-                break
-            got = _kw_parse(ln, plines, i)
-            if not got:
-                continue
-            en, items, raw = got
-            if not items:
-                continue
-            if en:
-                if kws_en:
-                    continue
-                kws_en, kw_raw_en, kw_loc_en = items, raw, {"page": p + 1}
-            else:
-                if kws:
-                    continue
-                kws, kw_raw, kw_loc = items, raw, {"page": p + 1}
+    kws, kws_en, kw_raw, kw_raw_en, kw_loc, kw_loc_en = scan_keywords(pdata, pages)
     # (2026-11-24) 日文期刊页眉有时只有英/拉丁刊名（如 IEEJ Trans. PE）：
     # journal 为空而 journal_en 有高置信值，不能把 journal 留空；回填空字段并标注 provenance。
     # 但页眉也常是学会/机构名（Japanese Educational Research Association 等），
@@ -952,6 +1100,13 @@ def issue_doc(doc, out_root):
         audit["journal_fallback_value"] = _je.get("value")
 
     # —— 落盘 ——
+    # 2026-12-01[JP-KW-FIX] 原文关键词一旦抽到, 推定词必须退场:
+    # 存量 metadata 里 keywords_source=="auto" 时, normalize 阶段的
+    # ja_keywords.ensure_keywords 会把 keywords 整个 pop 掉(2025_1 实证:
+    # issue 抽到 4 条, 跑完 normalize 变 null)。
+    if kws:
+        meta.pop("keywords_source", None)
+        meta.pop("keywords_auto", None)
     meta.update({
         "doc": doc,
         "generated": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),

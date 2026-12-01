@@ -187,6 +187,106 @@ class KeywordHeadVariantTest(unittest.TestCase):
         self.assertIsNone(issue._kw_parse(u"本研究では土壌浸透とリン吸着を扱う。", [], 0))
 
 
+class KeywordContinuationGuardTest(unittest.TestCase):
+    """T-20261201-JP-KW-FIX: 标记独占一行时, 下一行必须「像词条」才允许入库。
+
+    评审 must_fix 第 2 条: 旧写法 acc=="" 时无条件吞下一行, 而续行范围跨块后
+    下一行常是正文/标题/机构行。这里给四类反例 + 两类正例。
+    """
+
+    @staticmethod
+    def _parse(lines):
+        from metapy import issue
+        return issue._kw_parse(lines[0], lines, 0)
+
+    def test_prose_sentence_is_not_swallowed(self):
+        # 【目的】式的正文句子: 含句末「。」
+        got = self._parse([u"キーワード",
+                           u"本研究では土壌浸透とリン吸着の関係を現地観測から明らかにする。"])
+        self.assertIsNotNone(got)
+        self.assertEqual(got[1], [])          # 无词条 -> 调用方 continue
+
+    def test_long_title_without_separator_is_not_swallowed(self):
+        # 标题行: 无分隔符、无句末标点, 但 33 字 > 30
+        title = u"深層学習を用いた橋梁点検支援システムの開発と実橋梁への適用評価"
+        self.assertGreater(len(title), 30)
+        got = self._parse([u"キーワード", title])
+        self.assertEqual(got[1], [])
+
+    def test_org_line_is_not_swallowed(self):
+        # 机构行: 无分隔符、长度也短, 只能靠机构词挡
+        got = self._parse([u"キーワード", u"東北大学大学院工学研究科"])
+        self.assertEqual(got[1], [])
+        got = self._parse([u"キーワード", u"信州大学 工学部"])
+        self.assertEqual(got[1], [])
+
+    def test_short_single_term_is_swallowed(self):
+        got = self._parse([u"キーワード", u"深層学習"])
+        self.assertEqual(got[1], [u"深層学習"])
+
+    def test_comma_list_is_swallowed(self):
+        line = u"奈良盆地東縁断層帯，地中レーダ，スタッキング処理"
+        got = self._parse([u"キーワード", line])
+        self.assertEqual(got[1], [u"奈良盆地東縁断層帯", u"地中レーダ", u"スタッキング処理"])
+
+    def test_separator_terminated_acc_still_continues(self):
+        # acc 以「，」结尾是明确的列表续行, 不受「像词条」闸限制(旧行为保留)
+        got = self._parse([u"キーワード：深層学習，", u"橋梁点検"])
+        self.assertEqual(got[1], [u"深層学習", u"橋梁点検"])
+
+
+class KeywordSourceUidTest(unittest.TestCase):
+    """T-20261201-JP-KW-FIX: 恢复 audit.issue.keywords.source.uid。
+
+    viewer 用它做「点击跳到原文关键词块」; 删掉后第 2 页及以后的关键词
+    退化成「只在第 1 页文本里回找」, 锚点必然落空。
+    """
+
+    def setUp(self):
+        self.out = tempfile.mkdtemp(prefix="kw_uid_")
+        self.doc = "doc_kw_uid"
+        dd = os.path.join(self.out, self.doc)
+        os.makedirs(os.path.join(dd, "unified"))
+        # 第 1 页: 只有页眉(不含关键词); 关键词在第 2 页 -> 必须靠 uid 定位
+        self._page(dd, 0, [("u1_0", [20, 20, 300, 40], u"土木学会論文集")])
+        self._page(dd, 1, [("u2_0", [20, 100, 400, 130],
+                            u"キーワード：深層学習，橋梁点検")])
+
+    def tearDown(self):
+        shutil.rmtree(self.out, ignore_errors=True)
+
+    @staticmethod
+    def _page(dd, idx, blocks):
+        uni = [{"uid": uid, "page": idx + 1, "box": box, "type": "Text",
+                "main_text": txt} for uid, box, txt in blocks]
+        io.open(os.path.join(dd, "unified", "page_%d.json" % idx), "w",
+                encoding="utf-8").write(json.dumps(
+                    {"doc": "doc_kw_uid", "page": idx, "w": 600, "h": 800,
+                     "in_ref": False, "unified": uni}, ensure_ascii=False))
+
+    def test_english_head_with_cjk_items_goes_to_ja_field(self):
+        # 双语刊常见「英文标签挂日文词条」(00122 实证): 不能塞进 keywords_en
+        from metapy import issue
+        pdata = {0: {"unified": [
+            {"uid": "u0_5", "box": [10, 10, 400, 40],
+             "main_text": u"〔Key Words〕 内視鏡的胆管ステント，大腸ステント"}]}}
+        kws, kws_en, raw, raw_en, loc, loc_en = issue.scan_keywords(pdata, [0])
+        self.assertEqual(kws, [u"内視鏡的胆管ステント", u"大腸ステント"])
+        self.assertEqual(kws_en, [])
+        self.assertEqual(loc, {"page": 1, "uid": "u0_5"})
+
+    def test_source_uid_points_to_keyword_block(self):
+        from metapy import issue
+        issue.issue_doc(self.doc, self.out)
+        dd = os.path.join(self.out, self.doc)
+        a = json.load(io.open(os.path.join(dd, "metadata_audit.json"), encoding="utf-8"))
+        src = ((a.get("issue") or {}).get("keywords") or {}).get("source") or {}
+        self.assertEqual(src.get("uid"), "u2_0", "非首页关键词必须带块 uid")
+        self.assertEqual(src.get("page"), 2)
+        m = json.load(io.open(os.path.join(dd, "metadata.json"), encoding="utf-8"))
+        self.assertEqual(m.get("keywords"), [u"深層学習", u"橋梁点検"])
+
+
 class TitleEnglishTest(unittest.TestCase):
     def setUp(self):
         self.dd = tempfile.mkdtemp(prefix="meta_title_")
