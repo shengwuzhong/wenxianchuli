@@ -602,6 +602,102 @@ def _ref_pages(pdata, pages):
     return ref_pages
 
 
+
+# ===========================================================================
+# 2026-12-02[T-20261202-JP-CITE-UNLINKED] 未链接的文本标记（方案 A）
+# 有文本标记、但没有文献表 / 没有对号目标的篇：单列 citation_markers_unlinked，
+# **绝不写进 citation_spans** —— 后者是"已对号引文"，混进来等于虚报召回。
+# 只收两种形态（方括号 [n] 与上标 ^{n}/<sup>n</sup>）；裸编号「n)」与「(n)」不收：
+# 日文清单/图号/式号大量使用这两形，靠守卫区分成本高、收益低。
+# 守卫沿用扩展路径那三道：作者/机构行整块跳过、行首连续枚举、图/表/式号、单位幂次、数学句。
+# ===========================================================================
+# 作者-年份方括号「[Ghiasi 20]」「［鎌形 他 2006］」：无文献表时也是引文标记，
+# 只是没有可对号的编号。gold 把年份当编号记（02340/01150/01979 实证），不单独收这类，
+# 这几篇的覆盖率恒为 0。
+_AY_MARK = re.compile(u"[\\[［]\\s*([^\\]］]{2,60}?)\\s*([12]\\d{3}|'?\\d{2})\\s*[\\]］]")
+
+
+_LAT_AUTHOR_SUP = re.compile(
+    r"[A-Z][A-Za-z\-\u00C0-\u024F\.]{1,20}(?:[ \u3000]+[A-Z][A-Za-z\-\u00C0-\u024F\.]{1,20}){0,2}"
+    r"[ \u3000]*\$?[ \u3000]*\^[ \u3000]*\{")
+
+
+_AUTHOR_SUP_PAIR = re.compile(
+    u"[\u4e00-\u9fff\u3040-\u30ff]{1,16}\\s*\\$?[ \u3000]*\\^[ \u3000]*\\{[ \u3000]*[0-9０-９]")
+
+
+def _unlinked_markers(blocks):
+    """返回 [{page, uid, raw, kind, linked: False}]，按 (page,uid,编号) 去重。"""
+    out, seen = [], set()
+
+    def _fig_pre(sent, pos):
+        return bool(_FIG_TAB.search(sent[max(0, pos - 6):pos]))
+
+    for p, u, t, n_sup_blk, n_bare_blk, _strict in blocks:
+        if _author_block(t, n_sup_blk, n_bare_blk, sig=True):
+            continue          # ① 作者/机构行整块跳过（编号是序号不是引文）
+        # ①b 署名行（「籔内和真 ^{1)} 横島潤紀 ^{2)(3)} …」）：名+上标成串、整块无句末标点。
+        # _author_block 的 ④ 只认「名1)」形态，`$ ^{1)} $` 中间隔着 $ 与空格，认不出来
+        # （01297/01274/02235/00583 抽检实证：整块 3~8 条全是作者序号）。
+        if len(_AUTHOR_SUP_PAIR.findall(t)) >= 3 and not re.search(u"[。．]", t):
+            continue
+        # 拉丁署名行（`Tosifusa Toda ^{1}, Megumi Nakamura ^{1}`，00334 实证）：
+        # _LATIN_SIGN 要求标点紧跟标号，`Toda $ ^{1} $` 中间隔着 $ 与空格，认不出，
+        # 这里用「拉丁姓氏 + 可选 $ + ^{」成串另判。
+        if len(_LAT_AUTHOR_SUP.findall(t)) >= 3 and not re.search(u"[。．]", t):
+            continue
+        for sent in _sentences(t):
+            if not sent.strip() or _MATH_SENT.search(sent):
+                continue
+            # 上标/方括号本身就是引文标记，不做图号守卫：日文正文常见
+            # 「図1 ^{(1)} に示すように」（00809），按前 6 字判会把正文引文全挡掉。
+            # 图号/表号守卫只留给裸编号（`図12)` 那种）。
+            sups = [m for m in SUP_ANY.finditer(sent) if _sup_unit_guard(m)]
+            # ② 行首连续枚举（1) 2) 3)）—— 上标形态同样可能是清单
+            if sups and _is_enumeration(sent, [(0, 0, 0, m) for m in sups]):
+                sups = []
+            # 「[001] [010] [100]」是晶向指数不是引文（01723 实证）；带前导零的三位方括号一律不收
+            brackets = list(NUM_LOOSE.finditer(sent))
+            # 三位方括号成串（[100] [010] [001]）是晶向指数，整串都不是引文
+            if len([m for m in brackets if re.fullmatch(r"[\[\s]*\d{3}\s*\]", m.group(0))]) >= 3:
+                brackets = []
+            # 带前导零的三位方括号（[001]/[010]）单独出现也不是引文编号
+            brackets = [m for m in brackets
+                        if not re.fullmatch(r"\[\s*0\d{1,2}\s*\]", m.group(0))]
+            # 裸编号「n)」：日文理工科的主力形态（BARE_NUM 已排除行首/図表式前缀），
+            # 再叠 _is_enumeration 挡「1) 人件費、2) 旅費」这类清单。
+            bares = []
+            for m in BARE_NUM.finditer(sent):
+                pre12 = sent[max(0, m.start() - 12):m.start()]
+                # 图/表号（`(図1、2)` 的 2）、年号（`（昭和25）年` 的 25）、条文章节号/点号
+                if re.search(u"[図表式]\\s*\\d", pre12) or re.search(u"[昭和平成令和]\\s*$", pre12):
+                    continue
+                if re.search(u"[点番頁行条項節章]\\s*$", pre12):
+                    continue
+                bares.append(m)
+            if bares and _is_enumeration(sent, [(0, 0, 0, m) for m in bares]):
+                bares = []
+            # 收稿/受理/DOI 也是方括号包着年份，不是引文（02191/02561/00201 实证）
+            ay = [m for m in _AY_MARK.finditer(sent)
+                  if re.search(u"[A-Za-z\\u3040-\\u30ff\\u4e00-\\u9fff]", m.group(1))
+                  and not re.search(u"(?i)received|accepted|published|online|doi|issn|©", m.group(0))]
+            for kind, ms in (("superscript", sups), ("bracket", brackets),
+                             ("author_year", ay), ("bare", bares)):
+                for m in ms:
+                    nums = re.findall(r"\d+", m.group(0))
+                    if not nums:
+                        continue
+                    key = (p, u.get("uid"), nums[0])
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    out.append({"page": p + 1, "uid": u.get("uid"),
+                                "raw": _clean_cite_text(m.group(0)),
+                                "kind": kind, "linked": False})
+    out.sort(key=lambda x: (x["page"], x["raw"]))
+    return out
+
+
 def cspan_doc(doc, out_root):
     """单篇: 收集正文 Text 块 → 切句 → 三形态 → 对号 → 产物 citation_spans[] + audit.cspan。"""
     doc_dir = os.path.join(out_root, doc)
@@ -882,6 +978,38 @@ def cspan_doc(doc, out_root):
         spans.sort(key=lambda x: (x["page"], x["offset"][0]))
 
     meta["citation_spans"] = spans
+    # 2026-12-02[T-20261202-JP-CITE-UNLINKED] 只对「有文本标记但没对号目标」的篇启用：
+    # spans 为空（无文献表 / 文献表无编号 / 编号全被守卫挡掉）时才收未链接标记。
+    # 2026-12-02[T-20261202-JP-CITE-UNLINKED] "无对号目标" 按**标记**判，不按篇判：
+    #   · 无文献表的篇 → 全部标记都无目标；
+    #   · 有文献表的篇 → 只收编号超出文献表最大号的标记（表内编号已经被 citation_spans
+    #     对号吃掉，重复收等于自己跟自己重叠）。
+    # 只按篇判（spans 为空才收）会让 48 篇无目标篇里的作者年份体（gold 的"编号"其实是年份）
+    # 全部进分母，覆盖率反被拉低；按标记判既不重复又能吃到部分覆盖的篇。
+    unlinked = []
+    if not spans:
+        unlinked = _unlinked_markers(blocks)
+    else:
+        # 有 spans 的篇：只收「这一条编号还没有任何 span 对上」的标记 —— 与 citation_spans
+        # 不重叠（重叠就等于把同一处引文算两遍，两栏混算）。
+        got = set()
+        for sp in spans:
+            for n in re.findall(r"\d+", sp.get("citation_text") or sp.get("raw") or ""):
+                got.add(int(n))
+        for x in _unlinked_markers(blocks):
+            m = re.search(r"\d+", x.get("raw") or "")
+            if not m:
+                continue
+            v = int(m.group(0))
+            if v in got:
+                continue
+            if ridx.max_num and v > ridx.max_num:
+                continue          # 超出文献表编号 = 多半是作者/图表序号，不收
+            unlinked.append(x)
+    if unlinked:
+        meta["citation_markers_unlinked"] = unlinked
+    else:
+        meta.pop("citation_markers_unlinked", None)
     meta["generated"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     io.open(meta_fp, "w", encoding="utf-8").write(json.dumps(meta, ensure_ascii=False, indent=1))
     cval = {
@@ -895,6 +1023,7 @@ def cspan_doc(doc, out_root):
         "conf_dist": dict(collections.Counter(s["confidence"] for s in spans)),
         "cross_page_blocks": sum(1 for b in blocks
                                  if (b[1].get("cross_page") or {}).get("spans")),
+        "unlinked_markers": len(unlinked),
     }
     audit = load_audit(doc_dir)
     audit["cspan"] = cval

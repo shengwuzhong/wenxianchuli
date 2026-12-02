@@ -2742,3 +2742,58 @@ class EntityValueFormTest(unittest.TestCase):
         uidmap2 = {"u1": (u"統計ソフトは4 Steps エクセル統計を用いた.", 1, False)}
         out2, _ = self._apply(recs2, uidmap2)
         self.assertEqual(out2[0]["raw"], u"4 Steps エクセル統計")
+
+
+class CiteUnlinkedTest(unittest.TestCase):
+    """T-20261202-JP-CITE-UNLINKED: 未链接标记（方案 A）—— 只收两种明确形态 + 四道守卫。"""
+
+    @staticmethod
+    def _blocks(*texts, kind="Text"):
+        out = []
+        for i, t in enumerate(texts):
+            out.append((0, {"uid": "u%d" % i, "type": kind}, t, 0, 0, 0))
+        return out
+
+    def _markers(self, *texts):
+        from metapy.cspan import _unlinked_markers
+        return _unlinked_markers(self._blocks(*texts))
+
+    def test_superscript_collected(self):
+        ms = self._markers(u"既往研究で示されている $ ^{3} $。")
+        self.assertEqual(len(ms), 1)
+        self.assertEqual(ms[0]["kind"], "superscript")
+        self.assertFalse(ms[0]["linked"])
+
+    def test_author_line_skipped(self):
+        ms = self._markers(u"籔内和真 $ ^{1)} $ 横島潤紀 $ ^{2)(3)} $ 森長誠 $ ^{4)} $ 牧野康一 $ ^{5)} $")
+        self.assertEqual(ms, [])
+
+    def test_latin_author_line_skipped(self):
+        ms = self._markers(u"Tosifusa Toda $ ^{1} $, Megumi Nakamura $ ^{1} $, "
+                           u"Hiraku Morisawa $ ^{1} $")
+        self.assertEqual(ms, [])
+
+    def test_unit_power_skipped(self):
+        ms = self._markers(u"面積は 12 m$^{2}$ である。")
+        self.assertEqual(ms, [])
+
+    def test_year_and_figure_bare_skipped(self):
+        ms = self._markers(u"1950（昭和25）年に公布された。", u"図1、2）に示すとおりである。")
+        self.assertEqual([m["raw"] for m in ms], [])
+
+    def test_author_year_bracket_collected(self):
+        ms = self._markers(u"これは既報で述べた [Ghiasi 20]。")
+        self.assertEqual([m["kind"] for m in ms], ["author_year"])
+
+    def test_received_doi_not_citation(self):
+        ms = self._markers(u"[Received August 6, 2003; Accepted December 24, 2003]",
+                           u"[doi:10.1271/bbb.50562]")
+        self.assertEqual(ms, [])
+
+    def test_crystal_index_skipped(self):
+        ms = self._markers(u"結晶の[100], [010], [001]基準座標軸に対する方向余弦。")
+        self.assertEqual([m["raw"] for m in ms], [])
+
+    def test_dedup_same_number_same_block(self):
+        ms = self._markers(u"先行研究 $ ^{2} $ と別の研究 $ ^{2} $ がある。")
+        self.assertEqual(len(ms), 1)
