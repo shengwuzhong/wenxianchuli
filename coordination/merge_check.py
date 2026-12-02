@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Pre-merge gate for a task branch.
 
 Checks:
@@ -8,7 +8,7 @@ Checks:
   4. current branch is not main;
   5. changed files are within allowed_files (if set);
   6. no generated/secret/m3 paths; unify.py only with allow_frozen;
-  7. baseline tests pass (unless --no-tests).
+  7. baseline tests pass (unless --no-tests); golden 15/15 (unless --no-golden).
 
 Examples:
   python coordination/merge_check.py T-20261112-001
@@ -78,6 +78,21 @@ def _dirty_lines(porcelain):
     return dirty
 
 
+def _golden():
+    """黄金样本闸门(2026-12-02 加)。
+
+    背景: 实体召回类任务会批量改抽取产物, test_pipeline 绿但 golden 已红(10/15)。
+    merge_check 之前只跑 test_pipeline, 红着也能过闸 -> 现在补上。
+    副作用: golden.py run 会重写 15 篇样本的 out/<doc>/metadata.json(脚本自带
+    _metadata_pre_golden.json 备份), 与闸门的其它检查一样只影响生成物。
+    """
+    cmd = [sys.executable, "golden.py", "run", "--ws", "main"]
+    print("RUN", " ".join(cmd))
+    proc = subprocess.run(cmd, cwd=REPO, text=True, encoding="utf-8",
+                          errors="replace")
+    return proc.returncode == 0
+
+
 def _tests():
     cmds = [
         [sys.executable, "-m", "unittest", "-v", "test_pipeline.py"],
@@ -97,6 +112,7 @@ def main():
     ap.add_argument("task")
     ap.add_argument("--base", default="main")
     ap.add_argument("--no-tests", action="store_true")
+    ap.add_argument("--no-golden", action="store_true")
     a = ap.parse_args()
 
     task = read_json(os.path.join(TASKS, a.task + ".json"))
@@ -155,6 +171,10 @@ def main():
     if not a.no_tests:
         if not _tests():
             fail("baseline tests failed", 5)
+
+    if not a.no_golden:
+        if not _golden():
+            fail("golden gate failed (15/15 required; 若确认是改善请先 golden add)", 6)
 
     print("MERGE CHECK OK: %s (%s -> %s)" % (a.task, branch, a.base))
     return 0
