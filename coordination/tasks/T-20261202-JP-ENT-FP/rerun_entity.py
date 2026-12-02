@@ -59,6 +59,7 @@ def main():
     ap.add_argument("--restore", action="store_true")
     ap.add_argument("--zone", default="")
     ap.add_argument("--rules-only", action="store_true")
+    ap.add_argument("--repair-products", action="store_true")
     a = ap.parse_args()
 
     if a.restore:
@@ -75,6 +76,10 @@ def main():
         return 0
 
     docs = []
+    if a.repair_products:
+        g = _L(os.path.join(WT, "coordination", "eval", "eval16_gold.json"))
+        _repair_products([(d["zone"], d["doc"]) for d in g["docs"]])
+        return 0
     if a.gold_only:
         g = _L(os.path.join(WT, "coordination", "eval", "eval16_gold.json"))
         docs = [(d["zone"], d["doc"]) for d in g["docs"]]
@@ -130,6 +135,51 @@ def main():
         print("MANIFEST: %d 篇" % len(merged))
     print("docs=%d changed=%d apply=%s" % (len(docs), changed, a.apply))
     return 0
+
+
+def _repair_products(docs):
+    """把 ner_lite 产物按 metadata 现有实体重建（记录保留各自 sources 溯源）。
+
+    试跑改写了 out_llm_trial 下的产物，--restore 只还 metadata；不重建会让人工核过的
+    LLM 记录在下次 entity 重跑时丢失（2025_1 funding 2->1、5_55 datasets 4->3 实证）。
+    """
+    from metapy.entity import entity_product_paths, _write_json
+    n = 0
+    for z, doc in docs:
+        base = ZONES[z]
+        mp = os.path.join(base, doc, "metadata.json")
+        if not os.path.isfile(mp):
+            continue
+        m = _L(mp)
+        recs = []
+        for field, kind in (("funding", "funding"), ("software", "software"), ("datasets", "dataset")):
+            for x in (m.get(field) or []):
+                r = dict(x)
+                r["kind"] = kind
+                r.setdefault("sources", [r.get("source") or "rule"])
+                recs.append(r)
+        fp, afp = entity_product_paths(doc, base, None)
+        old = {}
+        if os.path.isfile(fp):
+            try:
+                old = _L(fp)
+            except Exception:
+                old = {}
+        old.update({"doc": doc, "records": recs})
+        _write_json(fp, old)
+        # 同步 audit: 有 llm 记录就把模式标回 rules+llm, 否则 entity 重跑不会复用这些记录
+        try:
+            au = _L(afp)
+            has_llm = any("llm" in (r.get("sources") or []) for r in recs)
+            if has_llm:
+                au["extraction_mode"] = "rules+llm"
+                old["input_sha256"] = (au.get("provenance") or {}).get("unified_sha256") or old.get("input_sha256")
+                _write_json(fp, old)
+            _write_json(afp, au)
+        except Exception:
+            pass
+        n += 1
+    print("products rebuilt:", n)
 
 
 if __name__ == "__main__":

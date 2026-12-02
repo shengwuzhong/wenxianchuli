@@ -68,3 +68,18 @@ P 与 R 之间平移（实验 1/2 就是这条曲线）。
 - `rerun_entity.py`（`--gold-only --apply` / `--restore` / `--rules-only`，已禁用 LLM 网络兜底）；
 - `eval16_try.md`（实验 1）、`eval16_try4.md`（实验 2）、`eval16_try3.md`（实验 3，未跑完）；
 - 备份：`coordination/backups/T-20261202-JP-ENT-FP/`（295 篇，已全部还原，当前与 out/ 一致）。
+
+## 六、试跑副作用与修复（必读）
+
+试跑改写了 `out_llm_trial/fds_extract/ner_lite/<doc>/ner_lite.json`（LLM 产物），
+`--restore` 只还原 metadata 三件套，不还原产物；随后 golden 重跑时因为产物
+`extraction_mode` 变成 `rules_only`，LLM 记录不再被复用，导致 2025_1 的
+`奈良盆地東縁断層帯…`/`SPW Ver. 2`、5_55 的 `NCBI database` 三条记录丢失（golden 13/15）。
+
+已修：`rerun_entity.py --repair-products` 按**还原后的 metadata**重建 295 篇的
+`ner_lite.json`（记录保留各自 `sources` 溯源），有 `llm` 记录的篇把 audit 模式写回
+`rules+llm`。修复后 golden **15/15**，基金/软件/数据集 P/R 与基线完全一致
+（77.6/89.2、79.8/88.8、82.8/75.7）。
+
+教训：以后任何重跑 entity 的试跑，备份清单必须包含 `out_llm_trial` 下的产物，或
+试跑结束立刻用 metadata 重建产物，否则 LLM 记录会静默丢失。
