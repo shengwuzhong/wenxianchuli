@@ -3,7 +3,7 @@
  "title": "Add guarded column grouping to metapy/m3.py for vertical layouts",
  "priority": "P1",
  "owner": "deepseek",
- "status": "blocked",
+ "status": "abandoned",
  "depends_on": [],
  "allowed_files": [
   "metapy/m3.py",
@@ -32,5 +32,6 @@
  ],
  "handoff_to": "",
  "created_at": "2026-11-19T07:13:00+00:00",
- "updated_at": "2026-11-19T07:18:46+00:00"
+ "updated_at": "2026-12-02T10:35:00+08:00",
+ "notes": "\n2026-12-02 10:35 关闭: 目标文件 metapy/m3.py 为永久冻结, 该卡不可执行"
 }
