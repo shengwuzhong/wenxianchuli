@@ -1,0 +1,114 @@
+{
+ "task": "T-20261202-JP-HYGIENE",
+ "count": 6,
+ "files": [
+  {
+   "zone": "A",
+   "doc": "00043_geosocabst_2005_0_2005_222_2",
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fab4fb090c5aa548989b4464a68230a20513004be9646724c582671cea75d6ee"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "614f74fc25e3aa37824c73980df69fdabe7e8f6a857c78e4d1e2d63b0d5f40f7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "02424588b87a68329a137c1eb2b8e6c73fdbfb885f272a471b6c05e77b1430e9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00099_japannctam_66_0_66_157",
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9e29fb44b59d0f8996cd57ae5f23e833efd9ca015d365a889c1b66b07fbc6f53"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "398ece0396db6ca69d95428f65b44d0aa29821718a83d01997e42d12b9d1998f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0c7212dc58a3227d3ae66826e0412cb0b52bd97c97e61198b0f9c7e90397cd65"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00207_jfsc_130_0_130_628",
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2c8c11a05fc9562cfb8e855277321fa85abec8c9b7acfe2ca630967604242712"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d195a8e1446500a057690ef2d25bb9fa2664a756ea6c6819c60406549bfab3e6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "09f8aa1275aeca7bb3086991b12470dd94fb57243cef9439d075daa9b4a5cfa5"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00560_jspehss_70_0_70_178_2",
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "636abf6db66206f36a06d4dc9893a29be76b1ae8859f44b20241cfe2b7e77032"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6aa9910ac2b07896b0e9313bb25c8efd2130f98ff0e1998a91440d06315d805c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "88796706ab9b87e3cbd8b0b066d4bf56a72eed6537f9b2b9a2624645f5ce94b6"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00889_thpt_22_0_22_0_28",
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "98461491482a22ea89fe62f2fbfa480e73b040f5641cec7ec7d910c8182a0725"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "0796f5ab4665960644f608db119a4a435d826e8cb4a3639917d6b28323d54416"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "aad259500cbba7f656e18537987333b29e28adefab64d345b1a7ca0e91a02a84"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00458_jfeskouen_138_0_138_103",
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a2534b48b2988ce6f3b0c2560995a82d528226305fc240a4ab70b6f1d12b07e8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "25933124893ea1490c83f7f444e04738a9e827f064e6428bab312c6c59438ca6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "add3c88c0e8995b2f7ba1dee2e49204e9b00ee08fb999aea43ea44b773f61ab8"
+    }
+   ]
+  }
+ ]
+}

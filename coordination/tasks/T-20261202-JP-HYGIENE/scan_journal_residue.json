@@ -1,0 +1,2502 @@
+{
+ "scanned_docs": 2501,
+ "gate_hits": 50,
+ "diag_only_hits": 97,
+ "gold_absent_residue": 0,
+ "rows": [
+  {
+   "zone": "A",
+   "doc": "00031_jfsc_133_0_133_396",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "composite_document",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_not_applicable",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00126_jfsc_124_0_124_394",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_missing",
+    "title_suspect",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+   "journal": "年次大会",
+   "journal_src": "jstage_code",
+   "journal_en": "The Proceedings of Mechanical Engineering Congress, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "present",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00143_japannctam_tam51_0_tam51_0_46",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00229_gre_1_0_1_330",
+   "journal": "グランド再生可能エネルギー国際会議論文集",
+   "journal_src": "jstage_code",
+   "journal_en": "Grand Renewable Energy proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00464_geosocabst_2007_0_2007_0_18",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "citations_missing",
+    "journal_proceedings",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00617_geosocabst_2019_0_2019_2",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00821_jslim_72_0_72_0_66",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of General Assembly of The Japanese Society of Limnology",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00863_jmsesdm_2012.8_0_2012.8_422",
+   "journal": "The international symposium on diagnostics and modeling of combustion in internal combustion engines",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_proceedings",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00890_japannctam_60_0_60_0_199",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00897_use_36_0_36_KJ00010116265",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of Symposium on Ultrasonic Electronics",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01318_shasetaikai_2014.10_0_2014.10_117",
+   "journal": "空気調和・衛生工学会大会学術講演論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_en_only",
+    "authors_missing",
+    "journal_missing",
+    "needs_manual_review",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01555_cjpt_2014_0_2014_0329",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01565_geosocabst_2018_0_2018_357",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "citations_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "title_suspect",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01594_conf_2W_0_2W_App1",
+   "journal": "日本船舶海洋工学会講演会論文集",
+   "journal_src": "jstage_code",
+   "journal_en": "Conference Proceedings The Japan Society of Naval Architects and Ocean Engineers",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "composite_document",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_not_applicable",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01595_jceeek_2012_0_2012_303",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Record of Joint Conference of Electrical and Electronics Engineers in Kyushu",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01674_geosocabst_2011_0_2011_0_113",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "citations_missing",
+    "journal_from_code",
+    "journal_proceedings",
+    "references_incomplete",
+    "title_repaired",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "present",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_repaired",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01702_jceeek_2014_0_2014_36",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Record of Joint Conference of Electrical and Electronics Engineers in Kyushu",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01704_jfsc_126_0_126_230",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "composite_document",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_not_applicable",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01715_jspehssconf_71_0_71_278",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01742_geosocabst_2012_0_2012_252",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "citations_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01745_geosocabst_2011_0_2011_0_144",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01751_jsmetokai_2013.62_0_2013.62_219",
+   "journal": "日本機械学会東海支部第62期総会講演会講演論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_from_en",
+    "authors_from_raw",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01775_jsmetokai_2008.57_0_2008.57_65",
+   "journal": "日本機械学会東海支部第57期総会講演会講演論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_from_en",
+    "authors_missing",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01804_jceeek_2012_0_2012_576",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Record of Joint Conference of Electrical and Electronics Engineers in Kyushu",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01807_jsmemecj_2018_0_2018_J0530304",
+   "journal": "年次大会",
+   "journal_src": "jstage_code",
+   "journal_en": "The Proceedings of Mechanical Engineering Congress, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01830_jspehss_64_0_64_361_2",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02090_cogpsy_2009_0_2009_0_15",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of the Japanese Society for Cognitive Psychology",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02110_cjpt_2009_0_2009_0_E1Sh2007",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02114_kisoyuki_17_0_17_0_358",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Abstracts of Symposium on Physical Organic Chemistry",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02128_japannctam_58_0_58_0_182",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02132_jfsc_120_0_120_0_172",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_repaired",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02159_ilcaj_2011_0_2011_0_165",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Abstracts for ILCAJ meeting",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02178_jspehss_68_0_68_96_2",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02179_apcche_2004_0_2004_0_178",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Asian Pacific Confederation of Chemical Engineering congress program and abstracts",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02216_jsmemecj_2018_0_2018_J0260103",
+   "journal": "年次大会",
+   "journal_src": "jstage_code",
+   "journal_en": "The Proceedings of Mechanical Engineering Congress, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02244_vsj_2016_0_2016_168",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "PROGRAMME AND ABSTRACTS THE VOLCANOLOGICAL SOCIETY OF JAPAN",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02263_cogpsy_2011_0_2011_0_56",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of the Japanese Society for Cognitive Psychology",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02276_pamjaep_62_0_62_233",
+   "journal": "日本教育心理学会第 62 回総会発表論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02318_jsapmeeting_2016.1_0_2016.1_1230",
+   "journal": "第63回応用物理学会春季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_en_only",
+    "authors_missing",
+    "needs_manual_review",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02322_jsapmeeting_2013.2_0_2013.2_4082",
+   "journal": "第74回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02335_jsapmeeting_2017.2_0_2017.2_1058",
+   "journal": "第78回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_en_only",
+    "authors_missing",
+    "needs_manual_review"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02338_jsmemecj_2018_0_2018_J0320305",
+   "journal": "年次大会",
+   "journal_src": "jstage_code",
+   "journal_en": "The Proceedings of Mechanical Engineering Congress, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02342_vsj_2016_0_2016_54",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "PROGRAMME AND ABSTRACTS THE VOLCANOLOGICAL SOCIETY OF JAPAN",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02396_dohikouen_55_0_55_88_2",
+   "journal": "土肥要旨集 第55集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02398_jsapmeeting_2018.1_0_2018.1_447",
+   "journal": "第65回応用物理学会春季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02406_cjaost_108_0_108_0_60",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Abstracts of The Congress of The Central Japan Association of Orthopaedic Surgery & Traumatology",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02418_jsmehokkaido_2011.50_0_2011.50_219",
+   "journal": "日本機械学会北海道支部 第50回講演概要集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02421_jwstaikai_2014s_0_2014s_108",
+   "journal": "溶接学会全国大会講演概要",
+   "journal_src": "jstage_code",
+   "journal_en": "Preprints of the National Meeting of JWS",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_from_en",
+    "authors_from_raw",
+    "journal_from_code",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02437_cjpt_2008_0_2008_0_C3P1354",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02832_geosocabst_2003_0_2003_117_1",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02852_jsapmeeting_2019.2_0_2019.2_3563",
+   "journal": "第80回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02854_jsapmeeting_2015.2_0_2015.2_1176",
+   "journal": "第76回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "citations_missing",
+    "needs_manual_review",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02859_geosocabst_2011_0_2011_0_533",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02862_shasetaikai_2022.4_0_2022.4_173",
+   "journal": "空気調和・衛生工学会大会学術講演論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_en_only",
+    "authors_missing",
+    "needs_manual_review",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02863_jsapmeeting_2018.1_0_2018.1_749",
+   "journal": "第65回応用物理学会春季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "authors_from_raw",
+    "citations_missing",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02872_shasekinki_2008_0_2008_33",
+   "journal": "学術研究発表会論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_from_en",
+    "authors_filtered",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02873_cjpt_2010_0_2010_0_GdPF1058",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02915_pamjaep_59_0_59_511",
+   "journal": "日本教育心理学会第59回総会発表論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_from_en",
+    "authors_filtered",
+    "citations_missing",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02922_cjpt_2010_0_2010_0_EcOF2097",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02936_geosocabst_2004_0_2004_04008",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02941_jsapmeeting_2014.2_0_2014.2_1903",
+   "journal": "第75回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_from_en",
+    "authors_from_raw",
+    "citations_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02944_jsapmeeting_2011.1_0_2011.1_4152",
+   "journal": "第58回応用物理学関係連合講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "citations_missing",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02949_jsapmeeting_2021.1_0_2021.1_1687",
+   "journal": "第68回応用物理学会春季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "citations_unresolved"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02950_jslim_72_0_72_0_170",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of General Assembly of The Japanese Society of Limnology",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "title_suspect",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02959_jpsgaiyo_56.1.4_0_56.1.4_857_1",
+   "journal": "[3] 笠原 他 日本物理学会講演概要集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_en_only",
+    "authors_filtered",
+    "citations_missing",
+    "composite_document",
+    "needs_manual_review",
+    "references_incomplete",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02962_intnaturalprod_2006_0_2006__P-556_",
+   "journal": "International Symposium on the Chemistry of Natural Products",
+   "journal_src": "jstage_code",
+   "journal_en": "International Symposium on the Chemistry of Natural Products",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02977_shasetaikai_2012.1_0_2012.1_605",
+   "journal": "空気調和・衛生工学会大会学術講演論文集 {",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "authors_missing",
+    "citations_missing",
+    "needs_manual_review",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02980_jsapmeeting_2013.1_0_2013.1_2203",
+   "journal": "第60回応用物理学会春季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02981_jsapmeeting_2018.1_0_2018.1_3001",
+   "journal": "第65回応用物理学会春季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_from_en",
+    "authors_from_raw",
+    "citations_missing",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02992_jsmcwm_33_0_33_513",
+   "journal": "The 33rd Annual Conference of JSMCWM/ 3RINCs",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03001_jsapmeeting_2017.2_0_2017.2_1417",
+   "journal": "第78回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03011_kisoyuki_37_0_37_0_150",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Abstracts of Symposium on Physical Organic Chemistry",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered",
+    "authors_from_raw",
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03018_jsmehokkaido_2014.53_0_2014.53_57",
+   "journal": "日本機械学会北海道支部 第53回講演概要集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_from_en",
+    "authors_filtered",
+    "references_incomplete",
+    "title_repaired",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03020_sekiyu_2010f_0_2010f_0_83",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceeding of Annual/Fall Meetings of the Japan Petroleum Institute",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03044_jsapmeeting_2010.2_0_2010.2_3318",
+   "journal": "第71回応用物理学会学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "citations_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03092_ilcaj_2011_0_2011_0_22",
+   "journal": "第7回日本LCA学会研究発表会講演要旨集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_en_only",
+    "authors_from_raw",
+    "citations_unresolved",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03097_jfsc_130_0_130_568",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "composite_document",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_not_applicable",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03098_cjpt_2007_0_2007_0_C0980",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "journal_from_code",
+    "title_repaired",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "03099_fss_26_0_26_0_45",
+   "journal": "26th Fuzzy System Symposium",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered",
+    "authors_from_raw",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00262_geosocabst_2014_0_2014_542",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "citations_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00364_jcsir_2019_0_2019_7",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Summaries of JSSI and JSSE Joint Conference on Snow and Ice Research",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00410_jceeek_2007_0_2007_0_403",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Record of Joint Conference of Electrical and Electronics Engineers in Kyushu",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00431_jsmemecj_2019_0_2019_J05508P",
+   "journal": "年次大会",
+   "journal_src": "jstage_code",
+   "journal_en": "The Proceedings of Mechanical Engineering Congress, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_from_en",
+    "authors_from_raw",
+    "journal_from_code"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00647_jfsc_118_0_118_0_30",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00678_cjpt_2014_0_2014_0041",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00706_jslim_2005_0_2005_0_1",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of General Assembly of The Japanese Society of Limnology",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00754_jspehss_66_0_66_174_2",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00765_japannctam_54_0_54_0_192",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00908_japannctam_65_0_65_207",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00926_jsmemecj_2015_0_2015__J1050106-",
+   "journal": "年次大会",
+   "journal_src": "jstage_code",
+   "journal_en": "The Proceedings of Mechanical Engineering Congress, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "citations_missing",
+    "journal_from_code",
+    "references_incomplete",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00939_jfeskouen_173_0_173_52",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Journal of the Reports of the Japan Foundry Engineering Society Meeting",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00949_vsj_2017_0_2017_9",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "PROGRAMME AND ABSTRACTS THE VOLCANOLOGICAL SOCIETY OF JAPAN",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00960_geosocabst_2014_0_2014_123",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00967_jceeek_2024_0_2024_282",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Record of Joint Conference of Electrical and Electronics Engineers in Kyushu",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00986_jfeskouen_159_0_159_86",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Journal of the Reports of the Japan Foundry Engineering Society Meeting",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01006_cjpt_2002_0_2002_0_840",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01026_cjpt_2015_0_2015_0476",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01041_jwstaikai_2007s_0_2007s_0_65",
+   "journal": "溶接学会全国大会講演概要",
+   "journal_src": "jstage_code",
+   "journal_en": "Preprints of the National Meeting of JWS",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01094_jspehss_65_0_65_135",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01097_jcsir_2018_0_2018_102",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Summaries of JSSI and JSSE Joint Conference on Snow and Ice Research",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01107_jceeek_2015_0_2015_442",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Record of Joint Conference of Electrical and Electronics Engineers in Kyushu",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "title_suspect"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01136_cjpt_2015_0_2015_1210",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_missing",
+    "title_suspect",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01156_jspehss_58_0_58_305_1",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01422_use_29_0_29_KJ00005808624",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of Symposium on Ultrasonic Electronics",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01450_iappmproc_2011.Autumn_0_2011.Autumn_75",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of International Association of P2M",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_from_en",
+    "authors_missing",
+    "citations_unresolved",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01474_geosocabst_2013_0_2013_586",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01885_use_37_0_37_2P1-8",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of Symposium on Ultrasonic Electronics",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01890_cjpt_2014_0_2014_0965",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "journal_from_code",
+    "title_repaired",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01959_spm_2011.Autumn_0_2011.Autumn_74",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings (National Conferences of The Society of Project Management)",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_from_en",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01963_jfeskouen_169_0_169_92",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Journal of the Reports of the Japan Foundry Engineering Society Meeting",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01968_geosocabst_2011_0_2011_0_524",
+   "journal": "日本地質学会学術大会講演要旨",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_missing",
+    "journal_proceedings",
+    "needs_manual_review"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01994_japannctam_tam51_0_tam51_0_196",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02000_use_39_0_39_3P3-4",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of Symposium on Ultrasonic Electronics",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02061_jfsc_129_0_129_358",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "composite_document",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_not_applicable",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02062_iappmproc_2007.Autumn_0_2007.Autumn_116",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of International Association of P2M",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "needs_manual_review",
+    "references_incomplete",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02453_cjpt_47S1_0_47S1_F-23_1",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02461_jspehssconf_71_0_71_323",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02478_shasetaikai_2022.10_0_2022.10_53",
+   "journal": "空気調和・衛生工学会大会学術講演論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02488_vsj_2022_0_2022_120",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "PROGRAMME AND ABSTRACTS THE VOLCANOLOGICAL SOCIETY OF JAPAN",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02522_cjpt_47S1_0_47S1_B-114_1",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02538_jsapmeeting_2012.1_0_2012.1_900",
+   "journal": "第59回応用物理学関係連合講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02559_jsapmeeting_2011.2_0_2011.2_3451",
+   "journal": "第72回応用物理学会学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02596_jsapmeeting_2019.2_0_2019.2_1803",
+   "journal": "第80回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "citations_missing",
+    "references_incomplete",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02597_jfsc_118_0_118_0_149",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_filtered",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02604_jsmemm_2019_0_2019_OS0207",
+   "journal": "日本機械学会 M&M2019 材料力学カンファレンス 講演論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02606_jceeek_2017_0_2017_122",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Record of Joint Conference of Electrical and Electronics Engineers in Kyushu",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "citations_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02616_pamjaep_63_0_63_375",
+   "journal": "日本教育心理学会第63回総会発表論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "citations_missing",
+    "title_repaired"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02617_shasetaikai_2002.2_0_2002.2_505",
+   "journal": "空気調和・衛生工学会学術講演会講演論文集 {",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "authors_from_raw"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02644_dohikouen_69_0_69_66_2",
+   "journal": "土肥要旨集 第69集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02646_jspehss_65_0_65_158_2",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Japan Society of Physical Education, Health and Sport Sciences Conference Proceedings",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02650_ilcaj_2011_0_2011_0_29",
+   "journal": "第7回日本LCA学会研究発表会講演要旨集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered",
+    "citations_unresolved",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02670_jsapmeeting_2016.2_0_2016.2_2608",
+   "journal": "第77回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": []
+  },
+  {
+   "zone": "B",
+   "doc": "02686_shasetaikai_2020.4_0_2020.4_89",
+   "journal": "空気調和・衛生工学会大会学術講演論文集 [",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_en_only",
+    "authors_missing",
+    "needs_manual_review"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02691_shasekinki_2005_0_2005_219",
+   "journal": "学術研究発表会論文集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_from_raw",
+    "citations_unresolved",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02695_jfsc_119_0_119_0_128",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02701_cjpt_2002.29.2_0_2002.29.2_21_2",
+   "journal": "理学療法学Supplement",
+   "journal_src": "jstage_code",
+   "journal_en": "Congress of the Japanese Physical Therapy Association",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "authors_missing",
+    "journal_from_code",
+    "needs_manual_review",
+    "title_repaired",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02748_use_32_0_32_KJ00007755644",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Proceedings of Symposium on Ultrasonic Electronics",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "journal_missing",
+    "journal_proceedings"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02753_jsapmeeting_2015.2_0_2015.2_1704",
+   "journal": "第76回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_en_only",
+    "authors_filtered",
+    "citations_missing",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02754_shasetaikai_2017.1_0_2017.1_57",
+   "journal": "空気調和・衛生工学会大会学術講演論文集 {",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": false,
+   "flags": [
+    "abstract_en_only",
+    "authors_missing",
+    "needs_manual_review"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02761_jsapmeeting_2022.2_0_2022.2_3556",
+   "journal": "第83回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_en_only",
+    "authors_filtered"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02763_jsapmeeting_2015.2_0_2015.2_1207",
+   "journal": "第76回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "abstract_en_only",
+    "authors_from_raw",
+    "citations_missing",
+    "references_incomplete"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02769_jfsc_118_0_118_0_287",
+   "journal": "日本森林学会大会発表データベース",
+   "journal_src": "jstage_code",
+   "journal_en": "The Japanese Forest Society Congress",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "authors_from_raw",
+    "journal_from_code",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02794_jsapmeeting_2019.2_0_2019.2_3506",
+   "journal": "第80回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_src": "regex",
+   "journal_en": "",
+   "journal_en_src": "regex",
+   "gold_journal": "-",
+   "gate_hit": true,
+   "diag_hit": true,
+   "flags": [
+    "authors_filtered"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02813_jfeskouen_146_0_146_36",
+   "journal": "",
+   "journal_src": "proceedings_gate",
+   "journal_en": "Journal of the Reports of the Japan Foundry Engineering Society Meeting",
+   "journal_en_src": "jstage_code",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "abstract_missing",
+    "journal_missing",
+    "journal_proceedings",
+    "year_missing"
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02815_jaweam_2003_0_2003_0_50",
+   "journal": "日本風工学会年次研究発表会・梗概集",
+   "journal_src": "jstage_code",
+   "journal_en": "",
+   "journal_en_src": "proceedings_gate",
+   "gold_journal": "-",
+   "gate_hit": false,
+   "diag_hit": true,
+   "flags": [
+    "citations_missing",
+    "journal_from_code",
+    "journal_proceedings",
+    "references_incomplete",
+    "year_missing"
+   ]
+  }
+ ],
+ "absent_rows": []
+}
