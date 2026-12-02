@@ -11,10 +11,11 @@
   "ner_lite.py",
   "coordination/eval/",
   "coordination/tasks/T-20261202-JP-DATASET-RECALL/",
-  "coordination/audit/"
+  "coordination/audit/",
+  "golden/main/"
  ],
  "base_commit": "1165344",
- "branch": "agent/workbuddy/T-20261202-JP-DATASET-RECALL",
+ "branch": "agent/workbuddy/T-20261202-JP-DATASET-RECALL-2",
  "created_at": "2026-12-01T08:58:11+00:00",
  "depends_on": [],
  "forbidden": [
