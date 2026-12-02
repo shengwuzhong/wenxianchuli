@@ -1,0 +1,49 @@
+{
+ "id": "T-20261202-JP-VALUE-NORM",
+ "title": "值形态统一: 机构/作者/参考文献/关键词 的字符串与列表形态对齐 gold 规范",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [
+  "T-20261202-JP-VALUE-METRIC"
+ ],
+ "allowed_files": [
+  "metapy/front.py",
+  "metapy/common.py",
+  "metapy/refs.py",
+  "metapy/issue.py",
+  "test_pipeline.py",
+  "test_front_roles.py",
+  "test_meta_language.py",
+  "golden/main/",
+  "coordination/eval/",
+  "coordination/tasks/T-20261202-JP-VALUE-NORM/",
+  "coordination/audit/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261202-JP-VALUE-NORM",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "在新值级口径下: 机构 value-strict +>=10pp, 作者 +>=10pp, 参考文献 +>=10pp, 关键词 +>=10pp(对照 T-20261202-JP-VALUE-METRIC 的修后基线)",
+  "存在性 P/R 不下降(各类降幅 <=1pp); 16 类宏 F1 不降",
+  "形态规则写进 ANNOTATION 或模块 docstring: 机构去地址/邮编/会员标记、统一分隔符与顺序; 作者统一分隔与拉丁名规则; 参考文献逐条对象; 关键词数组去序号/标点",
+  "golden 15/15; unittest 全绿; 值级抽检 20 篇人工核",
+  "回刷按 §5.1(备份主工作区 MANIFEST+RESTORE+审计); 回刷前确认无 out/ 写者"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-02T10:25:00+08:00",
+ "updated_at": "2026-12-02T10:25:00+08:00",
+ "notes": "四类共用一套值归一逻辑, 是当前值级准确率的最大单一原因(机构 21.6/作者 44.5/参考文献 43.2/关键词 53.8)。"
+}

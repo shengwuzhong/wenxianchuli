@@ -1,0 +1,40 @@
+{
+ "id": "T-20261202-JP-VALUE-METRIC",
+ "title": "值级准确率口径修正: 归一化/列表多重集/正文与引文句的包含口径, 出修后基线",
+ "priority": "P0",
+ "owner": "deepseek",
+ "status": "in_progress",
+ "depends_on": [],
+ "allowed_files": [
+  "coordination/eval/eval_16class.py",
+  "coordination/eval/eval16_report.json",
+  "coordination/eval/eval16_report.md",
+  "coordination/tasks/T-20261202-JP-VALUE-METRIC/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "main",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "值级严格: NFKC+去空白+全半角+英文小写+标点归一后比较; 列表字段用多重集(排序后全等)",
+  "正文: 用 gold 摘录在 pred 正文中的包含/前 600 字覆盖判定, 不再整段逐字比",
+  "引文句: 用编号集合重叠率(span 的 citation 数字集合)判定, 不再列表逐字比",
+  "产出 value-strict / value-relaxed 两列逐类 + 宏平均, 并声明各自局限",
+  "用新口径重算 16 类, 出报告; 旧口径数字保留在同一报告里可对照"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-12-02T10:25:00+08:00",
+ "updated_at": "2026-12-02T10:25:00+08:00",
+ "notes": "目的: 现在 49.4% 的值级严格率混入了正文 3.7%/引文句 0.6% 的口径伪差, 不能用来排优先级。先修口径再优化。"
+}
