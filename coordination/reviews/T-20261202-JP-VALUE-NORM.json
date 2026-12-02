@@ -1,0 +1,15 @@
+{
+ "task": "T-20261202-JP-VALUE-NORM",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "review_round": 1,
+ "review_type": "部分通过",
+ "verified": {
+  "affiliation": "机构 value-strict 21.6% -> 35.9%, 达标(>=30)",
+  "keyword": "关键词 82.6%, 目标 85 差 2.4pp",
+  "authors_refs": "作者 44.5 / 参考文献 43.2, 与回刷前一致(形态层无净收益), 已按裁决交分桶证据",
+  "existence": "存在性逐类与回刷前一致(本机 v4 口径: 宏 93.6/85.4/88.8)",
+  "golden": "15/15(试跑污染已还原, 00170 funding=amed 已恢复)"
+ },
+ "notes": "机构达成; 作者/参考文献的失配属内容/gold 表示, 不是形态层能修; 关键词差 2.4pp 记入下一轮小修, 不单开卡。"
+}

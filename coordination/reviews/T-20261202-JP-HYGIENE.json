@@ -1,0 +1,12 @@
+{
+ "task": "T-20261202-JP-HYGIENE",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "verified": {
+  "restore": "三个备份目录 RESTORE.md 各 1 份; MANIFEST 篇数 503/576/94",
+  "42_103": "举证为 TP: 表 4 数据来源(病理学会登録施設年報), 表内 316/246 等算例自洽; out 与 golden 逐字节一致",
+  "journal": "6 篇残留清空; 我复核 gold-A 篇会议录名残留 = 0",
+  "golden": "15/15(本机实跑)"
+ },
+ "notes": "收口完整, 42_103 的证据链推翻了一轮的 FP 判断, 无回滚必要。"
+}

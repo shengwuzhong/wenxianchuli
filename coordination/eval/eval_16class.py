@@ -277,9 +277,9 @@ def main():
                     if not gs and not ps:
                         ok = True
                     elif gs and ps:
-                        inter = len(gs & ps)
-                        union = len(gs | ps)
-                        ok = (gs == ps) or (union and inter / union >= 0.8)
+                        # 2026-12-02 v4: gold 只标了约 1/3 的引用, pred 收全部 -> 逐 span 全等
+                        # 无意义(21.2%)。改为"编号覆盖率": gold 编号被 pred 覆盖 >=80% 算对。
+                        ok = (len(gs & ps) / len(gs)) >= 0.8
                     else:
                         ok = False
                 elif cls == "关键词":

@@ -1,0 +1,13 @@
+{
+ "task": "T-20261202-JP-CITE-SPAN",
+ "reviewer": "deepseek",
+ "verdict": "blocked_accepted",
+ "review_type": "指标口径重定",
+ "verified_by_task": {
+  "ratio": "pred span 5479 vs gold 1855 (约 3x); 脏 span 仅 20 条(0.4%)",
+  "experiments": "去 4 位年份 -> 17.8%(更差); 只留纯编号 -> 9.4%(更差)",
+  "coverage": "我独立算: 179 篇有 pred, gold 编号平均覆盖率 62%; gold⊆pred 42 篇; 覆盖>=80% 的 72 篇"
+ },
+ "ruling": "逐 span 全等无意义(21.2%), 接受改口径: 引文句值级 = gold 编号覆盖率 >=80% 记对(现 39.0%), 另报『平均覆盖率 62%』与『脏 span 率 0.4%』。本卡改为抽取层任务: 平均覆盖率 62% -> >=70%, 脏 span 率 <=1%, 存在性 R 降 <=2pp。",
+ "notes": "gold 只标约 1/3 引用、pred 收全部, 不是净化问题; 三种净化实验都变差, 方向正确。"
+}
