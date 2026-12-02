@@ -89,3 +89,19 @@
 
 见 `RESTORE.md`：`backfill_journal.py --restore` 盖回 503 篇；gold 侧 `git revert` 本任务提交即可
 （`annot/` 与两个 gold 文件都在提交里）。
+
+---
+
+## 七、追加：并发写者把 16 篇回填了，已二次清理（2026-12-02 12:4x）
+
+合完 ② ③ 再复评时发现期刊 P 从 91.8% 掉到 85.9%，FP 19→35。逐个查：**16 篇 gold-A 篇目的
+journal 又被填回会议录名**，`source=jstage_code`、`generated=09:42` —— 是 GUI 的「重试缺失」批次
+在我 09:10 回刷之后重跑了这些篇，而**那个长驻进程加载的是我改代码之前的模块**（现场验证：
+同一篇现在跑 `repair_metadata` 会正确清空，`journal_blocked` 也照常记录）。
+
+处理：`backfill_journal.py --apply`（95 篇）+ `--surgical --apply`（48 篇，repair 会连带改
+authors/abstract 的被拒，改字段级清空）。复评回到 **P 91.8% / R 97.7% / F1 94.7**，
+全库"`jstage_code` 来源且仍是会议录名"的篇数 **0**，带 `journal_proceedings` flag 518 篇。
+
+**结论**：这批产物只有在 GUI 重启（或停掉）之后才稳定。合并前请先确认 `pythonw gui.py` 的
+工作进程已重启到新代码，否则它还会把清掉的值写回去。
