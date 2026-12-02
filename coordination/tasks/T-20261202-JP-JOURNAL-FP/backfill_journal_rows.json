@@ -1,9 +1,9 @@
 {
  "task": "T-20261202-JP-JOURNAL-FP",
  "applied": true,
- "generated_at": "2026-12-02T09:12:59",
+ "generated_at": "2026-12-02T09:51:05",
  "summary": {
-  "clear": 7,
+  "clear": 48,
   "unchanged": 0,
   "side_effect": 0,
   "error": 0
@@ -11,21 +11,195 @@
  "rows": [
   {
    "zone": "A",
-   "doc": "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1",
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "status": "cleared_surgical",
+   "detail": "journal=精密工学会学術講演会講演論文集(jstage_code); journal_en=Proceedings of JSPE Semestrial Meeting(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "00095_scej_2007f_0_2007f_0_873",
+   "status": "cleared_surgical",
+   "detail": "journal=化学工学会　研究発表講演要旨集(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "00099_japannctam_66_0_66_157",
+   "status": "cleared_surgical",
+   "detail": "journal=理論応用力学講演会 講演論文集(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "00107_jiebiomassronbun_3_0_3_68",
+   "status": "cleared_surgical",
+   "detail": "journal=バイオマス科学会議発表論文集(jstage_code); journal_en=Proceedings of the Conference on Biomass Science(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "00235_shasetaikai_2011.1_0_2011.1_613",
+   "status": "cleared_surgical",
+   "detail": "journal=空気調和・衛生工学会大会　学術講演論文集(jstage_code); journal_en=Techinical Papers of Annual Meeting the Society of Heating,Air-conditioning and Sanitary Engineers of Japan(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "00569_pjsai_JSAI03_0_JSAI03_0_115",
+   "status": "cleared_surgical",
+   "detail": "journal=人工知能学会全国大会論文集(jstage_code); journal_en=Proceedings of the Annual Conference of JSAI(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01243_jcsproc_239_0_239_228",
+   "status": "cleared_surgical",
+   "detail": "journal=日本作物学会講演会要旨集(jstage_code); journal_en=Abstracts of Meeting of the CSSJ(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01272_jsapmeeting_2016.2_0_2016.2_1586",
+   "status": "cleared_surgical",
+   "detail": "journal=応用物理学会学術講演会講演予稿集(jstage_code); journal_en=JSAP Annual Meetings Extended Abstracts(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01300_shasetaikai_2017.3_0_2017.3_181",
+   "status": "cleared_surgical",
+   "detail": "journal=空気調和・衛生工学会大会　学術講演論文集(jstage_code); journal_en=Techinical Papers of Annual Meeting the Society of Heating,Air-conditioning and Sanitary Engineers of Japan(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01516_ekitou_2023_0_2023_2AS9",
+   "status": "cleared_surgical",
+   "detail": "journal=日本液晶学会討論会講演予稿集(jstage_code); journal_en=Proceedings of Japanese Liquid Crystal Society Annual meeting(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01520_mes_24_0_24_251",
+   "status": "cleared_surgical",
+   "detail": "journal_en=Proceedings of Microelectronics Symposium(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01529_mes_30_0_30_107",
+   "status": "cleared_surgical",
+   "detail": "journal_en=Proceedings of Microelectronics Symposium(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01540_shasetaikai_2018.10_0_2018.10_125",
+   "status": "cleared_surgical",
+   "detail": "journal=空気調和・衛生工学会大会　学術講演論文集(jstage_code); journal_en=Techinical Papers of Annual Meeting the Society of Heating,Air-conditioning and Sanitary Engineers of Japan(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01674_geosocabst_2011_0_2011_0_113",
+   "status": "cleared_surgical",
+   "detail": "journal_en=Annual Meeting of the Geological Society of Japan(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01679_pjsai_JSAI2025_0_JSAI2025_1B3OS41a04",
+   "status": "cleared_surgical",
+   "detail": "journal=人工知能学会全国大会論文集(jstage_code); journal_en=Proceedings of the Annual Conference of JSAI(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "01722_jsmeicone_2011.19_0_2011.19__ICONE1943_19",
+   "status": "cleared_surgical",
+   "detail": "journal=Proceedings of the ... International Conference on Nuclear Engineering. Book of abstracts : ICONE(jstage_code); journal_en=The Proceedings of the International Conference on Nuclear Engineering (ICONE)(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02088_jsapmeeting_2018.1_0_2018.1_1762",
+   "status": "cleared_surgical",
+   "detail": "journal=応用物理学会学術講演会講演予稿集(jstage_code); journal_en=JSAP Annual Meetings Extended Abstracts(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02119_jsmekansai_2015.90_0_2015.90_199",
+   "status": "cleared_surgical",
+   "detail": "journal=関西支部講演会講演論文集(jstage_code); journal_en=The Proceedings of Conference of Kansai Branch(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02141_toxpt_52.1_0_52.1_S18-4",
+   "status": "cleared_surgical",
+   "detail": "journal_en=Annual Meeting of the Japanese Society of Toxicology(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02220_fss_29_0_29_95",
+   "status": "cleared_surgical",
+   "detail": "journal=日本知能情報ファジィ学会 ファジィ システム シンポジウム 講演論文集(jstage_code); journal_en=Proceedings of the Fuzzy System Symposium(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02228_jpsgaiyo_57.2.3_0_57.2.3_516_3",
    "status": "cleared_surgical",
    "detail": "journal=日本物理学会講演概要集(jstage_code); journal_en=Meeting Abstracts of the Physical Society of Japan(jstage_code)"
   },
   {
    "zone": "A",
-   "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+   "doc": "02268_jsapmeeting_2010.1_0_2010.1_2562",
    "status": "cleared_surgical",
-   "detail": "journal=機素潤滑設計部門講演会講演論文集(jstage_code); journal_en=The Proceedings of the Machine Design and Tribology Division meeting in JSME(jstage_code)"
+   "detail": "journal=応用物理学会学術講演会講演予稿集(jstage_code); journal_en=JSAP Annual Meetings Extended Abstracts(jstage_code)"
   },
   {
    "zone": "A",
-   "doc": "02099_jsmemm_2015_0_2015__OS1429-36",
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
    "status": "cleared_surgical",
-   "detail": "journal_en=The Proceedings of the Materials and Mechanics Conference(jstage_code)"
+   "detail": "journal=人工知能学会全国大会論文集(jstage_code); journal_en=Proceedings of the Annual Conference of JSAI(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02405_pscjspe_2008A_0_2008A_0_51",
+   "status": "cleared_surgical",
+   "detail": "journal=精密工学会学術講演会講演論文集(jstage_code); journal_en=Proceedings of JSPE Semestrial Meeting(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02835_jsmermd_2003_0_2003_67_6",
+   "status": "cleared_surgical",
+   "detail": "journal=ロボティクス・メカトロニクス講演会講演概要集(jstage_code); journal_en=The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00303_fss_32_0_32_495",
+   "status": "cleared_surgical",
+   "detail": "journal=日本知能情報ファジィ学会 ファジィ システム シンポジウム 講演論文集(jstage_code); journal_en=Proceedings of the Fuzzy System Symposium(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00349_jsmetokai_2002.51_0_2002.51_201",
+   "status": "cleared_surgical",
+   "detail": "journal=東海支部総会講演会講演論文集(jstage_code); journal_en=The Proceedings of Conference of Tokai Branch(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00398_jsmekansai_2016.91_0_2016.91_246",
+   "status": "cleared_surgical",
+   "detail": "journal=関西支部講演会講演論文集(jstage_code); journal_en=The Proceedings of Conference of Kansai Branch(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00423_pscjspe_2023A_0_2023A_288",
+   "status": "cleared_surgical",
+   "detail": "journal=精密工学会学術講演会講演論文集(jstage_code); journal_en=Proceedings of JSPE Semestrial Meeting(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00442_ekitou_2009_0_2009_0_173",
+   "status": "cleared_surgical",
+   "detail": "journal=日本液晶学会討論会講演予稿集(jstage_code); journal_en=Proceedings of Japanese Liquid Crystal Society Annual meeting(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00650_jsapmeeting_2012.1_0_2012.1_1804",
+   "status": "cleared_surgical",
+   "detail": "journal=応用物理学会学術講演会講演予稿集(jstage_code); journal_en=JSAP Annual Meetings Extended Abstracts(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00908_japannctam_65_0_65_207",
+   "status": "cleared_surgical",
+   "detail": "journal=理論応用力学講演会 講演論文集(jstage_code)"
   },
   {
    "zone": "B",
@@ -35,21 +209,93 @@
   },
   {
    "zone": "B",
-   "doc": "00997_kazekosymp_19_0_19_0_91",
+   "doc": "01098_pscjspe_2005S_0_2005S_0_386",
    "status": "cleared_surgical",
-   "detail": "journal_en=PROCEEDINGS OF NATIONAL SYMPOSIUM ON WIND ENGINEERING(jstage_code)"
+   "detail": "journal=精密工学会学術講演会講演論文集(jstage_code); journal_en=Proceedings of JSPE Semestrial Meeting(jstage_code)"
   },
   {
    "zone": "B",
-   "doc": "02662_kazekosymp_20_0_20_0_38",
+   "doc": "01356_jsmekansai_2015.90_0_2015.90_25",
    "status": "cleared_surgical",
-   "detail": "journal_en=PROCEEDINGS OF NATIONAL SYMPOSIUM ON WIND ENGINEERING(jstage_code)"
+   "detail": "journal=関西支部講演会講演論文集(jstage_code); journal_en=The Proceedings of Conference of Kansai Branch(jstage_code)"
   },
   {
    "zone": "B",
-   "doc": "02672_pacjpa_74_0_74_2AM059",
+   "doc": "01359_shasetaikai_2014.4_0_2014.4_45",
    "status": "cleared_surgical",
-   "detail": "journal=日本心理学会大会発表論文集(jstage_code); journal_en=The Proceedings of the Annual Convention of the Japanese Psychological Association(jstage_code)"
+   "detail": "journal=空気調和・衛生工学会大会　学術講演論文集(jstage_code); journal_en=Techinical Papers of Annual Meeting the Society of Heating,Air-conditioning and Sanitary Engineers of Japan(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+   "status": "cleared_surgical",
+   "detail": "journal=空気調和・衛生工学会大会　学術講演論文集(jstage_code); journal_en=Techinical Papers of Annual Meeting the Society of Heating,Air-conditioning and Sanitary Engineers of Japan(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "01473_ekitou_2008_0_2008_0_37",
+   "status": "cleared_surgical",
+   "detail": "journal=日本液晶学会討論会講演予稿集(jstage_code); journal_en=Proceedings of Japanese Liquid Crystal Society Annual meeting(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "01485_pscjspe_2006S_0_2006S_0_511",
+   "status": "cleared_surgical",
+   "detail": "journal=精密工学会学術講演会講演論文集(jstage_code); journal_en=Proceedings of JSPE Semestrial Meeting(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "01948_jsmecmd_2010.23_0_2010.23_557",
+   "status": "cleared_surgical",
+   "detail": "journal=計算力学講演会講演論文集(jstage_code); journal_en=The Proceedings of The Computational Mechanics Conference(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "01962_jpsgaiyo_57.2.4_0_57.2.4_651_2",
+   "status": "cleared_surgical",
+   "detail": "journal=日本物理学会講演概要集(jstage_code); journal_en=Meeting Abstracts of the Physical Society of Japan(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02036_jsapmeeting_2010.2_0_2010.2_2249",
+   "status": "cleared_surgical",
+   "detail": "journal=応用物理学会学術講演会講演予稿集(jstage_code); journal_en=JSAP Annual Meetings Extended Abstracts(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02463_jsapmeeting_2014.1_0_2014.1_300",
+   "status": "cleared_surgical",
+   "detail": "journal=応用物理学会学術講演会講演予稿集(jstage_code); journal_en=JSAP Annual Meetings Extended Abstracts(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02567_jpssuppl_93_0_93_3-P-357",
+   "status": "cleared_surgical",
+   "detail": "journal=日本薬理学会年会要旨集(jstage_code); journal_en=Proceedings for Annual Meeting of The Japanese Pharmacological Society(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02611_jpsgaiyo_71.1_0_71.1_637",
+   "status": "cleared_surgical",
+   "detail": "journal=日本物理学会講演概要集(jstage_code); journal_en=Meeting Abstracts of the Physical Society of Japan(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02755_ekitou_2007_0_2007_0_101",
+   "status": "cleared_surgical",
+   "detail": "journal=日本液晶学会討論会講演予稿集(jstage_code); journal_en=Proceedings of Japanese Liquid Crystal Society Annual meeting(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02756_scej_2006f_0_2006f_0_75",
+   "status": "cleared_surgical",
+   "detail": "journal=化学工学会　研究発表講演要旨集(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02815_jaweam_2003_0_2003_0_50",
+   "status": "cleared_surgical",
+   "detail": "journal_en=Summaries to Technical Papers of Annual Meeting, Japan Association for Wind Engineering(jstage_code)"
   }
  ]
 }
