@@ -2444,3 +2444,75 @@ class BodyStartTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AbsGateTest(unittest.TestCase):
+    """T-20261202-JP-ABS-PRECISION 路线 A：摘要位置闸门。
+
+    没有结构证据就不写（宁空勿错）；标签是正证据；紧贴章节标题之上是强负证据。
+    每条用例都对着实测文档(编号写在注释里)。
+    """
+
+    def _page(self, blocks):
+        return {"doc": "d", "page": 0, "w": 1200, "h": 1700, "in_ref": False,
+                "unified": [{"uid": "u0_%d" % i, "page": 1,
+                             "box": [60, y, 1100, y + h], "type": ty, "main_text": tx}
+                            for i, (ty, y, h, tx) in enumerate(blocks)]}
+
+    def _gate(self, blocks, value_y, value, title=None, title_en=None):
+        from metapy import abs as A
+        return A.abstract_gate(self._page(blocks), value_y, value, title, title_en_text=title_en)
+
+    def test_label_above_keeps(self):
+        # 00046 形态：块上方有「要旨」
+        ok, why = self._gate([("Section-header", 100, 30, u"表題"),
+                              ("Text", 200, 30, u"要旨"),
+                              ("Text", 300, 200, u"本研究では…")], 300, u"本研究では…")
+        self.assertTrue(ok, why)
+
+    def test_section_head_above_clears(self):
+        # 00034 形态：摘要位是「2.1 各軸の動作」下面的正文
+        ok, why = self._gate([("Section-header", 100, 30, u"表題"),
+                              ("Section-header", 400, 30, u"2. テーパーン加工時の各軸動作"),
+                              ("Text", 450, 300, u"本研究では X,Y,Z 軸の…")], 450,
+                             u"本研究では X,Y,Z 軸の…")
+        self.assertFalse(ok)
+        self.assertIn(u"段中", why)
+
+    def test_section_head_but_body_head_below_keeps(self):
+        # 摘要上方只是版面栏目名，正文节头在下方 → 仍在摘要位
+        ok, why = self._gate([("Section-header", 100, 30, u"特集 農業農村工学の歩み"),
+                              ("Text", 200, 300, u"独立行政法人水資源機構は…"),
+                              ("Section-header", 600, 30, u"I. は じ め に"),
+                              ("Text", 650, 300, u"本文…")], 200, u"独立行政法人水資源機構は…")
+        self.assertTrue(ok, why)
+
+    def test_english_title_block_is_not_a_section_head(self):
+        # 00619 形态：英文题名压在摘要上方，不能当章节标题
+        ok, why = self._gate([("Section-header", 100, 30, u"(独)水資源機構の最近20年間の事業展開"),
+                              ("Section-header", 200, 30, u"Japan Water Agency's Last 20-year"),
+                              ("Text", 300, 300, u"独立行政法人水資源機構は…")], 300,
+                             u"独立行政法人水資源機構は…",
+                             title=u"(独)水資源機構の最近20年間の事業展開と今後の方向",
+                             title_en=u"Japan Water Agency's Last 20-year")
+        self.assertTrue(ok, why)
+
+    def test_too_long_clears(self):
+        ok, why = self._gate([("Section-header", 100, 30, u"表題")], 200, u"あ" * 4001)
+        self.assertFalse(ok)
+        self.assertIn(u"超长", why)
+
+    def test_note_form_clears(self):
+        for s in (u"書評：社会心理学の新刊", u"[1] 香取真理, 種村秀紀著「ランダム行列」",
+                  "All correspondence concerning manuscripts should be sent"):
+            ok, why = self._gate([("Section-header", 100, 30, u"表題")], 200, s)
+            self.assertFalse(ok, s)
+
+    def test_section_tag_clears_but_struct_tag_keeps(self):
+        # 【試料作製】是节内标签；【目的】是摘要结构标签
+        ok, _ = self._gate([("Section-header", 100, 30, u"表題")], 200,
+                           u"【試料作製】試料作製装置は…")
+        self.assertFalse(ok)
+        ok2, _ = self._gate([("Section-header", 100, 30, u"表題")], 200,
+                            u"【目的】本研究の目的は…")
+        self.assertTrue(ok2)

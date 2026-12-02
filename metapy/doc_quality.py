@@ -1036,6 +1036,14 @@ def repair_metadata(meta, doc_dir):
     if not _value(out.get("journal")):
         flags.add("journal_missing")
 
+    # 2026-12-02[T-20261202-JP-ABS-PRECISION] 摘要空值打标: 路线 A 允许「无结构证据就留空」,
+    # 留空必须可被下游识别(入库门禁/评审工具按 flag 分流), 不能与「还没跑」混为一谈。
+    if not _value(out.get("abstract")) and not _value(out.get("abstract_en")):
+        flags.add("abstract_missing")
+    elif not _value(out.get("abstract")):
+        # 只有英文摘要: 日文侧如实留空, 英文侧照旧进 abstract_en
+        flags.add("abstract_en_only")
+
     refs = out.get("references") or []
     if refs:
         if any((not r.get("source")) or (not r.get("pages")) for r in refs

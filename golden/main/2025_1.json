@@ -3111,12 +3111,14 @@
    "document_type": "article",
    "is_single_article": true,
    "flags": [
+    "abstract_en_only",
     "abstract_from_en",
     "references_incomplete"
    ],
    "checked": true
   },
   "quality_flags": [
+   "abstract_en_only",
    "abstract_from_en",
    "references_incomplete"
   ],
@@ -3128,5 +3130,7 @@
    "スタッキング処理",
    "群列ボーリング掘削調査"
   ]
- }
+ },
+ "patched_at": "2026-12-02 09:39",
+ "patch_note": "T-20261202-JP-ABS-PRECISION: 摘要结构闸门(路线 A)。abstract_en_only=只有英文摘要的标记; 00619 的 abstract 实为「I. はじめに」下的正文首段，按新口径清空。"
 }

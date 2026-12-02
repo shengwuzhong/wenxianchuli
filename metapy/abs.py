@@ -179,12 +179,135 @@ def _collect_jp_inline(pdata, pages, blk, li):
     return "\n".join(x for x in lines if x).strip(), uids
 
 
-def _collect_jp_headingless(pdata, pages, title_block):
+# ---------------------------------------------------------------------------
+# 2026-12-02[T-20261202-JP-ABS-PRECISION] 摘要「位置取证」闸门（路线 A：精度优先）
+#
+# 背景：295 篇冻结 gold 里 53 个 FP，绝大多数是「正文首段」被当摘要——无标签、无节头，
+# 提取器只要见到标题下方的第一段日文长文就收。路线 A 的口径是：**没有结构证据就不写**，
+# 宁可留空并记 abstract_missing，也不就近抓正文/参考文献/图注。
+#
+# 判据按强弱（任一命中即否决；标签与关键词行是正证据，先放行）：
+#   G1 超长     —— >4000 字不是摘要（01588 实证 8630 字，整段正文）
+#   G2 记事/文献 —— 书评·会告·議事·抄録集·投稿案内 等公文句式，或文献条目起头（00845 实证）
+#   G3 段中     —— 块紧贴**章节标题**之上（≤300px）且无摘要标签：这段属于那一节（00034 实证：
+#                  被当成摘要的段落其实在「2.1 各軸の動作」下面）
+#   G4 段中起句 —— 以助词开头（を/に/が/は/で/と/へ/も/の/や/ば），是上一句的续写，
+#                  不是段首（01048「摘されているが」/02025「荷駆動部から」实证）
+#
+# 例外：摘要标签（要旨/概要/抄録/梗概/Abstract/SUMMARY）本身是正证据，命中即放行；
+#       「講演番号」(22aTQ-3) 与学会名行不是章节标题，不计入 G3。
+# ---------------------------------------------------------------------------
+_ABS_TOO_LONG = 4000
+_ABS_BOILER = re.compile(
+    u"^(?:On behalf of|All correspondence|INFORMATION|Erratum|Corrigendum|Notice about|"
+    u"New Books|Books Received|本号の|編集後記|訂正)", re.I)
+_ABS_NOTE_FORM = re.compile(
+    u"書評|新刊|会告|お知らせ|議事|総会|募集|公募|受賞|挨拶|抄録集|大会案内|学会賞|"
+    u"研究奨励|シンポジウムのご案内|編集後記|追悼|文献紹介")
+_ABS_REF_LIKE = re.compile(
+    u"^(?:[A-Z][A-Za-z\\-']+,\\s*[A-Z]\\.|\\[\\d+\\]|\\d+\\.\\s*[A-Z][a-z]+,\\s*[A-Z]|"
+    u"[A-Z][a-z]+\\s+et\\s+al\\.)|et\\s+al\\.,\\s*(?:19|20)\\d\\d")
+_ABS_PARTICLE = re.compile(u"^[をにがはでとへものやば]")
+_ABS_TALK_NO = re.compile(u"^\\d{1,2}[a-zA-Z]{1,3}\\d?\\s*[-–—]\\s*\\d|^[A-Z]\\d{1,2}[-–]")
+_ABS_SOCIETY = re.compile(u"学会$|協会$|The .*Society|Japan Society")
+_ABS_DOC_TAG = re.compile(u"^(?:論\\s*文|報\\s*文|研\\s*究|記\\s*事|総\\s*説|展\\s*望|資\\s*料|抄\\s*録|"
+                          u"Article|Paper|Review|Report|ORIGINAL|Original|Article type)")
+_ABS_HEAD_MAX_GAP = 300.0    # 块顶与上一节头底边的最大距离(px)
+# 【目的】【背景】这类是摘要内部结构标签，不算「节内标签」；其余【…】起头的段落是章节内容
+_ABS_STRUCT_TAG = re.compile(u"^【[^】]{0,20}?(?:目\\s*的|背\\s*景|方\\s*法|対\\s*象|結\\s*果|考\\s*察|"
+                             u"結\\s*論|は\\s*じ\\s*め|緒\\s*言|概\\s*要|要\\s*旨|抄\\s*録|ま\\s*と\\s*め)")
+_ABS_SECTION_TAG = re.compile(u"^【[^】]{1,10}】")
+# 文末节头（用于「段中但下方有正文节头」的豁免）
+_ABS_BODY_HEAD = re.compile(
+    u"^(?:[1１ⅠⅡⅢⅣⅤIVX]+[\\.．、\\s]|は\\s*じ\\s*め\\s*に|緒\\s*言|序\\s*論|背\\s*景|目\\s*的|"
+    u"方\\s*法|結\\s*果|考\\s*察|結\\s*論|ま\\s*と\\s*め|INTRODUCTION|Introduction|BACKGROUND|"
+    u"METHODS?|RESULTS?|CONCLUSIONS?)")
+
+
+def _abs_label_line(s):
+    """摘要标签行（含「要旨：」这种带冒号的写法）。"""
+    t = re.sub(u"[:：\\s]+$", "", (s or "").strip())
+    return bool(JP_ABS_HEAD.match(t) or ABS_HEAD_EN.match(t) or JP_ABS_INLINE.match(s or ""))
+
+
+def abstract_gate(j0, y, value, title_text=None, label=False, title_en_text=None):
+    """摘要候选块的结构闸门。返回 (ok, reason)。
+
+    j0: 首页 unified JSON; y: 候选块顶边; value: 候选文本; title_text: 题名(用于排除标题块)。
+    label=True 表示该块上方已有摘要标签 → 直接放行（标签是正证据）。
+    """
+    v = (value or "").strip()
+    if not v:
+        return False, "空文本"
+    if len(v) > _ABS_TOO_LONG:
+        return False, "超长(%d 字 >%d)" % (len(v), _ABS_TOO_LONG)
+    head = v[:60]
+    if _ABS_BOILER.match(head) or _ABS_NOTE_FORM.search(head) or _ABS_REF_LIKE.match(v.lstrip()[:60]):
+        return False, "记事/文献表形态"
+    # (2026-12-02) 「以助词起句」这条已撤: 日文平假名词首与助词不可机械区分
+    # ("がんは特有の代謝…" 被当成 "が" 起句, 9_1 真摘要被误清), 只保留下面更强的证据。
+    if not label and _ABS_SECTION_TAG.match(v) and not _ABS_STRUCT_TAG.match(v):
+        return False, "节内标签起头(%s)" % v[:8]
+    if label:
+        return True, "摘要标签"
+    # G3: 紧贴章节标题之上且无标签
+    blocks = sorted([b for b in j0.get("unified") or [] if (b.get("main_text") or "").strip()],
+                    key=lambda b: (b["box"][1], b["box"][0]))
+    # 先单独扫一遍标签行：标签可能是 Text 块（"要旨" 常与正文同块），
+    # 混在下面「只看 Section-header」的循环里会漏判，把有标签的摘要误清（回刷实测 717 篇）。
+    for b in blocks:
+        if b["box"][1] >= y - 2:
+            continue
+        for ln in (b.get("main_text") or "").split("\n"):
+            if _abs_label_line(ln.strip()):
+                return True, "摘要标签(上方)"
+    tfold = re.sub(u"[\\s\u3000]", "", str(title_text or "")).lower()
+    tefold = re.sub(u"[\\s\u3000]", "", str(title_en_text or "")).lower()
+    for b in blocks:
+        if b["box"][1] >= y - 2:
+            continue
+        first = (b["main_text"] or "").split("\n")[0].strip()
+        if not first or b.get("type") != "Section-header":
+            continue
+        if _abs_label_line(first):
+            return True, "摘要标签(上方)"
+        if _ABS_TALK_NO.match(first) or _ABS_SOCIETY.search(first) or len(first) < 3:
+            continue
+        f = re.sub(u"[\\s\u3000]", "", first).lower()
+        if tfold and len(tfold) >= 6 and (f[:10] in tfold or tfold[:10] in f):
+            continue
+        # 英文题名块也不是章节标题(00619 实证: "Japan Water Agency's Last 20-year…" 压在摘要上方)
+        if tefold and len(tefold) >= 6 and (f[:10] in tefold or tefold[:10] in f):
+            continue
+        if _ABS_DOC_TAG.match(first):
+            continue
+        if y - b["box"][3] <= _ABS_HEAD_MAX_GAP:
+            # 上面紧贴的就是**正文节头**（I. はじめに / 1. 緒言 …）→ 铁定是正文，不给豁免
+            # （00619 实证：豁免会让「I. はじめに」下面的段落又被当摘要）
+            if _ABS_BODY_HEAD.match(first):
+                return False, "段中(紧贴正文节头「%s」之上)" % first[:16]
+            # 但若这块**下方**还有正文节头，说明它仍在「摘要位」（节头只是版面栏目名/特集名），
+            # 不算段中（实测：加这条豁免后 TP 93→112，只多留 2 个 FP）。
+            for o in blocks:
+                if o["box"][1] <= y + 2 or o.get("type") != "Section-header":
+                    continue
+                ot = (o.get("main_text") or "").strip()
+                if _ABS_BODY_HEAD.match(ot) and not _ABS_DOC_TAG.match(ot) and len(ot) < 40:
+                    return True, "段中但下方有正文节头"
+            return False, "段中(紧贴节头「%s」之上)" % first[:16]
+    return True, "无否决证据"
+
+
+def _collect_jp_headingless(pdata, pages, title_block, rejects=None, doc_dir=None):
     """日文无头摘要(2026-11-12 T-20261112-WB-ABS): 无独立「要旨」头、无内联「要旨：」时,
     在标题/作者/机构区之后取首页首个「日文正文长段」作为摘要(5_55 序言式摘要形态)。
 
     判定信号: 块为 Text 型、日文比例高、折叠长度达标、位于标题块下方、且未到 Keywords/正文节头。
     返回 (txt, uids, head_u)。无法判定返回 (None, [], None)。值来自原文切片, 不改写。
+
+    2026-12-02[T-20261202-JP-ABS-PRECISION] **精度优先闸门**: 无标签 ≠ 摘要。候选块还要过
+    `abstract_gate()` —— 紧贴章节标题之上(段中)、以助词起句(段中起句)、记事/文献表/超长形态
+    一律否决, 继续找下一块; 全部否决则返回空(由调用方写 `abstract_missing`)。
     """
     j0 = pdata[0]
     H = j0["h"]
@@ -246,8 +369,29 @@ def _collect_jp_headingless(pdata, pages, title_block):
                     break
                 lines.append(s)
             txt = "\n".join(lines).strip()
-            if txt:
-                return txt, [u["uid"]], u
+            if not txt:
+                continue
+            # 英文题名块也要排除（"Japan Water Agency's Last 20-year…" 压在摘要上方，
+            # 00619 实证），title_en 只在 metadata 里有，且此处 meta 尚未读入 → 单独取一次。
+            _ten = None
+            try:
+                _pf = os.path.join(doc_dir or "", "metadata.json")
+                if _pf and os.path.exists(_pf):
+                    _tm = json.load(io.open(_pf, encoding="utf-8")).get("title_en")
+                    _ten = _tm.get("value") if isinstance(_tm, dict) else _tm
+            except (OSError, ValueError):
+                _ten = None
+            _ok, _why = abstract_gate(
+                j0, u["box"][1], txt,
+                (title_block or {}).get("main_text") if title_block else None,
+                title_en_text=_ten)
+            if not _ok:
+                if rejects is not None:
+                    rejects.append("%s:%s" % (u["uid"], _why))
+                # 候选按 y 升序扫, 第一块被判「段中」说明已经进正文了, 后面的块更不可能是摘要
+                # （00619 实证: 拒掉正文首段后又抓了下一段, 反而更错）→ 直接收手。
+                return None, [], None
+            return txt, [u["uid"]], u
     return None, [], None
 
 
@@ -390,14 +534,32 @@ def abstract_doc(doc, out_root):
                                 (u["main_text"] or "").strip()):
                             title_block = u
                             break
-                txt, uids, head_u = _collect_jp_headingless(pdata, pages, title_block)
+                _rej = []
+                # meta 在下方才读入(666 行), 这里单独取一次 title_en 供标题块排除
+                _ten = None
+                try:
+                    _pf = os.path.join(doc_dir, "metadata.json")
+                    if os.path.exists(_pf):
+                        _tm = json.load(io.open(_pf, encoding="utf-8")).get("title_en")
+                        _ten = _tm.get("value") if isinstance(_tm, dict) else _tm
+                except (OSError, ValueError):
+                    _ten = None
+                txt, uids, head_u = _collect_jp_headingless(pdata, pages, title_block, _rej,
+                                                          doc_dir)
                 if txt:
                     res["abstract"] = {"value": txt, "page": 1, "box": head_u["box"],
                                        "confidence": {"level": "mid",
                                                       "basis": "无头首段(序言式摘要, 标题/作者后取至Keywords)",
                                                       "source": "regex", "uid_head": head_u["uid"]}}
                 else:
-                    res["abstract"] = {"value": None, "confidence": _conf(None, [])}
+                    # 2026-12-02[T-20261202-JP-ABS-PRECISION] 无标签时不再就近抓正文:
+                    # 候选全被闸门否决就留空, basis 写清每一块为什么被否决(验收要求逐篇留痕)。
+                    res["abstract"] = {
+                        "value": None,
+                        "confidence": {"level": "low", "source": "regex",
+                                       "basis": ("无摘要: 无标签且无结构证据"
+                                                 + ("（否决 %s）" % "；".join(_rej[:3]) if _rej else ""))},
+                    }
             else:
                 res["abstract"] = {"value": None, "confidence": _conf(None, [])}
     # —— 英摘要: 首页 → 全文档倒序检索(英文摘要可能位于文末参考文献区之后/之内——

@@ -102,34 +102,12 @@
    "(独)水資源機構水路事業部設計課"
   ],
   "abstract": {
-   "value": "独立行政法人水資源機構（以下，「機構」という）は，水資源開発公団を母体として設立された独立行政法人であり，水資源開発水系として指定されている7水系（利根川，荒川，豊川，木曽川，淀川，吉野川，筑後川）において，「安全で良質な水の安定供給」を図るため，建設業務および管理業務を行っている。機構は，農業用水だけでなく水道用水，工業用水等の供給や，複数県にまたがる事業を担っていることが特徴である。本報では，機構の直近20年の歩みを紹介する。",
-   "page": 1,
-   "box": [
-    117.8,
-    491.9,
-    604.4,
-    768.8
-   ],
+   "value": null,
    "confidence": {
-    "level": "mid",
+    "level": "low",
     "source": "regex",
-    "uid_head": "u0_8"
-   },
-   "normalized": "独立行政法人水資源機構(以下,「機構」という)は,水資源開発公団を母体として設立された独立行政法人であり,水資源開発水系として指定されている7水系(利根川,荒川,豊川,木曽川,淀川,吉野川,筑後川)において,「安全で良質な水の安定供給」を図るため,建設業務および管理業務を行っている。機構は,農業用水だけでなく水道用水,工業用水等の供給や,複数県にまたがる事業を担っていることが特徴である。本報では,機構の直近20年の歩みを紹介する。",
-   "normalized_map": [
-    {
-     "raw_span": [
-      0,
-      217
-     ],
-     "norm_span": [
-      0,
-      217
-     ],
-     "protected": false,
-     "kind": "text"
-    }
-   ]
+    "uid_head": null
+   }
   },
   "abstract_en": {
    "value": null,
@@ -284,6 +262,7 @@
   "document_type": "article",
   "is_single_article": true,
   "quality_flags": [
+   "abstract_missing",
    "authors_from_raw"
   ],
   "quality": {
@@ -291,6 +270,7 @@
    "document_type": "article",
    "is_single_article": true,
    "flags": [
+    "abstract_missing",
     "authors_from_raw"
    ],
    "checked": true
@@ -303,6 +283,6 @@
  },
  "rebased_at": "2026-11-30",
  "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,keywords_normalized ｜ T-20261130-JNAME-FIX: journal/volume/issue 重冻结(issue.py 第N巻/第N号 与 会期日期清洗); body/funding/software/datasets 的 schema 漂移另计",
- "patched_at": "2026-12-01 17:41",
- "patch_note": "T-20261202-JP-AFFIL-RECALL: 机构补齐(<sup>＊</sup>标记的脚注机构行) —— 该篇原文 3 个单位此前全空"
+ "patched_at": "2026-12-02 09:39",
+ "patch_note": "T-20261202-JP-ABS-PRECISION: 摘要结构闸门(路线 A)。abstract_en_only=只有英文摘要的标记; 00619 的 abstract 实为「I. はじめに」下的正文首段，按新口径清空。"
 }
