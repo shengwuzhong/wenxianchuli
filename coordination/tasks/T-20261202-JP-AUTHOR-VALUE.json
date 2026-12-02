@@ -1,0 +1,43 @@
+{
+ "id": "T-20261202-JP-AUTHOR-VALUE",
+ "title": "作者值级: 44.7% -> >=60%(姓名形态/顺序/分隔/拉丁拆分), P/R 不降",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [],
+ "allowed_files": [
+  "metapy/front.py",
+  "metapy/common.py",
+  "test_front_roles.py",
+  "golden/main/",
+  "coordination/eval/",
+  "coordination/tasks/T-20261202-JP-AUTHOR-VALUE/",
+  "coordination/audit/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261202-JP-AUTHOR-VALUE",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "先分桶: 对作者 229 个 TP 逐条对比 gold vs pred, 分六类: 缺失/多出、顺序、分隔符(全角空格/中点/逗号)、拉丁拆分(名/姓)、gold 含机构或上标、姓名写法差异",
+  "按桶修: 姓名顺序与 gold 规范统一; 拉丁姓名不拆; 去作者上标与机构括注; 分隔符归一; 不改召回逻辑",
+  "验收: 作者 value-strict 44.7% -> >=60%; P/R 各降 <=1pp(基线 P99.1/R82.8)",
+  "若实测有上限(<60%), 交分桶与上限证据, 不得靠改指标冲数",
+  "golden 15/15; unittest 全绿; 20 篇人工抽检; 回刷按 §5.1(备份+MANIFEST+RESTORE+审计)"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-02T16:45:00+08:00",
+ "updated_at": "2026-12-02T16:45:00+08:00",
+ "notes": "当前 P99.1/R82.8 都很高, 值级只有 44.7% —— 问题在姓名串形态, 不在找不找得到。"
+}
