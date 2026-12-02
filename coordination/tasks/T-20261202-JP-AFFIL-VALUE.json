@@ -3,7 +3,7 @@
  "title": "机构值级: 36.0% -> >=55%(地址/括号/多机构/顺序), P/R 不降",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "claimed",
+ "status": "review",
  "depends_on": [
   "T-20261202-JP-AUTHOR-VALUE"
  ],
@@ -40,6 +40,16 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-02T16:45:00+08:00",
- "updated_at": "2026-12-02T16:45:00+08:00",
- "notes": "机构召回 85.7 已较好, 值级 36.0 卡在地址/注解/多机构合并。与 AUTHOR-VALUE 共用 front.py, 故串行。"
+ "updated_at": "2026-12-02T17:22:00+08:00",
+ "notes": "机构召回 85.7 已较好, 值级 36.0 卡在地址/注解/多机构合并。与 AUTHOR-VALUE 共用 front.py, 故串行。",
+ "result": {
+  "value_strict": "36.0% -> 37.3% (85/228) — 未达 55%, 附上限证据",
+  "ceiling": "删除可修 25/146 -> 天花板 46.9%; 102 篇属「缺内容/取错行」",
+  "P": "98.3% -> 98.3%",
+  "R": "85.7% -> 85.7%",
+  "golden": "15/15",
+  "unittest": "550 OK (skip 33)",
+  "backfill": "163 篇, 幂等, MANIFEST+RESTORE 落主库",
+  "suggest": "另开 source-level 卡(机构取行) + 金标口径复核"
+ }
 }

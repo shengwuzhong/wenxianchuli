@@ -584,6 +584,85 @@ def has_jp_role_mark(s):
     return bool(_AFFIL_JP_MARK.search(s or ""))
 
 
+# ---- 机构条目「本体」判定 / 同义英译截断 (2026-12-02 T-20261202-JP-AFFIL-VALUE) ----
+# 值级只有 36%: 金标记的是「原文那一行的机构串」, 而 pred 里混着两种东西 ——
+#   ①「日文机构 + 同义英译」粘成的一条('東京農工大学 Tokyo University of Agriculture and
+#     Technology', 00141 实证); ② 压根不是机构的条(纯人名行/正文句/「論文別刷請求先」)。
+# 只做这两件事。**不按「有没有机构词」剔条目**: 实测那样会连 'CEAサクレー'、'レフライト'
+# (无大学/センター后缀的真机构)一起删掉, 那是拿真实数据换指标。
+_AFFIL_UNIT_HEAD = re.compile(
+    u"大学|大学院|研究科|研究院|研究所|研究センター|研究部門|研究施設|学部|学科|学系|学域|"
+    u"学校|高等専門学校|高専|専攻|課程|センター|機構|株式会社|有限会社|会社|事業所|事業部|"
+    u"工場|病院|クリニック|医院|財団|法人|協会|学会|研究室|施設|実験所|部門|部|課|室|局|庁|"
+    u"省|署|校|園|館|所|院|グループ|ユニット|チーム|ラボ|ミュージアム|美術館|図書館|博物館|"
+    u"資料館|事務所|ジャパン|銀行|新聞社|放送|鉄道|電機|製作所|工業|研究会|科|大[理工程医]|"
+    u"대학교|대학원|대학|학과|학부|연구소|연구원|병원|박물관|학회|학교|센터|기업체|"
+    u"University|Univ\\.?|College|Institute|Laborator|Department|Dept|Faculty|School|Center|"
+    u"Centre|Hospital|Corporation|Corp|Inc|Ltd|Co\\.|Agency|Organization|Foundation|Academy|"
+    u"Group|JASRI|RIKEN|NIMS|AIST|JAXA|NICT|SPring", re.I)
+# 纯人名行: 'Yusuke TAKAHASHI, Takashi NAKAZAWA'(00052 实证, 是人不是机构)
+_AFFIL_NAME_ROW = re.compile(
+    u"^(?:[A-Z][A-Za-z'\\-]+(?:\\s+[A-Z][A-Za-z'\\-]+)?)"
+    u"(?:\\s*[,，、]\\s*[A-Z][A-Za-z'\\-]+(?:\\s+[A-Z][A-Za-z'\\-]+)?)+$")
+# 前导人名/职称 + 逗号
+_AFFIL_LEAD_PERSON = re.compile(
+    u"^(?:[A-Z][a-z]+\\s+[A-Z][A-Za-z'\\-]+|Professor Emeritus|Associate Professor|"
+    u"Assistant Professor|Professor|Dr\\.?)\\s*[,，]\\s*")
+# 别刷请求先/联络方式标签: 整条都不是机构
+_AFFIL_LABEL_ROW = re.compile(u"^(?:論文別刷請求先|別刷請求先|著者連絡先|連絡先|©|\\.)\s*[:：]?")
+
+
+def is_affil_noise(s):
+    """整条明显不是机构: 纯标点 / 纯人名行 / 别刷请求先 / 长正文句。
+
+    只认这几类**强信号**, 不用「有没有机构词」判 —— 那会误删没有后缀的真机构名。
+    """
+    t = (s or "").strip()
+    if not t:
+        return True
+    if not re.search(u"[一-鿿々〆\u30a1-\u30fa가-힣A-Za-z]", t):
+        return True
+    # 纯人名行: 每段都像人名且**整条没有任何机构词**
+    # ('Shin-ichi TAKEHIRO, Kyoto University' 也是 2 段拉丁词, 但它是机构条)
+    if _AFFIL_NAME_ROW.match(t) and not _AFFIL_UNIT_HEAD.search(t):
+        return True
+    if _AFFIL_LABEL_ROW.match(t) and len(t) <= 12:
+        return True
+    if len(t) > 60 and re.search(u"[。．]", t):
+        return True
+    return False
+
+
+def affil_unit_body(s):
+    """日文/韩文机构后面粘着同义英译时只留本体; 英文机构不动。
+
+    '東京農工大学 Tokyo University of Agriculture and Technology' → '東京農工大学'
+    'Department of Chemistry, Faculty of …, The University of Tokushima' → 原样
+    (英文机构本身就是本体, 砍了会把 00054 这类英文金标对不上)
+    """
+    t = (s or "").strip()
+    if not t:
+        return t
+    # 前导「人名/职称 + 逗号」不是机构的一部分('Atsushi Yoshida, 南山大学国際教養学部' 00461;
+    # 'Professor, Tsukuba University of Technology' 00152)。只认拉丁形态, 日文人名不做猜测。
+    _m = _AFFIL_LEAD_PERSON.match(t)
+    # 前导两段若含机构词('Dental School, …' / 'Rehabilitation Department, …')就不是人名, 不能剥
+    if _m and not _AFFIL_UNIT_HEAD.search(_m.group(0)):
+        t = t[_m.end():].strip() or t
+    if not re.search(u"[一-鿿々〆가-힣]", t):
+        return t
+    m = re.search(u"[一-鿿々〆가-힣][)）]?\\s*[,，]?\\s*([A-Z][A-Za-z].{11,})$", t)
+    if m:
+        tail = m.group(1)
+        pre = t[:m.start(1)].strip(u" 　,，、・.。")
+        # 尾巴必须是**纯拉丁**的同义英译: 'IHI フォイトペーパーテクノロジー'(00570) 这种
+        # 公司名里的拉丁词不是英译, 砍了只剩 '株式会社'; 前缀也得自己是一个完整机构。
+        if not re.search(u"[一-鿿々〆\u3041-\u30fa가-힣]", tail) and re.search(u"[A-Za-z]{8,}", tail) \
+                and re.search(u"[一-鿿々〆가-힣]", pre) and _AFFIL_UNIT_HEAD.search(pre):
+            return pre
+    return t
+
+
 def is_fake_affiliation(s):
     """整条是否为混入的摘要/正文/参考文献(而非机构)。判据保守, 只认明显信号。"""
     s = (s or "").strip()
@@ -619,7 +698,10 @@ def clean_affiliations(affs):
         s = a if isinstance(a, str) else (
             (a.get("value") if isinstance(a, dict) else "") or str(a))
         s = clean_affiliation_text(s)
-        if not s or is_fake_affiliation(s):
+        # (2026-12-02 T-20261202-JP-AFFIL-VALUE) 只留本体: 砍同义英译尾巴;
+        # 连一个机构词都没有的条(纯人名行/正文句/别刷请求先)不是机构。
+        s = affil_unit_body(s)
+        if not s or is_affil_noise(s) or is_fake_affiliation(s):
             continue
         k = _fold(s)
         if s in out or (k and k in seen):

@@ -356,3 +356,50 @@ class AuthorEntryFilterTest(unittest.TestCase):
         # 00536: 'KANAZAWA, Yu' 是姓在前的单个作者, 旧逻辑拆成两条
         parsed = _parse_author_line(u"KANAZAWA, Yu", {}, {})
         self.assertEqual([x["name"] for x in parsed], [u"KANAZAWA, Yu"])
+
+
+class AffilUnitBodyTest(unittest.TestCase):
+    """机构条目只留本体(2026-12-02, T-20261202-JP-AFFIL-VALUE)。
+
+    金标记的是「原文那一行的机构串」, pred 常把同义英译/作者名/正文粘进来。
+    这里锁三件事: 砍英译、剥人名前缀、剔噪声条 —— 且**不许**动英文机构与真机构名。
+    """
+
+    def test_bilingual_tail_cut(self):
+        from metapy.common import affil_unit_body
+        self.assertEqual(
+            affil_unit_body(u"東京農工大学 Tokyo University of Agriculture and Technology"),
+            u"東京農工大学")                      # 00141
+        self.assertEqual(
+            affil_unit_body(u"高エネルギー加速器研究機構 KEK, High Energy Accelerator Research Organization"),
+            u"高エネルギー加速器研究機構")          # 01310
+
+    def test_company_name_with_latin_not_cut(self):
+        from metapy.common import affil_unit_body
+        # 00570: 公司名里的拉丁词不是英译, 砍了只剩 '株式会社'
+        s = u"株式会社 IHI フォイトペーパーテクノロジー"
+        self.assertEqual(affil_unit_body(s), s)
+        # 片假名在尾巴里 → 不是纯拉丁英译(02185 类形态)
+        s2 = u"東京医科大学教育 IR センター, Institutional Research Center, Tokyo Medical University"
+        self.assertEqual(affil_unit_body(s2), s2)
+
+    def test_english_affiliation_untouched(self):
+        from metapy.common import affil_unit_body
+        for s in (u"Department of Chemistry, Faculty of Science, The University of Tokyo",
+                  u"Dental School, University of Padova, Padova, Italy"):
+            self.assertEqual(affil_unit_body(s), s)
+
+    def test_leading_person_stripped(self):
+        from metapy.common import affil_unit_body
+        self.assertEqual(affil_unit_body(u"Atsushi Yoshida, 南山大学国際教養学部, Faculty of Global Liberal Studies, Nanzan University."),
+                         u"南山大学国際教養学部")        # 00461
+        self.assertEqual(affil_unit_body(u"Professor, Tsukuba University of Technology"),
+                         u"Tsukuba University of Technology")   # 00152
+
+    def test_noise_rows(self):
+        from metapy.common import is_affil_noise
+        for s in (u".", u"ー ー", u"論文別刷請求先", u"別刷請求先：",
+                  u"Yusuke TAKAHASHI, Takashi NAKAZAWA"):
+            self.assertTrue(is_affil_noise(s), s)
+        for s in (u"東京大学", u"CEAサクレー", u"レノボジャパン", u"Shin-ichi TAKEHIRO, Kyoto University"):
+            self.assertFalse(is_affil_noise(s), s)
