@@ -285,3 +285,74 @@ class AffilRecallFormsTest(unittest.TestCase):
              u"開発している。さまざまなバリエーションがあるが，ここではいくつか代表的な例を示す。"),
         ])
         self.assertEqual(self._run(), [])
+
+
+class AuthorEntryFilterTest(unittest.TestCase):
+    """作者条目闸门(2026-12-02, T-20261202-JP-AUTHOR-VALUE)。
+
+    值级只有 44.7% 的成因: P99.1/R82.8 说明作者找得到, 但串里混着关键词/正文/机构/地名碎片,
+    多一条整篇多重集就不等。每条用例都来自实测产物, doc 号标在注释里。
+    """
+
+    def test_role_prefix_stripped(self):
+        from metapy.front import filter_author_entries
+        # 00052 '非 高橋 有亮' 是日本机械学会的 非会員/正会員/学生会員 缩写
+        names = [x["name"] for x in filter_author_entries(
+            [{"name": u"非 高橋 有亮"}, {"name": u"正 山浦 弘"},
+             {"name": u"学 齊藤 正利"}, {"name": u"院長 野村良彦"}])]
+        self.assertEqual(names, [u"高橋 有亮", u"山浦 弘", u"齊藤 正利", u"野村良彦"])
+
+    def test_affiliation_fragment_dropped(self):
+        from metapy.front import _author_entry_clean
+        # 00048 '岡山大院自然/京大工院'、01279 '開発課/事業部'、01433 '消化器内科学'
+        for nm in (u"岡山大院自然", u"京大工院", u"開発課", u"事業部",
+                   u"保健医学講座", u"咽喉科学教室", u"慶応大医"):
+            self.assertEqual(_author_entry_clean(nm), "", nm)
+
+    def test_place_and_struct_words_dropped(self):
+        from metapy.front import _author_entry_clean
+        # 00054 'Japan/Sciencesystems/Co./Ltd'、00621 'Kyotanabe/Japan'、01727 'Setagaya-ku'
+        for nm in (u"Japan", u"Shanghai", u"P.R. China", u"Kyotanabe", u"Setagaya-ku",
+                   u"Ltd", u"Co.", u"Summary", u"Methods", u"Senior Members"):
+            self.assertEqual(_author_entry_clean(nm), "", nm)
+
+    def test_sentence_fragment_dropped(self):
+        from metapy.front import _author_entry_clean
+        # 00005 '本報告は'、00032 '屋久島は'、02180 '香港政府は'、01907 '解体し'
+        for nm in (u"本報告は", u"屋久島は", u"香港政府は", u"解体し", u"ー ー"):
+            self.assertEqual(_author_entry_clean(nm), "", nm)
+
+    def test_keyword_entries_dropped(self):
+        from metapy.front import filter_author_entries, collect_keyword_set
+        # 00539/00084: 作者区被扩到关键词行, 关键词词条单独成条
+        meta = {"keywords": [u"多糖類", u"嗜好性"], "keywords_auto": [u"テクスチャー"]}
+        kw = collect_keyword_set(meta)
+        got = filter_author_entries([{"name": u"森 友彦"}, {"name": u"多糖類"},
+                                     {"name": u"テクスチャー"}], kw)
+        self.assertEqual([x["name"] for x in got], [u"森 友彦"])
+
+    def test_keyword_line_tail_only(self):
+        from metapy.front import collect_keyword_set
+        # 00222 关键词行前面粘着作者行: 只取 'キーワード：' 之后的部分
+        meta = {"keywords_lines": [u"Masaki IWAFUNE （Kagoshima Univ.）キーワード：噴火警戒範囲，活火山"]}
+        kw = collect_keyword_set(meta)
+        self.assertIn(u"噴火警戒範囲", kw)
+        self.assertNotIn(u"masakiiwafune", kw)
+
+    def test_never_empty_the_list(self):
+        from metapy.front import filter_author_entries
+        # 00139 'Meguro/Japan' / 00881 'Mahasarakham/Thailand': 整份都是碎片时保留原表,
+        # 清空会把「有候选」变成「没候选」, 伤召回口径而不改值级。
+        orig = [{"name": u"Meguro"}, {"name": u"Japan"}]
+        self.assertEqual(filter_author_entries(orig), orig)
+
+    def test_real_names_kept(self):
+        from metapy.front import _author_entry_clean
+        for n in (u"田中 淳", u"吉原敬嗣", u"KANAZAWA, Yu", u"Shoji IMAI",
+                  u"Apichaya Lilavanichakul", u"小 川 浩 昭"):
+            self.assertEqual(_author_entry_clean(n), n, n)
+
+    def test_comma_surname_first_single_author(self):
+        # 00536: 'KANAZAWA, Yu' 是姓在前的单个作者, 旧逻辑拆成两条
+        parsed = _parse_author_line(u"KANAZAWA, Yu", {}, {})
+        self.assertEqual([x["name"] for x in parsed], [u"KANAZAWA, Yu"])

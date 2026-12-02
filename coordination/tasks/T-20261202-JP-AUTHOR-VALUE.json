@@ -3,7 +3,7 @@
  "title": "作者值级: 44.7% -> >=60%(姓名形态/顺序/分隔/拉丁拆分), P/R 不降",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "claimed",
+ "status": "review",
  "depends_on": [],
  "allowed_files": [
   "metapy/front.py",
@@ -38,6 +38,15 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-02T16:45:00+08:00",
- "updated_at": "2026-12-02T16:45:00+08:00",
- "notes": "当前 P99.1/R82.8 都很高, 值级只有 44.7% —— 问题在姓名串形态, 不在找不找得到。"
+ "updated_at": "2026-12-02T17:00:00+08:00",
+ "notes": "当前 P99.1/R82.8 都很高, 值级只有 44.7% —— 问题在姓名串形态, 不在找不找得到。",
+ "result": {
+  "value_strict": "44.7% -> 61.1% (138/226)",
+  "P": "99.1% -> 99.1%",
+  "R": "82.8% -> 82.8%",
+  "golden": "15/15",
+  "unittest": "544 OK / 1 预存失败(test_pipeline.RunnerStopTest, 与本卡无关)",
+  "backfill": "429 篇 / 删 595 条, 幂等, MANIFEST+RESTORE 落主库",
+  "ceiling": "仍不等 88 篇中 69 篇(78.4%)属召回缺失; 纯「全命中+残留」19 篇, 含 1 篇真作者不在 gold"
+ }
 }

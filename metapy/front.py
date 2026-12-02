@@ -128,6 +128,167 @@ def _clean_author_name(nm):
     return s.strip(_MID_SEP).strip()
 
 
+# ---- 作者条目形态过滤 (2026-12-02 T-20261202-JP-AUTHOR-VALUE) ----
+# 值级只有 44.7%: P99.1/R82.8 说明「找得到」, 但作者串里混着正文/关键词/机构/地名片段,
+# 一个多出条目就让整篇多重集不等。这里只做「条目形态闸」, 不动作者区定位(召回)。
+# 证据: 00005 '本報告は'、00032 '屋久島は/亜熱帯/照葉樹林帯'、00539 摘要正文、00028 关键词行、
+# 00621 'Kyotanabe/Japan'、00852 'Ltd/Koto-ku'、01279 '開発課/事業部'。
+_AUTHOR_ROLE_PREFIX = re.compile(
+    u"^(?:非|正|学|員|○|◯|◎|院長|副院長|教授|准教授|講師|助教|部長|課長|主任|"
+    u"Dr\\.|Prof\\.|Mr\\.|Ms\\.)\\s+(?=\\S)")
+# 作者名里出现机构词 → 是机构片段(岡山大院自然/京大工院/保健医学講座/咽喉科学教室/開発課)
+_AUTHOR_AFFIL = re.compile(
+    u"大学|大学院|研究科|学部|学科|研究所|研究センター|センター|機構|株式会社|有限会社|"
+    u"（株）|\\(株\\)|病院|講座|教室|事業部|開発課|生産工|工院|大院|研究院|部門|研究室|"
+    # 医学系の教室名は '学科' を含まない ('消化器内科学' / '院人工腎臟部', 01433 实证)
+    u"内科学|外科学|医学|歯学|薬学|看護学|"
+    # 大学の略記 ('慶応大医' = 慶応大学医学部, 02549 实证)
+    u"大医|大工|大理")
+# 国名/地名: 英文作者行按逗号切分时, 机构行尾的 'Japan' / 'Shanghai, P.R. China' 会碎成伪作者。
+# 只收**不会当姓氏**的国名/城市名; 全大写形态(如 KANAZAWA)一律放行(日本论文的姓常全大写)。
+_AUTHOR_PLACE = frozenset(u"""japan china prchina prc korea taiwan thailand vietnam
+singapore malaysia indonesia philippines australia canada ontario italy spain brazil
+pakistan germany france england usa uk shanghai beijing tokyo osaka kyoto nagoya
+sapporo fukuoka tsukuba suita sendai yokohama hiroshima chiba hyogo hokkaido ibaraki
+hitachinaka kyotanabe mahasarakham taipei taoyuan meguro hakozaki tokorozawa kasuga
+sakyo-ku bunkyo-ku kita-ku minato-ku minami-ku koto-ku naka-ku higashi-osaka
+P.R. China""".replace(u"\n", u" ").lower().split())
+# 小节/结构词: 作者区被扩到摘要/关键词区时, 这些行首词会单独成条(Summary/Methods/緒言/手法)
+_AUTHOR_STRUCT = frozenset(u"""summary methods method materials introduction results
+discussion conclusion abstract keywords references appendix community health
+diagnostics senior members president worldwide hope general systems by
+緒言 序論 序説 はじめに まえがき 手法 方法 実験 結果 考察 結論 結言 謝辞 参考文献 文献
+概要 要旨 要約 抄録 目次 目的 背景 対象 原著 総説 解説 特集 設備 企画 司会 以降 一方 利用 摘む
+教授 年間 日受付 原稿受理 アブストラクト キーワード 抄錄""".split())
+# 多词结构名(整串比对): 'Senior Members'(00473) / 'Oral Diagnostics'(00930)
+_AUTHOR_STRUCT_PHRASE = re.compile(
+    u"^(?:Senior\\s+Members?|Oral\\s+Diagnostics|Community\\s+Health)$", re.I)
+# 折叠后同表('抄 錄' → '抄錄', 01827 实证)
+_AUTHOR_STRUCT_F = frozenset(_fold(x) for x in _AUTHOR_STRUCT)
+# 日文句子片段: '本報告は' / '屋久島は' / '香港政府は' / '解体し' —— 实词 + 助词/动词收尾, 姓名不会这样结尾
+_AUTHOR_SENT_TAIL = re.compile(u"^[一-鿿々〆]{1,6}[はがをにでともへやのし]$")
+# 有实义字符才算姓名候选('ー ー' 这类装饰残片, 02115 实证)
+_HAS_SUBSTANCE = re.compile(u"[0-9A-Za-z\\u3041-\\u30fa\\u3400-\\u9fff]")
+# 公司后缀/学位残片: 单条 'Ltd' / 'Co.' 不是作者
+_AUTHOR_SUFFIX = frozenset(u"ltd co. co inc. inc corp. corp. m.d. ph.d.".split())
+# 多词地名/国名(整体比对, 不拆 token)
+_AUTHOR_PLACE_PHRASE = re.compile(
+    u"^(?:P\\.?\\s*R\\.?\\s*China|Republic\\s+of\\s+China|Khon\\s+Kaen)$", re.I)
+# 行政区后缀('Setagaya-ku' / 'Tsukuba-shi' / 'Sapporo-shi', 01727/01341 实证): 不是姓氏
+_AUTHOR_PLACE_SUFFIX = re.compile(u"^[A-Z][A-Za-z.'\\-]*-(?:ku|shi|machi|cho|chō)$")
+
+
+def _author_entry_clean(nm):
+    """作者条目形态闸: 剥角色/头衔前缀 + 剔除非姓名的碎片; 返回 "" 表示丢弃。
+
+    只做「看起来是不是一个姓名」的判断, 不做重排/拆分(那是 _parse_author_line 的事)。
+    """
+    s = _norm_ws(nm or "")
+    prev = None
+    while s and s != prev:
+        prev = s
+        s = _AUTHOR_ROLE_PREFIX.sub("", s).strip()
+    if not s:
+        return ""
+    low = s.lower()
+    if low in _AUTHOR_PLACE or s in _AUTHOR_PLACE:
+        return ""
+    if _AUTHOR_PLACE_PHRASE.match(s):
+        return ""
+    if _AUTHOR_PLACE_SUFFIX.match(s):
+        return ""
+    if low in _AUTHOR_SUFFIX:
+        return ""
+    if low in _AUTHOR_STRUCT or s in _AUTHOR_STRUCT or _fold(s) in _AUTHOR_STRUCT_F \
+            or _AUTHOR_STRUCT_PHRASE.match(s):
+        return ""
+    m_aff = _AUTHOR_AFFIL.search(s)
+    if m_aff:
+        # '岐阜大工 久米徹二'(00151) 是「大学简称 + 姓名」粘成一条: 取尾段姓名, 别整条丢
+        if re.search(u"\\s", s):
+            _tail = s.split()[-1]
+            if re.fullmatch(u"[一-鿿々〆]{2,6}", _tail) and not _AUTHOR_AFFIL.search(_tail):
+                return _tail
+        return ""
+    if _AUTHOR_SENT_TAIL.match(s):
+        return ""
+    if not _HAS_SUBSTANCE.search(s):
+        return ""
+    return s
+
+
+# 首页作者区里整行不是作者行的行: 日文句末「。」/「．」出现即正文/摘要; 行首是小节标签
+# (キーワード/Keywords/Abstract/要旨/概要…) 即关键词或摘要行。题名行含「。」时也已不是姓名行。
+_AUTHOR_SKIP_LINE = re.compile(
+    u"[。．]|^(?:キー\\s*ワード|キイ\\s*ワード|Keywords?|Abstract|要\\s*旨|概\\s*要|抄\\s*録|"
+    u"Summary|緒\\s*言|はじめに|まえがき|目\\s*的|方\\s*法|結\\s*果|考\\s*察|結\\s*論|参考文献)", re.I)
+
+
+def filter_author_entries(authors, kw=None):
+    """作者列表的最终闸门(条目形态 + 关键词上下文)。
+
+    关键词闸的依据: 作者区被扩到关键词行时, 关键词词条会单独成条
+    ('多糖類/リスク/紫外蛍光体', 00539/00084/01297 实证) —— 作者不可能是本文自己的关键词。
+    **不拿题名做闸**: 首页题名常把作者名一起吞进去('東北大大学院・消化器外科学 海野 倫明',
+    01541 实证), 按题名删会误杀真作者, 实测也只多修 1 篇。
+
+    authors 接受 {name:…} 的 dict 列表或纯字符串列表; 返回同类型。
+    kw 为**折叠后的关键词元素集合**, 为空则只过形态闸。
+    """
+    out = []
+    for a in authors or []:
+        nm = a.get("name") if isinstance(a, dict) else a
+        nm2 = _author_entry_clean(nm)
+        f = _fold(nm2)
+        if not nm2 or (kw and f in kw):
+            continue
+        if isinstance(a, dict):
+            if nm2 != nm:
+                a = dict(a)
+                a["name"] = nm2
+            out.append(a)
+        else:
+            out.append(nm2)
+    # 全清空时保留原表: 作者列表整份都是碎片, 说明作者区定位本身错了(00139 'Meguro/Japan'、
+    # 00881 'Mahasarakham/Thailand'、00658 '手術/予後/補助化学療法'), 那不是本闸门能修的;
+    # 清空只会把「有候选」变成「没候选」, 伤召回口径而不改值级。留给召回侧处理。
+    if authors and not out:
+        return list(authors)
+    return out
+
+
+# 关键词行 → 折叠元素集合。'キーワード：噴火警戒範囲，災害危険区域' 按分隔符拆；
+# 关键词行前面若粘着作者行(00222 'Masaki IWAFUNE （Kagoshima Univ.）キーワード：…'),
+# 从标记之后取起, 避免把作者名当成关键词。
+_KW_SPLIT = re.compile(u"[，,、;；/／|｜]+")
+_KW_HEAD = re.compile(u"(?:キー\\s*ワード|キイ\\s*ワード|Keywords?)\\s*[:：]?", re.I)
+
+
+def collect_keyword_set(meta):
+    if not isinstance(meta, dict):
+        return set()
+    out = set()
+    vals = []
+    for k in ("keywords", "keywords_auto", "keywords_en"):
+        v = meta.get(k)
+        if isinstance(v, list):
+            vals.extend(str(x) for x in v)
+        elif v:
+            vals.append(str(v))
+    for x in (meta.get("keywords_lines") or []):
+        s = str(x)
+        m = _KW_HEAD.search(s)
+        if m:
+            s = s[m.end():]
+        vals.append(s)
+    for v in vals:
+        for part in _KW_SPLIT.split(v):
+            f = _fold(part)
+            if f:
+                out.add(f)
+    return out
+
+
 def _near_char(chars, i, step):
     """'・' 两侧最近可见字符(跳过空白/上标占位符/LaTeX 残留), 供中缀判定。"""
     j = i + step
@@ -276,7 +437,13 @@ def _parse_author_line(line, u, foot_affil):
         line = _JP_ROLE_SPLIT_RE.sub(u"，", line)
     # 英文行逗号分层; 韩/日文行 ·•․、全角逗号'，' 与'逗号+名'分层(英文逗号多为机构内分隔)
     if en_line:
-        toks = re.split(r"\s*,\s*|\s+and\s+", line)
+        # (2026-12-02 T-20261202-JP-AUTHOR-VALUE) 姓在前、逗号分隔的单个作者
+        # ('KANAZAWA, Yu', 00536 实证): 旧逻辑把逗号当作者分隔, 拆成 'KANAZAWA' + 'Yu' 两条。
+        # 只在「整行就是 全大写姓 + 首字母大写名」时合并, 其余照旧按逗号切。
+        if re.fullmatch(r"\s*([A-Z][A-Z'\-]{2,24}),\s*([A-Z][a-z]{1,12})\s*", line):
+            toks = [line]
+        else:
+            toks = re.split(r"\s*,\s*|\s+and\s+", line)
     else:
         # (2026-11-12 修复日文) 日文作者行以「空格+上标 marker」分隔多位作者(40_10569 实证:
         # '本田 省二 $ ^{1)} $ 徳永 誠 …'), 上标占位符\ue000N\ue001 即作者间分隔点。
@@ -353,6 +520,9 @@ def _parse_author_line(line, u, foot_affil):
         nm = HONORIFIC.sub("", nm)
         # (2026-11-13 T-20261113-WB-FRONT-QUALITY) 边沿中黒/匕首/空白清洗(不改姓名内部空格)
         nm = _clean_author_name(nm)
+        # (2026-12-02 T-20261202-JP-AUTHOR-VALUE) 条目形态闸: 剥 '非/正/学/院長' 角色前缀,
+        # 剔掉地名/机构片段/小节词/句子片段(它们让整篇多重集不等, 值级被拉低)。
+        nm = _author_entry_clean(nm)
         # 清洗须就地改 mk(后续占位符 token 追加到同一列表, 重建会丢掉后置 marker)
         mk[:] = [m for m in (_clean_marker(x) for x in mk) if m]
         if not nm or len(_fold(nm)) < 2:
@@ -654,6 +824,12 @@ def front_doc(doc, out_root):
                 affils_zone.append({"markers": mks, "text": txt})
 
     for s, u in zone_lines:
+        # (2026-12-02 T-20261202-JP-AUTHOR-VALUE) 作者区被扩到摘要/关键词区时, 整行正文
+        # (含「。」) 或关键词/小节标签行会被 _parse_author_line 切成伪作者
+        # (00032 '屋久島は/亜熱帯…'、00028 'キーワード 大容量伝送…'、00539 摘要正文)。
+        # 这类行恒不是作者行, 直接跳过; 机构行不含句末标点, 不受影响。
+        if _AUTHOR_SKIP_LINE.search(s):
+            continue
         # (2026-11-11 修复日文) 机构行判定: 命中日文机构头(株式会社/大学/研究科等)即归 affils_zone,
         # 不再要求低仮名比例——片假名公司名(フォーネスライフ株式会社)仮名比例高, 旧条件会漏判,
         # 导致机构行被 _parse_author_line 误当作者(5_55 实证)。英文机构仍要求低 CJK 比例。
@@ -941,11 +1117,19 @@ def front_doc(doc, out_root):
                     continue   # 排除标题型 running head
                 if head_auth and _fold(head_auth[0]["name"]) != fold_s:
                     continue   # 只接受稳定复现的作者 running head
-                head_auth = [{"name": _clean_author_name(x), "markers": [], "affiliation": None,
+                head_auth = [{"name": _author_entry_clean(_clean_author_name(x)), "markers": [], "affiliation": None,
                               "role": None, "roman": None} for x in parts]
+                head_auth = [h for h in head_auth if h["name"]]
                 break
         if head_auth:
             authors = head_auth
+    # (2026-12-02 T-20261202-JP-AUTHOR-VALUE) 最终闸门: 关键词词条不是作者。
+    # 关键词取自本目录已有 metadata(m3 阶段已写), 缺失时这道闸自动失效。
+    try:
+        _ctx = json.load(io.open(os.path.join(doc_dir, "metadata.json"), encoding="utf-8"))
+    except Exception:
+        _ctx = {}
+    authors = filter_author_entries(authors, collect_keyword_set(_ctx))
     affils = []
     for a in authors:
         if a["affiliation"] and a["affiliation"] not in affils:
