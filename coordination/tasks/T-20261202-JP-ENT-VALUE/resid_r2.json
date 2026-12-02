@@ -1,0 +1,1142 @@
+{
+ "基金": {
+  "failed": 46,
+  "buckets": {
+   "gold_整句": 10,
+   "cast_措辞": 23,
+   "cast_边界": 4,
+   "cnt_多产": 5,
+   "gold_不可见": 4
+  },
+  "rows": [
+   {
+    "doc": "00006_jasvet_33_1_33_17",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "本研究の一部は JPSP 科研費 16K01054 の助成を受けた。"
+    ],
+    "pred": [
+     "JPSP 科研費 16K01054"
+    ]
+   },
+   {
+    "doc": "00026_ieejpes_132_4_132_4_309",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "なお,本研究の一部は,パワーアカデミーからの特別推進研究の助成を受けてなされたものである。"
+    ],
+    "pred": [
+     "パワーアカデミーからの特別推進研究"
+    ]
+   },
+   {
+    "doc": "00054_analsci_20_3_20_3_575",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+    ],
+    "pred": [
+     "Grant-in-Aid for Scientific Research (C) from the Ministry of Education"
+    ]
+   },
+   {
+    "doc": "00182_vconf_2022_0_2022_108",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "国立研究開発法人科学技術復興機構によるジュニアドクター育成塾"
+    ],
+    "pred": [
+     "ジュニアドクター育成塾",
+     "国立研究開発法人科学技術復興機構"
+    ]
+   },
+   {
+    "doc": "00206_bpb_25_8_25_8_970",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "Ministry of Education, Culture, Sports, Science and Technology, Japan"
+    ],
+    "pred": [
+     "respectively. This work was supported in part by grants from the Ministry of Education, Culture, Sports, Science and Technology"
+    ]
+   },
+   {
+    "doc": "00214_jjrt_66_11_66_11_1485",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "JST 戦略的創造研究推進事業さきがけ"
+    ],
+    "pred": [
+     "科学技術振興機構さきがけ"
+    ]
+   },
+   {
+    "doc": "00492_circj_73_8_73_CJ-08-1146",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "Grant-in-Aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+     "Japan Arteriosclerosis Prevention Fund",
+     "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan"
+    ],
+    "pred": [
+     "a grant-in-aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan, a grant from the Japan"
+    ]
+   },
+   {
+    "doc": "00516_jjsei_17_1_17_KJ00002152691",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "平成12年度文部科学省科学研究費萌芽的研究 (#12878034 代表者 塚本榮一)"
+    ],
+    "pred": [
+     "平成12年度文部科学省科学研究費"
+    ]
+   },
+   {
+    "doc": "00535_irdr_12_4_12_2023.01086",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "This work was supported by a grant from the Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)."
+    ],
+    "pred": [
+     "2022YQ058"
+    ]
+   },
+   {
+    "doc": "00536_let_57_0_57_1",
+    "zone": "A",
+    "why": "cnt_多产",
+    "gold": [
+     "JSPS KAKENHI Grant Numbers JP19K00899"
+    ],
+    "pred": [
+     "RQ1",
+     "RQ2",
+     "JSPS KAKENHI Grant Numbers JP19K00899"
+    ]
+   },
+   {
+    "doc": "00881_ijwss_19_0_19_6",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "National Research Council of Thailand (NRCT)",
+     "Center of Excellence for Innovation in Chemistry (PERCH-CIC)"
+    ],
+    "pred": [
+     "NRCT",
+     "PERCH-CIC"
+    ]
+   },
+   {
+    "doc": "01220_pscjspe_2022S_0_2022S_276",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "JSPS 科研費 JP19H02154",
+     "JP20H05886"
+    ],
+    "pred": [
+     "JSPS 科研費 JP19H02154, JP20H05886"
+    ]
+   },
+   {
+    "doc": "01259_todaibusseironshu_8_0_8_2",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "本研究は平成15年度科学研究費補助金による研究成果の一部である。"
+    ],
+    "pred": [
+     "科学研究費"
+    ]
+   },
+   {
+    "doc": "01274_jsaeronbun_56_5_56_20254606",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "本研究はJSPS 科研費 JP22K04437 の助成をうけた"
+    ],
+    "pred": [
+     "JSPS 科研費 JP22K04437",
+     "昭和55 年度文部科学省科学研究費「環境科学」",
+     "環境省"
+    ]
+   },
+   {
+    "doc": "01281_fms_56_1_56_1_1",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "This study was supported in part by a Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+    ],
+    "pred": [
+     "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan. We wish to"
+    ]
+   },
+   {
+    "doc": "01526_jar_24_3_24_3_201",
+    "zone": "A",
+    "why": "cnt_多产",
+    "gold": [
+     "文部科学省地球観測システム推進プラン:対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」(研究代表:高村民雄)"
+    ],
+    "pred": [
+     "文部科学省地球観測システム推進プラン：対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」（研究代表：高村民雄）",
+     "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング」"
+    ]
+   },
+   {
+    "doc": "01536_ihj_62_5_62_21-054",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396)",
+     "Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69)",
+     "Natural Science Foundation of Fujian Province (No. 2015J01531)",
+     "Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015)",
+     "Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)"
+    ],
+    "pred": [
+     "and Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)",
+     "the Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396)",
+     "the Natural Science Foundation of Fujian Province (No. 2015J01531)",
+     "Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015)",
+     "the Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69)"
+    ]
+   },
+   {
+    "doc": "01550_jjapbot_88_1_88_88_1_10410",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)"
+    ],
+    "pred": [
+     "No. 13375003"
+    ]
+   },
+   {
+    "doc": "01574_ddt_18_1_18_2023.01102",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "JSPS KAKENHI (grant numbers JP16H05819, JP17K08811, and JP20H03482 to H.T.)"
+    ],
+    "pred": [
+     "Funding: This study was supported by JSPS KAKENHI (grant numbers JP16H05819, JP17K08811, and JP20H03482 to H.T.)"
+    ]
+   },
+   {
+    "doc": "01597_koron_64_7_64_7_471",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」",
+     "平成18年度科学研究費補助金(若手研究(B),課題番号18750194)"
+    ],
+    "pred": [
+     "2006B1024",
+     "18750194"
+    ]
+   },
+   {
+    "doc": "01770_jhbl_98_0_98_1",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "NSF-PEET grant DEB-9521883"
+    ],
+    "pred": [
+     "NSF"
+    ]
+   },
+   {
+    "doc": "01827_jschn_33_0_33_33_106",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "北海道医療大学看護福祉学部学会の研究助成"
+    ],
+    "pred": [
+     "⑥子育て支援事業である（厚生労働省，2017）",
+     "利用者支援事業実施要綱（内閣府，2022）"
+    ]
+   },
+   {
+    "doc": "01859_jrps_4_1_4_57",
+    "zone": "A",
+    "why": "cnt_多产",
+    "gold": [
+     "科学研究費助成事業(課題番号:20H03087)"
+    ],
+    "pred": [
+     "農林水産省",
+     "科学研究費助成事業（課題番号：20H03087）"
+    ]
+   },
+   {
+    "doc": "02118_bbb_74_7_74_100078",
+    "zone": "A",
+    "why": "gold_整句",
+    "gold": [
+     "This study was supported in part by grants from the Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST."
+    ],
+    "pred": [
+     "Ministry of Education",
+     "and by JST"
+    ]
+   },
+   {
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "文部科学省科学研究費補助金(若手研究(B),新学術領域研究)"
+    ],
+    "pred": [
+     "文部科学省科学研究費補助金"
+    ]
+   },
+   {
+    "doc": "02193_jibs2001_70_2_70_2_105",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+     "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)"
+    ],
+    "pred": [
+     "99L01203"
+    ]
+   },
+   {
+    "doc": "02236_dmj_44_5_44_2025-028",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "JSPS KAKENHI (ID No. 23K09266 and Kao Crescent award to E.H., 21H01753 to Y.T., 22K19609 and 24K12996 to A.Y.)",
+     "JSPS Cooperative Research Program of “NJRC Mater. & Dev.”"
+    ],
+    "pred": [
+     "23K09266"
+    ]
+   },
+   {
+    "doc": "02296_bpb_44_7_44_b20-00959",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "National Natural Science Foundation of China (No. 81703662)",
+     "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+     "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)"
+    ],
+    "pred": [
+     "National Natural Science Foundation of China (No. 81703662)",
+     "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+     "2017KJZ09"
+    ]
+   },
+   {
+    "doc": "02329_analsci_30_2_30_257",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "National Natural Science Foundation of China (No. 21276217)",
+     "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+     "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+     "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+     "Scientific Research Fund of Hunan Provincial Education Department (12C0393)"
+    ],
+    "pred": [
+     "12C0393"
+    ]
+   },
+   {
+    "doc": "2025_1",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "文部科学省研究開発局・国立大学法人京都大学防災研究所「奈良盆地東縁断層帯における重点的な調査観測」(2019~2021年度)"
+    ],
+    "pred": [
+     "文部科学省",
+     "奈良盆地東縁断層帯における重点的な調査観測"
+    ]
+   },
+   {
+    "doc": "29_0_29_91",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "河川環境財団研究助成",
+     "文部科学省気候変動適応技術社会実装プログラム(SI-CAT)"
+    ],
+    "pred": [
+     "Cfa",
+     "河川環境財団研究助成と文部科学省気候変動適応技術社会実装プログラム(SI-CAT)"
+    ]
+   },
+   {
+    "doc": "38_0_38_78",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "科学研究費補助金(高橋卓也代表「社会が支える森林管理を実現する手法開発のための基礎研究」、平成 27~30 年度、課題番号 15H02871)"
+    ],
+    "pred": [
+     "15H02871"
+    ]
+   },
+   {
+    "doc": "51_3+4_51_3+4_21",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "Long-Term Research Project in TMIG"
+    ],
+    "pred": [
+     "the budget for Long-Term Research Project in TMIG"
+    ]
+   },
+   {
+    "doc": "00383_jjws_90_6_90_415",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "SIP(戦略的イノベーション創造プログラム)「溶接部性能保証のためのシミュレーション技術の開発」",
+     "ImPACT(革新的研究開発推進プログラム)「ユビキタス・パワーレーザーによる安全・安心・長寿社会の実現」"
+    ],
+    "pred": [
+     "発電技術検査協会がとりまとめる国プロ「全自動溶接システム信頼性実証試験(FAW)」"
+    ]
+   },
+   {
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "zone": "B",
+    "why": "cast_措辞",
+    "gold": [
+     "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行)",
+     "平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司)",
+     "平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)"
+    ],
+    "pred": [
+     "平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司), 平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)",
+     "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行)"
+    ]
+   },
+   {
+    "doc": "00629_ajps_9_4_9_317",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "経済産業省の国際共同研究助成事業(NEDO)「歯科用磁性アタッチメントの最適化と国際標準の創成」"
+    ],
+    "pred": [
+     "歯科用磁性アタッチメントの最適化と国際標準の創成",
+     "経済産業省の国際共同研究助成事業（NEDO）"
+    ]
+   },
+   {
+    "doc": "00697_biophysico_16_0_16_68",
+    "zone": "B",
+    "why": "cast_措辞",
+    "gold": [
+     "Basis for Supporting Innovative Drug Discovery and Life Science Research (BINDS) [JP18am0101065] from Japan Agency for Medical Research and Development (AMED)",
+     "Tokyo Interdisciplinary Life Science Consortium"
+    ],
+    "pred": [
+     "JP18am0101065"
+    ]
+   },
+   {
+    "doc": "00724_fstr_23_2_23_237",
+    "zone": "B",
+    "why": "cast_措辞",
+    "gold": [
+     "Grant-in-Aid for Challenging Exploratory Research of the Japan Society for the Promotion of Science (S.A.; grant number 26560045)",
+     "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443)"
+    ],
+    "pred": [
+     "Grant-in-Aid",
+     "grant number 14J02443"
+    ]
+   },
+   {
+    "doc": "00930_ijoms_19_2_19_71",
+    "zone": "B",
+    "why": "cnt_多产",
+    "gold": [
+     "Grant-in-Aid for Scientific Research(16K11896, 17K12057, 17K12060) from the Japan Society for the Promotion of Science"
+    ],
+    "pred": [
+     "Grant - in - Aid for Scientific Research（16K11896, 17K12057, 17K12060） from the Japan Society for the Promotion of Science.",
+     "Grant - in - Aid for Scientific Research from Ministry of Health, Labor and Welfare 2019"
+    ]
+   },
+   {
+    "doc": "01045_cookeryscience_43_2_43_57",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "みりん製造企業・化工でんぷん製造企業からの受託研究費"
+    ],
+    "pred": [
+     "1882"
+    ]
+   },
+   {
+    "doc": "01110_apg_69_2_69_201722",
+    "zone": "B",
+    "why": "cast_措辞",
+    "gold": [
+     "the Asahi Glass Foundation (to HT)",
+     "JSPS KAKENHI (grant no. 17H05016 to KS)"
+    ],
+    "pred": [
+     "the Asahi Glass Foundation (to HT) and by the JSPS KAKENHI (grant no. 17H05016 to KS)"
+    ]
+   },
+   {
+    "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+    "zone": "B",
+    "why": "gold_整句",
+    "gold": [
+     "この成果は、平成27~29年度の環境省CO排出削減対策強化誘導型技術開発・実証事業の「帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発」の実施により得られたものです。"
+    ],
+    "pred": [
+     "平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発"
+    ]
+   },
+   {
+    "doc": "01433_jsdt_55_10_55_581",
+    "zone": "B",
+    "why": "gold_整句",
+    "gold": [
+     "本調査は,アッヴィ合同会社の研究助成金提供により実施した."
+    ],
+    "pred": [
+     "科学研究費補助金 肝炎等克服政策研究事業「肝炎ウイルス感染状況と感染後の長期経過に関する研究」総括研究報告書"
+    ]
+   },
+   {
+    "doc": "01978_jsppe_39_1_39_39-1-03",
+    "zone": "B",
+    "why": "cnt_多产",
+    "gold": [
+     "JSPS科研費19K11587,16K01638,及び21K11533"
+    ],
+    "pred": [
+     "文部科学省、2017c",
+     "JSPS科研費19K11587,16K01638，及び21K11533"
+    ]
+   },
+   {
+    "doc": "02046_jans_40_0_40_40529",
+    "zone": "B",
+    "why": "cast_措辞",
+    "gold": [
+     "公益社団法人JR西日本あんしん社会財団の平成 年度研究助成"
+    ],
+    "pred": [
+     "厚生労働省",
+     "総務省（2018）",
+     "科学研究費補助金（厚生労働科学特別研究事業）"
+    ]
+   },
+   {
+    "doc": "02064_jjspm_65_10_65_629",
+    "zone": "B",
+    "why": "cast_措辞",
+    "gold": [
+     "産総研コンソーシアム共同研究「ナノクリスタルセラミックス」",
+     "JST先端的低炭素化技術開発事業(ALCA)",
+     "研究成果最適展開支援プログラム(A-STEP)「セラミックスの高機能化と製造プロセス革新」"
+    ],
+    "pred": [
+     "JST先端的低炭素化技術開発事業（ALCA）および研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機能化と製造プロセス革新」"
+    ]
+   }
+  ]
+ },
+ "数据集": {
+  "failed": 39,
+  "buckets": {
+   "gold_不可见": 18,
+   "cnt_多产": 4,
+   "cast_边界": 10,
+   "cast_措辞": 6,
+   "cnt_漏": 1
+  },
+  "rows": [
+   {
+    "doc": "00011_jacc_51_0_51_0_133",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "PhysioBank(sleep-edf, 識別符号 sc4002e0, sc4012e0, sc4102e0, sc4112e0)"
+    ],
+    "pred": [
+     "生体信号データベース",
+     "PhysioBank",
+     "sc4002e0, sc4012e0, sc4102e0, sc4112e0"
+    ]
+   },
+   {
+    "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "気象庁気象月報(2000.1月~3月の屋久島の最多風向)"
+    ],
+    "pred": [
+     "気象庁気象月報"
+    ]
+   },
+   {
+    "doc": "00084_jsis_2010_611_2010_611_157",
+    "zone": "A",
+    "why": "cnt_多产",
+    "gold": [
+     "Webcat Plus"
+    ],
+    "pred": [
+     "コンセンサス",
+     "Webcat Plus"
+    ]
+   },
+   {
+    "doc": "00106_ajhs_6_0_6_59",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録(文献抽出に用いたデータベース、全173件)"
+    ],
+    "pred": [
+     "沖縄県総合教育センター研究集録",
+     "沖縄県立総合教育センター研究集録",
+     "病弱特別支援学校研究集録"
+    ]
+   },
+   {
+    "doc": "00129_jshuppan_52_0_52_1",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "『出版指標年報』の統計情報"
+    ],
+    "pred": [
+     "『出版指標年報』"
+    ]
+   },
+   {
+    "doc": "00506_jssep_31_0_31_183",
+    "zone": "A",
+    "why": "cnt_多产",
+    "gold": [
+     "国勢調査 (2005)"
+    ],
+    "pred": [
+     "総務省統計局",
+     "国勢調査 (2005)",
+     "日本.csv",
+     "統計表・第1表"
+    ]
+   },
+   {
+    "doc": "00536_let_57_0_57_1",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "proto-ANEW-JLE",
+     "ANEW database",
+     "MRC Psycholinguistic Database",
+     "ARC Nonword Database",
+     "The English Lexicon Project"
+    ],
+    "pred": [
+     "ANEW database (Bradley & Lang, 1999; for L1)",
+     "ARC Nonword Database (Rastle et al., 2002)",
+     "BNC",
+     "MRC Psycholinguistic Database",
+     "New Academic Word List (Browne, Culligan, & Phillips, 2013)",
+     "proto-ANEW-JLE (Kanazawa, 2016b; for LX)",
+     "proto-ANEW-JLE wordlist (Kanazawa, 2016b)"
+    ]
+   },
+   {
+    "doc": "00568_taiikushi_30_0_30_1",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "文部省年報 各年度版",
+     "埼玉県統計書 各年度版"
+    ],
+    "pred": [
+     "『文部省年報』、『官報』、『教員免許台帳抄』",
+     "日本教師教育学会編\n日本教師教育学会年報",
+     "『埼玉県統計書』"
+    ]
+   },
+   {
+    "doc": "00852_bpb_34_1_34_1_135",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "UniProtKB/Swiss-Prot accession number P02769"
+    ],
+    "pred": [
+     "UniProtKB/Swiss-Prot"
+    ]
+   },
+   {
+    "doc": "01201_sabo_76_4_76_3",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "20万分の1日本シームレス地質図",
+     "阿蘇火山地質図",
+     "K-NET・KiK-net 強震観測データ"
+    ],
+    "pred": [
+     "気象庁",
+     "10 mDEM",
+     "1／25，000地形図の等高線データ",
+     "K-NET",
+     "KiK-net",
+     "崩壊ポリゴン",
+     "最大加速度データ",
+     "空中写真（オルソ画像）",
+     "航空レーザ測量結果（1 m メッシュ標高データ）"
+    ]
+   },
+   {
+    "doc": "01233_worksrev_4_3_4_1",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "内閣府「外国人労働者の受け入れに関する世論調査」",
+     "外国人雇用に関する特別調査",
+     "ワーキングパーソン調査2008",
+     "在日外国人の就業意識に関する調査"
+    ],
+    "pred": [
+     "ワーキングパーソン調査2008",
+     "在日外国人の就業意識に関する調査",
+     "外国人雇用に関する特別調査"
+    ]
+   },
+   {
+    "doc": "01291_swsj_63_1_63_1_29",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "Digital data from the Japan Coast Guard(海上保安庁水路部提供の海底地形デジタルデータ)"
+    ],
+    "pred": [
+     "海底地形図"
+    ]
+   },
+   {
+    "doc": "01510_jaibs_14_2_14_1",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "Eora と UNCTAD の付加価値貿易のデータ",
+     "我が国企業の海外事業活動基本調査"
+    ],
+    "pred": [
+     "Eora（オーストラリア）",
+     "UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ（www.worldmrio.com）",
+     "我が国企業の海外事業活動基本調査"
+    ]
+   },
+   {
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "Nakayoshi と Kuchibue データベース",
+     "朝日新聞 1993 年版・日本経済新聞 2002 年版(tri-gram 表作成用)"
+    ],
+    "pred": [
+     "「認識用船名データベース」"
+    ]
+   },
+   {
+    "doc": "01584_jmsj_88_5_88_5_799",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "JRA-25/JCDAS",
+     "Besttrack data(Regional Specialized Meteorological Center, Tokyo)",
+     "Sea Surface Temperature (SST) analyses(Ishii et al. 2005)",
+     "MOVE/MRI.COM"
+    ],
+    "pred": [
+     "Besttrack data",
+     "JRA-25/JCDAS",
+     "Japan Climate Data Assimilation System (JCDAS)",
+     "Sea Surface Temperature (SST) analyses (Ishii et al. 2005)"
+    ]
+   },
+   {
+    "doc": "01792_sfj_54_12_54_12_840",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "経済企画庁 消費動向調査"
+    ],
+    "pred": [
+     "消費動向調査",
+     "消費者動向調査"
+    ]
+   },
+   {
+    "doc": "01859_jrps_4_1_4_57",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "多面的機能支払交付金 実施状況報告(令和元年度)",
+     "各都道府県作成の多面的機能支払交付金報告書 2019年データ(約2万活動組織)"
+    ],
+    "pred": [
+     "多面的機能支払交付金 実施状況報告（令和元年度）",
+     "多面的機能支払交付金報告書の 2019 年のデータ"
+    ]
+   },
+   {
+    "doc": "02118_bbb_74_7_74_100078",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "GenBank/DDBJ Nucleotide Sequence Database (accession no. AB530166)"
+    ],
+    "pred": [
+     "Genbank",
+     "DDBJ"
+    ]
+   },
+   {
+    "doc": "02133_nmc_54_1_54_oa2013-0201",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "Japanese Registry of Neuroendovascular Therapy (JR-NET)",
+     "JR-NET2"
+    ],
+    "pred": [
+     "JR-NET/JR-NET2",
+     "Japanese Registry of Neuroendovascular Therapy (JR-NET) and JR-NET2"
+    ]
+   },
+   {
+    "doc": "02180_johokanri_45_11_45_11_798",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "香港センサス統計局",
+     "総務省「平成14年度情報通信白書」",
+     "香港電訊管理局"
+    ],
+    "pred": [
+     "「平成14年度情報通信白書」",
+     "香港センサス"
+    ]
+   },
+   {
+    "doc": "02192_jamt_73_3_73_23-108",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "Human T-lymphotropic virus 1, complete genome (accession NC_001436)",
+     "NP_955618",
+     "NP_955617",
+     "NP_057865",
+     "NP_955621"
+    ],
+    "pred": [
+     "NCBI",
+     "Human T-lymphotropic virus 1, complete genome (accession NC_001436)"
+    ]
+   },
+   {
+    "doc": "02193_jibs2001_70_2_70_2_105",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "AB050439",
+     "L41641",
+     "X76568",
+     "X00129",
+     "U15656",
+     "X64714",
+     "J02611"
+    ],
+    "pred": [
+     "DDBJ/GenBank/EMBL sequence data banks"
+    ]
+   },
+   {
+    "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "COCO データセット",
+     "唐津魚市場で撮影した魚画像データ(1308 枚,5 種)"
+    ],
+    "pred": [
+     "COCO データセット"
+    ]
+   },
+   {
+    "doc": "10",
+    "zone": "A",
+    "why": "cast_措辞",
+    "gold": [
+     "農林業センサス",
+     "農業構造動態調査報告書",
+     "就業構造基本調査"
+    ],
+    "pred": [
+     "総務省統計局 2004a, 2004b"
+    ]
+   },
+   {
+    "doc": "29_0_29_91",
+    "zone": "A",
+    "why": "cnt_漏",
+    "gold": [
+     "水文水質データベース",
+     "ダム諸量データベース",
+     "国土交通省が開示した堆砂データ"
+    ],
+    "pred": [
+     "水文水質データベース",
+     "ダム諸量データベース"
+    ]
+   },
+   {
+    "doc": "38_0_38_78",
+    "zone": "A",
+    "why": "cast_边界",
+    "gold": [
+     "世界農林業センサス"
+    ],
+    "pred": [
+     "農林業センサス（以下、センサス）",
+     "世界農林業センサス（以下、センサス）",
+     "80年センサス"
+    ]
+   },
+   {
+    "doc": "59_3-4_59_79",
+    "zone": "A",
+    "why": "gold_不可见",
+    "gold": [
+     "国土数値情報(流域メッシュデータ・河川データ)",
+     "大阪湾一斉調査データ",
+     "公共用水域水質測定結果"
+    ],
+    "pred": [
+     "国土数値情報（国土交通省，2009）",
+     "大阪湾一斉調査データ",
+     "大阪湾再生水質一斉調査",
+     "河川ラインデータ",
+     "流域メッシュデータ"
+    ]
+   },
+   {
+    "doc": "5_55",
+    "zone": "A",
+    "why": "cnt_多产",
+    "gold": [
+     "NCBI database"
+    ],
+    "pred": [
+     "タンパク質立体構造データベース (PDB)",
+     "NCBI database"
+    ]
+   },
+   {
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "zone": "B",
+    "why": "cast_措辞",
+    "gold": [
+     "NTTレゾナント社のgooリサーチ"
+    ],
+    "pred": [
+     "気象庁"
+    ]
+   },
+   {
+    "doc": "00660_asafas_20_2_20_195",
+    "zone": "B",
+    "why": "cast_边界",
+    "gold": [
+     "1983 年センサス",
+     "2014年センサス",
+     "英領期の人口センサス"
+    ],
+    "pred": [
+     "1983 年センサスの調査結果",
+     "人口センサス",
+     "英領期センサス1901",
+     "1904年12州センサス",
+     "タイ国センサス",
+     "国勢調査",
+     "Open Myanmar Initiative 作成の候補者データ"
+    ]
+   },
+   {
+    "doc": "00697_biophysico_16_0_16_68",
+    "zone": "B",
+    "why": "cast_边界",
+    "gold": [
+     "ENSEMBL",
+     "UniProt",
+     "gnomAD",
+     "ClinVar",
+     "PDB",
+     "PDBj"
+    ],
+    "pred": [
+     "PDB",
+     "ClinVar",
+     "UniProt",
+     "4xwk",
+     "5do7",
+     "5ko2",
+     "5och",
+     "5w81",
+     "5wua",
+     "5ywc",
+     "6c0v",
+     "6hbu",
+     "ENSEMBL",
+     "PDBj",
+     "gnomAD database"
+    ]
+   },
+   {
+    "doc": "00903_jspfsm_66_5_66_386",
+    "zone": "B",
+    "why": "cnt_多产",
+    "gold": [
+     "秋田県脳卒中発症登録"
+    ],
+    "pred": [
+     "平成28年度版高齢社会白書",
+     "秋田県脳卒中発症登録"
+    ]
+   },
+   {
+    "doc": "00930_ijoms_19_2_19_71",
+    "zone": "B",
+    "why": "cast_边界",
+    "gold": [
+     "Statistical Data on Nursing Service in Japan 2018",
+     "Statistical Data on Oral Health in Japan 2018",
+     "Report on Public Health Administration and Services of Ministry of Health, Labor and Welfare"
+    ],
+    "pred": [
+     "population estimates for each prefecture",
+     "statistical data on nursing services in Japan 2018 (11)",
+     "statistical data on oral health in Japan 2018 (12,13)"
+    ]
+   },
+   {
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "DDBJ(Accession nos. LC815090-LC815096)",
+     "DDBJ Accession no. AB559485"
+    ],
+    "pred": [
+     "Accession nos. LC815090-LC815096",
+     "DDBJ Accession no. AB559485",
+     "日本 DNA データバンク (DDBJ)"
+    ]
+   },
+   {
+    "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "家畜改良事業団 牛群検定記録(2013年~2015年)",
+     "農林水産省 農業経営統計調査 畜産物生産費統計(2013年~2015年)"
+    ],
+    "pred": [
+     "農業経営統計調査",
+     "牛群検定日乳量記録(12,760,786件)",
+     "畜産物生産費統計"
+    ]
+   },
+   {
+    "doc": "01048_uhs_2014_85_2014_15",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "国土交通省『平成20年住生活総合調査』個票データ",
+     "総務省『住宅土地統計調査』(住生活総合調査のサブサンプル)"
+    ],
+    "pred": [
+     "国土交通白書",
+     "土地白書",
+     "『住宅土地統計調査』",
+     "平成20年住生活総合調査"
+    ]
+   },
+   {
+    "doc": "01049_ckg_19_1_19_169",
+    "zone": "B",
+    "why": "cast_边界",
+    "gold": [
+     "平成28年版小田原市統計要覧",
+     "近代的果樹園経営の指標(2016)",
+     "広島県果樹農業振興計画"
+    ],
+    "pred": [
+     "平成28年版小田原市統計要覧",
+     "神奈川県の近代的果樹園経営の指標(2016)"
+    ]
+   },
+   {
+    "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "標準ディジタル画像データベース(胸部腫瘤陰影像および非腫瘤陰影像)",
+     "マンモグラフィ典型症例画像データベース"
+    ],
+    "pred": [
+     "標準ディジタル画像データベース"
+    ]
+   },
+   {
+    "doc": "01096_johokanri_45_9_45_9_613",
+    "zone": "B",
+    "why": "gold_不可见",
+    "gold": [
+     "S·F·X KnowledgeBase",
+     "CrossRef MDDB"
+    ],
+    "pred": [
+     "NCBI",
+     "利用統計データ"
+    ]
+   }
+  ]
+ }
+}

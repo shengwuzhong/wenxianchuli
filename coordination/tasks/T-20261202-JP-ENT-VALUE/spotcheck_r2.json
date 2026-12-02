@@ -1,0 +1,319 @@
+[
+ {
+  "cls": "基金",
+  "doc": "00049_jsoft_28_6_28_952",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228"
+  ],
+  "pred": [
+   "JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00067_shogakushodoshi_2024_34_2024_1",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "令和四年度書学書道史学会研究促進助成金"
+  ],
+  "pred": [
+   "令和四年度書学書道史学会研究促進助成金"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00099_japannctam_66_0_66_157",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "JSPS 科研費 JP20K04351"
+  ],
+  "pred": [
+   "JSPS 科研費 JP20K04351"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "JSPS 科研費 20K12927"
+  ],
+  "pred": [
+   "JSPS 科研費 20K12927"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00198_jhej_70_2_70_68",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "愛知淑徳大学研究助成"
+  ],
+  "pred": [
+   "愛知淑徳大学研究助成"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00006_jasvet_33_1_33_17",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "本研究の一部は JPSP 科研費 16K01054 の助成を受けた。"
+  ],
+  "pred": [
+   "JPSP 科研費 16K01054"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00026_ieejpes_132_4_132_4_309",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "なお,本研究の一部は,パワーアカデミーからの特別推進研究の助成を受けてなされたものである。"
+  ],
+  "pred": [
+   "パワーアカデミー",
+   "特別推進研究"
+  ],
+  "verbatim": [
+   true,
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00054_analsci_20_3_20_3_575",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+  ],
+  "pred": [
+   "Grant-in-Aid for Scientific Research (C) from the Ministry of Education"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00139_analsci_32_1_32_79",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS)"
+  ],
+  "pred": [
+   "Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983)"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "基金",
+  "doc": "00182_vconf_2022_0_2022_108",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "国立研究開発法人科学技術復興機構によるジュニアドクター育成塾"
+  ],
+  "pred": [
+   "ジュニアドクター育成塾",
+   "国立研究開発法人科学技術復興機構"
+  ],
+  "verbatim": [
+   true,
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00067_shogakushodoshi_2024_34_2024_1",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "早稲田大学図書館古典籍総合データベース"
+  ],
+  "pred": [
+   "早稲田大学図書館古典籍総合データベース"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "平成25年版消費者白書"
+  ],
+  "pred": [
+   "「平成25年版消費者白書」"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+  "zone": "A",
+  "ok": true,
+  "gold": [
+   "iweb",
+   "筑波コーパス"
+  ],
+  "pred": [
+   "iweb",
+   "筑波コーパス"
+  ],
+  "verbatim": [
+   true,
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00328_aija_66_540_66_KJ00004226029",
+  "zone": "B",
+  "ok": true,
+  "gold": [
+   "標準気象データ(東京)"
+  ],
+  "pred": [
+   "標準気象データ（東京）"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+  "zone": "B",
+  "ok": true,
+  "gold": [
+   "Swiss-Prot"
+  ],
+  "pred": [
+   "Swiss-Prot"
+  ],
+  "verbatim": [
+   false
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00011_jacc_51_0_51_0_133",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "PhysioBank(sleep-edf, 識別符号 sc4002e0, sc4012e0, sc4102e0, sc4112e0)"
+  ],
+  "pred": [
+   "生体信号データベース",
+   "PhysioBank",
+   "sc4002e0, sc4012e0, sc4102e0, sc4112e0"
+  ],
+  "verbatim": [
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "気象庁気象月報(2000.1月~3月の屋久島の最多風向)"
+  ],
+  "pred": [
+   "気象庁気象月報"
+  ],
+  "verbatim": [
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00084_jsis_2010_611_2010_611_157",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "Webcat Plus"
+  ],
+  "pred": [
+   "コンセンサス",
+   "Webcat Plus"
+  ],
+  "verbatim": [
+   true,
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00106_ajhs_6_0_6_59",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録(文献抽出に用いたデータベース、全173件)"
+  ],
+  "pred": [
+   "沖縄県総合教育センター研究集録",
+   "沖縄県立総合教育センター研究集録",
+   "病弱特別支援学校研究集録"
+  ],
+  "verbatim": [
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "cls": "数据集",
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "ok": false,
+  "gold": [
+   "『出版指標年報』の統計情報"
+  ],
+  "pred": [
+   "『出版指標年報』"
+  ],
+  "verbatim": [
+   true
+  ]
+ }
+]

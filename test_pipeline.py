@@ -2444,6 +2444,72 @@ class BodyStartTest(unittest.TestCase):
         self.assertIsNone(entity._ref_cut_point(pdata, [0], {}))
 
 
+
+class EntityPhraseValueTest(unittest.TestCase):
+    """T-20261202-JP-ENT-VALUE 二轮：基金/数据集的值取「原文短语」而不是词典命中片段。"""
+
+    @staticmethod
+    def _rec(kind, name, slice_, uid="u1"):
+        return {"kind": kind, "name_model": name, "source": "rule",
+                "locations": [{"segments": [{"uid": uid, "page": 1, "slice": slice_}]}],
+                "sources": ["rule"]}
+
+    def _apply(self, recs, text, uid="u1"):
+        from metapy.entity import apply_value_forms
+        return apply_value_forms(recs, {uid: (text, 1, False)})
+
+    def test_funding_lead_and_tail_trimmed(self):
+        # gold 记「機構+事業+課題号」，引导语与谓语不算值
+        text = u"本研究は JSPS 科研費 JP22K04437 の助成を受けた。"
+        out, _ = self._apply([self._rec("funding", "JP22K04437", "JP22K04437")], text)
+        self.assertEqual(out[0]["raw"], u"JSPS 科研費 JP22K04437")
+
+    def test_funding_absorbs_grant_number_list(self):
+        text = u"JSPS 科研費 JP 25730070, JP 25280110, JP 25540159 の助成"
+        out, _ = self._apply([self._rec("funding", "JSPS", "JSPS")], text)
+        self.assertEqual(out[0]["raw"], u"JSPS 科研費 JP 25730070, JP 25280110, JP 25540159")
+
+    def test_funding_absorbs_parenthetical(self):
+        text = u"厚生省厚生科学研究費補助金(長寿科学総合研究事業)による"
+        out, _ = self._apply([self._rec("funding", "厚生科学研究費", "厚生科学研究費")], text)
+        self.assertEqual(out[0]["raw"], u"厚生省厚生科学研究費補助金(長寿科学総合研究事業)")
+
+    def test_funding_bracket_closed(self):
+        # 命中片段落在括号里：右边界要补到配对括号
+        text = u"謝辞：本研究は日本学術振興会科学研究費（B）（課題番号:24310174 研究代表者:鬼倉）の一部"
+        out, _ = self._apply([self._rec("funding", "24310174", "24310174")], text)
+        self.assertTrue(out[0]["raw"].endswith(u"）") or out[0]["raw"].endswith(u")"))
+
+    def test_funding_no_extension_without_funding_word(self):
+        # 中间夹着状语（幸運にも2016年に）就不扩，宁可留命中片段
+        text = u"幸運にも2016年に科学技術振興機構の支援を受けた。"
+        out, _ = self._apply([self._rec("funding", "科学技術振興機構", "科学技術振興機構")], text)
+        self.assertEqual(out[0]["raw"], u"科学技術振興機構")
+
+    def test_span_containment_merges_same_statement(self):
+        # JSPS 与 科研費 是同一句里的两个词：合并成一条，值是整段短语
+        text = u"JSPS 科研費 JP20K04351 の助成を受けた。"
+        recs = [self._rec("funding", "JSPS", "JSPS"), self._rec("funding", "科研費", "科研費")]
+        out, _ = self._apply(recs, text)
+        self.assertEqual(len(out), 1)
+        self.assertEqual(out[0]["raw"], u"JSPS 科研費 JP20K04351")
+
+    def test_dataset_absorbs_parenthetical(self):
+        text = u"気象庁気象月報(2000.1月~3月の屋久島の最多風向)を用いた。"
+        out, _ = self._apply([self._rec("dataset", "気象庁気象月報", "気象庁気象月報")], text)
+        self.assertEqual(out[0]["raw"], u"気象庁気象月報(2000.1月~3月の屋久島の最多風向)")
+
+    def test_dataset_does_not_absorb_nominal_tail(self):
+        # 「のデータ」不是资料名的一部分（gold 不记），不能吸
+        text = u"国勢調査 (2005) のデータを用いた。"
+        out, _ = self._apply([self._rec("dataset", "国勢調査", "国勢調査")], text)
+        self.assertEqual(out[0]["raw"], u"国勢調査 (2005)")
+
+    def test_software_untouched_by_phrase_rule(self):
+        text = u"統計解析には GraphPad Prism 8 を用いた。"
+        out, _ = self._apply([self._rec("software", "GraphPad Prism", "GraphPad Prism")], text)
+        self.assertEqual(out[0]["raw"], u"GraphPad Prism")
+
 if __name__ == "__main__":
     unittest.main()
 

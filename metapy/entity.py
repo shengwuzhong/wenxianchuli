@@ -1151,12 +1151,14 @@ def _vn_subsumed(a, b):
 
 
 def _trim_half_quote(s):
-    """只去**不成对**的书名/引用号，成对的（『出版指標年報』）保留原样。"""
+    """只去**不成对**的书名/引用号，成对的（『出版指標年報』、(2005)）保留原样。"""
     t = (s or "").strip()
     for op, cl in _QUOTE_PAIR:
-        if t.startswith(op) and (len(t) < 2 or not t.endswith(cl)):
+        if t.count(op) == t.count(cl):
+            continue          # 成对/都没有：不是半截，原样返回
+        if t.startswith(op):
             return t[len(op):].strip()
-        if t.endswith(cl) and not t.startswith(op):
+        if t.endswith(cl):
             return t[:-len(cl)].strip()
     return t
 
@@ -1182,16 +1184,244 @@ def _merge_into(dst, src):
     return dst
 
 
+_FD_CLAUSE = re.compile(u"[\u3002\uff0e\uff01\uff1f\n\u3001,\uff0c;\uff1b]")
+# 资助声明的引导语（gold 多数不记，值从机构名开始）。逐条独立，避免「空匹配」把首字吃掉。
+_FD_LEAD = (
+    re.compile(u"^(?:a|an|the)\\s+(?=[A-Z])"),
+    re.compile(u"^(?:なお|また|さらに|ただし|とくに|特に)\\s*[、,]\\s*"),
+    re.compile(u"^(?:謝辞|謝\\s*辞|記\\s*して|Acknowledg(?:e)?ments?)\\s*[：:．.]?\\s*", re.I),
+    re.compile(u"^(?:本研究|本稿|本論文|本調査|本報|本プロジェクト|本研究課題|この研究|"
+               u"今回の研究|本研究成果)(?:の一部|の一環|成果の一部)?(?:は|が|も)?[、,]?\\s*"),
+    re.compile(u"^(?:This|The present)\\s+(?:work|study|research|paper|project)"
+               u"(?:\\s+(?:was|were|is|are|has been|have been))?"
+               u"(?:\\s+(?:partially|partly|in part))?"
+               u"(?:\\s+(?:supported|funded|carried out|conducted|made possible|"
+               u"financially supported))?"
+               u"(?:\\s+(?:in part))?"
+               u"(?:\\s+(?:by|under|with|from|through|as part of|of))?\\s*", re.I),
+    re.compile(u"^(?:and\\s+)?(?:was\\s+|were\\s+|is\\s+|are\\s+)?"
+               u"(?:sponsored|funded|supported|granted|provided|financed|subsidized)"
+               u"(?:\\s+(?:in\\s+part|partially|partly))?"
+               u"(?:\\s+(?:by|from|under|through))?\\s*(?:the\\s+)?", re.I),
+)
+# 值右侧还能算同一短语的成分：括注 / 括号项目名 / 课题号 / 年度区间 / 名称尾巴 / accession
+# 基金与数据集分开：基金遇到「の助成」必须停下（那是谓语），数据集「の統計情報」是名称一部分。
+_CTX_PREFIX = u"^[\\s\\u3000、,，・/／]*(?:および|及び|and|&)?[\\s\\u3000]*"
+# 名称尾巴：補助金/報告書/事業/研究…（整词收尾；不以「の」开头，那是谓语）
+_CTX_NAME = (u"(?:(?!の|による|によって|より|に)[^\\s。．、,，」』｣（()）]{0,30}?"
+             u"(?:補助金|助成金|研究助成|助成|研究費|科研費|科学研究費|奨励金|報告書|事業|"
+             u"プログラム|プロジェクト|プラン|計画|基金|年版|データベース|白書)"
+             u"(?![\\u3040-\\u309f]))")
+# 除"名称尾巴"以外的可续成分（括号/引号项目名/课题号/年度/英文 grant/编号）
+_CTX_BASE = (u"(?:"
+             u"[（(](?![0-9０-９]{1,2}[）)])[^（()）]{1,120}[）)]"
+             u"|「[^「」]{1,80}」|『[^『』]{1,80}』"
+             u"|(?:JP|JST|JSPS)[\\s\\u3000]*\\d{2,3}[\\s\\u3000]*[A-Z]?[\\s\\u3000]*\\d{2,5}"
+             u"|\\d{2,3}[\\s\\u3000]*[A-Z][\\s\\u3000]*\\d{2,5}"
+             u"|[A-Z]{2,6}[\\s\\u3000]*[-－]?[\\s\\u3000]*\\d{3,}"
+             u"|\\d{4}[\\s\\u3000]*[~〜\\-–][\\s\\u3000]*\\d{4}[\\s\\u3000]*年度?"
+             u"|(?:from|by|of|under|through)\\s+(?:the\\s+)?"
+             u"[A-Z][A-Za-z&.,'\\u2019\\-]*(?:\\s+[A-Za-z&.,'\\u2019\\-]+){0,12}"
+             u"|(?:under\\s+)?grant\\s*(?:no\\.?|number)?\\s*[:：]?\\s*"
+             u"[A-Za-z0-9][A-Za-z0-9_.\\-]{2,}"
+             u"(?:\\s*(?:and|,|、)\\s*[A-Za-z0-9][A-Za-z0-9_.\\-]{2,})*"
+             u"|(?=[A-Za-z0-9_.\\-]*\\d)[A-Za-z0-9][A-Za-z0-9_.\\-]{2,}"
+             u")")
+# 基金：括注/编号/年度/名称尾巴都算同一短语（機構+事業+課題号）
+_FD_CONT = re.compile(_CTX_PREFIX + u"(?:" + _CTX_BASE[3:-1] + u"|" + _CTX_NAME[3:-1] + u")")
+# 数据集：只吸括注/编号/年度/「の統計情報」，不吸名称尾巴
+# （「香港センサス統計」这类截断靠尾巴补不回来，反过来会把整句吸进来：00129/01532 实证）
+_DS_CONT = re.compile(_CTX_PREFIX + u"(?:"
+                      u"の[\\s\\u3000]*(?:統計情報|統計|調査結果|結果|年版)"
+                      u"|" + _CTX_BASE[3:-1] + u")")
+# 尾部动词短语（「の助成を受けた」「was supported by」）—— gold 多数截在动词前
+_FD_TAIL = re.compile(
+    u"(?:の|による|によって|より|に)?[\s\u3000]*(?:助成|交付|支援|補助|援助)"
+    u"(?:を|の)?[\s\u3000]*(?:受け|うけ|受けた|受けて|受|され|された|されて|得た|得て)"
+    u"[^。]*$"
+    u"|\s+(?:was|were|is|are)\s+(?:supported|funded|provided|given)\b.*$",
+    re.I)
+# 左扩只在这些词打头时才允许（否则「幸運にも2016年に科学技術振興機構」会把状语吃进来）
+_FUND_WORD = re.compile(
+    u"科研費|科学研究費|研究費|助成|補助金|交付金|奨励|事業|プログラム|プロジェクト|財団|"
+    u"基金|機構|振興会|協会|学会|大学|研究所|センター|省|庁|府|grant|foundation|"
+    u"program|project|fund|society|agency|ministry|institute|university", re.I)
+
+
+
+def _close_brackets(text, end, val, val_start=None):
+    """命中片段常从括号中间开始（`(KAKENHI 26-11983` 的编号），把右边界推到配对的右括号。"""
+    if val_start is None:
+        val_start = 0
+    for op, cl in ((u"(", u")"), (u"（", u"）"), (u"「", u"」"), (u"『", u"』")):
+        while val.count(op) > val.count(cl):
+            i = text.find(cl, end)
+            if i < 0 or i - end > 160:
+                break
+            end = i + 1
+            val = text[val_start:end]
+    return end
+
+
+def _trim_value(s):
+    # 只修首尾空白与分隔符：括号要留着（`(2005)` 的右括号是值的一部分，gold 也带）
+    t = re.sub(u"^[\s\u3000、,;；:：\-–—・]+", "", s or "")
+    t = re.sub(u"[\s\u3000、,;；:：\-–—・]+$", "", t)
+    return t
+
+
+# 「机构 + 助词 + 项目」之间的连接词（超过 12 字或夹了别的成分就不并）
+# 必须有实义连接词（からの/による/の/と…）：只隔逗号的两笔课题号在 gold 里常是两条，不并
+_GAP = re.compile(u"(?=[^、,，\\s]*[^\\s、,，・])[の・、,，とや及びからによるによってまでへ\\s]{1,12}")
+def _extend_left(text, start, lead_res, limit=90, win=240):
+    """把值左边界推到资助短语起点：截到最近的句读，再去掉引导语。
+
+    limit 之外（中间夹了别的成分）或中间不带资助词时，退回命中片段起点。
+    """
+    seg = text[max(0, start - win):start]
+    cut = 0
+    for m in _FD_CLAUSE.finditer(seg):
+        cut = m.end()
+    body = seg[cut:]
+    if lead_res:
+        changed = True
+        while changed and body:
+            changed = False
+            for lr in lead_res:
+                m = lr.match(body)
+                if m and m.end() > 0:
+                    body = body[m.end():]
+                    changed = True
+                    break
+    delta = len(body)
+    if delta <= 0 or delta > limit:
+        return start
+    if not (_FUND_WORD.search(body) or re.fullmatch(r"[\sA-Za-z&\-\.]{2,20}", body.strip())):
+        return start
+    return start - delta
+
+
+def _extend_right(text, end, pat, limit=8):
+    pos = end
+    for _ in range(limit):
+        m = pat.match(text[pos:pos + 160])
+        if not m or m.end() == 0:
+            break
+        pos += m.end()
+    return pos
+
+
+def _first_hit(text, needle):
+    """needle 在块内的命中位置；同一块多次出现时取第一次（记录本就指这一处）。"""
+    m = re.search(re.escape(needle), text)
+    return (m.start(), m.end()) if m else None
+
+
+def _phrase_values(records, uidmap):
+    """把基金/数据集的值从「词典命中片段」扩成「原文短语」（逐条扩展，不跨记录合并）。
+
+    依据 gold：基金记的是资助声明（機構+事業+課題号；74/85 是"机构名起、课题号止"的名词短语），
+    数据集记的是资料名 + 限定语（括注/年度/accession/「の統計情報」）。
+    扩不出来（中间夹了别的成分、没资助词、超长）就退回命中片段。
+    返回 {id(rec): value}。
+    """
+    if not uidmap:
+        return {}
+    out, kinds = {}, {}
+    for rec in records:
+        kind = rec.get("kind")
+        if kind not in ("funding", "dataset"):
+            continue
+        seg0 = None
+        for loc in rec.get("locations") or []:
+            for seg in loc.get("segments") or []:
+                if (seg.get("slice") or "").strip():
+                    seg0 = seg
+                    break
+            if seg0:
+                break
+        if not seg0:
+            continue
+        text = (uidmap.get(seg0.get("uid")) or ("", 0, False))[0]
+        needle = seg0["slice"].strip()
+        if not text:
+            continue
+        hit = _first_hit(text, needle)
+        if not hit:
+            continue
+        s, e = hit
+        # 命中片段从词中间开始（`G|enerally Recognized…`）：回退到词首，否则值是半截词
+        if s > 0 and re.match(r"[a-z]", needle[:1]) and re.match(r"[A-Za-z]", text[s - 1]):
+            while s > 0 and re.match(r"[A-Za-z]", text[s - 1]):
+                s -= 1
+        if kind == "funding":
+            s = _extend_left(text, s, _FD_LEAD)
+            # 先补右括号再续扩：命中片段常落在括号里（`(KAKENHI 26-11983`
+            # 后面紧跟 `) from the Japan Society…`），顺序反了就续不上（00139 实证）
+            e = _close_brackets(text, e, text[s:e], s)
+            e = _extend_right(text, e, _FD_CONT)
+            e = _close_brackets(text, e, text[s:e], s)
+            val = _FD_TAIL.sub("", text[s:e])
+        else:
+            e = _close_brackets(text, e, text[s:e], s)
+            e = _extend_right(text, e, _DS_CONT)
+            e = _close_brackets(text, e, text[s:e], s)
+            val = text[s:e]
+        val = _trim_value(val)
+        if val:
+            out[id(rec)] = (seg0.get("uid"), s, e, val)
+            kinds[id(rec)] = kind
+    # 同一块内两条记录可能是同一条声明：① 嵌套（"JSPS" ⊂ "JSPS 科研費 JP…"）取长者；
+    # ② 相邻且只隔助词（「パワーアカデミー」+「からの」+「特別推進研究」）并成一条，
+    #    值取并集原文 —— gold 把「機構+事業」记成一个元素。
+    by_uid = {}
+    for rid, (uid, s, e, val) in out.items():
+        if kinds.get(rid) != "funding":
+            continue      # 数据集没有「機構+事業」结构，相邻合并只会把不同资料并成一条
+        by_uid.setdefault(uid, []).append([rid, s, e, val])
+    for uid, items in by_uid.items():
+        tu = (uidmap.get(uid) or ("", 0, False))[0]
+        for it in items:
+            for it2 in items:
+                if it2 is not it and it2[1] <= it[1] and it[2] <= it2[2] \
+                        and (it2[2] - it2[1]) > (it[2] - it[1]):
+                    it[1], it[2], it[3] = it2[1], it2[2], it2[3]
+        items.sort(key=lambda x: (x[1], x[2]))
+        merged = [items[0]]
+        for it in items[1:]:
+            prev = merged[-1]
+            gap = tu[prev[2]:it[1]]
+            if 0 <= it[1] - prev[2] <= 12 and _GAP.fullmatch(gap or ""):
+                prev[2] = max(prev[2], it[2])
+                prev[3] = _trim_value(tu[prev[1]:prev[2]])
+            else:
+                merged.append(it)
+        for it in items:
+            for m in merged:
+                if m[1] <= it[1] and it[2] <= m[2]:
+                    out[it[0]] = (uid, m[1], m[2], m[3])
+                    break
+    return {k: v[3] for k, v in out.items()}
+
+
 def apply_value_forms(records, uidmap=None):
     """值形态归一：写 raw、合并同实体的长短写法、去半截引号。返回 (records, 统计)。
 
     uidmap: {uid: (text, page, in_ref)}，用来确认「词典名本身也在原文里」，
     否则像 01574 只写了 GraphPad 的一篇不能凭空补成 GraphPad Prism。
     """
-    stats = {"raw_filled": 0, "merged_same_entity": 0, "quote_trimmed": 0}
+    stats = {"raw_filled": 0, "merged_same_entity": 0, "quote_trimmed": 0,
+             "phrase_expanded": 0}
+    phrases = _phrase_values(records, uidmap)
     # ① raw
     for rec in records:
         if rec.get("kind") not in ("funding", "software", "dataset"):
+            continue
+        pv = phrases.get(id(rec))
+        if pv:
+            # 基金/数据集：值取原文短语（同一句里的多条记录得到同一个值，随后合并成一条）
+            rec["raw"] = pv
+            stats["phrase_expanded"] += 1
             continue
         if not rec.get("raw"):
             span = _value_span(rec)

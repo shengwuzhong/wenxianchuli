@@ -1,0 +1,4382 @@
+{
+ "基金": [
+  {
+   "doc": "00006_jasvet_33_1_33_17",
+   "gold": [
+    "本研究の一部は JPSP 科研費 16K01054 の助成を受けた。"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "16K01054"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "16K01054"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "16K01054 の助成を受けた"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "16K01054 の助成を受けた"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "gold": [
+    "なお,本研究の一部は,パワーアカデミーからの特別推進研究の助成を受けてなされたものである。"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "パワーアカデミーからの特別推進研究"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "パワーアカデミーからの特別推進研究"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "パワーアカデミーからの特別推進研究の助成を受けてなされたものである"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "パワーアカデミーからの特別推進研究の助成を受けてなされたものである"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00049_jsoft_28_6_28_952",
+   "gold": [
+    "JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "本研究は JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "本研究は JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "本研究は JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228 の助成を受けたものです"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "本研究は JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228 の助成を受けたものです"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "gold": [
+    "This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "gold": [
+    "令和四年度書学書道史学会研究促進助成金"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "本研究は、令和四年度書学書道史学会研究促進助成金"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "本研究は、令和四年度書学書道史学会研究促進助成金"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "本研究は、令和四年度書学書道史学会研究促進助成金の交付を受けてなった"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "本研究は、令和四年度書学書道史学会研究促進助成金の交付を受けてなった"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00099_japannctam_66_0_66_157",
+   "gold": [
+    "JSPS 科研費 JP20K04351"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "JP20K04351"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "JP20K04351"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "JP20K04351 の助成を受けたものです"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "JP20K04351 の助成を受けたものです"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00129_jshuppan_52_0_52_1",
+   "gold": [
+    "JSPS 科研費 20K12927"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "本稿は JSPS 科研費 20K12927"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "本稿は JSPS 科研費 20K12927"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "本稿は JSPS 科研費 20K12927 の助成を受けたものである"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "本稿は JSPS 科研費 20K12927 の助成を受けたものである"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00139_analsci_32_1_32_79",
+   "gold": [
+    "Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "KAKENHI 26-11983"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "KAKENHI 26-11983"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00182_vconf_2022_0_2022_108",
+   "gold": [
+    "国立研究開発法人科学技術復興機構によるジュニアドクター育成塾"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "ジュニアドクター育成塾",
+      "本研究は、国立研究開発法人科学技術復興機構によるジュニアドクター育成塾"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "ジュニアドクター育成塾",
+      "本研究は、国立研究開発法人科学技術復興機構によるジュニアドクター育成塾"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "ジュニアドクター育成塾の一環で、中学1年生とともに研究として、伝統的工芸品のメタバース開発を行なった",
+      "本研究は、国立研究開発法人科学技術復興機構によるジュニアドクター育成塾という、福井工業高等専門学校（福井高専）による小中学生を対象とした将来の研究者（ドクター）を発掘・育成するためのプロジェクト（クラフテックラボ）から派生したものである[1"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "ジュニアドクター育成塾の一環で、中学1年生とともに研究として、伝統的工芸品のメタバース開発を行なった",
+      "本研究は、国立研究開発法人科学技術復興機構によるジュニアドクター育成塾という、福井工業高等専門学校（福井高専）による小中学生を対象とした将来の研究者（ドクター）を発掘・育成するためのプロジェクト（クラフテックラボ）から派生したものである[1"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "gold": [
+    "愛知淑徳大学研究助成"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "本研究は愛知淑徳大学研究助成"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "本研究は愛知淑徳大学研究助成"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "本研究は愛知淑徳大学研究助成を受けたものである"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "本研究は愛知淑徳大学研究助成を受けたものである"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00206_bpb_25_8_25_8_970",
+   "gold": [
+    "Ministry of Education, Culture, Sports, Science and Technology, Japan"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science and Technology",
+      "Ministry of Education, Culture, Sports, Science and Technology"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+      "Ministry of Education, Culture, Sports, Science and Technology, Japan"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+      "Ministry of Education, Culture, Sports, Science and Technology, Japan"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00214_jjrt_66_11_66_11_1485",
+   "gold": [
+    "JST 戦略的創造研究推進事業さきがけ"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "科学技術振興機構さきがけ"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "科学技術振興機構さきがけ"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "科学技術振興機構さきがけ"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "科学技術振興機構さきがけ"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "gold": [
+    "Grant-in-Aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+    "Japan Arteriosclerosis Prevention Fund",
+    "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "No. C20590829"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "No. C20590829"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "No. C20590829) from the Ministry of Education, Science, and Culture in Japan, a grant from the Japan Arteriosclerosis Prevention Fund, and a Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "No. C20590829) from the Ministry of Education, Science, and Culture in Japan, a grant from the Japan Arteriosclerosis Prevention Fund, and a Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00516_jjsei_17_1_17_KJ00002152691",
+   "gold": [
+    "平成12年度文部科学省科学研究費萌芽的研究 (#12878034 代表者 塚本榮一)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "文部科学省科学研究費"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省科学研究費"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "文部科学省科学研究費萌芽的研究(#12878034代表者塚本榮一)の補助を受けて行われた"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省科学研究費萌芽的研究(#12878034代表者塚本榮一)の補助を受けて行われた"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "gold": [
+    "明治大学大学院研究調査プログラム"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "明治大学大学院研究調査プログラム"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "明治大学大学院研究調査プログラム"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "明治大学大学院研究調査プログラム」による助成を受けました"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "明治大学大学院研究調査プログラム」による助成を受けました"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00535_irdr_12_4_12_2023.01086",
+   "gold": [
+    "This work was supported by a grant from the Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)."
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "No. 2022YQ058"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "No. 2022YQ058"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "No. 2022YQ058"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "No. 2022YQ058"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00536_let_57_0_57_1",
+   "gold": [
+    "JSPS KAKENHI Grant Numbers JP19K00899"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "RQ1) and per perceptual valence (RQ2",
+      "JSPS KAKENHI Grant Numbers JP19K00899"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "RQ1) and per perceptual valence (RQ2",
+      "JSPS KAKENHI Grant Numbers JP19K00899"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "RQ1) and per perceptual valence (RQ2",
+      "JSPS KAKENHI Grant Numbers JP19K00899) includes material development for effective electronic vocabulary learning as well as experimental investigations to enrich the New Academic Word List (Browne, Culligan, & Phillips, 2013) with emotional data, sentences, and audio clips"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "RQ1) and per perceptual valence (RQ2",
+      "JSPS KAKENHI Grant Numbers JP19K00899) includes material development for effective electronic vocabulary learning as well as experimental investigations to enrich the New Academic Word List (Browne, Culligan, & Phillips, 2013) with emotional data, sentences, and audio clips"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00856_jscejhe_71_4_71_164",
+   "gold": [
+    "日本学術振興会科学研究費補助金基盤研究(B) (課題番号:24310174 研究代表者:鬼倉徳雄)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "課題番号:24310174"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "課題番号:24310174"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "課題番号:24310174研究代表者：鬼倉徳雄）の一部を使用した"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "課題番号:24310174研究代表者：鬼倉徳雄）の一部を使用した"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00881_ijwss_19_0_19_6",
+   "gold": [
+    "National Research Council of Thailand (NRCT)",
+    "Center of Excellence for Innovation in Chemistry (PERCH-CIC)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "NRCT) and Center of Excellence for Innovation in Chemistry (PERCH-CIC"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "NRCT) and Center of Excellence for Innovation in Chemistry (PERCH-CIC"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "NRCT) and Center of Excellence for Innovation in Chemistry (PERCH-CIC"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "NRCT) and Center of Excellence for Innovation in Chemistry (PERCH-CIC"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01197_kobunshi_73_4_73_141",
+   "gold": [
+    "科学技術振興機構(JST) さきがけ1細胞プロジェクト"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "科学技術振興機構(JST) さきがけ1細胞プロジェクト"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "科学技術振興機構(JST) さきがけ1細胞プロジェクト"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "科学技術振興機構(JST) さきがけ1細胞プロジェクトに採択され、1細胞糖鎖解析技術の開発を開始する機会を得た"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "科学技術振興機構(JST) さきがけ1細胞プロジェクトに採択され、1細胞糖鎖解析技術の開発を開始する機会を得た"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01220_pscjspe_2022S_0_2022S_276",
+   "gold": [
+    "JSPS 科研費 JP19H02154",
+    "JP20H05886"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "JP19H02154, JP20H05886"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "JP19H02154, JP20H05886"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "JP19H02154, JP20H05886 の助成を受けたものである"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "JP19H02154, JP20H05886 の助成を受けたものである"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01259_todaibusseironshu_8_0_8_2",
+   "gold": [
+    "本研究は平成15年度科学研究費補助金による研究成果の一部である。"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "科学研究費"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "科学研究費"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "科学研究費補助金による研究成果の一部である"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "科学研究費補助金による研究成果の一部である"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01274_jsaeronbun_56_5_56_20254606",
+   "gold": [
+    "本研究はJSPS 科研費 JP22K04437 の助成をうけた"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "JP22K04437",
+      "文部科学省科学研究費「環境科学」特別研究 (1979)\n(3) 環境省"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "JP22K04437",
+      "文部科学省科学研究費「環境科学」特別研究 (1979)\n(3) 環境省"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "JP22K04437 の助成をうけた",
+      "文部科学省科学研究費「環境科学」特別研究 (1979)\n(3) 環境省大気生活環境室：低周波音問題対応の手引書(2004"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "JP22K04437 の助成をうけた",
+      "文部科学省科学研究費「環境科学」特別研究 (1979)\n(3) 環境省大気生活環境室：低周波音問題対応の手引書(2004"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+   "gold": [
+    "厚生省厚生科学研究費補助金(長寿科学総合研究事業)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "科学研究費"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "科学研究費"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "科学研究費補助金（長寿科学総合研究事業"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "科学研究費補助金（長寿科学総合研究事業"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01281_fms_56_1_56_1_1",
+   "gold": [
+    "This study was supported in part by a Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01526_jar_24_3_24_3_201",
+   "gold": [
+    "文部科学省地球観測システム推進プラン:対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」(研究代表:高村民雄)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング",
+      "本研究は文部科学省"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング",
+      "本研究は文部科学省"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング」のもとで，5 地点の強化観測サイト（沖縄辺戸岬，福江島，宮古島，タイ・Phimai，中国・合肥）においては，統一されたエアロゾル・インレット（GEOSS-SKYNET インレット）を整備することが計画された",
+      "本研究は文部科学省地球観測システム推進プラン：対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」（研究代表：高村民雄）により実施された"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング」のもとで，5 地点の強化観測サイト（沖縄辺戸岬，福江島，宮古島，タイ・Phimai，中国・合肥）においては，統一されたエアロゾル・インレット（GEOSS-SKYNET インレット）を整備することが計画された",
+      "本研究は文部科学省地球観測システム推進プラン：対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」（研究代表：高村民雄）により実施された"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01536_ihj_62_5_62_21-054",
+   "gold": [
+    "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396)",
+    "Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69)",
+    "Natural Science Foundation of Fujian Province (No. 2015J01531)",
+    "Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015)",
+    "Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396), the Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69), the Natural Science Foundation of Fujian Province (No. 2015J01531), Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396), the Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69), the Natural Science Foundation of Fujian Province (No. 2015J01531), Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396), the Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69), the Natural Science Foundation of Fujian Province (No. 2015J01531), Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015), and Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396), the Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69), the Natural Science Foundation of Fujian Province (No. 2015J01531), Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015), and Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01550_jjapbot_88_1_88_88_1_10410",
+   "gold": [
+    "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "No. 13375003"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "No. 13375003"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "No. 13375003 to J"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "No. 13375003 to J"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01574_ddt_18_1_18_2023.01102",
+   "gold": [
+    "JSPS KAKENHI (grant numbers JP16H05819, JP17K08811, and JP20H03482 to H.T.)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "JP16H05819, JP17K08811, and JP20H03482"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "JP16H05819, JP17K08811, and JP20H03482"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "JP16H05819, JP17K08811, and JP20H03482 to H"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "JP16H05819, JP17K08811, and JP20H03482 to H"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01597_koron_64_7_64_7_471",
+   "gold": [
+    "文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」",
+    "平成18年度科学研究費補助金(若手研究(B),課題番号18750194)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "課題番号2006B1024)として行った．また，本研究は，文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」および平成 18 年度科学研究費補助金(若手研究(B)，課題番号18750194"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "課題番号2006B1024)として行った．また，本研究は，文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」および平成 18 年度科学研究費補助金(若手研究(B)，課題番号18750194"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "課題番号2006B1024)として行った．また，本研究は，文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」および平成 18 年度科学研究費補助金(若手研究(B)，課題番号18750194)の資金援助を得て行った"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "課題番号2006B1024)として行った．また，本研究は，文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」および平成 18 年度科学研究費補助金(若手研究(B)，課題番号18750194)の資金援助を得て行った"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01681_jsmemsd_2011_0_2011_35",
+   "gold": [
+    "科学研究費 (基盤研究 (C) No. 20500142)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "No. 20500142"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "No. 20500142"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "No. 20500142) による"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "No. 20500142) による"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01770_jhbl_98_0_98_1",
+   "gold": [
+    "NSF-PEET grant DEB-9521883"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "This work was supported by NSF"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "This work was supported by NSF"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "This work was supported by NSF-PEET grant DEB-9521883, which is acknowledged Evans, A"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "This work was supported by NSF-PEET grant DEB-9521883, which is acknowledged Evans, A"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01827_jschn_33_0_33_33_106",
+   "gold": [
+    "北海道医療大学看護福祉学部学会の研究助成"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "厚生労働省",
+      "厚生労働省",
+      "厚生労働省",
+      "厚生労働省",
+      "内閣府"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "厚生労働省",
+      "厚生労働省",
+      "厚生労働省",
+      "厚生労働省",
+      "内閣府"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "厚生労働省，2017",
+      "厚生労働省，2022）の地域母子保健活動の実際について問う内容にセンターの項目が含まれており、教育を受けて国家資格を取得する過程の中で助産師が知識を習得していること、さらに、助産師は常に妊娠期から育児期の女性やその家族を支援していることが推察される",
+      "厚生労働省，2022）の地域母子保健活動の実際について問う内容にセンターの項目が含まれており、教育を受けて国家資格を取得する過程の中で助産師が知識を習得していること、さらに、助産師は常に妊娠期から育児期の女性やその家族を支援していることが推察される",
+      "厚生労働省子ども・子育て支援推進調査研究事業 地域子育て支援拠点事業及び利用者支援事業(基本型)における利用者の個別ニーズの把握・相談対応状況に関する調査研究",
+      "内閣府，2022）を参照して、センターが実施する利用者支援事業（基本型・特定型・母子保健型）の内容としてあげられていた15項目を示し、知っている項目を選択してもらった"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "厚生労働省，2017",
+      "厚生労働省，2022）の地域母子保健活動の実際について問う内容にセンターの項目が含まれており、教育を受けて国家資格を取得する過程の中で助産師が知識を習得していること、さらに、助産師は常に妊娠期から育児期の女性やその家族を支援していることが推察される",
+      "厚生労働省，2022）の地域母子保健活動の実際について問う内容にセンターの項目が含まれており、教育を受けて国家資格を取得する過程の中で助産師が知識を習得していること、さらに、助産師は常に妊娠期から育児期の女性やその家族を支援していることが推察される",
+      "厚生労働省子ども・子育て支援推進調査研究事業 地域子育て支援拠点事業及び利用者支援事業(基本型)における利用者の個別ニーズの把握・相談対応状況に関する調査研究",
+      "内閣府，2022）を参照して、センターが実施する利用者支援事業（基本型・特定型・母子保健型）の内容としてあげられていた15項目を示し、知っている項目を選択してもらった"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01859_jrps_4_1_4_57",
+   "gold": [
+    "科学研究費助成事業(課題番号:20H03087)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "農林水産省",
+      "農林水産省",
+      "農林水産省",
+      "科学研究費助成事業（課題番号：20H03087）の成果の一部である。"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "農林水産省",
+      "農林水産省",
+      "農林水産省",
+      "科学研究費助成事業（課題番号：20H03087）の成果の一部である。また，多面的機能支払交付金 実施状況報告（令和元年度）のデータは農林水産省"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "農林水産省が実施したアンケート調査では，景観形成・生活環境保全以外（生態系保全を含む）の活動に取り組みにくい理由として，「専門的技術が必要で，どのような取り組みをすればよいかわかりにくい」という回答が，市町村では86%，対象組織では68%と最も多くなっている7",
+      "農林水産省は，非農家など多様な主体の参加が本交付金を活用した活動にさまざまな影響を与えていると述べている⁷",
+      "農林水産省は，非農家など多様な主体の参加が本交付金を活用した活動にさまざまな影響を与えていると述べている7<sup>）</sup>",
+      "科学研究費助成事業（課題番号：20H03087）の成果の一部である。"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "農林水産省が実施したアンケート調査では，景観形成・生活環境保全以外（生態系保全を含む）の活動に取り組みにくい理由として，「専門的技術が必要で，どのような取り組みをすればよいかわかりにくい」という回答が，市町村では86%，対象組織では68%と最も多くなっている7",
+      "農林水産省は，非農家など多様な主体の参加が本交付金を活用した活動にさまざまな影響を与えていると述べている⁷",
+      "農林水産省は，非農家など多様な主体の参加が本交付金を活用した活動にさまざまな影響を与えていると述べている7<sup>）</sup>",
+      "科学研究費助成事業（課題番号：20H03087）の成果の一部である。また，多面的機能支払交付金 実施状況報告（令和元年度）のデータは農林水産省から提供いただいた"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02084_kaiganrin_22_1_22_1",
+   "gold": [
+    "文部科学省科学研究費(B)研究番号 19H02985"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "研究番号 19H02985"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "研究番号 19H02985"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "研究番号 19H02985 を使用して遂行した"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "研究番号 19H02985 を使用して遂行した"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02096_chikusan_82_2_82_2_147",
+   "gold": [
+    "農林水産省,新たな農林水産政策を推進する実用技術開発事業委託事業「低・未利用食品残さの高度利用技術の開発」(課題番号2001)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "農林水産省"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "農林水産省"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "農林水産省，新たな農林水産政策を推進する実用技術開発事業委託事業「低・未利用食品残さの高度利用技術の開発」（課題番号2001）の研究費により行われたものであることを記し，謝意を表します"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "農林水産省，新たな農林水産政策を推進する実用技術開発事業委託事業「低・未利用食品残さの高度利用技術の開発」（課題番号2001）の研究費により行われたものであることを記し，謝意を表します"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02118_bbb_74_7_74_100078",
+   "gold": [
+    "This study was supported in part by grants from the Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST."
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "gold": [
+    "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "This study was supported by research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "This study was supported by research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "This study was supported by research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "This study was supported by research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+   "gold": [
+    "文部科学省科学研究費補助金(若手研究(B),新学術領域研究)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "本研究の一部は文部科学省科学研究費"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "本研究の一部は文部科学省科学研究費"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "本研究の一部は文部科学省科学研究費補助金（若手研究(B)，新学術領域研究）の支援による"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "本研究の一部は文部科学省科学研究費補助金（若手研究(B)，新学術領域研究）の支援による"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "gold": [
+    "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+    "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "99L01203"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "99L01203"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "99L01203"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "99L01203"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02236_dmj_44_5_44_2025-028",
+   "gold": [
+    "JSPS KAKENHI (ID No. 23K09266 and Kao Crescent award to E.H., 21H01753 to Y.T., 22K19609 and 24K12996 to A.Y.)",
+    "JSPS Cooperative Research Program of “NJRC Mater. & Dev.”"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "ID No. 23K09266"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "ID No. 23K09266"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "ID No. 23K09266 and Kao Crescent award to E"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "ID No. 23K09266 and Kao Crescent award to E"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "gold": [
+    "Council of Agriculture of Taiwan under grant no. 90AS-5.1.1-AD-U1 and 91AS-5.1.1-AD-U1"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "no. 90AS-5."
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "no. 90AS-5."
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "no. 90AS-5.1"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "no. 90AS-5.1"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "gold": [
+    "National Natural Science Foundation of China (No. 81703662)",
+    "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+    "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "No. 81703662), Science and Technology Program of Guangdong Province (No. 2020B121201013) and Key project of Science and Technology of Jiaying University (No. 2017KJZ09"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "No. 81703662), Science and Technology Program of Guangdong Province (No. 2020B121201013) and Key project of Science and Technology of Jiaying University (No. 2017KJZ09"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "No. 81703662), Science and Technology Program of Guangdong Province (No. 2020B121201013) and Key project of Science and Technology of Jiaying University (No. 2017KJZ09"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "No. 81703662), Science and Technology Program of Guangdong Province (No. 2020B121201013) and Key project of Science and Technology of Jiaying University (No. 2017KJZ09"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02329_analsci_30_2_30_257",
+   "gold": [
+    "National Natural Science Foundation of China (No. 21276217)",
+    "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+    "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+    "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+    "Scientific Research Fund of Hunan Provincial Education Department (12C0393)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "12C0393"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "12C0393"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "12C0393"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "12C0393"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "2025_1",
+   "gold": [
+    "文部科学省研究開発局・国立大学法人京都大学防災研究所「奈良盆地東縁断層帯における重点的な調査観測」(2019~2021年度)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "文部科学省",
+      "文部科学省",
+      "奈良盆地東縁断層帯における重点的な調査観測"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省",
+      "文部科学省",
+      "奈良盆地東縁断層帯における重点的な調査観測"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）で課題として残っていた極浅部地下構造の解明など，一部の探査は通常の地中レーダ探査を実施した",
+      "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により掘削された群列ボーリングコアの試料分析を行い，探査断面と合わせて変形構造や活動開始時期を検討した",
+      "奈良盆地東縁断層帯における重点的な調査観測」が実施された"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）で課題として残っていた極浅部地下構造の解明など，一部の探査は通常の地中レーダ探査を実施した",
+      "文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により掘削された群列ボーリングコアの試料分析を行い，探査断面と合わせて変形構造や活動開始時期を検討した",
+      "奈良盆地東縁断層帯における重点的な調査観測」が実施された"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "29_0_29_91",
+   "gold": [
+    "河川環境財団研究助成",
+    "文部科学省気候変動適応技術社会実装プログラム(SI-CAT)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Cfa)を呈する領域地域では富栄養化出現率にばらつきがあり，総じてクロロフィル a濃度の平均値も高い傾向が示されている．特に近畿地方以南の列島で相対的に気温の高い領域では，高い富栄養化出現率，クロロフィル a濃度の平均値も高い結果を示す．その一方で冷帯である貯水池に関しては，富栄養化出現率は著しく低い結果が示されている．ただし，北海道のクロロフィル a濃度の平均値は冷帯の中で相対的に高い値を示している\n3．クロロフィル aの実績結果謝 辞：本研究の一部は，河川環境財団研究助成と文部科学省気候変動適応技術社会実装プログラム(SI-CAT"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Cfa)を呈する領域地域では富栄養化出現率にばらつきがあり，総じてクロロフィル a濃度の平均値も高い傾向が示されている．特に近畿地方以南の列島で相対的に気温の高い領域では，高い富栄養化出現率，クロロフィル a濃度の平均値も高い結果を示す．その一方で冷帯である貯水池に関しては，富栄養化出現率は著しく低い結果が示されている．ただし，北海道のクロロフィル a濃度の平均値は冷帯の中で相対的に高い値を示している\n3．クロロフィル aの実績結果謝 辞：本研究の一部は，河川環境財団研究助成と文部科学省気候変動適応技術社会実装プログラム(SI-CAT"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Cfa)を呈する領域地域では富栄養化出現率にばらつきがあり，総じてクロロフィル a濃度の平均値も高い傾向が示されている．特に近畿地方以南の列島で相対的に気温の高い領域では，高い富栄養化出現率，クロロフィル a濃度の平均値も高い結果を示す．その一方で冷帯である貯水池に関しては，富栄養化出現率は著しく低い結果が示されている．ただし，北海道のクロロフィル a濃度の平均値は冷帯の中で相対的に高い値を示している\n3．クロロフィル aの実績結果謝 辞：本研究の一部は，河川環境財団研究助成と文部科学省気候変動適応技術社会実装プログラム(SI-CAT)によって実施された"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Cfa)を呈する領域地域では富栄養化出現率にばらつきがあり，総じてクロロフィル a濃度の平均値も高い傾向が示されている．特に近畿地方以南の列島で相対的に気温の高い領域では，高い富栄養化出現率，クロロフィル a濃度の平均値も高い結果を示す．その一方で冷帯である貯水池に関しては，富栄養化出現率は著しく低い結果が示されている．ただし，北海道のクロロフィル a濃度の平均値は冷帯の中で相対的に高い値を示している\n3．クロロフィル aの実績結果謝 辞：本研究の一部は，河川環境財団研究助成と文部科学省気候変動適応技術社会実装プログラム(SI-CAT)によって実施された"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "35_12_35_12_737",
+   "gold": [
+    "科学研究費補助金(基盤研究(B)一般)No.18360085"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "No.18360085"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "No.18360085"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "No.18360085の交付を受けて遂行されたものであることを記して、ここに感謝の意を表す"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "No.18360085の交付を受けて遂行されたものであることを記して、ここに感謝の意を表す"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "38_0_38_78",
+   "gold": [
+    "科学研究費補助金(高橋卓也代表「社会が支える森林管理を実現する手法開発のための基礎研究」、平成 27~30 年度、課題番号 15H02871)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "課題番号 15H02871"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "課題番号 15H02871"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "課題番号 15H02871）による研究成果である"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "課題番号 15H02871）による研究成果である"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "40_Supplement1_40_Supplement1_103",
+   "gold": [
+    "平成15年度中山隼夫科学技術文化財団"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "平成15年度中山隼夫科学技術文化財団"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "平成15年度中山隼夫科学技術文化財団"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "平成15年度中山隼夫科学技術文化財団」の研究助成を受けておこなったものである"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "平成15年度中山隼夫科学技術文化財団」の研究助成を受けておこなったものである"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "gold": [
+    "Long-Term Research Project in TMIG"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "Long-Term Research Project in TMIG"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "Long-Term Research Project in TMIG"
+     ]
+    },
+    "sent": {
+     "ok": true,
+     "vals": [
+      "Long-Term Research Project in TMIG"
+     ]
+    },
+    "sent-raw": {
+     "ok": true,
+     "vals": [
+      "Long-Term Research Project in TMIG"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00310_jsaisigtwo_2021_FIN-027_2021_87",
+   "gold": [
+    "JSPS科研費(20K11969)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "本研究はJSPS科研費(20K11969"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "本研究はJSPS科研費(20K11969"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "本研究はJSPS科研費(20K11969)の助成により行われました"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "本研究はJSPS科研費(20K11969)の助成により行われました"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00383_jjws_90_6_90_415",
+   "gold": [
+    "SIP(戦略的イノベーション創造プログラム)「溶接部性能保証のためのシミュレーション技術の開発」",
+    "ImPACT(革新的研究開発推進プログラム)「ユビキタス・パワーレーザーによる安全・安心・長寿社会の実現」"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "全自動溶接システム信頼性実証試験(FAW"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "全自動溶接システム信頼性実証試験(FAW"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "全自動溶接システム信頼性実証試験(FAW)」に参画することになった"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "全自動溶接システム信頼性実証試験(FAW)」に参画することになった"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00419_jshwr_17_0_17_0_42",
+   "gold": [
+    "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行)",
+    "平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司)",
+    "平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行), 平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司), 平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行), 平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司), 平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行), 平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司), 平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)の研究助成によるものである"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行), 平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司), 平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)の研究助成によるものである"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00629_ajps_9_4_9_317",
+   "gold": [
+    "経済産業省の国際共同研究助成事業(NEDO)「歯科用磁性アタッチメントの最適化と国際標準の創成」"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "経済産業省の国際共同研究助成事業（NEDO）の一つとして，「歯科用磁性アタッチメントの最適化と国際標準の創成"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "経済産業省の国際共同研究助成事業（NEDO）の一つとして，「歯科用磁性アタッチメントの最適化と国際標準の創成"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "経済産業省の国際共同研究助成事業（NEDO）の一つとして，「歯科用磁性アタッチメントの最適化と国際標準の創成」なるグラントが2005年に採用された"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "経済産業省の国際共同研究助成事業（NEDO）の一つとして，「歯科用磁性アタッチメントの最適化と国際標準の創成」なるグラントが2005年に採用された"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00697_biophysico_16_0_16_68",
+   "gold": [
+    "Basis for Supporting Innovative Drug Discovery and Life Science Research (BINDS) [JP18am0101065] from Japan Agency for Medical Research and Development (AMED)",
+    "Tokyo Interdisciplinary Life Science Consortium"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "JP18am0101065"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "JP18am0101065"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "JP18am0101065] from Japan Agency for Medical Research and Development (AMED) and by Tokyo Interdisciplinary Life Science Consortium"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "JP18am0101065] from Japan Agency for Medical Research and Development (AMED) and by Tokyo Interdisciplinary Life Science Consortium"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00720_rigaku_40_2_40_KJ00008636894",
+   "gold": [
+    "平成 23 年度研究助成報告書"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "平成 23 年度研究助成"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "平成 23 年度研究助成"
+     ]
+    },
+    "sent": {
+     "ok": true,
+     "vals": [
+      "平成 23 年度研究助成報告書"
+     ]
+    },
+    "sent-raw": {
+     "ok": true,
+     "vals": [
+      "平成 23 年度研究助成報告書"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00724_fstr_23_2_23_237",
+   "gold": [
+    "Grant-in-Aid for Challenging Exploratory Research of the Japan Society for the Promotion of Science (S.A.; grant number 26560045)",
+    "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00930_ijoms_19_2_19_71",
+   "gold": [
+    "Grant-in-Aid for Scientific Research(16K11896, 17K12057, 17K12060) from the Japan Society for the Promotion of Science"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "16K11896, 17K12057, 17K12060",
+      "Grant - in - Aid for Scientific Research"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "16K11896, 17K12057, 17K12060",
+      "Grant - in - Aid for Scientific Research"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "16K11896, 17K12057, 17K12060） from the Japan Society for the Promotion of Science",
+      "Grant - in - Aid for Scientific Research from Ministry of Health, Labor and Welfare 2019, Tokyo, Japan"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "16K11896, 17K12057, 17K12060） from the Japan Society for the Promotion of Science",
+      "Grant - in - Aid for Scientific Research from Ministry of Health, Labor and Welfare 2019, Tokyo, Japan"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01045_cookeryscience_43_2_43_57",
+   "gold": [
+    "みりん製造企業・化工でんぷん製造企業からの受託研究費"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "1882"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "1882"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "1882), 衣・食における色彩嗜好の主成分分析, 東京家政学院紀, **22**, 23-29"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "1882), 衣・食における色彩嗜好の主成分分析, 東京家政学院紀, **22**, 23-29"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01110_apg_69_2_69_201722",
+   "gold": [
+    "the Asahi Glass Foundation (to HT)",
+    "JSPS KAKENHI (grant no. 17H05016 to KS)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Asahi Glass Foundation (to HT) and by the JSPS KAKENHI (grant no. 17H05016"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Asahi Glass Foundation (to HT) and by the JSPS KAKENHI (grant no. 17H05016"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Asahi Glass Foundation (to HT) and by the JSPS KAKENHI (grant no. 17H05016 to KS"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Asahi Glass Foundation (to HT) and by the JSPS KAKENHI (grant no. 17H05016 to KS"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+   "gold": [
+    "この成果は、平成27~29年度の環境省CO排出削減対策強化誘導型技術開発・実証事業の「帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発」の実施により得られたものです。"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発｣の実施により得られたものです"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発｣の実施により得られたものです"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01433_jsdt_55_10_55_581",
+   "gold": [
+    "本調査は,アッヴィ合同会社の研究助成金提供により実施した."
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "科学研究費",
+      "科学研究費"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "科学研究費",
+      "科学研究費"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "科学研究費補助金 肝炎等克服政策研究事業「肝炎ウイルス感染状況と感染後の長期経過に関する研究」総括研究報告書",
+      "科学研究費補助金（肝炎等克服政策研究事業）平成30年度「肝炎ウイルス感染状況と感染後の長期経過に関する研究」分担研究報告書"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "科学研究費補助金 肝炎等克服政策研究事業「肝炎ウイルス感染状況と感染後の長期経過に関する研究」総括研究報告書",
+      "科学研究費補助金（肝炎等克服政策研究事業）平成30年度「肝炎ウイルス感染状況と感染後の長期経過に関する研究」分担研究報告書"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01978_jsppe_39_1_39_39-1-03",
+   "gold": [
+    "JSPS科研費19K11587,16K01638,及び21K11533"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "文部科学省",
+      "文部科学省",
+      "本研究はJSPS科研費19K11587,16K01638，及び21K11533"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省",
+      "文部科学省",
+      "本研究はJSPS科研費19K11587,16K01638，及び21K11533"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "文部科学省、2017c），並びに、ドリブル及び守備に関する技能は、検討していない",
+      "文部科学省，2008c）（以下，「2008 解説」と略す）を踏まえ，3A 及び 4A は，単元前半及び単元後半に，中学年の指導内容を設定した",
+      "本研究はJSPS科研費19K11587,16K01638，及び21K11533の助成を受けて実施されました"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "文部科学省、2017c），並びに、ドリブル及び守備に関する技能は、検討していない",
+      "文部科学省，2008c）（以下，「2008 解説」と略す）を踏まえ，3A 及び 4A は，単元前半及び単元後半に，中学年の指導内容を設定した",
+      "本研究はJSPS科研費19K11587,16K01638，及び21K11533の助成を受けて実施されました"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02046_jans_40_0_40_40529",
+   "gold": [
+    "公益社団法人JR西日本あんしん社会財団の平成 年度研究助成"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "厚生労働省",
+      "総務省（2018",
+      "科学研究費"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "厚生労働省",
+      "総務省（2018",
+      "科学研究費"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "厚生労働省より「災害時における医療体制の充実強化についての通知がされており，災害対策マニュアルを作成するとともに BCP の作成に努めることが求められている近年の頻発する災害発生を乗り越えていくため，DMATだけでなく DPAT や災害支援ナースを派遣できることとその体制，自施設近辺の被災においては，地域の災害拠点病院との連携で被災者の受け入れや職員の派遣体制に関して補い合う関係が必要になってくると考える",
+      "総務省（2018）が九州の35災害拠点病院に行った調査ではBCPの整備において「整備のために必要なスキルやノウハウを持った医師や事務職員がいない」「情報が少なくどこから手をつけてよいかわからない」「災害に備えた応援協定などの締結が難しい」に 50%以上の施設が回答しており，九州だけでないことがこの調査で分かった",
+      "科学研究費補助金（厚生労働科学特別研究事業）大規模災害に対応した保健・医療・福祉サービスの構造、設備、管理運営体制等に関する研究、分担研究報告書、Retrieved from: http://www"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "厚生労働省より「災害時における医療体制の充実強化についての通知がされており，災害対策マニュアルを作成するとともに BCP の作成に努めることが求められている近年の頻発する災害発生を乗り越えていくため，DMATだけでなく DPAT や災害支援ナースを派遣できることとその体制，自施設近辺の被災においては，地域の災害拠点病院との連携で被災者の受け入れや職員の派遣体制に関して補い合う関係が必要になってくると考える",
+      "総務省（2018）が九州の35災害拠点病院に行った調査ではBCPの整備において「整備のために必要なスキルやノウハウを持った医師や事務職員がいない」「情報が少なくどこから手をつけてよいかわからない」「災害に備えた応援協定などの締結が難しい」に 50%以上の施設が回答しており，九州だけでないことがこの調査で分かった",
+      "科学研究費補助金（厚生労働科学特別研究事業）大規模災害に対応した保健・医療・福祉サービスの構造、設備、管理運営体制等に関する研究、分担研究報告書、Retrieved from: http://www"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02064_jjspm_65_10_65_629",
+   "gold": [
+    "産総研コンソーシアム共同研究「ナノクリスタルセラミックス」",
+    "JST先端的低炭素化技術開発事業(ALCA)",
+    "研究成果最適展開支援プログラム(A-STEP)「セラミックスの高機能化と製造プロセス革新」"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "JST"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "JST"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "JST先端的低炭素化技術開発事業（ALCA）および研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機能化と製造プロセス革新」の遂行により得られた"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "JST先端的低炭素化技術開発事業（ALCA）および研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機能化と製造プロセス革新」の遂行により得られた"
+     ]
+    }
+   }
+  }
+ ],
+ "数据集": [
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "gold": [
+    "PhysioBank(sleep-edf, 識別符号 sc4002e0, sc4012e0, sc4102e0, sc4112e0)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "生体信号データベース PhysioBank 10) から得た, 4 人の被験者における各々24時間ぶんの脳波$\\dagger$ (識別符号 sc4002e0, sc4012e0",
+      "sc4002e0 と sc4012e0"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "生体信号データベース PhysioBank 10) から得た, 4 人の被験者における各々24時間ぶんの脳波$\\dagger$ (識別符号 sc4002e0, sc4012e0",
+      "sc4002e0 と sc4012e0"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "生体信号データベース PhysioBank 10) から得た, 4 人の被験者における各々24時間ぶんの脳波$\\dagger$ (識別符号 sc4002e0, sc4012e0, sc4102e0, sc4112e0) である",
+      "sc4002e0 と sc4012e0 を用いて，各睡眠ステージごとの基準モデルを作成した"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "生体信号データベース PhysioBank 10) から得た, 4 人の被験者における各々24時間ぶんの脳波$\\dagger$ (識別符号 sc4002e0, sc4012e0, sc4102e0, sc4112e0) である",
+      "sc4002e0 と sc4012e0 を用いて，各睡眠ステージごとの基準モデルを作成した"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+   "gold": [
+    "気象庁気象月報(2000.1月~3月の屋久島の最多風向)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "気象庁気象月報"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "気象庁気象月報"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "気象庁気象月報によれば2000"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "気象庁気象月報によれば2000"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "gold": [
+    "早稲田大学図書館古典籍総合データベース"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "早稲田大学図書館古典籍総合データベース"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "早稲田大学図書館古典籍総合データベース"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "早稲田大学図書館古典籍総合データベース公開画像"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "早稲田大学図書館古典籍総合データベース公開画像"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00084_jsis_2010_611_2010_611_157",
+   "gold": [
+    "Webcat Plus"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "コンセンサス",
+      "コンセンサス",
+      "Webcat Plus"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "コンセンサス",
+      "コンセンサス",
+      "Webcat Plus"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "コンセンサスになっていく",
+      "コンセンサスが必要とされよう",
+      "Webcat Plusを使って「金融経済学」で1980年以降の文献(本)を検索するとヒット数がわずか6件であるのに対して、「金融論」、「金融工学」、「ファイナンス」はそれぞれ170件、112件、569件であった(アクセス日2010年8月20日"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "コンセンサスになっていく",
+      "コンセンサスが必要とされよう",
+      "Webcat Plusを使って「金融経済学」で1980年以降の文献(本)を検索するとヒット数がわずか6件であるのに対して、「金融論」、「金融工学」、「ファイナンス」はそれぞれ170件、112件、569件であった(アクセス日2010年8月20日"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+   "gold": [
+    "平成25年版消費者白書"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "平成25年版消費者白書"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "平成25年版消費者白書"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "平成25年版消費者白書」によると、ネットショッピングの利用者は年々増加傾向にあり、約45%の人がこの1年間にインターネットを利用して何らかの商品を購入している"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "平成25年版消費者白書」によると、ネットショッピングの利用者は年々増加傾向にあり、約45%の人がこの1年間にインターネットを利用して何らかの商品を購入している"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "gold": [
+    "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録(文献抽出に用いたデータベース、全173件)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "沖縄県総合教育センター研究集録",
+      "沖縄県立総合教育センター研究集録、沖縄県内の病弱特別支援学校研究集録"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "沖縄県総合教育センター研究集録",
+      "沖縄県立総合教育センター研究集録、沖縄県内の病弱特別支援学校研究集録"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録",
+      "沖縄県立総合教育センター研究集録、沖縄県内の病弱特別支援学校研究集録全 173 件の中から資料選定を行った"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録",
+      "沖縄県立総合教育センター研究集録、沖縄県内の病弱特別支援学校研究集録全 173 件の中から資料選定を行った"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+   "gold": [
+    "iweb",
+    "筑波コーパス"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "iweb",
+      "iwebを英語単語の確認に、筑波コーパス",
+      "iweb",
+      "筑波コーパス",
+      "筑波コーパス",
+      "筑波コーパス",
+      "筑波コーパス"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "iweb",
+      "iwebを英語単語の確認に、筑波コーパス",
+      "iweb",
+      "筑波コーパス",
+      "筑波コーパス",
+      "筑波コーパス",
+      "筑波コーパス"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "iwebを通して複数候補として挙げた",
+      "iwebを英語単語の確認に、筑波コーパス日本語単語の確認として参照した",
+      "iwebを通して複数候補として挙げた",
+      "筑波コーパスを利用して頻度確認し、桜と紫陽花をダミー語に、向日葵をターゲット語として決定した",
+      "筑波コーパスを利用して頻度確認し、桜と紫陽花をダミー語に、向日葵をターゲット語として決定した",
+      "筑波コーパスで確認の上、青虫とアゲハ蝶（ダミーはトンボ）の組み合わせは据え置きとした",
+      "筑波コーパスで確認の上、青虫とアゲハ蝶（ダミーはトンボ）の組み合わせは据え置きとした"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "iwebを通して複数候補として挙げた",
+      "iwebを英語単語の確認に、筑波コーパス日本語単語の確認として参照した",
+      "iwebを通して複数候補として挙げた",
+      "筑波コーパスを利用して頻度確認し、桜と紫陽花をダミー語に、向日葵をターゲット語として決定した",
+      "筑波コーパスを利用して頻度確認し、桜と紫陽花をダミー語に、向日葵をターゲット語として決定した",
+      "筑波コーパスで確認の上、青虫とアゲハ蝶（ダミーはトンボ）の組み合わせは据え置きとした",
+      "筑波コーパスで確認の上、青虫とアゲハ蝶（ダミーはトンボ）の組み合わせは据え置きとした"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00129_jshuppan_52_0_52_1",
+   "gold": [
+    "『出版指標年報』の統計情報"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報",
+      "出版指標年報"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "出版指標年報』でも言及された",
+      "出版指標年報 2008』，全国出版協会出版科学研究所，2008 年，59 頁",
+      "出版指標年報 1980』（全国出版協会出版科学研究所，1980年）には，「朝日ソノラマ文庫の“機動戦士ガンダム”（富野喜幸）はテレビ・アニメとの関連で抜群の人気を集め売行きを伸ばした」（61頁）とあることから，1979年の刊行直後から，すでに人気を博していた様子がうかがえる",
+      "出版指標年報 1986』，全国出版協会出版科学研究所，1986 年，196 頁",
+      "出版指標年報 1989』，全国出版協会出版科学研究所，1989 年，173 頁",
+      "出版指標年報 1991』，全国出版協会出版科学研究所，1991 年，226 頁",
+      "出版指標年報 1987』，全国出版協会出版科学研究所，1987 年，100 頁",
+      "出版指標年報』の統計情報からソノラマ文庫の新刊点数の推移を確認すると,1990年代は点数の増減こそあるもの,一定数以上の刊行は継続していたことが分かる(表1",
+      "出版指標年報』の統計情報からソノラマ文庫の新刊点数の推移を確認すると，1990年代は点数の増減こそあるもの，一定数以上の刊行は継続していたことが分かる（表1"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "出版指標年報』でも言及された",
+      "出版指標年報 2008』，全国出版協会出版科学研究所，2008 年，59 頁",
+      "出版指標年報 1980』（全国出版協会出版科学研究所，1980年）には，「朝日ソノラマ文庫の“機動戦士ガンダム”（富野喜幸）はテレビ・アニメとの関連で抜群の人気を集め売行きを伸ばした」（61頁）とあることから，1979年の刊行直後から，すでに人気を博していた様子がうかがえる",
+      "出版指標年報 1986』，全国出版協会出版科学研究所，1986 年，196 頁",
+      "出版指標年報 1989』，全国出版協会出版科学研究所，1989 年，173 頁",
+      "出版指標年報 1991』，全国出版協会出版科学研究所，1991 年，226 頁",
+      "出版指標年報 1987』，全国出版協会出版科学研究所，1987 年，100 頁",
+      "出版指標年報』の統計情報からソノラマ文庫の新刊点数の推移を確認すると,1990年代は点数の増減こそあるもの,一定数以上の刊行は継続していたことが分かる(表1",
+      "出版指標年報』の統計情報からソノラマ文庫の新刊点数の推移を確認すると，1990年代は点数の増減こそあるもの，一定数以上の刊行は継続していたことが分かる（表1"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00506_jssep_31_0_31_183",
+   "gold": [
+    "国勢調査 (2005)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "総務省統計局",
+      "国勢調査 (2005) のデータのダウンロード (Excel ファイル) 「統計表・第1表",
+      "日本.csv"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "総務省統計局",
+      "国勢調査 (2005) のデータのダウンロード (Excel ファイル) 「統計表・第1表",
+      "日本.csv"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "総務省統計局など",
+      "国勢調査 (2005) のデータのダウンロード (Excel ファイル) 「統計表・第1表",
+      "日本.csv」を Excel から開く"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "総務省統計局など",
+      "国勢調査 (2005) のデータのダウンロード (Excel ファイル) 「統計表・第1表",
+      "日本.csv」を Excel から開く"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00536_let_57_0_57_1",
+   "gold": [
+    "proto-ANEW-JLE",
+    "ANEW database",
+    "MRC Psycholinguistic Database",
+    "ARC Nonword Database",
+    "The English Lexicon Project"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "proto-ANEW-JLE (Kanazawa, 2016b; for LX) and ANEW database (Bradley & Lang, 1999; for L1",
+      "BNC retrieved from Yokokawa, 2006), the L1 familiarity, the concreteness, the imageability (Coltheart, 1981), and the L1 lexical decision latency (Balota et al., 2007). Sixty English nonwords were selected from ARC Nonword Database (Rastle et al., 2002",
+      "proto-ANEW-JLE wordlist (Kanazawa, 2016b). In accordance with the discussion in Kanazawa (2016b), all the selected words met both of the following requirements: (a) the SD of valence score in the proto-ANEW-JLE was less than or equal to 0.6, (b) imageability score was larger than 450 in MRC Psycholinguistic Database",
+      "New Academic Word List (Browne, Culligan, & Phillips, 2013"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "proto-ANEW-JLE (Kanazawa, 2016b; for LX) and ANEW database (Bradley & Lang, 1999; for L1",
+      "BNC retrieved from Yokokawa, 2006), the L1 familiarity, the concreteness, the imageability (Coltheart, 1981), and the L1 lexical decision latency (Balota et al., 2007). Sixty English nonwords were selected from ARC Nonword Database (Rastle et al., 2002",
+      "proto-ANEW-JLE wordlist (Kanazawa, 2016b). In accordance with the discussion in Kanazawa (2016b), all the selected words met both of the following requirements: (a) the SD of valence score in the proto-ANEW-JLE was less than or equal to 0.6, (b) imageability score was larger than 450 in MRC Psycholinguistic Database",
+      "New Academic Word List (Browne, Culligan, & Phillips, 2013"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "proto-ANEW-JLE (Kanazawa, 2016b; for LX) and ANEW database (Bradley & Lang, 1999; for L1",
+      "BNC retrieved from Yokokawa, 2006), the L1 familiarity, the concreteness, the imageability (Coltheart, 1981), and the L1 lexical decision latency (Balota et al., 2007). Sixty English nonwords were selected from ARC Nonword Database (Rastle et al",
+      "proto-ANEW-JLE wordlist (Kanazawa, 2016b). In accordance with the discussion in Kanazawa (2016b), all the selected words met both of the following requirements: (a) the SD of valence score in the proto-ANEW-JLE was less than or equal to 0.6, (b) imageability score was larger than 450 in MRC Psycholinguistic Database",
+      "New Academic Word List (Browne, Culligan, & Phillips, 2013) with emotional data, sentences, and audio clips"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "proto-ANEW-JLE (Kanazawa, 2016b; for LX) and ANEW database (Bradley & Lang, 1999; for L1",
+      "BNC retrieved from Yokokawa, 2006), the L1 familiarity, the concreteness, the imageability (Coltheart, 1981), and the L1 lexical decision latency (Balota et al., 2007). Sixty English nonwords were selected from ARC Nonword Database (Rastle et al",
+      "proto-ANEW-JLE wordlist (Kanazawa, 2016b). In accordance with the discussion in Kanazawa (2016b), all the selected words met both of the following requirements: (a) the SD of valence score in the proto-ANEW-JLE was less than or equal to 0.6, (b) imageability score was larger than 450 in MRC Psycholinguistic Database",
+      "New Academic Word List (Browne, Culligan, & Phillips, 2013) with emotional data, sentences, and audio clips"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00568_taiikushi_30_0_30_1",
+   "gold": [
+    "文部省年報 各年度版",
+    "埼玉県統計書 各年度版"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "日本教師教育学会編\n日本教師教育学会年報",
+      "埼玉県統計書",
+      "埼玉県統計書"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "文部省年報",
+      "日本教師教育学会編\n日本教師教育学会年報",
+      "埼玉県統計書",
+      "埼玉県統計書"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "文部省年報』、『官報』、『教員免許台帳抄』（1903（明治36）年2月まで）をもとに、男女別に検討し、特に女子の取得者の免許学科、出身校、試験検定合格者氏名等の実態を明らかにしている",
+      "文部省年報」をもとに、全国の中等学校数及び生徒数を算出したのが表1である",
+      "文部省年報』各年度版から作成",
+      "文部省年報』から算出したのが表3である",
+      "文部省年報』及び『教員免許台帳』から「文検体操科」出願者数、合格者数（「体操」、「撃剣」、「柔術」を含む）をまとめたのが表",
+      "文部省年報」各年度版から作成",
+      "日本教師教育学会編\n日本教師教育学会年報、9",
+      "埼玉県統計書』をもとに作成したのが表2である",
+      "埼玉県統計書」各年度版から作成"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "文部省年報』、『官報』、『教員免許台帳抄』（1903（明治36）年2月まで）をもとに、男女別に検討し、特に女子の取得者の免許学科、出身校、試験検定合格者氏名等の実態を明らかにしている",
+      "文部省年報」をもとに、全国の中等学校数及び生徒数を算出したのが表1である",
+      "文部省年報』各年度版から作成",
+      "文部省年報』から算出したのが表3である",
+      "文部省年報』及び『教員免許台帳』から「文検体操科」出願者数、合格者数（「体操」、「撃剣」、「柔術」を含む）をまとめたのが表",
+      "文部省年報」各年度版から作成",
+      "日本教師教育学会編\n日本教師教育学会年報、9",
+      "埼玉県統計書』をもとに作成したのが表2である",
+      "埼玉県統計書」各年度版から作成"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00789_jscejoe_68_2_68_I_1291",
+   "gold": [
+    "NOWPHAS"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "NOWPHAS"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "NOWPHAS"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "NOWPHASの長期観測データに基づいて、日本沿岸の波浪統計量の経年変化について、季節別に分類し検討した結果を紹介した¹"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "NOWPHASの長期観測データに基づいて、日本沿岸の波浪統計量の経年変化について、季節別に分類し検討した結果を紹介した¹"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00831_jasmin_2011f_0_2011f_0_26",
+   "gold": [
+    "Alexa Traffic Ranking"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Alexa Traffic Ranking",
+      "Alexa Traffic Ranking",
+      "Alexa Traffic Ranking"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Alexa Traffic Ranking",
+      "Alexa Traffic Ranking",
+      "Alexa Traffic Ranking"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Alexa Traffic Ranking を指標として用いた",
+      "Alexa Traffic Ranking と有意な相関関係が見られた変数について考察する",
+      "Alexa Traffic Ranking の相関関係の確からしさは当然と言える"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Alexa Traffic Ranking を指標として用いた",
+      "Alexa Traffic Ranking と有意な相関関係が見られた変数について考察する",
+      "Alexa Traffic Ranking の相関関係の確からしさは当然と言える"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00852_bpb_34_1_34_1_135",
+   "gold": [
+    "UniProtKB/Swiss-Prot accession number P02769"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "UniProtKB/Swiss-Prot accession number P02769"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "UniProtKB/Swiss-Prot accession number P02769"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "UniProtKB/Swiss-Prot accession number P02769) was selected as a model peptide to be absolutely quantified"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "UniProtKB/Swiss-Prot accession number P02769) was selected as a model peptide to be absolutely quantified"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01178_jcul_78_0_78_1231",
+   "gold": [
+    "日本の図書館統計"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "日本の図書館統計",
+      "日本の図書館統計"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "日本の図書館統計",
+      "日本の図書館統計"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "日本の図書館統計」によると、2001～2005年の5年間に大学図書館の数は増加しているのに対して、専従職員数は8,063人から6,841人に減少している25",
+      "日本の図書館統計」によると，2001～2005年の5年間に大学図書館の数は増加しているのに対して，専従職員数は8,063人から6,841人に減少している  ^{25}"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "日本の図書館統計」によると、2001～2005年の5年間に大学図書館の数は増加しているのに対して、専従職員数は8,063人から6,841人に減少している25",
+      "日本の図書館統計」によると，2001～2005年の5年間に大学図書館の数は増加しているのに対して，専従職員数は8,063人から6,841人に減少している  ^{25}"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01201_sabo_76_4_76_3",
+   "gold": [
+    "20万分の1日本シームレス地質図",
+    "阿蘇火山地質図",
+    "K-NET・KiK-net 強震観測データ"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "K-NET 観測点13点、KiK-net 観測点9点、気象庁",
+      "航空レーザ測量結果（1 m メッシュ標高データ）をもとに，10 m 四方の範囲に内在する標高値を平均し，10 mDEM を作成した。",
+      "航空レーザ測量結果と空中写真（オルソ画像）の判読により，国土交通省国土技術政策総合研究所で作成された崩壊ポリゴンを用いた。標高データは，岩手・宮城内陸地震発生前の1／25，000地形図の等高線データ等から不規則三角網（TIN）を作成し，10mメッシュの中心点の標高を0．1m単位で求めた。斜面勾配は，この標高データをもとに2．2．1と同様に作成した。",
+      "崩壊ポリゴン",
+      "航空レーザ測量結果と空中写真（オルソ画像）をもとに，地震による土砂移動範囲を発生域と流下・堆積域に区別して判読したポリゴンのうち，発生域のポリゴン（以下，崩壊ポリゴンと呼ぶ）を使用した。黒川（2018）は，前震翌日（2016年4月15日）の上空からの調査で，新たな崩壊地や既存の崩壊地の拡大は見られなかったと報告していることから，このポリゴンは前震により発生した土砂移動は含まれないものとして扱った。なお，2016年熊本地震の発生前の2014年の衛星画像を Google Earthで確認することにより，地震発生前に存在していた土砂移動範囲を筆者らが除去した。調査対象範囲内の崩壊ポリゴンの総数は3，051であり，崩壊ポリゴンの面積（水平投影）の階級別に集計した崩壊ポリゴン数を図－3に示す。",
+      "最大加速度データ"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "K-NET 観測点13点、KiK-net 観測点9点、気象庁",
+      "航空レーザ測量結果（1 m メッシュ標高データ）をもとに，10 m 四方の範囲に内在する標高値を平均し，10 mDEM を作成した。斜面勾配は，10 mDEM",
+      "航空レーザ測量結果と空中写真（オルソ画像）の判読により，国土交通省国土技術政策総合研究所で作成された崩壊ポリゴンを用いた。標高データは，岩手・宮城内陸地震発生前の1／25，000地形図の等高線データ等から不規則三角網（TIN）を作成し，10mメッシュの中心点の標高を0．1m単位で求めた。斜面勾配は，この標高データをもとに2．2．1と同様に作成した。最大加速度データ",
+      "崩壊ポリゴン",
+      "航空レーザ測量結果と空中写真（オルソ画像）をもとに，地震による土砂移動範囲を発生域と流下・堆積域に区別して判読したポリゴンのうち，発生域のポリゴン（以下，崩壊ポリゴンと呼ぶ）を使用した。黒川（2018）は，前震翌日（2016年4月15日）の上空からの調査で，新たな崩壊地や既存の崩壊地の拡大は見られなかったと報告していることから，このポリゴンは前震により発生した土砂移動は含まれないものとして扱った。なお，2016年熊本地震の発生前の2014年の衛星画像を Google Earthで確認することにより，地震発生前に存在していた土砂移動範囲を筆者らが除去した。調査対象範囲内の崩壊ポリゴンの総数は3，051であり，崩壊ポリゴンの面積（水平投影）の階級別に集計した崩壊ポリゴン数を図－3に示す。熊本地震では最大で約6万m<sup>2</sup> の崩壊地も見られるが，崩壊ポリゴン",
+      "最大加速度データ"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "K-NET 観測点13点、KiK-net 観測点9点、気象庁の観測点5点、熊本県の観測点41点の計68観測点を使用した",
+      "航空レーザ測量結果（1 m メッシュ標高データ）をもとに，10 m 四方の範囲に内在する標高値を平均し，10 mDEM を作成した。",
+      "航空レーザ測量結果と空中写真（オルソ画像）の判読により，国土交通省国土技術政策総合研究所で作成された崩壊ポリゴンを用いた。標高データは，岩手・宮城内陸地震発生前の1／25，000地形図の等高線データ等から不規則三角網（TIN）を作成し，10mメッシュの中心点の標高を0．1m単位で求めた。斜面勾配は，この標高データをもとに2．2．1と同様に作成した。",
+      "崩壊ポリゴンの総面積3,206,714m²のわずか0",
+      "航空レーザ測量結果と空中写真（オルソ画像）をもとに，地震による土砂移動範囲を発生域と流下・堆積域に区別して判読したポリゴンのうち，発生域のポリゴン（以下，崩壊ポリゴンと呼ぶ）を使用した。黒川（2018）は，前震翌日（2016年4月15日）の上空からの調査で，新たな崩壊地や既存の崩壊地の拡大は見られなかったと報告していることから，このポリゴンは前震により発生した土砂移動は含まれないものとして扱った。なお，2016年熊本地震の発生前の2014年の衛星画像を Google Earthで確認することにより，地震発生前に存在していた土砂移動範囲を筆者らが除去した。調査対象範囲内の崩壊ポリゴンの総数は3，051であり，崩壊ポリゴンの面積（水平投影）の階級別に集計した崩壊ポリゴン数を図－3に示す。",
+      "最大加速度データは，Asano and Iwata（2011）による断層モデルと防災科学研究所やNEXCO東日本等の観測点計40地点の観測値をとに，2"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "K-NET 観測点13点、KiK-net 観測点9点、気象庁の観測点5点、熊本県の観測点41点の計68観測点を使用した",
+      "航空レーザ測量結果（1 m メッシュ標高データ）をもとに，10 m 四方の範囲に内在する標高値を平均し，10 mDEM を作成した。斜面勾配は，10 mDEM をもとに ArcGIS の傾斜角計算ツールを使用して10 m メッシュ毎に斜面勾配を求めた",
+      "航空レーザ測量結果と空中写真（オルソ画像）の判読により，国土交通省国土技術政策総合研究所で作成された崩壊ポリゴンを用いた。標高データは，岩手・宮城内陸地震発生前の1／25，000地形図の等高線データ等から不規則三角網（TIN）を作成し，10mメッシュの中心点の標高を0．1m単位で求めた。斜面勾配は，この標高データをもとに2．2．1と同様に作成した。最大加速度データは，Asano and Iwata（2011）による断層モデルと防災科学研究所や NEXCO東日本等の観測点計40地点の観測値をもとに，2",
+      "崩壊ポリゴンの総面積3,206,714m²のわずか0",
+      "航空レーザ測量結果と空中写真（オルソ画像）をもとに，地震による土砂移動範囲を発生域と流下・堆積域に区別して判読したポリゴンのうち，発生域のポリゴン（以下，崩壊ポリゴンと呼ぶ）を使用した。黒川（2018）は，前震翌日（2016年4月15日）の上空からの調査で，新たな崩壊地や既存の崩壊地の拡大は見られなかったと報告していることから，このポリゴンは前震により発生した土砂移動は含まれないものとして扱った。なお，2016年熊本地震の発生前の2014年の衛星画像を Google Earthで確認することにより，地震発生前に存在していた土砂移動範囲を筆者らが除去した。調査対象範囲内の崩壊ポリゴンの総数は3，051であり，崩壊ポリゴンの面積（水平投影）の階級別に集計した崩壊ポリゴン数を図－3に示す。熊本地震では最大で約6万m<sup>2</sup> の崩壊地も見られるが，崩壊ポリゴンの面積5，000m<sup>2</sup> 程度までの規模の崩壊地が総数の97％を占める",
+      "最大加速度データは，Asano and Iwata（2011）による断層モデルと防災科学研究所やNEXCO東日本等の観測点計40地点の観測値をとに，2"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01233_worksrev_4_3_4_1",
+   "gold": [
+    "内閣府「外国人労働者の受け入れに関する世論調査」",
+    "外国人雇用に関する特別調査",
+    "ワーキングパーソン調査2008",
+    "在日外国人の就業意識に関する調査"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "ワーキングパーソン調査2008",
+      "ワーキングパーソン調査2008",
+      "在日外国人の就業意識に関する調査",
+      "外国人雇用に関する特別調査",
+      "外国人雇用に関する特別調査"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "ワーキングパーソン調査2008",
+      "ワーキングパーソン調査2008",
+      "在日外国人の就業意識に関する調査",
+      "外国人雇用に関する特別調査",
+      "外国人雇用に関する特別調査"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "ワーキングパーソン調査2008』を見ると，4人に1人の割合で，職場に外国人就業者がおり，3に1人の割合で，仕事上外国人との接する機会がある状況も明らかとなっている",
+      "ワーキングパーソン調査2008」（以下，ワーキングパーソン調査））を活用し，2次分析を行った",
+      "在日外国人の就業意識に関する調査」を活用した",
+      "外国人雇用に関する特別調査」を活用した",
+      "外国人雇用に関する特別調査」を活用し，企業側における外国人雇用の状況について，明らかにしておきたい"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "ワーキングパーソン調査2008』を見ると，4人に1人の割合で，職場に外国人就業者がおり，3に1人の割合で，仕事上外国人との接する機会がある状況も明らかとなっている",
+      "ワーキングパーソン調査2008」（以下，ワーキングパーソン調査））を活用し，2次分析を行った",
+      "在日外国人の就業意識に関する調査」を活用した",
+      "外国人雇用に関する特別調査」を活用した",
+      "外国人雇用に関する特別調査」を活用し，企業側における外国人雇用の状況について，明らかにしておきたい"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01291_swsj_63_1_63_1_29",
+   "gold": [
+    "Digital data from the Japan Coast Guard(海上保安庁水路部提供の海底地形デジタルデータ)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "海底地形図"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "海底地形図"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "海底地形図作成 あ り 海上保安庁水路部 り 提供を受けた"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "海底地形図作成 あ り 海上保安庁水路部 り 提供を受けた"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01510_jaibs_14_2_14_1",
+   "gold": [
+    "Eora と UNCTAD の付加価値貿易のデータ",
+    "我が国企業の海外事業活動基本調査"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Eora（オーストラリア）とUNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ（www.worldmrio.com",
+      "我が国企業の海外事業活動基本調査"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Eora（オーストラリア）とUNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ（www.worldmrio.com",
+      "我が国企業の海外事業活動基本調査"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Eora（オーストラリア）とUNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ（www",
+      "我が国企業の海外事業活動基本調査、各年版（https://www"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Eora（オーストラリア）とUNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ（www",
+      "我が国企業の海外事業活動基本調査、各年版（https://www"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "gold": [
+    "Nakayoshi と Kuchibue データベース",
+    "朝日新聞 1993 年版・日本経済新聞 2002 年版(tri-gram 表作成用)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "認識用船名データベース"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "認識用船名データベース"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "認識用船名データベース」の充実をはかり、この情報を基に船舶用文字認識に特化した文字認識エンジンを設計し、認識率向上を目指す"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "認識用船名データベース」の充実をはかり、この情報を基に船舶用文字認識に特化した文字認識エンジンを設計し、認識率向上を目指す"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "gold": [
+    "JRA-25/JCDAS",
+    "Besttrack data(Regional Specialized Meteorological Center, Tokyo)",
+    "Sea Surface Temperature (SST) analyses(Ishii et al. 2005)",
+    "MOVE/MRI.COM"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Besttrack data compiled by the Regional Specialized Meteorological Center, Tokyo, are used as TC observations. The JRA-25/JCDAS and Sea Surface Temperature (SST) analyses (Ishii et al. 2005) are used in this study. The JRA-25/JCDAS",
+      "best track data",
+      "besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS",
+      "JRA-25/ JCDAS for the active typhoon season to validate the algorithm. The total typhoon days detected in JRA-25/JCDAS are more accurate than those of other reanalyses since JRA-25/JCDAS uses TC besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS",
+      "JRA-25/JCDAS, although the peak in the number of typhoon formation in JRA-25/ JCDAS",
+      "JRA-25/ JCDAS is set to 7 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }and that for the model is set to 4 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }\n3. TCs must have a warm core structure defined by a 500- to 200-hPa thickness anomaly from an average of two surrounding grid rows. The anomaly threshold for JRA-25/JCDAS",
+      "JRA-25/JCDAS",
+      "JRA-25/JCDAS",
+      "Japan Climate Data Assimilation System (JCDAS"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Besttrack data compiled by the Regional Specialized Meteorological Center, Tokyo, are used as TC observations. The JRA-25/JCDAS and Sea Surface Temperature (SST) analyses (Ishii et al. 2005) are used in this study. The JRA-25/JCDAS",
+      "best track data",
+      "besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS",
+      "JRA-25/ JCDAS for the active typhoon season to validate the algorithm. The total typhoon days detected in JRA-25/JCDAS are more accurate than those of other reanalyses since JRA-25/JCDAS uses TC besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS",
+      "JRA-25/JCDAS, although the peak in the number of typhoon formation in JRA-25/ JCDAS",
+      "JRA-25/ JCDAS is set to 7 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }and that for the model is set to 4 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }\n3. TCs must have a warm core structure defined by a 500- to 200-hPa thickness anomaly from an average of two surrounding grid rows. The anomaly threshold for JRA-25/JCDAS",
+      "JRA-25/JCDAS",
+      "JRA-25/JCDAS",
+      "Japan Climate Data Assimilation System (JCDAS"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Besttrack data compiled by the Regional Specialized Meteorological Center, Tokyo, are used as TC observations. The JRA-25/JCDAS and Sea Surface Temperature (SST) analyses (Ishii et al. 2005) are used in this study. The JRA-25/JCDAS data and model data are interpolated to 1",
+      "best track data from the Re gional Specialized Meteorological Center, Tokyo",
+      "besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS is more suitable for validating the TC detection algorithm than other reanalyses",
+      "JRA-25/ JCDAS for the active typhoon season to validate the algorithm. The total typhoon days detected in JRA-25/JCDAS are more accurate than those of other reanalyses since JRA-25/JCDAS uses TC besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS is more suitable for validating the TC detection algorithm than other reanalyses",
+      "JRA-25/JCDAS, although the peak in the number of typhoon formation in JRA-25/ JCDAS occurs one month earlier than that in the observation",
+      "JRA-25/ JCDAS is set to 7 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }and that for the model is set to 4 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }\n3. TCs must have a warm core structure defined by a 500- to 200-hPa thickness anomaly from an average of two surrounding grid rows. The anomaly threshold for JRA-25/JCDAS is set to 10 gpm and that for the model is set to 5 gpm",
+      "JRA-25/JCDAS data mentioned in Subsection 2",
+      "JRA-25/JCDAS data mentioned in Subsection 2",
+      "Japan Climate Data Assimilation System (JCDAS), a real-time analysis using the same system as JRA-25"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Besttrack data compiled by the Regional Specialized Meteorological Center, Tokyo, are used as TC observations. The JRA-25/JCDAS and Sea Surface Temperature (SST) analyses (Ishii et al. 2005) are used in this study. The JRA-25/JCDAS data and model data are interpolated to 1",
+      "best track data from the Re gional Specialized Meteorological Center, Tokyo",
+      "besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS is more suitable for validating the TC detection algorithm than other reanalyses",
+      "JRA-25/ JCDAS for the active typhoon season to validate the algorithm. The total typhoon days detected in JRA-25/JCDAS are more accurate than those of other reanalyses since JRA-25/JCDAS uses TC besttrack data in the analysis scheme (Hatsushika et al. 2007). Therefore, JRA-25/JCDAS is more suitable for validating the TC detection algorithm than other reanalyses",
+      "JRA-25/JCDAS, although the peak in the number of typhoon formation in JRA-25/ JCDAS occurs one month earlier than that in the observation",
+      "JRA-25/ JCDAS is set to 7 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }and that for the model is set to 4 . 5 \\times 1 0 ^ { - 5 } \\ \\mathrm { s } ^ { - 1 }\n3. TCs must have a warm core structure defined by a 500- to 200-hPa thickness anomaly from an average of two surrounding grid rows. The anomaly threshold for JRA-25/JCDAS is set to 10 gpm and that for the model is set to 5 gpm",
+      "JRA-25/JCDAS data mentioned in Subsection 2",
+      "JRA-25/JCDAS data mentioned in Subsection 2",
+      "Japan Climate Data Assimilation System (JCDAS), a real-time analysis using the same system as JRA-25"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01792_sfj_54_12_54_12_840",
+   "gold": [
+    "経済企画庁 消費動向調査"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "消費動向調査",
+      "消費者動向調査"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "消費動向調査",
+      "消費者動向調査"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "消費動向調査にある100世帯当たりの保有台数に世帯数を乗じて算出した",
+      "消費者動向調査によれば，各製品の買換え年数は，エアコン8～11年，冷蔵庫10～11年，テレビ9～10年，および乗用車9～10年となっている"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "消費動向調査にある100世帯当たりの保有台数に世帯数を乗じて算出した",
+      "消費者動向調査によれば，各製品の買換え年数は，エアコン8～11年，冷蔵庫10～11年，テレビ9～10年，および乗用車9～10年となっている"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01859_jrps_4_1_4_57",
+   "gold": [
+    "多面的機能支払交付金 実施状況報告(令和元年度)",
+    "各都道府県作成の多面的機能支払交付金報告書 2019年データ(約2万活動組織)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "多面的機能支払交付金 実施状況報告（令和元年度）のデータ",
+      "多面的機能支払交付金報告書の 2019 年のデータ"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "多面的機能支払交付金 実施状況報告（令和元年度）のデータ",
+      "多面的機能支払交付金報告書の 2019 年のデータ"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "多面的機能支払交付金 実施状況報告（令和元年度）のデータは農林水産省から提供いただいた",
+      "多面的機能支払交付金報告書の 2019 年のデータを統合したものを用いた"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "多面的機能支払交付金 実施状況報告（令和元年度）のデータは農林水産省から提供いただいた",
+      "多面的機能支払交付金報告書の 2019 年のデータを統合したものを用いた"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02118_bbb_74_7_74_100078",
+   "gold": [
+    "GenBank/DDBJ Nucleotide Sequence Database (accession no. AB530166)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Genbank/DDBJ"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Genbank/DDBJ"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Genbank/DDBJ Nucleotide Sequence Database under accession no"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Genbank/DDBJ Nucleotide Sequence Database under accession no"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "gold": [
+    "Japanese Registry of Neuroendovascular Therapy (JR-NET)",
+    "JR-NET2"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "JR-NET2",
+      "Japanese Registry of Neuroendovascular Therapy (JR-NET) and JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2 (Fig. 2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2 than in JR-NET",
+      "JR-NET2"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "JR-NET2",
+      "Japanese Registry of Neuroendovascular Therapy (JR-NET) and JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2 (Fig. 2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2",
+      "JR-NET2 than in JR-NET",
+      "JR-NET2"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "JR-NET2—Part I",
+      "Japanese Registry of Neuroendovascular Therapy (JR-NET) and JR-NET2, retrospective registry studies conducted in 2005–2009, was performed to understand the current status of treatment in Japan",
+      "JR-NET2",
+      "JR-NET2 were combined, and chi-square test was used to determine the correlation between each variable and the primary endpoint defined as mRS of 0–2 on day 30",
+      "JR-NET2, including symptomatology, treatment strategy, and obliteration of nidus (shunt), were analyzed",
+      "JR-NET2",
+      "JR-NET2, “radical” was defined as procedure for radical cure regardless of the kinds of embolic materials, while “palliative” for improvement of symptom by feeder occlusion or prevention of hemorrhage by embolization of aneurysm",
+      "JR-NET2 (Fig",
+      "JR-NET2, 6 cases of SPAVF had a complication: 3 cases of normal vessel occlusion and 1 case of vessel perforation (4 cases in total) after radical embolization, 1 case of vessel perforation after presurgical embolization, and 1 case of unknown/other complication after partial embolization",
+      "JR-NET2, respectively, supporting that it is a rare disease in neuroendovascular therapy",
+      "JR-NET2, respectively, with no clear differences between the two studies",
+      "JR-NET2 than in JR-NET, probably reflecting that NBCA, which requires skills, but is highly curative,<sup>14,17)</sup> has been increasingly used",
+      "JR-NET2 are retrospective registries of endovascular treatment cases, they do not provide information about spinal vascular lesions treated with surgery during the same period"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "JR-NET2—Part I",
+      "Japanese Registry of Neuroendovascular Therapy (JR-NET) and JR-NET2, retrospective registry studies conducted in 2005–2009, was performed to understand the current status of treatment in Japan",
+      "JR-NET2",
+      "JR-NET2 were combined, and chi-square test was used to determine the correlation between each variable and the primary endpoint defined as mRS of 0–2 on day 30",
+      "JR-NET2, including symptomatology, treatment strategy, and obliteration of nidus (shunt), were analyzed",
+      "JR-NET2",
+      "JR-NET2, “radical” was defined as procedure for radical cure regardless of the kinds of embolic materials, while “palliative” for improvement of symptom by feeder occlusion or prevention of hemorrhage by embolization of aneurysm",
+      "JR-NET2 (Fig",
+      "JR-NET2, 6 cases of SPAVF had a complication: 3 cases of normal vessel occlusion and 1 case of vessel perforation (4 cases in total) after radical embolization, 1 case of vessel perforation after presurgical embolization, and 1 case of unknown/other complication after partial embolization",
+      "JR-NET2, respectively, supporting that it is a rare disease in neuroendovascular therapy",
+      "JR-NET2, respectively, with no clear differences between the two studies",
+      "JR-NET2 than in JR-NET, probably reflecting that NBCA, which requires skills, but is highly curative,<sup>14,17)</sup> has been increasingly used",
+      "JR-NET2 are retrospective registries of endovascular treatment cases, they do not provide information about spinal vascular lesions treated with surgery during the same period"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02138_faruawpsj_57_8_57_777",
+   "gold": [
+    "STEP データベース",
+    "FDA Generally Recognized As Safe データベース"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "STEP データベース, FDA Generally Recognized As Safe データベース"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "STEP データベース, FDA Generally Recognized As Safe データベース"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "STEP データベース, FDA Generally Recognized As Safe データベース等から, 小児における安全性が認められた添加剤をピックアップし, それらを目的に応じて網羅的に配合した直径 9 mm の錠剤をそれぞれ製造した"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "STEP データベース, FDA Generally Recognized As Safe データベース等から, 小児における安全性が認められた添加剤をピックアップし, それらを目的に応じて網羅的に配合した直径 9 mm の錠剤をそれぞれ製造した"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02180_johokanri_45_11_45_11_798",
+   "gold": [
+    "香港センサス統計局",
+    "総務省「平成14年度情報通信白書」",
+    "香港電訊管理局"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "平成14年度情報通信白書",
+      "香港センサス",
+      "香港センサス",
+      "香港センサス"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "平成14年度情報通信白書",
+      "香港センサス",
+      "香港センサス",
+      "香港センサス"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "平成14年度情報通信白書",
+      "香港センサス統計局",
+      "香港センサス統計局",
+      "香港センサス統計局"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "平成14年度情報通信白書",
+      "香港センサス統計局",
+      "香港センサス統計局",
+      "香港センサス統計局"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02192_jamt_73_3_73_23-108",
+   "gold": [
+    "Human T-lymphotropic virus 1, complete genome (accession NC_001436)",
+    "NP_955618",
+    "NP_955617",
+    "NP_057865",
+    "NP_955621"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "Human T-lymphotropic virus 1, complete genome (accession NC_001436) を確認し NCBI"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "Human T-lymphotropic virus 1, complete genome (accession NC_001436) を確認し NCBI"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "Human T-lymphotropic virus 1, complete genome (accession NC_001436) を確認し NCBI の Primer-BLAST から HTLV-1 の増幅領域を特定した $ ^{12} $"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "Human T-lymphotropic virus 1, complete genome (accession NC_001436) を確認し NCBI の Primer-BLAST から HTLV-1 の増幅領域を特定した $ ^{12} $"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "gold": [
+    "AB050439",
+    "L41641",
+    "X76568",
+    "X00129",
+    "U15656",
+    "X64714",
+    "J02611"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "DDBJ/GenBank/EMBL sequence data banks",
+      "EMBL accession number L41641"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "DDBJ/GenBank/EMBL sequence data banks",
+      "EMBL accession number L41641"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "DDBJ/GenBank/EMBL sequence data banks with accession number AB050439",
+      "EMBL accession number L41641) was 68% (Fig"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "DDBJ/GenBank/EMBL sequence data banks with accession number AB050439",
+      "EMBL accession number L41641) was 68% (Fig"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02240_jstroke_41_2_41_10626",
+   "gold": [
+    "第2回東京都脳卒中救急搬送体制実態調査"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "第2回東京都脳卒中救急搬送体制実態調査"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "第2回東京都脳卒中救急搬送体制実態調査"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "第2回東京都脳卒中救急搬送体制実態調査  ^{15)} が行われており，この調査と比較することができる"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "第2回東京都脳卒中救急搬送体制実態調査  ^{15)} が行われており，この調査と比較することができる"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+   "gold": [
+    "COCO データセット",
+    "唐津魚市場で撮影した魚画像データ(1308 枚,5 種)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "COCO データセット"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "COCO データセット"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "COCO データセットで事前学習済みのモデルを利用できる"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "COCO データセットで事前学習済みのモデルを利用できる"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "10",
+   "gold": [
+    "農林業センサス",
+    "農業構造動態調査報告書",
+    "就業構造基本調査"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "総務省統計局"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "総務省統計局"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "総務省統計局 2004a, 2004b"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "総務省統計局 2004a, 2004b"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "29_0_29_91",
+   "gold": [
+    "水文水質データベース",
+    "ダム諸量データベース",
+    "国土交通省が開示した堆砂データ"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "水文水質データベース ダム諸量データベース"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "水文水質データベース ダム諸量データベース"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "水文水質データベース ダム諸量データベース 観測期間：平成 5～26 年 観測頻度：1 回/月 http://mudam"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "水文水質データベース ダム諸量データベース 観測期間：平成 5～26 年 観測頻度：1 回/月 http://mudam"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "38_0_38_78",
+   "gold": [
+    "世界農林業センサス"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "世界農林業センサス（以下、センサス",
+      "80年センサス"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "世界農林業センサス（以下、センサス",
+      "80年センサス"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "世界農林業センサス（以下、センサス）において統計的に把握されてきた慣行共有林野について1960年と2000年の所有名義を比較した結果、名義別の事業体数に大きな変化が認められることが分かった<sup>1)</sup>",
+      "80年センサスでの滋賀県全体の人工林率18)である33"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "世界農林業センサス（以下、センサス）において統計的に把握されてきた慣行共有林野について1960年と2000年の所有名義を比較した結果、名義別の事業体数に大きな変化が認められることが分かった<sup>1)</sup>",
+      "80年センサスでの滋賀県全体の人工林率18)である33"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "51_3+4_51_3+4_21",
+   "gold": [
+    "Swiss-Prot"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": []
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": []
+    },
+    "sent": {
+     "ok": false,
+     "vals": []
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": []
+    }
+   }
+  },
+  {
+   "doc": "55_1_55_B12009",
+   "gold": [
+    "公益財団法人東京都予防医学協会が管理するデータベース"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "公益財団法人東京都予防医学協会が管理するデータベース"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "公益財団法人東京都予防医学協会が管理するデータベース"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "公益財団法人東京都予防医学協会が管理するデータベースから，2001-2011年度の定期健康診断の結果を分析した"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "公益財団法人東京都予防医学協会が管理するデータベースから，2001-2011年度の定期健康診断の結果を分析した"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "59_3-4_59_79",
+   "gold": [
+    "国土数値情報(流域メッシュデータ・河川データ)",
+    "大阪湾一斉調査データ",
+    "公共用水域水質測定結果"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "国土数値情報（国土交通省，2009）の流域メッシュデータおよび河川ラインデータ",
+      "大阪湾一斉調査データ",
+      "大阪湾再生水質一斉調査",
+      "大阪湾再生水質一斉調査",
+      "大阪湾再生水質一斉調査",
+      "大阪湾再生水質一斉調査"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "国土数値情報（国土交通省，2009）の流域メッシュデータおよび河川ラインデータ",
+      "大阪湾一斉調査データ",
+      "大阪湾再生水質一斉調査",
+      "大阪湾再生水質一斉調査",
+      "大阪湾再生水質一斉調査",
+      "大阪湾再生水質一斉調査"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "国土数値情報（国土交通省，2009）の流域メッシュデータおよび河川ラインデータを参考とした",
+      "大阪湾一斉調査データより引用した",
+      "大阪湾再生水質一斉調査が継続実施されている（大阪湾再生推進会議、2019",
+      "大阪湾再生水質一斉調査で得られるデータは，大阪湾内はじめ大阪湾に流入する河川の流域圏において，広範囲かつ長年にわたって実施されている環境施策の効果検証に適したものとなっている",
+      "大阪湾再生水質一斉調査によるデータを用いて，類型指定海域や環境基準値を踏まえ，湾奥から湾央にかけての変化とともに，流入河川別に負荷の在り方と海域環境との関連を調べた",
+      "大阪湾再生水質一斉調査が継続実施されている（大阪湾再生推進会議，2019"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "国土数値情報（国土交通省，2009）の流域メッシュデータおよび河川ラインデータを参考とした",
+      "大阪湾一斉調査データより引用した",
+      "大阪湾再生水質一斉調査が継続実施されている（大阪湾再生推進会議、2019",
+      "大阪湾再生水質一斉調査で得られるデータは，大阪湾内はじめ大阪湾に流入する河川の流域圏において，広範囲かつ長年にわたって実施されている環境施策の効果検証に適したものとなっている",
+      "大阪湾再生水質一斉調査によるデータを用いて，類型指定海域や環境基準値を踏まえ，湾奥から湾央にかけての変化とともに，流入河川別に負荷の在り方と海域環境との関連を調べた",
+      "大阪湾再生水質一斉調査が継続実施されている（大阪湾再生推進会議，2019"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "5_55",
+   "gold": [
+    "NCBI database"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "タンパク質立体構造データベース (PDB",
+      "NCBI database"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "タンパク質立体構造データベース (PDB",
+      "NCBI database"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "タンパク質立体構造データベース (PDB) に数件登録されている",
+      "NCBI database was the subject to find out aptamer-based affinity proteomics research cases"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "タンパク質立体構造データベース (PDB) に数件登録されている",
+      "NCBI database was the subject to find out aptamer-based affinity proteomics research cases"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00328_aija_66_540_66_KJ00004226029",
+   "gold": [
+    "標準気象データ(東京)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": true,
+     "vals": [
+      "標準気象データ（東京"
+     ]
+    },
+    "phrase-raw": {
+     "ok": true,
+     "vals": [
+      "標準気象データ（東京"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "標準気象データ（東京）を外界条件として一年間行い，表5に示す評価指標に基づき，室内空気温度平滑化および熱負荷平準化の効果について評価した"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "標準気象データ（東京）を外界条件として一年間行い，表5に示す評価指標に基づき，室内空気温度平滑化および熱負荷平準化の効果について評価した"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+   "gold": [
+    "Swiss-Prot"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": []
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": []
+    },
+    "sent": {
+     "ok": false,
+     "vals": []
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": []
+    }
+   }
+  },
+  {
+   "doc": "00419_jshwr_17_0_17_0_42",
+   "gold": [
+    "NTTレゾナント社のgooリサーチ"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "気象庁のデータ"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "気象庁のデータ"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "気象庁のデータ一元化公開(防災情報提供センター)などと整備が進んでいる"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "気象庁のデータ一元化公開(防災情報提供センター)などと整備が進んでいる"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00660_asafas_20_2_20_195",
+   "gold": [
+    "1983 年センサス",
+    "2014年センサス",
+    "英領期の人口センサス"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "1983 年センサスの調査結果",
+      "1891年センサスの調査報告は，人種調査について「純粋に民族学的な視点からみて」興味深いと述べている[MC1891:188]。",
+      "1872年センサスでは人種調査だけが実施されている。",
+      "1872 年センサス",
+      "1872年センサス",
+      "1872年センサス",
+      "英領期センサスの見つめる先に，初めて固有の存在としてダウンーの像が焦点を結ぶのは，その次の1881年からである。ここでは母語話者の調査結果としてダウンー語話者人口が列挙されている。ただしその人口は1,343人に過ぎない。報告書はダウンー語話者数が少ない理由として，「この［ダウンー］方言を話している人々の多くが，彼らの言語はビルマ語であると回答したことが最大の理由であろう」と述べている［MC1881:66］。この傾向は人種と言語の双方において「ダウンー」が調査されるようになった1891年以降も変わらず，1901年，1911年と30年にわたって自らの人種・言語を「ダウンー」だと回答する者はごく一部に留まるという状況が続いた。",
+      "1931年センサス",
+      "1931年センサス",
+      "1891年センサスにおける「ビルマ人種」下位分類について，住民による回答が正しいかどうかの判断は，現場のビルマ人調査員（Burmese enumerator）に委ねられたとされる[MC1891: 193]。",
+      "1931年センサス",
+      "1891年センサス",
+      "1983年センサス",
+      "2014年センサスでは，この135民族別の人口が調査されたものの，治安を乱す恐れがあるなどとして未だ公表されていない [Callahan 2017]。そのため現在，民族別人口が分かるのは，1983年センサスが最新である。",
+      "2014年センサス",
+      "国勢調査）も民族意識に影響を及ぼしたといわれている。2014年，ミャンマーでは1983年から31年ぶりにセンサスが行なわれ，個々人の民族帰属も調査対象となった。",
+      "2014年センサス",
+      "2014年センサス結果によれば, タニンダーイー管区の人口は140万8,401人, うちダウンェー県 (District) の人口は49万3,576人である. 1931年センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "英領期センサス",
+      "英領期センサス",
+      "1904年12州センサスのrace調査では，これまで「ラオ」と認識してきた国内の人々を「タイ」として列挙したが，この背景には1893年から現ラオスを植民地としたフランスの拡張主義に対抗するという政治的な思惑があったと論じられている[Grabowsky 1993:14]。",
+      "Open Myanmar Initiative 作成の候補者データ"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "1983 年センサスの調査結果",
+      "1891年センサスの調査報告は，人種調査について「純粋に民族学的な視点からみて」興味深いと述べている[MC1891:188]。政治的関心については，1901年センサス",
+      "1872年センサスでは人種調査だけが実施されている。続く1881年センサス",
+      "1872 年センサス",
+      "1872年センサス",
+      "1872年センサス",
+      "英領期センサスの見つめる先に，初めて固有の存在としてダウンーの像が焦点を結ぶのは，その次の1881年からである。ここでは母語話者の調査結果としてダウンー語話者人口が列挙されている。ただしその人口は1,343人に過ぎない。報告書はダウンー語話者数が少ない理由として，「この［ダウンー］方言を話している人々の多くが，彼らの言語はビルマ語であると回答したことが最大の理由であろう」と述べている［MC1881:66］。この傾向は人種と言語の双方において「ダウンー」が調査されるようになった1891年以降も変わらず，1901年，1911年と30年にわたって自らの人種・言語を「ダウンー」だと回答する者はごく一部に留まるという状況が続いた。たとえば1891年センサス",
+      "1931年センサス",
+      "1931年センサス",
+      "1891年センサスにおける「ビルマ人種」下位分類について，住民による回答が正しいかどうかの判断は，現場のビルマ人調査員（Burmese enumerator）に委ねられたとされる[MC1891: 193]。\n30）センサス報告書は，1931年のさらなる増加について，「1921年は，人種・言語について，ビルマと回答したタヴォイ人がいたためであろう」と説明する [MC1931: 178]\n31）なぜ1921年というタイミングで変化したのか．センサスの報告書はこの理由を明確に述べていないが，これに先行して1915～1917年に実施された「言語予備調査」では，ダウェー語話者として全国で137,805名が数えられており，人数の近似からも，この列挙方法が1921年センサス",
+      "1931年センサス",
+      "1891年センサス",
+      "1983年センサス",
+      "2014年センサスでは，この135民族別の人口が調査されたものの，治安を乱す恐れがあるなどとして未だ公表されていない [Callahan 2017]。そのため現在，民族別人口が分かるのは，1983年センサスが最新である。しかしこの1983年センサス",
+      "2014年センサス",
+      "国勢調査）も民族意識に影響を及ぼしたといわれている。2014年，ミャンマーでは1983年から31年ぶりにセンサスが行なわれ，個々人の民族帰属も調査対象となった。この2014年センサス",
+      "2014年センサス",
+      "2014年センサス結果によれば, タニンダーイー管区の人口は140万8,401人, うちダウンェー県 (District) の人口は49万3,576人である. 1931年センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "人口センサス",
+      "英領期センサス",
+      "英領期センサス",
+      "1904年12州センサスのrace調査では，これまで「ラオ」と認識してきた国内の人々を「タイ」として列挙したが，この背景には1893年から現ラオスを植民地としたフランスの拡張主義に対抗するという政治的な思惑があったと論じられている[Grabowsky 1993:14]。その後も現在まで，タイ国センサス",
+      "Open Myanmar Initiative 作成の候補者データ"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "1983 年センサスの調査結果によれば, race としてのビルマは国内総人口の 69",
+      "1891年センサスの調査報告は，人種調査について「純粋に民族学的な視点からみて」興味深いと述べている[MC1891:188]。",
+      "1872年センサスでは人種調査だけが実施されている。",
+      "1872 年センサスには大分類と小分類の区別や, 「大分類ビルマ」という括りはない",
+      "1872年センサスにおいて，「ビルマ人種」の境界を揺れ動いていたのは，ダウェーではなく，アラカン（ラカイン）であった",
+      "1872年センサスの報告書に限っては，固有の「人種」とはみなされていない",
+      "英領期センサスの見つめる先に，初めて固有の存在としてダウンーの像が焦点を結ぶのは，その次の1881年からである。ここでは母語話者の調査結果としてダウンー語話者人口が列挙されている。ただしその人口は1,343人に過ぎない。報告書はダウンー語話者数が少ない理由として，「この［ダウンー］方言を話している人々の多くが，彼らの言語はビルマ語であると回答したことが最大の理由であろう」と述べている［MC1881:66］。この傾向は人種と言語の双方において「ダウンー」が調査されるようになった1891年以降も変わらず，1901年，1911年と30年にわたって自らの人種・言語を「ダウンー」だと回答する者はごく一部に留まるという状況が続いた。",
+      "1931年センサスでは10万人前後と急な増加をみせた[MC1931:178",
+      "1931年センサスになるとアラカン人口をも上回って，ビルマ系の下位分類ではビルマを除く最大の人口を占めるようになる",
+      "1891年センサスにおける「ビルマ人種」下位分類について，住民による回答が正しいかどうかの判断は，現場のビルマ人調査員（Burmese enumerator）に委ねられたとされる[MC1891: 193]。",
+      "1931年センサスにおける各県の言語別話者人口は，北西から南東へ順に，アキャブ県はアラカン [ラカイン] (31%)，チャウピュー県はヤンビェー (88%)，タンドウェー県はビルマ (58%) が，それぞれの多数派として列挙されている (raceの人口割合もほぼ同) [MC1931: 38, 178-179",
+      "1891年センサス報告書）のTenasserim Divisionは，現タニンダーイー管区全域，現モン州全域，現カレン州南部，現バゴー管区の一部を含む",
+      "1983年センサスに基づくとされるが，公的な分類として公の場で言及され定着するのは軍政期（1988～2011年）の1990年以降である[Cheesman 2017; ミャンマー人民代表院ウェブサイト2020",
+      "2014年センサスでは，この135民族別の人口が調査されたものの，治安を乱す恐れがあるなどとして未だ公表されていない [Callahan 2017]。そのため現在，民族別人口が分かるのは，1983年センサスが最新である。",
+      "2014年センサス実施や2015年総選挙を契機とした，武力闘争とは異なる方法によるダウェー民族主義運動が目立ってきている",
+      "国勢調査）も民族意識に影響を及ぼしたといわれている。2014年，ミャンマーでは1983年から31年ぶりにセンサスが行なわれ，個々人の民族帰属も調査対象となった。",
+      "2014年センサス調査票の民族欄に「ダウェー」と記入するよう呼びかける活動を行っている",
+      "2014年センサス結果によれば, タニンダーイー管区の人口は140万8,401人, うちダウンェー県 (District) の人口は49万3,576人である. 1931年センサスでは, ダウェー県人口の85%がダウンェー語話者と報告されているが [MC1931: 176], 試みにこれと2014年のダウンェー県人口をかけ合わせれば, 同県のダウンェー語話者は約42万人となる",
+      "人口センサスは，客観性を建前とする調査である点で，また英領ミャンマーのように民族学や言語学における学術的貢献を目指す点で，科学的装いをまとっており，通常，私たちはそのデータをみて「真実」ないしそれに近いもの，あるいはそうでなければならないと考える",
+      "人口センサスにとって，揺れ動く曖昧な帰属意識は，効率的な調査のうえで都合が悪い",
+      "人口センサスは「ダウェー」をどのように分類し，また列挙してきたのか",
+      "人口センサスを実施し，調査報告書を発行してきた",
+      "人口センサスと近年の民族運動に注目しながら，整理し考察することであった",
+      "人口センサスは、これまでビルマ人であると自認してきたダウェー地域の人々に対し、まるで「あなたたちの「人種」的属性はダウェーだ」と呼びかけるかのように、彼らひとりひとりを「ダウェー」カテゴリーの成員として数える点で新しい試みであった",
+      "人口センサスは、これまでビルマ人であると自認してきたダウェー地域の人々に対し、まるで「あなたたちの「人種」的属性はダウェーだ」と呼びかけるかのように、彼らひとりひとりを「ダウェー」カテゴリーの成員として数える点で新しい試みであった",
+      "英領期センサスで別個に列挙されていたヤンビェーとチャウンダーは、公定135民族では固有の集団と認識されておらず、おそらく小分類「ラカイン」に含まれているのではないかと思われる",
+      "英領期センサスにおいて，ラカインは大範疇「ビルマ」の下位分類であり，またラカインとは別にヤンビューという範疇も設けられた",
+      "1904年12州センサスのrace調査では，これまで「ラオ」と認識してきた国内の人々を「タイ」として列挙したが，この背景には1893年から現ラオスを植民地としたフランスの拡張主義に対抗するという政治的な思惑があったと論じられている[Grabowsky 1993:14]。",
+      "Open Myanmar Initiative 作成の候補者データより"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "1983 年センサスの調査結果によれば, race としてのビルマは国内総人口の 69",
+      "1891年センサスの調査報告は，人種調査について「純粋に民族学的な視点からみて」興味深いと述べている[MC1891:188]。政治的関心については，1901年センサスの報告書のなかに，「もし我々が，こうした人々「ビルマ在住の人種，とくに土着の人種(indigenous races)]を正しく統治しようとするならば，熟知しても，しすぎるということはない」とある[MC1901:112",
+      "1872年センサスでは人種調査だけが実施されている。続く1881年センサスでは，母語を基準に言語調査のみが行なわれ，出生地調査と掛け合わせることで「人種」を把握できると考えられた",
+      "1872 年センサスには大分類と小分類の区別や, 「大分類ビルマ」という括りはない",
+      "1872年センサスにおいて，「ビルマ人種」の境界を揺れ動いていたのは，ダウェーではなく，アラカン（ラカイン）であった",
+      "1872年センサスの報告書に限っては，固有の「人種」とはみなされていない",
+      "英領期センサスの見つめる先に，初めて固有の存在としてダウンーの像が焦点を結ぶのは，その次の1881年からである。ここでは母語話者の調査結果としてダウンー語話者人口が列挙されている。ただしその人口は1,343人に過ぎない。報告書はダウンー語話者数が少ない理由として，「この［ダウンー］方言を話している人々の多くが，彼らの言語はビルマ語であると回答したことが最大の理由であろう」と述べている［MC1881:66］。この傾向は人種と言語の双方において「ダウンー」が調査されるようになった1891年以降も変わらず，1901年，1911年と30年にわたって自らの人種・言語を「ダウンー」だと回答する者はごく一部に留まるという状況が続いた。たとえば1891年センサスの報告書は，アラカン，ダウンー，ダヌ，ヨーといった「ビルマ人種」の下位分類の調査をめぐって，「タヴォイ人の例を除けば，どの範疇についても，人々は快く回答してくれた」と述べて，タヴォイ（ダウンー）調査が期待どおりに進まなかった心情を間接的に吐露している［MC1891:193］",
+      "1931年センサスでは10万人前後と急な増加をみせた[MC1931:178",
+      "1931年センサスになるとアラカン人口をも上回って，ビルマ系の下位分類ではビルマを除く最大の人口を占めるようになる",
+      "1891年センサスにおける「ビルマ人種」下位分類について，住民による回答が正しいかどうかの判断は，現場のビルマ人調査員（Burmese enumerator）に委ねられたとされる[MC1891: 193]。\n30）センサス報告書は，1931年のさらなる増加について，「1921年は，人種・言語について，ビルマと回答したタヴォイ人がいたためであろう」と説明する [MC1931: 178]\n31）なぜ1921年というタイミングで変化したのか．センサスの報告書はこの理由を明確に述べていないが，これに先行して1915～1917年に実施された「言語予備調査」では，ダウェー語話者として全国で137,805名が数えられており，人数の近似からも，この列挙方法が1921年センサスにおけるダウェー人口の急増に影響を及ぼしたのは間違いなさそうである[Linguistic Survey of Burma 1950 (1917): 55; MC1921: 191",
+      "1931年センサスにおける各県の言語別話者人口は，北西から南東へ順に，アキャブ県はアラカン [ラカイン] (31%)，チャウピュー県はヤンビェー (88%)，タンドウェー県はビルマ (58%) が，それぞれの多数派として列挙されている (raceの人口割合もほぼ同) [MC1931: 38, 178-179",
+      "1891年センサス報告書）のTenasserim Divisionは，現タニンダーイー管区全域，現モン州全域，現カレン州南部，現バゴー管区の一部を含む",
+      "1983年センサスに基づくとされるが，公的な分類として公の場で言及され定着するのは軍政期（1988～2011年）の1990年以降である[Cheesman 2017; ミャンマー人民代表院ウェブサイト2020",
+      "2014年センサスでは，この135民族別の人口が調査されたものの，治安を乱す恐れがあるなどとして未だ公表されていない [Callahan 2017]。そのため現在，民族別人口が分かるのは，1983年センサスが最新である。しかしこの1983年センサスの報告書では八大民族の人口のみ明らかにされ，その下位分類の民族人口は公表されていない [MC1983",
+      "2014年センサス実施や2015年総選挙を契機とした，武力闘争とは異なる方法によるダウェー民族主義運動が目立ってきている",
+      "国勢調査）も民族意識に影響を及ぼしたといわれている。2014年，ミャンマーでは1983年から31年ぶりにセンサスが行なわれ，個々人の民族帰属も調査対象となった。この2014年センサス調査票には「民族」（ルーミョー）の項目があり，ここに予め設定された民族番号を記入することになっていた",
+      "2014年センサス調査票の民族欄に「ダウェー」と記入するよう呼びかける活動を行っている",
+      "2014年センサス結果によれば, タニンダーイー管区の人口は140万8,401人, うちダウンェー県 (District) の人口は49万3,576人である. 1931年センサスでは, ダウェー県人口の85%がダウンェー語話者と報告されているが [MC1931: 176], 試みにこれと2014年のダウンェー県人口をかけ合わせれば, 同県のダウンェー語話者は約42万人となる",
+      "人口センサスは，客観性を建前とする調査である点で，また英領ミャンマーのように民族学や言語学における学術的貢献を目指す点で，科学的装いをまとっており，通常，私たちはそのデータをみて「真実」ないしそれに近いもの，あるいはそうでなければならないと考える",
+      "人口センサスにとって，揺れ動く曖昧な帰属意識は，効率的な調査のうえで都合が悪い",
+      "人口センサスは「ダウェー」をどのように分類し，また列挙してきたのか",
+      "人口センサスを実施し，調査報告書を発行してきた",
+      "人口センサスと近年の民族運動に注目しながら，整理し考察することであった",
+      "人口センサスは、これまでビルマ人であると自認してきたダウェー地域の人々に対し、まるで「あなたたちの「人種」的属性はダウェーだ」と呼びかけるかのように、彼らひとりひとりを「ダウェー」カテゴリーの成員として数える点で新しい試みであった",
+      "人口センサスは、これまでビルマ人であると自認してきたダウェー地域の人々に対し、まるで「あなたたちの「人種」的属性はダウェーだ」と呼びかけるかのように、彼らひとりひとりを「ダウェー」カテゴリーの成員として数える点で新しい試みであった",
+      "英領期センサスで別個に列挙されていたヤンビェーとチャウンダーは、公定135民族では固有の集団と認識されておらず、おそらく小分類「ラカイン」に含まれているのではないかと思われる",
+      "英領期センサスにおいて，ラカインは大範疇「ビルマ」の下位分類であり，またラカインとは別にヤンビューという範疇も設けられた",
+      "1904年12州センサスのrace調査では，これまで「ラオ」と認識してきた国内の人々を「タイ」として列挙したが，この背景には1893年から現ラオスを植民地としたフランスの拡張主義に対抗するという政治的な思惑があったと論じられている[Grabowsky 1993:14]。その後も現在まで，タイ国センサスは，東北タイの多数派住民を個別の「ラオ」として人口列挙したことはなく，彼らとラオスを切り離し，民族としてのタイ人口を大きくみせるという姿勢を貫いている[和田2009",
+      "Open Myanmar Initiative 作成の候補者データより"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00697_biophysico_16_0_16_68",
+   "gold": [
+    "ENSEMBL",
+    "UniProt",
+    "gnomAD",
+    "ClinVar",
+    "PDB",
+    "PDBj"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar. The 3D structures of ABC transporters were extracted from PDB",
+      "ENSEMBL and UniProt databases [15,16]. Based on the chromosome location, all the variations were extracted from gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar",
+      "PDB ID: 5ko2). The numbering in the axes is irregular, because of some missing residues in the structure data. This differential map was derived from the subtraction of two distance maps drawn on 4xwk and 5ko2",
+      "PDB ID: 5och",
+      "ID: 5do7) and human ABCG2 in ATP-binding form (PDB ID: 6hbu",
+      "ID: 5wua) and the same protein in ADP-binding form (PDB ID: 5ywc), and between mouse SUR1 in apo form and zebrafish cystic fibrosis transmembrane conductance regulator (CFTR) in ATP-binding form (PDB ID: 5w81",
+      "PDB",
+      "ClinVar",
+      "ClinVar",
+      "4xwk",
+      "5ko2. Ideally the correspondence of two distance maps should be complete, because both coordinate data were derived from the same protein, however there were some residues missing in the data, and hence there were some gaps in the differential map.\nIn the case of Figure 2B, the first two residues (residues 1 and 2) and two residues in the middle (residues 600 and 601) were missing in 4xwk"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar. The 3D structures of ABC transporters were extracted from PDB",
+      "ENSEMBL and UniProt databases [15,16]. Based on the chromosome location, all the variations were extracted from gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar",
+      "PDB ID: 5ko2). The numbering in the axes is irregular, because of some missing residues in the structure data. This differential map was derived from the subtraction of two distance maps drawn on 4xwk and 5ko2",
+      "PDB ID: 5och",
+      "ID: 5do7) and human ABCG2 in ATP-binding form (PDB ID: 6hbu",
+      "ID: 5wua) and the same protein in ADP-binding form (PDB ID: 5ywc), and between mouse SUR1 in apo form and zebrafish cystic fibrosis transmembrane conductance regulator (CFTR) in ATP-binding form (PDB ID: 5w81",
+      "PDB",
+      "ClinVar",
+      "ClinVar",
+      "4xwk",
+      "5ko2. Ideally the correspondence of two distance maps should be complete, because both coordinate data were derived from the same protein, however there were some residues missing in the data, and hence there were some gaps in the differential map.\nIn the case of Figure 2B, the first two residues (residues 1 and 2) and two residues in the middle (residues 600 and 601) were missing in 4xwk"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar. The 3D structures of ABC transporters were extracted from PDB [14",
+      "ENSEMBL and UniProt databases [15,16]. Based on the chromosome location, all the variations were extracted from gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar",
+      "PDB ID: 5ko2). The numbering in the axes is irregular, because of some missing residues in the structure data. This differential map was derived from the subtraction of two distance maps drawn on 4xwk and 5ko2",
+      "PDB ID: 5och",
+      "ID: 5do7) and human ABCG2 in ATP-binding form (PDB ID: 6hbu",
+      "ID: 5wua) and the same protein in ADP-binding form (PDB ID: 5ywc), and between mouse SUR1 in apo form and zebrafish cystic fibrosis transmembrane conductance regulator (CFTR) in ATP-binding form (PDB ID: 5w81",
+      "PDB [14",
+      "ClinVar and found 30,384 missense variations",
+      "ClinVar and found 30,384 missense variations",
+      "4xwk, hence the map has two gaps at the corresponding positions",
+      "5ko2. Ideally the correspondence of two distance maps should be complete, because both coordinate data were derived from the same protein, however there were some residues missing in the data, and hence there were some gaps in the differential map.\nIn the case of Figure 2B, the first two residues (residues 1 and 2) and two residues in the middle (residues 600 and 601) were missing in 4xwk, hence the map has two gaps at the corresponding positions"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar. The 3D structures of ABC transporters were extracted from PDB [14",
+      "ENSEMBL and UniProt databases [15,16]. Based on the chromosome location, all the variations were extracted from gnomAD database [17]. The variation data in gnomAD including the relationship between the variations and diseases had been synchronized with the data in ClinVar [10]. Hence the variation data in this study were originated in ClinVar",
+      "PDB ID: 5ko2). The numbering in the axes is irregular, because of some missing residues in the structure data. This differential map was derived from the subtraction of two distance maps drawn on 4xwk and 5ko2",
+      "PDB ID: 5och",
+      "ID: 5do7) and human ABCG2 in ATP-binding form (PDB ID: 6hbu",
+      "ID: 5wua) and the same protein in ADP-binding form (PDB ID: 5ywc), and between mouse SUR1 in apo form and zebrafish cystic fibrosis transmembrane conductance regulator (CFTR) in ATP-binding form (PDB ID: 5w81",
+      "PDB [14",
+      "ClinVar and found 30,384 missense variations",
+      "ClinVar and found 30,384 missense variations",
+      "4xwk, hence the map has two gaps at the corresponding positions",
+      "5ko2. Ideally the correspondence of two distance maps should be complete, because both coordinate data were derived from the same protein, however there were some residues missing in the data, and hence there were some gaps in the differential map.\nIn the case of Figure 2B, the first two residues (residues 1 and 2) and two residues in the middle (residues 600 and 601) were missing in 4xwk, hence the map has two gaps at the corresponding positions"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00903_jspfsm_66_5_66_386",
+   "gold": [
+    "秋田県脳卒中発症登録"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "平成28年度版高齢社会白書",
+      "秋田県脳卒中発症登録"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "平成28年度版高齢社会白書",
+      "秋田県脳卒中発症登録"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "平成28年度版高齢社会白書），いわゆる運動器に由来する原因が介護要因のトップに躍り出る",
+      "秋田県脳卒中発症登録で明らかになった血圧と脳卒中発症の定量的な関係，3）1に関連したがん死亡危険因子の解析（祖父江"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "平成28年度版高齢社会白書），いわゆる運動器に由来する原因が介護要因のトップに躍り出る",
+      "秋田県脳卒中発症登録で明らかになった血圧と脳卒中発症の定量的な関係，3）1に関連したがん死亡危険因子の解析（祖父江"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00930_ijoms_19_2_19_71",
+   "gold": [
+    "Statistical Data on Nursing Service in Japan 2018",
+    "Statistical Data on Oral Health in Japan 2018",
+    "Report on Public Health Administration and Services of Ministry of Health, Labor and Welfare"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "statistical data on nursing services in Japan 2018 (11) and statistical data on oral health in Japan 2018 (12,13"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "statistical data on nursing services in Japan 2018 (11) and statistical data on oral health in Japan 2018 (12,13"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "statistical data on nursing services in Japan 2018 (11) and statistical data on oral health in Japan 2018 (12,13) as well as admissions capacity of training facilities were calculated and examined"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "statistical data on nursing services in Japan 2018 (11) and statistical data on oral health in Japan 2018 (12,13) as well as admissions capacity of training facilities were calculated and examined"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+   "gold": [
+    "DDBJ(Accession nos. LC815090-LC815096)",
+    "DDBJ Accession no. AB559485"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "日本 DNA データバンク (DDBJ) に登録した (Accession nos. LC815090-LC815096",
+      "DDBJ Accession no. AB559485"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "日本 DNA データバンク (DDBJ) に登録した (Accession nos. LC815090-LC815096",
+      "DDBJ Accession no. AB559485"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "日本 DNA データバンク (DDBJ) に登録した (Accession nos. LC815090-LC815096",
+      "DDBJ Accession no. AB559485) を外群として加え、MAFFT v7"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "日本 DNA データバンク (DDBJ) に登録した (Accession nos. LC815090-LC815096",
+      "DDBJ Accession no. AB559485) を外群として加え、MAFFT v7"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+   "gold": [
+    "家畜改良事業団 牛群検定記録(2013年~2015年)",
+    "農林水産省 農業経営統計調査 畜産物生産費統計(2013年~2015年)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "牛群検定日乳量記録(12,760,786件)を解析に用いた。繁殖形質として分娩間隔(464,017件)、搾乳日数(731,095件)、妊娠までの授精回数(2,593,077件)を解析に用いた。"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "牛群検定日乳量記録(12,760,786件)を解析に用いた。繁殖形質として分娩間隔(464,017件)、搾乳日数(731,095件)、妊娠までの授精回数(2,593,077件)を解析に用いた。経済価値に関する係数は、農林水産省の農業経営統計調査による2013年～2015年の畜産物生産費統計"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "牛群検定日乳量記録(12,760,786件)を解析に用いた。繁殖形質として分娩間隔(464,017件)、搾乳日数(731,095件)、妊娠までの授精回数(2,593,077件)を解析に用いた。"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "牛群検定日乳量記録(12,760,786件)を解析に用いた。繁殖形質として分娩間隔(464,017件)、搾乳日数(731,095件)、妊娠までの授精回数(2,593,077件)を解析に用いた。経済価値に関する係数は、農林水産省の農業経営統計調査による2013年～2015年の畜産物生産費統計を用いて算出した"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01048_uhs_2014_85_2014_15",
+   "gold": [
+    "国土交通省『平成20年住生活総合調査』個票データ",
+    "総務省『住宅土地統計調査』(住生活総合調査のサブサンプル)"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "国土交通白書や土地白書",
+      "平成20年住生活総合調査』の個票データを利用した。",
+      "住宅土地統計調査"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "国土交通白書や土地白書",
+      "平成20年住生活総合調査』の個票データを利用した。この調査では、総務省が実施している『住宅土地統計調査』のサブサンプルを利用しているため、『住生活総合調査』の個票データには、『住宅土地統計調査",
+      "住宅土地統計調査"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "国土交通白書や土地白書では、日本における中古住宅市場の低迷を示す資料として、年間の住宅取引における中古住宅流通量の割合が、欧米諸国に比べて極端に低いことを指摘している",
+      "平成20年住生活総合調査』の個票データを利用した。",
+      "住宅土地統計調査』の回答も含まれている点が重要な点である"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "国土交通白書や土地白書では、日本における中古住宅市場の低迷を示す資料として、年間の住宅取引における中古住宅流通量の割合が、欧米諸国に比べて極端に低いことを指摘している",
+      "平成20年住生活総合調査』の個票データを利用した。この調査では、総務省が実施している『住宅土地統計調査』のサブサンプルを利用しているため、『住生活総合調査』の個票データには、『住宅土地統計調査』の回答も含まれている点が重要な点である",
+      "住宅土地統計調査』の回答も含まれている点が重要な点である"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01049_ckg_19_1_19_169",
+   "gold": [
+    "平成28年版小田原市統計要覧",
+    "近代的果樹園経営の指標(2016)",
+    "広島県果樹農業振興計画"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "平成28年版小田原市統計要覧",
+      "神奈川県の近代的果樹園経営の指標(2016"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "平成28年版小田原市統計要覧",
+      "神奈川県の近代的果樹園経営の指標(2016"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "平成28年版小田原市統計要覧に基づき、小田原市石橋、米神、根府川、江の浦の4エリアからなる片浦地区における柑橘農家の年間の売上を示したものである[1",
+      "神奈川県の近代的果樹園経営の指標(2016)に基づき計算する[11"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "平成28年版小田原市統計要覧に基づき、小田原市石橋、米神、根府川、江の浦の4エリアからなる片浦地区における柑橘農家の年間の売上を示したものである[1",
+      "神奈川県の近代的果樹園経営の指標(2016)に基づき計算する[11"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+   "gold": [
+    "標準ディジタル画像データベース(胸部腫瘤陰影像および非腫瘤陰影像)",
+    "マンモグラフィ典型症例画像データベース"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "標準ディジタル画像データベース"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "標準ディジタル画像データベース"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "標準ディジタル画像データベースは, 1995 年 4 月より約 3 年の歳月をかけて, 本学会学術委員会学術調査研究班が, 日本医学放射線学会の協賛や日本全国および米国の医療施設からの症例提供の協力を受けて完成させたものです"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "標準ディジタル画像データベースは, 1995 年 4 月より約 3 年の歳月をかけて, 本学会学術委員会学術調査研究班が, 日本医学放射線学会の協賛や日本全国および米国の医療施設からの症例提供の協力を受けて完成させたものです"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "01096_johokanri_45_9_45_9_613",
+   "gold": [
+    "S·F·X KnowledgeBase",
+    "CrossRef MDDB"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "NCBI",
+      "利用統計データ"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "NCBI",
+      "利用統計データ"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "NCBIのPubMedなど非営利機関のサービスもS·F·Xに対応している",
+      "利用統計データを簡単に採取することができるため，使われない資料の数値判定が楽にできる"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "NCBIのPubMedなど非営利機関のサービスもS·F·Xに対応している",
+      "利用統計データを簡単に採取することができるため，使われない資料の数値判定が楽にできる"
+     ]
+    }
+   }
+  },
+  {
+   "doc": "02046_jans_40_0_40_40529",
+   "gold": [
+    "病院データベース"
+   ],
+   "var": {
+    "phrase": {
+     "ok": false,
+     "vals": [
+      "病院データベース",
+      "病院データベース"
+     ]
+    },
+    "phrase-raw": {
+     "ok": false,
+     "vals": [
+      "病院データベース",
+      "病院データベース"
+     ]
+    },
+    "sent": {
+     "ok": false,
+     "vals": [
+      "病院データベースから病院看護部対象の調査を行った経験（西上，2015）があり，このリストからもれていた災害拠点病院リストを加えた 5,190 病院を対象とした",
+      "病院データベースから病院看護部対象の調査を行った経験（西上，2015）があり，このリストからもれていた災害拠点病院リストを加えた5,190病院を対象とした"
+     ]
+    },
+    "sent-raw": {
+     "ok": false,
+     "vals": [
+      "病院データベースから病院看護部対象の調査を行った経験（西上，2015）があり，このリストからもれていた災害拠点病院リストを加えた 5,190 病院を対象とした",
+      "病院データベースから病院看護部対象の調査を行った経験（西上，2015）があり，このリストからもれていた災害拠点病院リストを加えた5,190病院を対象とした"
+     ]
+    }
+   }
+  }
+ ]
+}

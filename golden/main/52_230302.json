@@ -1,12 +1,12 @@
 {
  "doc": "52_230302",
  "ws": "main",
- "frozen_at": "2026-12-02 14:58",
+ "frozen_at": "2026-12-02 16:07",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
+ "note": "T-20261202-JP-ENT-VALUE r2: 基金/数据集值取原文短语(機構+事業+課題号 / 資料名+括注); 同句多写法并一条",
  "metadata": {
   "doc": "52_230302",
-  "generated": "2026-12-02T06:58:37.223027+00:00",
+  "generated": "2026-12-02T08:07:42.530306+00:00",
   "title": {
    "value": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
    "page": 1,
@@ -300,7 +300,7 @@
     "sources": [
      "rule"
     ],
-    "raw": "JP18H05224"
+    "raw": "JSPS 科研費 (JP18H05224)"
    },
    {
     "kind": "funding",
@@ -327,7 +327,7 @@
     "sources": [
      "rule"
     ],
-    "raw": "22J21462"
+    "raw": "特別研究員奨励費(22J21462)"
    }
   ],
   "software": [
@@ -3403,6 +3403,29 @@
    "High pressure",
    "Earth's core",
    "Light elements"
+  ],
+  "citation_markers_unlinked": [
+   {
+    "page": 1,
+    "uid": "u0_6",
+    "raw": "$ ^{2}",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 2,
+    "uid": "u1_11",
+    "raw": "^{2}",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 2,
+    "uid": "u1_9",
+    "raw": "^{3}",
+    "kind": "superscript",
+    "linked": false
+   }
   ]
  }
 }

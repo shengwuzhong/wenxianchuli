@@ -1,31 +1,43 @@
-# RESTORE — T-20261202-JP-ENT-VALUE（实体值形态归一回刷）
+# 恢复指引 · T-20261202-JP-ENT-VALUE（二轮）
 
-回刷范围：`out/` 与 `zones/zone_b/out/` 下 eval16 gold 的 **295 篇**（160 篇有字段变化）。
-只改了 `funding` / `software` / `datasets` 三个字段（v1 MANIFEST 字段分布：software 92、funding 77、datasets 59；
-`body`/`citation_spans`/其它字段零差异，脚本已加越界断言 `ALLOWED`，违例整篇回滚）。
+备份目录：`coordination/backups/T-20261202-JP-ENT-VALUE/r2/`
+覆盖范围：**283 篇**（A 区 225 + B 区 58，两区各 `out/` 与 `zones/zone_b/out/`），每篇 3 个文件：
+`metadata.json` / `metadata_normalized.json` / `metadata_audit.json`。
+`r2/MANIFEST.json` 记录逐篇 sha256 与字段级前后值（本轮改动 **67 篇**：`funding` 41、`datasets` 28）。
 
-- `v1/`：**改前快照**（295 篇 × `metadata.json` / `metadata_normalized.json` / `metadata_audit.json`，885 个文件，MANIFEST 带 sha256）
-- `v5/`：定稿快照（此后 `v6` 空跑 `changed=0`，证明 entity 阶段已幂等）
-
-## 恢复（在仓库根执行）
+## 一、恢复（回到本卡动手前）
 
 ```bash
-python coordination/tasks/T-20261202-JP-ENT-VALUE/rerun_entity.py --restore --suffix v1
+python coordination/tasks/T-20261202-JP-ENT-VALUE/rerun_entity.py --restore --suffix r2
+```
+
+`--restore` 按 MANIFEST 逐篇把 3 个文件盖回，并校验 sha256；B 区自动走 `zones/zone_b/out/`。
+
+## 二、恢复后必须做的一步（否则会丢 LLM 记录）
+
+```bash
 python coordination/tasks/T-20261202-JP-ENT-VALUE/rerun_entity.py --repair-products
 ```
 
-第二条**必须跑**：`--restore` 只还 `metadata*` 三件套，`out_llm_trial/fds_extract/ner_lite/<doc>/ner_lite.json`
-里仍是回刷后的记录；不重建的话，下次 entity 重跑会按产物回用记录，LLM 证据与 metadata 会对不上
-（ENT-FP 卡踩过：2025_1 funding 2→1、5_55 datasets 4→3）。
+原因：`out_llm_trial/.../ner_lite/<doc>/ner_lite.json` 里的 `records` 是合并后的列表，
+`extraction_mode` 与 `input_sha256` 会随 metadata 变化；不重建的话，下一次 entity 重跑会把
+「rule+llm 合并记录」当纯 LLM 记录回用，或把 `rules+llm` 静默降级成 `rules_only`。
 
-## 恢复后需重跑的阶段
+## 三、恢复后需要重跑的阶段
 
-- `entity`（若还要保留本次代码）→ 产物与 metadata 重新对齐；
-- `normalize`（entity 会写 `metadata.json`，归一化层产物需重算）。
+| 阶段 | 命令（单篇 / 批量） | 说明 |
+|---|---|---|
+| entity | `python -m metapy.entity <doc> out` | 重算 funding/software/datasets 记录与 `raw` |
+| normalize | `python -m metapy.normalize_meta <doc> out` | 回填 `metadata_normalized` / `metadata_audit` |
 
-恢复只影响这三类实体字段，不涉及 `body` / 引文 / 机构，故其它阶段无需重跑。
+GUI 侧等价操作：选中该篇 → 勾 `entity`、`normalize` → 执行选中阶段（不要用「快速重跑」，它不含 entity）。
 
-## 连带影响
+## 四、验证恢复是否彻底
 
-回刷之后若又有别的阶段改过同文档（另开 NER/LLM 追加、人工修 metadata），恢复 v1 会把这些后写内容一并抹掉。
-恢复前先看 `git status out/<doc>` 与该文档的 `metadata_audit.json` 里的 `entity.generated` 时间戳。
+```bash
+python coordination/eval/eval_16class.py          # 基金 29.2% / 数据集 25.0% 应回到 15.4% / 25.0%
+python golden.py run --ws main                    # 应 15/15
+```
+
+恢复后基金值级应回到 **15.4%**（软件 46.2、数据集 25.0 不变）。若仍偏高，说明有篇没被盖回
+（看 `--restore` 输出的 sha256 失败行）。
