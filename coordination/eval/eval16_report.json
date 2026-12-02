@@ -303,8 +303,8 @@
    },
    "rule_miss": 3,
    "tp": 184,
-   "value_ok": 99,
-   "value_rate": 0.5380434782608695,
+   "value_ok": 152,
+   "value_rate": 0.8260869565217391,
    "value_tot": 184
   },
   {
@@ -554,7 +554,7 @@
   "precision": 0.9363219727610415,
   "recall": 0.8565628587694338,
   "relaxed_f1": 0.6772183955389983,
-  "value_rate": 0.5555740518879058
+  "value_rate": 0.5735767692792102
  },
  "micro": {
   "f1": 0.9078801331853497,
@@ -565,7 +565,7 @@
   "precision": 0.9549699799866578,
   "recall": 0.8652160773647628,
   "tp": 2863,
-  "value_ok": 1747,
+  "value_ok": 1800,
   "value_tot": 2863
  },
  "note": "存在性: gold present 为分母; absent_in_source/unknown 不入召回分母; pred 正例=字段非空。值级: 折叠后比较, 列表按多重集全等, 正文比前 600 字。归因只对 'gold present 但 pred 漏' 的样本做 16 字滑窗存在度判定。"

@@ -282,6 +282,20 @@ def main():
                         ok = (gs == ps) or (union and inter / union >= 0.8)
                     else:
                         ok = False
+                elif cls == "关键词":
+                    # 2026-12-02 值级 v3: gold 有 47/187 篇把整行关键词存成一个用分隔符
+                    # 连接的字符串(ANNOTATION 规定"照原文记一条"), 而 pred 是拆开的数组。
+                    # 两边都按分隔符拆开再比, 才是同一个语义; 不拆分时这 47 篇必然全错。
+                    def _kw(xs):
+                        out = []
+                        for x in (xs or []):
+                            s = x if not isinstance(x, dict) else (x.get("text") or x.get("name") or "")
+                            for part in re.split(u"[，,、;；・/／\\s]+", str(s)):
+                                f = fold(part)
+                                if f:
+                                    out.append(f)
+                        return sorted(out)
+                    ok = _kw(gvals) == _kw(pvals)
                 elif is_list:
                     def _els(xs):
                         out = []
