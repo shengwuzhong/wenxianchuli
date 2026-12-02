@@ -537,7 +537,65 @@
     ]
    }
   ],
-  "datasets": [],
+  "datasets": [
+   {
+    "kind": "dataset",
+    "name_model": "脳卒中データバンク",
+    "source": "rule",
+    "locations": [
+     {
+      "segments": [
+       {
+        "uid": "u2_6",
+        "page": 3,
+        "slice": "脳卒中データバンク"
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "kind": "dataset",
+    "name_model": "日本リハビリテーション・データベース",
+    "source": "rule",
+    "locations": [
+     {
+      "segments": [
+       {
+        "uid": "u5_5",
+        "page": 6,
+        "slice": "日本リハビリテーション・データベース"
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "kind": "dataset",
+    "name_model": "日本外傷データバンク",
+    "source": "rule",
+    "locations": [
+     {
+      "segments": [
+       {
+        "uid": "u5_5",
+        "page": 6,
+        "slice": "日本外傷データバンク"
+       }
+      ]
+     }
+    ],
+    "sources": [
+     "rule"
+    ]
+   }
+  ],
   "references": [
    {
     "num": 1,
@@ -2413,6 +2471,6 @@
  },
  "rebased_at": "2026-11-30",
  "rebased_note": "T-20261126-GOLDEN-REBASE: keywords,body,software,keywords_normalized,normalized_body | T-20261130-JP-VOL: issue None->5(原文「N巻 N号」, 旧规则只认「第N号」漏抽)",
- "patched_at": "2026-12-01 17:12",
- "patch_note": "T-20261202-JP-KW-RECALL: 补原文关键词落位(keywords 空→英文原表; 推定词退场)"
+ "patched_at": "2026-12-02 09:48",
+ "patch_note": "T-20261202-JP-DATASET-RECALL 二轮: 资料名强弱后缀 + 表格块 + 名字清洗；新增项均已在原文核对（40_10569 脳卒中データバンク / 42_103 登録施設年報 / 5_55 PDB 位置随表格块变化）"
 }

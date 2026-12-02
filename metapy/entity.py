@@ -112,12 +112,20 @@ _DATASET_DICT = {
 # 白書/年報/統計書/センサス/地形図/調査報告書/統計データ/研究集録/実態調査/統計調査(70 个 gold
 # 正例里 33 个漏抽, 绝大多数是这类"资料名")。要求 ±40 字内有数据上下文, 否则正文里随便提到的
 # 「調査結果」也会被当成数据集(实测: 无上下文守卫时 FP 20/49)。
-_DATASET_SUFFIX = re.compile(
+# 2026-12-02[T-20261202-JP-DATASET-RECALL-2] 后缀分强弱：
+#   强后缀本身就是「资料类型」（白書/年報/統計書/センサス/地形図…），不需要上下文；
+#   弱后缀（データベース）必须是「用了某库」语境，否则正文里随口一句「データベースとは」会被收。
+_DATASET_SUFFIX_STRONG = re.compile(
     u"[『「]?([\u4e00-\u9fff\u30a1-\u30f6A-Za-z0-9・\-ー\s]{2,28}?"
-    u"(?:白書|年報|統計書|センサス|地形図|調査報告書|統計データ|研究集録|実態調査|統計調査))")
-_DATASET_CTX = re.compile(u"統計|データ|観測|調査|集計|出典|引用|年報|報告|値|資料")
+    u"(?:白書|年報|統計書|統計要覧|センサス|地形図|調査報告書|統計データ|研究集録|"
+    u"実態調査|統計調査|データブック))")
+_DATASET_SUFFIX_WEAK = re.compile(
+    u"[『「]?([\u4e00-\u9fff\u30a1-\u30f6A-Za-z0-9・\-ー\s]{2,28}?"
+    u"(?:データベース|データバンク))")
+_DATASET_CTX = re.compile(u"統計|データ|観測|調査|集計|出典|引用|年報|報告|値|資料|収録|登録|件")
 # 机构名只有跟「统计/数据/观测/调查」共现时才算数据来源(気象庁/国土地理院 本身是机关, 不是数据集)
 _DATASET_ORG = (u"気象庁", u"国土地理院", u"海上保安庁", u"総務省統計局")
+_DATASET_ORG_CTX = re.compile(u"データ|統計|資料|記録|数値|値")
 
 # 基金: 资助声明触发词(命中后取整句或就近提取机构/编号)
 _FUNDING_TRIGGER = re.compile(
@@ -639,6 +647,17 @@ def _extract_software(blocks):
     return out
 
 
+def _clean_ds_name(name):
+    """资料名去掉「発行日…/編集 …」这类前缀（00554 实证：整行被当数据集名）。"""
+    n = re.sub(u"^[\\s\\S]*(?:編集|発行日|発行|編著|所収|編)[:：\\s]+", "", str(name or "")).strip()
+    n = re.sub(u"^[『「\"']+|[』」\"']+$", "", n).strip()
+    n = re.sub(u"^[\\s・·\\-‐–—0-9０-９]+", "", n).strip()
+    # 只剩「データベース/年報」这种裸后缀, 说明名字没抓到, 丢弃
+    if re.fullmatch(u"(?:データ)?ベース|データベース|データバンク|年報|白書|論文集|報告書", n):
+        return ""
+    return n or str(name or "").strip()
+
+
 def _extract_datasets(blocks):
     """数据集: 词典匹配(全角归一 + 词边界) + 资料名后缀 + 机关名(需数据上下文)。"""
     out = []
@@ -662,19 +681,30 @@ def _extract_datasets(blocks):
                 if hit:
                     break
         # 资料名后缀 + 机关名(2026-12-01[T-20261202-JP-DATASET-RECALL])
-        for m in _DATASET_SUFFIX.finditer(nt):
-            seg = nt[max(0, m.start() - 40):m.end() + 40]
+        for m in _DATASET_SUFFIX_STRONG.finditer(nt):
+            span = _orig_slice(t, idx, m.start(), m.end())
+            _nm = _clean_ds_name(m.group(1))
+            if span and _nm:
+                out.append({"kind": "dataset", "name": _nm,
+                            "evidence_span": span, "uid": b["uid"], "page": b["page"]})
+        for m in _DATASET_SUFFIX_WEAK.finditer(nt):
+            # 上下文只看**名字之外**的部分：名字本身含「データベース」，把匹配段算进去
+            # 等于永远命中（00809「物性データベースが必要である」实证）。
+            seg = nt[max(0, m.start() - 40):m.start()] + " " + nt[m.end():m.end() + 40]
             if not _DATASET_CTX.search(seg):
                 continue
             span = _orig_slice(t, idx, m.start(), m.end())
-            if span:
-                out.append({"kind": "dataset", "name": m.group(1).strip(),
+            _nm = _clean_ds_name(m.group(1))
+            if span and _nm:
+                out.append({"kind": "dataset", "name": _nm,
                             "evidence_span": span, "uid": b["uid"], "page": b["page"]})
         for org in _DATASET_ORG:
             i = nt.find(org)
             if i < 0:
                 continue
-            if not _DATASET_CTX.search(nt[max(0, i - 40):i + len(org) + 40]):
+            # 机关名必须是「数据来源」：只看 データ/統計/資料/記録/数値/値，
+            # 不能靠「観測火山を監視」这种普通叙述（00222 实证）。
+            if not _DATASET_ORG_CTX.search(nt[max(0, i - 40):i + len(org) + 40]):
                 continue
             span = _orig_slice(t, idx, i, i + len(org))
             if span:
@@ -875,7 +905,11 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
     body, body_has_mark = _build_body_detail(blocks, None, doc, out_root)
     funding = _dedup(_extract_funding(fblocks))
     software = _dedup(_extract_software(blocks))
-    datasets = _dedup(_extract_datasets(blocks))
+    # 2026-12-02[T-20261202-JP-DATASET-RECALL-2] 数据集要读表格块：数据库名/accession
+    # 常只出现在表头（00334 的「Swiss-Prot Protein ID」表），正文块里没有。
+    # 只给 datasets 用带 Table 的块，避免 Table 噪声渗进 funding/software。
+    ds_blocks = load_body_blocks(doc, out_root, types=CONTENT_TYPES | {"Caption", "Table"})
+    datasets = _dedup(_extract_datasets(ds_blocks))
 
     # 2026-12-01: 规则抽不到资助时, 单篇开 include_ref 跑一次 LLM 兜底。
     # 动机: 致谢常与参考文献同页(in_ref), 规则能读、LLM 默认读不到; 实测 45 篇英文
