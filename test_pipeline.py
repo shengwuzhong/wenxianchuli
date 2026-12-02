@@ -2598,3 +2598,78 @@ class ValueNormTest(unittest.TestCase):
         self.assertTrue(ch1)
         self.assertEqual(ch2, [])
         self.assertEqual(once, twice)
+
+
+class EntityFpGuardTest(unittest.TestCase):
+    """T-20261202-JP-ENT-FP: 四类可判定误报的守卫（裸年份/文献条目/名称碰撞/非致谢语境）。"""
+
+    def _prune(self, recs, uidmap, refs=()):
+        from metapy.entity import _prune_false_positives
+        return _prune_false_positives(recs, uidmap, set(refs))
+
+    @staticmethod
+    def _rec(kind, name, uid, slice_=None):
+        return {"kind": kind, "name_model": name, "source": "rule",
+                "locations": [{"segments": [{"uid": uid, "page": 1,
+                                             "slice": slice_ or name}]}]}
+
+    def test_bare_year_dropped(self):
+        uidmap = {"u1": ("(2012) 病弱教育の動向", 1, True)}
+        kept, dropped = self._prune([self._rec("funding", "(2012)", "u1")], uidmap)
+        self.assertEqual(kept, [])
+        self.assertIn(u"裸年份", dropped)
+
+    def test_paren_acronym_kept_when_supported(self):
+        uidmap = {"u1": ("This work was supported by the National Research Council (NRCT).", 1, False)}
+        kept, _ = self._prune([self._rec("funding", "NRCT", "u1", "(NRCT)")], uidmap)
+        self.assertEqual(len(kept), 1)
+
+    def test_paren_acronym_dropped_without_funding_context(self):
+        uidmap = {"u1": ("コンピュータ支援診断(CAD)の研究などに活用されています。", 1, False)}
+        kept, dropped = self._prune([self._rec("funding", "CAD", "u1", "(CAD)")], uidmap)
+        self.assertEqual(kept, [])
+        self.assertIn(u"括号缩写非资助语境", dropped)
+
+    def test_ref_entry_dropped_for_dataset(self):
+        uidmap = {"u1": ("1) 朝田隆：認知症の研究．東京：ぎょうせい，pp 1-4，2003", 9, True)}
+        kept, dropped = self._prune([self._rec("dataset", "e-Stat", "u1")], uidmap,
+                                    refs={(1, "u1")})
+        self.assertEqual(kept, [])
+        self.assertIn(u"只在文献条目里", dropped)
+
+    def test_gaussian_noise_is_not_software(self):
+        uidmap = {"u1": ("additive white Gaussian noise term at frequency n.", 1, False)}
+        kept, dropped = self._prune([self._rec("software", "Gaussian", "u1")], uidmap)
+        self.assertEqual(kept, [])
+        self.assertIn(u"统计术语", list(dropped)[0])
+
+    def test_spss_scale_is_not_software(self):
+        uidmap = {"u1": ("Shonan Prehospital Stroke Scale (SPSS) was used.", 1, False)}
+        kept, dropped = self._prune([self._rec("software", "SPSS", "u1")], uidmap)
+        self.assertEqual(kept, [])
+        self.assertIn(u"量表缩写", list(dropped)[0])
+
+    def test_single_letter_without_context_is_not_software(self):
+        uidmap = {"u1": ("式 (1)，(2) R = 0 となる。", 1, False)}
+        kept, dropped = self._prune([self._rec("software", "R", "u1")], uidmap)
+        self.assertEqual(kept, [])
+        self.assertIn(u"公式符号", list(dropped)[0])
+
+    def test_generic_dataset_name_dropped(self):
+        uidmap = {"u1": ("種々の物性データベースが必要である。", 1, False)}
+        kept, dropped = self._prune([self._rec("dataset", "物性データベース", "u1")], uidmap)
+        self.assertEqual(kept, [])
+        self.assertIn(u"泛称资料名", dropped)
+
+    def test_announcement_block_not_software(self):
+        uidmap = {"u1": ("応募書類を送付してください。図表も Excel で作成。", 1, False)}
+        kept, dropped = self._prune([self._rec("software", "Excel", "u1")], uidmap)
+        self.assertEqual(kept, [])
+        self.assertIn(u"会议日程/募集要项", dropped)
+
+    def test_standalone_agency_boundary(self):
+        from metapy.entity import _FUNDING_AGENCY, _standalone
+        s = "The superconducting Maglev has been developed."
+        ms = [m for m in _FUNDING_AGENCY.finditer(s)]
+        self.assertTrue(ms)
+        self.assertFalse(any(_standalone(s, m) for m in ms))

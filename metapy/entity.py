@@ -159,7 +159,7 @@ _FUNDING_NO_STRICT = re.compile(
     r"JP\d{2}[A-Z]{1,2}\d{4,}"
     r"|JPMJ[A-Z0-9]{4,}"
     r"|(?<![0-9A-Za-z])\d{2}[A-Z]\d{4,}(?![0-9A-Za-z])"
-    r"|(?:課題番号|課題\s*No\.?)[：:\s]*([0-9]{2,}[A-Z0-9\-]{2,})"
+    r"|(?:課題番号|課題\s*No\.?)[：:\s]*([0-9]{2,}[A-Z0-9\-]{3,})"
     r"|(?:NRF|JSPS|KAKENHI|KAKEN)[\s\-]*[0-9][A-Z0-9\-]{3,}", re.I)
 
 # 基金编号模式(兜底: 括号内课题号 / No. 编号)
@@ -535,6 +535,17 @@ def _col_of_b_local(u, boundary, W):
 
 # ================= 规则抽取 =================
 
+def _standalone(text, m):
+    """ASCII 机构/项目名必须是独立词（前后不是字母）：ERC 曾命中 supERC…（00847）。"""
+    tok = m.group(0)
+    if not re.fullmatch(r"[A-Za-z][A-Za-z0-9\-\.]*", tok):
+        return True
+    left = text[m.start() - 1] if m.start() > 0 else " "
+    right = text[m.end()] if m.end() < len(text) else " "
+    # 只挡 ASCII 字母邻居：假名/汉字紧邻（"科研費JSPS"）是正常写法
+    return not ((left.isascii() and left.isalpha()) or (right.isascii() and right.isalpha()))
+
+
 def _is_funding_sent(sent):
     """基金句判定: 韩/英旧触发词, 或(日文致谢动词 + 机构/项目/编号共现)。
 
@@ -558,6 +569,8 @@ def _extract_funding(blocks):
             agencies, programs = [], []
             for rx, dst in ((_FUNDING_AGENCY, agencies), (_FUNDING_PROGRAM, programs)):
                 for m in rx.finditer(sent):
+                    if not _standalone(sent, m):
+                        continue
                     value = m.group(0).strip()
                     if value and value not in dst:
                         dst.append(value)
@@ -571,6 +584,11 @@ def _extract_funding(blocks):
                 # 2026-12-01: 去掉编号外层的 "(No. ...)" 包装, 名字只留编号本身
                 value = re.sub(r"^\(\s*(?:No\.?\s*)?", "", value)
                 value = re.sub(r"\s*\)$", "", value).strip()
+                # 「(Fig.2)」是图表号不是课题号；纯年份已在 _FUNDING_NO 里排除。
+                # 不要求必须含数字：NRCT / PERCH-CIC / Cfa / SI-CAT 都是括号里的真资助方
+                # （00881/29_0 实证），这些留给合并后的「括号缩写」守卫按语境判。
+                if re.match(r"(?i)(?:fig|table|eq|equat|ref|pp)\.?\s*\d", value):
+                    continue
                 if value and value not in grants:
                     grants.append(value)
             agency = agencies[0] if agencies else None
@@ -854,6 +872,237 @@ def _merge_records(rule_records, llm_records):
     return [merged[k] for k in order]
 
 
+# ============ 2026-12-02[T-20261202-JP-ENT-FP] 可判定误报收敛 ============
+# 只处理四类**可判定**误报；「正文提到但本研究没用」属语义判定，不在本卡（另走 LLM 准入）。
+#   ① 裸年份/括号残片      ② 只在参考文献条目里命中（命中 uid 落在 metadata.references）
+#   ③ 名称碰撞（Ena/VASP 蛋白、Gaussian noise、量表的 SPSS、ABI PRISM 仪器、R 单字母/作者缩写）
+#   ④ 非致谢语境（会议日程/讲演番号/募集要项/叙述性提及/英文叙述里的机构名）
+# 逐条归因见 coordination/tasks/T-20261202-JP-ENT-FP/handoff.md（16/20/11 个 FP 文档）。
+_YEAR_ONLY = re.compile(u"^[\\s(（\\[【]*(?:19|20)\\d{2}(?:[.\\-/年]\\d{1,2})?\\s*[\\)）\\]】]*$")
+_PAREN_ONLY = re.compile(u"^[\\(（\\[【]([^\\(\\)（）\\[\\]【】]{1,24})[\\)）\\]】]$")
+_STRONG_ACK = re.compile(
+    u"助成を?受|支援を?受|研究費(?:の)?助成|補助金|交付|grant|funded|supported|"
+    u"科研費|科学研究費|KAKENHI|Grants?[\\s-]*in[\\s-]*Aid|fellowship|謝辞|謝意|Acknowledg", re.I)
+# 叙述性提及: 「〜を振り返る」「〜と呼ばれた」「〜の後半で」「〜によると」
+_MENTION = re.compile(u"を振り返|と呼ばれ|を知る|の後半|に着手|を提唱")
+# 会议日程/募集要项/投稿规定: 这类块里的机构名/软件名不是本研究的
+# 讲演番号形如 21aYK-9 / 28pAR-11，也在此列（00481/00608 的机构名都出自讲演头）
+_PROG_BLOCK = re.compile(u"会場|日程|プログラム|講演者|講演会|募集|申込|締切|参加費|スポンサー|"
+                         u"座長|セッション|問合せ先|応募|送付先|提出先|投稿規定|執筆要領|"
+                         u"\\b\\d{1,2}[a-zA-Z]{1,3}\\d{0,2}-\\d{1,2}\\b", re.I)
+# 会议程序块: 「会場」+ 任一程序标记 同时出现才算（单看「プログラム」会误伤正文）
+_PROG_MEETING = re.compile(u"会場[\s\S]{0,400}?(?:講演者|座長|セッション|日程|参加費)|"
+                           u"(?:講演者|座長|セッション)[\s\S]{0,400}?会場")
+# 软件/数据集用更窄的一套：会议报道里的日程/讲演番号不影响「这篇有没有用某软件」
+_PROG_STRICT = re.compile(u"会場|講演者|募集|応募|スポンサー|問合せ先|送付先|提出先|投稿規定|"
+                          u"執筆要領|申込|締切", re.I)
+_SESSION_NO = re.compile(r"\b\d{1,2}[a-zA-Z]{1,3}\d{0,2}-\d{1,2}\b")
+# 「本研究は…により実施された」这类陈述没有「助成/研究費」字样，但确实是资助声明
+_FUND_STMT = re.compile(u"(?:本研究|本論文|本稿|本報|本調査|本プロジェクト)[^。]{0,60}?"
+                        u"(?:により実施|として実施|を受けて実施|の支援|の助成|を受けた|によるもの)")
+_EMAIL = re.compile(r"[\w\.\-]+@[\w\.\-]+|https?://\S+|[\w\-]+\.(?:jp|com|org|net|go\.jp|ac\.jp)\b")
+_GAUSS_STAT = re.compile(u"^\\s*(?:noise|distribution|process|kernel|model|mixture|blur|broaden|"
+                         u"filter|function|beam|shape|profile|statistics|random|pulse)", re.I)
+_DS_GENERIC_NAME = re.compile(
+    u"^[『「]?(?:政府|物性|標本資料|内部|外部|各種|種々の|標準|汎用|一般|既存|独自)?"
+    u"(?:白書|データベース|レジストリ|データバンク|統計書|年報)[』」]?$")
+# 「这句话在讲资助」的强判据（不含裸「支援」——「支援診断(CAD)」会误判）
+_FUND_TOKEN = re.compile(u"助成|研究費|補助金|交付|grant|funded|supported|科研費|科学研究費|"
+                         u"KAKENHI|奨励費|fellowship", re.I)
+_GRANT_NO_LIKE = re.compile(
+    r"JP\d{2}[A-Z]{1,2}\d{4,}|JPMJ[A-Z0-9]{4,}|\d{2}[A-Z]\d{4,}|"
+    r"[A-Z]{1,3}[-\s]?\d{4,}|\d{6,}", re.I)
+_COMPETITION = re.compile(u"^\\s*(?:Large\\s+Scale|Challenge|Competition|コンペティション|"
+                          u"チャレンジ|賞|Award)", re.I)
+
+
+def _ref_uid_set(meta):
+    """参考文献条目的 (page, uid) 集合 —— 命中落在这些条目里就是「只在文献里提到」。"""
+    out = set()
+    for r in (meta.get("references") or []):
+        if isinstance(r, dict) and r.get("uid"):
+            out.add((r.get("page"), r.get("uid")))
+    return out
+
+
+def _sent_at(text, idx, n):
+    """取命中所在的句子。**不按换行切**：英文致谢常硬换行，"
+" 当句界会把
+    "supported by…" 切到上一句，害得课题号被判成「无致谢语境」(01536 实证)。"""
+    starts = [x for x in (text.rfind(u"。", 0, idx), text.rfind(". ", 0, idx)) if x >= 0]
+    s = max(starts) if starts else -1
+    ends = [x for x in (text.find(u"。", idx + n), text.find(". ", idx + n)) if x >= 0]
+    e = min(ends) if ends else len(text)
+    if e - s > 600:      # 超长块兜底，避免把整页当一句
+        s, e = max(s, idx - 300), min(e, idx + n + 300)
+    return text[s + 1:e + 1]
+
+
+def _english(sent):
+    lat = len(re.findall(r"[A-Za-z]", sent))
+    cjk = len(re.findall(u"[\u3040-\u30ff\u4e00-\u9fff]", sent))
+    return lat > 3 * max(cjk, 1)
+
+
+def _form_drop(name, surface=None):
+    """① 裸年份/括号年份：名字本身只是一串年份（"(2012)"/"2001"）。
+
+    不再按「括号里的纯 ASCII 词」判：`(NRCT)`/`(Cfa)`/`(SI-CAT)` 都是真资助方的常见写法
+    （00881/29_0/02133 实证）；`(CAD)`/`(DMAT)`/`(Tables)` 这类在抽号阶段已被
+    「编号必须含数字」挡住，不需要在这里重复判。
+    """
+    n = (name or "").strip()
+    st = (surface or "").strip()
+    if not n:
+        return u"空名"
+    if _YEAR_ONLY.match(n):
+        return u"裸年份"
+    m = _PAREN_ONLY.match(n) or (_PAREN_ONLY.match(st) if st else None)
+    if m and _YEAR_ONLY.match(m.group(1).strip()):
+        return u"括号年份"
+    return None
+
+
+def _collision_drop(kind, name, surface, block, idx):
+    """③ 名称碰撞：同一串在不同领域是别的东西（看紧邻上下文，不看整段）。"""
+    n = (name or "").strip()
+    st = (surface or n).strip() or n
+    after = block[idx + len(st):]
+    before = block[:idx]
+    # 只有命中**落在**邮箱/URL 里才算（01171 的 "spss" 在 admin@spss.or.jp 内）；
+    # 不能看邻域——01510 的「UNCTAD…データ」附近就有 (www.worldmrio.com)，邻域判会误杀真来源。
+    if _EMAIL.search(st) or any(m.start() <= idx < m.end() for m in _EMAIL.finditer(block)):
+        return u"邮箱/URL"
+    if kind == "software":
+        if n.lower() == "gaussian" and _GAUSS_STAT.match(after):
+            return u"统计术语(noise/distribution)"
+        if n.upper() == "VASP" and (re.search(r"Ena/\s*$", before)
+                                    or re.match(u"\\s*(?:ファミリー|family|actin)", after, re.I)):
+            return u"蛋白家族"
+        if n.upper() == "SPSS" and re.search(
+                u"(?:Scale|Index|Score|Test|Criteria|Assessment)\\s*\\(\\s*$", before, re.I):
+            return u"量表缩写"
+        if n.upper().endswith("PRISM") and re.match(r"\s*\d{3,}", after):
+            return u"仪器型号"
+        if len(n) == 1:
+            if re.search(r"[,、]\s*$", before) and re.match(r"\s*[.,、]", after):
+                return u"作者缩写"
+            if re.match(r"\s*[=_^]\s*", after) or re.search(r"[{_$]\s*$", before):
+                return u"公式符号"
+            ctx = block[max(0, idx - 16):idx + len(st) + 16]
+            if not _SOFTWARE_CTX.get(n) or not _SOFTWARE_CTX[n].search(ctx):
+                return u"单字母无软件语境"
+    if kind in ("dataset", "software"):
+        # 只挡「原文小写、词表是大写缩写」的情形（ena/excel/spss）。注意不能反过来：
+        # 00170 的 name_model 是 "amed"、原文是 "AMED"，按 != 比会把真记录丢掉。
+        if n.isascii() and len(n) <= 5 and st.islower() and any(c.isupper() for c in n):
+            return u"大小写不符(短缩写)"
+        if _COMPETITION.match(after):
+            return u"赛事名"
+    return None
+
+
+def _funding_ctx_drop(name, sent, block, rec_grant=None):
+    """④ 非致谢语境：句子没有任何资助类词（助成/研究費/grant/supported/科研費…）。
+
+    会议日程的「科研費制度を知る」有 科研費 但整块是日程，故 PROG_BLOCK 单独拦；
+    「〜を振り返る」这类叙述即使带机构名也不是本论文的资助。
+    """
+    # 课题号本身就是强证据，不靠句内语境（致谢常把编号单独成行/成表）
+    if _GRANT_NO_LIKE.search(name) or (rec_grant and name == rec_grant):
+        return None
+    if len(name) <= 24 and _SESSION_NO.search(block):
+        return u"讲演番号"
+    if _PROG_MEETING.search(block):
+        return u"会议日程"
+    if _MENTION.search(sent):
+        return u"叙述性提及"
+    return None
+
+
+def _prune_false_positives(records, uidmap, ref_uids, dropped_out=None):
+    """合并后统一过四类守卫（规则/LLM 记录同一把尺）。返回 (kept, dropped 计数)。
+
+    dropped_out 仅用于离线归因（传 list 时逐条 append (reason, record)），生产路径不传。
+    """
+    kept, dropped = [], {}
+    for rec in records:
+        kind = rec.get("kind")
+        name = rec.get("name_model") or ""
+        first_slice = None
+        for loc in (rec.get("locations") or []):
+            for seg in loc.get("segments") or []:
+                first_slice = first_slice or seg.get("slice")
+                break
+            break
+        why = _form_drop(name, first_slice) if kind in ("funding", "dataset") else None
+        if not why and kind == "dataset" and _DS_GENERIC_NAME.match(name.strip()):
+            why = u"泛称资料名"          # 泛称不依赖定位，直接判
+        if not why:
+            verdicts = []
+            for loc in rec.get("locations") or []:
+                for seg in loc.get("segments") or []:
+                    uid, page = seg.get("uid"), seg.get("page")
+                    text, _pg, _ref = uidmap.get(uid, ("", page, False))
+                    # 文献条目判断只需要 uid/page，先判（LLM 记录的 slice 有时在块里找不到）
+                    if kind in ("software", "dataset") and (page, uid) in ref_uids:
+                        verdicts.append(u"只在文献条目里")
+                        continue
+                    if not text:
+                        continue
+                    sl = seg.get("slice") or name
+                    idx = text.find(sl)
+                    if idx < 0:
+                        idx = text.find(name)
+                        sl = name
+                    if idx < 0:
+                        continue
+                    # 括号缩写按其语境判：(CAD)/(RPDR)/(MANDARA) 是前文术语的缩写，
+                    # 所在句没有「助成/研究費/grant/supported」就不算资助；
+                    # 引用条目里的 (DMAT)/(Tables) 也不入库。(NRCT)/(Cfa)/(SI-CAT) 有支持语境，保留。
+                    _paren_abbr = (seg.get("slice") or "").strip().startswith(("(", u"（")) or (
+                        name.startswith(("(", u"（")) and name.endswith((")", u"）")))
+                    if kind == "funding" and _paren_abbr:
+                        if (page, uid) in ref_uids:
+                            verdicts.append(u"文献条目里的缩写")
+                            continue
+                        if not _FUND_TOKEN.search(_sent_at(text, idx, len(sl))):
+                            verdicts.append(u"括号缩写非资助语境")
+                            continue
+                    # 工具名带链接: 「地理情報分析システム (MANDARA) http://…」不是资助
+                    # （不能按「括号里的 ASCII 词」判 —— (NRCT)/(Cfa)/(SI-CAT) 都是真资助方）
+                    if (kind == "funding" and name.isascii() and not re.search(r"\d", name)
+                            and re.match(r"[\s\)）]{0,3}(?:https?://|www\.)",
+                                         text[idx + len(sl):idx + len(sl) + 60])):
+                        verdicts.append(u"工具名带链接")
+                        continue
+                    c = _collision_drop(kind, name, seg.get("slice"), text, idx)
+                    if c:
+                        verdicts.append(c)
+                        continue
+                    if kind == "funding":
+                        f = _funding_ctx_drop(name, _sent_at(text, idx, len(sl)), text,
+                                              rec.get("grant_no"))
+                        if f:
+                            verdicts.append(f)
+                            continue
+                    elif kind in ("software", "dataset") and _PROG_STRICT.search(text):
+                        verdicts.append(u"会议日程/募集要项")
+                        continue
+                    verdicts.append(None)
+            # 只有**所有**命中位置都站不住才丢：LLM 记录的 slice 常指向偶然同名处，
+            # 一处不成立不代表这条记录是误报（01526/2025_1 的机构名实证）。
+            if verdicts and all(verdicts):
+                why = verdicts[0]
+        if why:
+            dropped[why] = dropped.get(why, 0) + 1
+            if dropped_out is not None:
+                dropped_out.append((why, rec))
+            continue
+        kept.append(rec)
+    return kept, dropped
+
+
 def _llm_funding_fallback(doc, out_root, rule_blocks=None, ner_root=None):
     """规则抽不到 funding 时的单篇 LLM 兜底（收录 in_ref 页，只取 funding 类）。
 
@@ -947,6 +1196,12 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
         c[key] = int(c.get(key) or 0)
     records = _merge_records(_rule_records((funding, software, datasets)),
                              (llm_product or {}).get("records") or [])
+    uidmap = {}
+    for b in list(fblocks) + list(ds_blocks) + list(blocks):
+        uidmap.setdefault(b["uid"], (b["text"], b["page"], bool(b.get("in_ref"))))
+    records, dropped = _prune_false_positives(records, uidmap, _ref_uid_set(meta))
+    c["dropped_false_positive"] = sum(dropped.values())
+    c["dropped_reasons"] = dropped
     c["records"] = len(records)
     c["locations"] = sum(len(r.get("locations") or []) for r in records)
     audit["llm_completed"] = bool(llm_audit is not None and c["blocks"] > 0 and c["batches"] > 0

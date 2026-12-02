@@ -60,7 +60,11 @@ def main():
     ap.add_argument("--zone", default="")
     ap.add_argument("--rules-only", action="store_true")
     ap.add_argument("--repair-products", action="store_true")
+    ap.add_argument("--suffix", default="", help="备份子目录（二次回刷用 r2，避免与上轮 MANIFEST 混）")
     a = ap.parse_args()
+    global BK
+    if a.suffix:
+        BK = os.path.join(BK, a.suffix)
 
     if a.restore:
         man = _L(os.path.join(BK, "MANIFEST.json"))
@@ -132,7 +136,7 @@ def main():
         with io.open(mfp, "w", encoding="utf-8", newline="\n") as f:
             json.dump({"task": TASK, "count": len(merged), "files": merged}, f,
                       ensure_ascii=False, indent=1)
-        print("MANIFEST: %d 篇" % len(merged))
+        print("MANIFEST: %d 篇 -> %s" % (len(merged), mfp))
     print("docs=%d changed=%d apply=%s" % (len(docs), changed, a.apply))
     return 0
 

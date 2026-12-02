@@ -1,0 +1,326 @@
+[
+ {
+  "doc": "00568_taiikushi_30_0_30_1",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "absent_in_source",
+   "数据集": "present"
+  },
+  "verdict": "",
+  "datasets": {
+   "old": [
+    null,
+    "日本教師教育学会年報",
+    null
+   ],
+   "new": [
+    "文部省年報",
+    "日本教師教育学会年報",
+    "埼玉県統計書"
+   ]
+  }
+ },
+ {
+  "doc": "00256_taesj_7_4_7_J07.054",
+  "zone": "B",
+  "gold": {
+   "基金": "present",
+   "软件": "absent_in_source",
+   "数据集": "present"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "01281_fms_56_1_56_1_1",
+  "zone": "A",
+  "gold": {
+   "基金": "present",
+   "软件": "absent_in_source",
+   "数据集": "absent_in_source"
+  },
+  "verdict": "",
+  "funding": {
+   "old": [
+    "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+   ],
+   "new": [
+    "16790424",
+    "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+   ]
+  }
+ },
+ {
+  "doc": "00038_tjem_208_3_208_3_261",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "present",
+   "数据集": "absent_in_source"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "00930_ijoms_19_2_19_71",
+  "zone": "B",
+  "gold": {
+   "基金": "present",
+   "软件": "present",
+   "数据集": "present"
+  },
+  "verdict": "",
+  "funding": {
+   "old": [
+    "16K11896",
+    "17K12057",
+    "17K12060"
+   ],
+   "new": [
+    "16K11896",
+    "17K12057",
+    "17K12060",
+    "Grant - in - Aid for Scientific Research"
+   ]
+  }
+ },
+ {
+  "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "absent_in_source",
+   "数据集": "absent_in_source"
+  },
+  "verdict": "",
+  "software": {
+   "old": [
+    "Gaussian"
+   ],
+   "new": []
+  }
+ },
+ {
+  "doc": "02284_eaef_9_3_9_201",
+  "zone": "A",
+  "gold": {
+   "基金": "present",
+   "软件": "present",
+   "数据集": "absent_in_source"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "absent_in_source",
+   "数据集": "absent_in_source"
+  },
+  "verdict": "",
+  "software": {
+   "old": [
+    "R"
+   ],
+   "new": []
+  }
+ },
+ {
+  "doc": "126_3_126_3_345",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "present",
+   "数据集": "absent_in_source"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+  "zone": "A",
+  "gold": {
+   "基金": "present",
+   "软件": "present",
+   "数据集": "absent_in_source"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "02192_jamt_73_3_73_23-108",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "present",
+   "数据集": "present"
+  },
+  "verdict": "",
+  "software": {
+   "old": [
+    "BLAST",
+    "Excel",
+    "SAS",
+    "JMP",
+    "R",
+    "JMP Pro 16.0 software",
+    "Microsoft Excel 2016",
+    "Primer-BLAST",
+    "QuantStudio Design & Analysis Software v1.5.2",
+    "SnapGene Viewer v7.0.2"
+   ],
+   "new": [
+    "BLAST",
+    "Excel",
+    "SAS",
+    "JMP",
+    "JMP Pro 16.0 software",
+    "Microsoft Excel 2016",
+    "Primer-BLAST",
+    "QuantStudio Design & Analysis Software v1.5.2",
+    "SnapGene Viewer v7.0.2"
+   ]
+  }
+ },
+ {
+  "doc": "29_0_29_91",
+  "zone": "A",
+  "gold": {
+   "基金": "present",
+   "软件": "absent_in_source",
+   "数据集": "present"
+  },
+  "verdict": "",
+  "funding": {
+   "old": [
+    "(Cfa)",
+    "(SI-CAT)"
+   ],
+   "new": [
+    "Cfa",
+    "SI-CAT"
+   ]
+  },
+  "datasets": {
+   "old": [
+    null,
+    null
+   ],
+   "new": [
+    "水文水質データベース",
+    "ダム諸量データベース"
+   ]
+  }
+ },
+ {
+  "doc": "00068_bpb_43_10_43_b20-00050",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "present",
+   "数据集": "absent_in_source"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "01510_jaibs_14_2_14_1",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "absent_in_source",
+   "数据集": "present"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "00345_sangyoeisei_55_1_55_B12009",
+  "zone": "B",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "present",
+   "数据集": "present"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "00528_ssi_4_1_4_1",
+  "zone": "A",
+  "gold": {
+   "基金": "present",
+   "软件": "present",
+   "数据集": "absent_in_source"
+  },
+  "verdict": "",
+  "software": {
+   "old": [
+    "R",
+    "ggplot2",
+    "lme4",
+    "lmerTest"
+   ],
+   "new": [
+    "ggplot2",
+    "lme4",
+    "lmerTest"
+   ]
+  }
+ },
+ {
+  "doc": "00138_jjsai_23_3_23_404",
+  "zone": "A",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "absent_in_source",
+   "数据集": "absent_in_source"
+  },
+  "verdict": "",
+  "funding": {
+   "old": [
+    "特定領域「分子プログラミング」"
+   ],
+   "new": []
+  },
+  "datasets": {
+   "old": [
+    "標準レジストリ"
+   ],
+   "new": []
+  }
+ },
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "zone": "A",
+  "gold": {
+   "基金": "present",
+   "软件": "absent_in_source",
+   "数据集": "present"
+  },
+  "verdict": "",
+  "datasets": {
+   "old": [
+    null
+   ],
+   "new": [
+    "出版指標年報"
+   ]
+  }
+ },
+ {
+  "doc": "00697_biophysico_16_0_16_68",
+  "zone": "B",
+  "gold": {
+   "基金": "present",
+   "软件": "present",
+   "数据集": "present"
+  },
+  "verdict": ""
+ },
+ {
+  "doc": "00658_haigan_47_4_47_4_327",
+  "zone": "B",
+  "gold": {
+   "基金": "absent_in_source",
+   "软件": "present",
+   "数据集": "absent_in_source"
+  },
+  "verdict": ""
+ }
+]
