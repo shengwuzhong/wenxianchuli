@@ -42,8 +42,11 @@ EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
 
 # kind -> (中文名, 建议修法, 优先级)
 KINDS = {
-    'empty_with_authors': (u'有作者但机构为空', u'补机构区候选源（作者行括号、脚注）', 0),
-    'latin_duplicate':    (u'纯拉丁条目（英文重复）', u'与日文条目归一后去重，仅保留原文语种', 1),
+    'empty_recovered':    (u'可恢复（已有候选）', u'人工确认后写入', 0),
+    'empty_fused_org':    (u'机构与作者/摘要粘连', u'按标注位切分', 1),
+    'empty_no_org_text':  (u'题名页无机构词', u'原文无机构或 OCR 未保留，非抽取缺陷', 2),
+    'empty_with_authors': (u'有作者但机构为空', u'补机构区候选源（作者行括号、脚注）', 3),
+    'latin_duplicate':    (u'纯拉丁条目（英文重复）', u'与日文条目归一后去重，仅保留原文语种', 4),
     'latin_only':         (u'整篇只有拉丁机构', u'多为英文论文；确认后不处理', 9),
     'author_leak':        (u'条目含作者行/人名', u'剥离「人名（机构」前缀，只留机构', 2),
     'citation_leak':      (u'条目像参考文献/邮箱', u'排除引用特征与 email', 3),
@@ -83,7 +86,22 @@ def classify(doc, meta):
         signals.append(sig)
 
     if not affs and authors:
-        add('empty_with_authors')
+        # 2026-12-02: 拆开「真的没有」和「有但抽不出」，避免把源缺失记成抽取失败。
+        #   empty_no_org_text  —— 题名页根本没有机构词（多为原文无机构 / OCR 未保留）
+        #   empty_fused_org    —— 题名页有机构词但与作者/摘要粘连，规则可恢复
+        #   empty_recovered    —— 恢复器已给出候选，待人工确认
+        try:
+            from affil_recover import recover, org_on_title_page  # noqa: E402
+            rec = recover(doc)
+            if rec:
+                add('empty_recovered', rec[0])
+                return signals
+            if org_on_title_page(doc):
+                add('empty_fused_org')
+            else:
+                add('empty_no_org_text')
+        except Exception:
+            add('empty_with_authors')
         return signals
 
     jp = [a for a in affs if KANA.search(a) or CJK.search(a)]
