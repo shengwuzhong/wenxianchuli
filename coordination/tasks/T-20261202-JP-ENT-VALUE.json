@@ -3,7 +3,7 @@
  "title": "实体值级归一: 基金/软件/数据集的名称写法对齐 gold(值级 10.6/24.1/18.9 -> >=40)",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "review",
+ "status": "in_progress",
  "depends_on": [
   "T-20261202-JP-ENT-FP"
  ],
@@ -32,13 +32,14 @@
  "branch": "agent/workbuddy/T-20261202-JP-ENT-VALUE",
  "base_commit": "main@HEAD",
  "acceptance": [
-  "先做失配归类: 对 基金 66 TP / 软件 79 TP / 数据集 53 TP 逐条对比 gold 与 pred 名称, 分四类(缩写 vs 全称 / 英日异写 / 大小写与版本后缀 / 多带机构或修饰词)",
-  "按\"原文原样优先\"统一: pred 名称取原文出现形态; 同义/缩写用别名表只做比较归一, 不改原文值",
-  "验收: 基金/软件/数据集 value-strict 各 >=40%(当前 10.6/24.1/18.9); 三者 P/R 降幅 <=1pp",
-  "golden 15/15; unittest 全绿; 20 篇抽检; 回刷按 §5.1(主工作区备份 MANIFEST+RESTORE)"
+  "软件保持 >=40%(现 46.2), 不再动",
+  "基金 value-strict 15.4% -> >=40%",
+  "数据集 value-strict 25.0% -> >=40%",
+  "剩余失配按桶交付: 缩写/全称、机构+项目拼接、年份与版本后缀、日英混写",
+  "三者 P/R 降幅 <=1pp; golden 15/15; unittest 全绿; 20 篇抽检; 回刷按 §5.1"
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-02T15:00:00+08:00",
- "updated_at": "2026-12-02T15:20:00+08:00",
- "notes": "当前 P 已 85-90 但值级只有 10-24%, 说明抽到了、名字写法不一致。这是值级 59.4% 的最大单项。 | 收口: 软件 45.6 达标; 基金 15.2/数据集 24.5 未达, 根因是 gold 记证据句(粒度不同构), 见 coordination/tasks/T-20261202-JP-ENT-VALUE/handoff.md §3-4"
+ "updated_at": "2026-12-02T15:45:00+08:00",
+ "notes": "当前 P 已 85-90 但值级只有 10-24%, 说明抽到了、名字写法不一致。这是值级 59.4% 的最大单项。 | 收口: 软件 45.6 达标; 基金 15.2/数据集 24.5 未达, 根因是 gold 记证据句(粒度不同构), 见 coordination/tasks/T-20261202-JP-ENT-VALUE/handoff.md §3-4\n2026-12-02 15:45 复审 request_changes: 软件 46.2 达标; 基金 15.4 / 数据集 25.0 距 40 仍远。缩到这两类继续。"
 }

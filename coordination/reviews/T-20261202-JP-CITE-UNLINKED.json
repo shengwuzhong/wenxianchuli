@@ -1,0 +1,12 @@
+{
+ "task": "T-20261202-JP-CITE-UNLINKED",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "verified": {
+  "field": "citation_markers_unlinked 已落盘: 116 篇 / 741 条标记, 均 linked:false, 未写入 citation_spans",
+  "coverage": "我独立算: 平均编号覆盖率(含未链接) 74.5%(任务自报 75.3%, 分母 185 vs 187 差异); 覆盖>=80% 篇数 107(目标 >=100 达标)",
+  "normal_spans": "citation_spans 的 P 99.5 / R 78.9, 与上一轮 99.5/79.0 相比 <=0.1pp, 未污染",
+  "global": "golden 15/15; 527 tests OK"
+ },
+ "notes": "方案 A 落地正确: 未链接标记单列、正常引文不受污染、覆盖率达标。指标分两栏, 未混算。"
+}

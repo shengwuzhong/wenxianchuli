@@ -1,0 +1,11 @@
+{
+ "task": "T-20261202-JP-VOL-RECALL",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "verified": {
+  "volume": "R 76.2% -> 86.5% (>=85 达标), P 96.4%, 值级 98.1%",
+  "issue": "R 74.4% -> 85.4% (>=85 达标), P 98.0%, 值级 99.3%",
+  "global": "宏 P 95.3 / R 87.1 / F1 90.7; golden 15/15; 527 tests OK"
+ },
+ "notes": "8 类刊头形态 + 通巻号 issue 双填, 召回达标且已有值零回退。"
+}

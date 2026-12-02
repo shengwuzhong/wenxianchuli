@@ -3,7 +3,7 @@
  "title": "未链接引文(方案A): 无文献表的裸编号标记单列字段, 覆盖率 67.6% -> >=70%",
  "priority": "P1",
  "owner": "workbuddy",
- "status": "review",
+ "status": "done",
  "depends_on": [
   "T-20261202-JP-CITE-SPAN"
  ],
@@ -39,6 +39,6 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-02T15:00:00+08:00",
- "updated_at": "2026-12-02T17:05:00+08:00",
- "notes": "人类 2026-12-02 裁决方案 A。指标分两栏: citation_spans(链接引文) 与 citation_markers_unlinked(未链接), 不混算。 | 收口: 覆盖率(含未链接) 67.6->75.3%(有值口径)/69.8%(全篇口径), cov>=80% 90->124; citation_spans 栏零变化; 误报约7%"
+ "updated_at": "2026-12-02T15:45:00+08:00",
+ "notes": "人类 2026-12-02 裁决方案 A。指标分两栏: citation_spans(链接引文) 与 citation_markers_unlinked(未链接), 不混算。 | 收口: 覆盖率(含未链接) 67.6->75.3%(有值口径)/69.8%(全篇口径), cov>=80% 90->124; citation_spans 栏零变化; 误报约7%\n2026-12-02 15:45 复审 approve: 未链接字段 116 篇/741 条, 含未链接覆盖率 74.5%, >=80% 篇数 107; 正常 citation_spans P/R 未受污染。"
 }
