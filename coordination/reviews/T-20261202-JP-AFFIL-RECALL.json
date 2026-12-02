@@ -1,0 +1,13 @@
+{
+ "task": "T-20261202-JP-AFFIL-RECALL",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "review_round": 1,
+ "review_type": "事后复审(该卡合并前无 review 记录)",
+ "verified": {
+  "eval16": "独立重跑: 机构 P 97.5 / R 85.9 (TP231/FP6/FN38)",
+  "golden": "重冻结 3 篇 golden(00619/52_230302/52_230725)",
+  "scope": "只动 metapy/front.py + metapy/common.py + test_front_roles.py + golden"
+ },
+ "notes": "机构召回提升且 FP 7->6, 机构串去地址/会员标记无越界; 通过。"
+}

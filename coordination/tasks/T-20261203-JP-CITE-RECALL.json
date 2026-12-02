@@ -3,7 +3,7 @@
  "title": "引文召回二轮: 165 篇「有 references 但无可识别标记」的抽样评估, 再决定是否放宽 num_tail_ok/连番上标",
  "priority": "P1",
  "owner": "workbuddy",
- "status": "claimed",
+ "status": "abandoned",
  "depends_on": [
   "T-20261202-JP-BODYSTART"
  ],
@@ -39,6 +39,6 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-01T16:50:00+08:00",
- "updated_at": "2026-12-01T16:50:00+08:00",
- "notes": "来源: BODYSTART 复审时 WorkBuddy 提出 35% 在本任务内物理不可达(cspan 不读 body; 候选只剩 165 篇有 references 但无标记)。数学约束: 35% 需再消 151 篇, 候选池 165, 即 91.5% 成功才够, 因此必须先做阶段0 抽样评估, 再决定是否值得动代码。"
+ "updated_at": "2026-12-02T08:55:00+08:00",
+ "notes": "来源: BODYSTART 复审时 WorkBuddy 提出 35% 在本任务内物理不可达(cspan 不读 body; 候选只剩 165 篇有 references 但无标记)。数学约束: 35% 需再消 151 篇, 候选池 165, 即 91.5% 成功才够, 因此必须先做阶段0 抽样评估, 再决定是否值得动代码。\n2026-12-02 08:55 关闭(人类同意): 35% 目标已被 16 类 ROI 计划取代; 引文句现 P99.4/R85.0, 不再追 35%。"
 }

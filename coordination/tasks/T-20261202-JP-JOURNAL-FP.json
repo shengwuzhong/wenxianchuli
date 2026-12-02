@@ -1,8 +1,10 @@
 {
  "acceptance": [
-  "gold 38 个 FP 逐条归因(刊代码映射错 / journal_en 回填越界 / 缩写误扩)",
-  "期刊 precision 86.8% -> >=93%, 召回 98.0% 不得下降",
-  "golden 15/15, 单测全绿"
+  "gold 口径写死并落到 ANNOTATION: 予稿集/講演要旨集/大会予稿集 一律判 journal=absent_in_source(需写反证)",
+  "gold 对齐: 36 篇同形态 P 改为 A(批量按名称规则 + 抽 20 篇人工确认), 22 篇 A 保持",
+  "抽取侧: jstage_code / journal_en / filename 兜底都不得把会议录/予稿集名写入 journal/journal_en; 命中时留空并打 journal_proceedings flag",
+  "同口径重算: journal precision >=90%, recall 下降 <=1pp(98.0% 基线); 全库 16 类宏平均 F1 不降",
+  "golden 15/15; unittest 全绿"
  ],
  "allow_frozen": [],
  "allowed_files": [
@@ -28,10 +30,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261202-JP-JOURNAL-FP",
- "notes": "eval16_report: 期刊 P=86.8% R=98.0% F1=92.1%(38 FP); JSTAGE 抽检 91.7% 正确, 但 295 篇 gold 里仍有 38 篇误填, 需按刊代码/别名逐条查",
+ "notes": "eval16_report: 期刊 P=86.8% R=98.0% F1=92.1%(38 FP); JSTAGE 抽检 91.7% 正确, 但 295 篇 gold 里仍有 38 篇误填, 需按刊代码/别名逐条查\n2026-12-02 08:55 人类裁决路线 A(予稿集/大会要旨集不算刊名): 先对齐 gold 口径, 再让抽取侧不把这些名写入 journal。二轮验收见 acceptance。",
  "owner": "workbuddy",
  "priority": "P2",
- "status": "blocked",
+ "status": "in_progress",
  "title": "期刊 precision 86.8% -> >=93%: 38 篇填了原文没有的刊名",
- "updated_at": "2026-12-01T10:19:04+00:00"
+ "updated_at": "2026-12-02T08:55:00+08:00"
 }

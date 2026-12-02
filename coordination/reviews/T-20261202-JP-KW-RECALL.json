@@ -1,0 +1,14 @@
+{
+ "task": "T-20261202-JP-KW-RECALL",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "review_round": 1,
+ "review_type": "事后复审(该卡合并前无 review 记录)",
+ "verified": {
+  "eval16": "独立重跑 eval_16class: 关键词 P 100.0 / R 98.4 (TP184/FP0/FN3)",
+  "kw_nonempty": "keywords 非空 448 -> 1162 (19.74% -> 51.19%, 分母 2270)",
+  "golden": "该卡自行重冻结 10 篇 golden(40_10569/40_10588/42_103/42_185/42_93/43_10814/52_230302/52_230725/5_55/9_1)",
+  "scope": "只动 metapy/issue.py + test_meta_language.py + golden; 未越界"
+ },
+ "notes": "召回提升经独立复算一致, 关键词 FP 为 0; 通过。"
+}

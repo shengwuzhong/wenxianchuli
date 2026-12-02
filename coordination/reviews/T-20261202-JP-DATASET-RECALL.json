@@ -1,0 +1,16 @@
+{
+ "task": "T-20261202-JP-DATASET-RECALL",
+ "reviewer": "deepseek",
+ "verdict": "request_changes",
+ "review_round": 1,
+ "review_type": "事后复审(该卡合并前无 review 记录)",
+ "verified": {
+  "eval16": "独立重跑: 数据集 P 80.4 / R 64.3 (TP45/FP11/FN25), 目标 R>=70 未达",
+  "golden": "合并时未重冻结 golden, 导致 main golden 10/15 红(5 篇 datasets/funding/software 差异); 已由 Integrator 2026-12-02 重冻结并恢复 15/15"
+ },
+ "blocking": [
+  "recall 64.3% < 70% 目标(差 5.7pp)",
+  "合并前未处理 golden 差异, main 闸门一度为红"
+ ],
+ "notes": "precision +1.7pp 是真实改善(未靠放宽词典换召回), 但未达验收。保留已合并代码, 二轮继续冲 R>=70 且 P 不低于 80。"
+}

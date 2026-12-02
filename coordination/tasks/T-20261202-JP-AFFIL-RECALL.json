@@ -31,10 +31,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261202-JP-AFFIL-RECALL",
- "notes": "eval16_report: 机构 P=96.4% R=68.8% F1=80.3%(84 FN/269, 最大绝对漏); 归因 80 规则未选中 / 3 OCR未读 / 1 部分",
+ "notes": "eval16_report: 机构 P=96.4% R=68.8% F1=80.3%(84 FN/269, 最大绝对漏); 归因 80 规则未选中 / 3 OCR未读 / 1 部分\n2026-12-02 08:55 Integrator 事后复审 approve(机构 P97.5/R85.9), 补 merge 记录。",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "review",
+ "status": "done",
  "title": "机构 recall 68.8% -> >=85%: 84 篇机构行未入区",
- "updated_at": "2026-12-01T09:54:28+00:00"
+ "updated_at": "2026-12-02T08:55:00+08:00"
 }

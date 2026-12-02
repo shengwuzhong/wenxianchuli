@@ -1,9 +1,10 @@
 {
  "acceptance": [
-  "gold 抽 60 篇 pred 有摘要的样本人工核对, precision 73.5% -> >=88%",
-  "abstract 非空率 66.5% 不得下降超过 1pp(防'为提精度而清空')",
-  "日/英摘要分离: abstract 记日文, abstract_en 记英文; 只有英文时 abstract=absent 或按规范回填",
-  "golden 15/15, 单测全绿"
+  "abstract precision 73.5% -> >=85%(gold 218 正例, 抽 60 篇人工核)",
+  "允许 abstract 非空率下降 <=10pp(66.2% -> >=56.2%), 但每篇清空必须写 basis",
+  "日/英摘要分离: abstract 记日文, abstract_en 记英文; 仅英文时 abstract=absent_in_source + flag",
+  "正文首段不得被当摘要: 无摘要节且无结构信号 -> 留空, 不就近抓块",
+  "golden 15/15; unittest 全绿; 20 篇值级抽检假阳性 0"
  ],
  "allow_frozen": [],
  "allowed_files": [
@@ -29,10 +30,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261202-JP-ABS-PRECISION",
- "notes": "eval16_report: 摘要 P=73.5% R=67.4% F1=70.3%(53 FP + 71 FN), 是主干字段最弱; 53 FP 中多数疑似把 abstract_en 或正文首段当摘要",
+ "notes": "eval16_report: 摘要 P=73.5% R=67.4% F1=70.3%(53 FP + 71 FN), 是主干字段最弱; 53 FP 中多数疑似把 abstract_en 或正文首段当摘要\n2026-12-02 08:55 人类裁决路线 A(精度优先, 允许覆盖率下降): 按结构信号(标签/节标题/版式)重做; 二轮验收见 acceptance。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "blocked",
+ "status": "in_progress",
  "title": "摘要 precision 73.5% -> >=88%: 53 篇误报(把英文摘要/正文当摘要)",
- "updated_at": "2026-12-01T10:13:51+00:00"
+ "updated_at": "2026-12-02T08:55:00+08:00"
 }

@@ -31,10 +31,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261202-JP-KW-RECALL",
- "notes": "来自 eval16_report: 关键词 P=100% R=38.5% F1=55.6%(115 FN/187), 是 16 类最差; 归因 115/115 全部为'规则未选中'(存在度>=0.8), 即原文有词条但正则没吃进",
+ "notes": "来自 eval16_report: 关键词 P=100% R=38.5% F1=55.6%(115 FN/187), 是 16 类最差; 归因 115/115 全部为'规则未选中'(存在度>=0.8), 即原文有词条但正则没吃进\n2026-12-02 08:55 Integrator 事后复审 approve(关键词 P100/R98.4), 补 merge 记录。",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "review",
+ "status": "done",
  "title": "关键词 recall 38.5% -> >=70%: 115 篇原文有关键词行却没抽出",
- "updated_at": "2026-12-01T09:25:35+00:00"
+ "updated_at": "2026-12-02T08:55:00+08:00"
 }
