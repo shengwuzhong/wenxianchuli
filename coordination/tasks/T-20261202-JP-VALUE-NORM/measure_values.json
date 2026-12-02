@@ -1,0 +1,445 @@
+{
+ "rows": [
+  {
+   "cls": "机构",
+   "value_tot": 231,
+   "base_ok": 83,
+   "base_rate": 35.9,
+   "new_ok": 83,
+   "new_rate": 35.9,
+   "delta_pp": 0.0,
+   "buckets": {
+    "内容或召回": 147,
+    "gold表示差异": 1
+   },
+   "samples": [
+    {
+     "doc": "00026_ieejpes_132_4_132_4_309",
+     "bucket": "内容或召回",
+     "gold": [
+      "福井大学 大学院 工学研究科 電気・電子工学専攻 〒 910-8507 福井市文京 3-9-1",
+      "早稲田大学 大学院 先進理工学研究科 電気・情報生命専攻 〒 169-8555 東京都新宿区大久保 3-4-1 63-6-6B"
+     ],
+     "pred": [
+      "早稲田大学 大学院 先進理工学研究科 電気・情報生命専攻〒 169-8555 東京都新宿区大久保 3-4-1 63-6-6BGraduate School of Advanced Science and Engineering, Majorin Electrical Engineering and Bioscience, Waseda University63-6-6B, 3-4-1, Ohkubo, Shinjuku-ku, Tokyo 169-8555, Japan"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+     "bucket": "内容或召回",
+     "gold": [
+      "大阪府教育センター科学教育部（558-0011 大阪市住吉区苅田 4-13-23）",
+      "美原町立さつき野小学校"
+     ],
+     "pred": [
+      "大阪府教育センター科学教育部 主任研究員工学修士。",
+      "美原町立さつき野小学校 教頭 農学修士。"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00043_geosocabst_2005_0_2005_222_2",
+     "bucket": "内容或召回",
+     "gold": [
+      "立命館高校",
+      "京都地学教育研究会"
+     ],
+     "pred": [
+      "産総研地質調査総合センター",
+      "立命館高校",
+      "京都地学教育研究会"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+     "bucket": "内容或召回",
+     "gold": [
+      "阪大基礎工",
+      "JASRI",
+      "阪大理"
+     ],
+     "pred": [
+      ".",
+      "今回の発表では図1のようなサテライトピークと肩構造ができる機構について考え、多様な物性を示すウランの 5f 電子状態について図2の価電子帯スペクトルと実験データとの比較によって議論する。"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00049_jsoft_28_6_28_952",
+     "bucket": "内容或召回",
+     "gold": [
+      "筑波大学図書館情報学系",
+      "筑波大学大学院図書館情報メディア研究科"
+     ],
+     "pred": [
+      "筑波大学図書館情報 系Faculty of Library, Information, and Media Science, Uni-versity of Tsukuba",
+      "筑波大学大学院図書館情報メディア研究科"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00052_jsmeiip_2001_0_2001_169",
+     "bucket": "内容或召回",
+     "gold": [
+      "東工大院（Graduate Course of Tokyo Institute of Technology）",
+      "東工大（Tokyo Institute of Technology）"
+     ],
+     "pred": [
+      "Yusuke TAKAHASHI, Takashi NAKAZAWA",
+      "Hiroshi YAMAURA, Kyosuke ONO",
+      "Graduate Course of Tokyo Institute of Technology",
+      "Tokyo Institute of Technology"
+     ],
+     "changed": []
+    }
+   ]
+  },
+  {
+   "cls": "作者",
+   "value_tot": 229,
+   "base_ok": 102,
+   "base_rate": 44.5,
+   "new_ok": 102,
+   "new_rate": 44.5,
+   "delta_pp": 0.0,
+   "buckets": {
+    "内容或召回": 126,
+    "gold表示差异": 1
+   },
+   "samples": [
+    {
+     "doc": "00005_jjsrt_46_4_46_400",
+     "bucket": "内容或召回",
+     "gold": [
+      "田中 淳",
+      "吉原敬嗣",
+      "亀井廣吉"
+     ],
+     "pred": [
+      "田中 淳",
+      "吉原敬嗣",
+      "亀井廣吉",
+      "本報告は"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00006_jasvet_33_1_33_17",
+     "bucket": "内容或召回",
+     "gold": [
+      "羽田野 健",
+      "菊池 拓男"
+     ],
+     "pred": [
+      "羽田野 健"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00010_arepj_53_0_53_199",
+     "bucket": "内容或召回",
+     "gold": [
+      "藤田哲也",
+      "市川伸一",
+      "安永悟"
+     ],
+     "pred": [
+      "企画",
+      "司会",
+      "安 永 悟"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00028_itetr_35.10_0_35.10_43",
+     "bucket": "内容或召回",
+     "gold": [
+      "朝倉 慎悟",
+      "村山 研一",
+      "田口 誠",
+      "蔀 拓也",
+      "渋谷 一彦"
+     ],
+     "pred": [
+      "朝倉 慎悟",
+      "村山 研一",
+      "田口 誠",
+      "蔀 拓也",
+      "渋谷 一彦",
+      "大容量伝送"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+     "bucket": "内容或召回",
+     "gold": [
+      "山本 勝博",
+      "中井 精一"
+     ],
+     "pred": [
+      "山本 勝博",
+      "中井 精一",
+      "屋久島は",
+      "亜熱帯",
+      "照葉樹林帯"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00038_tjem_208_3_208_3_261",
+     "bucket": "内容或召回",
+     "gold": [
+      "PING CHEN",
+      "YAOZONG YUAN",
+      "SHIWEN WANG",
+      "LEHENG ZHAN",
+      "JIAYU XU"
+     ],
+     "pred": [
+      "PING CHEN",
+      "YAOZONG YUAN",
+      "SHIWEN WANG",
+      "LEHENG ZHAN",
+      "JIAYU XU",
+      "Shanghai"
+     ],
+     "changed": []
+    }
+   ]
+  },
+  {
+   "cls": "关键词",
+   "value_tot": 184,
+   "base_ok": 152,
+   "base_rate": 82.6,
+   "new_ok": 152,
+   "new_rate": 82.6,
+   "delta_pp": 0.0,
+   "buckets": {
+    "内容或召回": 32
+   },
+   "samples": [
+    {
+     "doc": "00005_jjsrt_46_4_46_400",
+     "bucket": "内容或召回",
+     "gold": [
+      "日本産ノシバ，糞，シカ共生緑化，発芽促進処理，種子排糞散布，自己増殖拡散型緑化"
+     ],
+     "pred": [
+      "日本産ノシバ",
+      "シカ共生緑化",
+      "発芽促進処理",
+      "種子排糞散布",
+      "自己増殖拡散型緑化"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00026_ieejpes_132_4_132_4_309",
+     "bucket": "内容或召回",
+     "gold": [
+      "再生可能エネルギー，太陽光発電システム，力率制御，LRT，電圧制御，電圧不平衡",
+      "renewable energy, photovoltaic generation system, power factor control, LRT, voltage control, voltage imbalance"
+     ],
+     "pred": [
+      "再生可能エネルギー",
+      "太陽光発電システム",
+      "力率制御",
+      "LRT",
+      "電圧制御",
+      "電圧不平衡"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00028_itetr_35.10_0_35.10_43",
+     "bucket": "内容或召回",
+     "gold": [
+      "スーパーハイビジョン，次世代地上放送，大容量伝送，偏波 MIMO，超多値 OFDM",
+      "super-hi-vision, next generation of digital terrestrial broadcasting, high-capacity transmission technology, polarized MIMO, ultra multi-level OFDM"
+     ],
+     "pred": [
+      "スーパーハイビジョン",
+      "次世代地上放送",
+      "大容量伝送",
+      "偏波 MIMO",
+      "超多値 OFDM"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00106_ajhs_6_0_6_59",
+     "bucket": "内容或召回",
+     "gold": [
+      "特別支援教育, 病弱児, 自立活動, HRQOL"
+     ],
+     "pred": [
+      "特別支援教育",
+      "病弱児",
+      "自立活動",
+      "HRQOL 2011 年"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00214_jjrt_66_11_66_11_1485",
+     "bucket": "内容或召回",
+     "gold": [
+      "reliability",
+      "inter-observer variability",
+      "diagnosis",
+      "epidemiologic measurement",
+      "prevalence"
+     ],
+     "pred": [
+      "reliability",
+      "inter-observer variability",
+      "diagnosis",
+      "epidemiologic measurement",
+      "prevalenceり",
+      "\\kappa 統計量は観察対象者(被験者)集団の有病割合などによって容易に変動してしまう問題を抱えている. 近年"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00612_aijjse_68B_0_68B_207",
+     "bucket": "内容或召回",
+     "gold": [
+      "鉄筋コンクリートシェル",
+      "耐荷力",
+      "HPシェル",
+      "崩壊メカニズム",
+      "数値解析"
+     ],
+     "pred": [
+      "Reinforced concrete shell",
+      "Ultimate strength",
+      "Hyperbolic paraboloid shell",
+      "Collapse mechanism",
+      "Numerical analysis"
+     ],
+     "changed": []
+    }
+   ]
+  },
+  {
+   "cls": "参考文献",
+   "value_tot": 199,
+   "base_ok": 86,
+   "base_rate": 43.2,
+   "new_ok": 86,
+   "new_rate": 43.2,
+   "delta_pp": 0.0,
+   "buckets": {
+    "内容或召回": 111,
+    "gold表示差异": 2
+   },
+   "samples": [
+    {
+     "doc": "00006_jasvet_33_1_33_17",
+     "bucket": "内容或召回",
+     "gold": [
+      "［1］ S. L. Beilock and T. H. Carr: “When high-powered people fail: Working memory and Choking under pressure in math”. Psychological Science, 16, 101-105 (2005).",
+      "［2］ P. H. Winne: “A Cognitive and Metacognitive Analysis of Self-Regulated Learning” Handbook of Self-Regulation Learning and Performance, B. J. Zimmerman and D. H. Schunk (Eds), pp. 15-32, Routledge, New York (2011).",
+      "［3］ 湯浅正通, 湯浅美紀: “ワーキングメモリと教育”, 北大路書房, 京都, (2014).",
+      "［4］ F. Paas and P. Ayres: “Cognitive Load theory a broader view on the role of memory in learning and education.” Educational Psychology Review, Vol. 26(2), pp. 191-195 (2014).",
+      "［5］ B. M. Elzinga and K. Roelofs: “Cortisol-induced impairments of working memory require acute sympathetic activation.” Behavioral Neuroscinece, 119(1), 98-103, (2005).",
+      "[6] J. Leppink, F. Paas, C. P. M. Van der Vleuten, T. Van Gog and J. J. G. Van Merriënboer: \"Development of an instrument for measuring different types of cognitive load.\" Behavioral Research, 45, 1058-1072, (2013)."
+     ],
+     "pred": [
+      "McNamara (Eds.), Reading comprehension strategy: Theories, intervention and technologies. Lawrence Erlbaum Associates, NY, (2007).",
+      "[20] R. Kanfer & R.L. Ackerman: “Motivation and cognitive abilities: An integrative/aptitude-treatment interaction approach to skill acquisition” Journal of Applied Psychology, Vol74(4), 657-690 (1989).",
+      "[21] 樋口貴広：“運動支援の心理学”， pp.107-133， 三輪書店， 東京， (2013).",
+      "[22] 手塚太郎：“技能学習における速さと正確さの関係についての心理学的研究”杉山書店，東京，（1996）.",
+      "[23] 菊池拓男：“光ファイバ施工技能者の職業能力評価に関する考察” OFT, pp.41-44, (2016).",
+      "[25] B. J. Zimmerman: “A social cognitive view of self-regulated academic learning” Journal of Educational Psychology, 81, 329-339 (1989)."
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00010_arepj_53_0_53_199",
+     "bucket": "内容或召回",
+     "gold": [
+      "市川伸一 (2002). 学力低下論争 ちくま新書",
+      "市川伸一 (編) (2003). 学力から人間力へ 教育出版",
+      "市川伸一 (2004). 学ぶ意欲とスキルを育てる―いま求められる学力向上策― 小学館",
+      "市川伸一 (2008). 쓕教えて考えさせる授業」を創る図書文化",
+      "市川伸一・鏑木良夫（編) (2009). 新版 教えて考えさせる授業 小学校 図書文化",
+      "市川伸一 (2012). 教えて考えさせる授業 中学校図書文化"
+     ],
+     "pred": [
+      "バークレイら (2010). 協同学習の技法―大学教育の手引き (安永 悟, 監訳)― ナカニシヤ出版",
+      "安永 悟 (2006). 実践・LTD話し合い学習法 ナカニシヤ出版 上記の話題提供に対して，以下のように質疑応答がなされた。"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+     "bucket": "内容或召回",
+     "gold": [
+      "1） NAS979, Profile – Cone frustum cutting test, Aerospace Industries Association of America (1969)",
+      "2) 井原之敏, 中村俊輔, 奥山純平, 森口亮平: 多軸工作機械における円錐台加工に対応したボールバー測定法(第2報) - テーブル側に回転軸を持つ機械での測定 - , 2005年度精密工学会春季大会学術講演会講演論文集, 951",
+      "3) 稲崎一郎, 岸浪建史, 坂本重彦, 杉村延広, 竹内芳美, 田中文基: 工作機械の形状創成理論 - その基礎と応用 - , (株)養賢堂, 1997"
+     ],
+     "pred": [
+      "2) 井原之敏, 中村俊輔, 奥山純平, 森口亮平: 多軸工作機械における円錐台加工に対応したボールバー測定法(第2報) - テーブル側に回転軸を持つ機械での測定 - , 2005年度精密工学会春季大会学術講演会講演論文集, 951",
+      "3) 稲崎一郎, 岸浪建史, 坂本重彦, 杉村延広, 竹内芳美, 田中文基: 工作機械の形状創成理論 - その基礎と応用 - , (株)養賢堂, 1997"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00043_geosocabst_2005_0_2005_222_2",
+     "bucket": "内容或召回",
+     "gold": [
+      "山元·星住，1988，地質学雑誌，94，769-781.",
+      "紺谷ほか，2004、日本地質学会第111年学区術大会講演要旨"
+     ],
+     "pred": [
+      "1. デイサイト～流紋岩火砕岩及び溶岩 近畿地方西部から中国地方にかけては後期白亜紀火山岩類が広く分布している。1980年代末以降，5万分の1地質図幅の研究の進展もあって，これら珪長質火山岩類及び深成岩類の広域に及ぶ解明が進んできた。しかし，これまで続けられてきた近畿地方西部地域における図幅調査(特定地質図幅)も，今年の「生野」図幅の出版をもって終了となった。この機会に，これまでの図幅調査の成果と「生野」図幅の調査で得られた知見を総括し，近畿地方西部地域の後期白亜紀火山岩類の層序及び構造発達史の構築を試みる。",
+      "文献：山元·星住，1988，地質学雑誌，94，769-781. 紺谷ほか，2004、日本地質学会第111年学区術大会講演要旨 丹後半島北部には、古第三紀の宮津花崗岩を基盤として新第三紀中新世の北但層群が分布し、間人から網野の海岸地帯には1500万年前頃に堆積した網野層が分布する。網野層は下位より砂方部層、野尻部層、平部層に区分される(山元・星住, 1988)。砂方部層は礫岩や内湾に堆積した泥岩からなり、貝化石や多くの生痕化石を含む。野尻部層は流紋岩質溶岩や凝灰岩、水中に堆積した火山砕屑岩などからなる。平部層は野尻部層から漸移し、再堆積した火山泥流堆積物を主とし、淘汰のよい軽石質の礫岩、凝灰岩質砂泥互層・シルト岩、土石流堆積物などからなる。これらの地層は液状化による変形が顕著である。液状化による変形は、液状化した火砕物質が上位の地層の亀裂や裂縦を突き抜けて移動する際に、シルト～粘土質の薄い地層に包まれて上昇するため、あたかも大福餅あるいは風船状の形態を示す大小さまざまなドーム状の構造を呈している。"
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00049_jsoft_28_6_28_952",
+     "bucket": "内容或召回",
+     "gold": [
+      "[1] A. Branzel, C. Holz, D. Hoffmann, D. Schmidt, M. Knaust, P. Luhne, R. Meusel, S. Richter, and P. Baudisch, \"Gravityspace: tracking users and their poses in a smart room using a pressure-sensing floor,\" in *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems*. Paris, France: ACM, 2013, pp. 725-734.",
+      "[2] B. Cope and M. Kalantzis, *Ubiquitous Learning*. University of Illinois Press, 2009.",
+      "[3] S. D' Mello, P. Chipman, and A. Graesser, \"Posture as a predictor of learner's affective engagement,\" in *Proceedings of the 29th annual cognitive science society*, 2007, pp. 905-910.",
+      "[4] J. Grafsgaard, K. Boyer, E. Wiebe, and J. Lester, \"Analyzing posture and affect in task oriented tutoring,\" in *Proceedings of the 25th Florida Artificial Intelligence Research Society Conference*, 2012.",
+      "[5] R. Hoyle, R. Templeman, S. Armes, D. Anthony, D. Crandall, and A. Kapadia, \"Privacybehaviors of lifeloggers using wearable cameras,\" in *Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing*. Seattle, Washington: ACM, 2014, pp. 571-582.",
+      "[6] R. Johnson, N. Bianchi-Berthouze, Y. Rogers, and J. van der Linden, \"Embracing calibration in body sensing: Using self-tweaking to enhance ownership and performance,\" in *Proceedings of the 2013 ACM International Joint Conference on Pervasive and Ubiquitous Computing*. Zurich, Switzerland: ACM, 2013, pp. 811-820."
+     ],
+     "pred": [
+      "[1] A. Branzel, C. Holz, D. Hoffmann, D. Schmidt, M. Knaust, P. Luhne, R. Meusel, S. Richter, and P. Baudisch, \"Gravityspace: tracking users and their poses in a smart room using a pressure-sensing floor,\" in *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems*. Paris, France: ACM, 2013, pp. 725-734.",
+      "[2] B. Cope and M. Kalantzis, *Ubiquitous Learning*. University of Illinois Press, 2009.",
+      "[3] S. D' Mello, P. Chipman, and A. Graesser, \"Posture as a predictor of learner's affective engagement,\" in *Proceedings of the 29th annual cognitive science society*, 2007, pp. 905-910.",
+      "[4] J. Grafsgaard, K. Boyer, E. Wiebe, and J. Lester, \"Analyzing posture and affect in task oriented tutoring,\" in *Proceedings of the 25th Florida Artificial Intelligence Research Society Conference*, 2012.",
+      "[5] R. Hoyle, R. Templeman, S. Armes, D. Anthony, D. Crandall, and A. Kapadia, \"Privacybehaviors of lifeloggers using wearable cameras,\" in *Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing*. Seattle, Washington: ACM, 2014, pp. 571-582.",
+      "[6] R. Johnson, N. Bianchi-Berthouze, Y. Rogers, and J. van der Linden, \"Embracing calibration in body sensing: Using self-tweaking to enhance ownership and performance,\" in *Proceedings of the 2013 ACM International Joint Conference on Pervasive and Ubiquitous Computing*. Zurich, Switzerland: ACM, 2013, pp. 811-820."
+     ],
+     "changed": []
+    },
+    {
+     "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+     "bucket": "内容或召回",
+     "gold": [
+      "[1] F. Hergert and R. Hock, Thin Solid Films 515, 5953 (2007).",
+      "[2] R. A. Wibowo, W. H. Jung, M. H. Al-Faruqi, I. Amal, and K. H. Kim, Mater. Chem. Phys. 124, 1006 (2010).",
+      "[3] K. M. Kim, K. H. Liao, H. Tampo, H. Shibata, and S. Niki, Appl. Phys. Express 8 042301 (2015)."
+     ],
+     "pred": [
+      "[1] F. Hergert and R. Hock, Thin Solid Films 515, 5953 (2007).",
+      "[2] R. A. Wibowo, W. H. Jung, M. H. Al-Faruqi, I. Amal, and K. H. Kim, Mater. Chem. Phys. 124, 1006 (2010).",
+      "[3] K. M. Kim, K. H. Liao, H. Tampo, H. Shibata, and S. Niki, Appl. Phys. Express 8 04230 (2015)."
+     ],
+     "changed": []
+    }
+   ]
+  }
+ ]
+}

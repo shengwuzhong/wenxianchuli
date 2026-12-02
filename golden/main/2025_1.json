@@ -1,12 +1,12 @@
 {
  "doc": "2025_1",
  "ws": "main",
- "frozen_at": "2026-12-02 08:54",
+ "frozen_at": "2026-12-02 10:52",
  "frozen_by": "golden add",
- "note": "2026-12-02 实体召回改善(DATASET/KW/AFFIL): 新增 datasets/funding/software 均经原文抽查可证; Integrator 复审后重冻结",
+ "note": "T-20261202-JP-VALUE-NORM: 机构去语言重复/去重后的形态",
  "metadata": {
   "doc": "2025_1",
-  "generated": "2026-12-02T00:46:20.684527+00:00",
+  "generated": "2026-12-02T02:52:22.102051+00:00",
   "title": {
    "value": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
    "page": 1,
@@ -185,11 +185,8 @@
    }
   ],
   "affiliations": [
-   "Graduate School of Science and Engineering, Doshisha University",
-   "Central Research Institute of Electric Power Industry",
    "株式会社パスコ",
    "ふじのくに地球環境史ミュージアム",
-   "Faculty of Science and Engineering, Doshisha University",
    "同志社大学大学院理工学研究科",
    "一般財団法人電力中央研究所",
    "同志社大学理工学部"
@@ -3130,7 +3127,5 @@
    "スタッキング処理",
    "群列ボーリング掘削調査"
   ]
- },
- "patched_at": "2026-12-02 09:39",
- "patch_note": "T-20261202-JP-ABS-PRECISION: 摘要结构闸门(路线 A)。abstract_en_only=只有英文摘要的标记; 00619 的 abstract 实为「I. はじめに」下的正文首段，按新口径清空。"
+ }
 }

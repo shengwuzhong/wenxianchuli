@@ -2516,3 +2516,85 @@ class AbsGateTest(unittest.TestCase):
         ok2, _ = self._gate([("Section-header", 100, 30, u"表題")], 200,
                             u"【目的】本研究の目的は…")
         self.assertTrue(ok2)
+
+
+class ValueNormTest(unittest.TestCase):
+    """T-20261202-JP-VALUE-NORM: 值形态统一（只改写法，不改抽取）。"""
+
+    def _aff(self, xs):
+        from metapy.valuenorm import clean_affiliations
+        return clean_affiliations(xs)
+
+    def test_affiliation_numbering_and_dup(self):
+        # '1）国土防災技術株式会社' 与无编号同项去重
+        out = self._aff([u"国土防災技術株式会社", u"1）国土防災技術株式会社"])
+        self.assertEqual(out, [u"国土防災技術株式会社"])
+
+    def test_affiliation_member_marker_cut(self):
+        # 会员标记后粘人名：只留机构
+        self.assertEqual(self._aff([u"オークマ株式会社 ○松下哲也"]), [u"オークマ株式会社"])
+
+    def test_affiliation_double_star_split(self):
+        self.assertEqual(self._aff([u"立命館高校 **京都地学教育研究会"]),
+                         [u"立命館高校", u"京都地学教育研究会"])
+
+    def test_affiliation_drop_latin_duplicate(self):
+        out = self._aff([u"木更津高専", u"Kisarazu National College of Technology"])
+        self.assertEqual(out, [u"木更津高専"])
+
+    def test_affiliation_drop_bio_keeps_real(self):
+        # 简介句被剔除，真机构保留
+        out = self._aff([u"美原町立さつき野小学校 教頭 農学修士。", u"大阪府教育センター"])
+        self.assertEqual(out, [u"大阪府教育センター"])
+
+    def test_affiliation_all_bio_keeps_original(self):
+        # 全是简介句时保留原值：存在性口径下"有值"优先，不制造空字段
+        s = u"美原町立さつき野小学校 教頭 農学修士。"
+        self.assertEqual(self._aff([s]), [s])
+
+    def test_affiliation_keeps_address(self):
+        # gold 有的篇把地址写在机构串里（00026），不能剥
+        s = u"福井大学 〒910-8507 福井市文京3-9-1"
+        self.assertEqual(self._aff([s]), [s])
+
+    def test_author_marks_and_dup(self):
+        from metapy.valuenorm import clean_authors
+        out, ch = clean_authors([{"name": u"○松下哲也"}, {"name": u"松下哲也"}])
+        self.assertTrue(ch)
+        self.assertEqual([x["name"] for x in out], [u"松下哲也"])
+
+    def test_author_latin_not_split(self):
+        from metapy.valuenorm import clean_authors
+        out, _ = clean_authors([{"name": "PING CHEN"}, {"name": "YAOZONG YUAN"}])
+        self.assertEqual([x["name"] for x in out], ["PING CHEN", "YAOZONG YUAN"])
+
+    def test_keywords_strip_number_and_label(self):
+        from metapy.valuenorm import clean_keywords
+        out = clean_keywords([u"1) 転落", u"■キーワード", u"・Barthel Index", u""])
+        self.assertEqual(out, [u"転落", u"Barthel Index"])
+
+    def test_keywords_not_split(self):
+        # 不硬拆连写：逗号连接的整行保持一条
+        from metapy.valuenorm import clean_keywords
+        s = u"Electroencephalogram analysis, subspace identification"
+        self.assertEqual(clean_keywords([s]), [s])
+
+    def test_references_wrap_string(self):
+        from metapy.valuenorm import clean_references
+        out, ch = clean_references([u"1) 厚生労働省, 平成17年患者調査報告 (2008)"])
+        self.assertTrue(ch)
+        for k in ("raw", "authors", "year", "title", "journal", "volume", "issue", "pages", "doi"):
+            self.assertIn(k, out[0])
+        self.assertEqual(out[0]["authors"], [])
+
+    def test_apply_values_idempotent(self):
+        from metapy.valuenorm import apply_values
+        meta = {"affiliations": [u"1）オークマ株式会社 ○松下哲也"],
+                "authors": [{"name": u"○松下哲也"}],
+                "keywords": [u"[1] 転落"],
+                "references": [u"1) 厚生労働省 (2008)"]}
+        once, ch1 = apply_values(meta)
+        twice, ch2 = apply_values(once)
+        self.assertTrue(ch1)
+        self.assertEqual(ch2, [])
+        self.assertEqual(once, twice)

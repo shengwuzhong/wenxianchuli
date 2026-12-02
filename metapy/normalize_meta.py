@@ -29,6 +29,7 @@ from .ja_keywords import ensure_keywords
 from .ref_split import normalize_refs
 from .cite_resolve import resolve_citations
 from .doc_quality import repair_metadata
+from .valuenorm import apply_values
 
 SCALAR = ["title", "title_en", "journal", "journal_en", "year", "volume",
           "issue", "pages", "abstract", "abstract_en"]
@@ -129,6 +130,9 @@ def normalize_doc(doc, out_root, glossary=()):
         meta = json.load(f)
     applied = apply_normalized(meta, glossary)
     applied, qinfo = repair_metadata(applied, dd)
+    # 2026-12-02[T-20261202-JP-VALUE-NORM] 值形态统一：编号/标记/语言重复/去重等
+    # 只改写法，不改抽到什么；放在 repair 之后，保证兜底写进来的值也过一遍。
+    applied, vchanged = apply_values(applied)
     side = normalize_meta(applied, glossary)
     audit_fp = os.path.join(dd, "metadata_audit.json")
     if os.path.exists(audit_fp):
@@ -140,6 +144,11 @@ def normalize_doc(doc, out_root, glossary=()):
                 "is_single_article": qinfo.get("is_single_article"),
                 "flags": qinfo.get("flags") or [],
             }
+            if vchanged:
+                audit["value_norm"] = {
+                    "fields": vchanged,
+                    "policy": "T-20261202-JP-VALUE-NORM: 值形态统一(去编号/标记/重复, 不改抽取)",
+                }
             tmpa = audit_fp + ".tmp"
             with io.open(tmpa, "w", encoding="utf-8") as f:
                 json.dump(audit, f, ensure_ascii=False, indent=1)

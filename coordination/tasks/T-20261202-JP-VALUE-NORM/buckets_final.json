@@ -1,0 +1,46 @@
+{
+ "机构": {
+  "tot": 231,
+  "ok": 83,
+  "rate": 35.9,
+  "cats": {
+   "extra_only": 24,
+   "missing_only": 10,
+   "both": 114,
+   "repr": 0
+  }
+ },
+ "作者": {
+  "tot": 229,
+  "ok": 102,
+  "rate": 44.5,
+  "cats": {
+   "extra_only": 53,
+   "missing_only": 15,
+   "both": 59,
+   "repr": 0
+  }
+ },
+ "关键词": {
+  "tot": 184,
+  "ok": 152,
+  "rate": 82.6,
+  "cats": {
+   "extra_only": 11,
+   "missing_only": 13,
+   "both": 8,
+   "repr": 0
+  }
+ },
+ "参考文献": {
+  "tot": 199,
+  "ok": 86,
+  "rate": 43.2,
+  "cats": {
+   "extra_only": 8,
+   "missing_only": 33,
+   "both": 72,
+   "repr": 0
+  }
+ }
+}

@@ -1,12 +1,12 @@
 {
  "doc": "42_103",
  "ws": "main",
- "frozen_at": "2026-12-02 08:54",
+ "frozen_at": "2026-12-02 10:52",
  "frozen_by": "golden add",
- "note": "2026-12-02 实体召回改善(DATASET/KW/AFFIL): 新增 datasets/funding/software 均经原文抽查可证; Integrator 复审后重冻结",
+ "note": "T-20261202-JP-VALUE-NORM: 机构去语言重复/去重后的形态",
  "metadata": {
   "doc": "42_103",
-  "generated": "2026-12-02T00:46:20.990534+00:00",
+  "generated": "2026-12-02T02:52:22.634696+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -101,8 +101,7 @@
    }
   ],
   "affiliations": [
-   "国保旭中央病院遠隔病理診断センター",
-   "Asahi TelePathology Center, Asahi General Hospital"
+   "国保旭中央病院遠隔病理診断センター"
   ],
   "abstract": {
    "value": "デジタル遠隔病理診断は病理診断分野の実践的課題である。旭中央病院遠隔病理診断の取り組み－地域がん診療病院との連携，都市部からの支援，Class II 機器を用いた連携－を紹介し，デジタル遠隔病理診断が「病理医不足」，「すべての病理診断を保健医療機関で」という二つの課題を解決する現実的手段であることを示した。診療報酬上の問題点を以下，連携病理，診断補助装置，連携迅速診断，病理診療所，検査所 80%，遠隔常勤の各ルールとして整理した。多くのデジタル遠隔病理診断の試みが進展し，交流が進むことを期待する。",
@@ -1605,7 +1604,5 @@
    "Shortage of pathologists",
    "Medical insurance system <Abstract>"
   ]
- },
- "patched_at": "2026-12-02 09:48",
- "patch_note": "T-20261202-JP-DATASET-RECALL 二轮: 资料名强弱后缀 + 表格块 + 名字清洗；新增项均已在原文核对（40_10569 脳卒中データバンク / 42_103 登録施設年報 / 5_55 PDB 位置随表格块变化）"
+ }
 }
