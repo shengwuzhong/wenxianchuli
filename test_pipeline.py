@@ -1746,10 +1746,12 @@ class VolumeSourceAuditTest(unittest.TestCase):
         self.assertEqual(res["volume"]["value"], 63)
         self.assertEqual(len(a["volume_candidates"]), 1)
         self.assertEqual(len(a["volume_candidates"]["vol:63"]), 9, "卷号候选支持 9 页")
-        # 期号组只 1 页且与卷号同值 → 被吸收, 期号整体归空(不是"没抽到期号")
+        # 期号组只 1 页且与卷号同值 → 2026-12-02 起改为通巻双填（gold 把通巻号记成期）,
+        # 所以 issue 写出 63、不再记「被吸收」；来源由 issue_from_tongkwan 标记。
         self.assertEqual(a["issue_candidates"], {"63": [9]})
-        self.assertEqual(a["issue_dropped_same_as_volume"], 63)
-        self.assertIsNone(res["issue"]["value"])
+        self.assertIsNone(a["issue_dropped_same_as_volume"])
+        self.assertEqual(res["issue"]["value"], 63)
+        self.assertEqual(a["issue_from_tongkwan"], 63)
         self.assertEqual(a["volume_source"], "header_kugou")
 
     def test_body_bare_number_is_issue_fallback(self):

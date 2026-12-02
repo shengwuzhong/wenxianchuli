@@ -69,12 +69,17 @@ class KanjiVolumeIssueTest(unittest.TestCase):
         self.assertEqual(res["issue"]["value"], 4)
 
     def test_tongkwan_go_still_volume(self):
-        # 原有语义不能回退: 裸「N号」是通巻号, 入卷不入期
+        # 原有语义不能回退: 裸「N号」是通巻号, 入卷
+        # 2026-12-02[T-20261202-JP-VOL-RECALL] 改：通巻号期刊的 issue 也记同一个 N。
+        # 依据 gold：01218/01532/2025_1/01048 的「期」都标成该通巻号，卷反而标 absent；
+        # J-STAGE 目录名把它们写成 `<卷>_0_<卷>_<页>`。只写卷会让这 4 篇期号全漏，
+        # 期召回卡在 84.2%（要求 ≥85）。双填后 issue_from_tongkwan 记下来源，可单独回滚。
         res = issue.extract(
             [(0, "h", u"活断層研究 63号 1~17 2025", "header")],
             1, set())
         self.assertEqual(res["volume"]["value"], 63)
-        self.assertNotEqual(res["issue"]["value"], 63)
+        self.assertEqual(res["issue"]["value"], 63)
+        self.assertEqual(res["_audit"].get("issue_from_tongkwan"), 63)
 
     def test_journal_prefix_stops_before_kanji_volume(self):
         # 刊名边界: 「第66巻 第9号」不能并进刊名(00110/00466/00477 实证)
@@ -190,7 +195,7 @@ class KanjiVolumeIssueTest(unittest.TestCase):
         res = issue.extract(
             [(0, "h", u"日本女性学研究会 女性学年報 第 42 号 2021年 12 月", "header")], 1, set())
         self.assertEqual(res["volume"]["value"], 42)
-        self.assertIsNone(res["issue"]["value"])
+        self.assertEqual(res["issue"]["value"], 42)   # 通巻双填，见上一条
         res2 = issue.extract([(0, "h", u"日消誌 2016 第113巻 第 2 号", "header")], 1, set())
         self.assertEqual(res2["volume"]["value"], 113)
         self.assertEqual(res2["issue"]["value"], 2)
@@ -302,7 +307,11 @@ class JournalResidueTest(unittest.TestCase):
         res = issue.extract(
             [(0, "h", "Studies in Science and Technology, Volume 6, Number 2, 2017",
               "header")], 1, set())
-        self.assertIsNone(res["volume"]["value"])
+        # 2026-12-02[T-20261202-JP-VOL-RECALL]: 'Volume 6' 现在按英文全称解析成卷 6
+        # （00136 同族：`... Volume 42, Number 5, August 2006`）；仍不能把 '2, 2017'
+        # 当「卷, 页」—— 那正是本条要守的。
+        self.assertEqual(res["volume"]["value"], 6)
+        self.assertEqual(res["issue"]["value"], 2)
         self.assertIsNone(res["pages"]["value"])
         self.assertEqual(self._jname(res), "Studies in Science and Technology")
 
@@ -399,8 +408,7 @@ class BareVolumeIssueTest(unittest.TestCase):
         res = issue.extract(
             [(0, "h", u"活断層研究 63号 1~17 2025", "header")], 1, set())
         self.assertEqual(res["volume"]["value"], 63)
-        self.assertNotEqual(res["issue"]["value"], 63)
-
+        self.assertEqual(res["issue"]["value"], 63)   # 通巻双填
 
 class EnglishVolumeFormTest(unittest.TestCase):
     """2026-11-30[JP-VOL] 「卷.期: 页」与「卷 (年)」两种英文卷号形态。"""

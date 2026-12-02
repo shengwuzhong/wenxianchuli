@@ -82,6 +82,37 @@ _JP_ISSUE_KANJI = re.compile(u"第\\s*(\\d{1,4})\\s*号")
 # 合期「第1・2 号」/「第1-2号」: 取首号作期; 不这么写的话尾部「2 号」会被 _JP_GO 当通巻号。
 _JP_ISSUE_RANGE = re.compile(u"第\\s*(\\d{1,4})\\s*[・,、~〜\\-–—]\\s*\\d{1,4}\\s*号")
 
+# ===== 2026-12-02[T-20261202-JP-VOL-RECALL] 页眉卷/期形态补漏 =====
+# 这些行都是**刊头**（页眉/首页上方），形态本身已带页码或年份，误报率极低：
+#   「日緑工誌, 46(4), 400-404, (2021)」        卷(期), 页区间
+#   「日本消化器外科学誌. 2021;54(5):303-312」  年;卷(期):页
+#   「日呼吸誌 9 (2), 2020」                    卷 (期), 年
+#   「MMP-Tohoku J. Exp. Med., 2006, 208, 261-266」 年, 卷, 页区间
+#   「日薬理誌 130，362～366（2007）」          卷，页区间（年）
+#   「Journal … Volume 42, Number 5」           英文全称
+#   「Circulation Journal Vol.82, February 2018」 Vol, 月名 → 期=月序号
+_PP_TAIL = r"(?:\d{1,4}|[A-Z]\d{1,3})"
+_V_ISSUE_PAGES = re.compile(r"(?<![\d.])(\d{1,3})\s*\(\s*(\d{1,3})\s*\)\s*[,，]\s*"
+                            + _PP_TAIL + r"\s*[-–~～]\s*" + _PP_TAIL)
+_YEAR_SEMI_VIP = re.compile(r"(?:19|20)\d{2}\s*;\s*(\d{1,3})\s*\(\s*(\d{1,3})\s*\)\s*:\s*\d")
+_V_ISSUE_YEAR = re.compile(r"(?<![\d.])(\d{1,3})\s*\(\s*(\d{1,3})\s*\)\s*[,，]\s*(?:19|20)\d{2}")
+_YEAR_V_PP = re.compile(r"(?:19|20)\d{2}\s*[,，]\s*(\d{1,3})\s*[,，]\s*"
+                        + _PP_TAIL + r"\s*[-–~～]\s*" + _PP_TAIL)
+_V_PP_YEAR = re.compile(r"(?<![\d.])(\d{1,3})\s*[，,]\s*"
+                        + _PP_TAIL + r"\s*[～~\-–]\s*" + _PP_TAIL + r"\s*[（(]\s*(?:19|20)\d{2}")
+_VOLUME_EN = re.compile(r"(?i)\bVolume\s*(\d{1,4})")
+_NUMBER_EN = re.compile(r"(?i)\bNumber\s*(\d{1,4})")
+_MONTHS = ("january", "february", "march", "april", "may", "june", "july",
+           "august", "september", "october", "november", "december")
+_VOL_MONTH_EN = re.compile(r"(?i)\bVol\.?\s*\d{1,4}\s*[,，]\s*(" + "|".join(_MONTHS) + r")")
+# 「第66卷 第11号」「44 卷 5 号」「23 巻 3 号」: 巻号成对, 不限刊头行（正文极少这样写全）
+_KANJI_VOL_ISSUE = re.compile(u"第?\\s*(\\d{1,4})\\s*[巻卷]\\s*第?\\s*(\\d{1,4})\\s*号")
+# 「高分子 73巻 4月号」: 月号即期号
+_MONTH_GO = re.compile(u"(?<![\\d])(\\d{1,2})\\s*月号")
+
+
+_HIRA = re.compile(u"[\u3040-\u309f]")
+
 
 def _looks_like_hdr(s):
     """被标成 text 的刊头行: 短, 且同时含「N巻」与「N号」。
@@ -89,8 +120,17 @@ def _looks_like_hdr(s):
     结构标注会把首页刊头线标成正文(00389 日本内科学会雑誌「105巻 5 号」)。只按
     kind!="text" 排掉, 会连卷带期一起丢, 而 _JP_GO 仍会把 5号 当通巻号写进卷。
     """
-    return (len(_fold(s)) <= 40
-            and bool(_JP_VOL_BARE.search(s)) and bool(_JP_GO.search(s)))
+    if len(_fold(s)) > 40 or not _JP_VOL_BARE.search(s):
+        return False
+    if _JP_GO.search(s):
+        return True
+    # 2026-12-02[T-20261202-JP-VOL-RECALL] 「第N巻 第M号」整行刊头的 _JP_GO 被「第」
+    # 的 lookbehind 挡住（第66卷 第11号），补一条：同一行有成对「第N号」也算刊头。
+    # 但正文引用「『万葉集』第2巻 第3号を引く。」同形，用「无平假名/无句读」把它挡回去
+    # —— 刊头行只有汉字数字与刊名，正文一定带助词。
+    if _JP_ISSUE_KANJI.search(s):
+        return not _HIRA.search(s)
+    return False
 # 刊名前缀截断: 最早出现的卷期/页码/括号年/BMC 卷:文号/季节词之前
 _BOUNDARY = re.compile(
     r"제\s*\d+\s*[권호]|제?\s*\d{1,4}\s*집|(?<![A-Za-z])Vol\.?\s*\d|(?<![A-Za-z])No\.?\s*\d|"
@@ -658,6 +698,75 @@ def extract(source, n_pages, excluded_folds):
             v = int(m.group(1))
             if 1 <= v <= 999:
                 _add(issue, v, page)
+        # 2026-12-02[T-20261202-JP-VOL-RECALL] 刊头卷/期形态：都带页码或年份，误报率低。
+        # 只收刊头行（kind != text 或 _looks_like_hdr），正文里同样的数字另有含义。
+        if hdr_line:
+            for m in _V_ISSUE_PAGES.finditer(s):
+                v, iss = int(m.group(1)), int(m.group(2))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
+                if 1 <= iss <= 999:
+                    _add(issue, iss, page)
+            for m in _YEAR_SEMI_VIP.finditer(s):
+                v, iss = int(m.group(1)), int(m.group(2))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
+                if 1 <= iss <= 999:
+                    _add(issue, iss, page)
+            for m in _V_ISSUE_YEAR.finditer(s):
+                v, iss = int(m.group(1)), int(m.group(2))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
+                if 1 <= iss <= 999:
+                    _add(issue, iss, page)
+            for m in _YEAR_V_PP.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
+            for m in _V_PP_YEAR.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
+            for m in _VOLUME_EN.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(vol_vol, v, page)
+                    vol_shape.add(v)
+                    vol_on_hdr.add(v)
+            for m in _NUMBER_EN.finditer(s):
+                v = int(m.group(1))
+                if 1 <= v <= 999:
+                    _add(issue, v, page)
+            # 月名→期号（Circulation Journal Vol.82, February 2018）暂不启用：
+            # gold 对这类刊把 issue 标成 unknown（00185 实证），启用只会换来真 FP；
+            # 且「月刊」是刊级知识，不能从形态本身推出期号。
+            pass
+        # 巻号成对（「第66卷 第11号」）与「N月号」：仍限刊头行 —— 正文里
+        # 「『万葉集』第2巻 第3号を引く」会把引用当卷期（test_body_only_kanji_volume 同族）。
+        # 「第66卷 第11号」这类整行刊头由 _looks_like_hdr 放行，不依赖 kind。
+        for m in (_KANJI_VOL_ISSUE.finditer(s) if hdr_line else ()):
+            v, iss = int(m.group(1)), int(m.group(2))
+            if 1 <= v <= 999:
+                _add(vol_vol, v, page)
+                vol_shape.add(v)
+                if hdr_line:
+                    vol_on_hdr.add(v)
+            if 1 <= iss <= 999:
+                _add(issue, iss, page)
+        for m in (_MONTH_GO.finditer(s) if hdr_line else ()):
+            v = int(m.group(1))
+            if 1 <= v <= 12:
+                _add(issue, v, page)
         # 日文医学会誌「第N巻 第N号」: 巻→卷, 号→期(先于 _JP_GO 取值, 语义互斥)
         # 「第N号」只在同行出现「第N巻」时才收 —— 单独的第2号可能是法令编号/号外,
         # 只有「第113巻 第 2 号」这种卷号成对形态才无歧义。
@@ -810,6 +919,16 @@ def extract(source, n_pages, excluded_folds):
             # 上面的分支就把号记进 issue 了, 不会落到这里。
             vol_source = ("header_kugou" if vol_w in vol_on_hdr
                           else "issue_fallback")
+    issue_from_tongkwan = None
+    if (i_w is None and vol_w is not None and vol_w in vol_go
+            and vol_w not in vol_shape and vol_source == "header_kugou"):
+        # 2026-12-02[T-20261202-JP-VOL-RECALL] 通巻号期刊：「N号」既是卷也是期
+        # （活断層研究 63号 / 大学入試研究ジャーナル第31号 / 都市住宅学85号）。
+        # 这类刊没有独立卷号体系，J-STAGE 把 volume 与 issue 写成同一个 N，
+        # gold 也是两边都记。只在卷确实来自「N号」（vol_go 且非卷形态）时补。
+        i_w, i_sup = vol_w, list(vol_sup)
+        issue_from_tongkwan = vol_w
+        i_dropped = None    # 不再算「被吸收」：期号确实写出来了
     # 2026-12-01[JP-AUDIT-FIX] volume_conflict 改为「有冲突才出现」。
     # 旧写法恒写 None, 而判据只比 vol_juan(刊头「N巻」) 与最终卷号 —— 「N巻」本身
     # 就在 vol_vol 组里, 实际只有「권 与 N巻 同时出现」才算, 日文库全库 0 样本,
@@ -857,6 +976,8 @@ def extract(source, n_pages, excluded_folds):
              "pages_candidates": {"%d-%d" % k: sorted(v) for k, v in
                                   dict(list(pages_pp.items()) + list(pages_bare.items())).items()},
              "tongkwan": tongkwan, "bmc_article_no": bmc_art}
+    if issue_from_tongkwan is not None:
+        audit["issue_from_tongkwan"] = issue_from_tongkwan
     if vol_conflict:
         # 只有真的打架才落键(见上面 vol_conflict 注释): 键在=有冲突, 键缺=无冲突
         audit["volume_conflict"] = vol_conflict
