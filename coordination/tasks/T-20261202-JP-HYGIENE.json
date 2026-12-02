@@ -3,7 +3,7 @@
  "title": "三件 ROI 收口: 补 3 份 RESTORE.md + 42_103 数据集误报 + 2 篇期刊残留 + DATASET handoff 更新",
  "priority": "P2",
  "owner": "workbuddy",
- "status": "claimed",
+ "status": "review",
  "depends_on": [],
  "allowed_files": [
   "coordination/backups/T-20261202-JP-JOURNAL-FP/",
@@ -38,6 +38,6 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-02T10:02:00+08:00",
- "updated_at": "2026-12-02T10:02:00+08:00",
+ "updated_at": "2026-12-02T02:14:41+00:00",
  "notes": "来源: Integrator 对 JOURNAL/ABS/DATASET 三件的事后复审。均为收口项, 不动抽取规则。"
 }
