@@ -1,0 +1,43 @@
+{
+ "id": "T-20261202-JP-VOL-RECALL",
+ "title": "卷/期召回: R 76.2/74.4 -> >=85(FN 89 篇), 已有值零回退",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [
+  "T-20261202-JP-VALUE-METRIC"
+ ],
+ "allowed_files": [
+  "metapy/issue.py",
+  "test_issue_header_year.py",
+  "golden/main/",
+  "coordination/eval/",
+  "coordination/tasks/T-20261202-JP-VOL-RECALL/",
+  "coordination/audit/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261202-JP-VOL-RECALL",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "FN 逐篇归因: doc-id 直带 vs 页眉有但规则漏 vs 原文确实无(写反证)",
+  "只补有证据的: doc-id 直补需与页眉不冲突; 同刊页码区间账本仅在有 GT 的刊启用",
+  "验收: 卷 R 76.2 -> >=85, 期 R 74.4 -> >=85; 卷/期 P 不降 >1pp; 已有值(97.9/98.5 值级)零回退",
+  "不得放宽 qc 免卷白名单; golden 15/15; unittest 全绿; 回刷按 §5.1"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-02T15:00:00+08:00",
+ "updated_at": "2026-12-02T15:00:00+08:00",
+ "notes": "卷/期是\"抽不到\"缺口(89 FN), 不是抽错; 旧卡 T-20261126-ISSUE-VOLUME 口径已过期(P3/62 篇), 以本卡为准。"
+}

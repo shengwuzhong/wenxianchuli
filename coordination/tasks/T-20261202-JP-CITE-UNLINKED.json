@@ -1,0 +1,44 @@
+{
+ "id": "T-20261202-JP-CITE-UNLINKED",
+ "title": "未链接引文(方案A): 无文献表的裸编号标记单列字段, 覆盖率 67.6% -> >=70%",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [
+  "T-20261202-JP-CITE-SPAN"
+ ],
+ "allowed_files": [
+  "metapy/cspan.py",
+  "test_pipeline.py",
+  "golden/main/",
+  "coordination/eval/",
+  "coordination/tasks/T-20261202-JP-CITE-UNLINKED/",
+  "coordination/audit/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261202-JP-CITE-UNLINKED",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "方案 A(人类裁决): 新增独立字段 citation_markers_unlinked[{page,uid,raw,kind,linked:false}], 不写进 citation_spans",
+  "只对有文本引用标记但无文献表/无对号目标的篇启用; 守卫: 作者/机构行整块跳过、枚举(行首 1) 2) 连续)、图号表号、单位幂次",
+  "验收: 覆盖率(含未链接) 67.6% -> >=70%; 正常 citation_spans 的 P/R 变化 <=1pp",
+  "未链接标记抽 20 篇人工核, 误报 <=20%(按标记条数); 不得把作者上标算进去",
+  "golden 15/15; unittest 全绿; 回刷按 §5.1(备份+MANIFEST+RESTORE+审计)"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-02T15:00:00+08:00",
+ "updated_at": "2026-12-02T15:00:00+08:00",
+ "notes": "人类 2026-12-02 裁决方案 A。指标分两栏: citation_spans(链接引文) 与 citation_markers_unlinked(未链接), 不混算。"
+}
