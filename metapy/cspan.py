@@ -35,9 +35,10 @@ def _sentences(t):
 # 叙述式: 作者段(允许 ·/・/全角空格/et al.) + 可选 ほか/ら/等 + 括号年份。
 # 括号兼容半角 () 与日文全角 （）——日文正文大量使用全角括注。
 NARR = re.compile(
-    u"([0-9A-Za-z가-힣一-鿿·\u30fb.'\\-]{2,40}?)[ \u3000]?"
+    u"([0-9A-Za-z가-힣一-鿿\u30a0-\u30ff\u30fb·.'\\-]{1,40}?)[ \u3000]?"
     u"(?:(?:ほか|ら|等)[ \u3000]?)?"
-    u"([（(](?:19|20)\\d{2}[a-z]?[）)])")
+    u"([（(](?:19|20)\\d{2}[a-z]?"
+    u"(?:[ \u3000]*[,，、][ \u3000]*(?:[a-z]|(?:19|20)\\d{2}[a-z]?))*[）)])")
 YEAR_SEG = re.compile(r"(?<![\d\-–—])(?:19|20)\d{2}[a-z]?(?![年月日度\d\-])")
 # 括注内作者/年份分隔: 半角逗号、全角逗号(，)、日文顿号(、)
 SEG_SEP = re.compile(u"[,，、]")
@@ -77,10 +78,10 @@ SUP_ANY = re.compile(
     u"(?<![\\d])"
     u"(?:"
     u"<sup[^>]{0,40}>[ \\u3000]*[\\(（]?[ \\u3000]*"
-    u"(?P<s_html>[0-9０-９][0-9０-９,，、\\-\u2013~\uff5e \\u3000]*?)"
+    u"(?P<s_html>[0-9０-９][0-9０-９,，、\\-\u2013~\uff5e \\u3000\\)）]*?)"
     u"[ \\u3000]*[\\)）]?[ \\u3000]*</sup>"
     u"|\\$?[ \\u3000]*\\^[ \\u3000]*\\{[ \\u3000]*\\(?[ \\u3000]*"
-    u"(?P<s_tex>[0-9０-９][0-9０-９,，、\\-\u2013~\uff5e \\u3000]*?)"
+    u"(?P<s_tex>[0-9０-９][0-9０-９,，、\\-\u2013~\uff5e \\u3000\\)）]*?)"
     u"[ \\u3000]*\\)?[ \\u3000]*\\}[ \\u3000]*\\$?"
     u"|(?P<s_uni>[⁰¹²³⁴⁵⁶⁷⁸⁹]+)"
     u")")
@@ -89,6 +90,24 @@ _SUP_UNI = dict(zip(u"⁰¹²³⁴⁵⁶⁷⁸⁹", u"0123456789"))
 # 带圈数字 ①=1 … ⑨=9、⑩=10（显式写，不能用 zip 对齐：① 不是 0）
 _SUP_CIRCLED = {u"①": u"1", u"②": u"2", u"③": u"3", u"④": u"4", u"⑤": u"5",
                 u"⑥": u"6", u"⑦": u"7", u"⑧": u"8", u"⑨": u"9", u"⑩": u"10"}
+
+
+_HTML_SUP = re.compile(r"</?sup[^>]{0,40}>", re.I)
+
+
+_UNI_TO_DIGIT = dict(list(zip(u"⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")) +
+                     list(zip(u"①②③④⑤⑥⑦⑧⑨⑩", ["1", "2", "3", "4", "5",
+                                                 "6", "7", "8", "9", "10"])))
+
+
+def _clean_cite_text(s):
+    """引文原文去掉 <sup> 标签外壳，并把 Unicode 上标/带圈数字归一成 ASCII。
+
+    值级口径按 citation_text 里的数字比，'¹' 若不归一就会被判成"这条引文没抓到"
+    （00383 的 gold `^{(1)}` vs pred `¹` 实证）。
+    """
+    t = _HTML_SUP.sub("", s or "").strip()
+    return u"".join(_UNI_TO_DIGIT.get(c, c) for c in t)
 
 
 def _sup_nums(m):
@@ -108,14 +127,14 @@ def _sup_nums(m):
 
 
 def _sup_unit_guard(m):
-    """Unicode 上标紧跟在 ASCII 字母/数字之后时不收：km² / m³ / 10⁵。
+    """上标紧跟在 ASCII 字母/数字之后时不收：km² / m³ / 10⁵ / m<sup>3</sup>。
     汉字（cm³ 之外的日文）、假名之后的上标不做此限制。"""
-    if not m.groupdict().get("s_uni"):
-        return True
     if m.start() == 0:
         return True
     prev = m.string[m.start() - 1]
-    return not (prev.isascii() and (prev.isalpha() or prev.isdigit()))
+    if prev.isascii() and (prev.isalpha() or prev.isdigit()):
+        return False
+    return True
 
 
 # ===========================================================================
@@ -177,7 +196,8 @@ _FIG_TAB = re.compile(u"(?:図|表|式|写真|付表|付図|Photo|Fig|Tab|Table|
 
 # 2026-12-01[JP-CITE-BLOCK] 公式句里的上标是数学指数(x^{2}/\frac 等), 不是引文 ——
 # 00945 抽检实证: `$$ \frac{\partial u_{i}}{\partial x_{i}}=0 $$` 里的 ^{2} 被当成引文。
-_MATH_SENT = re.compile(r"\\(?:frac|partial|sum|int|sqrt|left|right|mathrm|cdot)|\\$\\$")
+_MATH_SENT = re.compile(r"\\(?:frac|partial|sum|int|sqrt|left|right|mathrm|cdot|big|Big|chi|"
+                         r"lambda|sigma|alpha|beta|gamma|times|leq|geq|approx)|\\$\\$")
 
 
 def _author_block(t, n_sup_blk, n_bare_blk=0, sig=False):
@@ -273,11 +293,13 @@ def _author_ok(s):
     t = _strip_etal(s)
     if _NOT_AUTHOR.match(t.strip()):
         return False
-    core = re.sub(u"[^0-9A-Za-z가-힣一-鿿]", "", t).strip(".")
+    core = re.sub(u"[^0-9A-Za-z가-힣一-鿿\u30a0-\u30ff]", "", t).strip(".")
     if not core or _ABBREV.match(core):
         return False
     if re.search(u"[가-힣一-鿿]", core):
         return True
+    if re.search(u"[\u30a0-\u30ff]", core):
+        return True          # 片假名姓氏（デュレット/スミス）最少 2 字
     return len(core) >= 2
 
 
@@ -314,10 +336,10 @@ def _paren_cite(inner):
 def _narr_name_ok(name):
     """叙述式名字段: 汉字/韩文/拉丁; 单个汉字(日文姓氏「堤ほか」)成立,
     单个韩文虚词('는'/'과')仍出局; 纯拉丁至少 2 字母。"""
-    core = re.sub(u"[^0-9A-Za-z가-힣一-鿿]", "", _strip_etal(name))
+    core = re.sub(u"[^0-9A-Za-z가-힣一-鿿\u30a0-\u30ff]", "", _strip_etal(name))
     if not core or _ABBREV.match(core):
         return False
-    if re.search(u"[一-鿿]", core):
+    if re.search(u"[一-鿿\u30a0-\u30ff]", core):
         return True
     return len(core) >= 2
 
@@ -466,7 +488,18 @@ def _split_units(text):
             continue
         segs.append((part[start:], start, len(part)))
         out.extend((t, a + s, a + e) for t, s, e in segs)
-    return out
+    # 「（町田；1962）」：分号在这里是作者-年份分隔，不是多引分隔。把「只含年份」的
+    # 单元并回前一个单元（前一个不含年份时），否则两半都判不成引文（02254 实证）。
+    merged = []
+    for text, a, b in out:
+        if merged and YEAR_SEG.search(text) and not re.search(
+                u"[^\d\s\-–~〜,，、；;]", YEAR_SEG.sub("", text)):
+            ptext, pa, pb = merged[-1]
+            if not YEAR_SEG.search(ptext):
+                merged[-1] = (ptext + "；" + text, pa, b)
+                continue
+        merged.append((text, a, b))
+    return merged
 
 
 def _paren_hits(sent):
@@ -478,7 +511,9 @@ def _paren_hits(sent):
             stack.append((i, ch))
         elif ch in _CLOSE_PAREN and stack:
             start, opener = stack.pop()
-            if ch != _OPEN_PAREN[opener]:
+            # OCR 常把「（… ）」写成「（… )」，混用括号按同一对处理（01511 实证：
+            # 严格配对会让整串四组作者-年份引文一起丢失）
+            if ch != _OPEN_PAREN[opener] and not (opener in u"（(" and ch in u"）)"):
                 continue
             if stack:
                 continue
@@ -577,9 +612,10 @@ def cspan_doc(doc, out_root):
         return None
     meta = json.load(io.open(meta_fp, encoding="utf-8"))
     refs = meta.get("references") or []
-    if not refs:
-        print("== cspan %s == 无 references[], 跳过(对号无目标)" % doc)
-        return None
+    # 2026-12-02[T-20261202-JP-CITE-SPAN] 无文献表不再整篇跳过：作者-年份/括注形态
+    # 不依赖对号（linked_refs 为空，confidence=unlinked），而这类篇的正文引文照样存在
+    # （00043 的「（山田，1988）」）。数字式/上标仍有闸门（无 max_num 不开），不会灌噪声。
+    refs_less = not refs
     pages = sorted(int(re.match(r"page_(\d+)\.json$", f).group(1))
                    for f in os.listdir(udir) if re.match(r"page_\d+\.json$", f))
     pdata = {p: json.load(io.open(os.path.join(udir, "page_%d.json" % p), encoding="utf-8"))
@@ -632,7 +668,14 @@ def cspan_doc(doc, out_root):
     # 的正文上标全是 1~2 条, 全被压成双空。文献表无编号(max_num=0)时不开: 对号无目标。
     # 2026-12-01[JP-CITE-SUP] 守卫分两档：原 strict 形态沿用 max_num>=1（**不许回退**），
     # 新增 5 形态额外要求 num_tail_ok（文末编号条目 >=3）。
-    sup_on = not n_fn and bool(ridx.max_num) and bool(n_sup_strict)
+    # 2026-12-02[T-20261202-JP-CITE-SPAN] 闸门从 strict 放宽到 any：MinerU 的正文上标
+    # 主力形态是 HTML `<sup>1)</sup>`（00011 实证 15 处），只按 `^{n}` 计会把它整篇判成
+    # 「无上标」。max_num>=1 与 n_fn==0 两道仍在，产物侧改用 SUP_ANY。
+    # 作者-年份体的文献表没有编号（max_num=0），但正文仍用 <sup>1)</sup> 标脚注式引文；
+    # 这种篇只要「有文献表 + 无脚注编号体系」就开上标闸，编号上限交给 _FIG_TAB 与署名块守卫。
+    # 无文献表的篇不再整篇跳过（作者-年份形态不依赖对号），但上标仍要求有文献表：
+    # 完全没有文献表的篇里 <sup>n</sup> 多半是作者/机构序号，灌进来就是脏 span。
+    sup_on = not n_fn and bool(n_sup) and (bool(ridx.max_num) or bool(refs))
     # 2026-12-01[JP-CITE-BLOCK] 方括号型同理单独开闸: `[n]` 是明确引文标记(不像日文
     # 「N)」会与「手順 1) 2)」列举混淆), 29 篇双空篇的正文只有 1~2 条 `[n]`, 同样被
     # 「候选 >=3」压掉。条件与 sup_on 同构: 有候选 + 无脚注候选 + 文献表有编号。
@@ -650,12 +693,38 @@ def cspan_doc(doc, out_root):
         extended=True 才启用六形态 SUP_ANY、裸编号/[注N] 与三道守卫。
         走不走扩展路径**只看本次严格路径的产物是否为空**，不读 metadata 历史。"""
         new_on = extended and num_tail_ok
-        sup_use = SUP_ANY if extended else SUP_STRICT
+        # 上标形态一律用 SUP_ANY：HTML <sup> / $^{n}$ / Unicode 上标是同一个语义；
+        # 只在 extended 时启用会让「已经抽到 1 条 ^{n}」的篇整篇丢掉 <sup> 引文。
+        sup_use = SUP_ANY
         out = []
         for p, u, t, n_sup_any, n_bare_blk, n_sup_str in blocks:
             author_blk = (_author_block(t, n_sup_any, n_bare_blk, True) if extended
                           else _author_block(t, n_sup_str, 0, False))
+            # 2026-12-02[T-20261202-JP-CITE-SPAN] 署名头守卫：块首句常是
+            # 「Nao Konagai,<sup>1,2</sup> MD, …」「波戸岡俊三¹・森 正一¹・…」
+            # 这类作者行，后面紧跟正文/要旨，含「。」使 _author_block 整块判否 → 上标被当引文
+            # （00623 一次灌 39 条、00930 20 条、00658 9 条实证）。这里按**块首句**单独判：
+            # 首句内有 ≥2 个编号标记且带逗号/中点 → 判为署名行，跳过该句。
+            _head = t
+            for _sep in (u"。", u"．"):
+                _i = t.find(_sep)
+                if _i >= 0:
+                    _head = t[:_i]
+            _n_head = len(SUP_ANY.findall(_head)) + len(BARE_NUM.findall(_head))
+            _author_head = (_n_head >= 2 and bool(re.search(u"[,，、・]", _head))) or _n_head >= 3
+            # 机构清单：块里出现邮编/「大学・研究所・会社」且很短 → 编号是机构序号
+            _affil_blk = (len(t) <= 300 and (
+                bool(re.search(u"〒", t)) or
+                bool(re.match(u"^[\s\d]{0,3}\d[\s]*[\)）.．][\s\S]{0,80}"
+                              u"(?:大学|大学院|研究所|研究センター|株式会社|会社)", t)) or
+                bool(re.search(u"(?:Tel|TEL|E-mail|e-mail)[:：]?\s*[\d\w]", t))))
             for sent in _sentences(t):
+                _sent_in_head = _author_head and t.startswith(sent)
+                if _author_head and not _sent_in_head and sent.strip() and sent.strip() in _head:
+                    continue   # 署名头首句（含句读被切开时）
+                # 署名头很短（一行作者+机构）；首句若长于 200 字，说明句读没切开或
+                # 首句本身就是正文，不能整段当署名头（否则一次吃掉整页引文）
+                _head_len = len(_head) if (_sent_in_head and len(_head) <= 200) else 0
                 # 公式句整句跳过: 里面的 ^{n} 是数学指数, 不是引文(见 _MATH_SENT)
                 math_sent = bool(_MATH_SENT.search(sent))
                 hits = []
@@ -679,6 +748,8 @@ def cspan_doc(doc, out_root):
                 # 判据见 _is_enumeration（从 1 连续 + 每项后接分隔符）；真实引文簇
                 # （`もの21)の他`、`<sup>1）2）3）</sup>`）保留。行首裸编号是清单项符号
                 # （「1) 目的」），一律不收。
+                if extended and _affil_blk:
+                    hits = [h for h in hits if h[2] not in ("bare", "superscript")]
                 if extended:
                     bars = [h for h in hits if h[2] == "bare"]
                     if _is_enumeration(sent, bars):
@@ -693,6 +764,8 @@ def cspan_doc(doc, out_root):
                 hits.sort(key=lambda x: x[0])
                 last_end = -1
                 for s0, e0, kind, m in hits:
+                    if _head_len and s0 < _head_len:
+                        continue   # 署名头区域内的编号（作者/机构上标）不是引文
                     previous_end = last_end
                     if s0 < last_end:
                         continue   # 重叠去重(取先出现者)
@@ -732,7 +805,7 @@ def cspan_doc(doc, out_root):
                         if kind == "superscript" and author_blk:
                             continue   # 作者机构上标, 不是引文(见 _ORG_TXT)
                         if not ridx.max_num:
-                            continue   # 文献表无编号 → 数字/上标无可对号目标(不出 unlinked 噪声)
+                            continue   # 文献表无编号 → 数字/上标无可对号目标
                         if kind == "superscript":
                             # SUP_ANY 有命名组(s_html/s_tex/s_uni)；严格路径走 SUP_STRICT，
                             # 只有 group(1)，必须直接取数字（用 _sup_nums 会因无命名组返回 []）。
@@ -754,7 +827,9 @@ def cspan_doc(doc, out_root):
                                 if ds < 0:
                                     continue
                                 n0 = ni
-                                if ridx.max_num and n0 > ridx.max_num:
+                                # 上标是明确引文标记，不受文献表编号上限约束（文献表常抽缺条目）；
+                                # 裸编号歧义大，仍按上限挡。
+                                if ridx.max_num and n0 > ridx.max_num and kind != "superscript":
                                     continue
                                 year, authors = None, None
                                 best, ncand = ridx.link_num(n0, p + 1)
@@ -763,7 +838,8 @@ def cspan_doc(doc, out_root):
                                 out.append({
                                     "page": p + 1, "uid": u["uid"], "kind": kind,
                                     "sentence": sent, "raw": sent,
-                                    "citation_text": sent[s_off:e_off], "offset": [s_off, e_off],
+                                    "citation_text": _clean_cite_text(sent[s_off:e_off]),
+                                    "offset": [s_off, e_off],
                                     "authors": authors, "year": year,
                                     "linked_refs": ([{"index": best["index"], "num": best["num"],
                                                       "uid": best["uid"]}] if best else []),
@@ -773,15 +849,16 @@ def cspan_doc(doc, out_root):
                         n0 = int(nums[0]) if nums else None
                         if n0 is None:
                             continue
-                        if ridx.max_num and n0 > ridx.max_num:
-                            continue   # 超文献表编号上限
+                        if ridx.max_num and n0 > ridx.max_num and kind != "superscript":
+                            continue   # 超文献表编号上限（裸编号/方括号适用）
                         year, authors = None, None
                         best, ncand = ridx.link_num(n0, p + 1)
                         conf = "exact" if best else "unlinked"
                     out.append({
                         "page": p + 1, "uid": u["uid"], "kind": kind,
                         "sentence": sent, "raw": sent,
-                        "citation_text": sent[s0:e0], "offset": [s0, e0],
+                        "citation_text": _clean_cite_text(sent[s0:e0]),
+                        "offset": [s0, e0],
                         "authors": authors, "year": year,
                         "linked_refs": ([{"index": best["index"], "num": best["num"],
                                           "uid": best["uid"]}] if best else []),
@@ -790,9 +867,19 @@ def cspan_doc(doc, out_root):
         return out
 
     spans = _extract(False)
-    if not spans and num_tail_ok:
-        # 严格路径为空 → 从零跑扩展路径（判据只看本次产物，与历史 metadata 无关）
-        spans = _extract(True)
+    if num_tail_ok:
+        # 2026-12-02[T-20261202-JP-CITE-SPAN] 由「严格路径为空才跑扩展」改为**并集**：
+        # 上标放宽后很多篇不再为空，若仍用替换逻辑，裸编号/文献N) 那批会整批消失
+        # （实测 span 5428→2973）。并集按 (page,uid,offset) 去重，严格路径优先，
+        # 因此老 span 一条不动，只增不减。
+        seen = {(x["page"], x["uid"], tuple(x["offset"])) for x in spans}
+        for x in _extract(True):
+            k = (x["page"], x["uid"], tuple(x["offset"]))
+            if k in seen:
+                continue
+            seen.add(k)
+            spans.append(x)
+        spans.sort(key=lambda x: (x["page"], x["offset"][0]))
 
     meta["citation_spans"] = spans
     meta["generated"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")

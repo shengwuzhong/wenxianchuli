@@ -1,12 +1,12 @@
 {
  "doc": "00170_arfe_56_3_56_124",
  "ws": "main",
- "frozen_at": "2026-12-02 13:54",
+ "frozen_at": "2026-12-02 14:16",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-ENT-FP: AMED 曾误命中 named 的子串, 词边界修复后为空",
+ "note": "T-20261202-JP-CITE-SPAN: cspan 上标形态放宽(HTML sup/串联多引)+普通式补片假名/混用括号, span 增量; 00170 去掉 0/1 号作者上标",
  "metadata": {
   "doc": "00170_arfe_56_3_56_124",
-  "generated": "2026-12-02T05:53:47.703981+00:00",
+  "generated": "2026-12-02T06:16:17.628136+00:00",
   "references": [
    {
     "num": 1,
@@ -1710,46 +1710,6 @@
    },
    {
     "page": 3,
-    "uid": "u2_7",
-    "kind": "superscript",
-    "sentence": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
-    "raw": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
-    "citation_text": "^{0}",
-    "offset": [
-     8,
-     12
-    ],
-    "authors": null,
-    "year": null,
-    "linked_refs": [],
-    "n_candidates": 0,
-    "confidence": "unlinked"
-   },
-   {
-    "page": 3,
-    "uid": "u2_7",
-    "kind": "superscript",
-    "sentence": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
-    "raw": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
-    "citation_text": "^{1}",
-    "offset": [
-     19,
-     23
-    ],
-    "authors": null,
-    "year": null,
-    "linked_refs": [
-     {
-      "index": 0,
-      "num": 1,
-      "uid": "u6_12"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 3,
     "uid": "u2_9",
     "kind": "parenthetical",
     "sentence": "Thus, the differences in the outcomes of GI and non-GI participation groups can be estimated (Caliendo and Kopeinig, 2008).",
@@ -1886,8 +1846,8 @@
   ],
   "keywords_source": "auto",
   "citation_resolve": {
-   "total": 25,
-   "unresolved": 1,
+   "total": 23,
+   "unresolved": 0,
    "ambiguous": 0
   },
   "affiliations_normalized": [
@@ -1898,7 +1858,6 @@
   "is_single_article": true,
   "quality_flags": [
    "authors_from_raw",
-   "citations_unresolved",
    "references_incomplete"
   ],
   "quality": {
@@ -1907,7 +1866,6 @@
    "is_single_article": true,
    "flags": [
     "authors_from_raw",
-    "citations_unresolved",
     "references_incomplete"
    ],
    "checked": true
