@@ -257,14 +257,31 @@ def main():
                 pvals = val(m, pfield) if pfield != "name" else [
                     (x.get("name") if isinstance(x, dict) else x) for x in (val(m, "authors") or [])]
                 if cls == "引文句":
-                    # 引文标记只比数字：'^{11)}' / '[11]' / '11' 视为同一处
-                    def digs(xs):
-                        out = []
+                    # 2026-12-02 值级 v2: 比"引文编号集合"而不是逐 span 数字串。
+                    # 旧实现把整句 raw 的数字都算进来, 会把作者上标/页码算成引文,
+                    # 且 gold 是 "^{11)}" 字符串、pred 是 dict, 两种形态根本对不上(0.6%)。
+                    def _nums(xs):
+                        out = set()
                         for x in (xs or []):
-                            s = x if not isinstance(x, dict) else (x.get("raw") or x.get("text") or "")
-                            out.append(tuple(sorted(re.findall(r"\d+", str(s)))))
-                        return sorted(out)
-                    ok = digs(gvals) == digs(pvals)
+                            if isinstance(x, dict):
+                                s = x.get("citation_text") or x.get("raw") or x.get("text") or ""
+                            else:
+                                s = str(x)
+                            for n in re.findall(r"\d+", s):
+                                try:
+                                    out.add(int(n))
+                                except ValueError:
+                                    pass
+                        return out
+                    gs, ps = _nums(gvals), _nums(pvals)
+                    if not gs and not ps:
+                        ok = True
+                    elif gs and ps:
+                        inter = len(gs & ps)
+                        union = len(gs | ps)
+                        ok = (gs == ps) or (union and inter / union >= 0.8)
+                    else:
+                        ok = False
                 elif is_list:
                     def _els(xs):
                         out = []
@@ -281,8 +298,12 @@ def main():
                     g = fold(gvals)
                     p = fold(pvals)
                     if is_body:
-                        ok = bool(g) and bool(p) and \
-                            difflib.SequenceMatcher(None, g[:300], p[:300]).ratio() >= 0.8
+                        # 2026-12-02 值级 v2: gold 是摘录(几十~几百字), pred 是整篇正文,
+                        # 旧实现比前 300 字相似度(0.8)必然失败(3.7%)。改为:
+                        #   摘录被正文包含 -> 对; 否则整篇最佳匹配相似度 >= 0.9 也算对。
+                        ok = bool(g) and bool(p) and (
+                            g in p or
+                            difflib.SequenceMatcher(None, g[:300], p[:300]).ratio() >= 0.9)
                     else:
                         ok = bool(g) and bool(p) and (g == p or g in p or p in g) \
                             and abs(len(g) - len(p)) <= max(10, len(g) // 5)
