@@ -31,10 +31,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261202-JP-DATASET-RECALL",
- "notes": "eval16_report: 数据集 P=78.7% R=52.9% F1=63.2%(33 FN + 10 FP); 归因 23 规则未选中 / 6 OCR未读 / 4 部分缺失\n2026-12-02 08:55 Integrator 复审 request_changes: R64.3<70; golden 红已由 Integrator 重冻结修复。二轮继续。",
+ "notes": "eval16_report: 数据集 P=78.7% R=52.9% F1=63.2%(33 FN + 10 FP); 归因 23 规则未选中 / 6 OCR未读 / 4 部分缺失\n2026-12-02 08:55 Integrator 复审 request_changes: R64.3<70; golden 红已由 Integrator 重冻结修复。二轮继续。\n2026-12-02 10:02 复审 approve(R75.7/P82.8); handoff 未更新与 42_103 误报转 HYGIENE。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "review",
+ "status": "done",
  "title": "数据集 recall 52.9% -> >=70%: 33 篇数据集未提名",
- "updated_at": "2026-12-02T01:50:07+00:00"
+ "updated_at": "2026-12-02T10:02:00+08:00"
 }

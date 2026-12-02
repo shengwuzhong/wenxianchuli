@@ -1,0 +1,43 @@
+{
+ "id": "T-20261202-JP-HYGIENE",
+ "title": "三件 ROI 收口: 补 3 份 RESTORE.md + 42_103 数据集误报 + 2 篇期刊残留 + DATASET handoff 更新",
+ "priority": "P2",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [],
+ "allowed_files": [
+  "coordination/backups/T-20261202-JP-JOURNAL-FP/",
+  "coordination/backups/T-20261202-JP-ABS-PRECISION/",
+  "coordination/backups/T-20261202-JP-DATASET-RECALL/",
+  "coordination/tasks/T-20261202-JP-DATASET-RECALL/",
+  "coordination/tasks/T-20261202-JP-HYGIENE/",
+  "coordination/audit/",
+  "golden/main/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261202-JP-HYGIENE",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "三个备份目录各补 RESTORE.md: 可执行恢复命令 + 恢复后需重跑哪些阶段 + MANIFEST 篇数口径",
+  "42_103『登録施設令和5年年報』: 给出是 TP 的证据, 或按 §5.1 从 out/ 与 golden 同时移除(备份+审计), 不得两边不一致",
+  "00043_geosocabst_2005_0_2005_222_2 / 00889_thpt_22_0_22_0_28: 确认是否 stale GUI 写入, 清空并打 journal_proceedings; 确认 GUI 已于 09:59 重启(新进程 19508)",
+  "DATASET handoff 更新到二轮口径(R75.7/P82.8 + 33 FN 归因)",
+  "golden 15/15; unittest 全绿"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-02T10:02:00+08:00",
+ "updated_at": "2026-12-02T10:02:00+08:00",
+ "notes": "来源: Integrator 对 JOURNAL/ABS/DATASET 三件的事后复审。均为收口项, 不动抽取规则。"
+}

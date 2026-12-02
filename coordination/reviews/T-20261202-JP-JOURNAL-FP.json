@@ -1,0 +1,19 @@
+{
+ "task": "T-20261202-JP-JOURNAL-FP",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "review_round": 2,
+ "review_type": "事后复审(该卡合并前无 review 记录)",
+ "verified": {
+  "eval16": "独立重跑: 期刊 P 91.8 / R 97.7 (TP213/FP19/FN5), 对齐后基线 74.0% 已拉回",
+  "gold": "37 篇同形态改判 A, gold 正例 255->218; eval16_gold 已重建",
+  "golden": "golden 15/15 (本机实跑)",
+  "tests": "476 OK(33 skip, 自报); merge_check 新 golden 闸门已生效"
+ },
+ "conditions": [
+  "并发写者: 09:07-09:13 GUI 批次(GUI 进程 2026-12-01 17:31 启动, 加载的是改码前模块)把 16 篇 gold-A 的刊名回填成会议录名, 已二次清理; 根因是长驻进程未重启 —— Integrator 已于 09:59 重启 GUI",
+  "2 篇残留: 00043_geosocabst_2005_0_2005_222_2 / 00889_thpt_22_0_22_0_28 仍为 jstage_code 会议录名, 需确认是否 stale 写入并清理",
+  "备份目录缺 RESTORE.md(只有 MANIFEST)"
+ ],
+ "notes": "路线 A 落地有效: gold 先对齐(FP 75 -> 19), 再靠抽取闸门和 503 篇回刷把 precision 拉回 91.8。并发写者问题如实披露且已清理, 但违反 §5.1 单写者, 记为过程缺陷。"
+}

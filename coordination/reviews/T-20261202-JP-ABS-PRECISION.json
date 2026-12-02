@@ -1,0 +1,19 @@
+{
+ "task": "T-20261202-JP-ABS-PRECISION",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "review_round": 2,
+ "review_type": "事后复审(该卡合并前无 review 记录)",
+ "verified": {
+  "eval16": "独立重跑: 摘要 P 86.3 / R 55.0 (TP120/FP19/FN98), precision 达标",
+  "coverage": "abstract 单字段 45.3%, abstract_en 54.8%, abstract∪abstract_en 71.3% (分母 2501)",
+  "golden": "golden 15/15 (本机实跑)",
+  "basis": "576 篇清空均写 metadata_audit.abstract.basis; 20 篇抽检 FP 0"
+ },
+ "acceptance_amendment": "原验收『abstract 非空率 >=56.2%』在要求日/英分离后已不适用: 只统计 abstract 单字段会把仅英文摘要的篇记为缺失。现改为『abstract ∪ abstract_en >=56.2%』(实测 71.3%, 且高于旧 66.2%)。单字段 45.3% 属分离后的预期结构变化, 不是丢摘要。",
+ "conditions": [
+  "代价需知悉: 摘要 recall 67.4%->55.0%, F1 70.3%->67.2%, 16 类宏 F1 -0.6pp(88.7->88.1)",
+  "备份目录缺 RESTORE.md"
+ ],
+ "notes": "路线 A(精度优先)达成: 无结构证据不写摘要, P 86.3; 清空均有 basis 且抽样 0 假阳性。覆盖率按并集口径达标。"
+}

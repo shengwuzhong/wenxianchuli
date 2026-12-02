@@ -35,10 +35,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261202-JP-JOURNAL-FP",
- "notes": "eval16_report: 期刊 P=86.8% R=98.0% F1=92.1%(38 FP); JSTAGE 抽检 91.7% 正确, 但 295 篇 gold 里仍有 38 篇误填, 需按刊代码/别名逐条查\n2026-12-02 08:55 人类裁决路线 A(予稿集/大会要旨集不算刊名): 先对齐 gold 口径, 再让抽取侧不把这些名写入 journal。二轮验收见 acceptance。",
+ "notes": "eval16_report: 期刊 P=86.8% R=98.0% F1=92.1%(38 FP); JSTAGE 抽检 91.7% 正确, 但 295 篇 gold 里仍有 38 篇误填, 需按刊代码/别名逐条查\n2026-12-02 08:55 人类裁决路线 A(予稿集/大会要旨集不算刊名): 先对齐 gold 口径, 再让抽取侧不把这些名写入 journal。二轮验收见 acceptance。\n2026-12-02 10:02 复审 approve(P91.8/R97.7); 并发写者与 2 篇残留转 HYGIENE 收口。",
  "owner": "workbuddy",
  "priority": "P2",
- "status": "review",
+ "status": "done",
  "title": "期刊 precision 86.8% -> >=93%: 38 篇填了原文没有的刊名",
- "updated_at": "2026-12-02T01:18:11+00:00"
+ "updated_at": "2026-12-02T10:02:00+08:00"
 }
