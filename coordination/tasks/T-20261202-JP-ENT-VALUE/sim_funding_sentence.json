@@ -1,0 +1,913 @@
+[
+ {
+  "doc": "00006_jasvet_33_1_33_17",
+  "ok": true,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "本研究の一部は JPSP 科研費 16K01054 の助成を受けた。"
+  ],
+  "pred": [
+   "本研究の一部は JPSP 科研費 16K01054 の助成を受けた。"
+  ]
+ },
+ {
+  "doc": "00026_ieejpes_132_4_132_4_309",
+  "ok": true,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "なお,本研究の一部は,パワーアカデミーからの特別推進研究の助成を受けてなされたものである。"
+  ],
+  "pred": [
+   "なお，本研究の一部は，パワーアカデミーからの特別推進研究の助成を受けてなされたものである。"
+  ]
+ },
+ {
+  "doc": "00049_jsoft_28_6_28_952",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228"
+  ],
+  "pred": [
+   "本研究は JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228 の助成を受けたものです."
+  ]
+ },
+ {
+  "doc": "00054_analsci_20_3_20_3_575",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+  ],
+  "pred": [
+   "This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Culture, Sports,"
+  ]
+ },
+ {
+  "doc": "00067_shogakushodoshi_2024_34_2024_1",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "令和四年度書学書道史学会研究促進助成金"
+  ],
+  "pred": [
+   "本研究は、令和四年度書学書道史学会研究促進助成金の交付を受けてなった。"
+  ]
+ },
+ {
+  "doc": "00099_japannctam_66_0_66_157",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "JSPS 科研費 JP20K04351"
+  ],
+  "pred": [
+   "本研究は JSPS 科研費 JP20K04351 の助成を受けたものです．ここに記して謝意を表します"
+  ]
+ },
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "JSPS 科研費 20K12927"
+  ],
+  "pred": [
+   "本稿は JSPS 科研費 20K12927 の助成を受けたものである．また，本稿の執筆に関わる調査では，石井進氏，早見慎司氏よりご支援を頂いた．この場を借りて厚く御礼申し上げたい．\n1）まんだらけ編集部編『THE ART OF 新書判コミックス 別巻1 朝日ソノラマ 初期サンコミックス編』，まんだらけ出版部，2008年，97頁."
+  ]
+ },
+ {
+  "doc": "00139_analsci_32_1_32_79",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS)"
+  ],
+  "pred": [
+   "This work was supported by a Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS)."
+  ]
+ },
+ {
+  "doc": "00182_vconf_2022_0_2022_108",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "国立研究開発法人科学技術復興機構によるジュニアドクター育成塾"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00198_jhej_70_2_70_68",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "愛知淑徳大学研究助成"
+  ],
+  "pred": [
+   "本研究のESRによるラジカル捕捉活性の測定にご協力して頂きました長田亜梨沙氏に深謝いたします．また，本研究を遂行するにあたり，サンプルを提供して頂きました上森米穀店の鳥越弘嗣氏に深謝いたします\n本研究は愛知淑徳大学研究助成を受けたものである"
+  ]
+ },
+ {
+  "doc": "00201_matertrans_53_7_53_M2012059",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "Utilization and Sequestration of CO2 by using Industrial Minerals program, KIGAM"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00206_bpb_25_8_25_8_970",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "Ministry of Education, Culture, Sports, Science and Technology, Japan"
+  ],
+  "pred": [
+   "This work was supported in part by grants from the Ministry of Education, Culture, Sports, Science and Technology, Japan."
+  ]
+ },
+ {
+  "doc": "00214_jjrt_66_11_66_11_1485",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "JST 戦略的創造研究推進事業さきがけ"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00492_circj_73_8_73_CJ-08-1146",
+  "ok": false,
+  "n_gold": 3,
+  "n_pred": 1,
+  "gold": [
+   "Grant-in-Aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+   "Japan Arteriosclerosis Prevention Fund",
+   "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan"
+  ],
+  "pred": [
+   "This study was supported in part by a grant-in-aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan, a grant from the Japan Arteriosclerosis Prevention Fund, and a Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan."
+  ]
+ },
+ {
+  "doc": "00516_jjsei_17_1_17_KJ00002152691",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "平成12年度文部科学省科学研究費萌芽的研究 (#12878034 代表者 塚本榮一)"
+  ],
+  "pred": [
+   "本研究は平成12年度文部科学省科学研究費萌芽的研究(#12878034代表者塚本榮一)の補助を受けて行われた."
+  ]
+ },
+ {
+  "doc": "00528_ssi_4_1_4_1",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "明治大学大学院研究調査プログラム"
+  ],
+  "pred": [
+   "なお，本研究は「明治大学大学院研究調査プログラム」による助成を受けました。"
+  ]
+ },
+ {
+  "doc": "00535_irdr_12_4_12_2023.01086",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "This work was supported by a grant from the Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)."
+  ],
+  "pred": [
+   "Funding: This work was supported by a grant from the Young Talent Program from the Shanghai Health Commission (No. 2022YQ058)."
+  ]
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 2,
+  "gold": [
+   "JSPS KAKENHI Grant Numbers JP19K00899"
+  ],
+  "pred": [
+   "The hypotheses of the present experiment were empirically supported because significant differences in recall performance were detected between different conditions of micro-level emotion regarding both per lexical valence (RQ1) and per perceptual valence (RQ2).",
+   "g., Kanazawa & Lafleur, 2019; JSPS KAKENHI Grant Numbers JP19K00899) includes material development for effective electronic vocabulary learning as well as experimental investigations to enrich the New Academic Word List (Browne, Culligan, & Phillips, 2013) with emotional data, sentences, and audio clips."
+  ]
+ },
+ {
+  "doc": "00569_pjsai_JSAI03_0_JSAI03_0_115",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "通信・放送機構の行う通信・放送研究成果展開事業に基づく委託研究"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00856_jscejhe_71_4_71_164",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "日本学術振興会科学研究費補助金基盤研究(B) (課題番号:24310174 研究代表者:鬼倉徳雄)"
+  ],
+  "pred": [
+   "図-14に2010/5/23のダムゲート開放から初めての出水を例に出水期の土砂輸送量の時系列変化を示す．これより，操作がある場合には河床が高い分土砂輸送量のピーク値は高いものの，減水期に入ると急激に土砂輸送量が低減するのに対し，操作がない場合には減水期にも土砂輸送が長時間継続することがわかる．この差の累積が総土砂輸送量の差異に大きく寄与している\n以上より，ダムゲートの常時開放により，干潟での粗粒化の主成分となっている粒径1mm程度の土砂の流出特性が大きく変化する．また，2012年には崩壊土砂の流入もあり，多くの粗粒分土砂が河口に向けて流出したものと思われる\n本研究では荒瀬ダム撤去事業による影響評価のため，特に河口干潟域の粗粒化に着目し，河川から海域に渡る堆積物の調査，土砂供給量の推定を行った．また，この要因の一つとして考えられる2010年からのダムゲートの常時開放による堆積土砂の流出特性の変化について，ダムゲート操作を模擬した1次元河床変動計算により評価した．以下に結論をまとめる\n① ダムゲートの全開操作開始の2010年前後では，ダム堆砂量に大きな増減はない．ダムゲートの操作により，約4000m<sup>3</sup>/sec以下の流量の場合には水位がコントロールされ，操作の有無による水位差が生じていた\n② ダム下流では礫・粗砂などの粗粒分が2012年より増加傾向である．これらは澪筋部に顕著に存在し，礫・粗砂等粗粒分は河道を通じて洪水により輸送されうる\n③ 干潟部の表面約3cm程度においてはそれ以深より礫・粗砂含有率が顕著に高く粗粒化が認められる．出水履歴と含有率の極値を比較し堆積速度を推定すると，表面付近では約1cm/yearである．この堆積速度は掃流砂の供給量推定値から予測した値と概ね一致し，粗粒化が最近2,3年で生じたと推定される\n④ ゲート操作の有無により，特に減水域に掃流力の差が発生することで，細礫・粗砂の流出挙動に変化をもたらしうることを1次元河床変動計算により確認した\n謝辞：本研究は日本学術振興会科学研究費補助金基盤研究（B） （課題番号:24310174研究代表者：鬼倉徳雄）の一部を使用した．熊本県企業局および国土交通省八代河川国道事務所には貴重なデータを提供していただいた現地観測や水質分析には，東京理科大学理工学部水理研究室，福岡大学工学部水圏システム工学研究室学生諸氏に大変お世話になった．ここに記して謝意を表します"
+  ]
+ },
+ {
+  "doc": "00881_ijwss_19_0_19_6",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "National Research Council of Thailand (NRCT)",
+   "Center of Excellence for Innovation in Chemistry (PERCH-CIC)"
+  ],
+  "pred": [
+   "This study was granted by National Research Council of Thailand (NRCT) and Center of Excellence for Innovation in Chemistry (PERCH-CIC)."
+  ]
+ },
+ {
+  "doc": "01197_kobunshi_73_4_73_141",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "科学技術振興機構(JST) さきがけ1細胞プロジェクト"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "01220_pscjspe_2022S_0_2022S_276",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "JSPS 科研費 JP19H02154",
+   "JP20H05886"
+  ],
+  "pred": [
+   "本報告では，欠陥を模擬した散乱物体としてシリカ粒子の位置検出を行い，SP-DLGI で照明パターンの解像度を超える解像度で散乱物体の位置検出ができることを確認した．今後は，実際の欠陥位置検出ができることを確認する\n本研究は JSPS 科研費 JP19H02154, JP20H05886 の助成を受けたものである"
+  ]
+ },
+ {
+  "doc": "01259_todaibusseironshu_8_0_8_2",
+  "ok": true,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "本研究は平成15年度科学研究費補助金による研究成果の一部である。"
+  ],
+  "pred": [
+   "本研究は平成15年度科学研究費補助金による研究成果の一部である。"
+  ]
+ },
+ {
+  "doc": "01274_jsaeronbun_56_5_56_20254606",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 2,
+  "gold": [
+   "本研究はJSPS 科研費 JP22K04437 の助成をうけた"
+  ],
+  "pred": [
+   "実験に協力いただいた被験者各位，2024 年度神奈川大学工学部卒業生の溝口駿輔氏に深甚なる謝意を表す．本研究はJSPS 科研費 JP22K04437 の助成をうけた\n(1) 公害等調整委員会事務局令和 5 年度苦情調査結果報告書(2025)",
+   "(2) 中村他：超低周波音の生理・心理的影響と評価に関する報\n告書，昭和55 年度文部科学省科学研究費「環境科学」特別研究 (1979)\n(3) 環境省大気生活環境室：低周波音問題対応の手引書(2004."
+  ]
+ },
+ {
+  "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 2,
+  "gold": [
+   "厚生省厚生科学研究費補助金(長寿科学総合研究事業)"
+  ],
+  "pred": [
+   "また，システムの開発の一環として，介護を受ける側に立った，高齢者在宅介護支援用ウェアラブルコンピュータ(Fig.2)の開発および介護支援システムの構築を行ってきた[4]。",
+   "本研究は、下記の研究費の補助によるものであるので記して深く感謝する\n厚生省厚生科学研究費補助金（長寿科学総合研究事業）"
+  ]
+ },
+ {
+  "doc": "01281_fms_56_1_56_1_1",
+  "ok": true,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "This study was supported in part by a Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+  ],
+  "pred": [
+   "This study was supported in part by a Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan."
+  ]
+ },
+ {
+  "doc": "01526_jar_24_3_24_3_201",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "文部科学省地球観測システム推進プラン:対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」(研究代表:高村民雄)"
+  ],
+  "pred": [
+   "本研究は文部科学省地球観測システム推進プラン：対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」（研究代表：高村民雄）により実施された。"
+  ]
+ },
+ {
+  "doc": "01536_ihj_62_5_62_21-054",
+  "ok": false,
+  "n_gold": 5,
+  "n_pred": 1,
+  "gold": [
+   "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396)",
+   "Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69)",
+   "Natural Science Foundation of Fujian Province (No. 2015J01531)",
+   "Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015)",
+   "Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)"
+  ],
+  "pred": [
+   "This work was supported by the Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396), the Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69), the Natural Science Foundation of Fujian Province (No. 2015J01531), Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015), and Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)."
+  ]
+ },
+ {
+  "doc": "01550_jjapbot_88_1_88_88_1_10410",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)"
+  ],
+  "pred": [
+   "This study was supported by a Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J."
+  ]
+ },
+ {
+  "doc": "01574_ddt_18_1_18_2023.01102",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "JSPS KAKENHI (grant numbers JP16H05819, JP17K08811, and JP20H03482 to H.T.)"
+  ],
+  "pred": [
+   "Funding: This study was supported by JSPS KAKENHI (grant numbers JP16H05819, JP17K08811, and JP20H03482 to H."
+  ]
+ },
+ {
+  "doc": "01597_koron_64_7_64_7_471",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」",
+   "平成18年度科学研究費補助金(若手研究(B),課題番号18750194)"
+  ],
+  "pred": [
+   "造へと変化したと考えられる．一方，70℃以上では，先に述べたようにPVPhの沈殿が生成した．以上のことを総括すると，室温付近の温度では，PVPh-NDOA間の水素結合が十分強いために棒状の会合体を形成し，50～70℃の範囲ではPVPhを可溶化させるための水素結合が弱くなるために，会合体からのNDOAの離脱が生じるために球状構造へと変化する．さらに高温の70℃以上では，もはや水素結合によりPVPhを会合体内に保持することができず，PVPhが析出する．それゆえ，系内の相互作用のバランスがPVPh-NDOAの会合状態に密接に関連していることがわかる．\n謝 辞 SAXS の実験は SPring-8 利用研究課題(課題番号2006B1024)として行った．また，本研究は，文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」および平成 18 年度科学研究費補助金(若手研究(B)，課題番号18750194)の資金援助を得て行った"
+  ]
+ },
+ {
+  "doc": "01681_jsmemsd_2011_0_2011_35",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 3,
+  "gold": [
+   "科学研究費 (基盤研究 (C) No. 20500142)"
+  ],
+  "pred": [
+   "本研究ではロボットの作業に対し作業者が協調動作によって知識的支援を行い、この支援行動を受けてロボットが学習し進化するシステムの開発を目的とする。",
+   "本研究では, コントローラ内蔵型3軸産業用ロボットとPLCを用いて, 作業者によるロボットへの支援行動の作業情報収集を自動的に行う.",
+   "本研究の一部は科学研究費 (基盤研究 (C) No. 20500142) による."
+  ]
+ },
+ {
+  "doc": "01770_jhbl_98_0_98_1",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "NSF-PEET grant DEB-9521883"
+  ],
+  "pred": [
+   "This work was supported by NSF-PEET grant DEB-9521883, which is acknowledged Evans, A."
+  ]
+ },
+ {
+  "doc": "01827_jschn_33_0_33_33_106",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 5,
+  "gold": [
+   "北海道医療大学看護福祉学部学会の研究助成"
+  ],
+  "pred": [
+   "センターの事業内容は、①妊産婦・乳幼児などの実情を把握すること、②妊娠・出産・子育てに関する各種の相談に応じ、必要な情報提供・助言・保健指導を行うこと、③支援プランを策定すること、④保健医療または福祉の関係機関との連絡調整を行うこと、⑤母子保健事業、⑥子育て支援事業である（厚生労働省，2017）。",
+   "利用者支援事業実施要綱（内閣府，2022）を参照して、センターが実施する利用者支援事業（基本型・特定型・母子保健型）の内容としてあげられていた15項目を示し、知っている項目を選択してもらった。",
+   "助産師がセンターについての知識をよりもっている理由として、助産師国家試験出題基準（厚生労働省，2022）の地域母子保健活動の実際について問う内容にセンターの項目が含まれており、教育を受けて国家資格を取得する過程の中で助産師が知識を習得していること、さらに、助産師は常に妊娠期から育児期の女性やその家族を支援していることが推察される。",
+   "本研究は、北海道医療大学看護福祉学部学会の研究助成を受け実施したものである。",
+   "厚生労働省子ども・子育て支援推進調査研究事業 地域子育て支援拠点事業及び利用者支援事業(基本型)における利用者の個別ニーズの把握・相談対応状況に関する調査研究."
+  ]
+ },
+ {
+  "doc": "01859_jrps_4_1_4_57",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 5,
+  "gold": [
+   "科学研究費助成事業(課題番号:20H03087)"
+  ],
+  "pred": [
+   "本交付金について，農林水産省が実施したアンケート調査では，景観形成・生活環境保全以外（生態系保全を含む）の活動に取り組みにくい理由として，「専門的技術が必要で，どのような取り組みをすればよいかわかりにくい」という回答が，市町村では86%，対象組織では68%と最も多くなっている7）。",
+   "このことから，農林水産省は，非農家など多様な主体の参加が本交付金を活用した活動にさまざまな影響を与えていると述べている⁷)。",
+   "このことから，農林水産省は，非農家など多様な主体の参加が本交付金を活用した活動にさまざまな影響を与えていると述べている7<sup>）</sup>。",
+   "本研究は，科学研究費助成事業（課題番号：20H03087）の成果の一部である。",
+   "また，多面的機能支払交付金 実施状況報告（令和元年度）のデータは農林水産省から提供いただいた。"
+  ]
+ },
+ {
+  "doc": "02084_kaiganrin_22_1_22_1",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "文部科学省科学研究費(B)研究番号 19H02985"
+  ],
+  "pred": [
+   "今後，線状・面状の傷と葉の厚さ，飛砂が葉に衝突する角度，葉の固定・非固定，季節等の要因との関係や，樹種による傷のつきやすさやつきにくさとの関係について，更なる検討が必要と考えられた\n本研究の一部は，文部科学省科学研究費(B)研究番号 19H02985 を使用して遂行した"
+  ]
+ },
+ {
+  "doc": "02096_chikusan_82_2_82_2_147",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "農林水産省,新たな農林水産政策を推進する実用技術開発事業委託事業「低・未利用食品残さの高度利用技術の開発」(課題番号2001)"
+  ],
+  "pred": [
+   "本研究は，農林水産省，新たな農林水産政策を推進する実用技術開発事業委託事業「低・未利用食品残さの高度利用技術の開発」（課題番号2001）の研究費により行われたものであることを記し，謝意を表します。"
+  ]
+ },
+ {
+  "doc": "02118_bbb_74_7_74_100078",
+  "ok": true,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "This study was supported in part by grants from the Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST."
+  ],
+  "pred": [
+   "This study was supported in part by grants from the Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST."
+  ]
+ },
+ {
+  "doc": "02133_nmc_54_1_54_oa2013-0201",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "文部科学省科学研究費補助金(若手研究(B),新学術領域研究)"
+  ],
+  "pred": [
+   "本研究の一部は文部科学省科学研究費補助金（若手研究(B)，新学術領域研究）の支援による．記して謝意を表す．\n(1) Hardeman M."
+  ]
+ },
+ {
+  "doc": "02193_jibs2001_70_2_70_2_105",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+   "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)"
+  ],
+  "pred": [
+   "This study was supported by grants from the Ministry of Education, Science, Sports and Culture of Japan (No. 08406005) and from the Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)."
+  ]
+ },
+ {
+  "doc": "02236_dmj_44_5_44_2025-028",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "JSPS KAKENHI (ID No. 23K09266 and Kao Crescent award to E.H., 21H01753 to Y.T., 22K19609 and 24K12996 to A.Y.)",
+   "JSPS Cooperative Research Program of “NJRC Mater. & Dev.”"
+  ],
+  "pred": [
+   "This study was supported by JSPS KAKENHI (ID No. 23K09266 and Kao Crescent award to E."
+  ]
+ },
+ {
+  "doc": "02284_eaef_9_3_9_201",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "Council of Agriculture of Taiwan under grant no. 90AS-5.1.1-AD-U1 and 91AS-5.1.1-AD-U1"
+  ],
+  "pred": [
+   "This study was sponsored by the Council of Agriculture of Taiwan under grant no. 90AS-5."
+  ]
+ },
+ {
+  "doc": "02296_bpb_44_7_44_b20-00959",
+  "ok": false,
+  "n_gold": 3,
+  "n_pred": 1,
+  "gold": [
+   "National Natural Science Foundation of China (No. 81703662)",
+   "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+   "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)"
+  ],
+  "pred": [
+   "Acknowledgments This study was supported by National Natural Science Foundation of China (No. 81703662), Science and Technology Program of Guangdong Province (No. 2020B121201013) and Key project of Science and Technology of Jiaying University (No. 2017KJZ09)."
+  ]
+ },
+ {
+  "doc": "02329_analsci_30_2_30_257",
+  "ok": false,
+  "n_gold": 5,
+  "n_pred": 1,
+  "gold": [
+   "National Natural Science Foundation of China (No. 21276217)",
+   "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+   "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+   "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+   "Scientific Research Fund of Hunan Provincial Education Department (12C0393)"
+  ],
+  "pred": [
+   "This work was supported by the National Natural Science Foundation of China (No. 21276217), Hunan Provincial Natural Science Foundation of China (13JJ6039), Scientific and Technological Plan Project of Hunan Province (2012FJ4304), United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008) and Scientific Research Fund of Hunan Provincial Education Department (12C0393)."
+  ]
+ },
+ {
+  "doc": "2025_1",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 2,
+  "gold": [
+   "文部科学省研究開発局・国立大学法人京都大学防災研究所「奈良盆地東縁断層帯における重点的な調査観測」(2019~2021年度)"
+  ],
+  "pred": [
+   "そこで本研究ではサブテーマ1の研究の一環として，文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）による群列ボーリングコア試料の花粉分析と放射性炭素年代測定結果を用いて変位基準の年代を検討した．それに加えて本研究ではとくに，通常の地中レーダ探査よりも極めて大きなスタック数を実現することによって，より大深度までのイメージングが期待される地中レーダ探査（以下，「超多重スタック地中レーダ探査」）を追加実施し，群列ボーリングコア間の地層対比の補完と変形構造の推定を試みた．また，文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）で課題として残っていた極浅部地下構造の解明など，一部の探査は通常の地中レーダ探査を実施した．これらにより，帯解断層の活動性と地下極浅部の変形構造を明らかにすることを目指すとともに，活断層調査における超多重スタック地中レーダ探査の有効性について検討した．",
+   "本研究では帯解断層の活動に伴う地下極浅部の変形構造を明らかにすることを目的として，超多重スタック地中レーダ探査を行った．文部科学省研究開発局・国立大学法人京都大学防災研究所（2021）により掘削された群列ボーリングコアの試料分析を行い，探査断面と合わせて変形構造や活動開始時期を検討した．\n地中レーダ探査の可探深度に関して，堤ほか（2023）の地中レーダ探査では深度2 mまでの地下構造を可視化したのに対して，本研究で行った超多重スタック地中レーダ探査では同じ周波数で深度約23 mまでの探査を行うことができ，可探深度が飛躍的に向上した。"
+  ]
+ },
+ {
+  "doc": "29_0_29_91",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "河川環境財団研究助成",
+   "文部科学省気候変動適応技術社会実装プログラム(SI-CAT)"
+  ],
+  "pred": [
+   "jp/home)から気候帯に応じた不栄養化指標(クロロフィル a, 全リン TP，全窒素 TN)の特徴的な貯水池を抽出する．また，これら検討された貯水池の土砂生産量と上流域の土地利用データも分析することで，上流域の土砂生産に係わる負荷特性を明らかにする分析を試みている．なお，土砂生産量に関しては，正確な値が不明であるため，国土交通省が開示した堆砂データを用いた．浚渫等の人為的操作も加わり土砂生産量を示す精緻な値ではないものの，概ねの傾向は把握できるものとして本解析に利用している．本書には，①気候帯に応じた現行までのクロロフィル aの結果，②地域に応じたクロロフィル aと TN/TP 比の関係，③土砂生産とTN,TP の関係を報告する\n現在までの富栄養化の動向を把握するため解析の一環として，気候帯と富栄養化の指標となる関係を図1 のマップに示した．なお，気候帯データとして暫定的にケッペンの気候区分を示している．また，クロロフィル aについては，全期間の観測回数のうちに出現した富栄養化の出現率と平均のクロロフィル aの濃度を示している．全体的な傾向として，温暖湿潤気候(Cfa)を呈する領域地域では富栄養化出現率にばらつきがあり，総じてクロロフィル a濃度の平均値も高い傾向が示されている．特に近畿地方以南の列島で相対的に気温の高い領域では，高い富栄養化出現率，クロロフィル a濃度の平均値も高い結果を示す．その一方で冷帯である貯水池に関しては，富栄養化出現率は著しく低い結果が示されている．ただし，北海道のクロロフィル a濃度の平均値は冷帯の中で相対的に高い値を示している\n3．クロロフィル aの実績結果謝 辞：本研究の一部は，河川環境財団研究助成と文部科学省気候変動適応技術社会実装プログラム(SI-CAT)によって実施された．ここに謝意を示す．\n[1] 梅田信・桑原亮: 将来の環境変化が国内のダム湖水質に与える影響の予測, 土木学会論文集 G(環境), Vol. 71, I_127 ~ I_134, 2015."
+  ]
+ },
+ {
+  "doc": "35_12_35_12_737",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "科学研究費補助金(基盤研究(B)一般)No.18360085"
+  ],
+  "pred": [
+   "本研究は、科学研究費補助金(基盤研究(B)一般)No.18360085の交付を受けて遂行されたものであることを記して、ここに感謝の意を表す。"
+  ]
+ },
+ {
+  "doc": "38_0_38_78",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "科学研究費補助金(高橋卓也代表「社会が支える森林管理を実現する手法開発のための基礎研究」、平成 27~30 年度、課題番号 15H02871)"
+  ],
+  "pred": [
+   "本報告は科学研究費補助金（高橋卓也代表「社会が支える森林管理を実現する手法開発のための基礎研究」、平成 27～30 年度、課題番号 15H02871）による研究成果である。"
+  ]
+ },
+ {
+  "doc": "40_Supplement1_40_Supplement1_103",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "平成15年度中山隼夫科学技術文化財団"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "51_3+4_51_3+4_21",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "Long-Term Research Project in TMIG"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00256_taesj_7_4_7_J07.054",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "電源開発促進対策特別会計法に基づく文部科学省からの委託事業「超臨界CO2ガスタービン発電高速炉の技術開発」(東京工業大学他)"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00310_jsaisigtwo_2021_FIN-027_2021_87",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "JSPS科研費(20K11969)"
+  ],
+  "pred": [
+   "本研究はJSPS科研費(20K11969)の助成により行われました。"
+  ]
+ },
+ {
+  "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "Long-Term Research Project in TMIG"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00383_jjws_90_6_90_415",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 0,
+  "gold": [
+   "SIP(戦略的イノベーション創造プログラム)「溶接部性能保証のためのシミュレーション技術の開発」",
+   "ImPACT(革新的研究開発推進プログラム)「ユビキタス・パワーレーザーによる安全・安心・長寿社会の実現」"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00419_jshwr_17_0_17_0_42",
+  "ok": false,
+  "n_gold": 3,
+  "n_pred": 1,
+  "gold": [
+   "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行)",
+   "平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司)",
+   "平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)"
+  ],
+  "pred": [
+   "【謝辞】本報告の一部は, 平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行), 平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司), 平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)の研究助成によるものである."
+  ]
+ },
+ {
+  "doc": "00629_ajps_9_4_9_317",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "経済産業省の国際共同研究助成事業(NEDO)「歯科用磁性アタッチメントの最適化と国際標準の創成」"
+  ],
+  "pred": [
+   "磁性アタッチメントの概要\n経済産業省の国際共同研究助成事業（NEDO）の一つとして，「歯科用磁性アタッチメントの最適化と国際標準の創成」なるグラントが2005年に採用された。"
+  ]
+ },
+ {
+  "doc": "00697_biophysico_16_0_16_68",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "Basis for Supporting Innovative Drug Discovery and Life Science Research (BINDS) [JP18am0101065] from Japan Agency for Medical Research and Development (AMED)",
+   "Tokyo Interdisciplinary Life Science Consortium"
+  ],
+  "pred": [
+   "This research is partly supported by Basis for Supporting Innovative Drug Discovery and Life Science Research (BINDS) [JP18am0101065] from Japan Agency for Medical Research and Development (AMED) and by Tokyo Interdisciplinary Life Science Consortium."
+  ]
+ },
+ {
+  "doc": "00720_rigaku_40_2_40_KJ00008636894",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "平成 23 年度研究助成報告書"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "00722_jssxmeeting_37_0_37_2",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 4,
+  "gold": [
+   "JSPS KAKENHI Grant Numbers 22K18936, 21K04852",
+   "AMED-CREST Grant Number JP-22gm1310001"
+  ],
+  "pred": [
+   "Therefore, supported by Japan Agency for Medical Research and Development (AMED), since 2021, we have been investigating the practical application of two- to three-dimensional spatial pharmacokinetic analysis of target tissues using tissue transparency and fluorescence imaging techniques, in addition to pharmacokinetic analysis using peripheral blood drug concentrations and tissue samples, as a highly versatile pharmacokinetic analysis technique that can be applied to new modalities.",
+   "This study was supported in part by JSPS KAKENHI Grant Numbers 22K18936, 21K04852 and AMED-CREST Grant Number JP-22gm1310001.",
+   "This research was supported by AMED under Grant Number JP21be0304101, JP21be0304401 and JP21be0304206.",
+   "櫻井 文教\n大阪大学大学院薬学研究科\nFuminori Sakurai\nGraduate School of Pharmaceutical Sciences, Osaka University\n2010-present Associate Professor, Laboratory of Biochemistry and Molecular Biology, Graduate School of Pharmaceutical Sciences, Osaka University\n2014-2016 Program Officer, Grants-in-Aid for Scientific Research, Ministry of Education, Culture, Sports, Science and Technology, Japan\n2010 Visiting Researcher, South Western Medical Center, University of Texas\n2005-2010 Researcher, Laboratory of Gene Transfer and Regulation, National Institute of Biomedical Innovation, Japan\n2003-2005 Researcher, Division of Cellular and Gene Therapy Products, National Institute of Health Sciences, Japan\n2001-2003 Postdoctoral Fellow, Division of Cellular and Gene Therapy Products, National Institute of Health Sciences, Japan SY8-4"
+  ]
+ },
+ {
+  "doc": "00724_fstr_23_2_23_237",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 3,
+  "gold": [
+   "Grant-in-Aid for Challenging Exploratory Research of the Japan Society for the Promotion of Science (S.A.; grant number 26560045)",
+   "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443)"
+  ],
+  "pred": [
+   "*Acknowledgments* This study was carried out as part of a project of The Cereal Science Consortium of the Graduate School of Agriculture, Kyoto University, Gifu University, and the Nissin Seifun Group, Inc. This work was supported by a Grant-in-Aid for Challenging Exploratory Research of the Japan Society for the Promotion of Science (S.",
+   "; grant number 26560045) and by a Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.",
+   "; grant number 14J02443)."
+  ]
+ },
+ {
+  "doc": "00930_ijoms_19_2_19_71",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 2,
+  "gold": [
+   "Grant-in-Aid for Scientific Research(16K11896, 17K12057, 17K12060) from the Japan Society for the Promotion of Science"
+  ],
+  "pred": [
+   "This study was supported in part by a Grant - in - Aid for Scientific Research（16K11896, 17K12057, 17K12060） from the Japan Society for the Promotion of Science.",
+   "Suda H：The Survey of Stable Supply Policy Based on Employment Status of Dental Hygienists and Dental Technicians, Synthetic Research Report of Grant - in - Aid for Scientific Research from Ministry of Health, Labor and Welfare 2019, Tokyo, Japan."
+  ]
+ },
+ {
+  "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "大阪医科薬科大学医学研究支援センター共同研究プロジェクト研究費"
+  ],
+  "pred": [
+   "本研究の一部は、大阪医科薬科大学医学研究支援センター共同研究プロジェクト研究費の支援を受けた。"
+  ]
+ },
+ {
+  "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "農林水産省委託プロジェクト研究「家畜の生涯生産性向上のための育種手法の開発」"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "01045_cookeryscience_43_2_43_57",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "みりん製造企業・化工でんぷん製造企業からの受託研究費"
+  ],
+  "pred": [
+   "*, 14-19\n35) 近角聡信 (1996), 日常の物理事典, p 67, 東京出版\n36) 熊田順一 (1975), ビールの泡, 化学と生物, **13**, 504-509\n37) 近江源太郎 (1997), 食品色彩の心理的効果, *Foods Food Ingredients Journal*, **174**, 37-43\n38) 川染節江 (1991), 食品の色彩嗜好に関する研究, 味の素文化センター助成研究の報告, **1**, 91-95\n39) 今井弥生, 津久井亜紀夫, 西川真理枝, 高野美栄 (1882), 衣・食における色彩嗜好の主成分分析, 東京家政学院紀, **22**, 23-29"
+  ]
+ },
+ {
+  "doc": "01110_apg_69_2_69_201722",
+  "ok": false,
+  "n_gold": 2,
+  "n_pred": 1,
+  "gold": [
+   "the Asahi Glass Foundation (to HT)",
+   "JSPS KAKENHI (grant no. 17H05016 to KS)"
+  ],
+  "pred": [
+   "This work was financially supported by the Asahi Glass Foundation (to HT) and by the JSPS KAKENHI (grant no. 17H05016 to KS)."
+  ]
+ },
+ {
+  "doc": "01345_jjasnaoe_12_0_12_0_43",
+  "ok": true,
+  "n_gold": 1,
+  "n_pred": 1,
+  "gold": [
+   "本研究は2009年に国土交通省から「船舶からのCO2削減技術開発支援事業」の補助対象事業として選定を受け,日本財団の助成ならびに日本海事協会による支援を受けて,日本郵船株式会社および株式会社MTIとの共同研究で実施中である「大型浅喫水二軸船の摩擦抵抗低減技術の実証試験」の一環で実施した。"
+  ],
+  "pred": [
+   "本研究は2009年に国土交通省から「船舶からのCO2削減技術開発支援事業」の補助対象事業として選定を受け，日本財団の助成ならびに日本海事協会による支援を受けて，日本郵船株式会社および株式会社MTIとの共同研究で実施中である「大型浅喫水二軸船の摩擦抵抗低減技術の実証試験」の一環で実施した。"
+  ]
+ },
+ {
+  "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "この成果は、平成27~29年度の環境省CO排出削減対策強化誘導型技術開発・実証事業の「帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発」の実施により得られたものです。"
+  ],
+  "pred": []
+ },
+ {
+  "doc": "01433_jsdt_55_10_55_581",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 2,
+  "gold": [
+   "本調査は,アッヴィ合同会社の研究助成金提供により実施した."
+  ],
+  "pred": [
+   "2) 田中純子．平成30年度厚生労働科学研究費補助金 肝炎等克服政策研究事業「肝炎ウイルス感染状況と感染後の長期経過に関する研究」総括研究報告書．https://mhlw-grants.",
+   "jp/medical/guidelines/jsh_guidlines/hepatitis_c\n6) 菊地勘．透析施設での肝炎ウイルス感染状況と検査・治療に関する研究 厚生労働科学研究費補助金（肝炎等克服政策研究事業）平成30年度「肝炎ウイルス感染状況と感染後の長期経過に関する研究」分担研究報告書．https://mhlw-grants."
+  ]
+ },
+ {
+  "doc": "01978_jsppe_39_1_39_39-1-03",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 3,
+  "gold": [
+   "JSPS科研費19K11587,16K01638,及び21K11533"
+  ],
+  "pred": [
+   "本研究では、4年生時のみで指導した時の成果、ゴール型ゲームにおける陣地を取り合うゲーム（文部科学省、2017c），並びに、ドリブル及び守備に関する技能は、検討していない。",
+   "また，本研究では，2017解説に示された攻撃の技能に焦点をあて分析を行った．しかしながら，ゴール型で求められる攻撃の技能は，防御の技能との関係の中で変化する．例えば，低い防御の技能で守備をされる場合は，低い攻撃の技能で突破可能であるが，高い防御の技能で守備をされる場合は，低い攻撃の技能では突破できない．このように，ゴール型では，攻撃の技能は防御をかいくぐって発揮されるため，攻撃の技能と防御の技能の関係の中で分析を行うことが必要と考えられる（奥村・岡出，2020a）．この点については，本研究の限界である．今後の課題としたい．\n本研究の実施にあたり，ご協力いただきました諸先生方並びに児童のみなさんに深く感謝いたします．本研究はJSPS科研費19K11587,16K01638，及び21K11533の助成を受けて実施されました．ここに記してお礼申し上げます．",
+   "本研究では，小学校学習指導要領解説体育編（文部科学省，2008c）（以下，「2008 解説」と略す）を踏まえ，3A 及び 4A は，単元前半及び単元後半に，中学年の指導内容を設定した．また，3B 及び 4B は，単元前半に中学年の指導内容を，単元後半に高学年の指導内容を設定した  ^{注4} ．\n具体的には，3A，3B，4A，及び4Bでは，「ボール保持時の動き（中）」，「味方にボールを手渡したり，パスを出したり，シュートをしたり，ゴールにボールを持ち込んだりすること」（以下，「味方へのパス・シュート（中）」と略す），及び「フリーの空間への移動（中）」を設定した。"
+  ]
+ },
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 4,
+  "gold": [
+   "公益社団法人JR西日本あんしん社会財団の平成 年度研究助成"
+  ],
+  "pred": [
+   "災害拠点病院は，指定において要件を満たさなければならないため，備えにおいて常に検討されている施設である．さらに2017年厚生労働省より，災害拠点病院，全ての医療機関はBCPを策定することが求められている．非災害拠点病院においても2012 年厚生労働省より「災害時における医療体制の充実強化についての通知がされており，災害対策マニュアルを作成するとともに BCP の作成に努めることが求められている近年の頻発する災害発生を乗り越えていくため，DMATだけでなく DPAT や災害支援ナースを派遣できることとその体制，自施設近辺の被災においては，地域の災害拠点病院との連携で被災者の受け入れや職員の派遣体制に関して補い合う関係が必要になってくると考える\n1．病院看護部の災害に関する備えの現状としては備蓄やマニュアルなどが整ってきているが，備えに対する満足度は低い．災害支援について要請があった場合，派遣することに意味があると考えながらもできる施設は4割程度である",
+   "災害拠点病院であっても「災害支援に対するメンタルケア支援体制が整っていない」「施設のある地域の防災対策に不安がある」では，非災害拠点病院の実情と同じ傾向があった．総務省（2018）が九州の35災害拠点病院に行った調査ではBCPの整備において「整備のために必要なスキルやノウハウを持った医師や事務職員がいない」「情報が少なくどこから手をつけてよいかわからない」「災害に備えた応援協定などの締結が難しい」に 50%以上の施設が回答しており，九州だけでないことがこの調査で分かった．災害拠点病院に指定されるためには，種々の条件を揃えなければならないことからなぜ有意差が出なかったかについては今後詳細に調べる必要がある．DMATなど災害支援を行っていながら，支援者のメンタルケア支援体制について半数の災害拠点病院が整っていないと感じているところは，課題ではないかと考える（大畠ら，2015）．災害支援後は，支援者も惨事ストレスによる二次被災者になることが考えられる（山﨑，2020）ため，対策が必要と考える ルケア支援体制が整っていない」「施設のある地域の防災対策に不安がある」では、非災害拠点病院の実情と同じ傾向があった。",
+   "付記：本研究の内容の一部は，第38 回日本看護科学学会学術集会，JR西日本あんしん社会財団平成29 年度研究助成実績報告書において発表した\n謝辞：本研究にご協力いただきました看護師の皆様に深く感謝申し上げます．なお，本研究は公益社団法人JR西日本あんしん社会財団の平成 年度研究助成を受けて実施した",
+   "小林健一 (2012)：病院における災害対策の実施状況に関する研究、平成23年度厚生労働科学研究費補助金（厚生労働科学特別研究事業）大規模災害に対応した保健・医療・福祉サービスの構造、設備、管理運営体制等に関する研究、分担研究報告書、Retrieved from: http://www."
+  ]
+ },
+ {
+  "doc": "02064_jjspm_65_10_65_629",
+  "ok": false,
+  "n_gold": 3,
+  "n_pred": 1,
+  "gold": [
+   "産総研コンソーシアム共同研究「ナノクリスタルセラミックス」",
+   "JST先端的低炭素化技術開発事業(ALCA)",
+   "研究成果最適展開支援プログラム(A-STEP)「セラミックスの高機能化と製造プロセス革新」"
+  ],
+  "pred": [
+   "本研究成果の一部は，産総研コンソーシアム共同研究「ナノクリスタルセラミックス」，JST先端的低炭素化技術開発事業（ALCA）および研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機能化と製造プロセス革新」の遂行により得られた．また，ギブス関数の計算および有益な議論を行いました産業技術総合研究所・安井久一主任研究員に感謝いたします．"
+  ]
+ },
+ {
+  "doc": "02561_bbb_70_7_70_50562",
+  "ok": false,
+  "n_gold": 1,
+  "n_pred": 0,
+  "gold": [
+   "research project for utilizing advanced technologies in agriculture, forestry and fisheries"
+  ],
+  "pred": []
+ }
+]

@@ -2673,3 +2673,70 @@ class EntityFpGuardTest(unittest.TestCase):
         ms = [m for m in _FUNDING_AGENCY.finditer(s)]
         self.assertTrue(ms)
         self.assertFalse(any(_standalone(s, m) for m in ms))
+
+
+class EntityValueFormTest(unittest.TestCase):
+    """T-20261202-JP-ENT-VALUE: 值形态归一（raw=原文形态 / 长短写法合并 / 半截引号）。"""
+
+    @staticmethod
+    def _rec(kind, name, uid, slice_, page=1):
+        return {"kind": kind, "name_model": name, "source": "rule",
+                "locations": [{"segments": [{"uid": uid, "page": page, "slice": slice_}]}],
+                "sources": ["rule"]}
+
+    def _apply(self, recs, uidmap=None):
+        from metapy.entity import apply_value_forms
+        return apply_value_forms(recs, uidmap or {})
+
+    def test_raw_is_source_span(self):
+        recs = [self._rec("software", "SPSS", "u1", u"ＳＰＳＳ ２６")]
+        out, _ = self._apply(recs)
+        self.assertEqual(out[0]["raw"], u"ＳＰＳＳ ２６")
+
+    def test_same_folded_raw_merges_and_keeps_longer_name(self):
+        recs = [self._rec("software", "SPSS", "u1", "SPSS 22.0"),
+                self._rec("software", "SPSS 22.0", "u1", "SPSS 22.0")]
+        out, st = self._apply(recs)
+        self.assertEqual(len(out), 1)
+        self.assertEqual(out[0]["name_model"], "SPSS 22.0")
+        self.assertEqual(out[0]["raw"], "SPSS 22.0")
+        self.assertEqual(st["merged_same_entity"], 1)
+
+    def test_short_form_folded_into_longer(self):
+        recs = [self._rec("software", "ANSYS", "u1", "ANSYS"),
+                self._rec("software", "ANSYS Ver.11", "u2", "ANSYS Ver.11")]
+        out, _ = self._apply(recs)
+        self.assertEqual([r["name_model"] for r in out], ["ANSYS Ver.11"])
+        # 证据位置并入长者，不丢
+        self.assertEqual(len(out[0]["locations"]), 2)
+
+    def test_single_letter_not_subsumed(self):
+        recs = [self._rec("software", "R", "u1", "R"),
+                self._rec("software", "ArcGIS", "u2", "ArcGIS")]
+        out, _ = self._apply(recs)
+        self.assertEqual(len(out), 2)
+
+    def test_different_kind_not_merged(self):
+        recs = [self._rec("software", "SPSS", "u1", "SPSS"),
+                self._rec("dataset", "SPSS", "u1", "SPSS")]
+        out, _ = self._apply(recs)
+        self.assertEqual(len(out), 2)
+
+    def test_half_quote_trimmed_but_paired_kept(self):
+        recs = [self._rec("dataset", u"平成25年版消費者白書", "u1", u"「平成25年版消費者白書"),
+                self._rec("dataset", u"出版指標年報", "u2", u"『出版指標年報』")]
+        out, _ = self._apply(recs)
+        raws = sorted(r["raw"] for r in out)
+        self.assertEqual(raws, sorted([u"平成25年版消費者白書", u"『出版指標年報』"]))
+
+    def test_fragment_not_upgraded_unless_name_in_text(self):
+        # 原文只写 GraphPad：raw 保持片段，不凭空补 Prism
+        recs = [self._rec("software", "GraphPad Prism", "u1", "GraphPad")]
+        uidmap = {"u1": ("analysis used GraphPad (v5).", 1, False)}
+        out, _ = self._apply(recs, uidmap)
+        self.assertEqual(out[0]["raw"], "GraphPad")
+        # 原文有全名时用全名
+        recs2 = [self._rec("software", u"4 Steps エクセル統計", "u1", u"エクセル統計")]
+        uidmap2 = {"u1": (u"統計ソフトは4 Steps エクセル統計を用いた.", 1, False)}
+        out2, _ = self._apply(recs2, uidmap2)
+        self.assertEqual(out2[0]["raw"], u"4 Steps エクセル統計")

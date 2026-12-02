@@ -1,12 +1,12 @@
 {
  "doc": "43_10814",
  "ws": "main",
- "frozen_at": "2026-12-02 14:20",
+ "frozen_at": "2026-12-02 14:58",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: cspan 最终形态(HTML sup/串联多引/片假名/混用括号/分号作者年份/上标不受编号上限)",
+ "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
  "metadata": {
   "doc": "43_10814",
-  "generated": "2026-12-02T06:20:56.444267+00:00",
+  "generated": "2026-12-02T06:58:36.215475+00:00",
   "references": [
    {
     "num": 1,
@@ -1284,7 +1284,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "SPSS"
    }
   ],
   "datasets": [],

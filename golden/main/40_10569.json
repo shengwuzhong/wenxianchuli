@@ -1,12 +1,12 @@
 {
  "doc": "40_10569",
  "ws": "main",
- "frozen_at": "2026-12-02 14:20",
+ "frozen_at": "2026-12-02 14:58",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: cspan 最终形态(HTML sup/串联多引/片假名/混用括号/分号作者年份/上标不受编号上限)",
+ "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
  "metadata": {
   "doc": "40_10569",
-  "generated": "2026-12-02T06:20:54.993428+00:00",
+  "generated": "2026-12-02T06:58:34.147625+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -543,7 +543,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "4 Steps エクセル統計"
    }
   ],
   "datasets": [
@@ -564,7 +565,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "脳卒中データバンク"
    },
    {
     "kind": "dataset",
@@ -583,7 +585,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "日本リハビリテーション・データベース"
    },
    {
     "kind": "dataset",
@@ -602,7 +605,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "日本外傷データバンク"
    }
   ],
   "references": [

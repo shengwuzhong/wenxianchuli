@@ -1103,6 +1103,169 @@ def _prune_false_positives(records, uidmap, ref_uids, dropped_out=None):
     return kept, dropped
 
 
+# ============ 2026-12-02[T-20261202-JP-ENT-VALUE] 值形态归一 ============
+# 目标：抽到了但写法与 gold 不一致。三条只动「值」，不动「有没有」：
+#   ① raw = 原文出现形态（记录 location 的首个 slice），评价/展示都按原文，不按词典规范名
+#   ② 同一篇内同一 kind 的「短写法被更长写法吞并」合并（SPSS ⊂ IBM SPSS Ver.18、
+#      ANSYS ⊂ ANSYS Ver.11、Photoshop ⊂ Adobe Photoshop），证据位置并入长者
+#   ③ 数据集名若只括了半边引号（「平成25年版消費者白書 / 『出版指標年報），去掉残片
+# 不做的事：不把别名改写成规范名，不合并语义不同但字面相近的实体（R vs R Studio 由边界判定拦住）。
+_VN_TOK = re.compile(r"[0-9a-z\u3040-\u30ff\u3400-\u9fff]+")
+_VN_CJK = re.compile(u"[\u3040-\u30ff\u3400-\u9fff]")
+_QUOTE_PAIR = ((u"「", u"」"), (u"『", u"』"), ("\"", "\""), (u"（", u"）"), ("(", ")"),
+               (u"【", u"】"), (u"〈", u"〉"), (u"《", u"》"))
+
+
+def _value_span(rec):
+    """记录的首个原文片段（location 的第一段 slice）。"""
+    for loc in rec.get("locations") or []:
+        for seg in loc.get("segments") or []:
+            s = (seg.get("slice") or "").strip()
+            if s:
+                return s
+    return ""
+
+
+def _vn_norm(s):
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(s or "")).lower()).strip()
+
+
+def _vn_subsumed(a, b):
+    """a 是否被 b 以完整边界包含（a 更短）。用于「同一实体的短语/全称」合并。"""
+    na, nb = _vn_norm(a), _vn_norm(b)
+    if not na or not nb or len(na) >= len(nb):
+        return False
+    ta, tb = _VN_TOK.findall(na), _VN_TOK.findall(nb)
+    if ta and len(ta) <= len(tb):
+        for i in range(len(tb) - len(ta) + 1):
+            if tb[i:i + len(ta)] == ta:
+                return True
+    # 汉字/片假名无词边界：单个 CJK 词元按子串判（農林業センサス ⊂ 世界農林業センサス）
+    if len(ta) == 1 and _VN_CJK.search(ta[0]) and len(ta[0]) >= 3 and ta[0] in nb:
+        return True
+    # ASCII 单词边界包含（SPSS ⊂ IBM SPSS Ver.18）；R ⊄ ArcGIS
+    if len(na) >= 2 and re.fullmatch(r"[0-9a-z .\-]+", na):
+        if re.search(r"(?<![0-9a-z])" + re.escape(na) + r"(?![0-9a-z])", nb):
+            return True
+    return False
+
+
+def _trim_half_quote(s):
+    """只去**不成对**的书名/引用号，成对的（『出版指標年報』）保留原样。"""
+    t = (s or "").strip()
+    for op, cl in _QUOTE_PAIR:
+        if t.startswith(op) and (len(t) < 2 or not t.endswith(cl)):
+            return t[len(op):].strip()
+        if t.endswith(cl) and not t.startswith(op):
+            return t[:-len(cl)].strip()
+    return t
+
+
+def _merge_into(dst, src):
+    """把 src 的证据/属性并进 dst（dst 是保留的那条）。"""
+    seen = {json.dumps(x, ensure_ascii=False, sort_keys=True) for x in dst.get("locations") or []}
+    for loc in src.get("locations") or []:
+        m = json.dumps(loc, ensure_ascii=False, sort_keys=True)
+        if m not in seen:
+            dst.setdefault("locations", []).append(loc)
+            seen.add(m)
+    for k in ("agency", "agencies", "program", "grant_no", "version"):
+        if dst.get(k) is None and src.get(k) is not None:
+            dst[k] = src[k]
+    if src.get("agencies") and dst.get("agencies"):
+        for a in src["agencies"]:
+            if a not in dst["agencies"]:
+                dst["agencies"].append(a)
+    dst["sources"] = sorted(set(dst.get("sources") or [dst.get("source") or "rule"]) |
+                            set(src.get("sources") or [src.get("source") or "llm"]))
+    dst["source"] = "+".join(dst["sources"])
+    return dst
+
+
+def apply_value_forms(records, uidmap=None):
+    """值形态归一：写 raw、合并同实体的长短写法、去半截引号。返回 (records, 统计)。
+
+    uidmap: {uid: (text, page, in_ref)}，用来确认「词典名本身也在原文里」，
+    否则像 01574 只写了 GraphPad 的一篇不能凭空补成 GraphPad Prism。
+    """
+    stats = {"raw_filled": 0, "merged_same_entity": 0, "quote_trimmed": 0}
+    # ① raw
+    for rec in records:
+        if rec.get("kind") not in ("funding", "software", "dataset"):
+            continue
+        if not rec.get("raw"):
+            span = _value_span(rec)
+            nm = rec.get("name_model") or ""
+            # 命中片段比词典名更短时（40_10569: 词典名「4 Steps エクセル統計」、命中「エクセル統計」），
+            # 若词典名本身在原文里，就用词典名（那才是原文原样）；不在就保留原文片段
+            # （01574 原文只写 GraphPad，不能补成 GraphPad Prism）。
+            if span and nm and _vn_subsumed(span, nm):
+                for loc in rec.get("locations") or []:
+                    for seg in loc.get("segments") or []:
+                        t = (uidmap or {}).get(seg.get("uid"))
+                        t = t[0] if isinstance(t, tuple) else (t or "")
+                        if nm in t:
+                            span = nm
+                            break
+                    if span == nm:
+                        break
+            if span:
+                rec["raw"] = span
+                stats["raw_filled"] += 1
+    # ③ 半截引号（只对数据集名）
+    for rec in records:
+        if rec.get("kind") == "dataset" and rec.get("raw"):
+            t = _trim_half_quote(rec["raw"])
+            if t != rec["raw"]:
+                rec["raw"] = t
+                stats["quote_trimmed"] += 1
+    # ② 同 kind 内「短写法被长者吞并」+ 完全相同写法合并
+    out, by_kind = [], {}
+    for rec in records:
+        kind = rec.get("kind")
+        if kind not in ("funding", "software", "dataset"):
+            out.append(rec)
+            continue
+        by_kind.setdefault(kind, []).append(rec)
+    survivors = []
+    for kind, recs in by_kind.items():
+        dead = set()
+        for i in range(len(recs)):
+            if i in dead:
+                continue
+            for j in range(i + 1, len(recs)):
+                if j in dead:
+                    continue
+                vi, vj = recs[i].get("raw") or recs[i].get("name_model"), \
+                    recs[j].get("raw") or recs[j].get("name_model")
+                if not vi or not vj:
+                    continue
+                if _vn_norm(vi) == _vn_norm(vj):
+                    # 同写法：保留 name_model 更长的一条（原文常带版本/修饰）
+                    keep, lose = (i, j) if len(recs[i].get("name_model") or "") >= \
+                        len(recs[j].get("name_model") or "") else (j, i)
+                    _merge_into(recs[keep], recs[lose])
+                    dead.add(lose)
+                    stats["merged_same_entity"] += 1
+                    if keep != i:
+                        break
+                    continue
+                if _vn_subsumed(vi, vj):
+                    _merge_into(recs[j], recs[i])
+                    dead.add(i)
+                    stats["merged_same_entity"] += 1
+                    break
+                if _vn_subsumed(vj, vi):
+                    _merge_into(recs[i], recs[j])
+                    dead.add(j)
+                    stats["merged_same_entity"] += 1
+        survivors.extend([r for k, r in enumerate(recs) if k not in dead])
+    order = {id(r): i for i, r in enumerate(records)}
+    merged = survivors + [r for r in records if r.get("kind") not in by_kind]
+    merged.sort(key=lambda r: order.get(id(r), 0))
+    return merged, stats
+
+
 def _llm_funding_fallback(doc, out_root, rule_blocks=None, ner_root=None):
     """规则抽不到 funding 时的单篇 LLM 兜底（收录 in_ref 页，只取 funding 类）。
 
@@ -1176,8 +1339,16 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
         old_hash = (old_audit.get("provenance") or {}).get("unified_sha256")
         if old_audit.get("extraction_mode") == "rules+llm" and old_hash == fingerprint:
             # 只回用 LLM 证据；旧规则记录必须随本轮规则结果增删。
-            llm_records = [r for r in old_product.get("records") or []
-                           if "llm" in (r.get("sources") or [r.get("source") or "llm"])]
+            # 2026-12-02[T-20261202-JP-ENT-VALUE]: 产物里 records 是**合并后**的列表，
+            # 直接按 sources 过滤会把「rule+llm 合并记录」当成 LLM 记录回用，二次重跑时
+            # 规则名会覆盖 LLM 的更完整写法（2025_1「SPW Ver. 2」退化成「SPW」实证）。
+            # 新产物另存 records_llm（纯 LLM 记录），有就优先用；老产物退回旧逻辑。
+            _pure = old_product.get("records_llm")
+            if isinstance(_pure, list):
+                llm_records = [r for r in _pure if isinstance(r, dict)]
+            else:
+                llm_records = [r for r in old_product.get("records") or []
+                               if "llm" in (r.get("sources") or [r.get("source") or "llm"])]
             llm_product = dict(old_product, records=llm_records)
             llm_audit = old_audit
 
@@ -1194,12 +1365,15 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
     for key in ("blocks", "batches", "nominations", "admitted", "dropped_anchor_miss",
                 "dropped_parse_fail", "errors_network"):
         c[key] = int(c.get(key) or 0)
-    records = _merge_records(_rule_records((funding, software, datasets)),
-                             (llm_product or {}).get("records") or [])
+    llm_records_in = (llm_product or {}).get("records") or []
+    records = _merge_records(_rule_records((funding, software, datasets)), llm_records_in)
     uidmap = {}
     for b in list(fblocks) + list(ds_blocks) + list(blocks):
         uidmap.setdefault(b["uid"], (b["text"], b["page"], bool(b.get("in_ref"))))
     records, dropped = _prune_false_positives(records, uidmap, _ref_uid_set(meta))
+    # 2026-12-02[T-20261202-JP-ENT-VALUE]: 值形态归一（raw=原文形态 / 长短写法合并）
+    records, vstats = apply_value_forms(records, uidmap)
+    c["value_form"] = vstats
     c["dropped_false_positive"] = sum(dropped.values())
     c["dropped_reasons"] = dropped
     c["records"] = len(records)
@@ -1218,7 +1392,9 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
                            "source_commit": _source_commit(), "prompt_sha256": prompt_hash,
                            "model": audit.get("model"), "generated_utc": generated}
     product = {"doc": doc, "generated": generated, "input_sha256": fingerprint,
-               "records": records}
+               "records": records,
+               # 纯 LLM 记录（未与规则合并）：重跑时按这份回用，避免规则名覆盖 LLM 写法
+               "records_llm": llm_records_in}
     os.makedirs(os.path.dirname(product_fp), exist_ok=True)
     _write_json(product_fp, product)
     _write_json(audit_fp, audit)

@@ -1,12 +1,12 @@
 {
  "doc": "9_1",
  "ws": "main",
- "frozen_at": "2026-12-02 14:22",
+ "frozen_at": "2026-12-02 14:58",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: 加单位上标/数式句/机构清单守卫后的最终形态",
+ "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
  "metadata": {
   "doc": "9_1",
-  "generated": "2026-12-02T06:22:39.368165+00:00",
+  "generated": "2026-12-02T06:58:38.590499+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -446,7 +446,8 @@
     "grant_no": "JPMJGX23B3",
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "JPMJGX23B3"
    }
   ],
   "software": [
@@ -467,7 +468,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "LabSolutions"
    }
   ],
   "datasets": [],

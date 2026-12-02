@@ -1,0 +1,4169 @@
+{
+ "基金": {
+  "tp_docs": 66,
+  "value_ok_docs": 7,
+  "value_rate": 0.1061,
+  "cats": {
+   "en_ja": 17,
+   "granular": 22,
+   "exact": 18,
+   "missing": 36
+  },
+  "rows": [
+   {
+    "doc": "00006_jasvet_33_1_33_17",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "本研究の一部は JPSP 科研費 16K01054 の助成を受けた。",
+      "cat": "en_ja",
+      "hit": "16K01054"
+     }
+    ],
+    "pred": [
+     "16K01054"
+    ]
+   },
+   {
+    "doc": "00026_ieejpes_132_4_132_4_309",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "なお,本研究の一部は,パワーアカデミーからの特別推進研究の助成を受けてなされたものである。",
+      "cat": "granular",
+      "hit": "パワーアカデミー"
+     }
+    ],
+    "pred": [
+     "パワーアカデミー",
+     "特別推進研究"
+    ]
+   },
+   {
+    "doc": "00049_jsoft_28_6_28_952",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "JSPS 科研費 JP 25730070, JP 25280110, JP 25540159, JP 16 H 02904, JP 16 K 00228",
+      "cat": "en_ja",
+      "hit": "JSPS"
+     }
+    ],
+    "pred": [
+     "JSPS",
+     "科研費"
+    ]
+   },
+   {
+    "doc": "00054_analsci_20_3_20_3_575",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "This work was supported by Grant-in-Aid for Scientific Research (C) from the Ministry of Education, Culture, Sports, Science and Technology of Japan.",
+      "cat": "granular",
+      "hit": "Ministry of Education"
+     }
+    ],
+    "pred": [
+     "Ministry of Education"
+    ]
+   },
+   {
+    "doc": "00067_shogakushodoshi_2024_34_2024_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "令和四年度書学書道史学会研究促進助成金",
+      "cat": "exact",
+      "hit": "令和四年度書学書道史学会研究促進助成金"
+     }
+    ],
+    "pred": [
+     "令和四年度書学書道史学会研究促進助成金"
+    ]
+   },
+   {
+    "doc": "00099_japannctam_66_0_66_157",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "JSPS 科研費 JP20K04351",
+      "cat": "en_ja",
+      "hit": "JP20K04351"
+     }
+    ],
+    "pred": [
+     "JP20K04351"
+    ]
+   },
+   {
+    "doc": "00129_jshuppan_52_0_52_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "JSPS 科研費 20K12927",
+      "cat": "exact",
+      "hit": "JSPS 科研費 20K12927"
+     }
+    ],
+    "pred": [
+     "20K12927",
+     "JSPS 科研費 20K12927"
+    ]
+   },
+   {
+    "doc": "00139_analsci_32_1_32_79",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Grant-in-Aid for JSPS Fellows (KAKENHI 26-11983) from the Japan Society for the Promotion of Science (JSPS)",
+      "cat": "granular",
+      "hit": "KAKENHI 26-11983"
+     }
+    ],
+    "pred": [
+     "KAKENHI 26-11983"
+    ]
+   },
+   {
+    "doc": "00182_vconf_2022_0_2022_108",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "国立研究開発法人科学技術復興機構によるジュニアドクター育成塾",
+      "cat": "missing",
+      "hit": "国立研究開発法人科学技術復興機構"
+     }
+    ],
+    "pred": [
+     "ジュニアドクター育成塾",
+     "国立研究開発法人科学技術復興機構"
+    ]
+   },
+   {
+    "doc": "00198_jhej_70_2_70_68",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "愛知淑徳大学研究助成",
+      "cat": "exact",
+      "hit": "愛知淑徳大学研究助成"
+     }
+    ],
+    "pred": [
+     "愛知淑徳大学研究助成"
+    ]
+   },
+   {
+    "doc": "00206_bpb_25_8_25_8_970",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+      "cat": "missing",
+      "hit": "Ministry of Education, Culture, Sports, Science and Technology"
+     }
+    ],
+    "pred": [
+     "Ministry of Education, Culture, Sports, Science and Technology"
+    ]
+   },
+   {
+    "doc": "00214_jjrt_66_11_66_11_1485",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "JST 戦略的創造研究推進事業さきがけ",
+      "cat": "missing",
+      "hit": "科学技術振興機構さきがけ"
+     }
+    ],
+    "pred": [
+     "科学技術振興機構さきがけ"
+    ]
+   },
+   {
+    "doc": "00492_circj_73_8_73_CJ-08-1146",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Grant-in-Aid for Scientific Research (No. C20590829) from the Ministry of Education, Science, and Culture in Japan",
+      "cat": "granular",
+      "hit": "C20590829"
+     },
+     {
+      "gold": "Japan Arteriosclerosis Prevention Fund",
+      "cat": "missing",
+      "hit": "C20590829"
+     },
+     {
+      "gold": "Smoking Research Foundation grant for Biomedical Research, Tokyo, Japan",
+      "cat": "missing",
+      "hit": "C20590829"
+     }
+    ],
+    "pred": [
+     "C20590829"
+    ]
+   },
+   {
+    "doc": "00516_jjsei_17_1_17_KJ00002152691",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "平成12年度文部科学省科学研究費萌芽的研究 (#12878034 代表者 塚本榮一)",
+      "cat": "granular",
+      "hit": "文部科学省"
+     }
+    ],
+    "pred": [
+     "文部科学省",
+     "科学研究費"
+    ]
+   },
+   {
+    "doc": "00528_ssi_4_1_4_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "明治大学大学院研究調査プログラム",
+      "cat": "exact",
+      "hit": "明治大学大学院研究調査プログラム"
+     }
+    ],
+    "pred": [
+     "明治大学大学院研究調査プログラム"
+    ]
+   },
+   {
+    "doc": "00535_irdr_12_4_12_2023.01086",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "This work was supported by a grant from the Young Talent Program from the Shanghai Health Commission (No. 2022YQ058).",
+      "cat": "granular",
+      "hit": "2022YQ058"
+     }
+    ],
+    "pred": [
+     "2022YQ058"
+    ]
+   },
+   {
+    "doc": "00536_let_57_0_57_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "JSPS KAKENHI Grant Numbers JP19K00899",
+      "cat": "exact",
+      "hit": "JSPS KAKENHI Grant Numbers JP19K00899"
+     }
+    ],
+    "pred": [
+     "RQ1",
+     "RQ2",
+     "JP19K00899",
+     "JSPS KAKENHI Grant Numbers JP19K00899"
+    ]
+   },
+   {
+    "doc": "00856_jscejhe_71_4_71_164",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "日本学術振興会科学研究費補助金基盤研究(B) (課題番号:24310174 研究代表者:鬼倉徳雄)",
+      "cat": "granular",
+      "hit": "24310174"
+     }
+    ],
+    "pred": [
+     "24310174"
+    ]
+   },
+   {
+    "doc": "00881_ijwss_19_0_19_6",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "National Research Council of Thailand (NRCT)",
+      "cat": "missing",
+      "hit": "PERCH-CIC"
+     },
+     {
+      "gold": "Center of Excellence for Innovation in Chemistry (PERCH-CIC)",
+      "cat": "missing",
+      "hit": "PERCH-CIC"
+     }
+    ],
+    "pred": [
+     "NRCT",
+     "PERCH-CIC"
+    ]
+   },
+   {
+    "doc": "01197_kobunshi_73_4_73_141",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "科学技術振興機構(JST) さきがけ1細胞プロジェクト",
+      "cat": "exact",
+      "hit": "科学技術振興機構(JST) さきがけ1細胞プロジェクト"
+     }
+    ],
+    "pred": [
+     "科学技術振興機構(JST) さきがけ1細胞プロジェクト"
+    ]
+   },
+   {
+    "doc": "01220_pscjspe_2022S_0_2022S_276",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "JSPS 科研費 JP19H02154",
+      "cat": "en_ja",
+      "hit": "JP19H02154"
+     },
+     {
+      "gold": "JP20H05886",
+      "cat": "exact",
+      "hit": "JP20H05886"
+     }
+    ],
+    "pred": [
+     "JP19H02154",
+     "JP20H05886"
+    ]
+   },
+   {
+    "doc": "01259_todaibusseironshu_8_0_8_2",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "本研究は平成15年度科学研究費補助金による研究成果の一部である。",
+      "cat": "granular",
+      "hit": "科学研究費"
+     }
+    ],
+    "pred": [
+     "科学研究費"
+    ]
+   },
+   {
+    "doc": "01274_jsaeronbun_56_5_56_20254606",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "本研究はJSPS 科研費 JP22K04437 の助成をうけた",
+      "cat": "en_ja",
+      "hit": "JP22K04437"
+     }
+    ],
+    "pred": [
+     "JP22K04437",
+     "文部科学省",
+     "科学研究費",
+     "環境省"
+    ]
+   },
+   {
+    "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "厚生省厚生科学研究費補助金(長寿科学総合研究事業)",
+      "cat": "granular",
+      "hit": "科学研究費"
+     }
+    ],
+    "pred": [
+     "科学研究費"
+    ]
+   },
+   {
+    "doc": "01281_fms_56_1_56_1_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "This study was supported in part by a Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan.",
+      "cat": "missing",
+      "hit": "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+     }
+    ],
+    "pred": [
+     "16790424",
+     "Grant-in-Aid for Young Scientists B (No. 16790424) from the Ministry of Education, Culture, Sports, Science and Technology of Japan"
+    ]
+   },
+   {
+    "doc": "01526_jar_24_3_24_3_201",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "文部科学省地球観測システム推進プラン:対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」(研究代表:高村民雄)",
+      "cat": "missing",
+      "hit": "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング」"
+     }
+    ],
+    "pred": [
+     "文部科学省",
+     "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング」"
+    ]
+   },
+   {
+    "doc": "01536_ihj_62_5_62_21-054",
+    "zone": "A",
+    "n_gold": 5,
+    "n_pred": 9,
+    "items": [
+     {
+      "gold": "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396)",
+      "cat": "exact",
+      "hit": "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396)"
+     },
+     {
+      "gold": "Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69)",
+      "cat": "exact",
+      "hit": "Youth Foundation Project of Fujian Provincial Health Department (No. 2014-2-69)"
+     },
+     {
+      "gold": "Natural Science Foundation of Fujian Province (No. 2015J01531)",
+      "cat": "exact",
+      "hit": "Natural Science Foundation of Fujian Province (No. 2015J01531)"
+     },
+     {
+      "gold": "Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015)",
+      "cat": "exact",
+      "hit": "Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015)"
+     },
+     {
+      "gold": "Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)",
+      "cat": "exact",
+      "hit": "Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)"
+     }
+    ],
+    "pred": [
+     "2018J01396",
+     "2014-2-69",
+     "2015J01531",
+     "2016-ZQN-87",
+     "Fujian Health and Family Planning Commission for Young and Middle-aged Talents Training Project (No. 2016-ZQN-87)",
+     "Joint Funds of Science and Technology Commission of Fujian Province of China (No. 2018J01396)",
+     "Natural Science Foundation of Fujian Province (No. 2015J01531)",
+     "Overseas Students in Science and Technology Activities, Ministry of Human Resources and Social Security of the People's Republic of China (No. 2015)"
+    ]
+   },
+   {
+    "doc": "01550_jjapbot_88_1_88_88_1_10410",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Grant-in-Aid from the Japanese Ministry of Education, Science, Sports and Culture (No. 13375003 to J. Murata)",
+      "cat": "granular",
+      "hit": "No. 13375003"
+     }
+    ],
+    "pred": [
+     "No. 13375003"
+    ]
+   },
+   {
+    "doc": "01574_ddt_18_1_18_2023.01102",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "JSPS KAKENHI (grant numbers JP16H05819, JP17K08811, and JP20H03482 to H.T.)",
+      "cat": "granular",
+      "hit": "JP16H05819"
+     }
+    ],
+    "pred": [
+     "JP16H05819",
+     "JP17K08811",
+     "JP20H03482"
+    ]
+   },
+   {
+    "doc": "01597_koron_64_7_64_7_471",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」",
+      "cat": "en_ja",
+      "hit": "2006B1024"
+     },
+     {
+      "gold": "平成18年度科学研究費補助金(若手研究(B),課題番号18750194)",
+      "cat": "en_ja",
+      "hit": "2006B1024"
+     }
+    ],
+    "pred": [
+     "2006B1024",
+     "18750194"
+    ]
+   },
+   {
+    "doc": "01681_jsmemsd_2011_0_2011_35",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "科学研究費 (基盤研究 (C) No. 20500142)",
+      "cat": "en_ja",
+      "hit": "No. 20500142"
+     }
+    ],
+    "pred": [
+     "No. 20500142"
+    ]
+   },
+   {
+    "doc": "01770_jhbl_98_0_98_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "NSF-PEET grant DEB-9521883",
+      "cat": "granular",
+      "hit": "NSF"
+     }
+    ],
+    "pred": [
+     "NSF"
+    ]
+   },
+   {
+    "doc": "01827_jschn_33_0_33_33_106",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "北海道医療大学看護福祉学部学会の研究助成",
+      "cat": "missing",
+      "hit": "厚生労働省"
+     }
+    ],
+    "pred": [
+     "厚生労働省",
+     "内閣府"
+    ]
+   },
+   {
+    "doc": "01859_jrps_4_1_4_57",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "科学研究費助成事業(課題番号:20H03087)",
+      "cat": "exact",
+      "hit": "科学研究費助成事業（課題番号：20H03087）"
+     }
+    ],
+    "pred": [
+     "農林水産省",
+     "20H03087",
+     "科学研究費助成事業（課題番号：20H03087）"
+    ]
+   },
+   {
+    "doc": "02084_kaiganrin_22_1_22_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "文部科学省科学研究費(B)研究番号 19H02985",
+      "cat": "en_ja",
+      "hit": "19H02985"
+     }
+    ],
+    "pred": [
+     "19H02985"
+    ]
+   },
+   {
+    "doc": "02096_chikusan_82_2_82_2_147",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "農林水産省,新たな農林水産政策を推進する実用技術開発事業委託事業「低・未利用食品残さの高度利用技術の開発」(課題番号2001)",
+      "cat": "missing",
+      "hit": "農林水産省"
+     }
+    ],
+    "pred": [
+     "農林水産省"
+    ]
+   },
+   {
+    "doc": "02118_bbb_74_7_74_100078",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "This study was supported in part by grants from the Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST.",
+      "cat": "granular",
+      "hit": "Ministry of Education"
+     }
+    ],
+    "pred": [
+     "Ministry of Education",
+     "JST"
+    ]
+   },
+   {
+    "doc": "02133_nmc_54_1_54_oa2013-0201",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+      "cat": "exact",
+      "hit": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+     }
+    ],
+    "pred": [
+     "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+    ]
+   },
+   {
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "文部科学省科学研究費補助金(若手研究(B),新学術領域研究)",
+      "cat": "granular",
+      "hit": "文部科学省"
+     }
+    ],
+    "pred": [
+     "文部科学省",
+     "科学研究費"
+    ]
+   },
+   {
+    "doc": "02193_jibs2001_70_2_70_2_105",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Ministry of Education, Science, Sports and Culture of Japan (No. 08406005)",
+      "cat": "missing",
+      "hit": "99L01203"
+     },
+     {
+      "gold": "Research for the Future Program of the Japan Society for the Promotion of Science (JSPS-RFTF 99L01203)",
+      "cat": "missing",
+      "hit": "99L01203"
+     }
+    ],
+    "pred": [
+     "99L01203"
+    ]
+   },
+   {
+    "doc": "02236_dmj_44_5_44_2025-028",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "JSPS KAKENHI (ID No. 23K09266 and Kao Crescent award to E.H., 21H01753 to Y.T., 22K19609 and 24K12996 to A.Y.)",
+      "cat": "granular",
+      "hit": "23K09266"
+     },
+     {
+      "gold": "JSPS Cooperative Research Program of “NJRC Mater. & Dev.”",
+      "cat": "missing",
+      "hit": "23K09266"
+     }
+    ],
+    "pred": [
+     "23K09266"
+    ]
+   },
+   {
+    "doc": "02284_eaef_9_3_9_201",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Council of Agriculture of Taiwan under grant no. 90AS-5.1.1-AD-U1 and 91AS-5.1.1-AD-U1",
+      "cat": "granular",
+      "hit": "no. 90AS-5."
+     }
+    ],
+    "pred": [
+     "no. 90AS-5."
+    ]
+   },
+   {
+    "doc": "02296_bpb_44_7_44_b20-00959",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "National Natural Science Foundation of China (No. 81703662)",
+      "cat": "missing",
+      "hit": "81703662"
+     },
+     {
+      "gold": "Science and Technology Program of Guangdong Province (No. 2020B121201013)",
+      "cat": "missing",
+      "hit": "2020B121201013"
+     },
+     {
+      "gold": "Key project of Science and Technology of Jiaying University (No. 2017KJZ09)",
+      "cat": "missing",
+      "hit": "2017KJZ09"
+     }
+    ],
+    "pred": [
+     "81703662",
+     "2020B121201013",
+     "2017KJZ09"
+    ]
+   },
+   {
+    "doc": "02329_analsci_30_2_30_257",
+    "zone": "A",
+    "n_gold": 5,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "National Natural Science Foundation of China (No. 21276217)",
+      "cat": "missing",
+      "hit": "12C0393"
+     },
+     {
+      "gold": "Hunan Provincial Natural Science Foundation of China (13JJ6039)",
+      "cat": "missing",
+      "hit": "12C0393"
+     },
+     {
+      "gold": "Scientific and Technological Plan Project of Hunan Province (2012FJ4304)",
+      "cat": "missing",
+      "hit": "12C0393"
+     },
+     {
+      "gold": "United Fund of Natural Science Foundation of Hunan Province and Xiangtan City (09JJ9008)",
+      "cat": "missing",
+      "hit": "12C0393"
+     },
+     {
+      "gold": "Scientific Research Fund of Hunan Provincial Education Department (12C0393)",
+      "cat": "missing",
+      "hit": "12C0393"
+     }
+    ],
+    "pred": [
+     "12C0393"
+    ]
+   },
+   {
+    "doc": "2025_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "文部科学省研究開発局・国立大学法人京都大学防災研究所「奈良盆地東縁断層帯における重点的な調査観測」(2019~2021年度)",
+      "cat": "missing",
+      "hit": "奈良盆地東縁断層帯における重点的な調査観測"
+     }
+    ],
+    "pred": [
+     "文部科学省",
+     "奈良盆地東縁断層帯における重点的な調査観測"
+    ]
+   },
+   {
+    "doc": "29_0_29_91",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "河川環境財団研究助成",
+      "cat": "en_ja",
+      "hit": "Cfa"
+     },
+     {
+      "gold": "文部科学省気候変動適応技術社会実装プログラム(SI-CAT)",
+      "cat": "en_ja",
+      "hit": "Cfa"
+     }
+    ],
+    "pred": [
+     "Cfa",
+     "SI-CAT"
+    ]
+   },
+   {
+    "doc": "35_12_35_12_737",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "科学研究費補助金(基盤研究(B)一般)No.18360085",
+      "cat": "en_ja",
+      "hit": "No.18360085"
+     }
+    ],
+    "pred": [
+     "No.18360085"
+    ]
+   },
+   {
+    "doc": "38_0_38_78",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "科学研究費補助金(高橋卓也代表「社会が支える森林管理を実現する手法開発のための基礎研究」、平成 27~30 年度、課題番号 15H02871)",
+      "cat": "en_ja",
+      "hit": "15H02871"
+     }
+    ],
+    "pred": [
+     "15H02871"
+    ]
+   },
+   {
+    "doc": "40_Supplement1_40_Supplement1_103",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "平成15年度中山隼夫科学技術文化財団",
+      "cat": "exact",
+      "hit": "平成15年度中山隼夫科学技術文化財団"
+     }
+    ],
+    "pred": [
+     "平成15年度中山隼夫科学技術文化財団"
+    ]
+   },
+   {
+    "doc": "51_3+4_51_3+4_21",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Long-Term Research Project in TMIG",
+      "cat": "exact",
+      "hit": "Long-Term Research Project in TMIG"
+     }
+    ],
+    "pred": [
+     "Long-Term Research Project in TMIG"
+    ]
+   },
+   {
+    "doc": "00310_jsaisigtwo_2021_FIN-027_2021_87",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "JSPS科研費(20K11969)",
+      "cat": "exact",
+      "hit": "JSPS科研費(20K11969)"
+     }
+    ],
+    "pred": [
+     "20K11969",
+     "JSPS科研費(20K11969)"
+    ]
+   },
+   {
+    "doc": "00383_jjws_90_6_90_415",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SIP(戦略的イノベーション創造プログラム)「溶接部性能保証のためのシミュレーション技術の開発」",
+      "cat": "missing",
+      "hit": "全自動溶接システム信頼性実証試験(FAW)"
+     },
+     {
+      "gold": "ImPACT(革新的研究開発推進プログラム)「ユビキタス・パワーレーザーによる安全・安心・長寿社会の実現」",
+      "cat": "missing",
+      "hit": "全自動溶接システム信頼性実証試験(FAW)"
+     }
+    ],
+    "pred": [
+     "全自動溶接システム信頼性実証試験(FAW)"
+    ]
+   },
+   {
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "zone": "B",
+    "n_gold": 3,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代表者・牛山素行)",
+      "cat": "missing",
+      "hit": "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」"
+     },
+     {
+      "gold": "平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司)",
+      "cat": "missing",
+      "hit": "平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」"
+     },
+     {
+      "gold": "平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)",
+      "cat": "missing",
+      "hit": "平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」"
+     }
+    ],
+    "pred": [
+     "科学研究費",
+     "平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」",
+     "平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」",
+     "平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」"
+    ]
+   },
+   {
+    "doc": "00629_ajps_9_4_9_317",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "経済産業省の国際共同研究助成事業(NEDO)「歯科用磁性アタッチメントの最適化と国際標準の創成」",
+      "cat": "en_ja",
+      "hit": "NEDO"
+     }
+    ],
+    "pred": [
+     "経済産業省",
+     "NEDO",
+     "歯科用磁性アタッチメントの最適化と国際標準の創成",
+     "経済産業省の国際共同研究助成事業（NEDO）"
+    ]
+   },
+   {
+    "doc": "00697_biophysico_16_0_16_68",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Basis for Supporting Innovative Drug Discovery and Life Science Research (BINDS) [JP18am0101065] from Japan Agency for Medical Research and Development (AMED)",
+      "cat": "missing",
+      "hit": "JP18am0101065"
+     },
+     {
+      "gold": "Tokyo Interdisciplinary Life Science Consortium",
+      "cat": "missing",
+      "hit": "JP18am0101065"
+     }
+    ],
+    "pred": [
+     "JP18am0101065"
+    ]
+   },
+   {
+    "doc": "00720_rigaku_40_2_40_KJ00008636894",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "平成 23 年度研究助成報告書",
+      "cat": "missing",
+      "hit": "平成 23 年度研究助成"
+     }
+    ],
+    "pred": [
+     "平成 23 年度研究助成"
+    ]
+   },
+   {
+    "doc": "00722_jssxmeeting_37_0_37_2",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 16,
+    "items": [
+     {
+      "gold": "JSPS KAKENHI Grant Numbers 22K18936, 21K04852",
+      "cat": "granular",
+      "hit": "22K18936"
+     },
+     {
+      "gold": "AMED-CREST Grant Number JP-22gm1310001",
+      "cat": "granular",
+      "hit": "AMED-CREST"
+     }
+    ],
+    "pred": [
+     "AMED",
+     "22K18936",
+     "21K04852",
+     "JP21be0304101",
+     "JP21be0304401",
+     "JP21be0304206",
+     "Ministry of Education, Culture, Sports, Science and Technology",
+     "AMED-BINDS project"
+    ]
+   },
+   {
+    "doc": "00724_fstr_23_2_23_237",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Grant-in-Aid for Challenging Exploratory Research of the Japan Society for the Promotion of Science (S.A.; grant number 26560045)",
+      "cat": "granular",
+      "hit": "Grant-in-Aid"
+     },
+     {
+      "gold": "Grant-in-Aid for the Japan Society for the Promotion of Science Fellows (T.O.; grant number 14J02443)",
+      "cat": "granular",
+      "hit": "Grant-in-Aid"
+     }
+    ],
+    "pred": [
+     "Grant-in-Aid",
+     "14J02443"
+    ]
+   },
+   {
+    "doc": "00930_ijoms_19_2_19_71",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "Grant-in-Aid for Scientific Research(16K11896, 17K12057, 17K12060) from the Japan Society for the Promotion of Science",
+      "cat": "granular",
+      "hit": "Grant - in - Aid for Scientific Research"
+     }
+    ],
+    "pred": [
+     "16K11896",
+     "17K12057",
+     "17K12060",
+     "Grant - in - Aid for Scientific Research"
+    ]
+   },
+   {
+    "doc": "01045_cookeryscience_43_2_43_57",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "みりん製造企業・化工でんぷん製造企業からの受託研究費",
+      "cat": "missing",
+      "hit": "1882"
+     }
+    ],
+    "pred": [
+     "1882"
+    ]
+   },
+   {
+    "doc": "01110_apg_69_2_69_201722",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "the Asahi Glass Foundation (to HT)",
+      "cat": "missing",
+      "hit": "Asahi Glass Foundation"
+     },
+     {
+      "gold": "JSPS KAKENHI (grant no. 17H05016 to KS)",
+      "cat": "granular",
+      "hit": "JSPS KAKENHI"
+     }
+    ],
+    "pred": [
+     "17H05016",
+     "Asahi Glass Foundation",
+     "JSPS KAKENHI"
+    ]
+   },
+   {
+    "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "この成果は、平成27~29年度の環境省CO排出削減対策強化誘導型技術開発・実証事業の「帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発」の実施により得られたものです。",
+      "cat": "missing",
+      "hit": "帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発"
+     }
+    ],
+    "pred": [
+     "帯水層蓄熱のための低コスト高性能熱源井とヒートポンプのシステム化に関する技術開発",
+     "環境省CO排出削減対策強化誘導型技術開発･実証事業"
+    ]
+   },
+   {
+    "doc": "01433_jsdt_55_10_55_581",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "本調査は,アッヴィ合同会社の研究助成金提供により実施した.",
+      "cat": "missing",
+      "hit": "科学研究費"
+     }
+    ],
+    "pred": [
+     "科学研究費"
+    ]
+   },
+   {
+    "doc": "01978_jsppe_39_1_39_39-1-03",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 5,
+    "items": [
+     {
+      "gold": "JSPS科研費19K11587,16K01638,及び21K11533",
+      "cat": "exact",
+      "hit": "JSPS科研費19K11587,16K01638，及び21K11533"
+     }
+    ],
+    "pred": [
+     "文部科学省",
+     "19K11587",
+     "16K01638",
+     "21K11533",
+     "JSPS科研費19K11587,16K01638，及び21K11533"
+    ]
+   },
+   {
+    "doc": "02046_jans_40_0_40_40529",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "公益社団法人JR西日本あんしん社会財団の平成 年度研究助成",
+      "cat": "missing",
+      "hit": "科学研究費"
+     }
+    ],
+    "pred": [
+     "厚生労働省",
+     "総務省",
+     "科学研究費"
+    ]
+   },
+   {
+    "doc": "02064_jjspm_65_10_65_629",
+    "zone": "B",
+    "n_gold": 3,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "産総研コンソーシアム共同研究「ナノクリスタルセラミックス」",
+      "cat": "en_ja",
+      "hit": "JST"
+     },
+     {
+      "gold": "JST先端的低炭素化技術開発事業(ALCA)",
+      "cat": "en_ja",
+      "hit": "JST"
+     },
+     {
+      "gold": "研究成果最適展開支援プログラム(A-STEP)「セラミックスの高機能化と製造プロセス革新」",
+      "cat": "en_ja",
+      "hit": "JST"
+     }
+    ],
+    "pred": [
+     "JST"
+    ]
+   }
+  ]
+ },
+ "软件": {
+  "tp_docs": 79,
+  "value_ok_docs": 19,
+  "value_rate": 0.2405,
+  "cats": {
+   "en_ja": 9,
+   "exact": 95,
+   "missing": 32
+  },
+  "rows": [
+   {
+    "doc": "00006_jasvet_33_1_33_17",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "Excel VBAを利用したフリープログラムであるHAD",
+      "cat": "en_ja",
+      "hit": "Excel"
+     }
+    ],
+    "pred": [
+     "Excel",
+     "Excel VBA",
+     "HAD"
+    ]
+   },
+   {
+    "doc": "00038_tjem_208_3_208_3_261",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SPSS",
+      "cat": "exact",
+      "hit": "SPSS"
+     }
+    ],
+    "pred": [
+     "SPSS"
+    ]
+   },
+   {
+    "doc": "00068_bpb_43_10_43_b20-00050",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "GraphPad Prism",
+      "cat": "exact",
+      "hit": "GraphPad Prism"
+     },
+     {
+      "gold": "image J",
+      "cat": "exact",
+      "hit": "image J"
+     }
+    ],
+    "pred": [
+     "GraphPad Prism",
+     "Digital image J",
+     "Digital image J (Ver1.37c, NIH)",
+     "image J"
+    ]
+   },
+   {
+    "doc": "00102_jes_13_3_13_3_93",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Movias for Windows, ver. 1.0",
+      "cat": "exact",
+      "hit": "Movias for Windows, ver. 1.0"
+     }
+    ],
+    "pred": [
+     "Movias for Windows, ver. 1.0"
+    ]
+   },
+   {
+    "doc": "00173_jjscc_58_2_58_87",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Image J",
+      "cat": "exact",
+      "hit": "Image J"
+     },
+     {
+      "gold": "EZR",
+      "cat": "exact",
+      "hit": "EZR"
+     }
+    ],
+    "pred": [
+     "EZR",
+     "Image J"
+    ]
+   },
+   {
+    "doc": "00182_vconf_2022_0_2022_108",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Unity",
+      "cat": "exact",
+      "hit": "Unity"
+     },
+     {
+      "gold": "Cluster",
+      "cat": "exact",
+      "hit": "Cluster"
+     },
+     {
+      "gold": "Cluster Creator Kit",
+      "cat": "missing",
+      "hit": "Cluster"
+     }
+    ],
+    "pred": [
+     "Cluster",
+     "Unity"
+    ]
+   },
+   {
+    "doc": "00183_pscjspe_2025S_0_2025S_15",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SolidWorks",
+      "cat": "exact",
+      "hit": "SolidWorks"
+     }
+    ],
+    "pred": [
+     "SolidWorks"
+    ]
+   },
+   {
+    "doc": "00198_jhej_70_2_70_68",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "エクセル統計2010",
+      "cat": "exact",
+      "hit": "エクセル統計₂₀₁₀"
+     },
+     {
+      "gold": "Win-RAD",
+      "cat": "exact",
+      "hit": "Win-RAD"
+     }
+    ],
+    "pred": [
+     "Win-RAD",
+     "エクセル統計₂₀₁₀"
+    ]
+   },
+   {
+    "doc": "00218_jjgs_54_5_54_2020.0020",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "EZR(ver. 1.41)",
+      "cat": "missing",
+      "hit": "EZR"
+     }
+    ],
+    "pred": [
+     "EZR"
+    ]
+   },
+   {
+    "doc": "00228_sanjigen_12_0_12_181",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "c 言語",
+      "cat": "en_ja",
+      "hit": "OpenGL"
+     },
+     {
+      "gold": "OpenGL",
+      "cat": "exact",
+      "hit": "OpenGL"
+     }
+    ],
+    "pred": [
+     "OpenGL"
+    ]
+   },
+   {
+    "doc": "00506_jssep_31_0_31_183",
+    "zone": "A",
+    "n_gold": 10,
+    "n_pred": 10,
+    "items": [
+     {
+      "gold": "Word",
+      "cat": "exact",
+      "hit": "Word"
+     },
+     {
+      "gold": "Excel",
+      "cat": "exact",
+      "hit": "Excel"
+     },
+     {
+      "gold": "PowerPoint",
+      "cat": "exact",
+      "hit": "PowerPoint"
+     },
+     {
+      "gold": "ホームページ・ビルダー",
+      "cat": "exact",
+      "hit": "ホームページ・ビルダー"
+     },
+     {
+      "gold": "「地図を描く!」",
+      "cat": "exact",
+      "hit": "地図を描く！"
+     },
+     {
+      "gold": "地理情報分析支援システム (MANDARA)",
+      "cat": "en_ja",
+      "hit": "Excel"
+     },
+     {
+      "gold": "GoogleEarth",
+      "cat": "exact",
+      "hit": "GoogleEarth"
+     },
+     {
+      "gold": "カシミール3D",
+      "cat": "exact",
+      "hit": "カシミール 3D"
+     },
+     {
+      "gold": "「住所2KML for Excel」",
+      "cat": "exact",
+      "hit": "住所 2 KML for Excel"
+     },
+     {
+      "gold": "Paint",
+      "cat": "exact",
+      "hit": "Paint"
+     }
+    ],
+    "pred": [
+     "Excel",
+     "GoogleEarth",
+     "MANDARA",
+     "Paint",
+     "PowerPoint",
+     "Word",
+     "カシミール 3D",
+     "ホームページ・ビルダー"
+    ]
+   },
+   {
+    "doc": "00528_ssi_4_1_4_1",
+    "zone": "A",
+    "n_gold": 5,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "z-Tree",
+      "cat": "missing",
+      "hit": "lmerTest"
+     },
+     {
+      "gold": "R",
+      "cat": "missing",
+      "hit": "lmerTest"
+     },
+     {
+      "gold": "lme4",
+      "cat": "exact",
+      "hit": "lme4"
+     },
+     {
+      "gold": "lmerTest",
+      "cat": "exact",
+      "hit": "lmerTest"
+     },
+     {
+      "gold": "ggplot2",
+      "cat": "exact",
+      "hit": "ggplot2"
+     }
+    ],
+    "pred": [
+     "ggplot2",
+     "lme4",
+     "lmerTest"
+    ]
+   },
+   {
+    "doc": "00536_let_57_0_57_1",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "SPSS Version 23",
+      "cat": "exact",
+      "hit": "SPSS Version 23"
+     },
+     {
+      "gold": "SuperLab 5.0",
+      "cat": "missing",
+      "hit": "SPSS Version 23"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "DAVID",
+     "SPSS Version 23"
+    ]
+   },
+   {
+    "doc": "00796_jjrs_10_3_10_10030229",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "エクセル統計Bell-Curve for Excel",
+      "cat": "exact",
+      "hit": "エクセル統計Bell-Curve for Excel"
+     }
+    ],
+    "pred": [
+     "R",
+     "Excel",
+     "エクセル統計Bell-Curve for Excel"
+    ]
+   },
+   {
+    "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "eXPFit",
+      "cat": "missing",
+      "hit": "eXPFit(Roger Nix)"
+     }
+    ],
+    "pred": [
+     "eXPFit(Roger Nix)"
+    ]
+   },
+   {
+    "doc": "00826_jsaeronbun_45_6_45_20144785",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "KIVA",
+      "cat": "exact",
+      "hit": "KIVA"
+     },
+     {
+      "gold": "SENKIN",
+      "cat": "missing",
+      "hit": "KIVA"
+     },
+     {
+      "gold": "CHEMKIN2",
+      "cat": "missing",
+      "hit": "KIVA"
+     }
+    ],
+    "pred": [
+     "KIVA"
+    ]
+   },
+   {
+    "doc": "00831_jasmin_2011f_0_2011f_0_26",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "Website Explorer Ver0.9.9.9 641",
+      "cat": "exact",
+      "hit": "Website Explorer Ver0.9.9.9 641"
+     },
+     {
+      "gold": "IBM SPSS Ver.18",
+      "cat": "exact",
+      "hit": "IBM SPSS Ver.18"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "IBM SPSS Ver.18",
+     "Website Explorer Ver0.9.9.9 641"
+    ]
+   },
+   {
+    "doc": "00852_bpb_34_1_34_1_135",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Xcalibur (version 2.0.7 SP1)",
+      "cat": "missing",
+      "hit": "Xcalibur"
+     }
+    ],
+    "pred": [
+     "Xcalibur"
+    ]
+   },
+   {
+    "doc": "01173_jpte_4_2_4_2_18",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "KH Coder",
+      "cat": "exact",
+      "hit": "KH Coder"
+     }
+    ],
+    "pred": [
+     "KH Coder"
+    ]
+   },
+   {
+    "doc": "01201_sabo_76_4_76_3",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "ArcGIS",
+      "cat": "exact",
+      "hit": "ArcGIS"
+     }
+    ],
+    "pred": [
+     "ArcGIS",
+     "Google Earth"
+    ]
+   },
+   {
+    "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+    "zone": "A",
+    "n_gold": 5,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "DIGITS 4.0",
+      "cat": "missing",
+      "hit": "GoogLeNet"
+     },
+     {
+      "gold": "CUDA 8.0",
+      "cat": "missing",
+      "hit": "AlexNet"
+     },
+     {
+      "gold": "CuDNN",
+      "cat": "missing",
+      "hit": "LeNet"
+     },
+     {
+      "gold": "Caffe",
+      "cat": "missing",
+      "hit": "AlexNet"
+     },
+     {
+      "gold": "Python",
+      "cat": "exact",
+      "hit": "Python"
+     }
+    ],
+    "pred": [
+     "Python",
+     "AlexNet",
+     "GoogLeNet",
+     "LeNet"
+    ]
+   },
+   {
+    "doc": "01212_ieejsmas_137_4_137_101",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "IntelliSuite",
+      "cat": "exact",
+      "hit": "IntelliSuite"
+     }
+    ],
+    "pred": [
+     "IntelliSuite"
+    ]
+   },
+   {
+    "doc": "01274_jsaeronbun_56_5_56_20254606",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "SPSS Amos 29",
+      "cat": "exact",
+      "hit": "SPSS Amos 29"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "AMOS",
+     "SPSS Amos 29"
+    ]
+   },
+   {
+    "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "Linux",
+      "cat": "exact",
+      "hit": "Linux"
+     },
+     {
+      "gold": "gphone",
+      "cat": "exact",
+      "hit": "gphone"
+     }
+    ],
+    "pred": [
+     "Linux",
+     "X window system",
+     "gphone"
+    ]
+   },
+   {
+    "doc": "01279_kansei_12_2_12_344",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Adobe Photoshop",
+      "cat": "exact",
+      "hit": "Adobe Photoshop"
+     }
+    ],
+    "pred": [
+     "Photoshop",
+     "Adobe Photoshop"
+    ]
+   },
+   {
+    "doc": "01282_jsms_66_9_66_682",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "MARC2003",
+      "cat": "exact",
+      "hit": "MARC2003"
+     }
+    ],
+    "pred": [
+     "MARC2003"
+    ]
+   },
+   {
+    "doc": "01511_jscfw_14_0_14_35",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Excel",
+      "cat": "exact",
+      "hit": "Excel"
+     }
+    ],
+    "pred": [
+     "Excel"
+    ]
+   },
+   {
+    "doc": "01536_ihj_62_5_62_21-054",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SPSS 22.0",
+      "cat": "exact",
+      "hit": "SPSS 22.0"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "SPSS 22.0"
+    ]
+   },
+   {
+    "doc": "01574_ddt_18_1_18_2023.01102",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Prism 6 (GraphPad Software)",
+      "cat": "missing",
+      "hit": "GraphPad Prism"
+     }
+    ],
+    "pred": [
+     "GraphPad Prism",
+     "Prism 6"
+    ]
+   },
+   {
+    "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "SPSS ver.10",
+      "cat": "exact",
+      "hit": "SPSS ver.10"
+     }
+    ],
+    "pred": [
+     "R",
+     "SPSS",
+     "SPSS ver.10"
+    ]
+   },
+   {
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "ANSYS(Ver5.6)",
+      "cat": "exact",
+      "hit": "ANSYS(Ver5.6)"
+     }
+    ],
+    "pred": [
+     "ANSYS",
+     "ANSYS(Ver5.6)"
+    ]
+   },
+   {
+    "doc": "01805_phlebol_31_1_31_19-28",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "JMP software(version 11, SAS Institute, Cary NC, USA)",
+      "cat": "missing",
+      "hit": "SAS"
+     }
+    ],
+    "pred": [
+     "SAS",
+     "JMP"
+    ]
+   },
+   {
+    "doc": "01827_jschn_33_0_33_33_106",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SPSS® Ver. 26 統計解析ソフト",
+      "cat": "en_ja",
+      "hit": "SPSS"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "SPSS® Ver. 26"
+    ]
+   },
+   {
+    "doc": "01859_jrps_4_1_4_57",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "R version 4.1.1",
+      "cat": "missing",
+      "hit": "R"
+     },
+     {
+      "gold": "MASS パッケージの StepAIC",
+      "cat": "en_ja",
+      "hit": "R"
+     }
+    ],
+    "pred": [
+     "R",
+     "R",
+     "MASS",
+     "R"
+    ]
+   },
+   {
+    "doc": "02084_kaiganrin_22_1_22_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "ImageJ1.53.p",
+      "cat": "exact",
+      "hit": "ImageJ1.53.p"
+     }
+    ],
+    "pred": [
+     "ImageJ1.53.p"
+    ]
+   },
+   {
+    "doc": "02096_chikusan_82_2_82_2_147",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SPSS 11.0J for Windows",
+      "cat": "exact",
+      "hit": "SPSS 11.0J for Windows"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "SPSS 11.0J for Windows"
+    ]
+   },
+   {
+    "doc": "02133_nmc_54_1_54_oa2013-0201",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "StatView 5.0 (SAS)",
+      "cat": "missing",
+      "hit": "StatView 5.0"
+     },
+     {
+      "gold": "SPSS Statistics Version 20",
+      "cat": "exact",
+      "hit": "SPSS Statistics Version 20"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "SAS",
+     "SPSS Statistics Version 20",
+     "StatView 5.0"
+    ]
+   },
+   {
+    "doc": "02145_amjsphcs_19_0_19_316_2",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "病床予約システム(レジメン登録機能・集計/検索機能を組み込んだ院内構築システム)",
+      "cat": "en_ja",
+      "hit": "SPSS"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "ファイルメーカー"
+    ]
+   },
+   {
+    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "ANSYS Ver.11",
+      "cat": "exact",
+      "hit": "ANSYS Ver.11"
+     }
+    ],
+    "pred": [
+     "ANSYS",
+     "ANSYS Ver.11"
+    ]
+   },
+   {
+    "doc": "02153_sci_SCI25_0_SCI25_800",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 5,
+    "items": [
+     {
+      "gold": "MATLAB/Simulink",
+      "cat": "exact",
+      "hit": "MATLAB/Simulink"
+     }
+    ],
+    "pred": [
+     "MATLAB",
+     "HEV Input Power-Split Reference Application",
+     "Longitudinal Driver",
+     "MATLAB/Simulink",
+     "Unreal Engin 4"
+    ]
+   },
+   {
+    "doc": "02192_jamt_73_3_73_23-108",
+    "zone": "A",
+    "n_gold": 5,
+    "n_pred": 9,
+    "items": [
+     {
+      "gold": "QuantStudio Design & Analysis Software v1.5.2",
+      "cat": "exact",
+      "hit": "QuantStudio Design & Analysis Software v1.5.2"
+     },
+     {
+      "gold": "SnapGene Viewer v7.0.2",
+      "cat": "exact",
+      "hit": "SnapGene Viewer v7.0.2"
+     },
+     {
+      "gold": "Microsoft Excel 2016",
+      "cat": "exact",
+      "hit": "Microsoft Excel 2016"
+     },
+     {
+      "gold": "JMP Pro 16.0",
+      "cat": "missing",
+      "hit": "JMP Pro 16.0 software"
+     },
+     {
+      "gold": "NCBI Primer-BLAST",
+      "cat": "missing",
+      "hit": "Primer-BLAST"
+     }
+    ],
+    "pred": [
+     "BLAST",
+     "Excel",
+     "SAS",
+     "JMP",
+     "JMP Pro 16.0 software",
+     "Microsoft Excel 2016",
+     "Primer-BLAST",
+     "QuantStudio Design & Analysis Software v1.5.2"
+    ]
+   },
+   {
+    "doc": "02193_jibs2001_70_2_70_2_105",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Clustal W",
+      "cat": "exact",
+      "hit": "Clustal W"
+     },
+     {
+      "gold": "BLAST",
+      "cat": "exact",
+      "hit": "BLAST"
+     }
+    ],
+    "pred": [
+     "BLAST",
+     "Clustal W"
+    ]
+   },
+   {
+    "doc": "02235_jjsnr_33_2_33_20100114010",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SPSS Ver.15.0J",
+      "cat": "exact",
+      "hit": "SPSS Ver.15.0J"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "SPSS Ver.15.0J"
+    ]
+   },
+   {
+    "doc": "02236_dmj_44_5_44_2025-028",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 5,
+    "items": [
+     {
+      "gold": "GraphPad",
+      "cat": "missing",
+      "hit": "GraphPad Prism"
+     },
+     {
+      "gold": "ImageJ/Fiji",
+      "cat": "missing",
+      "hit": "ImageJ"
+     }
+    ],
+    "pred": [
+     "GraphPad Prism",
+     "ImageJ",
+     "DAVID Bioinformatics Resources 6.8",
+     "Feature Extraction",
+     "GraphPad software"
+    ]
+   },
+   {
+    "doc": "02242_jbr_28_1_28_29",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "MATLAB® 7.0",
+      "cat": "exact",
+      "hit": "MATLAB® 7.0"
+     },
+     {
+      "gold": "LabViewTM",
+      "cat": "missing",
+      "hit": "LabView™ software"
+     }
+    ],
+    "pred": [
+     "MATLAB",
+     "LabView™ software",
+     "MATLAB® 7.0"
+    ]
+   },
+   {
+    "doc": "02284_eaef_9_3_9_201",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SAS",
+      "cat": "exact",
+      "hit": "SAS"
+     }
+    ],
+    "pred": [
+     "SAS",
+     "Visual Basic"
+    ]
+   },
+   {
+    "doc": "02296_bpb_44_7_44_b20-00959",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "SPSS 19.0",
+      "cat": "exact",
+      "hit": "SPSS 19.0"
+     },
+     {
+      "gold": "Image J",
+      "cat": "exact",
+      "hit": "Image J"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "Image J",
+     "SPSS 19.0"
+    ]
+   },
+   {
+    "doc": "02329_analsci_30_2_30_257",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SigmaPlot",
+      "cat": "exact",
+      "hit": "SigmaPlot"
+     }
+    ],
+    "pred": [
+     "SigmaPlot"
+    ]
+   },
+   {
+    "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Blender",
+      "cat": "exact",
+      "hit": "Blender"
+     },
+     {
+      "gold": "Detectron2",
+      "cat": "exact",
+      "hit": "Detectron2"
+     }
+    ],
+    "pred": [
+     "Blender",
+     "Detectron2"
+    ]
+   },
+   {
+    "doc": "126_3_126_3_345",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "MATLAB",
+      "cat": "exact",
+      "hit": "MATLAB"
+     }
+    ],
+    "pred": [
+     "MATLAB"
+    ]
+   },
+   {
+    "doc": "2025_1",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "QGIS",
+      "cat": "missing",
+      "hit": "SPW"
+     },
+     {
+      "gold": "SPW Ver. 2",
+      "cat": "exact",
+      "hit": "SPW Ver. 2"
+     }
+    ],
+    "pred": [
+     "SPW",
+     "SPW Ver. 2"
+    ]
+   },
+   {
+    "doc": "208_3_208_3_261",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SPSS",
+      "cat": "exact",
+      "hit": "SPSS"
+     }
+    ],
+    "pred": [
+     "SPSS"
+    ]
+   },
+   {
+    "doc": "31_1_31_KJ00009201115",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SPSS 9.0J",
+      "cat": "exact",
+      "hit": "SPSS 9.0J"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "SPSS 9.0J"
+    ]
+   },
+   {
+    "doc": "35_12_35_12_737",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "ANSYS CFX",
+      "cat": "exact",
+      "hit": "ANSYS CFX"
+     }
+    ],
+    "pred": [
+     "ANSYS",
+     "ANSYS CFX"
+    ]
+   },
+   {
+    "doc": "51_3+4_51_3+4_21",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "PDQuest",
+      "cat": "missing",
+      "hit": "PDQuest system"
+     },
+     {
+      "gold": "Mascot",
+      "cat": "missing",
+      "hit": "Mascot search engine"
+     }
+    ],
+    "pred": [
+     "Mascot search engine",
+     "PDQuest 2-D Gel Analysis Software",
+     "PDQuest software",
+     "PDQuest system"
+    ]
+   },
+   {
+    "doc": "55_1_55_B12009",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "SAS version 9.2",
+      "cat": "exact",
+      "hit": "SAS version 9.2"
+     }
+    ],
+    "pred": [
+     "SAS",
+     "SAS",
+     "SAS version 9.2"
+    ]
+   },
+   {
+    "doc": "00277_cjpt_48S1_0_48S1_E-68_2",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "JMP ver. 14",
+      "cat": "exact",
+      "hit": "JMP ver．14"
+     }
+    ],
+    "pred": [
+     "JMP",
+     "JMP ver．14"
+    ]
+   },
+   {
+    "doc": "00310_jsaisigtwo_2021_FIN-027_2021_87",
+    "zone": "B",
+    "n_gold": 5,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "Python",
+      "cat": "exact",
+      "hit": "Python"
+     },
+     {
+      "gold": "Scikit-learn",
+      "cat": "exact",
+      "hit": "scikit-learn"
+     },
+     {
+      "gold": "xgboost",
+      "cat": "exact",
+      "hit": "XGBoost"
+     },
+     {
+      "gold": "XGBoost",
+      "cat": "exact",
+      "hit": "XGBoost"
+     },
+     {
+      "gold": "Optuna",
+      "cat": "exact",
+      "hit": "Optuna"
+     }
+    ],
+    "pred": [
+     "Python",
+     "scikit-learn",
+     "Optuna",
+     "XGBoost"
+    ]
+   },
+   {
+    "doc": "00319_jsaeronbun_46_4_46_20154489",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "ANSYS",
+      "cat": "exact",
+      "hit": "ANSYS"
+     },
+     {
+      "gold": "MATLAB",
+      "cat": "exact",
+      "hit": "MATLAB"
+     }
+    ],
+    "pred": [
+     "MATLAB",
+     "ANSYS"
+    ]
+   },
+   {
+    "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "PDQuest",
+      "cat": "missing",
+      "hit": "PDQuest system"
+     },
+     {
+      "gold": "Mascot search engine",
+      "cat": "exact",
+      "hit": "Mascot search engine"
+     }
+    ],
+    "pred": [
+     "Mascot search engine",
+     "PDQuest 2-D Gel Analysis Software",
+     "PDQuest software",
+     "PDQuest system"
+    ]
+   },
+   {
+    "doc": "00340_ieejeiss_123_3_123_3_623",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SPICE",
+      "cat": "exact",
+      "hit": "SPICE"
+     }
+    ],
+    "pred": [
+     "SPICE"
+    ]
+   },
+   {
+    "doc": "00345_sangyoeisei_55_1_55_B12009",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SAS version 9.2",
+      "cat": "missing",
+      "hit": "SAS"
+     }
+    ],
+    "pred": [
+     "SAS",
+     "SAS"
+    ]
+   },
+   {
+    "doc": "00658_haigan_47_4_47_4_327",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "JMP 6.0.2J",
+      "cat": "exact",
+      "hit": "JMP 6.0.2J"
+     }
+    ],
+    "pred": [
+     "JMP",
+     "JMP 6.0.2J"
+    ]
+   },
+   {
+    "doc": "00697_biophysico_16_0_16_68",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "BLAST",
+      "cat": "exact",
+      "hit": "BLAST"
+     }
+    ],
+    "pred": [
+     "BLAST"
+    ]
+   },
+   {
+    "doc": "00720_rigaku_40_2_40_KJ00008636894",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SPSS(Ver12.0)",
+      "cat": "missing",
+      "hit": "SPSS"
+     }
+    ],
+    "pred": [
+     "SPSS"
+    ]
+   },
+   {
+    "doc": "00722_jssxmeeting_37_0_37_2",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 27,
+    "items": [
+     {
+      "gold": "NONMEM version 7.4.3",
+      "cat": "missing",
+      "hit": "NONMEM"
+     }
+    ],
+    "pred": [
+     "ImageJ",
+     "MATLAB",
+     "ACD/Percepta",
+     "AlvaDesc",
+     "BioPharma Finder",
+     "ClearMap",
+     "DeepInsight",
+     "Gastroplus®"
+    ]
+   },
+   {
+    "doc": "00724_fstr_23_2_23_237",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "Origin 8.1 Pro",
+      "cat": "exact",
+      "hit": "Origin 8.1 Pro"
+     },
+     {
+      "gold": "Microsoft Excel",
+      "cat": "exact",
+      "hit": "Microsoft Excel"
+     }
+    ],
+    "pred": [
+     "Excel",
+     "Origin",
+     "Microsoft Excel",
+     "Origin 8.1 Pro"
+    ]
+   },
+   {
+    "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "ANSYS Fluent 13.0",
+      "cat": "exact",
+      "hit": "ANSYS Fluent 13.0"
+     },
+     {
+      "gold": "ICEM 13.0",
+      "cat": "exact",
+      "hit": "ICEM 13.0"
+     }
+    ],
+    "pred": [
+     "ANSYS",
+     "ANSYS Fluent 13.0",
+     "ICEM 13.0"
+    ]
+   },
+   {
+    "doc": "00777_reccej_62_2_62_19",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "IBM SPSS Statistics ver.29",
+      "cat": "exact",
+      "hit": "IBM SPSS Statistics ver.29"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "IBM SPSS Statistics ver.29"
+    ]
+   },
+   {
+    "doc": "00780_jsg_30_2_30_80",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "ImageJ(NIH)",
+      "cat": "missing",
+      "hit": "ImageJ"
+     },
+     {
+      "gold": "SPSS® for Windows Version 20.0 (IBM 社製)",
+      "cat": "en_ja",
+      "hit": "ImageJ"
+     }
+    ],
+    "pred": [
+     "ImageJ",
+     "SPSS"
+    ]
+   },
+   {
+    "doc": "00930_ijoms_19_2_19_71",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "IBM SPSS statistical software v26.0",
+      "cat": "exact",
+      "hit": "IBM SPSS statistical software v26.0"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "IBM SPSS statistical software v26.0"
+    ]
+   },
+   {
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "zone": "B",
+    "n_gold": 3,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "MAFFT v7.510",
+      "cat": "exact",
+      "hit": "MAFFT v7.510"
+     },
+     {
+      "gold": "MEGA 11",
+      "cat": "exact",
+      "hit": "MEGA 11"
+     },
+     {
+      "gold": "PopART",
+      "cat": "exact",
+      "hit": "PopART"
+     }
+    ],
+    "pred": [
+     "MEGA",
+     "MAFFT v7.510",
+     "MEGA 11",
+     "PopART"
+    ]
+   },
+   {
+    "doc": "01045_cookeryscience_43_2_43_57",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "Adobe Photoshop",
+      "cat": "exact",
+      "hit": "Adobe photoshop"
+     },
+     {
+      "gold": "Image Analyzer V(東洋紡)",
+      "cat": "en_ja",
+      "hit": "Photoshop"
+     }
+    ],
+    "pred": [
+     "Photoshop",
+     "Adobe photoshop",
+     "Image Analyzer"
+    ]
+   },
+   {
+    "doc": "01150_stijournal_20_1_20_65",
+    "zone": "B",
+    "n_gold": 4,
+    "n_pred": 5,
+    "items": [
+     {
+      "gold": "AugNet",
+      "cat": "exact",
+      "hit": "AugNet"
+     },
+     {
+      "gold": "MeCab",
+      "cat": "exact",
+      "hit": "MeCab"
+     },
+     {
+      "gold": "mecab-ipadic-NEologd",
+      "cat": "exact",
+      "hit": "mecab-ipadic-NEologd"
+     },
+     {
+      "gold": "Word2Vec",
+      "cat": "exact",
+      "hit": "Word2Vec"
+     }
+    ],
+    "pred": [
+     "AugNet",
+     "MeCab",
+     "NaiveBayes",
+     "Word2Vec",
+     "mecab-ipadic-NEologd"
+    ]
+   },
+   {
+    "doc": "01162_ikakikaigaku_75_10_75_KJ00003953671",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Oracle9i",
+      "cat": "exact",
+      "hit": "Oracle9i"
+     },
+     {
+      "gold": "ASP.net",
+      "cat": "missing",
+      "hit": "Oracle9i"
+     }
+    ],
+    "pred": [
+     "Oracle9i"
+    ]
+   },
+   {
+    "doc": "01345_jjasnaoe_12_0_12_0_43",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "ANSYS CFX ver.11 SP.1",
+      "cat": "missing",
+      "hit": "ANSYS"
+     }
+    ],
+    "pred": [
+     "ANSYS"
+    ]
+   },
+   {
+    "doc": "01895_jachn_13_2_13_KJ00009468263",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "SPSS16.0J for Windows",
+      "cat": "exact",
+      "hit": "SPSS16.0J for Windows"
+     }
+    ],
+    "pred": [
+     "SPSS16.0J for Windows"
+    ]
+   },
+   {
+    "doc": "01978_jsppe_39_1_39_39-1-03",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "SPSS Statistics ver.27(IBM社製)",
+      "cat": "en_ja",
+      "hit": "SPSS"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "SPSS Statistics ver.27"
+    ]
+   },
+   {
+    "doc": "02046_jans_40_0_40_40529",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "IBM SPSS 25.0J for Windows",
+      "cat": "exact",
+      "hit": "IBM SPSS 25.0J for Windows"
+     }
+    ],
+    "pred": [
+     "SPSS",
+     "IBM SPSS 25.0J for Windows"
+    ]
+   }
+  ]
+ },
+ "数据集": {
+  "tp_docs": 53,
+  "value_ok_docs": 10,
+  "value_rate": 0.1887,
+  "cats": {
+   "en_ja": 10,
+   "missing": 53,
+   "exact": 44,
+   "granular": 1
+  },
+  "rows": [
+   {
+    "doc": "00011_jacc_51_0_51_0_133",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "PhysioBank(sleep-edf, 識別符号 sc4002e0, sc4012e0, sc4102e0, sc4112e0)",
+      "cat": "en_ja",
+      "hit": "PhysioBank"
+     }
+    ],
+    "pred": [
+     "生体信号データベース",
+     "PhysioBank",
+     "sc4002e0",
+     "sc4012e0"
+    ]
+   },
+   {
+    "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "気象庁気象月報(2000.1月~3月の屋久島の最多風向)",
+      "cat": "missing",
+      "hit": "気象庁気象月報"
+     }
+    ],
+    "pred": [
+     "気象庁気象月報"
+    ]
+   },
+   {
+    "doc": "00067_shogakushodoshi_2024_34_2024_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "早稲田大学図書館古典籍総合データベース",
+      "cat": "exact",
+      "hit": "早稲田大学図書館古典籍総合データベース"
+     }
+    ],
+    "pred": [
+     "早稲田大学図書館古典籍総合データベース"
+    ]
+   },
+   {
+    "doc": "00084_jsis_2010_611_2010_611_157",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Webcat Plus",
+      "cat": "exact",
+      "hit": "Webcat Plus"
+     }
+    ],
+    "pred": [
+     "コンセンサス",
+     "Webcat Plus"
+    ]
+   },
+   {
+    "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "平成25年版消費者白書",
+      "cat": "exact",
+      "hit": "平成25年版消費者白書"
+     }
+    ],
+    "pred": [
+     "平成25年版消費者白書"
+    ]
+   },
+   {
+    "doc": "00106_ajhs_6_0_6_59",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録(文献抽出に用いたデータベース、全173件)",
+      "cat": "granular",
+      "hit": "沖縄県総合教育センター研究集録"
+     }
+    ],
+    "pred": [
+     "沖縄県総合教育センター研究集録",
+     "沖縄県立総合教育センター研究集録",
+     "病弱特別支援学校研究集録"
+    ]
+   },
+   {
+    "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "iweb",
+      "cat": "exact",
+      "hit": "iweb"
+     },
+     {
+      "gold": "筑波コーパス",
+      "cat": "exact",
+      "hit": "筑波コーパス"
+     }
+    ],
+    "pred": [
+     "iweb",
+     "筑波コーパス"
+    ]
+   },
+   {
+    "doc": "00129_jshuppan_52_0_52_1",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "『出版指標年報』の統計情報",
+      "cat": "missing",
+      "hit": "出版指標年報"
+     }
+    ],
+    "pred": [
+     "出版指標年報"
+    ]
+   },
+   {
+    "doc": "00506_jssep_31_0_31_183",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 5,
+    "items": [
+     {
+      "gold": "国勢調査 (2005)",
+      "cat": "exact",
+      "hit": "国勢調査 (2005)"
+     }
+    ],
+    "pred": [
+     "総務省統計局",
+     "国勢調査",
+     "国勢調査 (2005)",
+     "日本.csv",
+     "統計表・第1表"
+    ]
+   },
+   {
+    "doc": "00536_let_57_0_57_1",
+    "zone": "A",
+    "n_gold": 5,
+    "n_pred": 7,
+    "items": [
+     {
+      "gold": "proto-ANEW-JLE",
+      "cat": "exact",
+      "hit": "proto-ANEW-JLE"
+     },
+     {
+      "gold": "ANEW database",
+      "cat": "exact",
+      "hit": "ANEW database"
+     },
+     {
+      "gold": "MRC Psycholinguistic Database",
+      "cat": "exact",
+      "hit": "MRC Psycholinguistic Database"
+     },
+     {
+      "gold": "ARC Nonword Database",
+      "cat": "exact",
+      "hit": "ARC Nonword Database"
+     },
+     {
+      "gold": "The English Lexicon Project",
+      "cat": "missing",
+      "hit": "proto-ANEW-JLE wordlist"
+     }
+    ],
+    "pred": [
+     "ANEW database",
+     "ARC Nonword Database",
+     "BNC",
+     "MRC Psycholinguistic Database",
+     "New Academic Word List",
+     "proto-ANEW-JLE",
+     "proto-ANEW-JLE wordlist"
+    ]
+   },
+   {
+    "doc": "00568_taiikushi_30_0_30_1",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "文部省年報 各年度版",
+      "cat": "missing",
+      "hit": "文部省年報"
+     },
+     {
+      "gold": "埼玉県統計書 各年度版",
+      "cat": "missing",
+      "hit": "埼玉県統計書"
+     }
+    ],
+    "pred": [
+     "文部省年報",
+     "日本教師教育学会年報",
+     "埼玉県統計書"
+    ]
+   },
+   {
+    "doc": "00789_jscejoe_68_2_68_I_1291",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "NOWPHAS",
+      "cat": "exact",
+      "hit": "NOWPHAS"
+     }
+    ],
+    "pred": [
+     "NOWPHAS"
+    ]
+   },
+   {
+    "doc": "00831_jasmin_2011f_0_2011f_0_26",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Alexa Traffic Ranking",
+      "cat": "exact",
+      "hit": "Alexa Traffic Ranking"
+     }
+    ],
+    "pred": [
+     "Alexa Traffic Ranking"
+    ]
+   },
+   {
+    "doc": "00852_bpb_34_1_34_1_135",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "UniProtKB/Swiss-Prot accession number P02769",
+      "cat": "missing",
+      "hit": "UniProtKB/Swiss-Prot"
+     }
+    ],
+    "pred": [
+     "UniProt",
+     "UniProtKB/Swiss-Prot"
+    ]
+   },
+   {
+    "doc": "01178_jcul_78_0_78_1231",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "日本の図書館統計",
+      "cat": "exact",
+      "hit": "日本の図書館統計"
+     }
+    ],
+    "pred": [
+     "日本の図書館統計"
+    ]
+   },
+   {
+    "doc": "01201_sabo_76_4_76_3",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 10,
+    "items": [
+     {
+      "gold": "20万分の1日本シームレス地質図",
+      "cat": "en_ja",
+      "hit": "10 mDEM"
+     },
+     {
+      "gold": "阿蘇火山地質図",
+      "cat": "en_ja",
+      "hit": "10 mDEM"
+     },
+     {
+      "gold": "K-NET・KiK-net 強震観測データ",
+      "cat": "en_ja",
+      "hit": "10 mDEM"
+     }
+    ],
+    "pred": [
+     "気象庁",
+     "地形図",
+     "10 mDEM",
+     "1／25，000地形図の等高線データ",
+     "K-NET",
+     "KiK-net",
+     "崩壊ポリゴン",
+     "最大加速度データ"
+    ]
+   },
+   {
+    "doc": "01233_worksrev_4_3_4_1",
+    "zone": "A",
+    "n_gold": 4,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "内閣府「外国人労働者の受け入れに関する世論調査」",
+      "cat": "missing",
+      "hit": "在日外国人の就業意識に関する調査"
+     },
+     {
+      "gold": "外国人雇用に関する特別調査",
+      "cat": "exact",
+      "hit": "外国人雇用に関する特別調査"
+     },
+     {
+      "gold": "ワーキングパーソン調査2008",
+      "cat": "exact",
+      "hit": "ワーキングパーソン調査2008"
+     },
+     {
+      "gold": "在日外国人の就業意識に関する調査",
+      "cat": "exact",
+      "hit": "在日外国人の就業意識に関する調査"
+     }
+    ],
+    "pred": [
+     "ワーキングパーソン調査2008",
+     "在日外国人の就業意識に関する調査",
+     "外国人雇用に関する特別調査"
+    ]
+   },
+   {
+    "doc": "01291_swsj_63_1_63_1_29",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Digital data from the Japan Coast Guard(海上保安庁水路部提供の海底地形デジタルデータ)",
+      "cat": "missing",
+      "hit": "海底地形図"
+     }
+    ],
+    "pred": [
+     "海底地形図"
+    ]
+   },
+   {
+    "doc": "01510_jaibs_14_2_14_1",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "Eora と UNCTAD の付加価値貿易のデータ",
+      "cat": "en_ja",
+      "hit": "Eora"
+     },
+     {
+      "gold": "我が国企業の海外事業活動基本調査",
+      "cat": "exact",
+      "hit": "我が国企業の海外事業活動基本調査"
+     }
+    ],
+    "pred": [
+     "Eora",
+     "UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ",
+     "我が国企業の海外事業活動基本調査"
+    ]
+   },
+   {
+    "doc": "01532_jin_125_0_125_KJ00007563162",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Nakayoshi と Kuchibue データベース",
+      "cat": "missing",
+      "hit": "認識用船名データベース"
+     },
+     {
+      "gold": "朝日新聞 1993 年版・日本経済新聞 2002 年版(tri-gram 表作成用)",
+      "cat": "missing",
+      "hit": "認識用船名データベース"
+     }
+    ],
+    "pred": [
+     "認識用船名データベース"
+    ]
+   },
+   {
+    "doc": "01584_jmsj_88_5_88_5_799",
+    "zone": "A",
+    "n_gold": 4,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "JRA-25/JCDAS",
+      "cat": "exact",
+      "hit": "JRA-25/JCDAS"
+     },
+     {
+      "gold": "Besttrack data(Regional Specialized Meteorological Center, Tokyo)",
+      "cat": "missing",
+      "hit": "Besttrack data"
+     },
+     {
+      "gold": "Sea Surface Temperature (SST) analyses(Ishii et al. 2005)",
+      "cat": "missing",
+      "hit": "Sea Surface Temperature (SST) analyses"
+     },
+     {
+      "gold": "MOVE/MRI.COM",
+      "cat": "missing",
+      "hit": "Besttrack data"
+     }
+    ],
+    "pred": [
+     "Besttrack data",
+     "JRA-25/JCDAS",
+     "Japan Climate Data Assimilation System (JCDAS)",
+     "Sea Surface Temperature (SST) analyses"
+    ]
+   },
+   {
+    "doc": "01792_sfj_54_12_54_12_840",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "経済企画庁 消費動向調査",
+      "cat": "missing",
+      "hit": "消費動向調査"
+     }
+    ],
+    "pred": [
+     "消費動向調査",
+     "消費者動向調査"
+    ]
+   },
+   {
+    "doc": "01859_jrps_4_1_4_57",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "多面的機能支払交付金 実施状況報告(令和元年度)",
+      "cat": "exact",
+      "hit": "多面的機能支払交付金 実施状況報告（令和元年度）"
+     },
+     {
+      "gold": "各都道府県作成の多面的機能支払交付金報告書 2019年データ(約2万活動組織)",
+      "cat": "missing",
+      "hit": "多面的機能支払交付金報告書の 2019 年のデータ"
+     }
+    ],
+    "pred": [
+     "多面的機能支払交付金 実施状況報告（令和元年度）",
+     "多面的機能支払交付金報告書の 2019 年のデータ"
+    ]
+   },
+   {
+    "doc": "02118_bbb_74_7_74_100078",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "GenBank/DDBJ Nucleotide Sequence Database (accession no. AB530166)",
+      "cat": "missing",
+      "hit": "GenBank"
+     }
+    ],
+    "pred": [
+     "GenBank",
+     "DDBJ"
+    ]
+   },
+   {
+    "doc": "02133_nmc_54_1_54_oa2013-0201",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "Japanese Registry of Neuroendovascular Therapy (JR-NET)",
+      "cat": "exact",
+      "hit": "Japanese Registry of Neuroendovascular Therapy (JR-NET)"
+     },
+     {
+      "gold": "JR-NET2",
+      "cat": "exact",
+      "hit": "JR-NET2"
+     }
+    ],
+    "pred": [
+     "JR-NET",
+     "JR-NET2",
+     "Japanese Registry of Neuroendovascular Therapy (JR-NET)"
+    ]
+   },
+   {
+    "doc": "02138_faruawpsj_57_8_57_777",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "STEP データベース",
+      "cat": "exact",
+      "hit": "STEP データベース"
+     },
+     {
+      "gold": "FDA Generally Recognized As Safe データベース",
+      "cat": "exact",
+      "hit": "FDA Generally Recognized As Safe データベース"
+     }
+    ],
+    "pred": [
+     "STEP データベース",
+     "enerally Recognized As Safe データベース",
+     "FDA Generally Recognized As Safe データベース"
+    ]
+   },
+   {
+    "doc": "02180_johokanri_45_11_45_11_798",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "香港センサス統計局",
+      "cat": "missing",
+      "hit": "香港センサス"
+     },
+     {
+      "gold": "総務省「平成14年度情報通信白書」",
+      "cat": "missing",
+      "hit": "平成14年度情報通信白書"
+     },
+     {
+      "gold": "香港電訊管理局",
+      "cat": "missing",
+      "hit": "香港センサス"
+     }
+    ],
+    "pred": [
+     "平成14年度情報通信白書",
+     "香港センサス"
+    ]
+   },
+   {
+    "doc": "02192_jamt_73_3_73_23-108",
+    "zone": "A",
+    "n_gold": 5,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "Human T-lymphotropic virus 1, complete genome (accession NC_001436)",
+      "cat": "exact",
+      "hit": "Human T-lymphotropic virus 1, complete genome (accession NC_001436)"
+     },
+     {
+      "gold": "NP_955618",
+      "cat": "missing",
+      "hit": "NCBI"
+     },
+     {
+      "gold": "NP_955617",
+      "cat": "missing",
+      "hit": "NCBI"
+     },
+     {
+      "gold": "NP_057865",
+      "cat": "missing",
+      "hit": "NCBI"
+     },
+     {
+      "gold": "NP_955621",
+      "cat": "missing",
+      "hit": "NCBI"
+     }
+    ],
+    "pred": [
+     "NCBI",
+     "Human T-lymphotropic virus 1, complete genome (accession NC_001436)"
+    ]
+   },
+   {
+    "doc": "02193_jibs2001_70_2_70_2_105",
+    "zone": "A",
+    "n_gold": 7,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "AB050439",
+      "cat": "missing",
+      "hit": "DDBJ"
+     },
+     {
+      "gold": "L41641",
+      "cat": "missing",
+      "hit": "EMBL-EBI"
+     },
+     {
+      "gold": "X76568",
+      "cat": "missing",
+      "hit": "GenBank"
+     },
+     {
+      "gold": "X00129",
+      "cat": "missing",
+      "hit": "GenBank"
+     },
+     {
+      "gold": "U15656",
+      "cat": "missing",
+      "hit": "DDBJ/GenBank/EMBL sequence data banks"
+     },
+     {
+      "gold": "X64714",
+      "cat": "missing",
+      "hit": "GenBank"
+     },
+     {
+      "gold": "J02611",
+      "cat": "missing",
+      "hit": "DDBJ"
+     }
+    ],
+    "pred": [
+     "GenBank",
+     "DDBJ",
+     "EMBL-EBI",
+     "DDBJ/GenBank/EMBL sequence data banks"
+    ]
+   },
+   {
+    "doc": "02240_jstroke_41_2_41_10626",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "第2回東京都脳卒中救急搬送体制実態調査",
+      "cat": "exact",
+      "hit": "第2回東京都脳卒中救急搬送体制実態調査"
+     }
+    ],
+    "pred": [
+     "第2回東京都脳卒中救急搬送体制実態調査"
+    ]
+   },
+   {
+    "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+    "zone": "A",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "COCO データセット",
+      "cat": "exact",
+      "hit": "COCO データセット"
+     },
+     {
+      "gold": "唐津魚市場で撮影した魚画像データ(1308 枚,5 種)",
+      "cat": "missing",
+      "hit": "COCO データセット"
+     }
+    ],
+    "pred": [
+     "COCO データセット"
+    ]
+   },
+   {
+    "doc": "10",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "農林業センサス",
+      "cat": "missing",
+      "hit": "総務省統計局"
+     },
+     {
+      "gold": "農業構造動態調査報告書",
+      "cat": "missing",
+      "hit": "総務省統計局"
+     },
+     {
+      "gold": "就業構造基本調査",
+      "cat": "missing",
+      "hit": "総務省統計局"
+     }
+    ],
+    "pred": [
+     "総務省統計局"
+    ]
+   },
+   {
+    "doc": "29_0_29_91",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "水文水質データベース",
+      "cat": "exact",
+      "hit": "水文水質データベース"
+     },
+     {
+      "gold": "ダム諸量データベース",
+      "cat": "exact",
+      "hit": "ダム諸量データベース"
+     },
+     {
+      "gold": "国土交通省が開示した堆砂データ",
+      "cat": "missing",
+      "hit": "水文水質データベース"
+     }
+    ],
+    "pred": [
+     "水文水質データベース",
+     "ダム諸量データベース"
+    ]
+   },
+   {
+    "doc": "38_0_38_78",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "世界農林業センサス",
+      "cat": "exact",
+      "hit": "世界農林業センサス"
+     }
+    ],
+    "pred": [
+     "農林業センサス",
+     "世界農林業センサス",
+     "年センサス"
+    ]
+   },
+   {
+    "doc": "51_3+4_51_3+4_21",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Swiss-Prot",
+      "cat": "missing",
+      "hit": "UniProt"
+     }
+    ],
+    "pred": [
+     "UniProt"
+    ]
+   },
+   {
+    "doc": "55_1_55_B12009",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "公益財団法人東京都予防医学協会が管理するデータベース",
+      "cat": "exact",
+      "hit": "公益財団法人東京都予防医学協会が管理するデータベース"
+     }
+    ],
+    "pred": [
+     "公益財団法人東京都予防医学協会が管理するデータベース"
+    ]
+   },
+   {
+    "doc": "59_3-4_59_79",
+    "zone": "A",
+    "n_gold": 3,
+    "n_pred": 5,
+    "items": [
+     {
+      "gold": "国土数値情報(流域メッシュデータ・河川データ)",
+      "cat": "missing",
+      "hit": "流域メッシュデータ"
+     },
+     {
+      "gold": "大阪湾一斉調査データ",
+      "cat": "exact",
+      "hit": "大阪湾一斉調査データ"
+     },
+     {
+      "gold": "公共用水域水質測定結果",
+      "cat": "missing",
+      "hit": "大阪湾再生水質一斉調査"
+     }
+    ],
+    "pred": [
+     "国土数値情報",
+     "大阪湾一斉調査データ",
+     "大阪湾再生水質一斉調査",
+     "河川ラインデータ",
+     "流域メッシュデータ"
+    ]
+   },
+   {
+    "doc": "5_55",
+    "zone": "A",
+    "n_gold": 1,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "NCBI database",
+      "cat": "exact",
+      "hit": "NCBI database"
+     }
+    ],
+    "pred": [
+     "PDB",
+     "タンパク質立体構造データベース",
+     "NCBI",
+     "NCBI database"
+    ]
+   },
+   {
+    "doc": "00328_aija_66_540_66_KJ00004226029",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "標準気象データ(東京)",
+      "cat": "exact",
+      "hit": "標準気象データ（東京）"
+     }
+    ],
+    "pred": [
+     "標準気象データ（東京）"
+    ]
+   },
+   {
+    "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "Swiss-Prot",
+      "cat": "missing",
+      "hit": "UniProt"
+     }
+    ],
+    "pred": [
+     "UniProt"
+    ]
+   },
+   {
+    "doc": "00419_jshwr_17_0_17_0_42",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "NTTレゾナント社のgooリサーチ",
+      "cat": "missing",
+      "hit": "気象庁"
+     }
+    ],
+    "pred": [
+     "気象庁"
+    ]
+   },
+   {
+    "doc": "00660_asafas_20_2_20_195",
+    "zone": "B",
+    "n_gold": 3,
+    "n_pred": 7,
+    "items": [
+     {
+      "gold": "1983 年センサス",
+      "cat": "missing",
+      "hit": "年センサス"
+     },
+     {
+      "gold": "2014年センサス",
+      "cat": "missing",
+      "hit": "年センサス"
+     },
+     {
+      "gold": "英領期の人口センサス",
+      "cat": "missing",
+      "hit": "英領期センサス"
+     }
+    ],
+    "pred": [
+     "年センサス",
+     "人口センサス",
+     "英領期センサス",
+     "年12州センサス",
+     "タイ国センサス",
+     "国勢調査",
+     "Open Myanmar Initiative 作成の候補者データ"
+    ]
+   },
+   {
+    "doc": "00697_biophysico_16_0_16_68",
+    "zone": "B",
+    "n_gold": 6,
+    "n_pred": 16,
+    "items": [
+     {
+      "gold": "ENSEMBL",
+      "cat": "exact",
+      "hit": "ENSEMBL"
+     },
+     {
+      "gold": "UniProt",
+      "cat": "exact",
+      "hit": "UniProt"
+     },
+     {
+      "gold": "gnomAD",
+      "cat": "exact",
+      "hit": "gnomAD"
+     },
+     {
+      "gold": "ClinVar",
+      "cat": "exact",
+      "hit": "ClinVar"
+     },
+     {
+      "gold": "PDB",
+      "cat": "exact",
+      "hit": "PDB"
+     },
+     {
+      "gold": "PDBj",
+      "cat": "exact",
+      "hit": "PDBj"
+     }
+    ],
+    "pred": [
+     "PDB",
+     "ClinVar",
+     "UniProt",
+     "4xwk",
+     "5do7",
+     "5ko2",
+     "5och",
+     "5w81"
+    ]
+   },
+   {
+    "doc": "00722_jssxmeeting_37_0_37_2",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 11,
+    "items": [
+     {
+      "gold": "大規模医療情報データベース",
+      "cat": "en_ja",
+      "hit": "GO"
+     },
+     {
+      "gold": "日本人ゲノムデータベース",
+      "cat": "en_ja",
+      "hit": "GO"
+     }
+    ],
+    "pred": [
+     "GO",
+     "Allen brain Atlas",
+     "Database of Tohoku Medical Megabank Organization (8.3K JPN and 14K JPN)",
+     "FAERS",
+     "Genomics of Drug Sensitivity in Cancer 1 (GDSC1)",
+     "Japanese population reference panel 8.3K and 14K JPN",
+     "National Center for Biotechnology Information database",
+     "Open TGGATEs"
+    ]
+   },
+   {
+    "doc": "00903_jspfsm_66_5_66_386",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "秋田県脳卒中発症登録",
+      "cat": "exact",
+      "hit": "秋田県脳卒中発症登録"
+     }
+    ],
+    "pred": [
+     "平成28年度版高齢社会白書",
+     "秋田県脳卒中発症登録"
+    ]
+   },
+   {
+    "doc": "00930_ijoms_19_2_19_71",
+    "zone": "B",
+    "n_gold": 3,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "Statistical Data on Nursing Service in Japan 2018",
+      "cat": "missing",
+      "hit": "statistical data on nursing services in Japan 2018"
+     },
+     {
+      "gold": "Statistical Data on Oral Health in Japan 2018",
+      "cat": "exact",
+      "hit": "statistical data on oral health in Japan 2018"
+     },
+     {
+      "gold": "Report on Public Health Administration and Services of Ministry of Health, Labor and Welfare",
+      "cat": "missing",
+      "hit": "statistical data on nursing services in Japan 2018"
+     }
+    ],
+    "pred": [
+     "population estimates for each prefecture",
+     "statistical data on nursing services in Japan 2018",
+     "statistical data on oral health in Japan 2018"
+    ]
+   },
+   {
+    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 5,
+    "items": [
+     {
+      "gold": "DDBJ(Accession nos. LC815090-LC815096)",
+      "cat": "en_ja",
+      "hit": "日本 DNA データバンク"
+     },
+     {
+      "gold": "DDBJ Accession no. AB559485",
+      "cat": "exact",
+      "hit": "DDBJ Accession no. AB559485"
+     }
+    ],
+    "pred": [
+     "DDBJ",
+     "日本 DNA データバンク",
+     "Accession nos. LC815090-LC815096",
+     "DDBJ Accession no. AB559485",
+     "日本 DNA データバンク (DDBJ)"
+    ]
+   },
+   {
+    "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 3,
+    "items": [
+     {
+      "gold": "家畜改良事業団 牛群検定記録(2013年~2015年)",
+      "cat": "missing",
+      "hit": "牛群検定日乳量記録"
+     },
+     {
+      "gold": "農林水産省 農業経営統計調査 畜産物生産費統計(2013年~2015年)",
+      "cat": "missing",
+      "hit": "農業経営統計調査"
+     }
+    ],
+    "pred": [
+     "農業経営統計調査",
+     "牛群検定日乳量記録",
+     "畜産物生産費統計"
+    ]
+   },
+   {
+    "doc": "01048_uhs_2014_85_2014_15",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 4,
+    "items": [
+     {
+      "gold": "国土交通省『平成20年住生活総合調査』個票データ",
+      "cat": "missing",
+      "hit": "平成20年住生活総合調査"
+     },
+     {
+      "gold": "総務省『住宅土地統計調査』(住生活総合調査のサブサンプル)",
+      "cat": "missing",
+      "hit": "住宅土地統計調査"
+     }
+    ],
+    "pred": [
+     "国土交通白書",
+     "土地白書",
+     "住宅土地統計調査",
+     "平成20年住生活総合調査"
+    ]
+   },
+   {
+    "doc": "01049_ckg_19_1_19_169",
+    "zone": "B",
+    "n_gold": 3,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "平成28年版小田原市統計要覧",
+      "cat": "exact",
+      "hit": "平成28年版小田原市統計要覧"
+     },
+     {
+      "gold": "近代的果樹園経営の指標(2016)",
+      "cat": "missing",
+      "hit": "神奈川県の近代的果樹園経営の指標(2016)"
+     },
+     {
+      "gold": "広島県果樹農業振興計画",
+      "cat": "missing",
+      "hit": "神奈川県の近代的果樹園経営の指標(2016)"
+     }
+    ],
+    "pred": [
+     "平成28年版小田原市統計要覧",
+     "神奈川県の近代的果樹園経営の指標(2016)"
+    ]
+   },
+   {
+    "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "標準ディジタル画像データベース(胸部腫瘤陰影像および非腫瘤陰影像)",
+      "cat": "missing",
+      "hit": "標準ディジタル画像データベース"
+     },
+     {
+      "gold": "マンモグラフィ典型症例画像データベース",
+      "cat": "missing",
+      "hit": "標準ディジタル画像データベース"
+     }
+    ],
+    "pred": [
+     "標準ディジタル画像データベース"
+    ]
+   },
+   {
+    "doc": "01096_johokanri_45_9_45_9_613",
+    "zone": "B",
+    "n_gold": 2,
+    "n_pred": 2,
+    "items": [
+     {
+      "gold": "S·F·X KnowledgeBase",
+      "cat": "en_ja",
+      "hit": "利用統計データ"
+     },
+     {
+      "gold": "CrossRef MDDB",
+      "cat": "en_ja",
+      "hit": "利用統計データ"
+     }
+    ],
+    "pred": [
+     "NCBI",
+     "利用統計データ"
+    ]
+   },
+   {
+    "doc": "02046_jans_40_0_40_40529",
+    "zone": "B",
+    "n_gold": 1,
+    "n_pred": 1,
+    "items": [
+     {
+      "gold": "病院データベース",
+      "cat": "exact",
+      "hit": "病院データベース"
+     }
+    ],
+    "pred": [
+     "病院データベース"
+    ]
+   }
+  ]
+ }
+}

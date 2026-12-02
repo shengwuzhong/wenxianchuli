@@ -1,12 +1,12 @@
 {
  "doc": "42_103",
  "ws": "main",
- "frozen_at": "2026-12-02 14:20",
+ "frozen_at": "2026-12-02 14:58",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: cspan 最终形态(HTML sup/串联多引/片假名/混用括号/分号作者年份/上标不受编号上限)",
+ "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
  "metadata": {
   "doc": "42_103",
-  "generated": "2026-12-02T06:20:56.163772+00:00",
+  "generated": "2026-12-02T06:58:34.516059+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -341,7 +341,8 @@
     "source": "llm",
     "sources": [
      "llm"
-    ]
+    ],
+    "raw": "Skype"
    }
   ],
   "datasets": [
@@ -362,7 +363,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "登錄施設年報"
    },
    {
     "kind": "dataset",
@@ -381,7 +383,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "登録施設令和5年年報"
    }
   ],
   "references": [

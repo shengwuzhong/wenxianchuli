@@ -1,12 +1,12 @@
 {
  "doc": "52_230302",
  "ws": "main",
- "frozen_at": "2026-12-02 10:52",
+ "frozen_at": "2026-12-02 14:58",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-VALUE-NORM: 机构去语言重复/去重后的形态",
+ "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
  "metadata": {
   "doc": "52_230302",
-  "generated": "2026-12-02T02:52:24.583189+00:00",
+  "generated": "2026-12-02T06:58:37.223027+00:00",
   "title": {
    "value": "中性子回折実験で探る高温高圧下での Si を含んだ hcp 鉄の水素化挙動",
    "page": 1,
@@ -299,7 +299,8 @@
     "grant_no": "JP18H05224",
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "JP18H05224"
    },
    {
     "kind": "funding",
@@ -325,7 +326,8 @@
     "grant_no": "22J21462",
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "22J21462"
    }
   ],
   "software": [
@@ -346,7 +348,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "GSAS"
    },
    {
     "kind": "software",
@@ -365,7 +368,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "Z-Rietveld"
    }
   ],
   "datasets": [],

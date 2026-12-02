@@ -1,0 +1,678 @@
+[
+ {
+  "doc": "00011_jacc_51_0_51_0_133",
+  "ok": false,
+  "gold": [
+   "PhysioBank(sleep-edf, 識別符号 sc4002e0, sc4012e0, sc4102e0, sc4112e0)"
+  ],
+  "vals": [
+   "生体信号データベース",
+   "PhysioBank",
+   "sc4002e0",
+   "sc4012e0"
+  ]
+ },
+ {
+  "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+  "ok": false,
+  "gold": [
+   "気象庁気象月報(2000.1月~3月の屋久島の最多風向)"
+  ],
+  "vals": [
+   "気象庁気象月報"
+  ]
+ },
+ {
+  "doc": "00067_shogakushodoshi_2024_34_2024_1",
+  "ok": true,
+  "gold": [
+   "早稲田大学図書館古典籍総合データベース"
+  ],
+  "vals": [
+   "早稲田大学図書館古典籍総合データベース"
+  ]
+ },
+ {
+  "doc": "00084_jsis_2010_611_2010_611_157",
+  "ok": false,
+  "gold": [
+   "Webcat Plus"
+  ],
+  "vals": [
+   "コンセンサス",
+   "Webcat Plus"
+  ]
+ },
+ {
+  "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+  "ok": true,
+  "gold": [
+   "平成25年版消費者白書"
+  ],
+  "vals": [
+   "平成25年版消費者白書"
+  ]
+ },
+ {
+  "doc": "00106_ajhs_6_0_6_59",
+  "ok": false,
+  "gold": [
+   "沖縄県総合教育センター研究集録、病弱特別支援学校の研究集録(文献抽出に用いたデータベース、全173件)"
+  ],
+  "vals": [
+   "沖縄県総合教育センター研究集録",
+   "沖縄県立総合教育センター研究集録",
+   "病弱特別支援学校研究集録"
+  ]
+ },
+ {
+  "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+  "ok": true,
+  "gold": [
+   "iweb",
+   "筑波コーパス"
+  ],
+  "vals": [
+   "iweb",
+   "筑波コーパス"
+  ]
+ },
+ {
+  "doc": "00129_jshuppan_52_0_52_1",
+  "ok": false,
+  "gold": [
+   "『出版指標年報』の統計情報"
+  ],
+  "vals": [
+   "出版指標年報"
+  ]
+ },
+ {
+  "doc": "00506_jssep_31_0_31_183",
+  "ok": false,
+  "gold": [
+   "国勢調査 (2005)"
+  ],
+  "vals": [
+   "総務省統計局",
+   "国勢調査 (2005)",
+   "日本.csv",
+   "統計表・第1表"
+  ]
+ },
+ {
+  "doc": "00536_let_57_0_57_1",
+  "ok": false,
+  "gold": [
+   "proto-ANEW-JLE",
+   "ANEW database",
+   "MRC Psycholinguistic Database",
+   "ARC Nonword Database",
+   "The English Lexicon Project"
+  ],
+  "vals": [
+   "ANEW database (Bradley & Lang, 1999; for L1)",
+   "ARC Nonword Database (Rastle et al., 2002)",
+   "BNC",
+   "MRC Psycholinguistic Database",
+   "New Academic Word List (Browne, Culligan, & Phillips, 2013)",
+   "proto-ANEW-JLE (Kanazawa, 2016b; for LX)",
+   "proto-ANEW-JLE wordlist (Kanazawa, 2016b)"
+  ]
+ },
+ {
+  "doc": "00568_taiikushi_30_0_30_1",
+  "ok": false,
+  "gold": [
+   "文部省年報 各年度版",
+   "埼玉県統計書 各年度版"
+  ],
+  "vals": [
+   "文部省年報",
+   "日本教師教育学会編\n日本教師教育学会年報",
+   "埼玉県統計書"
+  ]
+ },
+ {
+  "doc": "00789_jscejoe_68_2_68_I_1291",
+  "ok": true,
+  "gold": [
+   "NOWPHAS"
+  ],
+  "vals": [
+   "NOWPHAS"
+  ]
+ },
+ {
+  "doc": "00831_jasmin_2011f_0_2011f_0_26",
+  "ok": true,
+  "gold": [
+   "Alexa Traffic Ranking"
+  ],
+  "vals": [
+   "Alexa Traffic Ranking"
+  ]
+ },
+ {
+  "doc": "00852_bpb_34_1_34_1_135",
+  "ok": false,
+  "gold": [
+   "UniProtKB/Swiss-Prot accession number P02769"
+  ],
+  "vals": [
+   "UniProtKB/Swiss-Prot"
+  ]
+ },
+ {
+  "doc": "01178_jcul_78_0_78_1231",
+  "ok": true,
+  "gold": [
+   "日本の図書館統計"
+  ],
+  "vals": [
+   "日本の図書館統計"
+  ]
+ },
+ {
+  "doc": "01201_sabo_76_4_76_3",
+  "ok": false,
+  "gold": [
+   "20万分の1日本シームレス地質図",
+   "阿蘇火山地質図",
+   "K-NET・KiK-net 強震観測データ"
+  ],
+  "vals": [
+   "気象庁",
+   "10 mDEM",
+   "1／25，000地形図の等高線データ",
+   "K-NET",
+   "KiK-net",
+   "崩壊ポリゴン",
+   "最大加速度データ",
+   "空中写真（オルソ画像）",
+   "航空レーザ測量結果（1 m メッシュ標高データ）"
+  ]
+ },
+ {
+  "doc": "01233_worksrev_4_3_4_1",
+  "ok": false,
+  "gold": [
+   "内閣府「外国人労働者の受け入れに関する世論調査」",
+   "外国人雇用に関する特別調査",
+   "ワーキングパーソン調査2008",
+   "在日外国人の就業意識に関する調査"
+  ],
+  "vals": [
+   "ワーキングパーソン調査2008",
+   "在日外国人の就業意識に関する調査",
+   "外国人雇用に関する特別調査"
+  ]
+ },
+ {
+  "doc": "01291_swsj_63_1_63_1_29",
+  "ok": false,
+  "gold": [
+   "Digital data from the Japan Coast Guard(海上保安庁水路部提供の海底地形デジタルデータ)"
+  ],
+  "vals": [
+   "海底地形図"
+  ]
+ },
+ {
+  "doc": "01510_jaibs_14_2_14_1",
+  "ok": false,
+  "gold": [
+   "Eora と UNCTAD の付加価値貿易のデータ",
+   "我が国企業の海外事業活動基本調査"
+  ],
+  "vals": [
+   "Eora（オーストラリア）",
+   "UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ（www.worldmrio.com）",
+   "我が国企業の海外事業活動基本調査"
+  ]
+ },
+ {
+  "doc": "01532_jin_125_0_125_KJ00007563162",
+  "ok": false,
+  "gold": [
+   "Nakayoshi と Kuchibue データベース",
+   "朝日新聞 1993 年版・日本経済新聞 2002 年版(tri-gram 表作成用)"
+  ],
+  "vals": [
+   "認識用船名データベース"
+  ]
+ },
+ {
+  "doc": "01584_jmsj_88_5_88_5_799",
+  "ok": false,
+  "gold": [
+   "JRA-25/JCDAS",
+   "Besttrack data(Regional Specialized Meteorological Center, Tokyo)",
+   "Sea Surface Temperature (SST) analyses(Ishii et al. 2005)",
+   "MOVE/MRI.COM"
+  ],
+  "vals": [
+   "Besttrack data",
+   "JRA-25/JCDAS",
+   "Japan Climate Data Assimilation System (JCDAS)",
+   "Sea Surface Temperature (SST) analyses (Ishii et al. 2005)"
+  ]
+ },
+ {
+  "doc": "01792_sfj_54_12_54_12_840",
+  "ok": false,
+  "gold": [
+   "経済企画庁 消費動向調査"
+  ],
+  "vals": [
+   "消費動向調査",
+   "消費者動向調査"
+  ]
+ },
+ {
+  "doc": "01859_jrps_4_1_4_57",
+  "ok": false,
+  "gold": [
+   "多面的機能支払交付金 実施状況報告(令和元年度)",
+   "各都道府県作成の多面的機能支払交付金報告書 2019年データ(約2万活動組織)"
+  ],
+  "vals": [
+   "多面的機能支払交付金 実施状況報告（令和元年度）",
+   "多面的機能支払交付金報告書の 2019 年のデータ"
+  ]
+ },
+ {
+  "doc": "02118_bbb_74_7_74_100078",
+  "ok": false,
+  "gold": [
+   "GenBank/DDBJ Nucleotide Sequence Database (accession no. AB530166)"
+  ],
+  "vals": [
+   "Genbank",
+   "DDBJ"
+  ]
+ },
+ {
+  "doc": "02133_nmc_54_1_54_oa2013-0201",
+  "ok": true,
+  "gold": [
+   "Japanese Registry of Neuroendovascular Therapy (JR-NET)",
+   "JR-NET2"
+  ],
+  "vals": [
+   "JR-NET2",
+   "Japanese Registry of Neuroendovascular Therapy (JR-NET)"
+  ]
+ },
+ {
+  "doc": "02138_faruawpsj_57_8_57_777",
+  "ok": false,
+  "gold": [
+   "STEP データベース",
+   "FDA Generally Recognized As Safe データベース"
+  ],
+  "vals": [
+   "STEP データベース",
+   "enerally Recognized As Safe データベース",
+   "FDA Generally Recognized As Safe データベース"
+  ]
+ },
+ {
+  "doc": "02180_johokanri_45_11_45_11_798",
+  "ok": false,
+  "gold": [
+   "香港センサス統計局",
+   "総務省「平成14年度情報通信白書」",
+   "香港電訊管理局"
+  ],
+  "vals": [
+   "平成14年度情報通信白書",
+   "香港センサス"
+  ]
+ },
+ {
+  "doc": "02192_jamt_73_3_73_23-108",
+  "ok": false,
+  "gold": [
+   "Human T-lymphotropic virus 1, complete genome (accession NC_001436)",
+   "NP_955618",
+   "NP_955617",
+   "NP_057865",
+   "NP_955621"
+  ],
+  "vals": [
+   "NCBI",
+   "Human T-lymphotropic virus 1, complete genome (accession NC_001436)"
+  ]
+ },
+ {
+  "doc": "02193_jibs2001_70_2_70_2_105",
+  "ok": false,
+  "gold": [
+   "AB050439",
+   "L41641",
+   "X76568",
+   "X00129",
+   "U15656",
+   "X64714",
+   "J02611"
+  ],
+  "vals": [
+   "DDBJ/GenBank/EMBL sequence data banks"
+  ]
+ },
+ {
+  "doc": "02240_jstroke_41_2_41_10626",
+  "ok": true,
+  "gold": [
+   "第2回東京都脳卒中救急搬送体制実態調査"
+  ],
+  "vals": [
+   "第2回東京都脳卒中救急搬送体制実態調査"
+  ]
+ },
+ {
+  "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+  "ok": false,
+  "gold": [
+   "COCO データセット",
+   "唐津魚市場で撮影した魚画像データ(1308 枚,5 種)"
+  ],
+  "vals": [
+   "COCO データセット"
+  ]
+ },
+ {
+  "doc": "10",
+  "ok": false,
+  "gold": [
+   "農林業センサス",
+   "農業構造動態調査報告書",
+   "就業構造基本調査"
+  ],
+  "vals": [
+   "総務省統計局"
+  ]
+ },
+ {
+  "doc": "29_0_29_91",
+  "ok": false,
+  "gold": [
+   "水文水質データベース",
+   "ダム諸量データベース",
+   "国土交通省が開示した堆砂データ"
+  ],
+  "vals": [
+   "水文水質データベース",
+   "ダム諸量データベース"
+  ]
+ },
+ {
+  "doc": "38_0_38_78",
+  "ok": false,
+  "gold": [
+   "世界農林業センサス"
+  ],
+  "vals": [
+   "農林業センサス（以下、センサス）",
+   "世界農林業センサス（以下、センサス）",
+   "80年センサス"
+  ]
+ },
+ {
+  "doc": "51_3+4_51_3+4_21",
+  "ok": true,
+  "gold": [
+   "Swiss-Prot"
+  ],
+  "vals": [
+   "Swiss-Prot"
+  ]
+ },
+ {
+  "doc": "55_1_55_B12009",
+  "ok": true,
+  "gold": [
+   "公益財団法人東京都予防医学協会が管理するデータベース"
+  ],
+  "vals": [
+   "公益財団法人東京都予防医学協会が管理するデータベース"
+  ]
+ },
+ {
+  "doc": "59_3-4_59_79",
+  "ok": false,
+  "gold": [
+   "国土数値情報(流域メッシュデータ・河川データ)",
+   "大阪湾一斉調査データ",
+   "公共用水域水質測定結果"
+  ],
+  "vals": [
+   "国土数値情報（国土交通省，2009）",
+   "大阪湾一斉調査データ",
+   "大阪湾再生水質一斉調査",
+   "河川ラインデータ",
+   "流域メッシュデータ"
+  ]
+ },
+ {
+  "doc": "5_55",
+  "ok": false,
+  "gold": [
+   "NCBI database"
+  ],
+  "vals": [
+   "タンパク質立体構造データベース (PDB)",
+   "NCBI database"
+  ]
+ },
+ {
+  "doc": "00328_aija_66_540_66_KJ00004226029",
+  "ok": true,
+  "gold": [
+   "標準気象データ(東京)"
+  ],
+  "vals": [
+   "標準気象データ（東京）"
+  ]
+ },
+ {
+  "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+  "ok": true,
+  "gold": [
+   "Swiss-Prot"
+  ],
+  "vals": [
+   "Swiss-Prot"
+  ]
+ },
+ {
+  "doc": "00419_jshwr_17_0_17_0_42",
+  "ok": false,
+  "gold": [
+   "NTTレゾナント社のgooリサーチ"
+  ],
+  "vals": [
+   "気象庁"
+  ]
+ },
+ {
+  "doc": "00660_asafas_20_2_20_195",
+  "ok": false,
+  "gold": [
+   "1983 年センサス",
+   "2014年センサス",
+   "英領期の人口センサス"
+  ],
+  "vals": [
+   "1983 年センサス",
+   "人口センサス",
+   "英領期センサス",
+   "1904年12州センサス",
+   "タイ国センサス",
+   "国勢調査",
+   "Open Myanmar Initiative 作成の候補者データ"
+  ]
+ },
+ {
+  "doc": "00697_biophysico_16_0_16_68",
+  "ok": false,
+  "gold": [
+   "ENSEMBL",
+   "UniProt",
+   "gnomAD",
+   "ClinVar",
+   "PDB",
+   "PDBj"
+  ],
+  "vals": [
+   "PDB",
+   "ClinVar",
+   "UniProt",
+   "4xwk",
+   "5do7",
+   "5ko2",
+   "5och",
+   "5w81",
+   "5wua",
+   "5ywc",
+   "6c0v",
+   "6hbu",
+   "ENSEMBL",
+   "PDBj",
+   "gnomAD database"
+  ]
+ },
+ {
+  "doc": "00722_jssxmeeting_37_0_37_2",
+  "ok": false,
+  "gold": [
+   "大規模医療情報データベース",
+   "日本人ゲノムデータベース"
+  ],
+  "vals": [
+   "Gene ontology",
+   "Allen brain Atlas",
+   "Database of Tohoku Medical Megabank Organization (8.3K JPN and 14K JPN)",
+   "FAERS",
+   "Genomics of Drug Sensitivity in Cancer 1 (GDSC1)",
+   "Japanese population reference panel 8.3K and 14K JPN",
+   "National Center for Biotechnology Information database",
+   "Open TGGATEs",
+   "Pubchem BioAssays database",
+   "monkey Kpuu, brain dataset",
+   "rat Kpuu, brain dataset"
+  ]
+ },
+ {
+  "doc": "00903_jspfsm_66_5_66_386",
+  "ok": false,
+  "gold": [
+   "秋田県脳卒中発症登録"
+  ],
+  "vals": [
+   "平成28年度版高齢社会白書",
+   "秋田県脳卒中発症登録"
+  ]
+ },
+ {
+  "doc": "00930_ijoms_19_2_19_71",
+  "ok": false,
+  "gold": [
+   "Statistical Data on Nursing Service in Japan 2018",
+   "Statistical Data on Oral Health in Japan 2018",
+   "Report on Public Health Administration and Services of Ministry of Health, Labor and Welfare"
+  ],
+  "vals": [
+   "population estimates for each prefecture",
+   "statistical data on nursing services in Japan 2018 (11)",
+   "statistical data on oral health in Japan 2018 (12,13)"
+  ]
+ },
+ {
+  "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+  "ok": false,
+  "gold": [
+   "DDBJ(Accession nos. LC815090-LC815096)",
+   "DDBJ Accession no. AB559485"
+  ],
+  "vals": [
+   "日本 DNA データバンク (DDBJ)",
+   "Accession nos. LC815090-LC815096",
+   "DDBJ Accession no. AB559485"
+  ]
+ },
+ {
+  "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+  "ok": false,
+  "gold": [
+   "家畜改良事業団 牛群検定記録(2013年~2015年)",
+   "農林水産省 農業経営統計調査 畜産物生産費統計(2013年~2015年)"
+  ],
+  "vals": [
+   "農業経営統計調査",
+   "牛群検定日乳量記録(12,760,786件)",
+   "畜産物生産費統計"
+  ]
+ },
+ {
+  "doc": "01048_uhs_2014_85_2014_15",
+  "ok": false,
+  "gold": [
+   "国土交通省『平成20年住生活総合調査』個票データ",
+   "総務省『住宅土地統計調査』(住生活総合調査のサブサンプル)"
+  ],
+  "vals": [
+   "国土交通白書",
+   "土地白書",
+   "住宅土地統計調査",
+   "平成20年住生活総合調査"
+  ]
+ },
+ {
+  "doc": "01049_ckg_19_1_19_169",
+  "ok": false,
+  "gold": [
+   "平成28年版小田原市統計要覧",
+   "近代的果樹園経営の指標(2016)",
+   "広島県果樹農業振興計画"
+  ],
+  "vals": [
+   "平成28年版小田原市統計要覧",
+   "神奈川県の近代的果樹園経営の指標(2016)"
+  ]
+ },
+ {
+  "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+  "ok": false,
+  "gold": [
+   "標準ディジタル画像データベース(胸部腫瘤陰影像および非腫瘤陰影像)",
+   "マンモグラフィ典型症例画像データベース"
+  ],
+  "vals": [
+   "標準ディジタル画像データベース"
+  ]
+ },
+ {
+  "doc": "01096_johokanri_45_9_45_9_613",
+  "ok": false,
+  "gold": [
+   "S·F·X KnowledgeBase",
+   "CrossRef MDDB"
+  ],
+  "vals": [
+   "NCBI",
+   "利用統計データ"
+  ]
+ },
+ {
+  "doc": "02046_jans_40_0_40_40529",
+  "ok": true,
+  "gold": [
+   "病院データベース"
+  ],
+  "vals": [
+   "病院データベース"
+  ]
+ }
+]

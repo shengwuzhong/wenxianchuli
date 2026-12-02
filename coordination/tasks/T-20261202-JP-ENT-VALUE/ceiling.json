@@ -1,0 +1,38 @@
+{
+ "基金": {
+  "items": 93,
+  "forms": {
+   "整句": 33,
+   "带限定语": 43,
+   "裸名": 17
+  },
+  "mixed_docs": 6,
+  "contain_docs": 66,
+  "contain_ok": 52,
+  "contain_rate": 0.7879
+ },
+ "软件": {
+  "items": 136,
+  "forms": {
+   "整句": 0,
+   "带限定语": 15,
+   "裸名": 121
+  },
+  "mixed_docs": 4,
+  "contain_docs": 79,
+  "contain_ok": 61,
+  "contain_rate": 0.7722
+ },
+ "数据集": {
+  "items": 108,
+  "forms": {
+   "整句": 2,
+   "带限定语": 25,
+   "裸名": 81
+  },
+  "mixed_docs": 12,
+  "contain_docs": 53,
+  "contain_ok": 23,
+  "contain_rate": 0.434
+ }
+}

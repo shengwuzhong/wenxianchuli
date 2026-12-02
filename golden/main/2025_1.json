@@ -1,12 +1,12 @@
 {
  "doc": "2025_1",
  "ws": "main",
- "frozen_at": "2026-12-02 14:20",
+ "frozen_at": "2026-12-02 14:58",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: cspan 最终形态(HTML sup/串联多引/片假名/混用括号/分号作者年份/上标不受编号上限)",
+ "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
  "metadata": {
   "doc": "2025_1",
-  "generated": "2026-12-02T06:20:55.564177+00:00",
+  "generated": "2026-12-02T06:58:32.985992+00:00",
   "title": {
    "value": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
    "page": 1,
@@ -3348,7 +3348,8 @@
     ],
     "sources": [
      "rule"
-    ]
+    ],
+    "raw": "文部科学省"
    },
    {
     "kind": "funding",
@@ -3377,29 +3378,11 @@
     "source": "llm",
     "sources": [
      "llm"
-    ]
+    ],
+    "raw": "奈良盆地東縁断層帯における重点的な調査観測"
    }
   ],
   "software": [
-   {
-    "kind": "software",
-    "name_model": "SPW",
-    "source": "rule",
-    "locations": [
-     {
-      "segments": [
-       {
-        "uid": "u3_11",
-        "page": 4,
-        "slice": "SPW"
-       }
-      ]
-     }
-    ],
-    "sources": [
-     "rule"
-    ]
-   },
    {
     "kind": "software",
     "name_model": "SPW Ver. 2",
@@ -3421,13 +3404,24 @@
         "extended": false
        }
       ]
+     },
+     {
+      "segments": [
+       {
+        "uid": "u3_11",
+        "page": 4,
+        "slice": "SPW"
+       }
+      ]
      }
     ],
     "annotations": [],
-    "source": "llm",
+    "source": "llm+rule",
     "sources": [
-     "llm"
-    ]
+     "llm",
+     "rule"
+    ],
+    "raw": "SPW Ver. 2"
    }
   ],
   "datasets": [],

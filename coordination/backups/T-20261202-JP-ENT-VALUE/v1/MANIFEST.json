@@ -1,0 +1,5999 @@
+{
+ "task": "T-20261202-JP-ENT-VALUE",
+ "count": 295,
+ "files": [
+  {
+   "zone": "A",
+   "doc": "00005_jjsrt_46_4_46_400",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c228367eb8df492af08da63e334a2c743c0fb511d3ac2b3c7da45b57f15faad8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "efe6987c7d2eac7575f176018ebe1b26e60de48975f4ede23b275caf39b2a875"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d9fb19abf07ebacc146738a3fa6c7c4e57338d00b42920e09869946278bcde6f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00006_jasvet_33_1_33_17",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "dbe5e41c28411edc085f95ac9c651aed0c52f9e0fe81e3151dbe792c6a010667"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "ad288dba900658675a417ae69c638b58e86896d62ad0260ac963de367526048f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d9fed184158754b9302d3ebd01859e3088a51c0a3f4fcd227b3d1a8a3345de56"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00010_arepj_53_0_53_199",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "86a7ae852c2b4f4555fb5f8559ed8a7f50262fbb3fcc7538a4bde034825c8bd8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e0ce956cbfdce80cc47749af105a7cd602c94ce723dd764db34d2d755566540e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "15311bbb6379f3b4c2367a7d8d81e235c76ec5eb706e67b152e99e9137d52dce"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00011_jacc_51_0_51_0_133",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0589b1f59908ce4a57798c8617ebcbc79db58f7889cce90e9f736d9ae23a70b7"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9f03c9b653a95e1fb176aac2ac8db953ceb5c4b71c0dda05624e63de309df1d4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5714ac2ed6c19c76b595d56c1ea61f37c7f6857108b612dbef6b322d78f6b0ac"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a6472319b86e025b94109ccf4df533ef9cc33803db45478f96806dad124d60f6"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5f399f413e10d03782c88f8c28805510169653f666a5381a6d50382a9787cc44"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "40825b706af4526d7fc1d0284efb0967c244553241e935b597c10696666cb973"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00028_itetr_35.10_0_35.10_43",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "510aeb512713ff8e4411b944492217c5293850f6579d8c094699f53b617c5458"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3dab9cb71ac140e91b954abee9670666417777279e9be4f756533796fdcc8c09"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "83c14133a6bde98bcf32b7cb3817f70036f3402e5f8f0aee62d0afd9e92a0fe2"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e6a80df593f222666fdfcbbf643919b3c55a2e6ae6c81e8491d2009f0343d521"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5afdb4da55c048cab7b892bbee6e1e56eddc15437c284e4a8635b97b3aaa1bba"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d463bc48950c56704e5cb1226825f6a2ff0ff4835df5a583744d3180618b93f7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00033_jje_47_1_47_Cover1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "6a64bb643c03ef081cc94ed5cead69d2644df2ae5dfb6846e61d0e44d8d5223b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e0d24f2bbd281a870e6cb9d225316f29d55020e8ca08388b8f70970f634fd8d6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4c72bf69fcea38190eee01dc57d9f491c8ac78c0114e4d250ab2bad71852a72a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8ddd793e099f4506d0fedc348f5ad7b22af97a33de05c06952aba6ec98130b14"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "96a2e60f3a49dbe5e8670389bf667ee369fb08d9674a076971c7b39452b59382"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "28d9a35af5dac81692e1cc0a6796cfcd166628f8ab443dd21c93086ab509382a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00038_tjem_208_3_208_3_261",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "25e6391526feddc7a56e4089375a1042d9dc86373174f47f51c1ee5e7e4f49b6"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7051ca78bcfd0a1d8b39d056e1b81cf59fa91b4d7dcd4ff8c48739db1e9f2039"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "66007fe5c0f78274d3d504157f86390ae90e7e5e095207c9ab40e121723f778a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00043_geosocabst_2005_0_2005_222_2",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "95a5e0079030b3f67cfbc428e431f11a4f6d57fd49d328692147317ab6a874ef"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "805777481816eeead64dc1263e1b3702d129ac74e4d102ee22ce86358dfcdd15"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "83bc350b50b49aea64d0ca110cd664cf1d32190a2dd285dc902a0dde78b8cbf2"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5c431184ed2ba17e5f1b2c17d4a617d32ec75232a1c8953cea11324659f24ea9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9a74922e9c213368a4ee38fc0a833d3bced72bfab7e917a3a4a0b5057b00645f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ab10dba1fef35e754a5f4e85994f801071af7c1f2b60b07ea555035ab0116676"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "730fcbe1679c1275e33918a02669384f8181e41786b932d70e12cf6e43dc36c8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bc7610949ad400e034324d9ff3b5f3243f8acf3e356e2c195a8283c63afd0532"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0ee17646bcba88165373425c28f68789e58ae00bcdc5eb13fd4657d475f53a93"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00049_jsoft_28_6_28_952",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cf67c9c2edaf5aa458ec71cb5872bf2888592b89ea91700e1868ba4d57bb10ff"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7e4d472e14a9d7f257db0a15d2b194c2909ceb7d84c884acce848d34bf86de3f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "02af2f0c38be00a504e1edb9910933b0759ab13512cc7f027443b0b00d5cae27"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00052_jsmeiip_2001_0_2001_169",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0af6ff198df2daffe92e46d759121e2099fb92589907a3330d2a64d920117b79"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "88be26f7a0c7fccbb599057bca64bb0a7670f96fd82458f3c6eb5ca48a548c35"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e8ca145aeb2624ba1b54170db50aedf7a5c06e85ce177b776732c879e5cb2731"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00054_analsci_20_3_20_3_575",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "97a225c8f8c3ff53f5f9ae9e19947bca578d539b4419499be0e7ac0a66c9253d"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "43313bdd32348f4d1415db44345a4353dbc5b3dc7e67884cbd1128b35b40311b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d7932f264c7f1b9c9ab003749b833df7fd91bf77d359ca7b6c68f8dd881f1470"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00057_jjca1963_43_2_43_2_AP3",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9c2ce609c6fa748b658f558b1ab0ee0a39c936622899e927fae595bfe1721eb1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d4741384a0de9f780deac8159280abdd11efe0a5daac63f808595017919610fa"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e2a52fe59c27b13c3c669c54a01f51e2faf3d758a0b08b46d556ee6fba175eb3"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cc72963370ed147e7c8d73ad78b3efc7d49181395bdcd304a553f51cc3a04b3a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "0792c6c66794209386a0fd77152ea8c41483c8834798615a8e0316479062da82"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3f1975fbe5390476859170c7d305b8ac8d71b966536daa4c77c31714a9e0ea3f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00064_chiikiigaku_31_6_31_27",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d9836ef3cfa5cded37dcbb3d44645c5c3e90ad4415d596371f86bb126698b58e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "03174cad6e7f92a39105aa5ac68a32b62befd95152080b48bf82015073e27998"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "dc427234668791403d658924c86da16ed48bc103cc29706d3530c58b740979aa"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f50c8fa44f2424cdf6a61b5a8b432763040f10924383c07cc79824b018baeda9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "72c46f3a338d5005bd61848ec188de05166ff4ea174c7b924093e08967ed539f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "878ce6088bac37d438f4ccbbfacad6a4c44d3f24f4402864ed2df2a74e7a8f1a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7826b802ba3c87b62705fed0d7deaa9e934d4cdf4bfe4f80ac5ab0bb247e4098"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "467f8f395de7f171af55fa1d75d84f540d3d087f5068f4d46e24e88670cd4d00"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2c7b896b15050313f021c6c6232e806d645e8ce9ef09110f7b53537b830d291b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00068_bpb_43_10_43_b20-00050",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0aef26b58c5340cd3fd4a961c737390008b75ec47b397ed4c89369c760ef8809"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6b771643ff9e369650f419cefdbf1d42465d3e3dee05a558d1a2dd6e808ea5fa"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "03beb441b813540e641e5eae32b9ba054254916d3b3042ea02f94fa6ea5e57aa"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1a072b5de028197260fa8126671173be5705766106011de81d8470e13928ecbf"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "de120c7c5504c1d0a5008598b2fe8d3e55be9183d33a2b609ff94adec84dfab1"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "be73517af241bc5342ae61ab3a4d386740ca59debae0ede3c0595e341c3a79fd"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00084_jsis_2010_611_2010_611_157",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9df636aff9c10bddc074c62ffd6a0ec5b303984e01ee3f0215b4edbb18266682"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "a9d6cab1994b526f75108ba7f5efc63fe9d3b4450614851a5fdd0e55531000c7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0290d694e65443102df9b1678b620e0b68086e860c82cceb0bddb8347906c375"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "235a0aaf90ebd3892490a3d1153313ef6886f99ee42ed1c7bb0335946a90bbf1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b0f202c5083ae86c8d16cc8237b4e1405dc9480ae5084eaf27b4ce8e73ec1553"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "53aaa88bb72e09dfff8d9470686d6e4d07f3aec84113f962de30aba37ec9212c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "91536b0d4e66a404dfb041768b41e0e6c9a7fe10e99e2f155650944f45bd89a9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "ec1018e7189abffafae3682fa3d4bc37f06ba18605cd892ed255c71b2aa04002"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1a04505abecca8eda7cd6364c467174529194f53a99504c2936193c31cae1f2a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00094_shogakushodoshi_2010_20_2010_20_81",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4dea279445aff4e59c7754bc6914aecdbb82eebbff44e5629f475f9a18f7f6a4"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6acde4cc3f24bb86ff1d414ee80ac4ed2ccd0689b97ca96f6f7fbdcf16ed6628"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "218e1833404835d78b3272bcefba4e8d512f36908496b017ad19bba280f98230"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00095_scej_2007f_0_2007f_0_873",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "26640533a30470e58df6e9a06b52c86337ee017eea5cf8857574f11848ded0a2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9a4b200757cda162406e89e6ee70a08c8fe8a2d394469ef4859cf09b854c2fc9"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c0b578581d591b6dc6cd9ef21a55a238f4eb66f712f4ababc22c093ede05fad4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00099_japannctam_66_0_66_157",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "59363fd939b9dd0928b454d0d7db3f842eb43e2dd9f05b904beeee297aab1746"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f2296518d85b8124218cdfb8fe04a765a9ac57b39d2984911f25d0829a2cb991"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c6d5540dc22e826c47d0dbb4a4e7b256560cd169400905ddf7fbfff3d129af67"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00102_jes_13_3_13_3_93",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c4c81aec833495c9f2af013d0a7a3ea8dc73959cfba9552f4456f80561395ed8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3ada4add2e7200042e08cabc3d47353be3af042e4f0aa21c8f1e1f47a395fd86"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f5cb6afa6ab770120e4334033903c0c24988aeabd5d70552b06b7636e5ead0bf"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00106_ajhs_6_0_6_59",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a11accc0fd3b5ac603a585711e70335ec87e521bb4f6f22ecbde5f9cac961649"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9258d3a1c0240d31a5d0cbf48830152a318d7e569a019234952b1863567fa24a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4f0526a3d8949c9cbbdcdf8a8b9ee8034a498f84d7ee4550883ba72478244bb9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ba687b2ad4abf1cc199defa9add8dacd0134283f8e85e7bc206f8135c15adae1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f738352615fc3bc3d77ba115c30b727dd72421715d02b6388f3be514735f476d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4b36ca18ef640c660001e5842be76bb11aae78d58c4a4b07a37ecd62daec1f99"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c572e5cf48c33b0112ce10dec494c81636ad6efdf6d1fce5668f304e4d9f1d69"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2a4cc71cd97aab873c15ecddd87ebeca92209cb390a912f8c12433e5cec30c0f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "a92092438db4b4e17f6dbc2de932bea56427c93f0c759a995a75c7697eda6968"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fd3cf0f7675d5a2ab0bc4bb6cc29f4e761145ae066b1bc768942be45bba75d2f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "dbb60d507a2c36d635a09cc1851f6efa3df5f46a336ecdfca12e28ed4fd5cc1b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4b9742dafa3a9d33df88f34f3cfad4e882279cd2994ced55dc19d08a71e7d835"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00129_jshuppan_52_0_52_1",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1b00ad440372bcc873049f55929c24a431f48494012e1bae841a52f03f266979"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5b0902a15d1eb74f9a82bb68ddc89c41f6f9753c4ce4f672acba78569c0914f5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "620d649d4dd93ed11fea9cc35f1c35d6323861c5968dd783a57331869ffdcf85"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00132_jappstat1971_33_1_33_1_51",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "42610c8d57d808713b6e1daa78874dd25a1c70238070234718326bf0e0056daf"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "615cd0bfe89d2a2885c5ce0207787b19c48a434bb97ac3223d551898b4ed925d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0af9b2c154cb395ba9da0339a9ac57ee3c238ed0023746c667a16dd2bd794509"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0cd4783e8ce710fc856d78a9d0162fe7a9152ae83737bc6591a42fa76a17eef5"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "813c9884cbcb36f74c9f80c738dc1598c296e060409435c9e2e687c4f5696ef5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "93c35bcd0d94497c479d4a0c85e75cb88736a661d1def9d0ec5222964d650321"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00136_jjsps_42_5_42_KJ00004362624",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "158689baafdb10d822f957b6c4b82188ace4db1fd8e0b5064dda3ccbc9d31f77"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9012d3518171d7607982b0ae25ccaae62588deb5beb34dbc1fcc580adc716c99"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c2567936c6ff09d2a5926255df014294f470fe796996c6bc83017bfed7b84236"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00138_jjsai_23_3_23_404",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e869d009f1072d795462e693567b917668a00119c5b251f5849fc4cde22e8440"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bdc8754d907b1145cb154466e54c5e04af2257592f9226aea7abab7697e61c16"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5a489a9fa863ba3b40b2314957dd106f12c4335d2687047b24f8e3f5b3e50cb5"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00139_analsci_32_1_32_79",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "60eabfa9695f060203c6e44d548866c941b9ee35de9f8fcdb016ad1852470e16"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d305556656e816229e38d923ed3a8615a737518c80c037b5d537bb9bf8fd1b8a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "79cba6bbe5a8decc9bd00b8deeab313280ea064bc3e95d5b35d86fdb8fe4d5bc"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f2b41ee96b7841e78def083927a30aeca643a788d1f915a4c0f851cd2887ca0e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "468355879e5889f54e365917756cef746ad6ed679c0359ce14d63a9eac3456a4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d258c6226f83675ad0e162ee9b1e0455de8189fecd708c542120c0eb70f7c991"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00144_jjrt_73_5_73_2017_JSRT_73.5.411",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "6a07f23dcb0f7bf179e7957dcb08c36e4bd6446027db3ec9075e6893d6fced1e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b3b0c63cb893b9356d941e4272fbe3b7447d3d869aa5bb5a0ee1f0a44e239765"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b70cc707bf7fe31ae6f17bc9b62572837f0827a7791458d792d28c9c1780c6e8"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00150_circj_82_2_82_CJ-66-0148",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9703896b8d2f79866795665642f673a0ff2225108172bcb26f969fba355bdbc5"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "ca4aa934db2377aaf1e435c31fea7d35211786bd396e47783b0b8726728b3115"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "68991d43c137437f8e66d6f16c5370a068a80785f512c118d7882b122101d6a4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c8a969040620d9457f85af54dc2ec141d95723445f43464af06bffb86220a98f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bebd4ebe6510478b5c37985099cb50ae4a0b19e02117587103cda68fb012d69a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "72d7500fe490ec51deeea94817253255ec1bfcdb893999d160532a0671ee3788"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00165_jjsre_32_5_32_KJ00006628872",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3064d2e3d4517ef94275192d527efa872bafd15b6ba2509ba0ee5671fe107384"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "85d6a3d3ab2c7c820cac6757570eea9303640d1cc42d3f3d24362a837288dcb4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "251f757c9b2ff0dcb45e206b7a515b746157db035e5360f9783526b22933fbb9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00173_jjscc_58_2_58_87",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c358211999da9c36052c533ddb31ce5aa91291a3e8b39f5766b2db7134ee64d2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c62c0e02cd91b221a384e1d7684206f3433ddced7137f163af0b9068c40b7abc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "89f956e74fa30190dbd957a93cf0fd7abce57d1f9ac9a2f604fce9763873ffb7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00179_fpj_130_5_130_5_362",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4e34e574a14fe34eca6183336d8b09191a7cf447da34288e2de7329809a12044"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b969a7cb963f7499f86b169b07d6745ec00c08113efe1c88a298d330546f311d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "903eb768a7e8367c2ab5a9bd755dbe926ad9d6be2bef87a7e6d6dd3e2f655967"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00182_vconf_2022_0_2022_108",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c164d27dd368e051f85ac670592581bd0b9426f0e01ebf461731a8be61ba867f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2ca1478bb69f1680aaa78f72d90bd2a6875071ca1f6c4d54dd9f866573566afe"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0dcedb77f58d60330868f1faeff1326ff4804c41678dd66013cd36fe1fbd644f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00183_pscjspe_2025S_0_2025S_15",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2e10952baa749e11505fcbce1a54f16f106e8770814a307107bf5f29e048943b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2597ed627993caf21360e7b6b83c785c2808958ce380d964c0b06e0f579f8e5a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "450765b4530d9e5c447ca0be210777ac4830c6fb23abc011221bf70bef0a4cb7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00185_circj_79_9_79_CJ-15-0811",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5d462435d67ef6b87d8a72af1c89790320131871698ec137c28b4490aedfbc19"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9671eda34f337c35329b2c83f70d62a748a932676a94f651685e951a20976ce6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ef63024eacd11a9f9ed526563c48358ccb452a77962df799d8a77ec9295c4b2a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00186_toxpt_48.1_0_48.1_AWL2",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "aba89254cf3b69a0ffbaf610331f3ba934b22f9edd5293daaddb8573c11dbc1f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6c722e08ee9885dfb61eb3be478fb03941fda4f0b33787c0b283be256805ea33"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "a97ba8e8f906062a9b54cd499514ce621699e4a18037b2a5b5f6005fb58cc46e"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00191_jasj_57_7_57_KJ00001457723",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3582f1c5301cc3e5196583620c117d905130fd3c2e15cbe9afc2a4c01e471065"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "706a09a807296f85f8a9ad664542616f49c4d6328bac11b2255602db9a02c9c1"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6c0e36a1cd6074bd455dd3492b34093805c164ad5d56817e903dcfe31d7c9dc2"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00198_jhej_70_2_70_68",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "04f0af61706f452e21ad0cbd176cdf32d11b9ef87237ec905fd979509f5cbcd9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e7e6fece31d88a98b191daa4bc76f4e38c7a4dfe2dd22e45207f32c559dca551"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ad4b19257578dfba3a6abcdf71450d3c4dafd2d5e93524374075d2500331ffad"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00201_matertrans_53_7_53_M2012059",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f2378a4a6bb4cbfcc6257e6d49e77c23825c02e1c61eec2b4986ebd743c144c8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e13788efd684ef230aef7bd5caa0dde0a6b764a19ef537e11684cae1b930d94d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "a146d9157566cb7a4ce5a59ca97cfaa51e5e4c5ac7f3e043d0523cadab80eafb"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00206_bpb_25_8_25_8_970",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "839f26574c8eaae8b6c43aea0d5e3b714bcc579bcc78931a206a4304b5d784ea"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6fbe077c3037678317f602d43c24c3b62589370b49dfce1fada7e8b7696fddfb"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d8678455d0dd91ad93ae6c76376c8896f7fc98f80f77faa95a3878f21221bd9d"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00207_jfsc_130_0_130_628",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b1ef5e99a32d4dd1f46f6b03531b0a120800048eda1c183092b5b8bbda0c8c36"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7d3b68e62d834f5c951f44da16154374f05429ffb49477dbeb479b1a66e42a87"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "71bc2270cbf8c3f4664c46f0c60e0f088bd88bfd043f1e61ea7f8f8ed2ab36d7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00211_jstroke_44_5_44_10993",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "352f86059ded99c27a772f8572d89cefabdda3e8ea2ba0da6d74adb768428d06"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "17e9181f495a18752f5b21a0eda4cdeb6f3c96b9ce1074273e44e20a3cb835e4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3d55b0bb36f7de0d189ec6ae7e099a9cc3a618d6a72bed00eb0f631bd5848973"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00213_jscstaikai_28_0_28_23",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0c579a05378fda84b9cb6ad837d6cdb8f3c5cc42065da806cb3916b5ba47a910"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "048fe8cb424bda26565ee4ad05508df74ed28da9b88096a9f01f4693a3386e4a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "95cd77cbf034cb28cbc642921cb331dfc9d029565b44e1d5f5e5630fa671cc5b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00214_jjrt_66_11_66_11_1485",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1727ef2017e94a2b0b7a1f9f6dff3d9a636c34ebea053605ed92c2890badeb77"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7b071b8490b966297b6cb3b7aaa4ed2d0371fdabe45fc3b7eb701c04289bad16"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5e4901c8af496ca3f6fb7cce761414e2a8e6cdbe4536143dbc989ec33437d313"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00218_jjgs_54_5_54_2020.0020",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0858c088c609e3dfc458e3e1d5dd1dabefe388b93761173eda9d0b05663598bf"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9807e358d2e8140befe4e467da7c2d791a6938e283ba20db1d55f7ab9c92e199"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f013de03d8e161f67443cff15ab6c8335c197b914898766222899ed47fe1d213"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00222_ajg_2018s_0_2018s_000028",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "eebb9234ee12b32eae413841faff984afed52a1cb7cfd892b3121dea2eddfcc2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "08155fdd7059ed5ad0b1b23db124c22934c64796a469033bf8b24ff3ba42beae"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ae134d5606f5206615419398cc212dbd801862c3c7ac6277618948ff3e41c5b4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00228_sanjigen_12_0_12_181",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d9126b2a22bd1ee17ac94cc4057b5324bb0bacbd4bba1dcb7e13df79798673ae"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2d3cdf6002dfaaff48b973a91101b1e9b823589b4fe78d9a92701cad37b66faa"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "42c2f5ea8529010683b80fb9ced023a808912fd81a727d3271b57dfb4a940aa5"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00461_jssst_35_4_35_44",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d58f751e591c6db4625df547ba00750d210e1b6ea239d7d76c8098d8654ee79b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4f997c98104d16f981fd48f11894856c450186b534c2bd1a1c293903b3df5215"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "100c6a89ec00ad256a12ae0d6ce2ee6e0cd677cb40167fcd8ce3bf9bbd46919b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3cc502e3738b46bfbc0ece25263a8f13438d6b336bf1ff8d20b609220dfc149c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "ea8fce7d6ea182304979d138bfe144534fcfd832174c7f4d1d5f38109ccbd8a1"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2aac16f9ba6742bf6e998409bafeee7a3a0fd18bf0454ecf86a03e1aa1679af1"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00478_toxpt_52.1_0_52.1_IL-1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c4ba6bdae526ca9323b3ccfe7f724cd778a282af63cdcfc8549e7c4acb9f543c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "216199a1c04f7eeb2d3ab51ae8d6213f09cb1ffb863e1f9d61ef814fc71a4a73"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3fed86709b0487150f218af111f6b74aba5a6018b5fa6199e77fb39333b07687"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cd081727b0966d1bec142d240fc8077b4c72356614e24a7717d7d5e626ce9ae5"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f2bc7697e9ba438927d0c79f90822b630e40a74798f67e3b25b4d37415274576"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5d881e36e8b9af8395274959528914e8a923f038fca196f7b64dbd1d046040f1"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7c76875eb008c0e74e187dba2566b85d38660559c48eb4b04db78fb8fa35f8d2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "90283e45ad726af3621717530d306e51fd55ccd4bd09ee7c470aaab98d0426ad"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6eb1984ad7cf698a81441d7ccbc0e72236c00e9bf25afc78fee03d811a56a26c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c4ceec8e278ddb4847184383ef2da638511a42c1fcc000dea503cf6d222a3016"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "ab62a5e50c1871c317cac2ed6c106ae714449e4be194aa9a165c7bb9abbbd066"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2d30e1feee475da57e246275b4f78db41aec6a056df0411132ef837d0c426e72"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00501_jpsgaiyo_68.2.3_0_68.2.3_395_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a5fc59e44e6dfaeabb0085561a05f56b9ef1d936a902952ea96818bf53ea07f5"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3544bd1a583683b248b33523615b916d8f5fa19f5f584b5f425e228c2443d20f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "591dedf4cf6b99ad737bb5682d1acc3f0662bf575facd59827db1788183c1095"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00506_jssep_31_0_31_183",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "23b474462a75146ffd85e882b591d1c9f229ce0be901e864872032ad80825e1d"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "04a277a4e45d69600b83210bf38d635dbecc52181474326c0b04dbd4bd71b2d2"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0253dcdfa893e8636662facd2136a8adacd8d0c37bdbe4c4aa051dfe79d80f4e"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00516_jjsei_17_1_17_KJ00002152691",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "da53c792903f0241ce1e0f8d4b8369faca82bd48c942c274ac8973bb53242ae8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9112f7b8abbebbb2aa1f7ccc67243eef68358f54018c9397c48505871cf62ada"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "96eaf02f53f5648fd770f04e7ed924c2dfe65f9f7127fcef3249eabf49f7f2af"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00526_jjrs_9_2_9_09020093",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1652f295b79653dce9fe4fc0f3da049aa564b6afe7aac079a8b5c551f52eb901"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4cbaedeba02b107dc09593fd12e4383c43374daf90f7c5c4bc37ff74bb98d4a5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "75a7bdc8310858e5508b95b1b4cd60d3f52d9f90037a24a9ed042734dd45814a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00528_ssi_4_1_4_1",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "af87453d13b811723f781a02abc9f3505717135b7c7109557a2967cd5046870b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bfacb4a38c8fa1ccb21ce815ba02a940099409b0d58c6c44d796708b9cd5a4ff"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f046901cf57b26dbc2a67c3bff7a3d97a9b09ea4bdebe9fd6d9bcf89168356b5"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00530_jtsjs_133_0_133_43",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b005eb9e3e6cfd9d78a808a9390d66d2decaca97296baa2045ee9daa9c3d1cbb"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "03e57d8f5abff9d1d788e108eee3b023848ee92a0387a23af112a90ca29954b4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "10ab3c61270614dd2a61ffb6300f84287f875ea3410ba526b1bd548c54be4fd7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00535_irdr_12_4_12_2023.01086",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3a79f1171e9cccc75dc0aac604f16ed7b0328b000c3466b64b54db7078938892"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d8586d54f5894db78942a40e04f64f171ed524e46bd816f337a171177fbc8e04"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "cfb5d849087b2c8e8be57ff68b06bd7289c939d9ed1f775ed293f03be4bdb5b0"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00536_let_57_0_57_1",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4136f2c60ef5328b694c1a8891781d571ce5133af77e5588d9c98823253df293"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f75ff74c34f8980cee6d30ea4fed613d6d653c9a00d064fee9ad00d9d997291e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "56f8a95ada981b63712d0566dd43ae74fb56f530364cbc4dfa041e986d106e9c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00539_cookeryscience1995_38_3_38_221",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e9ae9dc532453cf17ec79c6cc6708de4a55b85c45272a21530fa0516a1739950"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2d3e75449550ae0add253eee98960ba687f4188fd4d2f2524a6ee7f96ffca44d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "29f842e7684795ec8fe66d0f0a3ddff45686b89ce61140dee4380b01e9e2edc4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00543_jiebiomassronbun_15_0_15_77",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7994dcc0cc7b25987a16162dd44d121909277dd594d36b54ff8b0b02de0c4f01"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6ede3060832d6d6a093691d10962a8e58dcb2ceb02e7e326304fb0c71aa6d406"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "8ec4193154cef0a84b2e1e497fe08e71d1602d268ed60788f22cf10980afe014"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00548_jjloa2008_2008_19_2008_19_28",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a4411d943776b4ddf390a6898c7ece2150635e08679a79eb630e7d556f21bdae"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e5e9a82f0d0bb6bc1f0fb2e3b5fc84de9df51cbea443151f1cfd5eac5d18702f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "894eb1d11821a6fce16a9f1ee8b2546f62d7f153f00ce7d81994ff35790e6dbc"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00560_jspehss_70_0_70_178_2",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "98617ac5d45209aeea9bf44858fc37fb69828cd8c58a1c856f0efdfcf972fb13"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f3026c050659094f471c90de734a36cb0eadf6adf33168e58a9a9a8e5896f1e5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4c0ddbd0e16f6c6043c6c63c3c420b73eded62f855fba280d5f19ec06c803b17"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00563_ibk_66_3_66_1115",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "10f4fc53751d9cfcf3816edd2629f9df6e8ab31423b7bdd80b847743a8db9796"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "92efd4ad47a1257a1c96e5a46f8f7387e7770a7ab7f9a0663e7c24b445aa64ce"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9c2d55654f2f1a79707e3adc7dcd529eb4e4d103a1a0b66f07e557c80e79e026"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00568_taiikushi_30_0_30_1",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fa15e69bbbda7d3fff5b3e174cd32feb5a3a6ff0c24a53981de5447216a04689"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8a71f18448f55a8201e771638bba9d8f30ffe849aa319ff2eaca778bc3ad4cc4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e7b42153ec9d6363ba2807b677e26fa587848bf19155db495f0a9508a81b7718"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00569_pjsai_JSAI03_0_JSAI03_0_115",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4bcff21e9f13d0ddb11211ca46c8d05415f4cb8ce4f96c80e082ae0fffbe42c2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "dcefc52cc87c7c4e6cf65e02c4d6f0dce1b7ac192c9469e56c997d3f3bf85583"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f515ab44863720e8f483207425f2c727e3b607ddee8758190ac32f751ec1008a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00572_jkg_53_5_53_KJ00000980098",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e30d0322767b782bd945625d56c6900f7292e6e6bbef7f32124caf304e46ab32"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4c9cec674d98ce63f0d07574134fd3ab32037d46b529f1fd7223b993baf37341"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "7800516a6122b1634699ba1742d69f0de58447bb31866db17c40bbe0d17fc85d"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00574_jjpm_51_10_51_KJ00007475749",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "030c409adc5faf053dd68291bc2cc868aeb97576c2307c2ff0bb6ed61dbf4943"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2044be7ca4a14ba80b62949900cec0bba52f21038b2230d3651a8919fb4dbdf2"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1618c6fe708b67218b9eead65cf370e2fc4d82d67f92628f6d547a841584a0c5"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00575_lepid_67_1_67_Cover1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1b8100d4a5bbb20d3e1491f0408277d19a0f385d48b475f031d7b0ba34a08af4"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f5caee2f24bdfd3660e1b6e5268a16d8e2a0cf3a86188a0a58f41bb97489d683"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "08c42b52ceaec3fe1695ac508574008c94730a68605ae1c2b59ad4253a49e1ff"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c9eb4eab007880dc65807a50e4ddfc19cbd244b951b0415675ae21955bbc8f31"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "99e05a42e7bf2724fc8bcf6c1d2495536b0c5708094d1f11c0a36db2098361cc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "26ec4301be4486b876846bd25984f0a9ecd917949d5c1bc8b5e075c12e733243"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00579_sabo_75_1_75_Pict01_2",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "49d876559815da23c67a258a8fa3b6e83fd031074f18db3847577773a301d683"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6210ed734e7fd466bc08db61e69f8c561a8954bd5454efe979a3d9a31c358f28"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "81e402d5999eb58aab45d969961ca62dd19114f7950d18a41dc3461276fc50c4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00582_ieiej_43_8_43_503",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7bf024f8a5ff5bf84d79278163e3c7ad506baf5adf293b353d6e93e9c5df46d8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b9edf09828147768975e0807965c00b54114cd710df3fed3f8c6f0c59f2166ac"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c12a6cb9ef62ac3bf04c227c37adcd13d386a0fc10665a544352aa634d6c3b01"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ee28ab6c9921b0683e014a07be01bc30c7f5188886a03c9bf3a287b653a2165c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "83923353986fb2a8fd71f5c768f85258d73d765246dc5d25834bce39d850ddca"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "cd24b083c0d67cb4182e5fbc8ff9d17b273351861d96c8244717ac6256a8cf76"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00593_itewac_2011_0_2011_3_4",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4cb059ab95e52878b3bdc5ffd33295b281a6e6d66b7f8664817bd92a169b8b55"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "70560648673a3af6c1eab989e75677796d4d48be156305878b38ec044e9fcd5b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "57a3c3e98de8f9da0d8b9843a25198a33427eeb3f8666f330d983d82c567f6dc"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00600_cha1953_2004_97_2004_97_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "85244401a4ee675aea04ad8960c91addb1d087273f7f225861d4c0cf306ec450"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5dc629c918317c833b1850f59ba776ccae48a69e4915dca128445aec5f4d4988"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c416c3b3178ecaf567d5f35d796839ed5c2e955aaff5c688a0024955dca40bd2"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00606_jsmeted_2005_0_2005_53",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f7d91f109499614814a6341a7811d5ef84ab286e3bc3b86041dfb52d7a733777"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "39923d038cee99b7f531cc5004df8982c59b0f407683ad115e80cfec2d606193"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3e400c87d44a78d5c5bce5e6dd6d3a909a00494c319e75cab4b01537ad6409eb"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00607_amjspp_20_0_20_132",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "755d0c87efa9158702726e93658cb5a9664369385ea227cae5c3880bfa73e875"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "14eec92ceb3f67ee052412f63c3220757f2b1c3f826e9bcd2b105ccc0d0ece95"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "bd13c35b8c05de504db1094a7b69b5eb8be574c527462b12c57776e8b739f249"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "59607246763d1288be57c47d3d9ea36dd8d99beb9a7d9c51995fffc0f51a0ea1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1768b28804ea3ab43ea3dbac6d00aeb0362506ca42031b57d2dc1866763c9c56"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9e1b540f27eb84df066e6a380e658809f72a2073e03b692ee4434baf35c9f973"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00612_aijjse_68B_0_68B_207",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b91f80cfcf5eac031f43f3958a6ff60a2e13cb48e3c6227714a675c89700822f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "074fe261e4ad843ea1e9c3779df3a0a0941520f3bbe1de052cd865b4a5bdeb97"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e4300f8b610891d9169e477cc534c072cb4a7da6fbd9aca6cb40c6b30ce803c4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00621_ijat_15_5_15_581",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fed758722a55277ade0fe196e14d97e4f04b2ba70f31a024e22541076035db7f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5685d27cfb70e4bafbd1dd6f232219a5665b0913ee3de3e6c95ff2aa9d61bfce"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2fbcfd0e650057249f27f87089391aa000d0059ac3feb81e4536f8fc60e54168"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00623_ihj_59_6_59_17-563",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fd9357440a5fbe892296f7be2c0e2ff1152a8a8cfd99f0e0bb3b4547c364f1ed"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b06ce59229fbc9bf3b70036579b7459e5e7e3f6e23c270e473da0b14e436b4ab"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4ecd363410fe2a1ee1c77581e0cede3641f5dc4f6f8b2436b79d587901ee3345"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00789_jscejoe_68_2_68_I_1291",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a7e4ec27718d15e6c80d3b09781fbf43ca54e1c0d5005fe949314209fdbfd741"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "92826f3b3e415d3dd17bad60157bcaa9c733f4badb5ecc20d1e2a96d3c17f142"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "029437e06fa31729609f72cbb70899f2ccb82905d20100d2022b6dc80bf681ca"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00793_nihonbungaku_59_12_59_KJ00010169252",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "858b34d839834bf2352e655510ec920dc203f2fe5a7b596d11bdffd2ba9c4405"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9c5b23e0c1d0c925c595b4b0891fbd401e745f3de158073e389ad66cf337513a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c077b7fe1cba44aa17480c356d103fb07cb5efa1a023cd75008f8b5d390cf66f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00796_jjrs_10_3_10_10030229",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3c1feb4e547c58ecd1ea1b9f1418273860d03076a47fe6a4ea5b8dbe3b39c42e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bc2ddb929a711ab1ab5d6eff9aedd67eb864bb3724665a5d2e7fac7b9f3025d6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ca050c70af1619cf18a1e6bb28c4ff4a1a4d5a7fc046ce4ed30d4941bfcf4179"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00804_ieejjia_9_1_9_L1_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b759b8d37ecaebc2efdcb4a7dfef88c3f436ca350ab007ebd20e915b4dfe8270"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9b295eaf66e8197623b76e8efddae6382e856fba6a25e2473be301e050021a27"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ea08656d213a675ef3d41509593bd07bc2f6ae220e7acd618b0f1479be8426d9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00805_jecho_5_4_5_4_93",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "bf7c1c970141376d4c0b7d6962f084ce31cb04741e802614121ec9abc75256b3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f167cf69ec5fa3f082727b72ee80a17aa61e09734417442eb6360ba1fc3e942c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "408326a8de5b17bc43e734de524c9a94d52646a1987d89482bbf641b2ad7ddb0"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00809_materia1994_41_10_41_10_668",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "373ad43593a78c6af08313db8ea0ce6b12cd973bdcd5b45d9f481fecc45f6b89"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c4c313cd6ddf9dabca7c6db1f72a996a61178857aeabc072463ed7a89e5fdc6e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "8e39ed7a3574aba384b58ffe817c6037908bcb27c280a7cf40809b2fac129d81"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00811_pacjpa_73_0_73_WS092",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9cab2270d7a0e5985b4e288bb866991808e65d3d0d7da1648d132355dd21e5b9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e108572a740cafaec6f824c16e2bcfc29f61b77581df4c2ac9665af158287276"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "040dcfccc0fe65db89a5a4d362b578ea8c20095297aea49db93aa5d26016ce71"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00813_fstr_13_4_13_4_418",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "65bae4002936609c731e23155384a9ce93e6c3fdf1231db072557fb5d972e2ff"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "96de510a68ed7fd4ea6eaab80c54303ad2a7d796fad381ad0ae75d22d193ed72"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "7e747569e97632c4db26005fcaf1825eb03ade435c83453bebe4e67c5020b9ea"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a91aff9d1fe2788664763ed0b9cf95f619309ec3d296431b048742d2154f3dc1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1ae48ab4fca49fe34ed650b8b2792ad08d204326c7f921b5892fae17b9a8c3ec"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3be43af25788187e50016fe8fb90400f717c86f80c97ea77bafe7b439ac2cd9f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f9df7de300194f39d614647babed3b31a293522759c8a257383549c7952cfddc"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "482c72d2cb29fdff53a65a0ef708f8ab62d5d9179e70b378d8c5d05eb8a30bfa"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "314f70b56db3b32f1bcabe95c4e18b5c127fbf8dae41c9ee9b0945b315dcfa65"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00826_jsaeronbun_45_6_45_20144785",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2ffa4cc34498579084e8532df4b3f56cdd5045387549807b23b1c7ba69b25c96"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c0a8e311db16b547b8e65e549ede5a0edb7b780de179aa741f529a0310b00a28"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "53f991400aab05bcce43ae54192f14009cae09a23c319f14d6a78bdf3cd888ad"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00831_jasmin_2011f_0_2011f_0_26",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8ae899eca09c2d7995578355595c6ffd18b8e8492941b412ca25c09d154e7716"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9c1050a7d0bf34c013ec8a3208431307b4a1af8941314c76c951cec72f8df282"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "bbd503db75a574a56d55b4ea5d245f96cd11f3e4bdb3a789dfb5ad151523cef6"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00837_jjsps_45_3_45_KJ00005746292",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b43b405aebf1a1a8f99dff4500d604b8350507c234dcef53aa299f34901559b1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9ed95c03086e244ffd368843a6a864ad200cc72b46c724bbe1de1b9772532841"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5613ab3d2506325f30fd5b20759a2c78df1a7c7767147bdd13ce9098e741d6d4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00844_grass_48_2_48_KJ00001917649",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "21b3568e768ea665c14179c3bb38d39a19b36b4a94fecf357ce0bc548646faf3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "826d91ffeeabfcf93faf760c3c6e0e35fa7f5ad38a9277fb0abc58db9ee4a95f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2f3fb98d0c933861920acfa494ea0b8a4eb8efeb7a50029f8e3e39d14c36c7f6"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00845_grass_58_1_58_KJ00008075688",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "53c8c15fccb291405d3fde9e1bc19017a0730406b98586b993a0bf408254ef39"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "16de0103e9a3523b6d60c0e4dcdb9cd7a7aee9b13a492e548fc2b2e2b12eb9bb"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6690d8f4a2b179551866c5506c7a8352047bea22671a070bf26e78306dd04f34"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00847_rtriqr_59_4_59_293",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "52a1d4008bda1f252d602fe5f9b787716eacb131c30cb915906a0cf2300c25df"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "59286735e49c18daa49f0ba9ae6aaf63ada401fa5dbdc04644ced3c8b6f731d7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b5e2aebf98cfecf8318bb6120885a3aad72a685b2f10a72d4a905536a8cb8988"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00849_jsma_69_2_69_2_166",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "78d9f95cb2a430ca431099791f0dad0dc2cb364fd21aa3da50e9b7cac2579618"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d1f17dba491d8336f3c67515bf3d6375bdbab1b127f04d254865408f0ee5d059"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "05be988c858493ce65d92e1cc4e854f8b1665f62b1b2e02f22ccdc49cd3de513"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00850_tits_26_1_26_1_3",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "eeb641f882875aa8253de1290127720c37c0f33194c4a2a91574bfd99c5e2d48"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "95faaea34dd7edcb3511ffbfc315e736ce3a1c8dcf7035b259352b91be6f7e30"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "16a50cc7024df323298bbc352f084dd88ad0470526fe6e2c9ff251d2f1dece56"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00852_bpb_34_1_34_1_135",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "53bb7733d4328f9b7a8c478cba12444ad9441070fab4d2c5f0a45462a8e2ffbf"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "729e6a1624e2d42f65514af64d4c3ef651e30450e34466053c1450eb96f70ec2"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "129ddf5ef6338af578f5a071c8cb9d0a9ca2ed91d0475472b76c02ebd28c4ab9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00856_jscejhe_71_4_71_164",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "33b2f5a1729c26204c065e83d4048d74d113b1dc38868a3b4ea766cb5332db97"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b6647972d727824c477c04f0b7e8a56e4277101ecffda4d346660b004ab15c73"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2ac1afdcada7e2c303c601f9876ad38b948467e4b3b12cb96793f608bf5a28db"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00857_jpsgaiyo_61.2.2_0_61.2.2_139_2",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b35bbb3c6234637b864a75aa6658e272e782c1c27c7062ba04d38faf9a105d78"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "18c3bcc39d2c8dbfc4c7b822a86fb8b3fc1c8963db59bfb78cabcb344da423cf"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b3388ef49997aa5b126e002c9d454f65cad09ad96dc6b8013e723335abb04e24"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00864_jjapbot_88_2_88_88_2_10429",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a35e5677169335ae49d52d6efd6d8f3feb270b4053ea3cfee5c0e97c189930d8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c32365cac1fe5422e0dc508ff3332e7552b824f332c0881916ef2b5659bd4633"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "dc3587cc21dcb44cb2b0712c0448c092ca72d0aeb009cb559a7419a38d494381"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00872_jsmr_39_3_39_3_47",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f01628f65bd115ef88c34b3c8e546e1b35ae26c2ba916bd24a5235b08ec7127a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b5dabf849f334dbdf27b10b3e4ff3574ffa9fbb071cba7e41b380dc989daa6d6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f99be8e05243de49946ea7405e79deb3da2fd4a275d4cefb9804a5ccbb812145"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00873_jpnjurol_102_2_102_KJ00007186935",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "defb96c3c50ee37249b982038064f09c33402a54466a8fcedb4c54dc69acf076"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "17017381aa979121600301c3567fa09fd824e2bcda9c08f16a91a6510aca8a51"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "476414f7119af57d92a9b10f1f2a8c7601fef90e483813ba22c560aa5914e55c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00874_ajbe_3_0_3_18",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e061cd61a816d557f5b3ed781ef06db9e761087cb4e7dae74fcdd59fa700f75b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d27ad3662a02da1eeecf797a05cec3a3735daf3e849e44272f3ef29694c73781"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "56307983114bf58ad8d804414de47b6c330602e42001807d829136a496fbcb8e"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00878_ibra_1_3_1_3_31",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9ed0cb0249d53366b866a302aff284ab8dee5b7a5ff5f602b4896774e1f47698"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c7c14d2aee86691c54d7a82c4588bd2f4afa8061dd0181d3c732c3f73690b717"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ab6a272155e81a94b874258d6d3a1599cbbefc135661a4809656daa270ba941b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00881_ijwss_19_0_19_6",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fbd17b98ecc506cf8f0e9a796f047b6ff2f7c303e6aae44c840ff09005ffbb9e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "927cb2aeccf9fb8f67a14d7a6347365a4276a04aaea49c68c67ff7f906b0e20c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2c6b642854d4945c8f307bab228662aa9ba070df5a6435e7c2d596d0d901fab8"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00889_thpt_22_0_22_0_28",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "43a6d5eef58b43f62b01300aaa95dc877105608d7f1744149c471069f07df84a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b675e111aa4efaf25a994684869d5d89f911b8a1551812c6333971953ff390a3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "259c0454378112334c61134c7b823fd797230520d24bb9b07e6d78066d698c22"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "00891_johokanri_54_12_54_12_788",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "efe85665254180b0944169114adec3230ef50f2605aa6cfcaaa104ad43a173eb"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4267b060b14ec78915d829691d0a37f2de4d24161b6eaba0b5f8a9e5950576c7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5453140ef15ef956c8e043633a5e23f36f32860be3aa126c143f8602a96bfdc6"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01167_timestudies_7_0_7_21",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2863df52ac296f99295f81544db2a3a001b87016e80f6e5408571378c269f098"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3dacc218d93b4c393c4160c01eff6a46dfede6c9a666644b3d088651ba6f8071"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "75a3980f02e918adcde20e5a6557b8511b768e45ea3ecdd4587597a267149dbc"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01169_jjspm1947_49_11_49_11_1042",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ee178121e584c65db6f9324834e3995e6fbf3b6213a7d9beed58de09b7d652fa"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bdcc34136a94799dfa1a6b2c93524b73c179248b3df7c35b69d43c197f6c34aa"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "a96851985920a981ca931a28a9823405836f0b6c9597e3b7d879c8c759d5ecbc"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01171_butsuri_68_5_68_KJ00008685941",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e3926fbb5b395ab5d6d678b454b2eaa2f2d6e18da95ccc7243e48dba5383ab4f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2f39ae4652da30fdb3b6d908795fd7cc5613a10ab40d18d6044f080a65115a38"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "855d2997d5c7d956da059a7b417e4944fb2096a78a396b83a50b2b79f3056f32"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01173_jpte_4_2_4_2_18",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c9b0d0f93af66ac658d2a8bf593f818987a5b58839741b8f1ad0699fed684b0a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e6299c771657e09b8c47f790551e3a7c645ef42d0bacb36eb2d785bec28d3e82"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b4fd9b2cac9ef54d810f7d63bf718e032749dea376b9540c0f81358200bbc7a6"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01177_jacd_45_1_45_24",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4267e362edbcf1e52b9398509ebb6e100653d7f2a6231428282d565c48c79340"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8b8b6d411a4be34b53fad4f5a4ec692a2c1334c3a817b63dc8011b84d2d329ed"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "12c001e3a12afbbd5ed04c98a96c480fcfaf3d7daf383df4fa6347da8c1f3867"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01178_jcul_78_0_78_1231",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "457d5c6866ee744f2cbeead265aa77d5cdb2208d157786731ccec66761940fe1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f5945d680a8a5cefabef5ea5922198e485b7b7701fc7afe91bc813e43831f42a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "66a82e27443aecd45938a5dfb8f757c814f09891808e18906512dab8ea012b3e"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5de92c67f7294e9b0d472df82ac40847e5113bbdd30e8f38f9834f0934e93b63"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5e6e88d80fbf0473a32cbd9a206223524ed08bab83daf468b82b5ab53abc8005"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6f8a1ae5ffcea86e0d2ec49fb1a7fe20dee6098fdfa0e8d02626b1bb264c1ce3"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01197_kobunshi_73_4_73_141",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7610d53163baa473de79e121ea3629378b2a0ab969f31585aa76942921f24264"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "741e74c6ed7dd72fa448d982db7d3d317420d3b934b29c2018c4c8c65bed404b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ea5faba5eba385daaedae859b893493b3d0305545a560258167327ef7e637f9b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01199_ringe1998_66_7_66_7_1517",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "68e1e61872788ce3d3ee4a334329f697d2d35b735f4ee496b4516e2ebd3cbebd"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bb66966dc428f3bcf8a64d54082e5a341736750adc999c4b47601bd65101c524"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b926f11566f9963fc9a495eeed51c26d94a7e364da00cb12c8896979100a9ec7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01201_sabo_76_4_76_3",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f09c9e010300ce51b196ae6df73738e5a04521810a3307d9a6577682d5d0cc13"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "df88b6a242ca89a0fcfd653ea7a0465fe56c5876ad2eda0a5a49c513b7a69377"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "78a6f1b15c9d34d9929c993dd5e8975375e21fe1356c45d5630b2ff50ec460ce"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01207_jact_7_3_7_3_327",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ee23ea6adc8a3433e565b743c02defc6fd7b840b32a92422271ce8658c3fa5a9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "942acca13c9d23e96e807b7742ae0470980faa9d67665d6a31869b5edf807a0c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c7a8b16ac6756ad5fbf0334a749ff3a921452053268494c9ffb5a272140e22c9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "108879a9f56001a1c03a80e99d3df9075537bf6a1d4c68c64640513c9ebf9ffb"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "07d3619f94c32f3ead389810de446446d1a525d0f53f8a0bed54432f005e659c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "229c54fd02b8777b09b3dffbc012ac88272e5010203672bc96cab3a79085679f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01212_ieejsmas_137_4_137_101",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ff8144ea9c5b9d4d8bc21fbc710999a611ed4c5c3acff819a0323a9e88251db1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f100d00aada14979d28b42f847626b0b51c30fde07276959d7866a8d72da7da3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "668c2077b373018d49bed8ffcf2977e3f6ebb3df6a17ff786b879a85a1f0b93b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01218_dncjournal_31_0_31_56",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cf9f1574a2703098f7ab8a88ef5b9f3df0bedb56f59e2634d26c7486ea8046e2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "556c424b2b910987e9ed21152778a3a6e7e0d3326d08a76794e244551265768f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "382eefaa405317fbb46c44fb65151932597793cb627855c6a7a5138c47c33191"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01220_pscjspe_2022S_0_2022S_276",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "bde26484c0282c266f2f901da3d9ebe5d52f358b46655c40f43c5117bf612009"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1770eeefaf87a9591858d049e02e7157d551d0873fc98d0e70badc03afa5434d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1c988fdf2e838c4f632a035c105211140dcc5e8ba66ebc559e8c77650e31a0c8"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01233_worksrev_4_3_4_1",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "22353282664540c163f18ec78c8b3c5fa0bff0e4f0b059305f73dc002397520e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "48432e6d5a927dced5969cece0444b4e108a2c5a3a9c6895c070affcd1a116ba"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "79653297b3018d6dae0b76f812f01f551189db50b63b7aabdf2c2b2718745361"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01235_arerugi_58_8-9_58_KJ00006529919",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b57683b9436e3a9353c48afb4c55aa25d413206f321669d583a7a49958fb9974"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "60077d23c9d2d6ad71f883edb0579841aeae0fe75b7fef0a4837dfe3e975c5b3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6cc5edf38810d8c2ed9a1bdf9ca264127bae8f6e34d6833421f0e059d4030bfb"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01242_jssst_35_1_35_1_86",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "918792dcc928ef223543e8ea0b5695777deb3a8aada6aa34cd9a3cae257302f3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "52b3f9818a1e797782ece0a6c60cdd73839c5c03cfe7baea4c6a0efb97eec1e4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "97e5670482b29fde1467d9da0b0c97d7a70f68df190f29998502b3d318c39fa4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01245_ieejpes_132_2_132_2_163",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5a4cf2b01774c62ad6865870307635597d6158f7578efdb688f8e20c2a5fc931"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "dfee296a87cc89f7c1ca26db557eca29d2e6c0dfc4e929d8d1bcbc3766e75fa7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "dcfd7404b6825cf2775b99e88e436e4de620a6d40a91d787b32b5f2abf23ddfe"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01258_kakyoshi_49_11_49_KJ00003522947",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "72cdc70b39f3eb75b8bb2d61ca60672ea5f8b1bfde7859bae4be54e2785902e3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "236b3baa2bef19a6316878f8e0def38297f3e94fd4337f7e5dd2eef26da1f7c1"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "bddb39be6b99143ea88c701f8e36004b35f188a3677a805fa0dbfc08dcb0f4ca"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01259_todaibusseironshu_8_0_8_2",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fe6ee4708dc732b566a017ea63a8c69000a8400b8ad8a51956f179c82220dd8c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "a96760879aaf57b97f3d6120b1a14696b9782fc7c0be6e621c38be0fe8650c34"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "eb134cb41ba9086d5559b720cedc34603580619f65d2ab1f2e4cec520f6b1257"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01273_geosoc_115_8_115_8_423",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c73a87daef15ec3a6fe299a1e2026b634eec785a622202f594cad3f8c8b4e971"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9e9b52000206b80f87608b1fa5766a8da8f3d174dbff55b39da1974e5cfc149f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c5dc4f79fda887cad082fc96b5e4d522b1432d25ad06e529fa70d157dfa02c9a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01274_jsaeronbun_56_5_56_20254606",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4b9a01801b8f7ef6c00871ce64b93b32302b47dd4efeab7d5843d58e81b494f5"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "006b1afc51e92adcbd550eae05605b3b4eb924a3e3ae60443223411387ac02e3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5a3dbc2594bc6e9ce933c8b2ee8c9e6e782396b402fa7579b966db2418220ef4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01275_pacjpa_74_0_74_2PM141",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0194c26ea4d33d9d1df421df1f808c18871e92b80f594e42a0e62453aedbbf2d"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8578ee093c268b2a93d1a790b9d60a21cbbab481b1bddc1bd331de6b0fe1e3e5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6c3ebf0fc31d15f718cddd3b635553d98386c2f4857b12de1296fedec8b2ba4a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "54884d0bac5a5c59249b6ee8f404cecea47224a603aa2eb3cd4f392394bf03cd"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4a343061767dbf8fe57033e32871f5ce0bb0c8feedc53e54bb67ffeb75eda77f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "103669435fe1216a74fb48ba4a1ca2e1977a0f3f26f09f26ea25dfee70d8ffb0"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01279_kansei_12_2_12_344",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7142be4786128888f27344f56ba4fd625fae7da46f52b27f43a1f925c8b312bb"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "138a95fa7d8a0a10237f20884413fba2ad1f1e43e4f054890dac19cd70f7e242"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3110bfeccc81ebf297090aa84b7ec97a9195be5a4d038df18acbb386fd2f01c7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01281_fms_56_1_56_1_1",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f5c5fdd786ffe41ff2bd1eb03878967e764f19d00db455ba0e087ac989e3470b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8b69239bef3f3d99d610d2ae71985a98bf6b62d583947d606c6cc629c4d643d4"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "73b795dacb5ce8f3f13a1e44ef1a75bccd43ab9a80ead32e9e429e9d56af20af"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01282_jsms_66_9_66_682",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c0064bcf964180bce16a1f284356b004ce1b6b3ea61feceb65625f24de136ad9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "cf2f02a55dcadd20f2ecf1dd41afbc09d90ef864a04ea305d39fde31f0bae2df"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1ae2e1bad79430606a56c307a66c3108746e83bcb5271d38e528674353e3e17d"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01290_jssst_27_1_27_1_1_37",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2dd5dfe28926c0a20a66326bcfdca93c51340086d98db0094bdcda778ece4190"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3a40a1b4e4166df4e9c752e450ca53f9f7aba8df7dc547d8c262a7ec24a5a264"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d3c63453ccba5915c2ae27c1b54e441b1f5e1e782d7c43e80e1060cc9037cd9b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01291_swsj_63_1_63_1_29",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ce9d23cf9d497f4004a247aa5ff7784f09d8690e39eb2b70f100a33578c18b2f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8770a29826dd195adc3bc226013241410db9a311862615897e652f23987abf30"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1abade5d7477ec3de03f3e2ea8fe641bd782743fbabe92eb5e18871e2859354b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01297_jsapmeeting_2013.2_0_2013.2_3982",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3d9f544351d606937b6006465c58bafd74a2b27581a8c5ca06ea4e2890c8b7e4"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b18f0f79267f2399fedb4a4a7a1b217c44c09ee722a795b7222393a8fa0bad7b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0f793860bc5872a2790a9ebfa5adec67a5cf00a47f57290c8f37730a9f054ddd"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01298_lepid_56_2_56_KJ00005425785",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8d97703bc884845c45b154f1767137741c7d3f8ba1fd12e9b088909df39df168"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1af3c120ee3979a1f77b9d2aec6255c1db35a0aee81b75587cf00d8e74aca0a6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0db89b39d00567aa2e65852433a20ce552508e62bd61ab01e60d07a182d7b38e"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01302_jssxmeeting_21_0_21_0_120_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5179db776d68cb76d0843e571acad9f0e21a8927a0008ec96496b5291401d88c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6849fcc36348a5f3e7b9395e3f97c3269035105b0acb5aa288d0a6d0660e3bd9"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "69f4065d88089443bc42313519b0d985f3a70c0a165eb51e314be0a5f8689340"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01304_ijerd_3_1_3_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d85ab867833a72043d89b9f49e8a0284cdb5940c33b83a7fd633b95280872784"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "501ee9b7fb402a60a11d32180b644e9d576675f265ad20ef0422bb4367e68d82"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "42cc2459bd4fc5600745af56480a4d0627e832567aaeaee095484c0b184382e6"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01490_softscis_2010_0_2010_0_373",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "32b83986355322b00cd95e839e46532fa3f822afc0987f175638cf04f4afd96c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3dfb572f2837c02316750467cf77e89c6559e4e2b50679be0b61a5140ba0e588"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c42d57b24d5fa590b16016a1489432c6d06c4afa078ac12a8aec4bcf0c8f9dd5"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01510_jaibs_14_2_14_1",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a50b062df42aa99cb6e520dc5655889dc844e55aa22f44b3568d0f30716a3717"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "a1c51ecf8ff5ae98a2f92d14f7443f3649206938ecee79e75f688b0bcd650cf7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "cbccfd12c833b82a3495f612d3cce3de71711ec1316cc6fdbca246b190c5167e"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01511_jscfw_14_0_14_35",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "42776256e1504e384983fecf610b0e09a3497f8b2db946dbb763bc6a2c09d175"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6edf655949393d7f6a4968a35613a7028242cc41d4d57ca0865f010372c1be12"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c06bdd33f3f0a12c1cbabb810239e5d5fab9326dd88c83bb91a2a1ed0ede9149"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01526_jar_24_3_24_3_201",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cd0fa87b24bcc9e92e6ba5535637f5551d2b48510074546a50f00bf5012be9e3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6b8dd04dc2f7cb769380f1b4a8a1ceb49d619b6101fe285cd6dcb683044e4d39"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "13a44bdbfb3cf7347a38a6e94ebdd77a4b3d129794bb6f56e88ebae2657270e5"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "57f1780fae6a7f3379b040177ec73f096e7c4ef7c0afbb9d3b10521280f8dd9f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "701235852b348838fa1ced4d49a2b4c954fcd5fcd80b5b51bbf15b620dd7a948"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d07cbde2108834f3471f7452e73b1bc3075fa2df44dbbd1ee348d325c47b605a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01536_ihj_62_5_62_21-054",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4d9b980cc4117fd1dad9d7f894fc304e284c99ac978b7fd8614b1b6e705dfcf4"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "da2c965762848053c2aad4f6492171bf3631c1b28f6b33d6ac10d160f2a5368d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "fb566b440b573510193aa0bcc653a019f5d0d50d23418b91a8c3727dcbde684a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01550_jjapbot_88_1_88_88_1_10410",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "41932360a75975e3ff7beec63671a1a25db6ea1dff993288b5179118c3cc56c3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "fb36dc9e553b4b1925f24138efbfae853e691ab0726655e0dd8e5c94bee27852"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "8fa066308d729bd5c5328bfde6f3fee43f37c81774bee4f0649d644bdf799e16"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "70b08a7b44d67aab698c2294aff85edfa752ee79aaef2424455ae405e38b1be5"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7e2764c3c6101eea1142300807a8e228b0a4e65bbad19ab0b195fd5b58e03043"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6232c8a14ac93407812528486908a90b30f518eb432de84a43f48f652e23e277"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01568_jcns_25_5_25_402",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "292ae1a9f24a04170b86d23f2fa27a3fe7989ab2c54d5be83a422cbe75588890"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d351ba6f91ed810405e6ee37cbe90e8f87c97f3ca21d22c910ef83aaf6fa474b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f3a005cb45ea85b61797f0c82b02359fae5b19a8d6fb8a4de68425da7875d588"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01574_ddt_18_1_18_2023.01102",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e534072b980ea8b40607e30b09911cb2b80336ccfd41fc2d869ff2ecc3458596"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "700d9900e806722172881be6359561e55c6d1ba7ae0368181b378264e0fbeedd"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f198c82eceea51213a7526edb329feaf1a0cb23a6942c4b0d3c78ace424af993"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "06cce2d839bd0b1ad1e92aa0b76fa4285289a7944800b10097954bc37f9b0bb8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2f28ffc8573f63c4ac6a5884870038596d81c690e7ff16c738aae59fa727b0f3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "51c52be9ef6d6924bdd0e90525234f5a735df370c1efad11753d9262a9677b72"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01588_joh_51_2_51_N8007",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "dffa9ce05dce5c0c63cf9b0a33757c4cddaeb8e1d651852055bb67336124ee54"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "968af1a70450546682434caf147cd34c5fa3b3e65e91244e50d2bc1e91f1ccb9"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "afce0347f1f92b8f2e41af4a2480facebc58cb3dc4df2516f79671966352dcd1"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01597_koron_64_7_64_7_471",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "58cff5c69a0c373c257ca11a374f0ad49e9a83ad10b4b47e2ba8f09e7fbe2d16"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "498b4c4e84cab5a202a285a5735b07c1b5ef40c68aaa2019c890d99d9dda27de"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9a0484baf35962e82f322c3f262f2990bbbb946a18cf470deabcdc7eb70575de"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3b251b1c6863b67c3d796ebf33ffb16dd223059ecb5102f698791e207dbf2e38"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d2dd0bad09c991eaa3236e084469e6d711104782be857f282df4e695ee3b6064"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "8ae41accbeae9d410455ddd540fa289e0137afaa3a7a2539171a1726aca8293c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01681_jsmemsd_2011_0_2011_35",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cc68ffb7a50710d71ce553ead576cc826d466a98a9f8fbd7f38d96cd4d2e7bc7"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b07a2ac6307da171a2138987f75b18fcca7b20e12b952361bb14f8c2ee52bbc5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9ac22198deab95fe0a00d15a0491bf49529e5944c4de9d16e1685d466ec51ffd"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01684_jcssjclayscience_15_4_15_KJ00007904383",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d9faf22bc248702e92a7036979a510429f8ffdc5f0aad7afd73eb0e973e55877"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b558cdcf4cbcb77abf7121dc690ee478f8d066f16b8a27155b7ed929bb2bd15d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "31955f5c8eae582ff1e482e1280801cf3a2025ae735a48c243f80cd6028729ab"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01716_sanyor_21_0_21_KJ00009782639",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "dd8d0296dc095447b6fd004cc0aa01b3377f5491d33533a9d38b43ad44fc6c71"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7e9b1d182bd37aa75b490970aeeb6a7b4f7bb682c7342d5aa21a7c6d22d9b916"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d9b5cd6ef9a1ef053b0361a927057a6f04a34c093a69d5baaada22c17e12e668"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01723_jsmezairiki_2001_0_2001_575",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4c95e7f25068452dd8dc802341e44017213e71dfe05884383aa8e028eb72c935"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bbb3b756ef73b51987b145995976f8ac6333b59897722f463ec8a6540e131013"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "811144d1455c3489a453e7b484c8341dd61ef6866d57589a7b9713a07538b7fb"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01770_jhbl_98_0_98_1",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "85dea0ef2fa84a0f4f7020d7530903f6677d8b2bd498aebf88a8774d4caba92a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4142530675786c42599257cb6fa4f1a2be8cbfc869b8679c77051eedfef5716c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2f2a82c57c9701d2a4f5f330aa543dfe90ca8318f8903adc95a2a045615a7540"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01792_sfj_54_12_54_12_840",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a8b56bcc3427276ba9395de8ccfcc2905008b4c2bc79dc1450f8d00b6a2f57b5"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "15c39d6859d32b55b3a90558145814bf0578b5ca1b40855b4e93d6f2bf392c51"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6dea04411ff976d7ecc7a93e564df6e15acff1fc0e4274af47c6cfd4045308ab"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01801_jjlawpsychology_19_1_19_67",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "6ec3d0e2a6e8be79a90513f02a34ce9b01496cf2dd0fc0b96a9b80c1ece485c3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "41c73f1683c6a491682ef034ffd98165c16a976f57a76670a92868aaf6671a32"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "eaf37c297659fb4c46b7fd6bf79d2dfaea7ecbfd170a82001f86ec703e15f7e4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01805_phlebol_31_1_31_19-28",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "91bdf73cdecca18159a8a5b7675375d36989d2763a99f3454766640ad59d43a9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e3240ac1723c08a20fda0c89107b4c08eec4aae2e861ef9e98eb4e40df8e5346"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "80529e16ab78227ca78bb8183d7d78bf5e2088530fce60aca557beb79b83c7b4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01819_hct_5_2_5_27",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d2afdeb88a6461ba6219be27b9f08d6f581487a53bf894800f03d5214591207c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "705ae1d1269e49236d8705cd6950e59de3b0240a62acea9440744dd32a5c8ddd"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "296e9e454b17515e8db93a84488b8fa0f905969afb432889d7dcc6fc0ae9f24b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01827_jschn_33_0_33_33_106",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cfdd4ecd27d76c1e0f811c34d1b5bc91cf19f3b94dcaada8461b6b2fd90fe419"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9fd17a3ee66a800532ad66e5085a8954cf7bd1bc54f9b926a6f531b7fb5ea0ff"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "148a228b9b65434adc52d4051f383e4be7ada2af02c106fb289880c7fced854b"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "01859_jrps_4_1_4_57",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2135371a96583c1ccb2aae84a1bdf8c828e4dbf39e5e4ddc838791a1496b848a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2a53e9182c464bf23b0759e81061825e15944e80004afc50a5526c205b0853eb"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "5d3358c4a17bca6528a89236b0c5678717f84d7255950d59ecedc5260c4310c9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02084_kaiganrin_22_1_22_1",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9db607cecc148bb936712a568895f3f11ea90457aacd52ef3b4ca33270d46579"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8736b4931864a1e71ee868f4edefb5bae3d086d1232c2b2412e778af80da19c9"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "fbdead577e91dedf704b6619f47aef507cdb7ccac502d674f3fdd02823820688"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02096_chikusan_82_2_82_2_147",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c778bb4b52c6f92a288b28dfcc074ee3719eecfb4e13c827ba19bd4d8e49d7af"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "801fe7cc7cb3c35bddd9769d65c53bf5b1fdf8b9bdc2fbabe37a2796dd0bcfbc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "fd8715d7c2e161a46d0d99e090dece014f02a13ae7cf1c98246cd8a831c680ac"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02115_jieenermix_100_1_100_62",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f92004e7114e8f494629c2571805e8c37bfd1be3cd1778e054801e4a6740683b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "18b15768429584772f3550a0b609b6bec6bb1ac0023083a5720c9d0afe89f35c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d5c75fff3e7e98e87dedecf756970a61882aac33a0cbc1cfec799344b66ca1c7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02118_bbb_74_7_74_100078",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "6db1d1422476569c543f0daa4a1b7724ba0c403d511dcec3a997e2dd76bda511"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d7dae010574fa95521c1cea217dd2b0788aa3d91d7ea4e2fef0dfafdc6142d7d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ace853f4e04cc56770ffe8a73a22daea8a08664697dba1d906dee1eb096a7d79"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "91ce1309b87911a59b797e8432a60a76ea33a231b535cb93b456a53f412142e6"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "eb48a9ae794032671aaddd95a999098f082d3f81024444646733284a58fafe10"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ca85e4070bfd0d8b770bf5c1eb151f26e7dfb47beea9350a34f6f4f2dc3efb93"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02138_faruawpsj_57_8_57_777",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8a4da5568a7a0de7ce1016475f1f4bb6f059030e23d4c25763896afd8c99b589"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1acd86d22e423b42925348ef182045f741f3213cc16a295032405c75ef9fa595"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "870fdc92db86e8aa2762b2bf38fd881791bc86a95843936e789b2cac409e20c7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02145_amjsphcs_19_0_19_316_2",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "780d363d39ffb7dd41b67e6f30130b05f672d9de2ec62ea1ac8160babf5ffda7"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "791625225ce242f2f1b6d49fec2c2ef36c3719f4c0a93ad51090d192ac1f19d6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e5c1e101058a7b4e15b76f16fd2ad9edde04d1cfdfaf6b40dac02b7b6dbbc977"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d53f03d5e1702d53a53459810ea169f0f275dec87891f89377c83992b60e619f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f59fe2e158ad8fba933f12a9bd366914988fc7af16e4f4b30e07c4de7ecc0bb5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e0a1b1f136ad2aef03a6c98e30dec283431eaa180b49621cffaabfcb7ccc79fb"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02153_sci_SCI25_0_SCI25_800",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b493c35d490f96c125ad126ce3b988a47711753495515a29768672e66507309a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9dc29003f1059de7470ccb103d3e849b800933eba2f03c1ad325d91511ac1abc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "342b4c3ffb46eda9a65ebe6189c2ea83a2c65729ae11ac1a06a5d58ed2fdb4d9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02156_jjsre_23_3_23_KJ00001999161",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "91344e4b749906531bdab3c670def9062afa7ac224505c418a1749bad81b6632"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f88ce124f5495565ab0a3a0e974cf83171ea5a73bbddd2b7c169c167397b8614"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "113a2b8b727b998210de15dcb6cc85bc6ddf2357ca8e66c644da283af45b103c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "cbe3ef36f63f42a0901d078fa98e34bfe49319f9d975ae5a48881565cee9c21a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "cb9bcfd199df6a5394a94ddeab0b232a2bf5d69a4e13f4170d8343e29962661b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0c08a62757b6d410627622993bd726b2abacc4a146fc714201251b390aaa3cae"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02180_johokanri_45_11_45_11_798",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f90e77f401d5b316c737139b9506d467a32a85bbcf8cad4de9173342494752cc"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "a1369ccfb45e113dae72cb5d7a232f8467bbf06906bce55648b5a32b83bea184"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "02bc267f3a46e54fff382813e19a25d5ec76e5d8f9113584888258b67b81920c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02184_ieiej_25_11_25_866",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5c36e5738280ca37e654f6035f4f72f0ee0b63e24e49c84f7ab04fb98f708567"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "f75986c85ed7e5a24bb641e08ddee6b6754806b2dc555bc1e5163315bd6b7be8"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d20fbd9eb981084f39d6f1392723bdb85e42410348d4a6821662444fc7500582"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02191_jcersjsuppl_112_0_112_0_S477",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "72b68295caf1b9d1f22846e188c79f67ce8d9aa77879b0c2e60a1c715a539af8"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "a29a7d174f4e9893fe877cc0e6fd89a91b4aeebc096d1ff37fef5c982ae0ba23"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b2cf449096b7caec83449d273092566e100c59df194564a203c9085d29c4d766"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02192_jamt_73_3_73_23-108",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "39867eb42ba2bd3905a661a9a81130cb7b639fe035832ab6af40c42680eda795"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8cf3ed6e7969cbd6b1b2cbdafe866dcbf43611012c2a2ff0add10abcbe12c536"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b47cb93ea2fa57c3de7be271d6fc9ad161bb9c64c9bd8926a28f3b1a1a6a73f8"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "422cd8c1dc513bef451a5e001e65fea790e6a38dcfa5f8519e79634605d500ff"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d1f6dd807048e19c74b786b9b43e3f6f339f460e871a6444332c108b8305431f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "507dc40eab7597f764944b21da7536aa11a556f8e015532686a7bd970b5be302"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02209_jjsa_69_12_69_12_3028",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "517e557e1ad3424a64d9f1fcc06aaf3c7bb133569526ece8bc43be9ac7e29037"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7390c892c3c681eb6ce4708b6414eaf5d52d01cd5da4ceea0b010bfa77b74362"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "d4f01375dc582a9799e9fa1ff7d0a2ebc4c06bf92944c71893cf2c50752ba0f7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02217_agcjchikyukagaku_73_1_73_15",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1e33917ddf0b4a5e4f087521a577afeeca5f73c9dbeef3ab535da4308de86365"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d0f38e9478ac24cb5ce2e23e99ace7799f663a1bdfbb5d8bde840e722948bc63"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "fdbb5135bfda2fbe564acdc9880d934b4736ac781f4c976367b34e2e8fc8f903"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02225_jasmin_2010s_0_2010s_0_3",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0512636a1d3b99338b0cfa18678aab878dd4a9840416fb9cddf748d538d27253"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5c5846341471cb670fa07d95a5257e14156455966753ff30388295be2995c27f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4d0a525d3ad2bc81a9934af6a9daf8f177fd46b4bad438b702bad83ae034c772"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02235_jjsnr_33_2_33_20100114010",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "221db19de51bcb327dfeb8f802d592bcfdb06f2847b01551d2690655acbe1b9a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "950def377afe55ff0a325bf5780dfe730cb97abfebb2d1228c0c8744581ed46d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c3cd39824fd5187f0d9333006820556cbeefacb7827910e5e03fe88a19262d49"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02236_dmj_44_5_44_2025-028",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2f9842674c9fca2f0ae406f2540990ad0030fc38b3db3e3a5aec6cde123dbada"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "eded16935fba9e83065dc1935685a87265030fdff8ad89850b9513ebe8b01f50"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e7312ffb3b60d5bc0856531cf296e6b2e4ecea65fe4a877055a9f168ca0b6cb8"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02240_jstroke_41_2_41_10626",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "63ff769064ede5444f82fa1047d803b0e2bc2bc58b437a3fa9bf7a39eedb0ab0"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8462db87434d25882b7ca765ab25b5344b16dee83a5cbff00988dbc5e61941c3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e838ce44d6fee9318a6f78203e91442d179daaa0d57b1f14ec5078aecb9068e1"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02242_jbr_28_1_28_29",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fb2699139caae9122a2070140871ac2cb35fa7effbd0049d6b4f458795c3134a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "683268eb5bf0dbf57649e02c96144a18a74bd4c3b9d2f915d33edce43143bde3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "555d03fcff4d7b589f921e0c0abee7ee51370d73256f95a0326240b11d30f080"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02254_jls_44_2_44_2_90",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "6fe17ab12ae3fda15dfe49d1029308d5814d407c368dbefde2036931fafcf63b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1a861bef7d12465b7e28dd79a56480947b356da1200c4b20eca11321b0853d31"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "dc0ad7dd50c66a4e960e5840fee5ba187825e81c5cce8d2bc1cc1913393f6550"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02284_eaef_9_3_9_201",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e0354fbc83d8c8763d19348395b781ac9acc414c4072a885c8c5e3b66c794f11"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "adecb0a19bd1855c8656a28c4d261b12185d054280a8c68c6e2a6d0a93ae8135"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "955b1615ea1e314f5d5df279ebb50e676e9157c692b160bc62e1a294702b6d8f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02286_jscswabun_31_1_31_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b5b7614140f0e898d6db53e9b2c3efa7db88326a869140d647c245bccb9f4566"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "0753823eec427e99c418f95dd0421913c4f71e9bd7b7d3c8596d11c85d361ba5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e96b653390bb876026ef3305c4ccac9c6767b619eb8f3bc6b5907aebafe90be4"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02293_jse_43_3_43_201",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "fc8cb56833d5122d917b4a8dba1ac10bd0d44f8f454a28b8edd728847367e622"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d8d343e6a3e7502d1852fafa5f33d766a0768a7055d34aad7ded65aefa93e421"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4e91d030d24fa54d618fae12df531132568ac2adf287937a0124342265c26bc0"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02296_bpb_44_7_44_b20-00959",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d7a3d2a0da1ffbe5f5f420bc5b5f460c5a29aba00c9a4642a171408810b95904"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "0070cd111131e5a8018826656ab8b85d0f025f5ae6216befaeb32b10753c2201"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b4ca5256698324c3eb864f456beeed111a17a25934aa35b7f0bce52c965039ee"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02303_jjcvs_37_2_37_2_112",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1b22103fbee1cd395b2b290b384cc2b12bf8c625d5c7e23709e0eb3a98f9540f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4865899a35a957de783dc45768465a4d2a3f3a86a236b33ff989edeab3ff132d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9c1c079d38d469334d40cacd981e546d38537d5a2c1a0222e5ffd1c710eb0b77"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "52c7e3c0af39dcd2116e6fdb811ebf6e1d46a07118210517ac3b434a69b301aa"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1c569f9e5eb76431fdd12066ed33cff3fa86be006c036230a68a380e2fcd261e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "69925de0bf1c53556eb4fc33d793612d1ee1d118ffe92ad56c9e87fea03cf874"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02329_analsci_30_2_30_257",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "071910658cf34e3e0a5c5364e6fa7c3253e163cb08b5b5dfaf3cca4ae1cb84ff"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b8346343ecd05dfa54f532df97ad5f65f64fc22c2362f8fc38a1c6c538f90d0e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "464329cc2e54a44a59f3410a87a7b29f3c18987c508f58bcf40db405f7d0d75c"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "44dfe4a386e66059d657e74f5aa75085bdaa6a8e4d4e5f51d0067f619d2614b2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1f1d4bd0c987041e661c9791fb22a166ecf129381aec0839b29900053d695792"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "aa34e551fe8291ddeadd67226cc839240d798dced45047162f9fa0d577926e22"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "02345_jcss_8_4_8_4_467",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0cc710356709d390214f4779d063030ea3b20678cfd4ad1673e513aac5f4579c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "518613e1730db92b3d1bf75b812ba1d70dbdd56c2fb54d523f4f357083a9ed3b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "82b800558b2f8ffb4393f5e6aafcf77c7a95f6bcdd303e2fc2fc7cfeefb54561"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "09_漢文學會々報_1934_渡邊末吾",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0b457a3985250411a2227972ab89ed5a586143b394bc35aa1c2218649305cdfc"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7a53609f6607bf0c9724d51d6c4fc74569694df23f53c0d010a19c28592fd6b6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6a15138453f28e4b4c8ca856f186f83f8ed07ebd2b7c2782e9458097721dbcbe"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "10",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9fd86daf55915a36071a9af722bc82e51ba18b174844408cefff082840c03535"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "598c8b4c81bc9e69f7d442509c22dc1b53603f7e79916c17e36af1aac4c0b12d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "49abb72f394432daba6089120ac75c89212218a6ca9ed9c41de36abe5bcbe2e8"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "126_3_126_3_345",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "2869d2ea3d6a8eab7bd9791ab9534a3ce7bc96dd20587fe7cb2047cf7dbf49ef"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "44ad85cd1de6abd6a771012e665cf75a22bd392d1171597cb059e4520128038f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4abd23eef2a2d540dc480aa17d16e41efd21cf3c08edca81777d09b50fccc02a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "2025S_0_2025S_15",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0073a42a8633d3b9cc8ae7c56078fcef44b2179d7846d0e90e4e36b771d0ab45"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "edc60c0a7ed570123e3e80a4d2bc07f3cc4e0b23985c3d6d6e2b4eb50dda6fc8"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "a80184fedec98e64e077cc84dc68e82fdf4afe6c218140845532241858ad98c3"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "2025_1",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ac5b96dffe335b3532fd2e30da26be51d3ba709950a8d2fef5c2b50e7e49b85b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "216be7172abd6fd65dc3c8c44a1cd2328277787dea5abdf1be562f2f49b2df30"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e6bc2cc97e56b50d028ad6cba72a90758f087d244a8d7b34f0627bd305c0f9f7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "208_3_208_3_261",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "76e18e6ab3a8288cf097b5a81571b0d182b30fb02417d6907a30967bf5225528"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1c7e91394a1ad654b76f9ea64981fe6caeb2a861f3ac4f7d255425c17cd8fccf"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ebe9bf3acf16628aabe49e24983ebc50393fbbff5d03e0cbf72beed074dc1e8a"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "29_0_29_91",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "bddfb18f50cb31f593b9f942aebb6196737fe239e58c880cc6932cc84d881fce"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "445821f9d25e08ab76a962f581d539e3f177e28cba84e9ed1f4f52774bff461e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0b8af2c704b41c063756877f22a3f275b85a9e4f9d3eee5ea84b4586821c4296"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "31_1_31_KJ00009201115",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "73bc1f16022c517fe4a83fdf20ce53f9c6f8a8cd5b751294f773c5d810264013"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e1634727268cf1a63b28b51bf41b38a4a3ce52dd6b476d88bc350cff296c8a59"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "cafa779251f0990eed24fb4100779451ac58eb3654cba094247d2fa81c4133b7"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "35_12_35_12_737",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8e1ba5d30c20940e4174e7e9df7246951fe1d40393db5bee2ae02094220c6699"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5253a6fb25b5ec3b7501fa2160a2beb50da97031ec4cc49365484127d3e851ac"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9ac29b899046b5c2d0fbcc70ea5bdec8a2b8428f3ebebedf9e9db8dacbc7dd65"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "38_0_38_78",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "dfa22029e7c8b020ead7a0ef8775e870ed2b4df9982dc19aa0f995f9c4141514"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4ef14779fea56deb1645028b3b0cc2b2f97d869706b3332a65bb1986d3cb85eb"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "7a70c2bde66797a40fdf4244ea8746f3adce15e7cbaa38f9aff068faf033b27f"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "40_Supplement1_40_Supplement1_103",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "21ee6e505daa8d6a49516b75b5be96b7d6c20b067acebf3c9fa1ceb8bc982ee6"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e047ad30a2abc5957b2ef68145b663f07977222573daa539af3ef1f77da7ec9c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b3275281e2659e1d31ecf4b620a49b09392f5a1e60a7ae01bb96d2bd71ea2a65"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "51_3+4_51_3+4_21",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "933987b2651fa265694449b7490dee1a7ba1655a3189e055ec4cd1ae32cf28f3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "e185655e1859ff735064b0301d981edf828c1017b728f6d8f5ac3b71384dfa44"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ec6dfe5c370a8a926de93d197d136fd532ccde4d6180f1f2e2f9821d6365dad9"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "53_4_53_53.1412",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "35c5400944ee6c6298b496ed0dbe817a9886c1708d03b7c446deb25f567dc115"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "203d5373a6707437bf73c7341fcab103d0bb0c6866bdb589386b2125391f8380"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e8f0473f166766135bb41b23a4342d56f852e0bcff4413be939d032bba680193"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "55_1_55_B12009",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d2b4d4c37a1d762fe3513aac54421c393118d3ac627eeabfadd5499b2ae92198"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6d382d33828a42e5805f1c51fa6affa7ff23fbedfa1485c86b05861cac015914"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4c5df70cfbdd73b5d82b8292e1cf8e1c411987ba53ac38203a922afe4052bca2"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "59_3-4_59_79",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e5ff9f433fe240cf0c303d1b85787e7f5d73ea4eeb1a514b7e80a9884e642b35"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "635d914fb0abf49e0ee647a675a239be441113d8f2f0000c88f2b351e1cf5b3c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "432e17a785f5184fece8f302995c0d7259f383ff5a24c7b892abc260c5f6c031"
+    }
+   ]
+  },
+  {
+   "zone": "A",
+   "doc": "5_55",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b3c0d1400d89252f4565ce5f083b501634f4d111ff6eaaa01c607db7008d1564"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5ee4b056679e251e1d314ad9368dda7e06466c2ff8dd4d968f3bd8f031a15b2f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "25751c2780973b42694533775e815503840d0cd59c9c3657b1a99534673588ce"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00256_taesj_7_4_7_J07.054",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9a0f05b3b02a93528ac246418a4bc8707c7b5bfb302b42ffdd83e5b23af19229"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "bd00ed3a0e919b7d6b24adcfa335e5c49ecb2f4e02d826ff29c994227a3ffa3c"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ef48d42261a8d9619d07bed93a868cff379b9d9db760ea9f8a0e8d787dc131c8"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00277_cjpt_48S1_0_48S1_E-68_2",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3c99430f03d9eca698206a5bc8bac60e798512466c5baf5c0b099f91bb09ded4"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "07fe78db3fbefb5b7c1de90f26c6279b31fcd4d312a42f89c3261aa6cbe39539"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9b6029d63b407d5c8284222085118b60bf3704b9241ad08df946f4527f8659f8"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00310_jsaisigtwo_2021_FIN-027_2021_87",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "56c7984dd66f69a5cb6d158bc7c67ac43a06fc1d72d6032a0a77ad7d054ca896"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "7aba82299b5e41b35130b5f7025d9621c87851c23b2b5b9aa222ad1c4ccc19ed"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4b1980db218969e4c0622503f2bc182721b3d9321b0bfbd92a0c8e4af7721c67"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00319_jsaeronbun_46_4_46_20154489",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8e9f86004357f82fb4bb2840f6762acc93b810e52751e04ca881fba7374814c4"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "cee6c1331c76507335793c472e5a3bd9cd7ffbc133f703b72c1d207a02c98393"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0a241faa503ff222722c56103b9a4d13e32bb79ec5657098c1f4516f9266d716"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00328_aija_66_540_66_KJ00004226029",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "71a46318e1d869eef5922245712630df90424e670b01676850ce02631cb13b34"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2d2f59c545a354bf9f24714d226846d881410bb6d74e4582b991fd5219eacab6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "babb387da65cca4e3e7aa4be184d77e85b15c02084476377f64c264ca330df6c"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "1fcfeb23324e83a16551baa078e2bd63f2d6c88d1a7aa233270564c762aa1b82"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2e33ad1476cf424b8ef4970608a67b9190225e936ef4d816fb3f799d95b62b80"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2861c0d31423348bb9d3716ac9364be5d95d7514438c1d7d7308ba6432492be0"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00340_ieejeiss_123_3_123_3_623",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8480e10184839b38c0ad8d81c5aafacd7f8cd6b9363f3f15c7fa2f4290fa55b3"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3dfdce8dbdcc11f734db7eb4fe1eb8a8874147b510ca6197ee8a943a69e8e446"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "8da60b1040be6117b6956021813d5702948bef278756e065f8968b43f0cda318"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00345_sangyoeisei_55_1_55_B12009",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "6ca5257f3114db7101a16fd16976bda105974e590b62009d2a68d7853a8ed296"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "0657490bdd6d85ae30b8af441be80c88d625089f16e1dd6b8600e245e64df14e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "41f6cf2c9ad0d5e60e6c7ba3911276e42e80fef341c4d2169e520a0ee233e809"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00383_jjws_90_6_90_415",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ce0f2e7d06ddd310596a995d8da861b10304e7174952750db1cb3acde290e15a"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "fada40e94d5b48691d7fb942c6961b79fe166dc1f75bc982ee8c36be340badc1"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b8fb08a7f8f70ee1c04602214b1267f689e98d76c393a26b142223b1a31b26b4"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00419_jshwr_17_0_17_0_42",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a1ef218c2b97f03d49da677a0351cf68ce9fdb36850f71cdd473c3491fd646e7"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5051e004ff55964ef46b4fb4648f12ba2ae64d1ca6c7c367b8cee149e99964f6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "7d478d76f25d50e1aded6abbe2a2048ef72d6472824c7a8f173675ae610243c2"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "baa7dc584b73838e8d8cd36563b034899a7bd0157dbdfdf19175b1b3ce20e2ce"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4e298e96fc708280d6c959e42a6fa77feb2acac799413ef92a6630e62a1a2858"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1281db517b3e832fa2ce01c60266924950779bd33a1fdc65d73111b461ffe76c"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00458_jfeskouen_138_0_138_103",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "ed682cf5a00bd484ff35487feb0a1933769a3a8cd2e6a3001f75cda7f7a141fd"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "0cee87c71b11c71054139a6b0610bee10b5d732691e24cddde2f83ef188714e7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "8fdac0e4ed5e0ca534eca1ff5ae5c116ddab5f0c69cefd389eaaa48f89b02ef5"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00629_ajps_9_4_9_317",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "aa9f3d2389e04e4508826f1a937299fb7403fe4e3e50bfc33d318773bf5f113c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "fc883a84b55da1904ad98ea52f317ecfce978b491b92064e4c5274b449ee3f61"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "06f915c9fc21f7f2f77282c4557e2ce4683209ba0ada3ffd611b15f319c086d0"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00658_haigan_47_4_47_4_327",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7f376e09a976f65568efab205888659c142348e8b10c947e60c66aa5bf5e6324"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "473bf3b63ac05a9f7252bf03e292c0864abe02ea5fa77870e3a1ef0ad5768dcc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b3d2048ea43302fda37f5dec5cd5e063e516107ccedb4d030ccc32ad6a502b5c"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00660_asafas_20_2_20_195",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d1bbd386a7cdea1f1fa685a4b4ef3d13e625473b5ba8a6e3c2efcbdbbd64ef57"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "dfb3bf2bc81f0779483e0b9968fe8cc15eba01d2c0c8295f35916780cae750d3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3a21621a372605a941e673d9f31aed0821ee1494c0043f1a1a057864a09da211"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00697_biophysico_16_0_16_68",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "c74e303f5f54bb4b535da72fe106617b3fa3686cb17b7bf1305e9138d03a91c6"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "82b89fcf3fe233674a36fcc87652a788ffd20c727cc853356a17ae6a0144e1f5"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "527334fe44ab279c80bf0a24be54d7c5873a232488e6c16c6506dde3e29349d1"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00720_rigaku_40_2_40_KJ00008636894",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "448a5f273910c2547e226bd9da75bb96bd35d74b8260a3a9bc237214701fb306"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b5d4dbed27cac77060149a7497925f368296ea170f1b7ed37f0c2a98ea151514"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "a98e4eb803acd2ef94769c3cfc6f9b889b27c636aa94a347cc9ecc87f8882685"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00722_jssxmeeting_37_0_37_2",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3bf7e46316041f07f2c27f85c106885e61baf214d79cceab21b88d672506d1ed"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d9e29eab65d1b51417de28ba4ebbc379a9a524d28879f5e08570a5b46ffb0c69"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "625a622fe726f8822d47e5075a2ee7567331af9b4ec86e86713befae4fc11d82"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00724_fstr_23_2_23_237",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "72b5fb2b870905b62bcbf5422a66e9e1bd286df5ebf46ce63fc13cf2bf8a76e7"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5927bd239c426f083377c6c9282ac77debccd73f9b79bb887bb40af74d23dcc9"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ac4da14a2374f0ba95dd2bd1625ecd015d028b016cf12dfcbc1b34cc2953f78b"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "bb45c649b29fbf03a742df2920ec54506362170738bdfe32ae513ed5edcaf967"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "646978734c414195b1523108c3d1c208880d5caee27da44cb012c2e179eb353a"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c3fdaaec403e42ae460ba0f8ba7053daa73d17f6ba723d25a3925379679c561d"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00777_reccej_62_2_62_19",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3eb7acb18631ce57f6a01b52b7da163f6a55a7a5e722e1978a0777fc180fb3c0"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "0bfc04ffa3072abdf083efbd638fd86640a4c5b3042c3605cc33483c987c02ec"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3bfe82f3710510e6350df803d044f39763e03bb64b4bb66a138ddb98466cd450"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00780_jsg_30_2_30_80",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "f62e550c996bc6b0c9f18e72ad1348b24e31f3a3647bfa9faecb723a1c1578e4"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2b3f7c3c8e608b1dab13d652915bf9433128ca3a3b98afcae209c6ab082e4cc7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "762cc98b2e4f5ec4fad9a59bcbe352cfb29e4d1208547cb702a7e4c808b09222"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00903_jspfsm_66_5_66_386",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "b4eaa4d9fef508cf40025c00dd54a3cb651c64f991462d6ab949ca2e91499afd"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "42a1f44d3e9835dd014c593703f33b705a911699c5e118e4c8a79f352505930b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "fb03dd1d6e67bc0b5147530ed11884f3a2e433e2d09952478c456457e2d12661"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00930_ijoms_19_2_19_71",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5b124832649755beb8c274b10275121a985ca19add2c570d5d67852e5fd88d8f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "ca922ecefffd259e65af3347d6cecbc002c9cf93d7f7ec2fb8c82f39d859c39f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1cf578b84139cedc6ad4f5c5e8df52362821ec10bdd9ff4d97b47105047c4190"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00938_amjsp_2011s_0_2011s_0_128",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "63a28a94ca47e9ab4382315e2cf13a6af94257dee2d6090e5e4c88b44aa3f97e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "403a50182dc0b79bbf40534029085330e345e87cafd0a0d45a09991d5feb0787"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "63919c4156e6b60dae82c983f670e73ba8c8bbb02f75c83af09ead81b33f0950"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+   "fields": [
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "8a145b7e1ebfd926359d494a88ab6c9388d25a809dd1da8569b46f96e35ddc66"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "74f1eb7db8d3f0e69223229e7476508e7d040f3866ed0341ad1e69e365c28e9d"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0927bbaabbd01cdf3c0b1d2b0dea48a94734f759a45696319d6251e38ab74823"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "38071c06daa99f75f8a99ef7d24e7d800076df00a92cb2f506909727f440c87b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b6de2bc369e2a454662df97a94194ed04503b3751102d13de66af11a9a252fc6"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "2416c52a62987378e27b945055cf44194e2a667eae0c719f6de427232d47025f"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01016_jsmeapbio_2007.3_0_2007.3_S116",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "0f810cfc117cc46fde56a0b2d7820ae6592e879c4263cefdb07a3faae9f32623"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6d8dc937b005493f62edc1c96a71af18740fd614df3ef5425dc2fe3caf01cda1"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "c460a91896e4f851e79f4f4216c84b1d6ea72235782ed5b3a83575615480f021"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01045_cookeryscience_43_2_43_57",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "11a3226f5fd8e0ced51fce28d436df4fd7d74b44d87b99b462058aac4c02e60e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c4fc42f281811b5b93ce642078e7c3511bdcfd69f3e0708ec5309137caf8f566"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "b92703ae1965079a089bd0392983fc26e33507211c1718cdeaa6aa7dcf2e9241"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01048_uhs_2014_85_2014_15",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7506f51b0928b383d1e9ffde71e2b1f8b025922a2d21355ad12feb514ef90779"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "266081a181b81c6fe6a5e4302b5805589daa3d6e273ae62543e75b39342e99af"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "053766f93850052b5f7ef0447ee058cb4f3a8f4816bb9d5ae3060d4a3eda830d"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01049_ckg_19_1_19_169",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "5cd67506549ecd5229e8789751280454ddbe78e06dbddb7bf1931179bd724f39"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "72911bd1edfec627789f167523aabc1e5e241596c52f7a44f7133e91b1276d3e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "0ea7121bd4142fd1684b7585bd59713732fdbe2487744c3bcf89be44e4bc56ea"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01061_johokanri_55_10_55_705",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a34ab48ab9cfb4dc64aef16ddedf3294ba15b816c5b5818d69f677b059cbd202"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "6463a2bfb5a6c71ffb3f75817d87bed4da4b5fe358dabb28e93d1edd1d9216fc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "abf8162179576efde9a68825672aa10460f1d3c1cd69faf4b8a0441a9c9d9182"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01076_cigjsrt_30_2_30_KJ00004784337",
+   "fields": [
+    "funding",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "609192ab687edec1642cb3429aea548a3e45a8ac6162f90be5d742643d031850"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c26d212b563f88ccd6992d26f4328681222d1953f0aff1c36dac00978d92e9f0"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1b66ef68ec64ea74a512bd4a5bbf3afdd6d98b077576882911f64ab1b035a8eb"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01096_johokanri_45_9_45_9_613",
+   "fields": [
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "207da2415610f665ffbbf0dccb73d0bbeccfb8275e54046ff6e346fb86d2e5b2"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "89673ef3deda5b46a6ec1f667dab07f13250837cb1c5153b2fe3d889767d1e63"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "865a6bba181200e20c2e71ad39db871576794479a18066a264e6db7849bd272f"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01110_apg_69_2_69_201722",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "11e35f1d3b05fe2d3896cea9e1f2875423ce67b46505fa5bb99f4dd9aff04945"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "b14796b7285d12d90cb5bc71e7ae89042c5cbdc32801a83a1fc262c50e5e5114"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "3d2d57d8029e55c63c6163a47a4600cafabb8662dac438393f0e6128b7fe17cc"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01113_jnms_80_1_80_25",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a434232baf6358f4ad9cd6e66a5cdc8737aedbaea09e0ca56e9149f3e9370785"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "25f08110fa70496fa15ae65481ed3208284d5b670f1984ab513948fbad742af8"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "389c06f4cf32c6c58ea9105e564f0d33b0512335ee426644fcf3329c19da2ba6"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01150_stijournal_20_1_20_65",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d302207b476f306e548e2d5806b895b4ed300d0c1d84905af952bf583e6cc7b1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "443d3ab3a2a6e4ac6422476c5891890d52a6e36829f49f3a709876dd64287a18"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "bf7ff559a85f3786fe69b434be6a3b79af25ae4363ba34767d9d06b5861003c9"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01162_ikakikaigaku_75_10_75_KJ00003953671",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "efd9bb14b09d92391518054cd22799302cd92067dde9ce8c0626efb2586ee1a0"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "10a5c8c3737e4361abeb5f2c005576cecbab040326c467967680a3098728fe11"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "17e046eadc906f2f061cf057a1f6177be645467535486ca30c073a2ca2ae1927"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01345_jjasnaoe_12_0_12_0_43",
+   "fields": [
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "3b2ab660417811d70ffd0093ce1521b1e330e299928eb23b4e7e418eca26444d"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "4f93831d6823ccc2d43ae6061c8533e3b285e9d42779193443f18738a507a010"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "57d96fb5dc7e7b14b95e8d1196c75d27e62ba2ef72c5373544044cded8b01c1f"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01351_faruawpsj_48_5_48_KJ00009750106",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "7ce5b2a9f92caf12c5a0106d80ffdaff4f9118e26de1d932d47b2ae8b681d167"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9cddd249f868bd58d84c59adf59fde36aa6562a058542a6fa090d50be5f30aab"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "cf999983cfc3b47a164d4522e16d24f528b15cee07422f6b90b49b15829fb22a"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01357_digrajproc_9_0_9_123",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "bfa42f4cf815511f9743e4529e7dd64b44a3fb95c8956692e73b73829bbf5b9e"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1e271a96b216339e2a7d5a54290f983e8973fbcb7b67b126a35128f5e1196e6f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f23c7bc140f614060a662c145eaf64d06d1b59cf1eca75c2fd08d85511a11302"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01372_jscejsp_71_1_71_32",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "101019be588f155c329311fcdc1ab4a4ccfdd2f54df9313f06aa2110042e7bf7"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9f8662e6d9f3167953b03a82255504fa5fbe0ab6bd74022cf5fd5b9694a4e860"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "dfcc0b21274ce13c8a7d404fbaf68c79fb2b68d9c6a3ad1fc58d745ae77269d5"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9c69da55c5d10e3601d3f2f23a9eaaeb0975c89a2d3609fe6145609330b605fe"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "83b34e20bd86c0a9dc34fa9be38e99d16bb110c82791ac8099b6cf82c250d119"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "4391a68c82425dba8cb21e77201a935bd9947443e67d0802a0dff3f5764dbf17"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01404_pjab_86_8_86_8_769",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "4dfeaf3bd5a3b470f4dd74e1d75ed7d63fda7c2e31b33877e34c2d19dedaf470"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "2e2a7c67621324ceeedb1b082eccac034cd8eec5d3d9d857d071414bee4abbd8"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9a6622a2d72504a8b1ab4df1559f4c46ebed07950e899bef1a8548f435cb0393"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01433_jsdt_55_10_55_581",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e171c72284301f16ade26f43914ec12a5f112e1300fb7a680282710ffc617b7f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "5090d145ff5683c9447718fef24f5e457f66a9c1156fb525bf2f8edc109c192e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "30ab4323bf23d59f73335fcdfc92e27b7525c6dc607d5eb7b2024b0f711fa042"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01447_photogrst_74_6_74_290",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "588566e4eef8e945220bf8a043c674acfd6e09d27334ebff63e38e5a7e83fa79"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d84180f263f15e27fc218d5122c3df5fda7e35066852133aba239fbf9568559f"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "deeee516eb23f066241e3fa1ca37e66b87ef815253c3cc7bb6c7227de55c758d"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01895_jachn_13_2_13_KJ00009468263",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9114b06608d4395d7f0677ccd55f15268a09aa0aba86ae945495d56cc4ff95ea"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8ccf642a8b6d53401a323c7e78a4452ec3deb4c3b54f9b5aab3d91902dd74f41"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "cf1ae82de5815d64f05bd5296a64d908ee13b5a2fdb79a86aa731d7447fbfa03"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01907_jsr_74_3_74_469",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "17fdbd42c63a68413a8a7a092df524a38a5d8722f697ecd7413874ef2a0888b7"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "3ed622a5d3c801b4aadc4ae478a4a84cdb3f6c3033a982162d4ad67c4aa3daf3"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f9c75b90fb2be25482ad451ce1bed4f28034ccb315f9aa1600cec7e137fa8327"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01927_jasmin_2015s_0_2015s_25",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "991987944f7633a001c341cfb0a477fd71bbc9e1b97c99b469c14c916d43fa9f"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "71461d30dd905f778271f950c43b71fd473d3ec77ab30d25cf0ec5adb834026b"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "65a285763e90791c9a88256b475b05ced0b9c0e933e23f8cbe6e148fe50071a1"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01978_jsppe_39_1_39_39-1-03",
+   "fields": [
+    "funding",
+    "software"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "41b1dc63e407be17b05d21905fb614695dd75860be61b90fe7026bbb5a5f28ba"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "d7e4cfed72133d7cb6e8b0066e246f4f4fbb0a9886852efc48adb5ce1d3965e7"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "815634ddadcf984d47f69162a621f3e16c484fc8ea9eab3c46f421f73ae2cd9d"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "01979_tak_46_4_46_KJ00005709359",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "37d7357bee7f6020a82f2e162be82ff8b71680316e20e9cc2fba739585ac699c"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "1aca3313b266891157008e95e799a3e895ec67efae3860ccd42ee601605c91dc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "f1551b81adadad28db1a23818d1546c06283a25469b291b0ddbea82d9d9ddf09"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02019_jbr_34_2_34_71",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9476bb603270c4ad187b1c7203c4a6aa831d3a21a09686d69e04ba3331b91f72"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "a58663009ee77c196aaa6636235697114eba96ecd18ee176e25c04a654569310"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "900fc9da6d6c7d0cc408f56ad0ed1ad5405da741d39b4c5d0961ce7cc183af24"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02025_jsmezairiki_2004_0_2004_221",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "936f9b9954e5a84482abe6fe7c475372ca2a238e6a1ad57e5fc57c10b5d5ccdb"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "ccc2eb2173bc80adc81ce7e007a74b5ea6054a6d40c700593a48266892b56adf"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "ae67d670e55edb2621dcd7ffe70e8bfe73448fb8ae7906cfcfe0d99c095a53c7"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02046_jans_40_0_40_40529",
+   "fields": [
+    "funding",
+    "software",
+    "datasets"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "48c4f4cd76b6234d14646372b9c32fddf459b4a4ccea55a557ede39fda899fe1"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "8229e672883eb2e9b859e14dac5639e8e146eb7b32993b7facf175295e89fbdc"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "1340e6481b6586b73baf3a56af7e7b4299269ba9123221d2a17c6738cc2f4876"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02064_jjspm_65_10_65_629",
+   "fields": [
+    "funding"
+   ],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9d5e6f040d55009fbdc0c70934436f598761f156265392ab80f000e800ba8e9d"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9948fbc147d576d3a25ba6b2d8568cd28d2aa8c7854e69d6e6367dcc0346f676"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "6ca481656d787598244e2d20f5735dba2302b4de4f33766382cdc47bee9ebb2e"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "604c30fc3408cf103fbae606af40a901157237d5891dc97a264b590cf60bb1b9"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "9a53b229f4acf5f019b177c51a604e67065f9265cb41912edf0db8c25ba38135"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "9a23751dce0a8ac7f78ebba718963aa5d64fc3949343ac2cd2c5c943a24eebfa"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02561_bbb_70_7_70_50562",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "9f3c7dbee73b380887b400f8cdb56cd345db3762d94b626ac67b0b1862d0a565"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c8baa5b8afc218e9db4b18ad616fa64f572ae38863bf046dcb31f519892a22c9"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "975f428a45b784b7355a45ea4dd3aa665098af228028571b58bf1d4126593eca"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "02562_jseejaarc_2009_0_2009_358",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "d641a1a6e4671209634b604ff275924440936a209cd6d333f246fd6fc4a730d0"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "fa3da028931ecd619fc7426bd424d43ed193ed6d7c3b8d5f0186e4cc87e46276"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "914a8e725a806e6b4583fc0a3bb071ea4bb31fdd8f0540c53a5e08a12334e278"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "23_3_23_404",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "a85a1c0a59476341194f16a966b2a572d98980e435e1f6a474b8c529b77f706d"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "cee700d83fe596535604261a72c2063f4c2ffeeeb51903cdbcce22f41119d78e"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "917c26c43d8808f497508968b015edbf5f55f1e26ac561248a3096cd77d8c3e2"
+    }
+   ]
+  },
+  {
+   "zone": "B",
+   "doc": "54_2_54_JJID.2001.47",
+   "fields": [],
+   "files": [
+    {
+     "name": "metadata.json",
+     "sha256": "e58a0081291c458be9976ef8d41702ffbadeb5bf1210deae56464e7334928b5b"
+    },
+    {
+     "name": "metadata_normalized.json",
+     "sha256": "c88c0951794dd58949f95d1b2d0df3a9879d43ef809690faab6b0f20a6a0f1ce"
+    },
+    {
+     "name": "metadata_audit.json",
+     "sha256": "e0624786e54551c2a42fb7296640c436ce8a42497d2faadfd67016e16cc80756"
+    }
+   ]
+  }
+ ]
+}

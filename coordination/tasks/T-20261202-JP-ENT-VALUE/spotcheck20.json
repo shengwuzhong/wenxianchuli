@@ -1,0 +1,510 @@
+{
+ "raw_not_in_text": [],
+ "picked": [
+  {
+   "cls": "基金",
+   "doc": "00697_biophysico_16_0_16_68",
+   "zone": "B",
+   "gold": [
+    "Basis for Supporting Innovative Drug Discovery and Life Science Research (BINDS) [JP18am0101065] from Japan Agency for Medical Research and Development (AMED)",
+    "Tokyo Interdisciplinary Life Science Consortium"
+   ],
+   "pred": [
+    {
+     "name": "JP18am0101065",
+     "raw": "JP18am0101065",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "基金",
+   "doc": "00930_ijoms_19_2_19_71",
+   "zone": "B",
+   "gold": [
+    "Grant-in-Aid for Scientific Research(16K11896, 17K12057, 17K12060) from the Japan Society for the Promotion of Science"
+   ],
+   "pred": [
+    {
+     "name": "16K11896",
+     "raw": "16K11896",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "17K12057",
+     "raw": "17K12057",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "17K12060",
+     "raw": "17K12060",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "Grant - in - Aid for Scientific Research",
+     "raw": "Grant - in - Aid for Scientific Research",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "基金",
+   "doc": "01526_jar_24_3_24_3_201",
+   "zone": "A",
+   "gold": [
+    "文部科学省地球観測システム推進プラン:対流圏大気変化観測研究プロジェクト「SKYNET 観測網によるエアロゾルの気候影響モニタリング」(研究代表:高村民雄)"
+   ],
+   "pred": [
+    {
+     "name": "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング」",
+     "raw": "文部科学省地球観測システム構築推進プラン「SKYNET 観測網によるエアロゾルの気候影響モニタリング」",
+     "sources": [
+      "llm",
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "基金",
+   "doc": "00310_jsaisigtwo_2021_FIN-027_2021_87",
+   "zone": "B",
+   "gold": [
+    "JSPS科研費(20K11969)"
+   ],
+   "pred": [
+    {
+     "name": "JSPS科研費(20K11969)",
+     "raw": "JSPS科研費(20K11969)",
+     "sources": [
+      "llm",
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "基金",
+   "doc": "02118_bbb_74_7_74_100078",
+   "zone": "A",
+   "gold": [
+    "This study was supported in part by grants from the Ministry of Education, Culture, Sports, Science, and Technology of Japan, and by JST."
+   ],
+   "pred": [
+    {
+     "name": "Ministry of Education",
+     "raw": "Ministry of Education",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "JST",
+     "raw": "JST",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "基金",
+   "doc": "01433_jsdt_55_10_55_581",
+   "zone": "B",
+   "gold": [
+    "本調査は,アッヴィ合同会社の研究助成金提供により実施した."
+   ],
+   "pred": [
+    {
+     "name": "科学研究費",
+     "raw": "科学研究費",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "基金",
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "zone": "A",
+   "gold": [
+    "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan"
+   ],
+   "pred": [
+    {
+     "name": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+     "raw": "research grants for cardiovascular diseases (17C-1, 20C-2) from the Ministry of Health, Labor, and Welfare of Japan",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "软件",
+   "doc": "02235_jjsnr_33_2_33_20100114010",
+   "zone": "A",
+   "gold": [
+    "SPSS Ver.15.0J"
+   ],
+   "pred": [
+    {
+     "name": "SPSS Ver.15.0J",
+     "raw": "SPSS Ver.15.0J",
+     "sources": [
+      "llm",
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "软件",
+   "doc": "01274_jsaeronbun_56_5_56_20254606",
+   "zone": "A",
+   "gold": [
+    "SPSS Amos 29"
+   ],
+   "pred": [
+    {
+     "name": "SPSS Amos 29",
+     "raw": "SPSS Amos 29",
+     "sources": [
+      "llm",
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "软件",
+   "doc": "00340_ieejeiss_123_3_123_3_623",
+   "zone": "B",
+   "gold": [
+    "SPICE"
+   ],
+   "pred": [
+    {
+     "name": "SPICE",
+     "raw": "SPICE",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "软件",
+   "doc": "00852_bpb_34_1_34_1_135",
+   "zone": "A",
+   "gold": [
+    "Xcalibur (version 2.0.7 SP1)"
+   ],
+   "pred": [
+    {
+     "name": "Xcalibur",
+     "raw": "Xcalibur",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "软件",
+   "doc": "55_1_55_B12009",
+   "zone": "A",
+   "gold": [
+    "SAS version 9.2"
+   ],
+   "pred": [
+    {
+     "name": "SAS version 9.2",
+     "raw": "SAS version 9.2",
+     "sources": [
+      "llm",
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "软件",
+   "doc": "02046_jans_40_0_40_40529",
+   "zone": "B",
+   "gold": [
+    "IBM SPSS 25.0J for Windows"
+   ],
+   "pred": [
+    {
+     "name": "SPSS",
+     "raw": "SPSS 25.0",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "IBM SPSS 25.0J for Windows",
+     "raw": "IBM SPSS 25.0J for Windows",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "软件",
+   "doc": "00831_jasmin_2011f_0_2011f_0_26",
+   "zone": "A",
+   "gold": [
+    "Website Explorer Ver0.9.9.9 641",
+    "IBM SPSS Ver.18"
+   ],
+   "pred": [
+    {
+     "name": "IBM SPSS Ver.18",
+     "raw": "IBM SPSS Ver.18",
+     "sources": [
+      "llm",
+      "rule"
+     ]
+    },
+    {
+     "name": "Website Explorer Ver0.9.9.9 641",
+     "raw": "Website Explorer Ver0.9.9.9 641",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "数据集",
+   "doc": "00660_asafas_20_2_20_195",
+   "zone": "B",
+   "gold": [
+    "1983 年センサス",
+    "2014年センサス",
+    "英領期の人口センサス"
+   ],
+   "pred": [
+    {
+     "name": "年センサス",
+     "raw": "1983 年センサス",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "人口センサス",
+     "raw": "人口センサス",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "英領期センサス",
+     "raw": "英領期センサス",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "年12州センサス",
+     "raw": "1904年12州センサス",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "タイ国センサス",
+     "raw": "タイ国センサス",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "国勢調査",
+     "raw": "国勢調査",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "Open Myanmar Initiative 作成の候補者データ",
+     "raw": "Open Myanmar Initiative 作成の候補者データ",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "数据集",
+   "doc": "01178_jcul_78_0_78_1231",
+   "zone": "A",
+   "gold": [
+    "日本の図書館統計"
+   ],
+   "pred": [
+    {
+     "name": "日本の図書館統計",
+     "raw": "日本の図書館統計",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "数据集",
+   "doc": "5_55",
+   "zone": "A",
+   "gold": [
+    "NCBI database"
+   ],
+   "pred": [
+    {
+     "name": "PDB",
+     "raw": "PDB",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "タンパク質立体構造データベース",
+     "raw": "タンパク質立体構造データベース",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "NCBI database",
+     "raw": "NCBI database",
+     "sources": [
+      "llm",
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "数据集",
+   "doc": "29_0_29_91",
+   "zone": "A",
+   "gold": [
+    "水文水質データベース",
+    "ダム諸量データベース",
+    "国土交通省が開示した堆砂データ"
+   ],
+   "pred": [
+    {
+     "name": "水文水質データベース",
+     "raw": "水文水質データベース",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "ダム諸量データベース",
+     "raw": "ダム諸量データベース",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "数据集",
+   "doc": "01510_jaibs_14_2_14_1",
+   "zone": "A",
+   "gold": [
+    "Eora と UNCTAD の付加価値貿易のデータ",
+    "我が国企業の海外事業活動基本調査"
+   ],
+   "pred": [
+    {
+     "name": "Eora",
+     "raw": "Eora",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "name": "UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ",
+     "raw": "UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ",
+     "sources": [
+      "llm"
+     ]
+    },
+    {
+     "name": "我が国企業の海外事業活動基本調査",
+     "raw": "我が国企業の海外事業活動基本調査",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "数据集",
+   "doc": "51_3+4_51_3+4_21",
+   "zone": "A",
+   "gold": [
+    "Swiss-Prot"
+   ],
+   "pred": [
+    {
+     "name": "UniProt",
+     "raw": "Swiss-Prot",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "cls": "数据集",
+   "doc": "02138_faruawpsj_57_8_57_777",
+   "zone": "A",
+   "gold": [
+    "STEP データベース",
+    "FDA Generally Recognized As Safe データベース"
+   ],
+   "pred": [
+    {
+     "name": "STEP データベース",
+     "raw": "STEP データベース",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "enerally Recognized As Safe データベース",
+     "raw": "enerally Recognized As Safe データベース",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "name": "FDA Generally Recognized As Safe データベース",
+     "raw": "FDA Generally Recognized As Safe データベース",
+     "sources": [
+      "llm"
+     ]
+    }
+   ]
+  }
+ ]
+}
