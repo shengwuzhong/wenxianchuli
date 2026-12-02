@@ -3,7 +3,7 @@
  "title": "实体类 FP 收敛: 基金/软件/数据集 precision 提升(抽到奖名/机构名/书名)",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "in_progress",
+ "status": "review",
  "depends_on": [
   "T-20261202-JP-VALUE-METRIC"
  ],
@@ -40,6 +40,6 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-02T10:25:00+08:00",
- "updated_at": "2026-12-02T12:00:00+08:00",
+ "updated_at": "2026-12-02T06:10:49+00:00",
  "notes": "当前 FP: 基金 19 / 软件 20 / 数据集 11, 主要是实体边界(把奖名/机构/书名当四类实体)。\n2026-12-02 12:00 裁决: 缩到可判定误报(裸年份/括号残片/参考文献页/名称碰撞); 语义类(提到但没用)另开卡走 LLM 准入。"
 }
