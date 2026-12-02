@@ -25,10 +25,7 @@
   "同志社大工",
   "兵庫県立大学産学連携センター"
  ],
- "journal": {
-  "journal": null,
-  "journal_en": "The Physical Society of Japan (JPS)"
- },
+ "journal": null,
  "journal_en": null,
  "year": null,
  "volume": null,
@@ -64,7 +61,7 @@
   "标题": "present",
   "作者": "present",
   "机构": "present",
-  "期刊": "present",
+  "期刊": "absent_in_source",
   "出版年": "unknown",
   "卷": "unknown",
   "期": "unknown",
@@ -119,8 +116,9 @@
    {
     "page": 0,
     "uid": "u0_0",
-    "kind": "quote",
-    "quote": "The Physical Society of Japan (JPS)"
+    "kind": "counter",
+    "quote": "The Physical Society of Japan (JPS)",
+    "how": "全文 1 页 21 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
    }
   ],
   "出版年": [],
@@ -216,6 +214,7 @@
   "所属行 7 个机构(けいはんなKFPT/リガク/京大化研/物質・材料研究機構/理学電機工業/同志社大工/兵庫県立大学産学連携センター)取和文行；英文行只列到 Doshisha/University of Hyogo 且 Rigaku 重复两次(^A 与 ^D 同位)，属 OCR 串行，未据此增删机构；柘尾 達紀 无上标，按首位机构 KFPT 归属",
   "期刊・出版年・巻・期 四类按结构反证判 absent_in_source：講演概要集抽印页页眉只有学会名、页脚只有页码 176 与 NII 标记，无誌名/巻号/年次行，不据文件名(jpsgaiyo_62.2.2/176)回填 2007/62/2",
   "摘要取 u0_3 末段的研究背景段(一般に蛍光X線…)，正文取 «今回我々は…» 之后的研制与评价两段；本篇无引文标记、无文献表，与同页 22pRG-2 的 «Reference:» 行不混记",
-  "2026-12-01 仲裁：参考文献（present）p0:u0_18 逐字「Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)」——单页予稿也印了文献行，B 逐字命中；A 的 absent 与原文文字直接冲突。"
+  "2026-12-01 仲裁：参考文献（present）p0:u0_18 逐字「Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)」——单页予稿也印了文献行，B 逐字命中；A 的 absent 与原文文字直接冲突。",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值={'journal': None, 'journal_en': 'The Physical Society of Japan (JPS)'}）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

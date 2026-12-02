@@ -27,7 +27,8 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from metapy.doc_quality import jstage_journal, jstage_code   # noqa: E402
+from metapy.doc_quality import (jstage_journal, jstage_code,  # noqa: E402
+                                is_proceedings_name)
 from metapy.normalize_meta import normalize_doc               # noqa: E402
 
 ALLOW = {"journal", "journal_en", "quality", "quality_flags"}
@@ -79,6 +80,10 @@ def scan(root, zones, only=None):
             rec = jstage_journal(name)
             if not rec or not (rec.get("ja") or rec.get("en")):
                 continue
+            # 2026-12-02[T-20261202-JP-JOURNAL-FP] 路线 A: 会议录/予稿集名不是刊名,
+            # 这个工具只填空值, 填进去也是会议录名, 直接跳过(不然补完又被闸门清掉)。
+            if is_proceedings_name(rec.get("ja") or rec.get("en")):
+                continue
             jobs.append((zid, d, name, rec))
     return jobs
 
@@ -99,6 +104,13 @@ def _merge_journal(before, after, side_before, side_after):
     flags.discard("journal_missing")
     flags.discard("journal_suspect")
     flags.add("journal_from_code")
+    if is_proceedings_name(_val(merged.get("journal"))) or is_proceedings_name(_val(merged.get("journal_en"))):
+        # 双保险: 官方登记名仍是会议录名 → 留空, 交给 doc_quality 闸门口径
+        merged["journal"] = {"value": None, "confidence": {"level": "low",
+                                                           "source": "proceedings_gate"}}
+        flags.discard("journal_from_code")
+        flags.add("journal_proceedings")
+        flags.add("journal_missing")
     merged["quality_flags"] = sorted(flags)
     q = dict(before.get("quality") or {})
     q["flags"] = sorted(flags)

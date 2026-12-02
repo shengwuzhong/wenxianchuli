@@ -11,10 +11,15 @@
   "metapy/doc_quality.py",
   "tools/jstage_backfill.py",
   "test_jstage_fallback.py",
-  "coordination/tasks/T-20261202-JP-JOURNAL-FP/"
+  "coordination/tasks/T-20261202-JP-JOURNAL-FP/",
+  "coordination/eval/eval16_gold.json",
+  "coordination/eval/eval16_gold_counts.json",
+  "coordination/tasks/T-20261201-JP-EVAL-GOLD/ANNOTATION.md",
+  "coordination/tasks/T-20261201-JP-EVAL-GOLD/annot/",
+  "coordination/audit/"
  ],
  "base_commit": "1165344",
- "branch": "",
+ "branch": "agent/workbuddy/T-20261202-JP-JOURNAL-FP",
  "created_at": "2026-12-01T08:58:11+00:00",
  "depends_on": [],
  "forbidden": [

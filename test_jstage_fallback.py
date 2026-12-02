@@ -163,3 +163,77 @@ class JstageDictIntegrityTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProceedingsGateTest(unittest.TestCase):
+    """T-20261202-JP-JOURNAL-FP 路线 A: 会议录/予稿集名不算刊名。
+
+    gold 口径(2026-12-02 人类裁决): 予稿集/要旨集/講演論文集/大会名 作为 venue 时
+    journal 一律 absent_in_source；抽取侧兜底链命中这些名字必须**留空**，
+    原值与来源进 metadata_audit.json 的 journal_proceedings 段。
+    """
+
+    def test_is_proceedings_name_positive(self):
+        for s in (u"日本物理学会講演概要集", u"応用物理学会学術講演会講演予稿集",
+                  u"精密工学会学術講演会講演論文集", u"年次大会講演論文集",
+                  u"日本地質学会学術大会講演要旨集", u"化学工学会　研究発表講演要旨集",
+                  "Proceedings of JSPE Semestrial Meeting",
+                  "Meeting Abstracts of the Physical Society of Japan",
+                  "Proceedings of the ... Asian Pacific Conference on Biomechanics",
+                  "The Proceedings of the JSME annual Meeting"):
+            self.assertTrue(doc_quality.is_proceedings_name(s), s)
+
+    def test_is_proceedings_name_negative(self):
+        # 真刊名不能被误杀: 裸「論文集」「Proceedings of」都不算
+        for s in (u"土木学会論文集", u"日本建築学会計画系論文集", u"日本機械学会論文集",
+                  u"日本消化器病学会雑誌", "Proceedings of the Japan Academy, Series B",
+                  "Journal of the Japan Society of Mechanical Engineers",
+                  u"水土の知", u"診断病理", ""):
+            self.assertFalse(doc_quality.is_proceedings_name(s), s)
+
+    def test_jstage_code_proceedings_left_empty(self):
+        # jpsgaiyo → 日本物理学会講演概要集（会议录名）: 兜底不许填
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = _doc(tmp, "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1")
+            meta, info = doc_quality.repair_metadata({"journal": {"value": None}}, dd)
+            self.assertIsNone(meta["journal"]["value"])
+            self.assertNotIn("journal_from_code", meta["quality"]["flags"])
+            self.assertIn("journal_proceedings", meta["quality"]["flags"])
+            self.assertIn("journal_missing", meta["quality"]["flags"])
+            # 原值与来源必须留痕（审计 sidecar）
+            self.assertEqual(info["journal_blocked"][0]["field"], "journal")
+            fp = os.path.join(dd, "metadata_audit.json")
+            if os.path.isfile(fp):
+                with open(fp, encoding="utf-8") as fh:
+                    audit = json.load(fh)
+                blocked = audit["journal_proceedings"]["blocked"]
+                self.assertEqual(blocked[0]["value"], u"日本物理学会講演概要集")
+                self.assertEqual(blocked[0]["source"], "jstage_code")
+
+    def test_real_journal_still_filled(self):
+        # 00023 → 日本消化器病学会雑誌（真刊名）: 照旧填
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = _doc(tmp, "00023_nisshoshi_113_2_113_235")
+            meta, _ = doc_quality.repair_metadata({"journal": {"value": None}}, dd)
+            self.assertEqual(meta["journal"]["value"], u"日本消化器病学会雑誌")
+            self.assertNotIn("journal_proceedings", meta["quality"]["flags"])
+
+    def test_page_header_source_is_not_gated(self):
+        # 页眉 regex 抽到的同名值不动（那是「原文印了这一行」，风险另计）
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = _doc(tmp, "00023_nisshoshi_113_2_113_235")
+            meta, _ = doc_quality.repair_metadata(
+                {"journal": {"value": u"日本物理学会講演概要集",
+                             "confidence": {"level": "high", "source": "regex"}}}, dd)
+            self.assertEqual(meta["journal"]["value"], u"日本物理学会講演概要集")
+            self.assertNotIn("journal_proceedings", meta["quality"]["flags"])
+
+    def test_journal_en_fallback_is_gated(self):
+        # issue.py 的 journal_en 回填也是兜底来源
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = _doc(tmp, "00023_nisshoshi_113_2_113_235")
+            meta, _ = doc_quality.repair_metadata(
+                {"journal": {"value": u"Meeting Abstracts of the Physical Society of Japan",
+                             "confidence": {"level": "mid", "source": "journal_en_fallback"}}}, dd)
+            self.assertIsNone(meta["journal"]["value"])
+            self.assertIn("journal_proceedings", meta["quality"]["flags"])

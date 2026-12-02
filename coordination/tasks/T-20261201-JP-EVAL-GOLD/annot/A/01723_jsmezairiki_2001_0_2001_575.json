@@ -4,68 +4,324 @@
  "document_type": "article",
  "title": "規則形および非規則形多結晶体モデルに生ずる弾性場の構造",
  "title_en": "Structure of elastic stress filed in polycrystals of regular and irregular shaped grains",
- "authors": ["大橋 鉄也", "澤田 恒", "佐藤 宗治", "渋谷 恒蔵"],
- "affiliations": ["北見工業大学", "北見工業大学大学院", "（株）日東バイオン", "（株）熱源設備"],
- "journal": "日本機械学会材料力学部門講演会講演論文集",
- "journal_en": "The Japan Society of Mechanical Engineers",
+ "authors": [
+  "大橋 鉄也",
+  "澤田 恒",
+  "佐藤 宗治",
+  "渋谷 恒蔵"
+ ],
+ "affiliations": [
+  "北見工業大学",
+  "北見工業大学大学院",
+  "（株）日東バイオン",
+  "（株）熱源設備"
+ ],
+ "journal": null,
+ "journal_en": null,
  "year": 2001,
  "volume": null,
  "issue": "01-16",
  "pages_range": "575-576",
- "keywords": ["elastic stress", "regular and irregular shaped grains", "polycrystal model", "finite element method", "long range structure", "fourier analysis"],
+ "keywords": [
+  "elastic stress",
+  "regular and irregular shaped grains",
+  "polycrystal model",
+  "finite element method",
+  "long range structure",
+  "fourier analysis"
+ ],
  "abstract": null,
  "abstract_en": "Two dimensional polycrystal models which include about 2400 crystal grains of regular or irregular shape are developed and their elastic deformation under uniaxial tensile load are analyzed by finite element method. The results show that elastic stress distribution form long range structures with stripe pattern. Fourier analysis of the distribution of the normal stress in the loading direction shows that the wave length in the direction parallel to the loading direction rages as large as the lateral dimension of the whole specimen, while the wave length in the direction perpendicular to the loading direction has its spectrum peak near the average grain diameter. Effect of the irregularity in the shape of crystal grains on the stress distribution is prominent in the spectrum power at wave length shorter than the average grain diameter.",
  "body_excerpt": "金属材料の力学的挙動を多結晶体としての観点から詳細に論ずるために、これまで我々は正六角形状の結晶粒を規則的に配列した二次元多結晶体モデルを用意し、弾性挙動を数値解析で求め  ^{(1)-(6)} 、応力場の長範囲構造の特徴を調べた。",
- "citation_spans": ["^{(1)-(6)}", "(4)-(6)", "(3)", "⁽⁴⁾⁻⁶"],
+ "citation_spans": [
+  "^{(1)-(6)}",
+  "(4)-(6)",
+  "(3)",
+  "⁽⁴⁾⁻⁶"
+ ],
  "references": [
-  {"raw": "(1) 大橋, 日本シミュレーション学会第 8 回シミュレーションテクノロジーカンファレンス会議録, (1989), 117", "authors": ["大橋"], "year": 1989, "title": null, "journal": "日本シミュレーション学会第 8 回シミュレーションテクノロジーカンファレンス会議録", "volume": null, "issue": null, "pages": "117", "doi": null},
-  {"raw": "(2) 岸田, 大橋, 佐々木, 宮崎, 竹中, 機論, 58-553, A, (1992-9)", "authors": ["岸田", "大橋", "佐々木", "宮崎", "竹中"], "year": 1992, "title": null, "journal": "機論", "volume": "58", "issue": "553", "pages": null, "doi": null},
-  {"raw": "(3) W.J.McGREGOR TEGART:ELEMENTS OF MECHANICAL MATAL LURGY, 高村,三浦,岸 訳,金属の力学的性質とその転位論的アプローチ,(1975),94-97,丸善株式会社", "authors": ["W.J.McGREGOR TEGART"], "year": 1975, "title": "ELEMENTS OF MECHANICAL MATAL LURGY", "journal": "金属の力学的性質とその転位論的アプローチ", "volume": null, "issue": null, "pages": "94-97", "doi": null},
-  {"raw": "(4) 大橋, 澤田, 第 13 回計算力学講演会, (200-11)", "authors": ["大橋", "澤田"], "year": null, "title": null, "journal": "第 13 回計算力学講演会", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "(5) 佐藤, 北見工業大学工学部, 卒業論文, シミュレーションによって形成した二次元多結晶体の幾何学的特徴の抽出, (2000)", "authors": ["佐藤"], "year": 2000, "title": "シミュレーションによって形成した二次元多結晶体の幾何学的特徴の抽出", "journal": "北見工業大学工学部 卒業論文", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "(6) 渋谷, 北見工業大学工学部, 卒業論文, 非規則形多角形結晶粒からなる多結晶体の弾性場, (2000)", "authors": ["渋谷"], "year": 2000, "title": "非規則形多角形結晶粒からなる多結晶体の弾性場", "journal": "北見工業大学工学部 卒業論文", "volume": null, "issue": null, "pages": null, "doi": null}
+  {
+   "raw": "(1) 大橋, 日本シミュレーション学会第 8 回シミュレーションテクノロジーカンファレンス会議録, (1989), 117",
+   "authors": [
+    "大橋"
+   ],
+   "year": 1989,
+   "title": null,
+   "journal": "日本シミュレーション学会第 8 回シミュレーションテクノロジーカンファレンス会議録",
+   "volume": null,
+   "issue": null,
+   "pages": "117",
+   "doi": null
+  },
+  {
+   "raw": "(2) 岸田, 大橋, 佐々木, 宮崎, 竹中, 機論, 58-553, A, (1992-9)",
+   "authors": [
+    "岸田",
+    "大橋",
+    "佐々木",
+    "宮崎",
+    "竹中"
+   ],
+   "year": 1992,
+   "title": null,
+   "journal": "機論",
+   "volume": "58",
+   "issue": "553",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(3) W.J.McGREGOR TEGART:ELEMENTS OF MECHANICAL MATAL LURGY, 高村,三浦,岸 訳,金属の力学的性質とその転位論的アプローチ,(1975),94-97,丸善株式会社",
+   "authors": [
+    "W.J.McGREGOR TEGART"
+   ],
+   "year": 1975,
+   "title": "ELEMENTS OF MECHANICAL MATAL LURGY",
+   "journal": "金属の力学的性質とその転位論的アプローチ",
+   "volume": null,
+   "issue": null,
+   "pages": "94-97",
+   "doi": null
+  },
+  {
+   "raw": "(4) 大橋, 澤田, 第 13 回計算力学講演会, (200-11)",
+   "authors": [
+    "大橋",
+    "澤田"
+   ],
+   "year": null,
+   "title": null,
+   "journal": "第 13 回計算力学講演会",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(5) 佐藤, 北見工業大学工学部, 卒業論文, シミュレーションによって形成した二次元多結晶体の幾何学的特徴の抽出, (2000)",
+   "authors": [
+    "佐藤"
+   ],
+   "year": 2000,
+   "title": "シミュレーションによって形成した二次元多結晶体の幾何学的特徴の抽出",
+   "journal": "北見工業大学工学部 卒業論文",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "(6) 渋谷, 北見工業大学工学部, 卒業論文, 非規則形多角形結晶粒からなる多結晶体の弾性場, (2000)",
+   "authors": [
+    "渋谷"
+   ],
+   "year": 2000,
+   "title": "非規則形多角形結晶粒からなる多結晶体の弾性場",
+   "journal": "北見工業大学工学部 卒業論文",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
  ],
  "funding": [],
- "software": ["ANSYS(Ver5.6)"],
+ "software": [
+  "ANSYS(Ver5.6)"
+ ],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "present",
-  "页码": "present", "关键词": "present", "摘要": "present",
-  "正文": "present", "引文句": "present", "参考文献": "present",
-  "基金": "absent_in_source", "软件": "present", "数据集": "absent_in_source"
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "present",
+  "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_1", "kind": "quote", "quote": "547 規則形および非規則形多結晶体モデルに生ずる弾性場の構造"}],
-  "作者": [{"page": 0, "uid": "u0_1", "kind": "quote", "quote": "正 大橋 鉄也 （北見工大） ○学 澤田 恒 （院 北見工大）\n佐藤 宗治 （北見工大学生，現 （株）日東バイオン）\n渋谷 恒蔵 （北見工大学生，現 （株）熱源設備）"}],
-  "机构": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "Tetsuya OHASHI, Kitami institute of technology, Koencho165, Kitami, Hokkaido\nWataru SAWADA, Graduate school, Kitami institute of technology\nMuneharu SATOU, Nittoh Bion Co., Ltd.\nKouzou SHIBUYA, Netsugen setsubi Co., Ltd."}],
-  "期刊": [{"page": 0, "uid": "u0_15", "kind": "quote", "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕"}],
-  "出版年": [{"page": 0, "uid": "u0_15", "kind": "quote", "quote": "〔2001-8.1~3,北見〕"}],
-  "卷": [{"page": 0, "uid": "u0_15", "kind": "counter", "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕",
-          "how": "首页脚注仅講演論文集番号 No.01-16 与会期会场，两页页眉均仅团体名；无「第N巻/N巻/Vol.N」；参考文献中的 58-553 属被引文献的機論卷号，不计本文卷"}],
-  "期": [{"page": 0, "uid": "u0_15", "kind": "quote", "quote": "〔No.01-16〕"}],
-  "页码": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "575"},
-           {"page": 1, "uid": "u1_20", "kind": "quote", "quote": "576"}],
-  "关键词": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "Keywords: elastic stress, regular and irregular shaped grains, polycrystal model, finite element method, long range structure, fourier analysis"}],
-  "摘要": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "Abstract"},
-           {"page": 0, "uid": "u0_4", "kind": "quote", "quote": "Two dimensional polycrystal models which include about 2400 crystal grains of regular or irregular shape are developed and their elastic deformation under uniaxial tensile load are analyzed by finite element method."}],
-  "正文": [{"page": 0, "uid": "u0_6", "kind": "quote", "quote": "1. 緒言"},
-           {"page": 0, "uid": "u0_5", "kind": "quote", "quote": "金属材料の力学的挙動を多結晶体としての観点から詳細に論ずるために、これまで我々は正六角形状の結晶粒を規則的に配列した二次元多結晶体モデルを用意し、弾性挙動を数値解析で求め  ^{(1)-(6)} 、応力場の長範囲構造の特徴を調べた。"}],
-  "引文句": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "弾性挙動を数値解析で求め  ^{(1)-(6)} 、応力場の長範囲構造の特徴を調べた。"},
-              {"page": 0, "uid": "u0_8", "kind": "quote", "quote": "各結晶粒の縦弾性係数を求める(4)-(6)。"}],
-  "参考文献": [{"page": 1, "uid": "u1_15", "kind": "quote", "quote": "参考文献"},
-               {"page": 1, "uid": "u1_16", "kind": "quote", "quote": "(1) 大橋, 日本シミュレーション学会第 8 回シミュレーションテクノロジーカンファレンス会議録, (1989), 117"},
-               {"page": 1, "uid": "u1_19", "kind": "quote", "quote": "(6) 渋谷, 北見工業大学工学部, 卒業論文, 非規則形多角形結晶粒からなる多結晶体の弾性場, (2000)"}],
-  "基金": [{"page": 0, "uid": "u0_15", "kind": "counter", "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕",
-           "how": "两页 18+22 块逐块扫描：首页脚注只写講演論文集番号与会期，文末为参考文献与页码 576；无科研費/JSPS/KAKENHI/課題番号/助成金 任一形态，无致谢段"}],
-  "软件": [{"page": 0, "uid": "u0_13", "kind": "quote", "quote": "変形解析は汎用有限要素法パッケージ ANSYS(Ver5.6)を用いる。"}],
-  "数据集": [{"page": 0, "uid": "u0_12", "kind": "counter", "quote": "今回用いる多結晶体モデルを Fig.1(a) に示す。",
-           "how": "全文无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集；两个多結晶体モデル（規則形・ボロノイ非規則形）为本文数值建模自建，非引用公开数据集；弹性系数取自銅の文献値(3)，属参数引用不是数据集"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "547 規則形および非規則形多結晶体モデルに生ずる弾性場の構造"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "正 大橋 鉄也 （北見工大） ○学 澤田 恒 （院 北見工大）\n佐藤 宗治 （北見工大学生，現 （株）日東バイオン）\n渋谷 恒蔵 （北見工大学生，現 （株）熱源設備）"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Tetsuya OHASHI, Kitami institute of technology, Koencho165, Kitami, Hokkaido\nWataru SAWADA, Graduate school, Kitami institute of technology\nMuneharu SATOU, Nittoh Bion Co., Ltd.\nKouzou SHIBUYA, Netsugen setsubi Co., Ltd."
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "counter",
+    "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕",
+    "how": "全文 2 页 40 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "〔2001-8.1~3,北見〕"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "counter",
+    "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕",
+    "how": "首页脚注仅講演論文集番号 No.01-16 与会期会场，两页页眉均仅团体名；无「第N巻/N巻/Vol.N」；参考文献中的 58-553 属被引文献的機論卷号，不计本文卷"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "〔No.01-16〕"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "575"
+   },
+   {
+    "page": 1,
+    "uid": "u1_20",
+    "kind": "quote",
+    "quote": "576"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Keywords: elastic stress, regular and irregular shaped grains, polycrystal model, finite element method, long range structure, fourier analysis"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Abstract"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Two dimensional polycrystal models which include about 2400 crystal grains of regular or irregular shape are developed and their elastic deformation under uniaxial tensile load are analyzed by finite element method."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "1. 緒言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "金属材料の力学的挙動を多結晶体としての観点から詳細に論ずるために、これまで我々は正六角形状の結晶粒を規則的に配列した二次元多結晶体モデルを用意し、弾性挙動を数値解析で求め  ^{(1)-(6)} 、応力場の長範囲構造の特徴を調べた。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "弾性挙動を数値解析で求め  ^{(1)-(6)} 、応力場の長範囲構造の特徴を調べた。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "各結晶粒の縦弾性係数を求める(4)-(6)。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_15",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_16",
+    "kind": "quote",
+    "quote": "(1) 大橋, 日本シミュレーション学会第 8 回シミュレーションテクノロジーカンファレンス会議録, (1989), 117"
+   },
+   {
+    "page": 1,
+    "uid": "u1_19",
+    "kind": "quote",
+    "quote": "(6) 渋谷, 北見工業大学工学部, 卒業論文, 非規則形多角形結晶粒からなる多結晶体の弾性場, (2000)"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "counter",
+    "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕",
+    "how": "两页 18+22 块逐块扫描：首页脚注只写講演論文集番号与会期，文末为参考文献与页码 576；无科研費/JSPS/KAKENHI/課題番号/助成金 任一形态，无致谢段"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "quote",
+    "quote": "変形解析は汎用有限要素法パッケージ ANSYS(Ver5.6)を用いる。"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "counter",
+    "quote": "今回用いる多結晶体モデルを Fig.1(a) に示す。",
+    "how": "全文无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集；两个多結晶体モデル（規則形・ボロノイ非規則形）为本文数值建模自建，非引用公开数据集；弹性系数取自銅の文献値(3)，属参数引用不是数据集"
+   }
+  ]
  },
  "notes": [
   "题名前的 547 与首页脚注 No.01-16 分别是演題番号与講演論文集番号；按规范 No.N 记入 issue，卷判 absent",
   "作者行含「正/○学」資格标记与「（北見工大）（院 北見工大）（現 （株）…）」机构注记，按规范剥掉标记只留姓名；英文行佐藤/渋谷的现职公司（Nittoh Bion / Netsugen setsubi）计入机构",
   "摘要仅英文一段（Abstract 標題 + u0_4），无和文要旨，abstract 记 null；キーワード以英文 Keywords 行给出 6 项",
-  "软件 ANSYS(Ver5.6) 明确用于変形解析，判 present；数据集判 absent 并区分「モデル」为自建数值模型而非外部数据集；(4) 的「(200-11)」为 OCR 残缺，文献 year 留 null"
+  "软件 ANSYS(Ver5.6) 明确用于変形解析，判 present；数据集判 absent 并区分「モデル」为自建数值模型而非外部数据集；(4) 的「(200-11)」为 OCR 残缺，文献 year 留 null",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会材料力学部門講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

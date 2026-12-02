@@ -4,9 +4,13 @@
  "document_type": "article",
  "title": "テーブルチルト型 5 軸機によるテーパコーン加工精度",
  "title_en": "The Accuracy of Cone Frustum Machined by 5-axis Machining Center with Tilting Table",
- "authors": ["松下哲也"],
- "affiliations": ["オークマ株式会社"],
- "journal": "2007年度精密工学会春季大会学術講演会講演論文集",
+ "authors": [
+  "松下哲也"
+ ],
+ "affiliations": [
+  "オークマ株式会社"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2007,
  "volume": null,
@@ -16,60 +20,273 @@
  "abstract": null,
  "abstract_en": "The cone frustum machining prescribed in NAS979 is one of methods to evaluate the machining accuracy of 5-axis machine tools. It does not support 5-axis machines with tilting table, and the location of a work piece is not defined. The motion of each axis depends on the location of a work piece, so that the work piece location is a significant parameter for the evaluation. In this paper, we analyze the influence of the work piece location for 5-axis machines with tilting table, and show that the accuracy of machined cone frustum varies due to the influence of the geometric errors in the 5-axis machine, i.e. the result of the evaluation depends on the work piece location. We also suggest the proper location to evaluate the geometric errors.",
  "body_excerpt": "近年，複雑形状部品の加工や工程集約による加工リードタイム短縮を目的として 5 軸機が広く使われるようになってきている．そうした中で 5 軸機の課題として更なる高精度化が望まれている．",
- "citation_spans": ["1)", "2)", "3)"],
+ "citation_spans": [
+  "1)",
+  "2)",
+  "3)"
+ ],
  "references": [
-  {"raw": "1） NAS979, Profile – Cone frustum cutting test, Aerospace Industries Association of America (1969)", "authors": ["NAS979", "Aerospace Industries Association of America"], "year": 1969, "title": "Profile – Cone frustum cutting test", "journal": "Aerospace Industries Association of America", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "2) 井原之敏, 中村俊輔, 奥山純平, 森口亮平: 多軸工作機械における円錐台加工に対応したボールバー測定法(第2報) - テーブル側に回転軸を持つ機械での測定 - , 2005年度精密工学会春季大会学術講演会講演論文集, 951", "authors": ["井原之敏", "中村俊輔", "奥山純平", "森口亮平"], "year": 2005, "title": "多軸工作機械における円錐台加工に対応したボールバー測定法(第2報) - テーブル側に回転軸を持つ機械での測定 -", "journal": "2005年度精密工学会春季大会学術講演会講演論文集", "volume": null, "issue": null, "pages": "951", "doi": null},
-  {"raw": "3) 稲崎一郎, 岸浪建史, 坂本重彦, 杉村延広, 竹内芳美, 田中文基: 工作機械の形状創成理論 - その基礎と応用 - , (株)養賢堂, 1997", "authors": ["稲崎一郎", "岸浪建史", "坂本重彦", "杉村延広", "竹内芳美", "田中文基"], "year": 1997, "title": "工作機械の形状創成理論 - その基礎と応用 -", "journal": "(株)養賢堂", "volume": null, "issue": null, "pages": null, "doi": null}
+  {
+   "raw": "1） NAS979, Profile – Cone frustum cutting test, Aerospace Industries Association of America (1969)",
+   "authors": [
+    "NAS979",
+    "Aerospace Industries Association of America"
+   ],
+   "year": 1969,
+   "title": "Profile – Cone frustum cutting test",
+   "journal": "Aerospace Industries Association of America",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "2) 井原之敏, 中村俊輔, 奥山純平, 森口亮平: 多軸工作機械における円錐台加工に対応したボールバー測定法(第2報) - テーブル側に回転軸を持つ機械での測定 - , 2005年度精密工学会春季大会学術講演会講演論文集, 951",
+   "authors": [
+    "井原之敏",
+    "中村俊輔",
+    "奥山純平",
+    "森口亮平"
+   ],
+   "year": 2005,
+   "title": "多軸工作機械における円錐台加工に対応したボールバー測定法(第2報) - テーブル側に回転軸を持つ機械での測定 -",
+   "journal": "2005年度精密工学会春季大会学術講演会講演論文集",
+   "volume": null,
+   "issue": null,
+   "pages": "951",
+   "doi": null
+  },
+  {
+   "raw": "3) 稲崎一郎, 岸浪建史, 坂本重彦, 杉村延広, 竹内芳美, 田中文基: 工作機械の形状創成理論 - その基礎と応用 - , (株)養賢堂, 1997",
+   "authors": [
+    "稲崎一郎",
+    "岸浪建史",
+    "坂本重彦",
+    "杉村延広",
+    "竹内芳美",
+    "田中文基"
+   ],
+   "year": 1997,
+   "title": "工作機械の形状創成理論 - その基礎と応用 -",
+   "journal": "(株)養賢堂",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
  ],
  "funding": [],
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "absent_in_source", "摘要": "present", "正文": "present", "引文句": "present",
-  "参考文献": "present", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_1", "kind": "quote", "quote": "テーブルチルト型 5 軸機によるテーパコーン加工精度"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "The Accuracy of Cone Frustum Machined by 5-axis Machining Center with Tilting Table"}],
-  "作者": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "オークマ株式会社 ○松下哲也"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "Okuma Corporation Tetsuya MATSUSHITA"}],
-  "机构": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "オークマ株式会社 ○松下哲也"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "Okuma Corporation Tetsuya MATSUSHITA"}],
-  "期刊": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "2007年度精密工学会春季大会学術講演会講演論文集"},
-           {"page": 1, "uid": "u1_17", "kind": "quote", "quote": "2007年度精密工学会春季大会学術講演会講演論文集"}],
-  "出版年": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "2007年度精密工学会春季大会学術講演会講演論文集"}],
-  "卷": [{"page": 0, "uid": "u0_16", "kind": "counter", "quote": "2007年度精密工学会春季大会学術講演会講演論文集",
-          "how": "全文 2 页（p0/p1）扫描：刊头行只有大会年度与论文集名「2007年度精密工学会春季大会学術講演会講演論文集」，页眉只有论文编号「B79」(p0:u0_0/p1:u1_19)，无 Vol./巻/第N巻 形态；講演論文集按年度发行不分卷，故无卷号"}],
-  "期": [{"page": 0, "uid": "u0_0", "kind": "counter", "quote": "B79",
-          "how": "页眉 p0:u0_0 与 p1:u1_19 均为论文番号「B79」（不是期号）；刊头行无 No./号/第N号 形态；全文 2 页无期号标记，讲演论文集不分期"}],
-  "页码": [{"page": 0, "uid": "u0_17", "kind": "quote", "quote": "187"},
-           {"page": 1, "uid": "u1_22", "kind": "quote", "quote": "- 188 -"}],
-  "关键词": [{"page": 0, "uid": "u0_18", "kind": "counter", "quote": "1. 绪言",
-           "how": "全文 2 页扫描；无「キーワード/Key words/Keywords/索引用語」任一标记行；题名(u0_1)、作者与机构行(u0_2)、英文摘要(u0_3)之后直接是「1. 緒言」，属講演論文集 2 页短稿体裁，无关键词区"}],
-  "摘要": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "The cone frustum machining prescribed in NAS979 is one of methods to evaluate the machining accuracy of 5-axis machine tools."}],
-  "正文": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "1. 緒言"},
-           {"page": 0, "uid": "u0_5", "kind": "quote", "quote": "近年，複雑形状部品の加工や工程集約による加工リードタイム短縮を目的として 5 軸機が広く使われるようになってきている．"}],
-  "引文句": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "現在のところ普及しているのは1969年に制定された"},
-             {"page": 0, "uid": "u0_5", "kind": "quote", "quote": "テーブルチルト型 5軸機ではワークの配置により各軸の動作範囲が変化する <sup>2)</sup>ことから，ワークの配置が重要なパラメータとなる"}],
-  "参考文献": [{"page": 1, "uid": "u1_16", "kind": "quote", "quote": "## 参考文献"},
-              {"page": 1, "uid": "u1_14", "kind": "quote", "quote": "1） NAS979, Profile – Cone frustum cutting test, Aerospace Industries Association of America (1969)"},
-              {"page": 1, "uid": "u1_18", "kind": "quote", "quote": "3) 稲崎一郎, 岸浪建史, 坂本重彦, 杉村延広, 竹内芳美, 田中文基: 工作機械の形状創成理論 - その基礎と応用 - , (株)養賢堂, 1997"}],
-  "基金": [{"page": 1, "uid": "u1_10", "kind": "counter", "quote": "4. 結論",
-           "how": "全文 2 页扫描，无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态；首页题名区无基金脚注；文末为「4. 結論」+「参考文献」3 条，无致谢段"}],
-  "软件": [{"page": 1, "uid": "u1_8", "kind": "counter", "quote": "3.2 シミュレーション",
-           "how": "全文 2 页只述 DBB 測定与几何误差建模、真円度仿真，未出现任何软件名；扫描无 MATLAB/R/Python/COMSOL/CATIA/Excel 等形态（「シミュレーション」出现但无工具名）"}],
-  "数据集": [{"page": 1, "uid": "u1_16", "kind": "counter", "quote": "## 参考文献",
-           "how": "全文 2 页无 PDB/NCBI/GenBank/○○データベース/国勢調査/気象庁 任一形态；文献 3 条为規格 NAS979、前作讲演稿与教科书，均非数据集；文中数值为自建几何误差模型的计算结果"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "テーブルチルト型 5 軸機によるテーパコーン加工精度"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "The Accuracy of Cone Frustum Machined by 5-axis Machining Center with Tilting Table"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "オークマ株式会社 ○松下哲也"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Okuma Corporation Tetsuya MATSUSHITA"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "オークマ株式会社 ○松下哲也"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Okuma Corporation Tetsuya MATSUSHITA"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "2007年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页 44 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "2007年度精密工学会春季大会学術講演会講演論文集"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "2007年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页（p0/p1）扫描：刊头行只有大会年度与论文集名「2007年度精密工学会春季大会学術講演会講演論文集」，页眉只有论文编号「B79」(p0:u0_0/p1:u1_19)，无 Vol./巻/第N巻 形态；講演論文集按年度发行不分卷，故无卷号"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "B79",
+    "how": "页眉 p0:u0_0 与 p1:u1_19 均为论文番号「B79」（不是期号）；刊头行无 No./号/第N号 形态；全文 2 页无期号标记，讲演论文集不分期"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_17",
+    "kind": "quote",
+    "quote": "187"
+   },
+   {
+    "page": 1,
+    "uid": "u1_22",
+    "kind": "quote",
+    "quote": "- 188 -"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "counter",
+    "quote": "1. 绪言",
+    "how": "全文 2 页扫描；无「キーワード/Key words/Keywords/索引用語」任一标记行；题名(u0_1)、作者与机构行(u0_2)、英文摘要(u0_3)之后直接是「1. 緒言」，属講演論文集 2 页短稿体裁，无关键词区"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "The cone frustum machining prescribed in NAS979 is one of methods to evaluate the machining accuracy of 5-axis machine tools."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "1. 緒言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "近年，複雑形状部品の加工や工程集約による加工リードタイム短縮を目的として 5 軸機が広く使われるようになってきている．"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "現在のところ普及しているのは1969年に制定された"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "テーブルチルト型 5軸機ではワークの配置により各軸の動作範囲が変化する <sup>2)</sup>ことから，ワークの配置が重要なパラメータとなる"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_16",
+    "kind": "quote",
+    "quote": "## 参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_14",
+    "kind": "quote",
+    "quote": "1） NAS979, Profile – Cone frustum cutting test, Aerospace Industries Association of America (1969)"
+   },
+   {
+    "page": 1,
+    "uid": "u1_18",
+    "kind": "quote",
+    "quote": "3) 稲崎一郎, 岸浪建史, 坂本重彦, 杉村延広, 竹内芳美, 田中文基: 工作機械の形状創成理論 - その基礎と応用 - , (株)養賢堂, 1997"
+   }
+  ],
+  "基金": [
+   {
+    "page": 1,
+    "uid": "u1_10",
+    "kind": "counter",
+    "quote": "4. 結論",
+    "how": "全文 2 页扫描，无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态；首页题名区无基金脚注；文末为「4. 結論」+「参考文献」3 条，无致谢段"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "counter",
+    "quote": "3.2 シミュレーション",
+    "how": "全文 2 页只述 DBB 測定与几何误差建模、真円度仿真，未出现任何软件名；扫描无 MATLAB/R/Python/COMSOL/CATIA/Excel 等形态（「シミュレーション」出现但无工具名）"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_16",
+    "kind": "counter",
+    "quote": "## 参考文献",
+    "how": "全文 2 页无 PDB/NCBI/GenBank/○○データベース/国勢調査/気象庁 任一形态；文献 3 条为規格 NAS979、前作讲演稿与教科书，均非数据集；文中数值为自建几何误差模型的计算结果"
+   }
+  ]
  },
  "notes": [
   "本稿是 2 页讲演稿：刊名只能取页脚/页脚的「2007年度精密工学会春季大会学術講演会講演論文集」，原文无英文刊名，journal_en 记 null；页眉「B79」是论文番号",
   "卷/期均判 absent_in_source：講演論文集按年度发行，全文只有年度名义刊名与论文番号，没有任何 Vol./No./号 形态",
   "题名、作者、机构同处 p0:u0_1/u0_2：和文题「テーブルチルト型 5 軸機によるテーパコーン加工精度」、英文题紧接；作者行「オークマ株式会社 ○松下哲也」中 ○ 是发表者标记，机构即「オークマ株式会社」/Okuma Corporation",
   "摘要只有英文（p0:u0_3，无 Abstract 标签，紧接作者行之后），无和文要旨，故 abstract 记 null；关键词全篇无标记，判 absent_in_source",
-  "文中 OCR 混入 p0:u0_18「1. 绪言」与 p0:u0_4「1. 緒言」两个标题块（简繁异写），文献区亦有「参考文献」+1)~3) 分块，均按同一处内容处理"
+  "文中 OCR 混入 p0:u0_18「1. 绪言」与 p0:u0_4「1. 緒言」两个标题块（简繁异写），文献区亦有「参考文献」+1)~3) 分块，均按同一处内容处理",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2007年度精密工学会春季大会学術講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

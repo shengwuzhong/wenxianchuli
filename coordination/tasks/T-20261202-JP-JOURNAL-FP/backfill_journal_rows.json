@@ -1,0 +1,55 @@
+{
+ "task": "T-20261202-JP-JOURNAL-FP",
+ "applied": true,
+ "generated_at": "2026-12-02T09:12:59",
+ "summary": {
+  "clear": 7,
+  "unchanged": 0,
+  "side_effect": 0,
+  "error": 0
+ },
+ "rows": [
+  {
+   "zone": "A",
+   "doc": "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1",
+   "status": "cleared_surgical",
+   "detail": "journal=日本物理学会講演概要集(jstage_code); journal_en=Meeting Abstracts of the Physical Society of Japan(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+   "status": "cleared_surgical",
+   "detail": "journal=機素潤滑設計部門講演会講演論文集(jstage_code); journal_en=The Proceedings of the Machine Design and Tribology Division meeting in JSME(jstage_code)"
+  },
+  {
+   "zone": "A",
+   "doc": "02099_jsmemm_2015_0_2015__OS1429-36",
+   "status": "cleared_surgical",
+   "detail": "journal_en=The Proceedings of the Materials and Mechanics Conference(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00913_proee1997_26_0_26_0_713",
+   "status": "cleared_surgical",
+   "detail": "journal=地震工学研究発表会講演論文集(jstage_code); journal_en=PROCEEDINGS OF THE JSCE EARTHQUAKE ENGINEERING SYMPOSIUM(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "00997_kazekosymp_19_0_19_0_91",
+   "status": "cleared_surgical",
+   "detail": "journal_en=PROCEEDINGS OF NATIONAL SYMPOSIUM ON WIND ENGINEERING(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02662_kazekosymp_20_0_20_0_38",
+   "status": "cleared_surgical",
+   "detail": "journal_en=PROCEEDINGS OF NATIONAL SYMPOSIUM ON WIND ENGINEERING(jstage_code)"
+  },
+  {
+   "zone": "B",
+   "doc": "02672_pacjpa_74_0_74_2AM059",
+   "status": "cleared_surgical",
+   "detail": "journal=日本心理学会大会発表論文集(jstage_code); journal_en=The Proceedings of the Annual Convention of the Japanese Psychological Association(jstage_code)"
+  }
+ ]
+}

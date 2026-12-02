@@ -1,0 +1,410 @@
+{
+ "task": "T-20261202-JP-JOURNAL-FP",
+ "method": "从 37 篇改判清单等距取 20 篇，逐条核「会场行是否只有大会名/予稿集」「全文有无誌名+巻(号)+頁形态」",
+ "count": 20,
+ "items": [
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "zone": "A",
+   "old_journal": "第 51 回自動制御連合講演会",
+   "old_journal_en": null,
+   "pred_journal": "自動制御連合講演会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "第 51 回自動制御連合講演会2008 年 11 月 22 日，11 月 23 日 山形大学工学部",
+   "jform_line": null,
+   "npages": 4,
+   "nblocks": 51,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "第 51 回自動制御連合講演会2008 年 11 月 22 日，11 月 23 日 山形大学工学部",
+    "how": "全文 4 页 51 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "zone": "A",
+   "old_journal": "2007年度精密工学会春季大会学術講演会講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "精密工学会学術講演会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "2007年度精密工学会春季大会学術講演会講演論文集",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 44,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "2007年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页 44 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00052_jsmeiip_2001_0_2001_169",
+   "zone": "A",
+   "old_journal": "日本機械学会 IIP2001 情報・知能・精密機器部門講演会講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "IIP情報・知能・精密機器部門講演会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "日本機械学会〔No.01-8〕IIP2001 情報・知能・精密機器部門講演会講演論文集〔'01.3.26,27,東京〕 を得る。ただし、νはポアソン比で、κ = 1 - ν²、β = ν(1 + ν) である。式 (3)",
+   "jform_line": null,
+   "npages": 6,
+   "nblocks": 97,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "counter",
+    "quote": "日本機械学会〔No.01-8〕IIP2001 情報・知能・精密機器部門講演会講演論文集〔'01.3.26,27,東京〕",
+    "how": "全文 6 页 97 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+   "zone": "A",
+   "old_journal": "応用物理学会秋季学術講演会 講演予稿集",
+   "old_journal_en": null,
+   "pred_journal": "応用物理学会学術講演会講演予稿集",
+   "pred_source": "jstage_code",
+   "venue_line": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)",
+   "jform_line": null,
+   "npages": 1,
+   "nblocks": 9,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)",
+    "how": "全文 1 页 9 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+   "zone": "A",
+   "old_journal": "日本機械学会 2007年度年次大会講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "年次大会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕 Electro-abrasive Polishing by utilizing Conductive Lapp",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 41,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕 Electro-abrasive Polishing by utilizing Conductive Lapping Tape",
+    "how": "全文 2 页 41 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00095_scej_2007f_0_2007f_0_873",
+   "zone": "A",
+   "old_journal": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
+   "old_journal_en": "SCEJ 39th Autumn Meeting",
+   "pred_journal": "化学工学会　研究発表講演要旨集",
+   "pred_source": "jstage_code",
+   "venue_line": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
+   "jform_line": null,
+   "npages": 1,
+   "nblocks": 23,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
+    "how": "全文 1 页 23 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00099_japannctam_66_0_66_157",
+   "zone": "A",
+   "old_journal": "第66回理論応用力学講演会",
+   "old_journal_en": null,
+   "pred_journal": "理論応用力学講演会 講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "第66回理論応用力学講演会",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 45,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "第66回理論応用力学講演会",
+    "how": "全文 2 页 45 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+   "zone": "A",
+   "old_journal": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
+   "old_journal_en": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
+   "pred_journal": "ロボティクス・メカトロニクス講演会講演概要集",
+   "pred_source": "jstage_code",
+   "venue_line": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 201",
+   "jform_line": null,
+   "npages": 4,
+   "nblocks": 47,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016",
+    "how": "全文 4 页 47 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+   "zone": "A",
+   "old_journal": {
+    "journal": null,
+    "journal_en": "The Physical Society of Japan (JPS)"
+   },
+   "old_journal_en": null,
+   "pred_journal": "日本物理学会講演概要集",
+   "pred_source": "jstage_code",
+   "venue_line": null,
+   "jform_line": null,
+   "npages": 1,
+   "nblocks": 21,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "The Physical Society of Japan (JPS)",
+    "how": "全文 1 页 21 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00183_pscjspe_2025S_0_2025S_15",
+   "zone": "A",
+   "old_journal": "2025年度精密工学会春季大会学術講演会講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "精密工学会学術講演会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "2025年度精密工学会春季大会学術講演会講演論文集",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 40,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "2025年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页 40 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00228_sanjigen_12_0_12_181",
+   "zone": "A",
+   "old_journal": "3次元画像コンファレンス2004",
+   "old_journal_en": null,
+   "pred_journal": "三次元画像コンファレンス講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "3次元画像コンファレンス2004",
+   "jform_line": null,
+   "npages": 4,
+   "nblocks": 54,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "3次元画像コンファレンス2004",
+    "how": "全文 4 页 54 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00569_pjsai_JSAI03_0_JSAI03_0_115",
+   "zone": "A",
+   "old_journal": null,
+   "old_journal_en": "The 17th Annual Conference of the Japanese Society for Artificial Intelligence",
+   "pred_journal": "人工知能学会全国大会論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "The 17th Annual Conference of the Japanese Society for Artificial Intelligence, 2003",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 45,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "The 17th Annual Conference of the Japanese Society for Artificial Intelligence, 2003",
+    "how": "全文 2 页 45 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+   "zone": "A",
+   "old_journal": "日本機械学会 第2回機素潤滑設計部門講演会講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "機素潤滑設計部門講演会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 47,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "counter",
+    "quote": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕",
+    "how": "全文 2 页 47 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00606_jsmeted_2005_0_2005_53",
+   "zone": "A",
+   "old_journal": "日本機械学会熱工学コンファレンス 2005 講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "熱工学コンファレンス講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "No. 05-17 日本機械学会熱工学コンファレンス 2005 講演論文集 [2005. 11. 05-06, 岐阜]",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 33,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "No. 05-17 日本機械学会熱工学コンファレンス 2005 講演論文集 [2005. 11. 05-06, 岐阜]",
+    "how": "全文 2 页 33 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00607_amjspp_20_0_20_132",
+   "zone": "A",
+   "old_journal": "Japan Society of Personality Psychology",
+   "old_journal_en": null,
+   "pred_journal": "日本パーソナリティ心理学会発表論文集",
+   "pred_source": "jstage_code",
+   "venue_line": null,
+   "jform_line": null,
+   "npages": 1,
+   "nblocks": 24,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "Japan Society of Personality Psychology",
+    "how": "全文 1 页 24 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+   "zone": "A",
+   "old_journal": "The Physical Society of Japan (JPS)",
+   "old_journal_en": null,
+   "pred_journal": "日本物理学会講演概要集",
+   "pred_source": "jstage_code",
+   "venue_line": null,
+   "jform_line": null,
+   "npages": 1,
+   "nblocks": 27,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "The Physical Society of Japan (JPS)",
+    "how": "全文 1 页 27 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "00811_pacjpa_73_0_73_WS092",
+   "zone": "A",
+   "old_journal": "日心第73回大会",
+   "old_journal_en": null,
+   "pred_journal": "日本心理学会大会発表論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "日心第73回大会 (2009)",
+   "jform_line": null,
+   "npages": 1,
+   "nblocks": 5,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "日心第73回大会 (2009)",
+    "how": "全文 1 页 5 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+   "zone": "A",
+   "old_journal": "日本機械学会 2009 年度年次大会講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "年次大会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "〔No.09-1〕 日本機械学会 2009 年度年次大会講演論文集 (4) 〔2009-9.13~16,盛岡市〕 ン試験片，ディスク試験片ともに約0.02μmとした。",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 45,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_22",
+    "kind": "counter",
+    "quote": "〔No.09-1〕 日本機械学会 2009 年度年次大会講演論文集 (4) 〔2009-9.13~16,盛岡市〕 ン試験片，ディスク試験片ともに約0.02μmとした。",
+    "how": "全文 2 页 45 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "01220_pscjspe_2022S_0_2022S_276",
+   "zone": "A",
+   "old_journal": "2022年度精密工学会春季大会学術講演会講演論文集",
+   "old_journal_en": null,
+   "pred_journal": "精密工学会学術講演会講演論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "2022年度精密工学会春季大会学術講演会講演論文集",
+   "jform_line": null,
+   "npages": 2,
+   "nblocks": 33,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "2022年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页 33 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  },
+  {
+   "doc": "01275_pacjpa_74_0_74_2PM141",
+   "zone": "A",
+   "old_journal": "日心第74回大会",
+   "old_journal_en": null,
+   "pred_journal": "日本心理学会大会発表論文集",
+   "pred_source": "jstage_code",
+   "venue_line": "日心第 74 回大会(2010)",
+   "jform_line": null,
+   "npages": 1,
+   "nblocks": 29,
+   "evidence": {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "日心第 74 回大会(2010)",
+    "how": "全文 1 页 29 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   },
+   "verdict": "proceedings venue (大会名/予稿集/要旨集), no volume-issue-page form -> absent 成立"
+  }
+ ]
+}

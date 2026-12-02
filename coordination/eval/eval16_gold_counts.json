@@ -2,7 +2,7 @@
  "task": "T-20261201-JP-EVAL-GOLD",
  "sampled": 703,
  "annotated": 295,
- "generated_at": "2026-12-01T15:06:12",
+ "generated_at": "2026-12-02T09:07:47",
  "classes": {
   "标题": {
    "present": 286,
@@ -29,11 +29,11 @@
    "short_of_60": 0
   },
   "期刊": {
-   "present": 255,
-   "absent_in_source": 23,
+   "present": 218,
+   "absent_in_source": 60,
    "missing": 0,
    "unknown": 17,
-   "positive": 255,
+   "positive": 218,
    "short_of_60": 0
   },
   "出版年": {

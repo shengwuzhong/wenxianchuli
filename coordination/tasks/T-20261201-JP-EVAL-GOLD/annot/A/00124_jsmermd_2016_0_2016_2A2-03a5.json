@@ -4,61 +4,266 @@
  "document_type": "article",
  "title": "踏み出し動作を支援する 空気圧システムを搭載した障がい児用歩行器の開発",
  "title_en": "Development of the walker for children with disabilities equipped with a pneumatic system supporting the step forward behavior",
- "authors": ["堀 琢磨", "西岡 靖貴", "安田 寿彦", "山野 光裕"],
- "affiliations": ["滋賀県立大", "滋賀県立大", "滋賀県立大", "滋賀県立大"],
- "journal": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
- "journal_en": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
+ "authors": [
+  "堀 琢磨",
+  "西岡 靖貴",
+  "安田 寿彦",
+  "山野 光裕"
+ ],
+ "affiliations": [
+  "滋賀県立大",
+  "滋賀県立大",
+  "滋賀県立大",
+  "滋賀県立大"
+ ],
+ "journal": null,
+ "journal_en": null,
  "year": 2016,
  "volume": null,
  "issue": null,
  "pages_range": "2A2-03a5(1)-(4)",
- "keywords": ["Soft actuator, Pneumatic walker, One-way valve"],
+ "keywords": [
+  "Soft actuator, Pneumatic walker, One-way valve"
+ ],
  "abstract": null,
  "abstract_en": "Some children have a walking disability. Autonomous movement is essential to daily life, so the walking function recovery is desired. However some children with walking disabilities can't rehabilitation of walking for some reasons. For example, it can be difficult keeping the standing posture, or the muscle in the joints gets stiff. In this research, by the construction of a new soft actuator proposal and system for low energy source, we developed the anywhere available walker for children with disabilities equipped with a pneumatic system supporting the step forward behavior.",
  "body_excerpt": "内閣府の調査によると，下肢に機能障害を持つ子供は全国に約七千人いる[1]．自立した移動は日常生活に不可欠であり，また早期の移動体験は子供の情緒の発達などに大きな影響を及ぼすため，歩行機能の回復が望まれる．",
- "citation_spans": ["[1]", "[2]"],
+ "citation_spans": [
+  "[1]",
+  "[2]"
+ ],
  "references": [
-  {"raw": "[1] 内閣府, 平成25年版障害者白書, 2013, 印刷通販株式会社", "authors": ["内閣府"], "year": 2013, "title": "平成25年版障害者白書", "journal": null, "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "[2] 尾形正明, 小林宏, 辻俊明, 唐渡健夫, 中山総, 入江和隆 “アクティブ歩行器の開発”, [No.06-41] Proceedings of the Welfare Engineering Symposium 2006, Noda, Japan, September 11-13, 1E1-01", "authors": ["尾形正明", "小林宏", "辻俊明", "唐渡健夫", "中山総", "入江和隆"], "year": 2006, "title": "アクティブ歩行器の開発", "journal": "Proceedings of the Welfare Engineering Symposium 2006", "volume": null, "issue": null, "pages": "1E1-01", "doi": null}
+  {
+   "raw": "[1] 内閣府, 平成25年版障害者白書, 2013, 印刷通販株式会社",
+   "authors": [
+    "内閣府"
+   ],
+   "year": 2013,
+   "title": "平成25年版障害者白書",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[2] 尾形正明, 小林宏, 辻俊明, 唐渡健夫, 中山総, 入江和隆 “アクティブ歩行器の開発”, [No.06-41] Proceedings of the Welfare Engineering Symposium 2006, Noda, Japan, September 11-13, 1E1-01",
+   "authors": [
+    "尾形正明",
+    "小林宏",
+    "辻俊明",
+    "唐渡健夫",
+    "中山総",
+    "入江和隆"
+   ],
+   "year": 2006,
+   "title": "アクティブ歩行器の開発",
+   "journal": "Proceedings of the Welfare Engineering Symposium 2006",
+   "volume": null,
+   "issue": null,
+   "pages": "1E1-01",
+   "doi": null
+  }
  ],
  "funding": [],
  "software": [],
- "datasets": ["内閣府 平成25年版障害者白書（下肢機能障害児童数 約七千人）"],
+ "datasets": [
+  "内閣府 平成25年版障害者白書（下肢機能障害児童数 約七千人）"
+ ],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "present", "摘要": "present", "正文": "present", "引文句": "present",
-  "参考文献": "present", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "present"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_1", "kind": "quote", "quote": "踏み出し動作を支援する 空気圧システムを搭載した障がい児用歩行器の開発"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "Development of the walker for children with disabilities"}],
-  "作者": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "正 堀 琢磨 (滋賀県立大) ○正 西岡 靖貴 (滋賀県立大)\n正 安田 寿彦 (滋賀県立大) 正 山野 光裕 (滋賀県立大)"}],
-  "机构": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "Takuma HORI, The University of Shiga Prefecture"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "正 堀 琢磨 (滋賀県立大)"}],
-  "期刊": [{"page": 0, "uid": "u0_11", "kind": "quote", "quote": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016"}],
-  "出版年": [{"page": 0, "uid": "u0_11", "kind": "quote", "quote": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016"}],
-  "卷": [{"page": 0, "uid": "u0_11", "kind": "counter", "quote": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016",
-          "how": "頁フッタは「No. 16–2」＋会議名＋会期のみで、「第N巻／N巻／Vol.N」の巻表記が全 4 頁に無い。「No. 16–2」は講演会番号（年度－通し番号）で巻ではない"}],
-  "期": [{"page": 0, "uid": "u0_11", "kind": "counter", "quote": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016",
-          "how": "「第N号／N号」の号表記が全 4 頁に無い。頁ヘッダの「2A2-03a5」はセッション記号付き論文番号、フッタの「No. 16–2」は講演会番号で、いずれも期ではない"}],
-  "页码": [{"page": 0, "uid": "u0_11", "kind": "quote", "quote": "2A2-03a5(1)"},
-           {"page": 3, "uid": "u3_10", "kind": "quote", "quote": "2A2-03a5(4)"}],
-  "关键词": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "Key Words: Soft actuator, Pneumatic walker, One-way valve"}],
-  "摘要": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "Some children have a walking disability. Autonomous movement is essential to daily life, so the walking function recovery is desired."}],
-  "正文": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "1. 緒言"},
-           {"page": 0, "uid": "u0_4", "kind": "quote", "quote": "自立した移動は日常生活に不可欠であり，また早期の移動体験は子供の情緒の発達などに大きな影響を及ぼすため，歩行機能の回復が望まれる．"}],
-  "引文句": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "内閣府の調査によると，下肢に機能障害を持つ子供は全国に約七千人いる[1]．"},
-             {"page": 0, "uid": "u0_4", "kind": "quote", "quote": "歩行のリハビリテーションを可能とすることを目的とした研究がある[2]．"}],
-  "参考文献": [{"page": 3, "uid": "u3_6", "kind": "quote", "quote": "文献"},
-              {"page": 3, "uid": "u3_7", "kind": "quote", "quote": "[1] 内閣府, 平成25年版障害者白書, 2013, 印刷通販株式会社"},
-              {"page": 3, "uid": "u3_7", "kind": "quote", "quote": "[2] 尾形正明, 小林宏, 辻俊明, 唐渡健夫, 中山総, 入江和隆 “アクティブ歩行器の開発”"}],
-  "基金": [{"page": 3, "uid": "u3_6", "kind": "counter", "quote": "文献",
-          "how": "全 4 頁を走査。「5. 結言」の直後が「文献」で終わり、謝辞・助成金の段が無い。「謝辞／謝意／助成／科研費／JSPS／課題番号」の語が一度も出ない"}],
-  "软件": [{"page": 2, "uid": "u2_10", "kind": "counter", "quote": "動画から自由端側面に貼られたマーカの軌跡をトラッキング処理により取得し",
-           "how": "計測はカメラ撮影＋トラッキング処理（手法名のみ）で、使用ソフト名の記述が全 4 頁に無い。ImageJ/R/MATLAB/Python 等の名称が一度も出ない"}],
-  "数据集": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "内閣府の調査によると，下肢に機能障害を持つ子供は全国に約七千人いる[1]．"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "踏み出し動作を支援する 空気圧システムを搭載した障がい児用歩行器の開発"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Development of the walker for children with disabilities"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "正 堀 琢磨 (滋賀県立大) ○正 西岡 靖貴 (滋賀県立大)\n正 安田 寿彦 (滋賀県立大) 正 山野 光裕 (滋賀県立大)"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Takuma HORI, The University of Shiga Prefecture"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "正 堀 琢磨 (滋賀県立大)"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016",
+    "how": "全文 4 页 47 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016",
+    "how": "頁フッタは「No. 16–2」＋会議名＋会期のみで、「第N巻／N巻／Vol.N」の巻表記が全 4 頁に無い。「No. 16–2」は講演会番号（年度－通し番号）で巻ではない"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016",
+    "how": "「第N号／N号」の号表記が全 4 頁に無い。頁ヘッダの「2A2-03a5」はセッション記号付き論文番号、フッタの「No. 16–2」は講演会番号で、いずれも期ではない"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "2A2-03a5(1)"
+   },
+   {
+    "page": 3,
+    "uid": "u3_10",
+    "kind": "quote",
+    "quote": "2A2-03a5(4)"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Key Words: Soft actuator, Pneumatic walker, One-way valve"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Some children have a walking disability. Autonomous movement is essential to daily life, so the walking function recovery is desired."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "1. 緒言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "自立した移動は日常生活に不可欠であり，また早期の移動体験は子供の情緒の発達などに大きな影響を及ぼすため，歩行機能の回復が望まれる．"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "内閣府の調査によると，下肢に機能障害を持つ子供は全国に約七千人いる[1]．"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "歩行のリハビリテーションを可能とすることを目的とした研究がある[2]．"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 3,
+    "uid": "u3_6",
+    "kind": "quote",
+    "quote": "文献"
+   },
+   {
+    "page": 3,
+    "uid": "u3_7",
+    "kind": "quote",
+    "quote": "[1] 内閣府, 平成25年版障害者白書, 2013, 印刷通販株式会社"
+   },
+   {
+    "page": 3,
+    "uid": "u3_7",
+    "kind": "quote",
+    "quote": "[2] 尾形正明, 小林宏, 辻俊明, 唐渡健夫, 中山総, 入江和隆 “アクティブ歩行器の開発”"
+   }
+  ],
+  "基金": [
+   {
+    "page": 3,
+    "uid": "u3_6",
+    "kind": "counter",
+    "quote": "文献",
+    "how": "全 4 頁を走査。「5. 結言」の直後が「文献」で終わり、謝辞・助成金の段が無い。「謝辞／謝意／助成／科研費／JSPS／課題番号」の語が一度も出ない"
+   }
+  ],
+  "软件": [
+   {
+    "page": 2,
+    "uid": "u2_10",
+    "kind": "counter",
+    "quote": "動画から自由端側面に貼られたマーカの軌跡をトラッキング処理により取得し",
+    "how": "計測はカメラ撮影＋トラッキング処理（手法名のみ）で、使用ソフト名の記述が全 4 頁に無い。ImageJ/R/MATLAB/Python 等の名称が一度も出ない"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "内閣府の調査によると，下肢に機能障害を持つ子供は全国に約七千人いる[1]．"
+   }
+  ]
  },
  "notes": [
   "ロボティクス・メカトロニクス講演会 2016（横浜）の 4 頁論文。書誌は頁フッタ「No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016」から",
@@ -66,6 +271,7 @@
   "巻・期は「Vol./第N巻/第N号」の形態が無く absent_in_source。「No. 16–2」は講演会番号、「2A2-03a5」は論文番号として扱った",
   "要旨は英文のみ（u0_3、著者行直後）で和文抄録は無い。よって abstract=null・abstract_en に英文を記録し、presence は「摘要」で present",
   "データセットは緒言の「内閣府の調査によると…約七千人いる[1]」で、文献[1] 平成25年版障害者白書の統計を根拠として引いている。統計調査の利用とみて present とした（分析用データではなく背景統計である点は notes に残す）",
-  "ソフトは absent_in_source（トラッキング処理は手法名のみ）。謝辞・助成金が無く基金も absent_in_source"
+  "ソフトは absent_in_source（トラッキング処理は手法名のみ）。謝辞・助成金が無く基金も absent_in_source",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=Proceedings of the 2016 JSME Conference on Robotics and Mechatronics）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

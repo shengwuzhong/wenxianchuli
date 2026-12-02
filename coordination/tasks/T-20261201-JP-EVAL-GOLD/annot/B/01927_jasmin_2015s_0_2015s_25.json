@@ -4,9 +4,20 @@
  "document_type": "article",
  "title": "ユーザ企業と IT 企業とのマッチングによる新事業開発—島根県パートナー型ビジネス創出支援事業の取り組み—",
  "title_en": "New Business Development by Matching IT and User Companies",
- "authors": ["丹生晃隆", "堤孝志", "杉原健司", "渡部明", "槇原由文"],
- "affiliations": ["島根大学研究機構産学連携センター", "ラーニング・アントレプレナーズ・ラボ株式会社", "島根県 東京事務所 産業振興部", "島根県 商工労働部 産業振興課 情報産業振興室"],
- "journal": "2015年春季全国研究発表大会",
+ "authors": [
+  "丹生晃隆",
+  "堤孝志",
+  "杉原健司",
+  "渡部明",
+  "槇原由文"
+ ],
+ "affiliations": [
+  "島根大学研究機構産学連携センター",
+  "ラーニング・アントレプレナーズ・ラボ株式会社",
+  "島根県 東京事務所 産業振興部",
+  "島根県 商工労働部 産業振興課 情報産業振興室"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2015,
  "volume": null,
@@ -16,64 +27,350 @@
  "abstract": "島根県では、ソフト系 IT 産業の振興を重点施策の一つに掲げている。近年、情報関連産業においても、不確実性がさらに高まる（＝顧客ニーズを的確に摀めない）なかで、従来からの下請け構造を打破するためにも、新たにサービスを開発することが求められている。島根県では、2012 年度に「パートナー型ビジネス創出支援事業」を設置し、県内のサービス事業者（県内に事務所を有する IT 産業以外の事業者）と県内 IT 企業（ソフトウェア開発を業とする企業）が相互の強みを活かして連携し、売れる IT サービスの開発を支援している。本発表では、これまでの取り組みとともに、この事業を活用して新事業開発を行った企業の事例を紹介する。",
  "abstract_en": "Shimane Prefecture has been promoting Software-based IT industry as one of the prefecture's strategic projects. Increasing uncertainty in the market place makes it difficult to capture customers' needs and to develop new businesses and services. In order to defeat the \"subcontractor\" structure problem confronted by Shimane Prefecture, developing own brand services is highly necessary. Shimane Prefecture started a subsidiary program called \"Partner-Style\" Business Development project\" in 2012, and then supports allied projects matched by the service providing / user company (Non-IT) and the IT company. This study presents the series of Shimane Prefecture's initiatives, and then introduces company cases in which the subsidiary program was utilized.",
  "body_excerpt": "日本の H 業界には、従来から多重下請け構造があると言われている。ユーザ企業のシステム開発案件を元請けとなる企業が受託し、2次請け、3次請け…と発注を繰り返し、最終的には元請け企業がユーザ企業に対して納品を行う。",
- "citation_spans": ["5)", "6)", "7)", "8)", "9)", "10)"],
+ "citation_spans": [
+  "5)",
+  "6)",
+  "7)",
+  "8)",
+  "9)",
+  "10)"
+ ],
  "references": [
-  {"raw": "1) 日経コンピュータ 2014年2月6日号特集記事「悪弊を断つ 2015年問題」がIT業界に迫る覚悟」、日経BP社。", "authors": ["日経コンピュータ"], "year": 2014, "title": "悪弊を断つ 2015年問題」がIT業界に迫る覚悟", "journal": "日経コンピュータ 2014年2月6日号", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "2) 野田哲夫 (2013) 「オープンソースのプログラミング言語 Ruby による地域産業振興 松江から世界へ」、情報管理、vol. 56、No. 6、pp. 355-362。", "authors": ["野田哲夫"], "year": 2013, "title": "オープンソースのプログラミング言語 Ruby による地域産業振興 松江から世界へ", "journal": "情報管理", "volume": "56", "issue": "6", "pages": "355-362", "doi": null},
-  {"raw": "3) 島根県 Web ページ 平成 22 年度「Ruby ビジネスモデル研究実証事業」成果公開 http://www.pref.shimane.lg.jp/industry/syoko/sangyo/itsangyo/rubybiz_outcome.html", "authors": ["島根県"], "year": null, "title": "平成 22 年度「Ruby ビジネスモデル研究実証事業」成果公開", "journal": null, "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "4）倉貫義人（2014）「納品をなくせばうまくいく」、日本実業出版社。", "authors": ["倉貫義人"], "year": 2014, "title": "納品をなくせばうまくいく", "journal": "日本実業出版社", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "5) スティーブ・ブランク (2009) 「アントレプレナーの教科書(訳:堤孝志、渡邊哲)」、翔泳社。", "authors": ["スティーブ・ブランク"], "year": 2009, "title": "アントレプレナーの教科書", "journal": "翔泳社", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "6) エリック・リース (2012)「リーンスタートアップ (訳：井口耕二)」、日経 BP 社。", "authors": ["エリック・リース"], "year": 2012, "title": "リーンスタートアップ", "journal": "日経 BP 社", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "7) アレックス・オスターワルダー、イヴ・ピニュール (2012) 「ビジネスモデル・ジェネレーション ビジネスモデル設計書(訳:小山龍介)」、翔泳社。", "authors": ["アレックス・オスターワルダー", "イヴ・ピニュール"], "year": 2012, "title": "ビジネスモデル・ジェネレーション ビジネスモデル設計書", "journal": "翔泳社", "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "8) 日経 BP 社 Web ページ 2012 年 7 月 2 日付記事「リーン・スタートアップ手法を取り入れる、島根県がビジネスモデル創出支援」 http://itpro.nikkeibp.co.jp/article/NEWS/20120702/406943/", "authors": ["日経 BP 社"], "year": 2012, "title": "リーン・スタートアップ手法を取り入れる、島根県がビジネスモデル創出支援", "journal": null, "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "9) 日経 BP 社 Web ページ 2012 年 9 月 19 日付記事「島根県がリーン・スタートアップによるパートナー型ビジネス創出支援、新たに 2 件採択」 http://itpro.nikkeibp.co.jp/article/NEWS/20120919/423476/", "authors": ["日経 BP 社"], "year": 2012, "title": "島根県がリーン・スタートアップによるパートナー型ビジネス創出支援、新たに 2 件採択", "journal": null, "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "10) スタートアップ学びの場(2015年3月18日開催) https://shimanepref2.doorkeeper.jp/events/21985/", "authors": [], "year": 2015, "title": "スタートアップ学びの場", "journal": null, "volume": null, "issue": null, "pages": null, "doi": null}
+  {
+   "raw": "1) 日経コンピュータ 2014年2月6日号特集記事「悪弊を断つ 2015年問題」がIT業界に迫る覚悟」、日経BP社。",
+   "authors": [
+    "日経コンピュータ"
+   ],
+   "year": 2014,
+   "title": "悪弊を断つ 2015年問題」がIT業界に迫る覚悟",
+   "journal": "日経コンピュータ 2014年2月6日号",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "2) 野田哲夫 (2013) 「オープンソースのプログラミング言語 Ruby による地域産業振興 松江から世界へ」、情報管理、vol. 56、No. 6、pp. 355-362。",
+   "authors": [
+    "野田哲夫"
+   ],
+   "year": 2013,
+   "title": "オープンソースのプログラミング言語 Ruby による地域産業振興 松江から世界へ",
+   "journal": "情報管理",
+   "volume": "56",
+   "issue": "6",
+   "pages": "355-362",
+   "doi": null
+  },
+  {
+   "raw": "3) 島根県 Web ページ 平成 22 年度「Ruby ビジネスモデル研究実証事業」成果公開 http://www.pref.shimane.lg.jp/industry/syoko/sangyo/itsangyo/rubybiz_outcome.html",
+   "authors": [
+    "島根県"
+   ],
+   "year": null,
+   "title": "平成 22 年度「Ruby ビジネスモデル研究実証事業」成果公開",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "4）倉貫義人（2014）「納品をなくせばうまくいく」、日本実業出版社。",
+   "authors": [
+    "倉貫義人"
+   ],
+   "year": 2014,
+   "title": "納品をなくせばうまくいく",
+   "journal": "日本実業出版社",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "5) スティーブ・ブランク (2009) 「アントレプレナーの教科書(訳:堤孝志、渡邊哲)」、翔泳社。",
+   "authors": [
+    "スティーブ・ブランク"
+   ],
+   "year": 2009,
+   "title": "アントレプレナーの教科書",
+   "journal": "翔泳社",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "6) エリック・リース (2012)「リーンスタートアップ (訳：井口耕二)」、日経 BP 社。",
+   "authors": [
+    "エリック・リース"
+   ],
+   "year": 2012,
+   "title": "リーンスタートアップ",
+   "journal": "日経 BP 社",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "7) アレックス・オスターワルダー、イヴ・ピニュール (2012) 「ビジネスモデル・ジェネレーション ビジネスモデル設計書(訳:小山龍介)」、翔泳社。",
+   "authors": [
+    "アレックス・オスターワルダー",
+    "イヴ・ピニュール"
+   ],
+   "year": 2012,
+   "title": "ビジネスモデル・ジェネレーション ビジネスモデル設計書",
+   "journal": "翔泳社",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "8) 日経 BP 社 Web ページ 2012 年 7 月 2 日付記事「リーン・スタートアップ手法を取り入れる、島根県がビジネスモデル創出支援」 http://itpro.nikkeibp.co.jp/article/NEWS/20120702/406943/",
+   "authors": [
+    "日経 BP 社"
+   ],
+   "year": 2012,
+   "title": "リーン・スタートアップ手法を取り入れる、島根県がビジネスモデル創出支援",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "9) 日経 BP 社 Web ページ 2012 年 9 月 19 日付記事「島根県がリーン・スタートアップによるパートナー型ビジネス創出支援、新たに 2 件採択」 http://itpro.nikkeibp.co.jp/article/NEWS/20120919/423476/",
+   "authors": [
+    "日経 BP 社"
+   ],
+   "year": 2012,
+   "title": "島根県がリーン・スタートアップによるパートナー型ビジネス創出支援、新たに 2 件採択",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "10) スタートアップ学びの場(2015年3月18日開催) https://shimanepref2.doorkeeper.jp/events/21985/",
+   "authors": [],
+   "year": 2015,
+   "title": "スタートアップ学びの場",
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
  ],
  "funding": [],
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "absent_in_source", "摘要": "present", "正文": "present", "引文句": "present",
-  "参考文献": "present", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "ユーザ企業と IT 企業とのマッチングによる新事業開発"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "New Business Development by Matching IT and User Companies"}],
-  "作者": [{"page": 0, "uid": "u0_17", "kind": "quote", "quote": "○丹生 晃隆¹, 堤 孝志², 杉原 健司³, 渡部 明⁴, 槇原 由文⁴"}],
-  "机构": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "1 島根大学研究機構産学連携センター Collaboration Center, Shimane University"}],
-  "期刊": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "2015年春季全国研究発表大会"}],
-  "出版年": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "2015年5月30日（土）～5月31日（日）"}],
-  "卷": [{"page": 2, "uid": "u2_0", "kind": "counter", "quote": "2015年春季全国研究発表大会",
-          "how": "4 页页眉统一为「2015年春季全国研究発表大会／2015年5月30日～31日／日本大学 津田沼キャンパス」，只有大会名与会期，无「Vol.」「第N巻」「(N)」任一巻号形态；该予稿集按大会回次（2015年春季）标识，不设卷"}],
-  "期": [{"page": 2, "uid": "u2_0", "kind": "counter", "quote": "2015年春季全国研究発表大会",
-          "how": "同页眉：无「No.」「第N号」「Suppl.」等期号标记，仅有大会回次与论文番号 D1-1（p0:u0_16，为発表番号非期号）；卷期皆不设，故判无"}],
-  "页码": [{"page": 0, "uid": "u0_15", "kind": "quote", "quote": "25"},
-           {"page": 3, "uid": "u3_20", "kind": "quote", "quote": "28"}],
-  "关键词": [{"page": 0, "uid": "u0_8", "kind": "counter", "quote": "## 要旨",
-              "how": "首页结构为 大会名/会期/会場→発表番号 D1-1→和文題名→英文題名→署名→所属→和文要旨→要旨/Abstract→1.はじめに，要旨与本文间无「キーワード/Key words/索引用語」标记行；全文 4 页扫描亦无"}],
-  "摘要": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "島根県では、ソフト系 IT 産業の振興を重点施策の一つに掲げている。"},
-           {"page": 0, "uid": "u0_18", "kind": "quote", "quote": "Shimane Prefecture has been promoting Software-based IT industry as one of the prefecture's strategic projects."}],
-  "正文": [{"page": 0, "uid": "u0_11", "kind": "quote", "quote": "## 1. はじめに"},
-           {"page": 0, "uid": "u0_12", "kind": "quote", "quote": "日本の H 業界には、従来から多重下請け構造があると言われている。"}],
-  "引文句": [{"page": 1, "uid": "u1_4", "kind": "quote", "quote": "本支援事業が、施策展開における一つの理論として拠り所としたのは、リーン・スタートアップ手法 5) による仮説検証型の実践プロセスである。"},
-              {"page": 1, "uid": "u1_11", "kind": "quote", "quote": "ジネスモデルキャンパス 7)」を活用している。"}],
-  "参考文献": [{"page": 3, "uid": "u3_7", "kind": "quote", "quote": "【参考文献等】"},
-               {"page": 3, "uid": "u3_9", "kind": "quote", "quote": "1) 日経コンピュータ 2014年2月6日号特集記事「悪弊を断つ 2015年問題」がIT業界に迫る覚悟」、日経BP社。"},
-               {"page": 3, "uid": "u3_19", "kind": "quote", "quote": "10) スタートアップ学びの場(2015年3月18日開催)"}],
-  "基金": [{"page": 3, "uid": "u3_6", "kind": "counter", "quote": "本報告にあたっては、2015年4月16日(木)に開催された「Agile Japan 2015 島根サテライト～島根県のスタートアップ事例」での発表やパネルディスカッションの内容を参考にさせていただいた。",
-            "how": "4 页全文扫描：唯一致谢段【謝辞】(p3:u3_5/u3_21/u3_6)只感谢 Agile Japan 2015 发表内容与各案例企业受访者协助，属「ご協力に感謝」；全文无科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid 任一形态（正文的「補助金制度」指岛根县对企业的补助事业，是被介绍的政策，不是本文研究资助）"}],
-  "软件": [{"page": 3, "uid": "u3_13", "kind": "counter", "quote": "4. まとめ",
-            "how": "全文提到的 Ruby（p0:u0_13、p2:u2_4）、MySQL 类技术（@]bi l 乱码处）均为岛根县 IT 产业与案例企业的业务内容，不是本文的分析软件；全文 4 页无 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等用于分析的软件，也无 Excel 统计语境"}],
-  "数据集": [{"page": 2, "uid": "u2_7", "kind": "counter", "quote": "#### (3) 障がい者就労施設の商品データベースを核にした共同受注・共同販売推進事業",
-              "how": "全文出现的「データベース」只有一处，是案例 3 的项目名（把福祉事业所商品做成数据库并共同接单的商业服务），属被支援企业要开发的商品，不是本文使用的科学数据集；全文无 PDB/NCBI/GenBank/国勢調査/気象庁 等外部数据集或数据库引用，也无数据提供段"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "ユーザ企業と IT 企業とのマッチングによる新事業開発"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "New Business Development by Matching IT and User Companies"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_17",
+    "kind": "quote",
+    "quote": "○丹生 晃隆¹, 堤 孝志², 杉原 健司³, 渡部 明⁴, 槇原 由文⁴"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "1 島根大学研究機構産学連携センター Collaboration Center, Shimane University"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "2015年春季全国研究発表大会",
+    "how": "全文 4 页 67 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "2015年5月30日（土）～5月31日（日）"
+   }
+  ],
+  "卷": [
+   {
+    "page": 2,
+    "uid": "u2_0",
+    "kind": "counter",
+    "quote": "2015年春季全国研究発表大会",
+    "how": "4 页页眉统一为「2015年春季全国研究発表大会／2015年5月30日～31日／日本大学 津田沼キャンパス」，只有大会名与会期，无「Vol.」「第N巻」「(N)」任一巻号形态；该予稿集按大会回次（2015年春季）标识，不设卷"
+   }
+  ],
+  "期": [
+   {
+    "page": 2,
+    "uid": "u2_0",
+    "kind": "counter",
+    "quote": "2015年春季全国研究発表大会",
+    "how": "同页眉：无「No.」「第N号」「Suppl.」等期号标记，仅有大会回次与论文番号 D1-1（p0:u0_16，为発表番号非期号）；卷期皆不设，故判无"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "25"
+   },
+   {
+    "page": 3,
+    "uid": "u3_20",
+    "kind": "quote",
+    "quote": "28"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "counter",
+    "quote": "## 要旨",
+    "how": "首页结构为 大会名/会期/会場→発表番号 D1-1→和文題名→英文題名→署名→所属→和文要旨→要旨/Abstract→1.はじめに，要旨与本文间无「キーワード/Key words/索引用語」标记行；全文 4 页扫描亦无"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "島根県では、ソフト系 IT 産業の振興を重点施策の一つに掲げている。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "quote",
+    "quote": "Shimane Prefecture has been promoting Software-based IT industry as one of the prefecture's strategic projects."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "## 1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "日本の H 業界には、従来から多重下請け構造があると言われている。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 1,
+    "uid": "u1_4",
+    "kind": "quote",
+    "quote": "本支援事業が、施策展開における一つの理論として拠り所としたのは、リーン・スタートアップ手法 5) による仮説検証型の実践プロセスである。"
+   },
+   {
+    "page": 1,
+    "uid": "u1_11",
+    "kind": "quote",
+    "quote": "ジネスモデルキャンパス 7)」を活用している。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 3,
+    "uid": "u3_7",
+    "kind": "quote",
+    "quote": "【参考文献等】"
+   },
+   {
+    "page": 3,
+    "uid": "u3_9",
+    "kind": "quote",
+    "quote": "1) 日経コンピュータ 2014年2月6日号特集記事「悪弊を断つ 2015年問題」がIT業界に迫る覚悟」、日経BP社。"
+   },
+   {
+    "page": 3,
+    "uid": "u3_19",
+    "kind": "quote",
+    "quote": "10) スタートアップ学びの場(2015年3月18日開催)"
+   }
+  ],
+  "基金": [
+   {
+    "page": 3,
+    "uid": "u3_6",
+    "kind": "counter",
+    "quote": "本報告にあたっては、2015年4月16日(木)に開催された「Agile Japan 2015 島根サテライト～島根県のスタートアップ事例」での発表やパネルディスカッションの内容を参考にさせていただいた。",
+    "how": "4 页全文扫描：唯一致谢段【謝辞】(p3:u3_5/u3_21/u3_6)只感谢 Agile Japan 2015 发表内容与各案例企业受访者协助，属「ご協力に感謝」；全文无科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid 任一形态（正文的「補助金制度」指岛根县对企业的补助事业，是被介绍的政策，不是本文研究资助）"
+   }
+  ],
+  "软件": [
+   {
+    "page": 3,
+    "uid": "u3_13",
+    "kind": "counter",
+    "quote": "4. まとめ",
+    "how": "全文提到的 Ruby（p0:u0_13、p2:u2_4）、MySQL 类技术（@]bi l 乱码处）均为岛根县 IT 产业与案例企业的业务内容，不是本文的分析软件；全文 4 页无 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等用于分析的软件，也无 Excel 统计语境"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 2,
+    "uid": "u2_7",
+    "kind": "counter",
+    "quote": "#### (3) 障がい者就労施設の商品データベースを核にした共同受注・共同販売推進事業",
+    "how": "全文出现的「データベース」只有一处，是案例 3 的项目名（把福祉事业所商品做成数据库并共同接单的商业服务），属被支援企业要开发的商品，不是本文使用的科学数据集；全文无 PDB/NCBI/GenBank/国勢調査/気象庁 等外部数据集或数据库引用，也无数据提供段"
+   }
+  ]
  },
  "notes": [
   "本稿为大会予稿 4 页短报：版面无卷号与期号（页眉仅「2015年春季全国研究発表大会＋会期＋会場」），故卷、期均判 absent 并写反证；文件名中的 2015s 是大会回次代号，不作为卷号填入",
   "刊名取页眉的大会名「2015年春季全国研究発表大会」原文，学会名（主催学会）在版面上未印出，journal_en 记 null；文献 4 页眉据此判 present",
   "作者与机构各有两套 OCR：u0_4 的符号乱码版与 u0_17/u0_5 的清晰版并存，按清晰版取值（丹生晃隆・堤孝志・杉原健司・渡部明・槇原由文，1~4 号机构），「○」为发表者标记已剥除",
-  "摘要为和文要旨（u0_5 末段）＋英文 Abstract（u0_18）双份；关键词在版面确实不存在（要旨后直接进入 1.はじめに），判 absent"
+  "摘要为和文要旨（u0_5 末段）＋英文 Abstract（u0_18）双份；关键词在版面确实不存在（要旨后直接进入 1.はじめに），判 absent",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2015年春季全国研究発表大会）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

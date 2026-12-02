@@ -4,10 +4,16 @@
  "document_type": "article",
  "title": "電気化学反応による抗原抗体複合体の新規解離法の開発",
  "title_en": null,
- "authors": ["井上義之", "小川武人", "酒井 清孝"],
- "affiliations": ["早大理工"],
- "journal": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
- "journal_en": "SCEJ 39th Autumn Meeting",
+ "authors": [
+  "井上義之",
+  "小川武人",
+  "酒井 清孝"
+ ],
+ "affiliations": [
+  "早大理工"
+ ],
+ "journal": null,
+ "journal_en": null,
  "year": 2007,
  "volume": null,
  "issue": null,
@@ -22,45 +28,175 @@
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "absent_in_source",
-  "关键词": "absent_in_source", "摘要": "absent_in_source", "正文": "present", "引文句": "absent_in_source",
-  "参考文献": "absent_in_source", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "absent_in_source",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "absent_in_source",
+  "参考文献": "absent_in_source",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "電気化学反応による抗原抗体複合体の新規解離法の開発"}],
-  "作者": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "(早大理工)○(学)井上義之*・(正)小川武人・(正)酒井 清孝"}],
-  "机构": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "(早大理工)○(学)井上義之*・(正)小川武人・(正)酒井 清孝"}],
-  "期刊": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)"}],
-  "出版年": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)"}],
-  "卷": [{"page": 0, "uid": "u0_0", "kind": "counter", "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
-          "how": "全 1 頁 23 ブロックを走査。頁ヘッダは「SCEJ 39th Autumn Meeting (Sapporo, 2007)」のみで「Vol./巻/第N巻」の表記が無い。「39th」は大会回次であって巻号ではない。頁画像でも確認済み"}],
-  "期": [{"page": 0, "uid": "u0_1", "kind": "counter", "quote": "30F076",
-          "how": "「第N号／N号／No.N」の号表記が全文に無い。「30F076」は講演番号（セッション記号＋番号）で期ではない。ヘッダの 39th も大会回次"}],
-  "页码": [{"page": 0, "uid": "u0_20", "kind": "counter", "quote": "E-mail: ikachu@ruri.waseda.jp",
-           "how": "全 1 頁の頁末は E-mail 行で終わり、頁番号（873 等）が紙面に印刷されていない。頁画像 page_0.jpg を目視しても四隅に頁番号なし。講演要旨集の通し頁は紙面に現れないため absent"}],
-  "关键词": [{"page": 0, "uid": "u0_3", "kind": "counter", "quote": "1. 緒言",
-           "how": "全 1 頁を走査し「キーワード／Key words／Keywords／索引用語」の見出し行が無い。題名・著者行の直後が「1. 緒言」で、要旨集の定型どおり關鍵詞欄を設けていない"}],
-  "摘要": [{"page": 0, "uid": "u0_3", "kind": "counter", "quote": "1. 緒言",
-           "how": "「要旨／抄録／梗概／Abstract／Summary」のいずれの見出しも全 1 頁に無い。紙面は「1. 緒言→2. 実験方法→3. 実験結果および考察→4. 結言」の本文のみで構成され、抄録欄が無い（頁画像でも確認）"}],
-  "正文": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "1. 緒言"},
-           {"page": 0, "uid": "u0_5", "kind": "quote", "quote": "臓器移植で用いられる免疫抑制剤は、過剰投与すると感染症などの副作用を引き起こす。"}],
-  "引文句": [{"page": 0, "uid": "u0_15", "kind": "counter", "quote": "4. 結言",
-           "how": "全 1 頁 23 ブロックに [1]／^{1)}／（著者 年）／注N のいずれの引文標記も無い。文献を引く記述自体が無く、結言で終わる"}],
-  "参考文献": [{"page": 0, "uid": "u0_15", "kind": "counter", "quote": "4. 結言",
-           "how": "文末は「4. 結言」の本文で終わり、「参考文献／文献／引用文献／References」の見出し行も文献表も無い（頁画像で頁末まで確認）"}],
-  "基金": [{"page": 0, "uid": "u0_20", "kind": "counter", "quote": "E-mail: ikachu@ruri.waseda.jp",
-           "how": "頁末は E-mail 行のみで謝辞・助成金の段が無い。「科研費／科学研究費／JSPS／KAKENHI／課題番号／助成／Grants-in-Aid」の語が全文に無い"}],
-  "软件": [{"page": 0, "uid": "u0_9", "kind": "counter", "quote": "ポテンシオスタット(北斗電工)で定電位(0.6 V)を印加し,電流値を測定した",
-           "how": "実験方法はポテンシオスタット等の計測機器のみで、データ処理に用いたソフトの記述が無い。R/SPSS/SAS/MATLAB/Python/ImageJ/Excel 等の名称が全文に無い"}],
-  "数据集": [{"page": 0, "uid": "u0_9", "kind": "counter", "quote": "抗原にグルコースオキシダーゼ(GOD)，抗体にGOD抗体を用いた",
-           "how": "扱っているのは自前の電気化学測定データのみ。外部データセット／データベース（PDB/NCBI/○○データベース/統計調査 等）への言及が全文に無い"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "電気化学反応による抗原抗体複合体の新規解離法の開発"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "(早大理工)○(学)井上義之*・(正)小川武人・(正)酒井 清孝"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "(早大理工)○(学)井上義之*・(正)小川武人・(正)酒井 清孝"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
+    "how": "全文 1 页 23 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
+    "how": "全 1 頁 23 ブロックを走査。頁ヘッダは「SCEJ 39th Autumn Meeting (Sapporo, 2007)」のみで「Vol./巻/第N巻」の表記が無い。「39th」は大会回次であって巻号ではない。頁画像でも確認済み"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "30F076",
+    "how": "「第N号／N号／No.N」の号表記が全文に無い。「30F076」は講演番号（セッション記号＋番号）で期ではない。ヘッダの 39th も大会回次"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_20",
+    "kind": "counter",
+    "quote": "E-mail: ikachu@ruri.waseda.jp",
+    "how": "全 1 頁の頁末は E-mail 行で終わり、頁番号（873 等）が紙面に印刷されていない。頁画像 page_0.jpg を目視しても四隅に頁番号なし。講演要旨集の通し頁は紙面に現れないため absent"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "1. 緒言",
+    "how": "全 1 頁を走査し「キーワード／Key words／Keywords／索引用語」の見出し行が無い。題名・著者行の直後が「1. 緒言」で、要旨集の定型どおり關鍵詞欄を設けていない"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "counter",
+    "quote": "1. 緒言",
+    "how": "「要旨／抄録／梗概／Abstract／Summary」のいずれの見出しも全 1 頁に無い。紙面は「1. 緒言→2. 実験方法→3. 実験結果および考察→4. 結言」の本文のみで構成され、抄録欄が無い（頁画像でも確認）"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "1. 緒言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "臓器移植で用いられる免疫抑制剤は、過剰投与すると感染症などの副作用を引き起こす。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "counter",
+    "quote": "4. 結言",
+    "how": "全 1 頁 23 ブロックに [1]／^{1)}／（著者 年）／注N のいずれの引文標記も無い。文献を引く記述自体が無く、結言で終わる"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "counter",
+    "quote": "4. 結言",
+    "how": "文末は「4. 結言」の本文で終わり、「参考文献／文献／引用文献／References」の見出し行も文献表も無い（頁画像で頁末まで確認）"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_20",
+    "kind": "counter",
+    "quote": "E-mail: ikachu@ruri.waseda.jp",
+    "how": "頁末は E-mail 行のみで謝辞・助成金の段が無い。「科研費／科学研究費／JSPS／KAKENHI／課題番号／助成／Grants-in-Aid」の語が全文に無い"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "counter",
+    "quote": "ポテンシオスタット(北斗電工)で定電位(0.6 V)を印加し,電流値を測定した",
+    "how": "実験方法はポテンシオスタット等の計測機器のみで、データ処理に用いたソフトの記述が無い。R/SPSS/SAS/MATLAB/Python/ImageJ/Excel 等の名称が全文に無い"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "counter",
+    "quote": "抗原にグルコースオキシダーゼ(GOD)，抗体にGOD抗体を用いた",
+    "how": "扱っているのは自前の電気化学測定データのみ。外部データセット／データベース（PDB/NCBI/○○データベース/統計調査 等）への言及が全文に無い"
+   }
+  ]
  },
  "notes": [
   "化学工学会第39回秋季大会（札幌, 2007）の 1 頁講演要旨。書誌は頁ヘッダ「SCEJ 39th Autumn Meeting (Sapporo, 2007)」と講演番号「30F076」のみ",
   "紙面に頁番号が印刷されておらず（頁画像で確認）、巻・号・頁はいずれも absent_in_source。「39th」は大会回次なので巻に充てない",
   "要旨集の 1 頁目は「1. 緒言」から始まり抄録欄が無いため、要旨＝absent_in_source（規範の「正文首段を摘要としない」に従う）。キーワード欄も無い",
-  "本文中に文献引用が一切無く、文末も「4. 結言」で終わるため引文句・参考文献ともに absent_in_source。OCR は数式・図中文字で崩れているが本文は読める"
+  "本文中に文献引用が一切無く、文末も「4. 結言」で終わるため引文句・参考文献ともに absent_in_source。OCR は数式・図中文字で崩れているが本文は読める",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=SCEJ 39th Autumn Meeting (Sapporo, 2007)）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

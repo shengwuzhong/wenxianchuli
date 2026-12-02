@@ -4,66 +4,246 @@
  "document_type": "article",
  "title": "学生の論理的思考力を高めるノートの開発",
  "title_en": "Development of a Notebook to Improve Logical Thinking Power of Students",
- "authors": ["桐山 聰"],
- "affiliations": ["鳥取大学教育センター"],
- "journal": "平成21年度工学・工業教育研究講演会講演論文集",
+ "authors": [
+  "桐山 聰"
+ ],
+ "affiliations": [
+  "鳥取大学教育センター"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2009,
  "volume": null,
  "issue": null,
  "pages_range": "358-359",
- "keywords": ["論理的思考力", "評価", "FD"],
+ "keywords": [
+  "論理的思考力",
+  "評価",
+  "FD"
+ ],
  "abstract": null,
  "abstract_en": null,
  "body_excerpt": "大学生の日本語運用能力の低下が問題視されている。指摘されるのは例えば論理的思考力の欠如である。論理的思考力を育成する手段の一つがレポート課題である。",
  "citation_spans": [],
  "references": [
-  {"raw": "1) J. D. ノヴァック, D. B. ゴーウィン, 福岡 敏行, 弓野 憲一 監訳, 子どもが学ぶ新しい学習法, 東洋館出版社, pp. 90-96", "authors": ["J. D. ノヴァック", "D. B. ゴーウィン", "福岡 敏行", "弓野 憲一"], "year": null, "title": "子どもが学ぶ新しい学習法", "journal": "東洋館出版社", "volume": null, "issue": null, "pages": "90-96", "doi": null},
-  {"raw": "2) 小原 芳明 監修, 大学生活ナビ, 玉川大学出版部, pp. 74-75", "authors": ["小原 芳明"], "year": null, "title": "大学生活ナビ", "journal": "玉川大学出版部", "volume": null, "issue": null, "pages": "74-75", "doi": null}
+  {
+   "raw": "1) J. D. ノヴァック, D. B. ゴーウィン, 福岡 敏行, 弓野 憲一 監訳, 子どもが学ぶ新しい学習法, 東洋館出版社, pp. 90-96",
+   "authors": [
+    "J. D. ノヴァック",
+    "D. B. ゴーウィン",
+    "福岡 敏行",
+    "弓野 憲一"
+   ],
+   "year": null,
+   "title": "子どもが学ぶ新しい学習法",
+   "journal": "東洋館出版社",
+   "volume": null,
+   "issue": null,
+   "pages": "90-96",
+   "doi": null
+  },
+  {
+   "raw": "2) 小原 芳明 監修, 大学生活ナビ, 玉川大学出版部, pp. 74-75",
+   "authors": [
+    "小原 芳明"
+   ],
+   "year": null,
+   "title": "大学生活ナビ",
+   "journal": "玉川大学出版部",
+   "volume": null,
+   "issue": null,
+   "pages": "74-75",
+   "doi": null
+  }
  ],
  "funding": [],
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "present", "摘要": "absent_in_source", "正文": "present", "引文句": "absent_in_source",
-  "参考文献": "present", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "absent_in_source",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "学生の論理的思考力を高めるノートの開発"}],
-  "作者": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "桐山 聰 $ ^{※1} $"}],
-  "机构": [{"page": 0, "uid": "u0_14", "kind": "quote", "quote": "※1 鳥取大学教育センター"}],
-  "期刊": [{"page": 0, "uid": "u0_15", "kind": "quote", "quote": "（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集"}],
-  "出版年": [{"page": 0, "uid": "u0_15", "kind": "quote", "quote": "平成21年度工学・工業教育研究講演会講演論文集"}],
-  "卷": [{"page": 0, "uid": "u0_15", "kind": "counter", "quote": "（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集",
-           "how": "全 2 页 36 块：页眉两页均只有学会名 «Japanese Society for Engineering Education»，页脚只有講演論文集名+«NII-Electronic Library Service»+页码 358/359；全文无 «第N巻/Vol.N/巻» 形态，講演番号 «8-213» 是発表番号不是巻号"}],
-  "期": [{"page": 0, "uid": "u0_1", "kind": "counter", "quote": "講演番号:8-213",
-           "how": "全 2 页扫描：无 «第N号/No.N/分册/Suppl.» 形态的期号标记；«(07)教材の開発-II» 是セッション区分名，«8-213» 是講演番号 (会場-連番)，两者都不是期号"}],
-  "页码": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "358"},
-           {"page": 1, "uid": "u1_9", "kind": "quote", "quote": "359"}],
-  "关键词": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "キーワード: 論理的思考力 評価 FD"}],
-  "摘要": [{"page": 0, "uid": "u0_6", "kind": "counter", "quote": "1. はじめに",
-           "how": "全 2 页 36 块：首页结构为题名 (u0_2)→英文题名 (u0_3)→著者 (u0_4)→キーワード行 (u0_5)→«1. はじめに» (u0_6)，キーワード行与本文之间无 «要旨/抄録/梗概/Abstract/Summary» 任一行或段落；末页止于 «注および参考文献»，也无摘要段"}],
-  "正文": [{"page": 0, "uid": "u0_6", "kind": "quote", "quote": "1. はじめに"},
-           {"page": 0, "uid": "u0_8", "kind": "quote", "quote": "大学生の日本語運用能力の低下が問題視されている。指摘されるのは例えば論理的思考力の欠如である。"}],
-  "引文句": [{"page": 1, "uid": "u1_7", "kind": "counter", "quote": "注および参考文献",
-           "how": "全 2 页逐块扫描：正文 (u0_6~u0_13 / u1_1 / u1_4 / u1_6) 无 «[n]» 方括号引文、无 «^{n)}» 或 «n)» 上标、无 «(著者 年)» 形态；文末 «注および参考文献» 只有 2 条书目，正文未标注引用位置，也无脚注引文块 (唯一の脚注是 u0_14 的所属 «※1 鳥取大学教育センター»)"}],
-  "参考文献": [{"page": 1, "uid": "u1_7", "kind": "quote", "quote": "注および参考文献"},
-               {"page": 1, "uid": "u1_8", "kind": "quote", "quote": "1) J. D. ノヴァック, D. B. ゴーウィン, 福岡 敏行, 弓野 憲一 監訳, 子どもが学ぶ新しい学習法, 東洋館出版社, pp. 90-96"},
-               {"page": 1, "uid": "u1_8", "kind": "quote", "quote": "2) 小原 芳明 監修, 大学生活ナビ, 玉川大学出版部, pp. 74-75"}],
-  "基金": [{"page": 1, "uid": "u1_8", "kind": "counter", "quote": "2) 小原 芳明 監修, 大学生活ナビ, 玉川大学出版部, pp. 74-75",
-           "how": "全 2 页扫描：首页脚注只有所属 «※1 鳥取大学教育センター»，末页结构为 «4. おわりに»→«注および参考文献»→2 条书目→页码 359，无謝辞段；全文无 «科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid/科学研究費補助金» 任一形态"}],
-  "软件": [{"page": 0, "uid": "u0_13", "kind": "counter", "quote": "提出された電子データは，表計算ソフト上で一覧表にまとめた．",
-           "how": "全文只出现泛称 «表計算ソフト» (u0_13)，未指名任何产品；试验与评分流程 (u0_12 ノート試作 / u0_13 記入・転記・e-メール提出・一覧表化 / u1_1 集計) 均为人工评分，无统计解析；R/SPSS/SAS/MATLAB/Python/Excel/ImageJ 等具体软件名一个都没有"}],
-  "数据集": [{"page": 1, "uid": "u1_1", "kind": "counter", "quote": "表1は，15回のオムニバス講義の中から3回分を選び",
-           "how": "全 2 页无 PDB/NCBI/UniProt/GenBank/ 任何 accession，也无 «データベース/国勢調査/気象庁» 类数据集名；表1 的正答数来自作者对 99/102/73 名受講生の記入内容自行集計，属自采数据，未指向公开数据集"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "学生の論理的思考力を高めるノートの開発"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "桐山 聰 $ ^{※1} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_14",
+    "kind": "quote",
+    "quote": "※1 鳥取大学教育センター"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "counter",
+    "quote": "（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集",
+    "how": "全文 2 页 29 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "quote",
+    "quote": "平成21年度工学・工業教育研究講演会講演論文集"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_15",
+    "kind": "counter",
+    "quote": "（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集",
+    "how": "全 2 页 36 块：页眉两页均只有学会名 «Japanese Society for Engineering Education»，页脚只有講演論文集名+«NII-Electronic Library Service»+页码 358/359；全文无 «第N巻/Vol.N/巻» 形态，講演番号 «8-213» 是発表番号不是巻号"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "講演番号:8-213",
+    "how": "全 2 页扫描：无 «第N号/No.N/分册/Suppl.» 形态的期号标记；«(07)教材の開発-II» 是セッション区分名，«8-213» 是講演番号 (会場-連番)，两者都不是期号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "358"
+   },
+   {
+    "page": 1,
+    "uid": "u1_9",
+    "kind": "quote",
+    "quote": "359"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "キーワード: 論理的思考力 評価 FD"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "counter",
+    "quote": "1. はじめに",
+    "how": "全 2 页 36 块：首页结构为题名 (u0_2)→英文题名 (u0_3)→著者 (u0_4)→キーワード行 (u0_5)→«1. はじめに» (u0_6)，キーワード行与本文之间无 «要旨/抄録/梗概/Abstract/Summary» 任一行或段落；末页止于 «注および参考文献»，也无摘要段"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "1. はじめに"
+   },
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "大学生の日本語運用能力の低下が問題視されている。指摘されるのは例えば論理的思考力の欠如である。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "counter",
+    "quote": "注および参考文献",
+    "how": "全 2 页逐块扫描：正文 (u0_6~u0_13 / u1_1 / u1_4 / u1_6) 无 «[n]» 方括号引文、无 «^{n)}» 或 «n)» 上标、无 «(著者 年)» 形态；文末 «注および参考文献» 只有 2 条书目，正文未标注引用位置，也无脚注引文块 (唯一の脚注是 u0_14 的所属 «※1 鳥取大学教育センター»)"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "quote",
+    "quote": "注および参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "quote",
+    "quote": "1) J. D. ノヴァック, D. B. ゴーウィン, 福岡 敏行, 弓野 憲一 監訳, 子どもが学ぶ新しい学習法, 東洋館出版社, pp. 90-96"
+   },
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "quote",
+    "quote": "2) 小原 芳明 監修, 大学生活ナビ, 玉川大学出版部, pp. 74-75"
+   }
+  ],
+  "基金": [
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "counter",
+    "quote": "2) 小原 芳明 監修, 大学生活ナビ, 玉川大学出版部, pp. 74-75",
+    "how": "全 2 页扫描：首页脚注只有所属 «※1 鳥取大学教育センター»，末页结构为 «4. おわりに»→«注および参考文献»→2 条书目→页码 359，无謝辞段；全文无 «科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid/科学研究費補助金» 任一形态"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_13",
+    "kind": "counter",
+    "quote": "提出された電子データは，表計算ソフト上で一覧表にまとめた．",
+    "how": "全文只出现泛称 «表計算ソフト» (u0_13)，未指名任何产品；试验与评分流程 (u0_12 ノート試作 / u0_13 記入・転記・e-メール提出・一覧表化 / u1_1 集計) 均为人工评分，无统计解析；R/SPSS/SAS/MATLAB/Python/Excel/ImageJ 等具体软件名一个都没有"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_1",
+    "kind": "counter",
+    "quote": "表1は，15回のオムニバス講義の中から3回分を選び",
+    "how": "全 2 页无 PDB/NCBI/UniProt/GenBank/ 任何 accession，也无 «データベース/国勢調査/気象庁» 类数据集名；表1 的正答数来自作者对 99/102/73 名受講生の記入内容自行集計，属自采数据，未指向公开数据集"
+   }
+  ]
  },
  "notes": [
   "刊名与年份同取首页页脚 «（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集»；原文只写元号，按 平成21 = 2009 换算记数值，元号形态保留在证据原文里",
   "本页为講演論文集内页：页眉只有学会名，无巻/期行，故卷・期 按结构反证判 absent_in_source；页码 358(首页)/359(末页) 合成 358-359，講演番号 8-213 不是页码",
   "关键词行 «キーワード: 論理的思考力 評価 FD» 与并列英文行 «Keywords: Methodical Mind, Evaluation, FD» 互证，日文以空格分隔按 3 条记；英文行是同义对译，未另计条目",
-  "全文无摘要段 (关键词行后直接 «1. はじめに»)，也无正文引文标记 (文末 2 条书目在正文未标注引用位置)，两者均按结构反证判 absent_in_source"
+  "全文无摘要段 (关键词行后直接 «1. はじめに»)，也无正文引文标记 (文末 2 条书目在正文未标注引用位置)，两者均按结构反证判 absent_in_source",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=平成21年度工学・工業教育研究講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

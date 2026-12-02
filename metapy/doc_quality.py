@@ -9,6 +9,7 @@ It does not invent bibliographic facts.  When a field cannot be repaired it
 is left as-is and a quality flag is emitted for manual review.
 """
 import copy
+import datetime
 import io
 import json
 import os
@@ -16,7 +17,7 @@ import re
 import unicodedata
 
 from .ja_names import enrich_author, name_key, normalize_person_name
-from .common import looks_like_author_line, clean_affiliations
+from .common import AUDIT_NAME, looks_like_author_line, clean_affiliations
 
 JP = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
 _WS = re.compile(r"[\s\u3000]+")
@@ -648,6 +649,82 @@ def _bad_journal(v):
     return False
 
 
+# ---------------------------------------------------------------------------
+# 2026-12-02[T-20261202-JP-JOURNAL-FP] 路线 A：会议录/予稿集名**不是刊名**
+#
+# 背景：J-STAGE 刊代码映射回来的「日本物理学会講演概要集」「応用物理学会学術講演会講演予稿集」
+# 「Proceedings of ... Meeting」这类登记名，是**大会予稿集/講演論文集**（会场名），不是期刊。
+# 295 篇冻结 gold 里 37 篇原本判 present，经人类裁决(2026-12-02)统一改判 absent_in_source，
+# 抽取侧必须同步：兜底链(jstage_code / filename / journal_en)命中这些名字时**留空**。
+#
+# 只拦**兜底来源**：页眉 regex 抽到的同名值不动（那是"原文印了这一行"的场景，风险另计），
+# 实测 gold 的 present+regex 里没有一篇是会议录名，所以这道闸门不会误伤已抽对的篇。
+#
+# 判据分两段，避免把真刊名砍掉：
+#   日文：予稿集 / 要旨集 / 概要集 / 抄録集 / 講演集 / (講演|発表|大会|全国大会|研究発表会)論文集
+#         —— 不含裸「論文集」：土木学会論文集、日本建築学会計画系論文集 是正式期刊。
+#   英文：Proceedings of ... (Meeting|Conference|Congress|Symposium|Convention)、
+#         Meeting/Extended Abstracts、Technical Papers of、Annual/Autumn/Spring Meeting
+#         —— 不含裸 "Proceedings of"：Proceedings of the Japan Academy 是期刊。
+# ---------------------------------------------------------------------------
+PROCEEDINGS_JA = re.compile(
+    u"予稿集|要旨集|概要集|抄録集|講演集|"
+    u"(?:講演|発表|大会|全国大会|研究発表会|支部)論文集")
+# 注意用 [\\s\\S] 而不是 [^.]：J-STAGE 登记名里带省略号
+# ('Proceedings of the ... Asian Pacific Conference on Biomechanics', 01016 实证)。
+PROCEEDINGS_EN = re.compile(
+    u"\\bProceedings of\\b[\\s\\S]{0,80}\\b(?:Meetings?|Conferences?|Congresses|Congres|"
+    u"Symposium|Symposia|Conventions?)\\b"
+    u"|\\b(?:Meeting|Extended) Abstracts\\b"
+    u"|\\bAbstracts of\\b[\\s\\S]{0,50}\\b(?:Meetings?|Conferences?)\\b"
+    u"|\\bTechnical Papers of\\b"
+    u"|\\b(?:Annual|Autumn|Spring|General)\\s+(?:Meetings?|Conferences?|Conventions?)\\b",
+    re.I)
+# 只对这些来源生效（兜底值，不是页面证据）
+PROCEEDINGS_FALLBACK_SOURCES = ("jstage_code", "filename_fallback", "filename_prefix",
+                                "journal_en_fallback", "jstage_backfill")
+
+
+def is_proceedings_name(v):
+    """会议录/予稿集/要旨集名 → True（路线 A 里这类值不能进 journal/journal_en）。"""
+    s = str(v or "").strip()
+    if not s:
+        return False
+    return bool(PROCEEDINGS_JA.search(s) or PROCEEDINGS_EN.search(s))
+
+
+def _record_journal_blocked(doc_dir, blocked):
+    """把被拦下的刊名原值与来源写进 metadata_audit.json（诊断层，下游不消费）。
+
+    幂等：重复跑同一篇不会堆重复条目（按 field+value 去重）。
+    """
+    fp = os.path.join(doc_dir, AUDIT_NAME)
+    if not os.path.isfile(fp):
+        return
+    try:
+        with io.open(fp, encoding="utf-8-sig") as f:
+            audit = json.load(f)
+    except (OSError, ValueError):
+        return
+    rec = audit.get("journal_proceedings") or {}
+    items = rec.get("blocked") or []
+    seen = {(x.get("field"), x.get("value")) for x in items}
+    for b in blocked:
+        if (b.get("field"), b.get("value")) not in seen:
+            items.append(b)
+    rec["blocked"] = items
+    rec["policy"] = ("proceedings venue name is not a journal (T-20261202-JP-JOURNAL-FP route A); "
+                     "journal/journal_en left empty, flag journal_proceedings")
+    audit["journal_proceedings"] = rec
+    tmp = fp + ".tmp"
+    try:
+        with io.open(tmp, "w", encoding="utf-8") as f:
+            json.dump(audit, f, ensure_ascii=False, indent=1)
+        os.replace(tmp, fp)
+    except OSError:
+        pass
+
+
 def _bad_pages(v):
     s = str(v or "").strip()
     if not s:
@@ -930,6 +1007,30 @@ def repair_metadata(meta, doc_dir):
     p = _value(out.get("pages"))
     if p and _bad_pages(p):
         flags.add("pages_suspect")
+    # —— 路线 A 闸门: 兜底链带进来的会议录/予稿集名一律留空 ——
+    # 放在所有兜底之后、journal_missing 判定之前, 这样清空后自动补 journal_missing。
+    # 原值与来源进 metadata_audit.json(journal_proceedings), 不丢证据。
+    _blocked = []
+    for _k in ("journal", "journal_en"):
+        _obj = out.get(_k)
+        if not isinstance(_obj, dict):
+            continue
+        _v = _obj.get("value")
+        _src = ((_obj.get("confidence") or {}).get("source") or "")
+        if _v and _src in PROCEEDINGS_FALLBACK_SOURCES and is_proceedings_name(_v):
+            _blocked.append({"field": _k, "value": _v, "source": _src,
+                             "level": (_obj.get("confidence") or {}).get("level"),
+                             "at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")})
+            out[_k] = {"value": None,
+                       "confidence": {"level": "low", "source": "proceedings_gate"}}
+            flags.add("journal_proceedings")
+            if _k == "journal":
+                flags.discard("journal_from_code")
+                flags.discard("journal_from_filename")
+            info["changed"] = True
+    if _blocked:
+        info["journal_blocked"] = _blocked
+        _record_journal_blocked(doc_dir, _blocked)
     if not _value(out.get("year")):
         flags.add("year_missing")
     if not _value(out.get("journal")):

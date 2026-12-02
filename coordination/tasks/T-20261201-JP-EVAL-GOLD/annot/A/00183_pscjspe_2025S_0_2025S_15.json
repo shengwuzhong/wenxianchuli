@@ -4,9 +4,14 @@
  "document_type": "article",
  "title": "CFRTP を用いたアルミニウム/CFRP 接合法の検討",
  "title_en": "Study on blind rivet made of CFRTP",
- "authors": ["鈴木悠矢", "西川康博"],
- "affiliations": ["(地独) 東京都立産業技術研究センター"],
- "journal": "2025年度精密工学会春季大会学術講演会講演論文集",
+ "authors": [
+  "鈴木悠矢",
+  "西川康博"
+ ],
+ "affiliations": [
+  "(地独) 東京都立産業技術研究センター"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2025,
  "volume": null,
@@ -16,50 +21,219 @@
  "abstract": null,
  "abstract_en": null,
  "body_excerpt": "炭素繊維強化プラスチック（CFRP）は比強度および比剛性に優れることから，航空機に代表される輸送機器（モビリティ）分野へ機体軽量化の観点から適用されている．",
- "citation_spans": ["^{1)}"],
+ "citation_spans": [
+  "^{1)}"
+ ],
  "references": [
-  {"raw": "1) 田邊他：熱可塑性 CFRP と金属の接合, プラスチック成型加工学会誌 Vol.34 No.2,P51-55, 2022", "authors": ["田邊他"], "year": 2022, "title": "熱可塑性 CFRP と金属の接合", "journal": "プラスチック成型加工学会誌", "volume": "34", "issue": "2", "pages": "51-55", "doi": null}
+  {
+   "raw": "1) 田邊他：熱可塑性 CFRP と金属の接合, プラスチック成型加工学会誌 Vol.34 No.2,P51-55, 2022",
+   "authors": [
+    "田邊他"
+   ],
+   "year": 2022,
+   "title": "熱可塑性 CFRP と金属の接合",
+   "journal": "プラスチック成型加工学会誌",
+   "volume": "34",
+   "issue": "2",
+   "pages": "51-55",
+   "doi": null
+  }
  ],
  "funding": [],
- "software": ["SolidWorks"],
+ "software": [
+  "SolidWorks"
+ ],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "absent_in_source", "摘要": "absent_in_source", "正文": "present",
-  "引文句": "present", "参考文献": "present",
-  "基金": "absent_in_source", "软件": "present", "数据集": "absent_in_source"
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "present",
+  "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "CFRTP を用いたアルミニウム/CFRP 接合法の検討"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "Study on blind rivet made of CFRTP"}],
-  "作者": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "(地独) 東京都立産業技術研究センター ○鈴木悠矢 西川康博"}],
-  "机构": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "(地独) 東京都立産業技術研究センター ○鈴木悠矢 西川康博"},
-           {"page": 0, "uid": "u0_3", "kind": "quote", "quote": "Tokyo Metropolitan Industrial Technology Research Institute Yuya Suzuki Yasuhiro Nishikawa"}],
-  "期刊": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "2025年度精密工学会春季大会学術講演会講演論文集"},
-           {"page": 1, "uid": "u1_20", "kind": "quote", "quote": "2025年度精密工学会春季大会学術講演会講演論文集"}],
-  "出版年": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "2025年度精密工学会春季大会学術講演会講演論文集"},
-             {"page": 0, "uid": "u0_0", "kind": "quote", "quote": "Copyright © 2025 JSPE"}],
-  "卷": [{"page": 0, "uid": "u0_16", "kind": "counter", "quote": "2025年度精密工学会春季大会学術講演会講演論文集",
-          "how": "类型反证：本页页脚只有论文集名与破折号页码「-15-」，页眉只有论文番号「A28」与版权行；讲演论文集按大会届次成册、不分巻号，两页 22 块无「Vol./第N巻/巻」任一字样（唯一的 Vol./No. 出现在参考文献 1) 所引他刊）"}],
-  "期": [{"page": 0, "uid": "u0_1", "kind": "counter", "quote": "A28",
-          "how": "类型反证：页眉的 A28 是讲演番号（セッション記号+通番），不是期号；两页无「No./第N号/(N)」期号标记，页脚论文集名后直接接页码；同页脚无 suppl. 等期次说明"}],
-  "页码": [{"page": 0, "uid": "u0_17", "kind": "quote", "quote": "-15-"},
-           {"page": 1, "uid": "u1_21", "kind": "quote", "quote": "-16-"}],
-  "关键词": [{"page": 0, "uid": "u0_4", "kind": "counter", "quote": "1. 背景・目的",
-           "how": "全 2 页 22 块扫描：题名/署名/所属之后直接是「1. 背景・目的」，无「キーワード/Key words/Keywords/索引用語」标记行，也无关键词区；本大会讲演论文集体例不设关键词"}],
-  "摘要": [{"page": 0, "uid": "u0_4", "kind": "counter", "quote": "1. 背景・目的",
-           "how": "题名区之后即「1. 背景・目的」，无「抄録/要旨/Abstract/Summary」标题行与缩排摘要段；全文检索抄録/要旨/Abstract 均为 0 次；本体裁以「背景・目的」節起头代替摘要"}],
-  "正文": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "1. 背景・目的"},
-           {"page": 0, "uid": "u0_6", "kind": "quote", "quote": "炭素繊維強化プラスチック（CFRP）は比強度および比剛性に優れることから，航空機に代表される輸送機器（モビリティ）分野へ機体軽量化の観点から適用されている．"}],
-  "引文句": [{"page": 0, "uid": "u0_6", "kind": "quote", "quote": "このようなマルチマテリアル化を実現するためには異なる材料どうしを何らかの方法で接合する必要がある <sup>1)</sup>．"}],
-  "参考文献": [{"page": 1, "uid": "u1_7", "kind": "quote", "quote": "参考文献"},
-               {"page": 1, "uid": "u1_8", "kind": "quote", "quote": "1) 田邊他：熱可塑性 CFRP と金属の接合, プラスチック成型加工学会誌 Vol.34 No.2,P51-55, 2022"}],
-  "基金": [{"page": 0, "uid": "u0_0", "kind": "counter", "quote": "Copyright © 2025 JSPE",
-           "how": "页眉只有版权行「Copyright © 2025 JSPE」，页脚只有论文集名与页码；两页无謝辞/助成/科研費/科学研究費/KAKENHI/JSPS/課題番号/Grants-in-Aid 任一字样，文末「4. まとめ」后即参考文献，无致谢段"}],
-  "软件": [{"page": 0, "uid": "u0_11", "kind": "quote", "quote": "3DCAD (SolidWorks) によってスリーブのモデルリングを行い 3D プリンター (Markforged 社製 Mark Two) によって造形"}],
-  "数据集": [{"page": 1, "uid": "u1_12", "kind": "counter", "quote": "試験では，試作リベットにより接合したこの試験片に対して，万能試験機（島津製作所製 AG-100kNX）を用いて引張荷重を加えた．",
-           "how": "全文 2 页无 PDB/NCBI/GenBank/accession/○○データベース/国勢調査/気象庁 等外部数据集或数据库；图 10 的荷重-ストローク線図、2.75g/2.13g 重量均为本文自测数据；无「データ提供」段"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "CFRTP を用いたアルミニウム/CFRP 接合法の検討"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Study on blind rivet made of CFRTP"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "(地独) 東京都立産業技術研究センター ○鈴木悠矢 西川康博"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "(地独) 東京都立産業技術研究センター ○鈴木悠矢 西川康博"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "Tokyo Metropolitan Industrial Technology Research Institute Yuya Suzuki Yasuhiro Nishikawa"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "2025年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页 40 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "2025年度精密工学会春季大会学術講演会講演論文集"
+   },
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Copyright © 2025 JSPE"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "2025年度精密工学会春季大会学術講演会講演論文集",
+    "how": "类型反证：本页页脚只有论文集名与破折号页码「-15-」，页眉只有论文番号「A28」与版权行；讲演论文集按大会届次成册、不分巻号，两页 22 块无「Vol./第N巻/巻」任一字样（唯一的 Vol./No. 出现在参考文献 1) 所引他刊）"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "A28",
+    "how": "类型反证：页眉的 A28 是讲演番号（セッション記号+通番），不是期号；两页无「No./第N号/(N)」期号标记，页脚论文集名后直接接页码；同页脚无 suppl. 等期次说明"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_17",
+    "kind": "quote",
+    "quote": "-15-"
+   },
+   {
+    "page": 1,
+    "uid": "u1_21",
+    "kind": "quote",
+    "quote": "-16-"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "1. 背景・目的",
+    "how": "全 2 页 22 块扫描：题名/署名/所属之后直接是「1. 背景・目的」，无「キーワード/Key words/Keywords/索引用語」标记行，也无关键词区；本大会讲演论文集体例不设关键词"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "1. 背景・目的",
+    "how": "题名区之后即「1. 背景・目的」，无「抄録/要旨/Abstract/Summary」标题行与缩排摘要段；全文检索抄録/要旨/Abstract 均为 0 次；本体裁以「背景・目的」節起头代替摘要"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "1. 背景・目的"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "炭素繊維強化プラスチック（CFRP）は比強度および比剛性に優れることから，航空機に代表される輸送機器（モビリティ）分野へ機体軽量化の観点から適用されている．"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "このようなマルチマテリアル化を実現するためには異なる材料どうしを何らかの方法で接合する必要がある <sup>1)</sup>．"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_7",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_8",
+    "kind": "quote",
+    "quote": "1) 田邊他：熱可塑性 CFRP と金属の接合, プラスチック成型加工学会誌 Vol.34 No.2,P51-55, 2022"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "Copyright © 2025 JSPE",
+    "how": "页眉只有版权行「Copyright © 2025 JSPE」，页脚只有论文集名与页码；两页无謝辞/助成/科研費/科学研究費/KAKENHI/JSPS/課題番号/Grants-in-Aid 任一字样，文末「4. まとめ」后即参考文献，无致谢段"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "3DCAD (SolidWorks) によってスリーブのモデルリングを行い 3D プリンター (Markforged 社製 Mark Two) によって造形"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_12",
+    "kind": "counter",
+    "quote": "試験では，試作リベットにより接合したこの試験片に対して，万能試験機（島津製作所製 AG-100kNX）を用いて引張荷重を加えた．",
+    "how": "全文 2 页无 PDB/NCBI/GenBank/accession/○○データベース/国勢調査/気象庁 等外部数据集或数据库；图 10 的荷重-ストローク線図、2.75g/2.13g 重量均为本文自测数据；无「データ提供」段"
+   }
+  ]
  },
  "notes": [
   "题名与英文题在 OCR 里连成一块（u0_2「…接合法の検討Study on blind rivet made of CFRTP」），按日英双题拆记：和文进 title、英文进 title_en，值均照原文（含「接合法の検討」后的空格缺失未擅自补）",
@@ -67,6 +241,7 @@
   "页码是破折号包页码形态（页脚「-15-」「-16-」），按规范去破折号记 15-16；页眉的「A28」是讲演番号、不是页码也不是期号",
   "刊名取页脚全称「2025年度精密工学会春季大会学術講演会講演論文集」（两页页脚一致），该论文集无英文刊名印刷，journal_en 记 null",
   "卷·期 判 absent_in_source 用类型反证（讲演论文集按大会届次成册，不分巻号；页内也无 Vol./No. 标记），与 00182 那种「整页无任何书目印刷」只能判 unknown 的情形区分开",
-  "软件 SolidWorks 出自「3DCAD (SolidWorks) によってスリーブのモデルリングを行い」，属研究流程中明确使用的软件（非统计分析），与 00182 的 Unity/Cluster 同口径判 present"
+  "软件 SolidWorks 出自「3DCAD (SolidWorks) によってスリーブのモデルリングを行い」，属研究流程中明确使用的软件（非统计分析），与 00182 的 Unity/Cluster 同口径判 present",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2025年度精密工学会春季大会学術講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

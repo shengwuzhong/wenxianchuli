@@ -4,72 +4,298 @@
  "document_type": "article",
  "title": "導電性ラッピングテープによる電解砥粒研磨",
  "title_en": "Electro-abrasive Polishing by utilizing Conductive Lapping Tape",
- "authors": ["富永 真", "北嶋 弘一", "鳥取 高明", "安田 恒雄"],
- "affiliations": ["関西大学大学院", "関西大学", "レフライト"],
- "journal": "日本機械学会 2007年度年次大会講演論文集",
+ "authors": [
+  "富永 真",
+  "北嶋 弘一",
+  "鳥取 高明",
+  "安田 恒雄"
+ ],
+ "affiliations": [
+  "関西大学大学院",
+  "関西大学",
+  "レフライト"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2007,
  "volume": null,
  "issue": null,
  "pages_range": "223-224",
- "keywords": ["Conductive Lapping Tape, Electro-abrasive Polishing, Polishing Characteristics, Pure titanium"],
+ "keywords": [
+  "Conductive Lapping Tape, Electro-abrasive Polishing, Polishing Characteristics, Pure titanium"
+ ],
  "abstract": null,
  "abstract_en": "This study is paid attention to Electro-abrasive Polishing method which has both above electro polishing method and abrasive polishing method advantages to achieve high efficiency and high definition polishing processing, and conductive lapping tape was developed. Electro-abrasive Polishing for pure titanium materials by utilizing its tape was performed, and expectation and polishing characteristics experimentally were investigated. In this paper, abrasive materials which were applied to conductive lapping tape were changed and performed Electro-abrasive Polishing for pure titanium, effects of the abrasive materials on the polishing characteristics were cleared.",
  "body_excerpt": "近年，電子産業や情報産業の発展により，エレクトロニクス部品や精密機械部品の仕上加工における幾何学的な表面性状に対する要求は高精度化の方向にますます進展し，超精密加工技術や超微細加工技術の開発が重要な課題となってきている。",
- "citation_spans": ["^{1)2)}", "^{3)}"],
+ "citation_spans": [
+  "^{1)2)}",
+  "^{3)}"
+ ],
  "references": [
-  {"raw": "1) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2006 年度精密工学会秋季大会学術講演論文集, (2006) 317.", "authors": ["北嶋弘一", "富永真", "鳥取高明", "安田恒雄"], "year": 2006, "title": "チタンの導電性ラッピングテープによる電解研磨", "journal": "2006年度精密工学会秋季大会学術講演論文集", "volume": null, "issue": null, "pages": "317", "doi": null},
-  {"raw": "2) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2007 年度精密工学会春季大会学術講演論文集, (2007) 1137.", "authors": ["北嶋弘一", "富永真", "鳥取高明", "安田恒雄"], "year": 2007, "title": "チタンの導電性ラッピングテープによる電解研磨", "journal": "2007年度精密工学会春季大会学術講演論文集", "volume": null, "issue": null, "pages": "1137", "doi": null},
-  {"raw": "3) 清宮紘一: 電解砥粒研磨, 機械技術, 50-9 (2002) 39.", "authors": ["清宮紘一"], "year": 2002, "title": "電解砥粒研磨", "journal": "機械技術", "volume": "50", "issue": "9", "pages": "39", "doi": null}
+  {
+   "raw": "1) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2006 年度精密工学会秋季大会学術講演論文集, (2006) 317.",
+   "authors": [
+    "北嶋弘一",
+    "富永真",
+    "鳥取高明",
+    "安田恒雄"
+   ],
+   "year": 2006,
+   "title": "チタンの導電性ラッピングテープによる電解研磨",
+   "journal": "2006年度精密工学会秋季大会学術講演論文集",
+   "volume": null,
+   "issue": null,
+   "pages": "317",
+   "doi": null
+  },
+  {
+   "raw": "2) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2007 年度精密工学会春季大会学術講演論文集, (2007) 1137.",
+   "authors": [
+    "北嶋弘一",
+    "富永真",
+    "鳥取高明",
+    "安田恒雄"
+   ],
+   "year": 2007,
+   "title": "チタンの導電性ラッピングテープによる電解研磨",
+   "journal": "2007年度精密工学会春季大会学術講演論文集",
+   "volume": null,
+   "issue": null,
+   "pages": "1137",
+   "doi": null
+  },
+  {
+   "raw": "3) 清宮紘一: 電解砥粒研磨, 機械技術, 50-9 (2002) 39.",
+   "authors": [
+    "清宮紘一"
+   ],
+   "year": 2002,
+   "title": "電解砥粒研磨",
+   "journal": "機械技術",
+   "volume": "50",
+   "issue": "9",
+   "pages": "39",
+   "doi": null
+  }
  ],
  "funding": [],
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "present", "摘要": "present", "正文": "present", "引文句": "present",
-  "参考文献": "present", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_1", "kind": "quote", "quote": "3503 導電性ラッピングテープによる電解砥粒研磨"},
-           {"page": 0, "uid": "u0_2", "kind": "quote", "quote": "Electro-abrasive Polishing by utilizing Conductive Lapping Tape"}],
-  "作者": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "○学 富永 真(関西大院) 正 北嶋 弘一(関西大)"},
-           {"page": 0, "uid": "u0_3", "kind": "quote", "quote": "非 鳥取 高明(レフライト) 非 安田 恒雄(レフライト)"}],
-  "机构": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "○学 富永 真(関西大院) 正 北嶋 弘一(関西大)"},
-           {"page": 0, "uid": "u0_4", "kind": "quote", "quote": "Makoto TOMINAGA, Kansai University Graduate School, 3-3-35 Yamate-cho, Suita-shi, Osaka"}],
-  "期刊": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕"}],
-  "出版年": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕"}],
-  "卷": [{"page": 0, "uid": "u0_16", "kind": "counter", "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕",
-          "how": "講演論文集の書誌はフッタの1行のみで、巻を表す「第N巻／N巻／Vol.N」の形態が全文 2 頁 40 ブロックのどこにも現れない。「(4)」は分冊番号であり巻号表記ではないため巻は absent"},
-         {"page": 0, "uid": "u0_0", "kind": "counter", "quote": "The Japan Society of Mechanical Engineers",
-          "how": "頁ヘッダは学会名のみで巻号情報を持たない。p0・p1 のヘッダ／フッタを全走査して Vol. 表記なし"}],
-  "期": [{"page": 0, "uid": "u0_16", "kind": "counter", "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕",
-          "how": "全文 2 頁に「第N号／N号／No.N」の期表記が無い。「No.07-1」は講演会番号（論文番号系列）で期ではないと判断"}],
-  "页码": [{"page": 0, "uid": "u0_17", "kind": "quote", "quote": "-223"},
-           {"page": 1, "uid": "u1_19", "kind": "quote", "quote": "224"}],
-  "关键词": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "Key Words : Conductive Lapping Tape, Electro-abrasive Polishing, Polishing Characteristics, Pure titanium"}],
-  "摘要": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "This study is paid attention to Electro-abrasive Polishing method which has both above electro polishing method and abrasive polishing method advantages to achieve high efficiency and high definition polishing processing, and conductive lapping tape was developed."}],
-  "正文": [{"page": 0, "uid": "u0_6", "kind": "quote", "quote": "1. 緒言"},
-           {"page": 0, "uid": "u0_7", "kind": "quote", "quote": "近年，電子産業や情報産業の発展により，エレクトロニクス部品や精密機械部品の仕上加工における幾何学的な表面性状に対する要求は高精度化の方向にますます進展し"}],
-  "引文句": [{"page": 0, "uid": "u0_9", "kind": "quote", "quote": "そこで本研究 ^{1)2)} では"},
-             {"page": 0, "uid": "u0_12", "kind": "quote", "quote": "図1は, 電解砥粒研磨法のモデル図を示したものである ^{3)} ."}],
-  "参考文献": [{"page": 1, "uid": "u1_13", "kind": "quote", "quote": "6. 参考文献"},
-              {"page": 1, "uid": "u1_14", "kind": "quote", "quote": "1) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2006 年度精密工学会秋季大会学術講演論文集, (2006) 317."},
-              {"page": 1, "uid": "u1_18", "kind": "quote", "quote": "3) 清宮紘一: 電解砥粒研磨, 機械技術, 50-9 (2002) 39."}],
-  "基金": [{"page": 1, "uid": "u1_17", "kind": "counter", "quote": "本研究は, 導電性ラッピングテープを開発し, 純チタン材の電解砥粒研磨を試みるものである.",
-           "how": "全文 2 頁 40 ブロックを走査。謝辞・助成金の段が無く、文末は「5. 結言」→「6. 参考文献」→受理情報なしの順で終わる。「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」の語が一つも出ない"}],
-  "软件": [{"page": 0, "uid": "u0_8", "kind": "counter", "quote": "研磨特性の評価法として, 触針式粗さ測定器(株ミツトヨ製 SURFTEST-701)を用いて",
-           "how": "実験・評価段（p0:u0_8、p0:u0_15、p1:u1_7〜u1_12）は測定器・電子天秤など計測機器のみで、統計処理ソフトや解析ソフトの記述が無い。全文に R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等の名称なし"}],
-  "数据集": [{"page": 1, "uid": "u1_14", "kind": "counter", "quote": "1) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2006 年度精密工学会秋季大会学術講演論文集, (2006) 317.",
-           "how": "全文 2 頁に外部データセット／データベースの参照（PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等）が無い。表1 の実験条件と図3〜5 の測定値は自前の実験データで、出所の明示された公開データ無し"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "3503 導電性ラッピングテープによる電解砥粒研磨"
+   },
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "Electro-abrasive Polishing by utilizing Conductive Lapping Tape"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "○学 富永 真(関西大院) 正 北嶋 弘一(関西大)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "非 鳥取 高明(レフライト) 非 安田 恒雄(レフライト)"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "○学 富永 真(関西大院) 正 北嶋 弘一(関西大)"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Makoto TOMINAGA, Kansai University Graduate School, 3-3-35 Yamate-cho, Suita-shi, Osaka"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕 Electro-abrasive Polishing by utilizing Conductive Lapping Tape",
+    "how": "全文 2 页 41 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕",
+    "how": "講演論文集の書誌はフッタの1行のみで、巻を表す「第N巻／N巻／Vol.N」の形態が全文 2 頁 40 ブロックのどこにも現れない。「(4)」は分冊番号であり巻号表記ではないため巻は absent"
+   },
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "The Japan Society of Mechanical Engineers",
+    "how": "頁ヘッダは学会名のみで巻号情報を持たない。p0・p1 のヘッダ／フッタを全走査して Vol. 表記なし"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "counter",
+    "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕",
+    "how": "全文 2 頁に「第N号／N号／No.N」の期表記が無い。「No.07-1」は講演会番号（論文番号系列）で期ではないと判断"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_17",
+    "kind": "quote",
+    "quote": "-223"
+   },
+   {
+    "page": 1,
+    "uid": "u1_19",
+    "kind": "quote",
+    "quote": "224"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "Key Words : Conductive Lapping Tape, Electro-abrasive Polishing, Polishing Characteristics, Pure titanium"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "This study is paid attention to Electro-abrasive Polishing method which has both above electro polishing method and abrasive polishing method advantages to achieve high efficiency and high definition polishing processing, and conductive lapping tape was developed."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "1. 緒言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "近年，電子産業や情報産業の発展により，エレクトロニクス部品や精密機械部品の仕上加工における幾何学的な表面性状に対する要求は高精度化の方向にますます進展し"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "そこで本研究 ^{1)2)} では"
+   },
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "図1は, 電解砥粒研磨法のモデル図を示したものである ^{3)} ."
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_13",
+    "kind": "quote",
+    "quote": "6. 参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_14",
+    "kind": "quote",
+    "quote": "1) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2006 年度精密工学会秋季大会学術講演論文集, (2006) 317."
+   },
+   {
+    "page": 1,
+    "uid": "u1_18",
+    "kind": "quote",
+    "quote": "3) 清宮紘一: 電解砥粒研磨, 機械技術, 50-9 (2002) 39."
+   }
+  ],
+  "基金": [
+   {
+    "page": 1,
+    "uid": "u1_17",
+    "kind": "counter",
+    "quote": "本研究は, 導電性ラッピングテープを開発し, 純チタン材の電解砥粒研磨を試みるものである.",
+    "how": "全文 2 頁 40 ブロックを走査。謝辞・助成金の段が無く、文末は「5. 結言」→「6. 参考文献」→受理情報なしの順で終わる。「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」の語が一つも出ない"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "counter",
+    "quote": "研磨特性の評価法として, 触針式粗さ測定器(株ミツトヨ製 SURFTEST-701)を用いて",
+    "how": "実験・評価段（p0:u0_8、p0:u0_15、p1:u1_7〜u1_12）は測定器・電子天秤など計測機器のみで、統計処理ソフトや解析ソフトの記述が無い。全文に R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等の名称なし"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_14",
+    "kind": "counter",
+    "quote": "1) 北嶋弘一, 富永真, 鳥取高明, 安田恒雄: チタンの導電性ラッピングテープによる電解研磨, 2006 年度精密工学会秋季大会学術講演論文集, (2006) 317.",
+    "how": "全文 2 頁に外部データセット／データベースの参照（PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等）が無い。表1 の実験条件と図3〜5 の測定値は自前の実験データで、出所の明示された公開データ無し"
+   }
+  ]
  },
  "notes": [
   "本編は日本機械学会年次大会講演論文集の2頁講演論文。書誌（年・会場・分冊）はフッタ〔No.07-1〕の1行からのみ取れる",
   "頁番号は本文頁の {Page-number} が 223（p0）と 224（p1）で連続するため pages_range を 223-224 とした",
   "要旨は英語のみ（u0_4 末尾）。和文抄録は無いので abstract=null、abstract_en に英文を入れて presence は「摘要」で present",
   "巻・期は「第N巻／Vol.N／No.N」の形態が無いため absent_in_source。「(4)」は分冊番号、「No.07-1」は講演会番号で、どちらも巻期ではないと判断",
-  "参考文献は p1 で 1),2) が本文（u1_14/u1_15）、3) が結言の後に回り込んで出力（u1_18）。見出し「6. 参考文献」の下の3条で全部"
+  "参考文献は p1 で 1),2) が本文（u1_14/u1_15）、3) が結言の後に回り込んで出力（u1_18）。見出し「6. 参考文献」の下の3条で全部",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会 2007年度年次大会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

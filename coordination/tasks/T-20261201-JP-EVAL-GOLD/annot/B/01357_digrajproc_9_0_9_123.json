@@ -10,10 +10,7 @@
  "affiliations": [
   "明星大学 明星教育センター"
  ],
- "journal": {
-  "journal": "日本デジタルゲーム学会 第9回年次大会 予稿集",
-  "journal_en": "Proceedings of 9th Annual Conference"
- },
+ "journal": null,
  "journal_en": null,
  "year": 2019,
  "volume": "9",
@@ -240,7 +237,7 @@
   "标题": "present",
   "作者": "present",
   "机构": "present",
-  "期刊": "present",
+  "期刊": "absent_in_source",
   "出版年": "unknown",
   "卷": "unknown",
   "期": "absent_in_source",
@@ -288,15 +285,10 @@
   "期刊": [
    {
     "page": 0,
-    "uid": "u0_0",
-    "kind": "quote",
-    "quote": "日本デジタルゲーム学会"
-   },
-   {
-    "page": 0,
     "uid": "u0_1",
-    "kind": "quote",
-    "quote": "第 9 回年次大会 予稿集"
+    "kind": "counter",
+    "quote": "第 9 回年次大会 予稿集",
+    "how": "全文 4 页 65 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
    }
   ],
   "出版年": [],
@@ -427,6 +419,7 @@
   "刊名取页眉机构名＋大会名合成「日本デジタルゲーム学会 第9回年次大会 予稿集」，journal_en 取并列的 Proceedings of 9th Annual Conference；「第9回」按该刊的卷次编号记入 volume，故期判 absent",
   "关键词整行以全角逗号分隔，按样板口径记一条不硬拆；英文 Keyword 行并入同一摘要块（u0_6），未另计；作者只有一人，机构脚注与邮箱同块（u0_3），邮箱 yuki.fukuyama@meisei-u.ac.jp 按规范不计机构名",
   "参考文献 13 条中 [1][2] 为 n.d. 网页（无年），[3][6][8] 为英文专著，均按原样保留 raw 并尽量拆字段",
-  "2026-12-01 仲裁：参考文献（present）p3:u3_6 原表 13 条，B 的 raw 连斜体星号都逐字保留（[3]「*Circlr of learning: Cooperation in the classroom* (4th ed.)」、[6]「*Social relationships and peer support*」），A 删星号并把 (4th "
+  "2026-12-01 仲裁：参考文献（present）p3:u3_6 原表 13 条，B 的 raw 连斜体星号都逐字保留（[3]「*Circlr of learning: Cooperation in the classroom* (4th ed.)」、[6]「*Social relationships and peer support*」），A 删星号并把 (4th ",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值={'journal': '日本デジタルゲーム学会 第9回年次大会 予稿集', 'journal_en': 'Proceedings of 9th Annual Conference'}）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

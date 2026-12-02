@@ -16,7 +16,7 @@
   "工学院大",
   "東京高専 専攻科"
  ],
- "journal": "日本機械学会 2009 年度年次大会講演論文集",
+ "journal": null,
  "journal_en": null,
  "year": 2009,
  "volume": null,
@@ -96,7 +96,7 @@
   "标题": "present",
   "作者": "present",
   "机构": "present",
-  "期刊": "present",
+  "期刊": "absent_in_source",
   "出版年": "present",
   "卷": "absent_in_source",
   "期": "present",
@@ -157,8 +157,9 @@
    {
     "page": 0,
     "uid": "u0_22",
-    "kind": "quote",
-    "quote": "日本機械学会 2009 年度年次大会講演論文集 (4)"
+    "kind": "counter",
+    "quote": "〔No.09-1〕 日本機械学会 2009 年度年次大会講演論文集 (4) 〔2009-9.13~16,盛岡市〕 ン試験片，ディスク試験片ともに約0.02μmとした。",
+    "how": "全文 2 页 45 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
    }
   ],
   "出版年": [
@@ -303,6 +304,7 @@
   "作者行以「正/○学/非」标会員資格（正会員・学生会員・非会員），括号内为所属简称，故姓名取 福田勝己・小林光男・堤 博貴・神津友貴・斉川航一，所属取 東京高専/工学院大/東京高専 専攻科；u0_4 另有英文全称 Tokyo National College of Technology / Kogakuin University",
   "只有英文「論文要旨」段与英文 Key Words，无和文要旨，故 abstract 记 null、abstract_en 记该段，presence 按「摘要」合并判 present",
   "引文 3) 在原文被 OCR 成「③)」（p0:u0_9「^{2)} ③)」），citation_spans 照 OCR 形态记为 ③) 并保留 ^{1)} ^{2)}",
-  "2026-12-01 仲裁：关键词（present）p0:u0_6「Key Words: Wear, Bioceramics, Partially Stabilized Zirconia, Alumina, Physiological Saline, Sodium Hyaluronate, Pin-on-Disk Abrasion Machine」逗号分隔 7 条；A "
+  "2026-12-01 仲裁：关键词（present）p0:u0_6「Key Words: Wear, Bioceramics, Partially Stabilized Zirconia, Alumina, Physiological Saline, Sodium Hyaluronate, Pin-on-Disk Abrasion Machine」逗号分隔 7 条；A ",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会 2009 年度年次大会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

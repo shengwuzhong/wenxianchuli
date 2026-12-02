@@ -4,66 +4,278 @@
  "document_type": "article",
  "title": "多目的関数最適化による歯車諸元決定方法の研究",
  "title_en": "Study on multi-objective optimising design method for transmission system",
- "authors": ["梅田彰彦", "東崎康嘉"],
- "affiliations": ["三菱重工業長崎研究所"],
- "journal": "日本機械学会 第2回機素潤滑設計部門講演会講演論文集",
+ "authors": [
+  "梅田彰彦",
+  "東崎康嘉"
+ ],
+ "affiliations": [
+  "三菱重工業長崎研究所"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2002,
  "volume": null,
  "issue": "No.02-12",
  "pages_range": "237-238",
- "keywords": ["Optimization", "Transmission system", "Multi-objectives", "Simplex Algorithm"],
+ "keywords": [
+  "Optimization",
+  "Transmission system",
+  "Multi-objectives",
+  "Simplex Algorithm"
+ ],
  "abstract": null,
  "abstract_en": "In the design of a transmission system, there is an object to choose the optimal specifications from the design requirements which conflict each other and various conditions such as transmitted power, rotational speed, reduction ratio, etc. Conventional design usually based on the experiment of designers and round robin calculations. There was a problem of the skill of a designer, or it takes much time to complete the design. In this study, new approach for automatic transmission system design tool was proposed. The multi-objective optimizing method based on the simplex algorithm was developed to reduce design cost and to improve design quality.",
  "body_excerpt": "変速システムの設計においては，所定の伝達動力や入力回転数・減速比等の条件の元で，強度・重量などの互いに相反する要求値に対して最適な諸元を選択する必用がある。",
- "citation_spans": ["^{[1]}", "^{[2]}", "^{[3]}"],
+ "citation_spans": [
+  "^{[1]}",
+  "^{[2]}",
+  "^{[3]}"
+ ],
  "references": [
-  {"raw": "[1] Optimal Design of Compact Spur Gear Reductions, Savage et al., Trans. ASME J Mech. Design, Vol. 116, No.3, 1994", "title": "Optimal Design of Compact Spur Gear Reductions", "authors": ["Savage et al."], "year": 1994, "journal": "Trans. ASME J Mech. Design", "volume": "116", "issue": "3", "pages": null, "doi": null},
-  {"raw": "[2] RC156 コンペティティブ歯車装置のための最新設計製造技術調査研究分科会ーコストパフォーマンス世界1の歯車装置の追求一 研究報告書, 日本機械学会, 2000", "title": "RC156 コンペティティブ歯車装置のための最新設計製造技術調査研究分科会ーコストパフォーマンス世界1の歯車装置の追求一 研究報告書", "authors": ["日本機械学会"], "year": 2000, "journal": null, "volume": null, "issue": null, "pages": null, "doi": null},
-  {"raw": "[3] Optimal Engineering Design of Spur Gear Sets, Wang et al. Mech. Mach Theory Vol.29 No.7, 1994", "title": "Optimal Engineering Design of Spur Gear Sets", "authors": ["Wang et al."], "year": 1994, "journal": "Mech. Mach Theory", "volume": "29", "issue": "7", "pages": null, "doi": null},
-  {"raw": "[4] Numerical Recipies in C, Press et al., 技術評論社", "title": "Numerical Recipies in C", "authors": ["Press et al."], "year": null, "journal": "技術評論社", "volume": null, "issue": null, "pages": null, "doi": null}
+  {
+   "raw": "[1] Optimal Design of Compact Spur Gear Reductions, Savage et al., Trans. ASME J Mech. Design, Vol. 116, No.3, 1994",
+   "title": "Optimal Design of Compact Spur Gear Reductions",
+   "authors": [
+    "Savage et al."
+   ],
+   "year": 1994,
+   "journal": "Trans. ASME J Mech. Design",
+   "volume": "116",
+   "issue": "3",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[2] RC156 コンペティティブ歯車装置のための最新設計製造技術調査研究分科会ーコストパフォーマンス世界1の歯車装置の追求一 研究報告書, 日本機械学会, 2000",
+   "title": "RC156 コンペティティブ歯車装置のための最新設計製造技術調査研究分科会ーコストパフォーマンス世界1の歯車装置の追求一 研究報告書",
+   "authors": [
+    "日本機械学会"
+   ],
+   "year": 2000,
+   "journal": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[3] Optimal Engineering Design of Spur Gear Sets, Wang et al. Mech. Mach Theory Vol.29 No.7, 1994",
+   "title": "Optimal Engineering Design of Spur Gear Sets",
+   "authors": [
+    "Wang et al."
+   ],
+   "year": 1994,
+   "journal": "Mech. Mach Theory",
+   "volume": "29",
+   "issue": "7",
+   "pages": null,
+   "doi": null
+  },
+  {
+   "raw": "[4] Numerical Recipies in C, Press et al., 技術評論社",
+   "title": "Numerical Recipies in C",
+   "authors": [
+    "Press et al."
+   ],
+   "year": null,
+   "journal": "技術評論社",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null
+  }
  ],
  "funding": [],
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "present", "页码": "present",
-  "关键词": "present", "摘要": "present", "正文": "present", "引文句": "present",
-  "参考文献": "present", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "present",
+  "页码": "present",
+  "关键词": "present",
+  "摘要": "present",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_1", "kind": "quote", "quote": "223 多目的関数最適化による歯車諸元決定方法の研究*"}],
-  "作者": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "梅田彰彦 $ ^{1} $，東崎康嘉 $ ^{1} $"}],
-  "机构": [{"page": 0, "uid": "u0_18", "kind": "quote", "quote": "$ ^{1} $正員，三菱重工業長崎研究所（〒851-0392長崎市深堀町5-717-1)."}],
-  "期刊": [{"page": 0, "uid": "u0_19", "kind": "quote", "quote": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕"}],
-  "出版年": [{"page": 0, "uid": "u0_18", "kind": "quote", "quote": "原稿受付 2002年4月2日."}],
-  "卷": [{"page": 0, "uid": "u0_19", "kind": "counter", "quote": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕",
-           "how": "全文 2 页 30 块逐块扫描；首页期刊行只有学会名 +〔No.02-12〕+ 講演会名 + 会期会场，无「第N巻/Ｎ巻/Vol.N」任一形态；本文与参考文献亦无卷号表述，故卷判 absent"}],
-  "期": [{"page": 0, "uid": "u0_19", "kind": "quote", "quote": "〔No.02-12〕"}],
-  "页码": [{"page": 0, "uid": "u0_20", "kind": "quote", "quote": "237"},
-           {"page": 1, "uid": "u1_16", "kind": "quote", "quote": "238"}],
-  "关键词": [{"page": 0, "uid": "u0_7", "kind": "quote", "quote": "Key Words: Optimization, Transmission system, Multi-objectives, Simplex Algorithm"}],
-  "摘要": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "In the design of a transmission system, there is an object to choose the optimal specifications from the design requirements which conflict each other and various conditions such as transmitted power, rotational speed, reduction ratio, etc."}],
-  "正文": [{"page": 0, "uid": "u0_8", "kind": "quote", "quote": "1. 緒論"},
-           {"page": 0, "uid": "u0_10", "kind": "quote", "quote": "変速システムの設計においては，所定の伝達動力や入力回転数・減速比等の条件の元で，強度・重量などの互いに相反する要求値に対して最適な諸元を選択する必用がある。"}],
-  "引文句": [{"page": 0, "uid": "u0_16", "kind": "quote", "quote": "Savage $ ^{[1]} $"},
-             {"page": 1, "uid": "u1_13", "kind": "quote", "quote": "[2] RC156 コンペティティブ歯車装置のための最新設計製造技術調査研究分科会ーコストパフォーマンス世界1の歯車装置の追求一 研究報告書, 日本機械学会, 2000"}],
-  "参考文献": [{"page": 1, "uid": "u1_12", "kind": "quote", "quote": "参考文献"},
-              {"page": 1, "uid": "u1_13", "kind": "quote", "quote": "[1] Optimal Design of Compact Spur Gear Reductions, Savage et al., Trans. ASME J Mech. Design, Vol. 116, No.3, 1994"},
-              {"page": 1, "uid": "u1_15", "kind": "quote", "quote": "[4] Numerical Recipies in C, Press et al., 技術評論社"}],
-  "基金": [{"page": 0, "uid": "u0_18", "kind": "counter", "quote": "原稿受付 2002年4月2日.",
-           "how": "首页脚注仅「原稿受付 2002年4月2日」+ 作者所属（三菱重工業長崎研究所）+ 講演会告知行；全文 2 页无致谢段、无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态"}],
-  "软件": [{"page": 1, "uid": "u1_3", "kind": "counter", "quote": "サンプル諸元に対して，多目的関数最適化手法による最適化プログラムを適用し，本手法が有効に機能することを確認した。",
-           "how": "全文 2 页扫描；本文所述「最適化プログラム」为作者自编工具，非 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等商用或通用统计软件；参考文献 [4] 为 Numerical Recipes in C 一书（算法参考书，非分析软件调用）"}],
-  "数据集": [{"page": 1, "uid": "u1_12", "kind": "counter", "quote": "参考文献",
-           "how": "全文 2 页无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集或数据库引用；表1.1 为文献手法对比表，图2.1 为自绘算法示意图，无公开数据集来源"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "quote",
+    "quote": "223 多目的関数最適化による歯車諸元決定方法の研究*"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "梅田彰彦 $ ^{1} $，東崎康嘉 $ ^{1} $"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "quote",
+    "quote": "$ ^{1} $正員，三菱重工業長崎研究所（〒851-0392長崎市深堀町5-717-1)."
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "counter",
+    "quote": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕",
+    "how": "全文 2 页 47 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "quote",
+    "quote": "原稿受付 2002年4月2日."
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "counter",
+    "quote": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕",
+    "how": "全文 2 页 30 块逐块扫描；首页期刊行只有学会名 +〔No.02-12〕+ 講演会名 + 会期会场，无「第N巻/Ｎ巻/Vol.N」任一形态；本文与参考文献亦无卷号表述，故卷判 absent"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_19",
+    "kind": "quote",
+    "quote": "〔No.02-12〕"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_20",
+    "kind": "quote",
+    "quote": "237"
+   },
+   {
+    "page": 1,
+    "uid": "u1_16",
+    "kind": "quote",
+    "quote": "238"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "Key Words: Optimization, Transmission system, Multi-objectives, Simplex Algorithm"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "In the design of a transmission system, there is an object to choose the optimal specifications from the design requirements which conflict each other and various conditions such as transmitted power, rotational speed, reduction ratio, etc."
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_8",
+    "kind": "quote",
+    "quote": "1. 緒論"
+   },
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "変速システムの設計においては，所定の伝達動力や入力回転数・減速比等の条件の元で，強度・重量などの互いに相反する要求値に対して最適な諸元を選択する必用がある。"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_16",
+    "kind": "quote",
+    "quote": "Savage $ ^{[1]} $"
+   },
+   {
+    "page": 1,
+    "uid": "u1_13",
+    "kind": "quote",
+    "quote": "[2] RC156 コンペティティブ歯車装置のための最新設計製造技術調査研究分科会ーコストパフォーマンス世界1の歯車装置の追求一 研究報告書, 日本機械学会, 2000"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_12",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_13",
+    "kind": "quote",
+    "quote": "[1] Optimal Design of Compact Spur Gear Reductions, Savage et al., Trans. ASME J Mech. Design, Vol. 116, No.3, 1994"
+   },
+   {
+    "page": 1,
+    "uid": "u1_15",
+    "kind": "quote",
+    "quote": "[4] Numerical Recipies in C, Press et al., 技術評論社"
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_18",
+    "kind": "counter",
+    "quote": "原稿受付 2002年4月2日.",
+    "how": "首页脚注仅「原稿受付 2002年4月2日」+ 作者所属（三菱重工業長崎研究所）+ 講演会告知行；全文 2 页无致谢段、无「科研費/科学研究費/JSPS/KAKENHI/課題番号/助成/Grants-in-Aid」任一形态"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_3",
+    "kind": "counter",
+    "quote": "サンプル諸元に対して，多目的関数最適化手法による最適化プログラムを適用し，本手法が有効に機能することを確認した。",
+    "how": "全文 2 页扫描；本文所述「最適化プログラム」为作者自编工具，非 R/SPSS/SAS/MATLAB/Python/ImageJ/COMSOL 等商用或通用统计软件；参考文献 [4] 为 Numerical Recipes in C 一书（算法参考书，非分析软件调用）"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_12",
+    "kind": "counter",
+    "quote": "参考文献",
+    "how": "全文 2 页无 PDB/NCBI/UniProt/GenBank/○○データベース/国勢調査/気象庁 等外部数据集或数据库引用；表1.1 为文献手法对比表，图2.1 为自绘算法示意图，无公开数据集来源"
+   }
+  ]
  },
  "notes": [
   "首页题头「223」为講演論文集内的论文番号，已从标题值中剥出，仅留在 evidence quote 里",
   "期刊名取首页脚注的「日本機械学会〔No.02-12〕第2回機素潤滑設計部門講演会講演論文集」；〔No.02-12〕按规范「No.N 记在期」处理为 issue，此文无卷号",
   "页码由两页的 Page-number 块 237 / 238 连读为 237-238；摘要只有英文一段（u0_4~u0_6 三块连排），故 abstract 记 null、abstract_en 记全文，presence 按「摘要」合并判 present",
-  "参考文献仅 4 条（[1][2] 在 u1_13，[3][4] 在 u1_15），OCR 未重复输出"
+  "参考文献仅 4 条（[1][2] 在 u1_13，[3][4] 在 u1_15），OCR 未重复输出",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会 第2回機素潤滑設計部門講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

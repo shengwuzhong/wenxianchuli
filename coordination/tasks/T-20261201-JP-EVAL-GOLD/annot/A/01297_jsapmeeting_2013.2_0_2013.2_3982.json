@@ -4,9 +4,20 @@
  "document_type": "article",
  "title": "六方晶窒化ホウ素薄膜のサファイア基板上への高温化学気相成長における BCl3 供給量依存性",
  "title_en": "Dependence on the supply rate of BCl3 for the growth of hexagonal boron nitride films on sapphire substrates by high-temperature chemical vapor deposition",
- "authors": ["李 惠映", "梅原 直己", "桑原 伊織", "光野 徹也", "小南 裕子", "中西 洋一郎", "原 和彦"],
- "affiliations": ["静岡大学電子工学研究所", "創造科学技術大学院"],
- "journal": "第74回応用物理学会秋季学術講演会 講演予稿集",
+ "authors": [
+  "李 惠映",
+  "梅原 直己",
+  "桑原 伊織",
+  "光野 徹也",
+  "小南 裕子",
+  "中西 洋一郎",
+  "原 和彦"
+ ],
+ "affiliations": [
+  "静岡大学電子工学研究所",
+  "創造科学技術大学院"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2013,
  "volume": null,
@@ -16,57 +27,260 @@
  "abstract": null,
  "abstract_en": null,
  "body_excerpt": "【はじめに】六方晶窒化ホウ素(h-BN)は、ホウ素と窒素の sp2 結合により構成される原子シートが積層したグラファイト様の層状結晶構造をもつワイドギャップ材料である。",
- "citation_spans": ["1)", "2)", "3)", "4)"],
+ "citation_spans": [
+  "1)",
+  "2)",
+  "3)",
+  "4)"
+ ],
  "references": [
-  {"raw": "1) K. Watanabe et al, Nature Photon. 3, 591 (2009); K. Hara et al, phys. stat. sol. (c) 8,2509 (2011).", "authors": ["K. Watanabe", "et al.", "K. Hara", "et al."], "year": 2009, "title": null, "journal": "Nature Photon.", "volume": "3", "issue": null, "pages": "591", "doi": null},
-  {"raw": "2) C. R. Dean et al, Nature Nanotech. 5, 722 (2010).", "authors": ["C. R. Dean", "et al."], "year": 2010, "title": null, "journal": "Nature Nanotech.", "volume": "5", "issue": null, "pages": "722", "doi": null},
-  {"raw": "3) Y. Kobayashi et al, Nature 484, 223 (2012).", "authors": ["Y. Kobayashi", "et al."], "year": 2012, "title": null, "journal": "Nature", "volume": "484", "issue": null, "pages": "223", "doi": null},
-  {"raw": "4) 李 他、第60回応用物理学会学術講演会28p-PA1-20.", "authors": ["李"], "year": null, "title": null, "journal": "第60回応用物理学会学術講演会", "volume": null, "issue": null, "pages": "28p-PA1-20", "doi": null}
+  {
+   "raw": "1) K. Watanabe et al, Nature Photon. 3, 591 (2009); K. Hara et al, phys. stat. sol. (c) 8,2509 (2011).",
+   "authors": [
+    "K. Watanabe",
+    "et al.",
+    "K. Hara",
+    "et al."
+   ],
+   "year": 2009,
+   "title": null,
+   "journal": "Nature Photon.",
+   "volume": "3",
+   "issue": null,
+   "pages": "591",
+   "doi": null
+  },
+  {
+   "raw": "2) C. R. Dean et al, Nature Nanotech. 5, 722 (2010).",
+   "authors": [
+    "C. R. Dean",
+    "et al."
+   ],
+   "year": 2010,
+   "title": null,
+   "journal": "Nature Nanotech.",
+   "volume": "5",
+   "issue": null,
+   "pages": "722",
+   "doi": null
+  },
+  {
+   "raw": "3) Y. Kobayashi et al, Nature 484, 223 (2012).",
+   "authors": [
+    "Y. Kobayashi",
+    "et al."
+   ],
+   "year": 2012,
+   "title": null,
+   "journal": "Nature",
+   "volume": "484",
+   "issue": null,
+   "pages": "223",
+   "doi": null
+  },
+  {
+   "raw": "4) 李 他、第60回応用物理学会学術講演会28p-PA1-20.",
+   "authors": [
+    "李"
+   ],
+   "year": null,
+   "title": null,
+   "journal": "第60回応用物理学会学術講演会",
+   "volume": null,
+   "issue": null,
+   "pages": "28p-PA1-20",
+   "doi": null
+  }
  ],
  "funding": [],
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "absent_in_source", "摘要": "absent_in_source", "正文": "present", "引文句": "present",
-  "参考文献": "present", "基金": "absent_in_source", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "absent_in_source",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "六方晶窒化ホウ素薄膜のサファイア基板上への高温化学気相成長における $\\text{BCl}_3$ 供給量依存性"}],
-  "作者": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "静岡大学電子工学研究所¹，創造科学技術大学院²，李 惠映¹，梅原 直己¹，桑原 伊織¹，光野 徹也¹，小南 裕子¹，中西 洋一郎¹，原 和彦¹,²"}],
-  "机构": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "静岡大学電子工学研究所 $ ^{1} $，創造科学技術大学院 $ ^{2} $"},
-           {"page": 0, "uid": "u0_4", "kind": "quote", "quote": "Res. Inst. of Electronics$^{1}$, Graduate School of Sci. &Tech.$^{2}$, Shizuoka Univ."}],
-  "期刊": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)"}],
-  "出版年": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)"}],
-  "卷": [{"page": 0, "uid": "u0_0", "kind": "counter", "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)",
-          "how": "全文仅 1 页 11 块（页眉 2、题名/署名/邮箱/正文 4、图注 1、脚注文献 1、页脚 2）逐块查过：刊名行只有会议届次「第74回」+ 会期「2013秋」+ 会场「同志社大学」，届次按规范不得当卷；全页无「第N巻/N巻/Vol.」任一形态"}],
-  "期": [{"page": 0, "uid": "u0_1", "kind": "counter", "quote": "17p-P7-1",
-          "how": "讲演予稿集按会议届次+会场发行，无号（期）概念：页眉第二行「17p-P7-1」是讲演番号（日+会场+时段+序号），不是期号；全页无「第N号/N号/No.N」；「2013秋」是开会季节，不作期"}],
-  "页码": [{"page": 0, "uid": "u0_10", "kind": "quote", "quote": "15-085",
-            "how": "页脚居中的印刷页码代码；本篇仅 1 页，无起止区间故只记一个码"}],
-  "关键词": [{"page": 0, "uid": "u0_5", "kind": "counter", "quote": "E-mail: f0130301@ipc.shizuoka.ac.jp\n【はじめに】",
-              "how": "全页 11 块扫完：署名与邮箱之后直接是「【はじめに】」，题名区→正文之间无关键词行；页内无「キーワード/Key words/索引用語/Keywords」任一标记（予稿集体裁本身不设关键词）"}],
-  "摘要": [{"page": 0, "uid": "u0_5", "kind": "counter", "quote": "E-mail: f0130301@ipc.shizuoka.ac.jp\n【はじめに】",
-            "how": "全页扫完：签名区（邮箱行）之后紧接【はじめに】节标题，全页无「要旨/抄録/梗概/Abstract/Summary」标记行，也无独立摘要段；本页为 1 页予稿，属结构反证"}],
-  "正文": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "【はじめに】六方晶窒化ホウ素(h-BN)は、ホウ素と窒素の"},
-           {"page": 0, "uid": "u0_7", "kind": "quote", "quote": "【結果】図1に、"}],
-  "引文句": [{"page": 0, "uid": "u0_5", "kind": "quote", "quote": "近年、深紫外を含む紫外蛍光体 <sup>1)</sup>、グラフェン用の基板 <sup>2)</sup>、窒化物半導体用の剥離層 <sup>3)</sup>など、電子デバイス用の材料としても着目されるようになっている。"},
-             {"page": 0, "uid": "u0_5", "kind": "quote", "quote": "c面サフャイア基板上に、高い成長温度 ( T _ { \\mathrm { g } } { \\leq } 1 7 0 0 ~ \\mathrm { \\ P } )を含む条件によりh-BN薄膜の作製を試みた<sup>4)</sup>。"}],
-  "参考文献": [{"page": 0, "uid": "u0_9", "kind": "quote", "quote": "1) K. Watanabe et al, Nature Photon. 3, 591 (2009); K. Hara et al, phys. stat. sol. (c) 8,2509 (2011)."},
-              {"page": 0, "uid": "u0_9", "kind": "quote", "quote": "4) 李 他、第60回応用物理学会学術講演会28p-PA1-20."}],
-  "基金": [{"page": 0, "uid": "u0_11", "kind": "counter", "quote": "© 2013年 応用物理学会",
-           "how": "全页 11 块扫完：唯一的脚注块是 1)~4) 文献引注，页脚只有版权行与页码代码，无致谢段；无科研費/科学研究費/助成/課題番号/JSPS/KAKENHI/Grants-in-Aid 任一形态"}],
-  "软件": [{"page": 0, "uid": "u0_7", "kind": "counter", "quote": "【結果】図1に、",
-           "how": "全文仅 1 页：【試料作製】段只写 BN 反应管/管状炉/原料气体流量，【結果】段只写 XRD 测定与 2θ 峰位，全页无任何软件名（XRD 是仪器不是软件；R/SPSS/ImageJ/Excel 检索命中 0）"}],
-  "数据集": [{"page": 0, "uid": "u0_9", "kind": "counter", "quote": "2) C. R. Dean et al, Nature Nanotech. 5, 722 (2010).",
-           "how": "全页扫完：无 PDB/NCBI/UniProt/GenBank/○○データベース/結晶構造データベース 等外部数据集或 accession；XRD 图谱为本文自测，图1 无数据来源标注"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "六方晶窒化ホウ素薄膜のサファイア基板上への高温化学気相成長における $\\text{BCl}_3$ 供給量依存性"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "静岡大学電子工学研究所¹，創造科学技術大学院²，李 惠映¹，梅原 直己¹，桑原 伊織¹，光野 徹也¹，小南 裕子¹，中西 洋一郎¹，原 和彦¹,²"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "静岡大学電子工学研究所 $ ^{1} $，創造科学技術大学院 $ ^{2} $"
+   },
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "Res. Inst. of Electronics$^{1}$, Graduate School of Sci. &Tech.$^{2}$, Shizuoka Univ."
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)",
+    "how": "全文 1 页 12 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "counter",
+    "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)",
+    "how": "全文仅 1 页 11 块（页眉 2、题名/署名/邮箱/正文 4、图注 1、脚注文献 1、页脚 2）逐块查过：刊名行只有会议届次「第74回」+ 会期「2013秋」+ 会场「同志社大学」，届次按规范不得当卷；全页无「第N巻/N巻/Vol.」任一形态"
+   }
+  ],
+  "期": [
+   {
+    "page": 0,
+    "uid": "u0_1",
+    "kind": "counter",
+    "quote": "17p-P7-1",
+    "how": "讲演予稿集按会议届次+会场发行，无号（期）概念：页眉第二行「17p-P7-1」是讲演番号（日+会场+时段+序号），不是期号；全页无「第N号/N号/No.N」；「2013秋」是开会季节，不作期"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_10",
+    "kind": "quote",
+    "quote": "15-085",
+    "how": "页脚居中的印刷页码代码；本篇仅 1 页，无起止区间故只记一个码"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "counter",
+    "quote": "E-mail: f0130301@ipc.shizuoka.ac.jp\n【はじめに】",
+    "how": "全页 11 块扫完：署名与邮箱之后直接是「【はじめに】」，题名区→正文之间无关键词行；页内无「キーワード/Key words/索引用語/Keywords」任一标记（予稿集体裁本身不设关键词）"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "counter",
+    "quote": "E-mail: f0130301@ipc.shizuoka.ac.jp\n【はじめに】",
+    "how": "全页扫完：签名区（邮箱行）之后紧接【はじめに】节标题，全页无「要旨/抄録/梗概/Abstract/Summary」标记行，也无独立摘要段；本页为 1 页予稿，属结构反证"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "【はじめに】六方晶窒化ホウ素(h-BN)は、ホウ素と窒素の"
+   },
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "quote",
+    "quote": "【結果】図1に、"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "近年、深紫外を含む紫外蛍光体 <sup>1)</sup>、グラフェン用の基板 <sup>2)</sup>、窒化物半導体用の剥離層 <sup>3)</sup>など、電子デバイス用の材料としても着目されるようになっている。"
+   },
+   {
+    "page": 0,
+    "uid": "u0_5",
+    "kind": "quote",
+    "quote": "c面サフャイア基板上に、高い成長温度 ( T _ { \\mathrm { g } } { \\leq } 1 7 0 0 ~ \\mathrm { \\ P } )を含む条件によりh-BN薄膜の作製を試みた<sup>4)</sup>。"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "1) K. Watanabe et al, Nature Photon. 3, 591 (2009); K. Hara et al, phys. stat. sol. (c) 8,2509 (2011)."
+   },
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "quote",
+    "quote": "4) 李 他、第60回応用物理学会学術講演会28p-PA1-20."
+   }
+  ],
+  "基金": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "© 2013年 応用物理学会",
+    "how": "全页 11 块扫完：唯一的脚注块是 1)~4) 文献引注，页脚只有版权行与页码代码，无致谢段；无科研費/科学研究費/助成/課題番号/JSPS/KAKENHI/Grants-in-Aid 任一形态"
+   }
+  ],
+  "软件": [
+   {
+    "page": 0,
+    "uid": "u0_7",
+    "kind": "counter",
+    "quote": "【結果】図1に、",
+    "how": "全文仅 1 页：【試料作製】段只写 BN 反应管/管状炉/原料气体流量，【結果】段只写 XRD 测定与 2θ 峰位，全页无任何软件名（XRD 是仪器不是软件；R/SPSS/ImageJ/Excel 检索命中 0）"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 0,
+    "uid": "u0_9",
+    "kind": "counter",
+    "quote": "2) C. R. Dean et al, Nature Nanotech. 5, 722 (2010).",
+    "how": "全页扫完：无 PDB/NCBI/UniProt/GenBank/○○データベース/結晶構造データベース 等外部数据集或 accession；XRD 图谱为本文自测，图1 无数据来源标注"
+   }
+  ]
  },
  "notes": [
   "1 页讲演予稿集（第74回応用物理学会秋季学術講演会、2013秋 同志社大学）：题名/英文题名/和文署名/英文署名在 OCR 中切成 u0_2~u0_4 三块，分别取 title、title_en、authors/affiliations",
   "卷、期判 absent_in_source：予稿集只有会议届次「第74回」与会期「2013秋」，按规范届次不当卷；页眉 17p-P7-1 是讲演番号",
   "页脚「15-085」按予稿集印刷页码代码记入 pages_range（与同批 00063_jsapmeeting 记 12-204 的口径一致）；若按论文编号解读则应改判 absent，已在 how 留痕",
-  "摘要判 absent 而非 missing：予稿集体裁无要旨段，署名邮箱后直接【はじめに】；参考文献为脚注式 1)~4) 四条，正文引注形态亦为上标 1)~4)"
+  "摘要判 absent 而非 missing：予稿集体裁无要旨段，署名邮箱后直接【はじめに】；参考文献为脚注式 1)~4) 四条，正文引注形态亦为上标 1)~4)",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=第74回応用物理学会秋季学術講演会 講演予稿集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

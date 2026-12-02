@@ -14,10 +14,7 @@
   "Department of Occupational Therapy, Chang Gung University, Taoyuan, Taiwan",
   "Department of Rehabilitation Medicine, Taoyuan Armed Forces General Hospital, Taoyuan, Taiwan"
  ],
- "journal": {
-  "journal": null,
-  "journal_en": "Third Asian Pacific Conference on Biomechanics"
- },
+ "journal": null,
  "journal_en": null,
  "year": 2007,
  "volume": null,
@@ -89,7 +86,7 @@
   "标题": "present",
   "作者": "present",
   "机构": "present",
-  "期刊": "present",
+  "期刊": "absent_in_source",
   "出版年": "present",
   "卷": "absent_in_source",
   "期": "absent_in_source",
@@ -138,8 +135,9 @@
    {
     "page": 0,
     "uid": "u0_1",
-    "kind": "quote",
-    "quote": "Third Asian Pacific Conference on Biomechanics\n2007 Tokyo, JSME"
+    "kind": "counter",
+    "quote": "Third Asian Pacific Conference on Biomechanics",
+    "how": "全文 1 页 21 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
    }
   ],
   "出版年": [
@@ -281,6 +279,7 @@
   "英文稿：title 记英文原题，title_en 记 null；无摘要，摘要判 absent_in_source（正文自 Introduction 起，无 Abstract 段）",
   "卷/期判 absent_in_source：会议论文无卷期，页眉只有会议名与「2007 Tokyo, JSME」；页码 S116 的「S」是补页前缀，按规范 §3-8 直接记入 pages_range",
   "作者上标 OCR 为「H.S. Chang $^{13}$」（应为 $^{3}$），机构 3 家按脚注顺序取；Footscan/RSscan 为测量器材，未计入软件",
-  "2026-12-01 仲裁：期刊（present）p0:u0_1 页眉「Third Asian Pacific Conference on Biomechanics / 2007 Tokyo, JSME」（p0:u0_0「The Japan Society of Mechanical Engineers」）即该会议录的正式刊名，全文英文、无和文刊名，按 §3#4 记 "
+  "2026-12-01 仲裁：期刊（present）p0:u0_1 页眉「Third Asian Pacific Conference on Biomechanics / 2007 Tokyo, JSME」（p0:u0_0「The Japan Society of Mechanical Engineers」）即该会议录的正式刊名，全文英文、无和文刊名，按 §3#4 记 ",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值={'journal': None, 'journal_en': 'Third Asian Pacific Conference on Biomechanics'}）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

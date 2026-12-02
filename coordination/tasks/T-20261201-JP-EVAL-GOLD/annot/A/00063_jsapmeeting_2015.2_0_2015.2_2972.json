@@ -14,7 +14,7 @@
  "affiliations": [
   "産総研 太陽光発電研究センター"
  ],
- "journal": "応用物理学会秋季学術講演会 講演予稿集",
+ "journal": null,
  "journal_en": null,
  "year": 2015,
  "volume": null,
@@ -86,7 +86,7 @@
   "标题": "present",
   "作者": "present",
   "机构": "present",
-  "期刊": "present",
+  "期刊": "absent_in_source",
   "出版年": "present",
   "卷": "absent_in_source",
   "期": "absent_in_source",
@@ -135,8 +135,9 @@
    {
     "page": 0,
     "uid": "u0_1",
-    "kind": "quote",
-    "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)"
+    "kind": "counter",
+    "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)",
+    "how": "全文 1 页 9 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
    }
   ],
   "出版年": [
@@ -276,6 +277,7 @@
   "1 页讲演予稿集（第76回応用物理学会秋季学術講演会）：题名、英文题名、署名、所属、邮箱在 OCR 中并成一块 u0_3，按版面切分为 title/title_en/authors/affiliations；OCR 把化学式读成 LaTeX 碎片（\\mathbf{C u}_{2}…），值字段按页图还原为 Cu2ZnSnSe4 / Cu2SnSe3/ZnSe",
   "页内只有英文一段正文，无和文要旨，故 abstract 记 null、abstract_en 记该段；予稿集里同一段既是摘要又是正文，摘要与正文都判 present（正文证据另含图 1 图注块）",
   "卷、期判 absent_in_source：刊名行仅「第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)」，回次不是卷、予稿集无号；页眉 15a-2M-9 是讲演番号",
-  "页脚居中的「12-204」按予稿集印刷页码记入 pages_range（单页无范围，故不写 12-204-12-204）；若按论文编号解读则应改判 absent，此处已在反证 how 中留痕；另：参考文献 [3] 的页码在页图上为 042301，OCR 块 u0_6 漏掉末位读作 04230，值字段按页图记 042301，evidence quote 只能取 OCR 原文片段"
+  "页脚居中的「12-204」按予稿集印刷页码记入 pages_range（单页无范围，故不写 12-204-12-204）；若按论文编号解读则应改判 absent，此处已在反证 how 中留痕；另：参考文献 [3] 的页码在页图上为 042301，OCR 块 u0_6 漏掉末位读作 04230，值字段按页图记 042301，evidence quote 只能取 OCR 原文片段",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=応用物理学会秋季学術講演会 講演予稿集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }

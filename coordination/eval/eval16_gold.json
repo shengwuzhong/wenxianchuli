@@ -4,7 +4,7 @@
  "pool_size": 1990,
  "sampled": 703,
  "annotated": 295,
- "generated_at": "2026-12-01T15:06:12",
+ "generated_at": "2026-12-02T09:07:47",
  "docs": [
   {
    "doc": "00005_jjsrt_46_4_46_400",
@@ -1605,7 +1605,7 @@
     "京都大学",
     "松江高専"
    ],
-   "journal": "第 51 回自動制御連合講演会",
+   "journal": null,
    "journal_en": null,
    "year": 2008,
    "volume": "51",
@@ -1777,7 +1777,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "present",
     "期": "absent_in_source",
@@ -1838,8 +1838,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "第 51 回自動制御連合講演会2008 年 11 月 22 日，11 月 23 日 山形大学工学部"
+      "kind": "counter",
+      "quote": "第 51 回自動制御連合講演会2008 年 11 月 22 日，11 月 23 日 山形大学工学部",
+      "how": "全文 4 页 51 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -1990,11 +1991,12 @@
     "标题区 p0:u0_2 和文题名与 p0:u0_4 英文题名各记一条；p0:u0_1 的「422」是页眉处的论文序号，未当页码",
     "作者区 ○/∗ 是发表者标记、括号内为机构简称，已剥除；姓名原文为「沢口義人」「古谷栄光」「荒木光彦」",
     "摘要只有英文 Abstract（p0:u0_6），无和文要旨；关键词亦只有英文 Key Words 一行",
-    "数据集判 present：p1:u1_10 明确写「Internet 上で公開されている生体信号データベース PhysioBank」并给出 4 个 sc4??2e0 识别符，p1:u1_15 脚注给出 physionet 的 sleep-edf URL"
+    "数据集判 present：p1:u1_10 明确写「Internet 上で公開されている生体信号データベース PhysioBank」并给出 4 个 sc4??2e0 识别符，p1:u1_15 脚注给出 physionet 的 sleep-edf URL",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=第 51 回自動制御連合講演会）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "脳波解析への部分空間同定法の適用—睡眠診断支援システムの実現を目指して—",
    "title_en_normalized": "Electroencephalogram analysis using subspace identification — Towards a computer-aided system for sleep diagnosis —",
-   "journal_normalized": "第 51 回自動制御連合講演会",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "810-813",
    "abstract_normalized": null,
@@ -3492,7 +3494,7 @@
    "affiliations": [
     "オークマ株式会社"
    ],
-   "journal": "2007年度精密工学会春季大会学術講演会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2007,
    "volume": null,
@@ -3564,7 +3566,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -3625,14 +3627,9 @@
      {
       "page": 0,
       "uid": "u0_16",
-      "kind": "quote",
-      "quote": "2007年度精密工学会春季大会学術講演会講演論文集"
-     },
-     {
-      "page": 1,
-      "uid": "u1_17",
-      "kind": "quote",
-      "quote": "2007年度精密工学会春季大会学術講演会講演論文集"
+      "kind": "counter",
+      "quote": "2007年度精密工学会春季大会学術講演会講演論文集",
+      "how": "全文 2 页 44 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -3773,11 +3770,12 @@
     "卷/期均判 absent_in_source：講演論文集按年度发行，全文只有年度名义刊名与论文番号，没有任何 Vol./No./号 形态",
     "题名、作者、机构同处 p0:u0_1/u0_2：和文题「テーブルチルト型 5 軸機によるテーパコーン加工精度」、英文题紧接；作者行「オークマ株式会社 ○松下哲也」中 ○ 是发表者标记，机构即「オークマ株式会社」/Okuma Corporation",
     "摘要只有英文（p0:u0_3，无 Abstract 标签，紧接作者行之后），无和文要旨，故 abstract 记 null；关键词全篇无标记，判 absent_in_source",
-    "文中 OCR 混入 p0:u0_18「1. 绪言」与 p0:u0_4「1. 緒言」两个标题块（简繁异写），文献区亦有「参考文献」+1)~3) 分块，均按同一处内容处理"
+    "文中 OCR 混入 p0:u0_18「1. 绪言」与 p0:u0_4「1. 緒言」两个标题块（简繁异写），文献区亦有「参考文献」+1)~3) 分块，均按同一处内容处理",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2007年度精密工学会春季大会学術講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "テーブルチルト型 5 軸機によるテーパコーン加工精度",
    "title_en_normalized": "The Accuracy of Cone Frustum Machined by 5-axis Machining Center with Tilting Table",
-   "journal_normalized": "2007年度精密工学会春季大会学術講演会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "187-188",
    "abstract_normalized": null,
@@ -6888,7 +6886,7 @@
     "東工大院（Graduate Course of Tokyo Institute of Technology）",
     "東工大（Tokyo Institute of Technology）"
    ],
-   "journal": "日本機械学会 IIP2001 情報・知能・精密機器部門講演会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2001,
    "volume": null,
@@ -6928,7 +6926,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -6983,8 +6981,9 @@
      {
       "page": 0,
       "uid": "u0_12",
-      "kind": "quote",
-      "quote": "日本機械学会〔No.01-8〕IIP2001 情報・知能・精密機器部門講演会講演論文集〔'01.3.26,27,東京〕"
+      "kind": "counter",
+      "quote": "日本機械学会〔No.01-8〕IIP2001 情報・知能・精密機器部門講演会講演論文集〔'01.3.26,27,東京〕",
+      "how": "全文 6 页 97 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -7112,11 +7111,12 @@
     "著者行 «○非 高橋 有亮 (東工大院), 正 山浦 弘 (東工大)…» 中 ○・非・正 是発表種別/会員資格记号，已剥离；括号内为所属略称，机构按 東工大院・東工大 记 2 条并用英文并列行补全",
     "出版年取 «'01.3.26,27» 与 «IIP2001» 的 2001(元号不适用)；«No.01-8» 是年度+通番的論文集番号，故 卷・期 均按结构反证判 absent_in_source，notes 备案以便仲裁",
     "本文只有英文摘要(首页 u0_3)与英文 Key Words，和文側直接是 «1. 緒言» 正文，故 abstract 记 null、abstract_en 有值；关键词取英文行 4 条",
-    "参考文献只有 1 条(Johnson の Contact Mechanics 教科書)，正文 p2:u2_1 以 «[1]» 引用，数量少但确为文献表体裁，判 present"
+    "参考文献只有 1 条(Johnson の Contact Mechanics 教科書)，正文 p2:u2_1 以 «[1]» 引用，数量少但确为文献表体裁，判 present",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会 IIP2001 情報・知能・精密機器部門講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "柔軟媒体搬送用ゴム挟持ローラのマイクロメカニクス解析",
    "title_en_normalized": "Micro-mechanics Analysis of Metal-Rubber Rollers for Web Feeding",
-   "journal_normalized": "日本機械学会 IIP2001 情報・知能・精密機器部門講演会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "169-174",
    "abstract_normalized": null,
@@ -7945,7 +7945,7 @@
    "affiliations": [
     "産総研 太陽光発電研究センター"
    ],
-   "journal": "応用物理学会秋季学術講演会 講演予稿集",
+   "journal": null,
    "journal_en": null,
    "year": 2015,
    "volume": null,
@@ -8017,7 +8017,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -8066,8 +8066,9 @@
      {
       "page": 0,
       "uid": "u0_1",
-      "kind": "quote",
-      "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)"
+      "kind": "counter",
+      "quote": "第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)",
+      "how": "全文 1 页 9 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -8207,11 +8208,12 @@
     "1 页讲演予稿集（第76回応用物理学会秋季学術講演会）：题名、英文题名、署名、所属、邮箱在 OCR 中并成一块 u0_3，按版面切分为 title/title_en/authors/affiliations；OCR 把化学式读成 LaTeX 碎片（\\mathbf{C u}_{2}…），值字段按页图还原为 Cu2ZnSnSe4 / Cu2SnSe3/ZnSe",
     "页内只有英文一段正文，无和文要旨，故 abstract 记 null、abstract_en 记该段；予稿集里同一段既是摘要又是正文，摘要与正文都判 present（正文证据另含图 1 图注块）",
     "卷、期判 absent_in_source：刊名行仅「第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)」，回次不是卷、予稿集无号；页眉 15a-2M-9 是讲演番号",
-    "页脚居中的「12-204」按予稿集印刷页码记入 pages_range（单页无范围，故不写 12-204-12-204）；若按论文编号解读则应改判 absent，此处已在反证 how 中留痕；另：参考文献 [3] 的页码在页图上为 042301，OCR 块 u0_6 漏掉末位读作 04230，值字段按页图记 042301，evidence quote 只能取 OCR 原文片段"
+    "页脚居中的「12-204」按予稿集印刷页码记入 pages_range（单页无范围，故不写 12-204-12-204）；若按论文编号解读则应改判 absent，此处已在反证 how 中留痕；另：参考文献 [3] 的页码在页图上为 042301，OCR 块 u0_6 漏掉末位读作 04230，值字段按页图记 042301，evidence quote 只能取 OCR 原文片段",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=応用物理学会秋季学術講演会 講演予稿集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "バイレイヤー法による CZTSe 太陽電池",
    "title_en_normalized": "Cu2ZnSnSe4 thin-film solar cells fabricated using Cu2SnSe3/ZnSe bilayers",
-   "journal_normalized": "応用物理学会秋季学術講演会 講演予稿集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "12-204",
    "abstract_normalized": null,
@@ -11650,7 +11652,7 @@
     "関西大学",
     "レフライト"
    ],
-   "journal": "日本機械学会 2007年度年次大会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2007,
    "volume": null,
@@ -11720,7 +11722,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -11781,8 +11783,9 @@
      {
       "page": 0,
       "uid": "u0_16",
-      "kind": "quote",
-      "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕"
+      "kind": "counter",
+      "quote": "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕 Electro-abrasive Polishing by utilizing Conductive Lapping Tape",
+      "how": "全文 2 页 41 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -11929,11 +11932,12 @@
     "頁番号は本文頁の {Page-number} が 223（p0）と 224（p1）で連続するため pages_range を 223-224 とした",
     "要旨は英語のみ（u0_4 末尾）。和文抄録は無いので abstract=null、abstract_en に英文を入れて presence は「摘要」で present",
     "巻・期は「第N巻／Vol.N／No.N」の形態が無いため absent_in_source。「(4)」は分冊番号、「No.07-1」は講演会番号で、どちらも巻期ではないと判断",
-    "参考文献は p1 で 1),2) が本文（u1_14/u1_15）、3) が結言の後に回り込んで出力（u1_18）。見出し「6. 参考文献」の下の3条で全部"
+    "参考文献は p1 で 1),2) が本文（u1_14/u1_15）、3) が結言の後に回り込んで出力（u1_18）。見出し「6. 参考文献」の下の3条で全部",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会 2007年度年次大会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "導電性ラッピングテープによる電解砥粒研磨",
    "title_en_normalized": "Electro-abrasive Polishing by utilizing Conductive Lapping Tape",
-   "journal_normalized": "日本機械学会 2007年度年次大会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "223-224",
    "abstract_normalized": null,
@@ -12260,8 +12264,8 @@
    "affiliations": [
     "早大理工"
    ],
-   "journal": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
-   "journal_en": "SCEJ 39th Autumn Meeting",
+   "journal": null,
+   "journal_en": null,
    "year": 2007,
    "volume": null,
    "issue": null,
@@ -12279,7 +12283,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -12322,8 +12326,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)"
+      "kind": "counter",
+      "quote": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
+      "how": "全文 1 页 23 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -12443,12 +12448,13 @@
     "化学工学会第39回秋季大会（札幌, 2007）の 1 頁講演要旨。書誌は頁ヘッダ「SCEJ 39th Autumn Meeting (Sapporo, 2007)」と講演番号「30F076」のみ",
     "紙面に頁番号が印刷されておらず（頁画像で確認）、巻・号・頁はいずれも absent_in_source。「39th」は大会回次なので巻に充てない",
     "要旨集の 1 頁目は「1. 緒言」から始まり抄録欄が無いため、要旨＝absent_in_source（規範の「正文首段を摘要としない」に従う）。キーワード欄も無い",
-    "本文中に文献引用が一切無く、文末も「4. 結言」で終わるため引文句・参考文献ともに absent_in_source。OCR は数式・図中文字で崩れているが本文は読める"
+    "本文中に文献引用が一切無く、文末も「4. 結言」で終わるため引文句・参考文献ともに absent_in_source。OCR は数式・図中文字で崩れているが本文は読める",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=SCEJ 39th Autumn Meeting (Sapporo, 2007)）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "電気化学反応による抗原抗体複合体の新規解離法の開発",
    "title_en_normalized": null,
-   "journal_normalized": "SCEJ 39th Autumn Meeting (Sapporo, 2007)",
-   "journal_en_normalized": "SCEJ 39th Autumn Meeting",
+   "journal_normalized": null,
+   "journal_en_normalized": null,
    "pages_range_normalized": null,
    "abstract_normalized": null,
    "abstract_en_normalized": null,
@@ -12486,7 +12492,7 @@
     "九州大院・工学府",
     "九州大・工学研究院"
    ],
-   "journal": "第66回理論応用力学講演会",
+   "journal": null,
    "journal_en": null,
    "year": null,
    "volume": null,
@@ -12539,7 +12545,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "absent_in_source",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -12594,14 +12600,9 @@
      {
       "page": 0,
       "uid": "u0_1",
-      "kind": "quote",
-      "quote": "第66回理論応用力学講演会"
-     },
-     {
-      "page": 1,
-      "uid": "u1_17",
-      "kind": "quote",
-      "quote": "© 第66回理論応用力学講演会"
+      "kind": "counter",
+      "quote": "第66回理論応用力学講演会",
+      "how": "全文 2 页 45 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -12737,11 +12738,12 @@
     "頁フッタの {Page-number} として OCR が拾ったのは「C」「©」の記号で数字ではなく、実際の頁番号は紙面に無い。よって页码は absent_in_source",
     "要旨は見出し無しの英文 1 段落（著者行直後・u0_3）で、これが抄録に相当するため presence は「摘要」= present・abstract_en に記録。和文要旨は無い",
     "謝辞に「本研究は JSPS 科研費 JP20K04351 の助成を受けたものです」と課題番号付きの明示があり、基金=present",
-    "参考文献は 2 条のみ（u1_15 に 1)2) がまとまって出力）。引文句は上付き <sup>1)</sup>/<sup>2)</sup> の 2 箇所"
+    "参考文献は 2 条のみ（u1_15 に 1)2) がまとまって出力）。引文句は上付き <sup>1)</sup>/<sup>2)</sup> の 2 箇所",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=第66回理論応用力学講演会）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "機械的逆位相信号を用いた超音波異常診断の高感度化",
    "title_en_normalized": "Sensitivity Improvement of the Ultrasound Diagnosis Using the Mechanical Antiphase Pulse",
-   "journal_normalized": "第66回理論応用力学講演会",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": null,
    "abstract_normalized": null,
@@ -13940,8 +13942,8 @@
     "滋賀県立大",
     "滋賀県立大"
    ],
-   "journal": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
-   "journal_en": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
+   "journal": null,
+   "journal_en": null,
    "year": 2016,
    "volume": null,
    "issue": null,
@@ -13998,7 +14000,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -14053,8 +14055,9 @@
      {
       "page": 0,
       "uid": "u0_11",
-      "kind": "quote",
-      "quote": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016"
+      "kind": "counter",
+      "quote": "No. 16–2 Proceedings of the 2016 JSME Conference on Robotics and Mechatronics, Yokohama, Japan, June 8–11, 2016",
+      "how": "全文 4 页 47 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -14194,12 +14197,13 @@
     "巻・期は「Vol./第N巻/第N号」の形態が無く absent_in_source。「No. 16–2」は講演会番号、「2A2-03a5」は論文番号として扱った",
     "要旨は英文のみ（u0_3、著者行直後）で和文抄録は無い。よって abstract=null・abstract_en に英文を記録し、presence は「摘要」で present",
     "データセットは緒言の「内閣府の調査によると…約七千人いる[1]」で、文献[1] 平成25年版障害者白書の統計を根拠として引いている。統計調査の利用とみて present とした（分析用データではなく背景統計である点は notes に残す）",
-    "ソフトは absent_in_source（トラッキング処理は手法名のみ）。謝辞・助成金が無く基金も absent_in_source"
+    "ソフトは absent_in_source（トラッキング処理は手法名のみ）。謝辞・助成金が無く基金も absent_in_source",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=Proceedings of the 2016 JSME Conference on Robotics and Mechatronics）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "踏み出し動作を支援する 空気圧システムを搭載した障がい児用歩行器の開発",
    "title_en_normalized": "Development of the walker for children with disabilities equipped with a pneumatic system supporting the step forward behavior",
-   "journal_normalized": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
-   "journal_en_normalized": "Proceedings of the 2016 JSME Conference on Robotics and Mechatronics",
+   "journal_normalized": null,
+   "journal_en_normalized": null,
    "pages_range_normalized": "2A2-03a5(1)-(4)",
    "abstract_normalized": null,
    "abstract_en_normalized": "Some children have a walking disability. Autonomous movement is essential to daily life, so the walking function recovery is desired. However some children with walking disabilities can't rehabilitation of walking for some reasons. For example, it can be difficult keeping the standing posture, or the muscle in the joints gets stiff. In this research, by the construction of a new soft actuator proposal and system for low energy source, we developed the anywhere available walker for children with disabilities equipped with a pneumatic system supporting the step forward behavior.",
@@ -14260,7 +14264,7 @@
     "兵庫県立大学産学連携センター"
    ],
    "journal": null,
-   "journal_en": "The Physical Society of Japan (JPS)",
+   "journal_en": null,
    "year": null,
    "volume": null,
    "issue": null,
@@ -14293,7 +14297,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "unknown",
     "卷": "unknown",
     "期": "unknown",
@@ -14348,8 +14352,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "The Physical Society of Japan (JPS)"
+      "kind": "counter",
+      "quote": "The Physical Society of Japan (JPS)",
+      "how": "全文 1 页 21 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
      }
     ],
     "出版年": [],
@@ -14445,12 +14450,13 @@
     "所属行 7 个机构(けいはんなKFPT/リガク/京大化研/物質・材料研究機構/理学電機工業/同志社大工/兵庫県立大学産学連携センター)取和文行；英文行只列到 Doshisha/University of Hyogo 且 Rigaku 重复两次(^A 与 ^D 同位)，属 OCR 串行，未据此增删机构；柘尾 達紀 无上标，按首位机构 KFPT 归属",
     "期刊・出版年・巻・期 四类按结构反证判 absent_in_source：講演概要集抽印页页眉只有学会名、页脚只有页码 176 与 NII 标记，无誌名/巻号/年次行，不据文件名(jpsgaiyo_62.2.2/176)回填 2007/62/2",
     "摘要取 u0_3 末段的研究背景段(一般に蛍光X線…)，正文取 «今回我々は…» 之后的研制与评价两段；本篇无引文标记、无文献表，与同页 22pRG-2 的 «Reference:» 行不混记",
-    "2026-12-01 仲裁：参考文献（present）p0:u0_18 逐字「Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)」——单页予稿也印了文献行，B 逐字命中；A 的 absent 与原文文字直接冲突。"
+    "2026-12-01 仲裁：参考文献（present）p0:u0_18 逐字「Reference: Y. Kurita and T. Morinari, arXiv:0704.1096 (cond-mat.other)」——单页予稿也印了文献行，B 逐字命中；A 的 absent 与原文文字直接冲突。",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值={'journal': None, 'journal_en': 'The Physical Society of Japan (JPS)'}）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "高分解能用 X 線スペクトル分光装置の開発とその評価",
    "title_en_normalized": "Development and Evaluation of a High Resolution x-ray Spectrometer",
    "journal_normalized": null,
-   "journal_en_normalized": "The Physical Society of Japan (JPS)",
+   "journal_en_normalized": null,
    "pages_range_normalized": "176",
    "abstract_normalized": "一般に蛍光 X 線スペクトルにあらわれる化学状態の影響(化学シフトや半値幅など)や微細構造を観測するためには高い分解能を持った分光系が必要である。そのため、一結晶分光器では十分な分解能を実現することは容易ではなく、二結晶分光器のような高い分解能を持つ分光器が用いられることが多い。実際に二結晶分光器を用いることにより多くの化学シフトや微細構造が観測可能である。しかし、化学結合効果や微細構造の中にはより高い分解能での測定を必要とする場合もあり、少しでも分解能の高い分光器を開発することは重要な意義を持つ。",
    "abstract_en_normalized": null,
@@ -22289,7 +22295,7 @@
    "affiliations": [
     "(地独) 東京都立産業技術研究センター"
    ],
-   "journal": "2025年度精密工学会春季大会学術講演会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2025,
    "volume": null,
@@ -22326,7 +22332,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -22381,14 +22387,9 @@
      {
       "page": 0,
       "uid": "u0_16",
-      "kind": "quote",
-      "quote": "2025年度精密工学会春季大会学術講演会講演論文集"
-     },
-     {
-      "page": 1,
-      "uid": "u1_20",
-      "kind": "quote",
-      "quote": "2025年度精密工学会春季大会学術講演会講演論文集"
+      "kind": "counter",
+      "quote": "2025年度精密工学会春季大会学術講演会講演論文集",
+      "how": "全文 2 页 40 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -22524,11 +22525,12 @@
     "页码是破折号包页码形态（页脚「-15-」「-16-」），按规范去破折号记 15-16；页眉的「A28」是讲演番号、不是页码也不是期号",
     "刊名取页脚全称「2025年度精密工学会春季大会学術講演会講演論文集」（两页页脚一致），该论文集无英文刊名印刷，journal_en 记 null",
     "卷·期 判 absent_in_source 用类型反证（讲演论文集按大会届次成册，不分巻号；页内也无 Vol./No. 标记），与 00182 那种「整页无任何书目印刷」只能判 unknown 的情形区分开",
-    "软件 SolidWorks 出自「3DCAD (SolidWorks) によってスリーブのモデルリングを行い」，属研究流程中明确使用的软件（非统计分析），与 00182 的 Unity/Cluster 同口径判 present"
+    "软件 SolidWorks 出自「3DCAD (SolidWorks) によってスリーブのモデルリングを行い」，属研究流程中明确使用的软件（非统计分析），与 00182 的 Unity/Cluster 同口径判 present",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2025年度精密工学会春季大会学術講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "CFRTP を用いたアルミニウム/CFRP 接合法の検討",
    "title_en_normalized": "Study on blind rivet made of CFRTP",
-   "journal_normalized": "2025年度精密工学会春季大会学術講演会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "15-16",
    "abstract_normalized": null,
@@ -28780,7 +28782,7 @@
     "長崎大学大学院",
     "すずき矯正歯科"
    ],
-   "journal": "3次元画像コンファレンス2004",
+   "journal": null,
    "journal_en": null,
    "year": 2004,
    "volume": null,
@@ -28859,7 +28861,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "unknown",
     "期": "unknown",
@@ -28914,14 +28916,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "3次元画像コンファレンス2004"
-     },
-     {
-      "page": 2,
-      "uid": "u2_0",
-      "kind": "quote",
-      "quote": "3次元画像コンファレンス2004"
+      "kind": "counter",
+      "quote": "3次元画像コンファレンス2004",
+      "how": "全文 4 页 54 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -29042,11 +29039,12 @@
     "机构 3 个：長崎大学工学部（†）、長崎大学大学院（‡）、すずき矯正歯科（*）；p0:u0_11 的「〒852-8521 長崎市文教町 1-14」是地址不是机构名，未计入",
     "摘要只有英文 abstract（u0_3），无日文要旨段，故 abstract=null、abstract_en 取全文；关键词为英文 Keywords 行「三次元 CG, 矯正歯科, インタ-フェ-ス」，按逗号拆 3 条（OCR 连字符形态照原样）",
     "软件判 present 但注明：p2:u2_6 明列「使用言語は c 言語，ライブラリは OpenGL」，属自研系统的实现语言/图形库而非统计分析软件；按「明确出现并在研究中使用」记 present，若评审只收统计分析软件可改判 absent",
-    "数据集判 present：p0:u0_10 明写「使用した三次元顔データは，[3] のフリーの顔座標データ」，是本文实验实际使用的数据（5585 顶点），非「データ」单独出现"
+    "数据集判 present：p0:u0_10 明写「使用した三次元顔データは，[3] のフリーの顔座標データ」，是本文实验实际使用的数据（5585 顶点），非「データ」单独出现",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=3次元画像コンファレンス2004）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "歯科矯正における横顔輪郭線と三次元顔データの連動",
    "title_en_normalized": "Linkage of Profile Outline and 3-dimensional Face Data for Orthodontic Care",
-   "journal_normalized": "3次元画像コンファレンス2004",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "181-184",
    "abstract_normalized": null,
@@ -38515,7 +38513,7 @@
     "（株）日立製作所（中央研究所 / ビジネスソリューション事業部 / 流通システム事業部）"
    ],
    "journal": null,
-   "journal_en": "The 17th Annual Conference of the Japanese Society for Artificial Intelligence",
+   "journal_en": null,
    "year": 2003,
    "volume": null,
    "issue": null,
@@ -38633,7 +38631,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -38688,8 +38686,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "The 17th Annual Conference of the Japanese Society for Artificial Intelligence, 2003"
+      "kind": "counter",
+      "quote": "The 17th Annual Conference of the Japanese Society for Artificial Intelligence, 2003",
+      "how": "全文 2 页 45 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -38824,12 +38823,13 @@
     "页码范围取两页印刷页码 {Page-number} 1 与 2（p0、p1），论文番号 2C2-02 不是页码",
     "作者上标 ^{1}/^{*2}/^{3} 是機構序号（日立製作所 中央研究所/ビジネスソリューション事業部/流通システム事業部），剥离后姓名记 3 人；3 人同属一机构，合并为一条，分隔符沿用英文机构行的「/」",
     "英文要旨段（u0_5）无 Abstract 标题、无日文要旨，故 abstract=null、abstract_en 非空；全文 0 处关键词标记，关键词判 absent_in_source",
-    "基金取 u1_17 星号脚注的「通信・放送機構…委託研究」（无课题编号，按规范仍算基金）"
+    "基金取 u1_17 星号脚注的「通信・放送機構…委託研究」（无课题编号，按规范仍算基金）",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=The 17th Annual Conference of the Japanese Society for Artificial Intelligence）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "音声対話型コミュニケーション放送システムの開発",
    "title_en_normalized": "Development of Interactive Multimodal Broadcast System",
    "journal_normalized": null,
-   "journal_en_normalized": "The 17th Annual Conference of the Japanese Society for Artificial Intelligence",
+   "journal_en_normalized": null,
    "pages_range_normalized": "1-2",
    "abstract_normalized": null,
    "abstract_en_normalized": "Terrestrial digital broadcasting systems enable us communicate interactively with a remote controller using BML (Broadcast Markup Language). We developed an architecture which enable us communicate interactively by speech dialog to realize the information barrier-free environment especially for people with disabilities. We also demonstrated effectiveness of our architecture in practice.",
@@ -40893,7 +40893,7 @@
    "affiliations": [
     "三菱重工業長崎研究所"
    ],
-   "journal": "日本機械学会 第2回機素潤滑設計部門講演会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2002,
    "volume": null,
@@ -40974,7 +40974,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "present",
@@ -41017,8 +41017,9 @@
      {
       "page": 0,
       "uid": "u0_19",
-      "kind": "quote",
-      "quote": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕"
+      "kind": "counter",
+      "quote": "日本機械学会 〔No.02-12〕 第2回機素潤滑設計部門講演会講演論文集 〔'02-4-22,23,長崎市〕",
+      "how": "全文 2 页 47 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -41156,11 +41157,12 @@
     "首页题头「223」为講演論文集内的论文番号，已从标题值中剥出，仅留在 evidence quote 里",
     "期刊名取首页脚注的「日本機械学会〔No.02-12〕第2回機素潤滑設計部門講演会講演論文集」；〔No.02-12〕按规范「No.N 记在期」处理为 issue，此文无卷号",
     "页码由两页的 Page-number 块 237 / 238 连读为 237-238；摘要只有英文一段（u0_4~u0_6 三块连排），故 abstract 记 null、abstract_en 记全文，presence 按「摘要」合并判 present",
-    "参考文献仅 4 条（[1][2] 在 u1_13，[3][4] 在 u1_15），OCR 未重复输出"
+    "参考文献仅 4 条（[1][2] 在 u1_13，[3][4] 在 u1_15），OCR 未重复输出",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会 第2回機素潤滑設計部門講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "多目的関数最適化による歯車諸元決定方法の研究",
    "title_en_normalized": "Study on multi-objective optimising design method for transmission system",
-   "journal_normalized": "日本機械学会 第2回機素潤滑設計部門講演会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "237-238",
    "abstract_normalized": null,
@@ -41918,7 +41920,7 @@
    "affiliations": [
     "産業技術総合研究所（産総研）"
    ],
-   "journal": "日本機械学会熱工学コンファレンス 2005 講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2005,
    "volume": null,
@@ -41957,7 +41959,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "present",
@@ -42000,8 +42002,9 @@
      {
       "page": 0,
       "uid": "u0_1",
-      "kind": "quote",
-      "quote": "No. 05-17 日本機械学会熱工学コンファレンス 2005 講演論文集 [2005. 11. 05-06, 岐阜]"
+      "kind": "counter",
+      "quote": "No. 05-17 日本機械学会熱工学コンファレンス 2005 講演論文集 [2005. 11. 05-06, 岐阜]",
+      "how": "全文 2 页 33 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -42127,11 +42130,12 @@
     "2 页講演論文（熱工学コンファレンス 2005，論文番号 B121），无卷；〔No. 05-17〕按规范「No.N 记在期」处理为 issue",
     "作者行 OCR 前置「非 ○」为会員区分与主讲标记（非会員/○印），非姓名，已剥离；机构取同行括号「（産総研）」并按英文行回填全称",
     "日英双题同处 u0_3：和文进 title，英文「A diesel particulate filter with heat recovery function」进 title_en",
-    "摘要只有英文一段（u0_4 末段），故 abstract 记 null、abstract_en 记该段；参考文献仅 1 条（特開 2000-189757）"
+    "摘要只有英文一段（u0_4 末段），故 abstract 记 null、abstract_en 记该段；参考文献仅 1 条（特開 2000-189757）",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会熱工学コンファレンス 2005 講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "熱回収機能を有するディーゼルパティキュレートフィルター",
    "title_en_normalized": "A diesel particulate filter with heat recovery function",
-   "journal_normalized": "日本機械学会熱工学コンファレンス 2005 講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "53-54",
    "abstract_normalized": null,
@@ -42176,7 +42180,7 @@
    "affiliations": [
     "岡山大学"
    ],
-   "journal": "Japan Society of Personality Psychology",
+   "journal": null,
    "journal_en": null,
    "year": null,
    "volume": null,
@@ -42230,7 +42234,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "absent_in_source",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -42273,8 +42277,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "Japan Society of Personality Psychology"
+      "kind": "counter",
+      "quote": "Japan Society of Personality Psychology",
+      "how": "全文 1 页 24 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
      }
     ],
     "出版年": [
@@ -42409,11 +42414,12 @@
     "单页ポスター要旨（页脚 - 132 -，页眉 P2-28），除团体英文名 Japan Society of Personality Psychology 外无刊名/大会名/年次，期刊值照页眉原文记团体名，年/卷/期按结构反证判 absent_in_source",
     "题名下有副題「—患者を取り巻く周囲の他者との相互作用からの検討—」，属题名从属行，未并入 title 值，仅在此说明",
     "作者 OCR 前缀「○」为発表者标记，已剥离；所属行「日本学術振興会特別研究員・岡山大学」中前者为身分、后者为机构，affiliations 只记岡山大学",
-    "引文为著者-年式（中島(2006)、大生・中島，2007），无上标编号；引用文献仅 2 条"
+    "引文为著者-年式（中島(2006)、大生・中島，2007），无上标编号；引用文献仅 2 条",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=Japan Society of Personality Psychology）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "難病患者を対象とした IQOL 調査",
    "title_en_normalized": null,
-   "journal_normalized": "Japan Society of Personality Psychology",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "132",
    "abstract_normalized": null,
@@ -42459,7 +42465,7 @@
     "電通大情報理工",
     "理研 BSID"
    ],
-   "journal": "The Physical Society of Japan (JPS)",
+   "journal": null,
    "journal_en": null,
    "year": null,
    "volume": null,
@@ -42478,7 +42484,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "absent_in_source",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -42527,8 +42533,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "The Physical Society of Japan (JPS)"
+      "kind": "counter",
+      "quote": "The Physical Society of Japan (JPS)",
+      "how": "全文 1 页 27 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
      }
     ],
     "出版年": [
@@ -42654,11 +42661,12 @@
     "multi_abstract（1 頁 3 篇講演概要，28pAR-10/11/12），按尾码取第 2 篇：版面上左栏顶 28pAR-10、右栏顶 28pAR-11、左栏底 28pAR-12，第 2 篇即右栏的 28pAR-11（中西（大野）ほか）",
     "日本物理学会講演概要集の 1 頁予稿不印刊名全称、卷号、年次，页面只有团体英文名 The Physical Society of Japan (JPS)、講演番号与页码 336；期刊值照页眉记，年/卷/期因页内确无表記判 absent_in_source",
     "作者、所属分日英两套（u0_2 和文 + u0_25 英文），affiliations 按和文原样记 4 个标记 A~D，不翻译缩写（東大院新領域/学振/電通大情報理工/理研 BSID）",
-    "本条正文无引文标记（[n] 与 ^{n} 均无）、无参考文献表；页内唯一 [1] M. Inoue et al. JPSJ 72, 4, 2003 属左栏 28pAR-10，不能计入本篇"
+    "本条正文无引文标记（[n] 与 ^{n} 均无）、无参考文献表；页内唯一 [1] M. Inoue et al. JPSJ 72, 4, 2003 属左栏 28pAR-10，不能计入本篇",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=The Physical Society of Japan (JPS)）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "2 次元マルコフ確率場のハイパーパラメータ分布推定",
    "title_en_normalized": "Distribution estimation of hyperparameters in two-dimensional Markov random field",
-   "journal_normalized": "The Physical Society of Japan (JPS)",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "336",
    "abstract_normalized": null,
@@ -46885,7 +46893,7 @@
     "神戸学院大学",
     "中部大学"
    ],
-   "journal": "日心第73回大会",
+   "journal": null,
    "journal_en": null,
    "year": 2009,
    "volume": null,
@@ -46904,7 +46912,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -46965,8 +46973,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "日心第73回大会 (2009)"
+      "kind": "counter",
+      "quote": "日心第73回大会 (2009)",
+      "how": "全文 1 页 5 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -47092,11 +47101,12 @@
     "期刊取页眉印出的「日心第73回大会 (2009)」：本页未印正式刊名（如「日本心理学会大会発表論文集」），按规范中「Proceedings of the Annual Meeting … 视为正式刊名」的同类处理记大会名；journal_en 无原文，记 null",
     "卷/期：第73回是大会回次、「第3日 9月28日」是日程，都不是巻号，故均判 absent_in_source；若评估口径把大会回次当卷，则 volume 应为字符串 \"73\"（本文件未擅改，见 evidence.卷 的 how）",
     "作者取役割表中的企画者・司会者・話題提供者并去重（有光 興記 兼任企画/司会/話題提供，只记 1 次）；小塩 真司 的役割是「指定討論者」(discussant)，未计入 authors；机构按表中各人所属去重记 4 所（駒澤大学/浜松医科大学/神戸学院大学/中部大学）",
-    "本页无独立本文段，「概 要」段即全部叙述文字，故 摘要 与 正文 同源（正文的 body_excerpt 只截首两句，说明该段同时充当本文），未另编内容"
+    "本页无独立本文段，「概 要」段即全部叙述文字，故 摘要 与 正文 同源（正文的 body_excerpt 只截首两句，说明该段同时充当本文），未另编内容",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日心第73回大会）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "対人関係で生じる感情の諸問題-新たな視点からの検討-",
    "title_en_normalized": null,
-   "journal_normalized": "日心第73回大会",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": null,
    "abstract_normalized": "対人関係で生じる感情については、怒り、恥、罪悪感などが注目され、近年盛んに研究が行われるようになった。しかし、青年期の対人関係のあり方と抑うつなどの感情の問題について、その関係性や対応策が明らかにされているとは必ずしも言えないだろう。そこで、本ワークショップでは、特に対人関係のあり方と感情の関係に着目した最新の研究から、対人関係で生じる感情の諸問題について検討したい。話題提供としては、友人関係のあり方と葛藤方略、孤独感、罪悪感との関連(本田氏)、表面的謝罪行動の背景にある隠れた動機づけとして、他者への迎合と罪悪感が存在すること(大西氏)、抑うつの病前パーソナリティとしての役割過剰同一化に関する研究とそこから示唆される早期予防策について(井上氏)、友人関係と誇り、思いやりの関係(有光)を考えている。さらに、青年心理学を専門とされる小塩氏に指定討論をいただき、フロアも交えて議論したい。",
@@ -58606,7 +58616,7 @@
     "工学院大",
     "東京高専 専攻科"
    ],
-   "journal": "日本機械学会 2009 年度年次大会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2009,
    "volume": null,
@@ -58686,7 +58696,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "present",
@@ -58747,8 +58757,9 @@
      {
       "page": 0,
       "uid": "u0_22",
-      "kind": "quote",
-      "quote": "日本機械学会 2009 年度年次大会講演論文集 (4)"
+      "kind": "counter",
+      "quote": "〔No.09-1〕 日本機械学会 2009 年度年次大会講演論文集 (4) 〔2009-9.13~16,盛岡市〕 ン試験片，ディスク試験片ともに約0.02μmとした。",
+      "how": "全文 2 页 45 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -58893,11 +58904,12 @@
     "作者行以「正/○学/非」标会員資格（正会員・学生会員・非会員），括号内为所属简称，故姓名取 福田勝己・小林光男・堤 博貴・神津友貴・斉川航一，所属取 東京高専/工学院大/東京高専 専攻科；u0_4 另有英文全称 Tokyo National College of Technology / Kogakuin University",
     "只有英文「論文要旨」段与英文 Key Words，无和文要旨，故 abstract 记 null、abstract_en 记该段，presence 按「摘要」合并判 present",
     "引文 3) 在原文被 OCR 成「③)」（p0:u0_9「^{2)} ③)」），citation_spans 照 OCR 形态记为 ③) 并保留 ^{1)} ^{2)}",
-    "2026-12-01 仲裁：关键词（present）p0:u0_6「Key Words: Wear, Bioceramics, Partially Stabilized Zirconia, Alumina, Physiological Saline, Sodium Hyaluronate, Pin-on-Disk Abrasion Machine」逗号分隔 7 条；A "
+    "2026-12-01 仲裁：关键词（present）p0:u0_6「Key Words: Wear, Bioceramics, Partially Stabilized Zirconia, Alumina, Physiological Saline, Sodium Hyaluronate, Pin-on-Disk Abrasion Machine」逗号分隔 7 条；A ",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会 2009 年度年次大会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "生体適合性セラミックスの生理食塩水中におけるトライボロジー特性評価",
    "title_en_normalized": "Evaluation of Tribological Characteristics of Bioceramics in Physiological Saline Solution",
-   "journal_normalized": "日本機械学会 2009 年度年次大会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "147-148",
    "abstract_normalized": null,
@@ -62412,7 +62424,7 @@
    "affiliations": [
     "大阪大学"
    ],
-   "journal": "2022年度精密工学会春季大会学術講演会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2022,
    "volume": null,
@@ -62463,7 +62475,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -62506,8 +62518,9 @@
      {
       "page": 0,
       "uid": "u0_11",
-      "kind": "quote",
-      "quote": "2022年度精密工学会春季大会学術講演会講演論文集"
+      "kind": "counter",
+      "quote": "2022年度精密工学会春季大会学術講演会講演論文集",
+      "how": "全文 2 页 33 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -62647,11 +62660,12 @@
     "本文为 2 页讲演论文集短稿（论文番号 D25，页码 276-277），无摘要与关键词，皆按结构反证判 absent_in_source",
     "作者行含「○」讲演者标记与机构名「大阪大学」，按规范剥去 ○ 后按逗号拆 4 人，机构取「大阪大学」",
     "刊名为大会论文集名「2022年度精密工学会春季大会学術講演会講演論文集」，非期刊卷期，故卷、期均判 absent_in_source，出版年取版权行 2022",
-    "基金见謝辞段前的致助记（JSPS 科研費 JP19H02154, JP20H05886），照原文记两个课题编号；参考文献仅 2 条，为 [1][2] 编号制"
+    "基金见謝辞段前的致助记（JSPS 科研費 JP19H02154, JP20H05886），照原文记两个课题编号；参考文献仅 2 条，为 [1][2] 编号制",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2022年度精密工学会春季大会学術講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "高解像度化深層学習を用いたサブピクセルゴーストイメージングによる広域微小欠陥検査(第1報)―微小散乱物体を用いた実験による原理確認―",
    "title_en_normalized": null,
-   "journal_normalized": "2022年度精密工学会春季大会学術講演会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "276-277",
    "abstract_normalized": null,
@@ -66111,7 +66125,7 @@
    "affiliations": [
     "名古屋市立大学大学院人間文化研究科"
    ],
-   "journal": "日心第74回大会",
+   "journal": null,
    "journal_en": null,
    "year": 2010,
    "volume": null,
@@ -66222,7 +66236,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -66277,8 +66291,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "日心第 74 回大会(2010)"
+      "kind": "counter",
+      "quote": "日心第 74 回大会(2010)",
+      "how": "全文 1 页 29 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -66419,11 +66434,12 @@
     "页眉只有「日心第 74 回大会(2010)」，未印発表論文集刊名，journal 取该大会名原样；74 是大会回次不是卷号，卷/期 均判 absent_in_source 而非 unknown（有反证且属结构反证）",
     "本文是 1 页大会発表（目的/方法/結果/考察），无要旨段，摘要 判 absent_in_source；和英双关键词各一行（キーワード / Key words），keywords 只记和文 3 条，英文不重复计入",
     "p0:u0_21 一块内混排了「天谷 2008」与「石毛・無藤 2006」两条文献，已按条拆开；引用文献全 6 条，与正文引用（天谷2005/2008、石毛・無藤2006、杉浦2001、竹澤2008、宮城1990、酒井2000）对应",
-    "2026-12-01 仲裁：引文句（present）p0:u0_8「天谷(2005)」「(石毛・無藤，2006)」、p0:u0_12「(杉浦(2001)による…を改変)」「(竹澤,2008を改変)」、p0:u0_13「(宮城,1990,酒井,2000所収)」、p0:u0_17「天谷(2008)」。A 的 7 条全部逐字命中且未把「を改変」并入 span；B 漏「杉浦(2"
+    "2026-12-01 仲裁：引文句（present）p0:u0_8「天谷(2005)」「(石毛・無藤，2006)」、p0:u0_12「(杉浦(2001)による…を改変)」「(竹澤,2008を改変)」、p0:u0_13「(宮城,1990,酒井,2000所収)」、p0:u0_17「天谷(2008)」。A 的 7 条全部逐字命中且未把「を改変」并入 span；B 漏「杉浦(2",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日心第74回大会）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "「私はなぜ私なのか」という問いとレジリエンス・共感性の関連-大学生を対象とした質問紙調査より-",
    "title_en_normalized": "The Contribution of an “Ego-experience” to Resilience and Empathy",
-   "journal_normalized": "日心第74回大会",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "1081",
    "abstract_normalized": null,
@@ -66474,7 +66490,7 @@
     "理研",
     "東北大"
    ],
-   "journal": "第3回福祉工学シンポジウム講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2003,
    "volume": null,
@@ -66609,7 +66625,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -66676,8 +66692,9 @@
      {
       "page": 0,
       "uid": "u0_15",
-      "kind": "quote",
-      "quote": "日本機械学会〔No.03-28〕第3回福祉工学シンポジウム講演論文集(’03.11.8～9 東京)"
+      "kind": "counter",
+      "quote": "日本機械学会〔No.03-28〕第3回福祉工学シンポジウム講演論文集(’03.11.8～9 東京)",
+      "how": "全文 4 页 78 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -66844,11 +66861,12 @@
     "题名前的「9A12」是講演番号（与页眉 JSME 对应），不是页码；页码另有印刷值：p0「-185-」~p3「188-」，破折号包夹形态，按规范去破折号记 185-188",
     "机构按署名行括注原样记「東北大院／理研／東北大」（p0:u0_3），英文行 (p0:u0_4) 给出全称 Dept. Bioengineering and Robotics, Tohoku University 与 RIKEN",
     "刊名取首页脚注「日本機械学会〔No.03-28〕第3回福祉工学シンポジウム講演論文集(’03.11.8～9 東京)」；年取原文「’03」换算为 2003，卷/期判 absent（No.03-28 是講演論文集番号、第3回是シンポジウム回次）",
-    "基金取 p3 謝辞段的「厚生省厚生科学研究費補助金（長寿科学総合研究事業）」及 1)~3) 三条研究費注记；软件记 Linux 与 gphone（系统构成的 OS 与网络电话软件，非分析软件，此处按具名软件计）；参考文献实际为 7 条而编号只到 [6]（[5] 重复用于两条）"
+    "基金取 p3 謝辞段的「厚生省厚生科学研究費補助金（長寿科学総合研究事業）」及 1)~3) 三条研究費注记；软件记 Linux 与 gphone（系统构成的 OS 与网络电话软件，非分析软件，此处按具名软件计）；参考文献实际为 7 条而编号只到 [6]（[5] 重复用于两条）",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=第3回福祉工学シンポジウム講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "ハンズフリー入力機能を持つ在宅介護支援用ウェアラブルコンピュータの開発",
    "title_en_normalized": "Development of wearable computer with hands-free operation function for home health care support system",
-   "journal_normalized": "第3回福祉工学シンポジウム講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "185-188",
    "abstract_normalized": "我々はこれまでハイパーホスピタルと称するコンピュータネットワークを利用した介護支援システムの開発を行ってきた。ハイパーホスピタルではネットワーク上に、介護支援用インターフェースを配置することにより実現する患者中心の遠隔医療システムである。我々は、ハイパーホスピタル構想の一環として、介護者が使用することを想定したウェアラブルコンピュータの開発を行っている。また、ウェアラブルコンピュータの操作を行う際には両手をフリーにすることが重要であることが明らかになった。そこで本研究では、ハンズフリー入力機能を有するウェアラブルコンピュータの開発を行う。",
@@ -69651,7 +69669,7 @@
     "静岡大学電子工学研究所",
     "創造科学技術大学院"
    ],
-   "journal": "第74回応用物理学会秋季学術講演会 講演予稿集",
+   "journal": null,
    "journal_en": null,
    "year": 2013,
    "volume": null,
@@ -69733,7 +69751,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -69782,8 +69800,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)"
+      "kind": "counter",
+      "quote": "第74回応用物理学会秋季学術講演会 講演予稿集 (2013秋 同志社大学)",
+      "how": "全文 1 页 12 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -69913,11 +69932,12 @@
     "1 页讲演予稿集（第74回応用物理学会秋季学術講演会、2013秋 同志社大学）：题名/英文题名/和文署名/英文署名在 OCR 中切成 u0_2~u0_4 三块，分别取 title、title_en、authors/affiliations",
     "卷、期判 absent_in_source：予稿集只有会议届次「第74回」与会期「2013秋」，按规范届次不当卷；页眉 17p-P7-1 是讲演番号",
     "页脚「15-085」按予稿集印刷页码代码记入 pages_range（与同批 00063_jsapmeeting 记 12-204 的口径一致）；若按论文编号解读则应改判 absent，已在 how 留痕",
-    "摘要判 absent 而非 missing：予稿集体裁无要旨段，署名邮箱后直接【はじめに】；参考文献为脚注式 1)~4) 四条，正文引注形态亦为上标 1)~4)"
+    "摘要判 absent 而非 missing：予稿集体裁无要旨段，署名邮箱后直接【はじめに】；参考文献为脚注式 1)~4) 四条，正文引注形态亦为上标 1)~4)",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=第74回応用物理学会秋季学術講演会 講演予稿集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "六方晶窒化ホウ素薄膜のサファイア基板上への高温化学気相成長における BCl3 供給量依存性",
    "title_en_normalized": "Dependence on the supply rate of BCl3 for the growth of hexagonal boron nitride films on sapphire substrates by high-temperature chemical vapor deposition",
-   "journal_normalized": "第74回応用物理学会秋季学術講演会 講演予稿集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "15-085",
    "abstract_normalized": null,
@@ -74547,7 +74567,7 @@
     "電通大",
     "CREST, JST"
    ],
-   "journal": "第62回応用物理学会春季学術講演会 講演予稿集",
+   "journal": null,
    "journal_en": null,
    "year": 2015,
    "volume": null,
@@ -74604,7 +74624,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -74653,8 +74673,9 @@
      {
       "page": 0,
       "uid": "u0_1",
-      "kind": "quote",
-      "quote": "第62回応用物理学会春季学術講演会 講演予稿集 (2015 東海大学 湘南キャンパス)"
+      "kind": "counter",
+      "quote": "第62回応用物理学会春季学術講演会 講演予稿集 (2015 東海大学 湘南キャンパス)",
+      "how": "全文 1 页 18 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -74803,11 +74824,12 @@
     "期刊取页眉「第62回応用物理学会春季学術講演会 講演予稿集」；予稿集无卷期页体系，卷/期/页码三项均按结构反证判 absent（页脚 10-055 是论文番号不是页码）",
     "无摘要与关键词：版式为【背景】【実験方法】【実験結果】【参考文献】，【背景】计入正文而非摘要",
     "著者所属「電通大」「CREST, JST」按原文缩写记录；「2. CREST，JST」属机关署名，未计入基金",
-    "2026-12-01 仲裁：引文句（present）三处原文形态：p0:u0_3「電流-電圧特性がダイオード的特性を示す $ ^{1,2} $。」「電流-電圧特性を制御できる $ ^{1} $。」、p0:u0_8「以下のようになる<sup>3）</sup>。」。A 保留原文 $ … $ 包裹与空格，B 去掉 $ 并把「$ ^{1,2} $」写成「^{1,2}」，非原文形"
+    "2026-12-01 仲裁：引文句（present）三处原文形态：p0:u0_3「電流-電圧特性がダイオード的特性を示す $ ^{1,2} $。」「電流-電圧特性を制御できる $ ^{1} $。」、p0:u0_8「以下のようになる<sup>3）</sup>。」。A 保留原文 $ … $ 包裹与空格，B 去掉 $ 并把「$ ^{1,2} $」写成「^{1,2}」，非原文形",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=第62回応用物理学会春季学術講演会 講演予稿集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "溝によって分離されたゲート電極をもつ YBa2Cu3O7-δチャネル素子において観測された電界効果",
    "title_en_normalized": "Field effect observed on YBa_{2}Cu_{3}O_{7-\\delta} nano-channel device whose gate electrode separated by a trench",
-   "journal_normalized": "第62回応用物理学会春季学術講演会 講演予稿集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": null,
    "abstract_normalized": null,
@@ -78505,8 +78527,8 @@
    "affiliations": [
     "法政大学"
    ],
-   "journal": "生産システム部門研究発表講演会2011講演論文集",
-   "journal_en": "The Japan Society of Mechanical Engineers",
+   "journal": null,
+   "journal_en": null,
    "year": 2011,
    "volume": null,
    "issue": "11-7",
@@ -78602,7 +78624,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "present",
@@ -78651,8 +78673,9 @@
      {
       "page": 0,
       "uid": "u0_23",
-      "kind": "quote",
-      "quote": "日本機械学会〔No.11-7〕生産システム部門研究発表講演会2011講演論文集〔'11-3-17,東京〕"
+      "kind": "counter",
+      "quote": "日本機械学会〔No.11-7〕生産システム部門研究発表講演会2011講演論文集〔'11-3-17,東京〕",
+      "how": "全文 2 页 57 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -78790,12 +78813,13 @@
     "No.11-7 是講演論文集番号（首页脚注），按规范「No.N 记期」放入 issue 并保留连字符；封面无第N巻，卷判 absent",
     "摘要只有英文一段（紧随 Key Words），无和文要旨；abstract 记 null，abstract_en 取该段，presence 按「摘要」合并判 present",
     "基金句在 p1 结论之后单独成段（u1_21），有课题号 20500142，属原文有证据的科研費；数据集反证特别注明「データベース」是本文自建系统组件",
-    "document_type 由 program 改正为 article：2 页講演論文（生産システム部門研究発表講演会 2011, pp.35-36），有正文结构（2026-12-01 整改 P1-6）"
+    "document_type 由 program 改正为 article：2 页講演論文（生産システム部門研究発表講演会 2011, pp.35-36），有正文结构（2026-12-01 整改 P1-6）",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=生産システム部門研究発表講演会2011講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "協調者の作業割込み監視によるロボットプログラム学習",
    "title_en_normalized": "Learning of Robot Programs by Operating Interruption Information of Collaborative Works",
-   "journal_normalized": "生産システム部門研究発表講演会2011講演論文集",
-   "journal_en_normalized": "The Japan Society of Mechanical Engineers",
+   "journal_normalized": null,
+   "journal_en_normalized": null,
    "pages_range_normalized": "35-36",
    "abstract_normalized": null,
    "abstract_en_normalized": "In the manufacturing shop floors, there is a difference between results expected by device's program and actual field. This may cause defective products, and any other errors. The aim of our research is to develop a system of robot controllers that learns a program using operating interruption information made by a collaborative worker who assists the robot in a collaborative work. In this paper, as a preliminary work of our research, we used 3-axis robot, PLC, and personal computer to develop an experimental system that acquires operating interruption information of collaborative works, which has not been programmed inside the robot. Then, we verify the gain of performance by adopting the information to the robot.",
@@ -79471,8 +79495,8 @@
     "（株）日東バイオン",
     "（株）熱源設備"
    ],
-   "journal": "日本機械学会材料力学部門講演会講演論文集",
-   "journal_en": "The Japan Society of Mechanical Engineers",
+   "journal": null,
+   "journal_en": null,
    "year": 2001,
    "volume": null,
    "issue": "01-16",
@@ -79588,7 +79612,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "present",
@@ -79631,8 +79655,9 @@
      {
       "page": 0,
       "uid": "u0_15",
-      "kind": "quote",
-      "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕"
+      "kind": "counter",
+      "quote": "〔No.01-16〕 日本機械学会材料力学部門講演会講演論文集 〔2001-8.1~3,北見〕",
+      "how": "全文 2 页 40 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -79775,12 +79800,13 @@
     "题名前的 547 与首页脚注 No.01-16 分别是演題番号与講演論文集番号；按规范 No.N 记入 issue，卷判 absent",
     "作者行含「正/○学」資格标记与「（北見工大）（院 北見工大）（現 （株）…）」机构注记，按规范剥掉标记只留姓名；英文行佐藤/渋谷的现职公司（Nittoh Bion / Netsugen setsubi）计入机构",
     "摘要仅英文一段（Abstract 標題 + u0_4），无和文要旨，abstract 记 null；キーワード以英文 Keywords 行给出 6 项",
-    "软件 ANSYS(Ver5.6) 明确用于変形解析，判 present；数据集判 absent 并区分「モデル」为自建数值模型而非外部数据集；(4) 的「(200-11)」为 OCR 残缺，文献 year 留 null"
+    "软件 ANSYS(Ver5.6) 明确用于変形解析，判 present；数据集判 absent 并区分「モデル」为自建数值模型而非外部数据集；(4) 的「(200-11)」为 OCR 残缺，文献 year 留 null",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会材料力学部門講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "規則形および非規則形多結晶体モデルに生ずる弾性場の構造",
    "title_en_normalized": "Structure of elastic stress filed in polycrystals of regular and irregular shaped grains",
-   "journal_normalized": "日本機械学会材料力学部門講演会講演論文集",
-   "journal_en_normalized": "The Japan Society of Mechanical Engineers",
+   "journal_normalized": null,
+   "journal_en_normalized": null,
    "pages_range_normalized": "575-576",
    "abstract_normalized": null,
    "abstract_en_normalized": "Two dimensional polycrystal models which include about 2400 crystal grains of regular or irregular shape are developed and their elastic deformation under uniaxial tensile load are analyzed by finite element method. The results show that elastic stress distribution form long range structures with stripe pattern. Fourier analysis of the distribution of the normal stress in the loading direction shows that the wave length in the direction parallel to the loading direction rages as large as the lateral dimension of the whole specimen, while the wave length in the direction perpendicular to the loading direction has its spectrum peak near the average grain diameter. Effect of the irregularity in the shape of crystal grains on the stress distribution is prominent in the spectrum power at wave length shorter than the average grain diameter.",
@@ -87633,7 +87659,7 @@
     "同外科"
    ],
    "journal": null,
-   "journal_en": "Japanese Society of Pharmaceutical Health Care and Sciences",
+   "journal_en": null,
    "year": null,
    "volume": null,
    "issue": null,
@@ -87653,7 +87679,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "unknown",
     "卷": "unknown",
     "期": "unknown",
@@ -87708,8 +87734,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "Japanese Society of Pharmaceutical Health Care and Sciences"
+      "kind": "counter",
+      "quote": "Japanese Society of Pharmaceutical Health Care and Sciences",
+      "how": "全文 1 页 19 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
      }
     ],
     "出版年": [
@@ -87823,12 +87850,13 @@
     "机构行原文用「同」指代，保留原样记「同薬剤科／同看護部／同血液内科／同外科」，其所指均为市立砺波総合病院",
     "软件判 present：条目主题即「レジメン登録機能を組み込んだ病床予約システム」，且明写用其「集計・検索機能」统计实施件数与副作用件数，属分析用途；但无产品名，为院内自建系统，故在值里注明",
     "该条目为要旨体例（【目的】【方法】【成績】【結論】），摘要与正文同源；关键词、引文句、参考文献、基金均按结构反证判 absent_in_source，未按「没找到」处理",
-    "本页 OCR 有较多错字（如「ご業利投与」「業削が関与」「訂正されたなかた27件のち」），值字段照原样保留，未做人工修正"
+    "本页 OCR 有较多错字（如「ご業利投与」「業削が関与」「訂正されたなかた27件のち」），值字段照原样保留，未做人工修正",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=Japanese Society of Pharmaceutical Health Care and Sciences）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "レジメン登録機能を組み込んだ病床予約システムによる外来化学療法の運用",
    "title_en_normalized": null,
    "journal_normalized": null,
-   "journal_en_normalized": "Japanese Society of Pharmaceutical Health Care and Sciences",
+   "journal_en_normalized": null,
    "pages_range_normalized": "316",
    "abstract_normalized": "【目的】当院では、がん患者に安全化学療法を提供することを目的とし2007年7月に化学療法室を開設し、病床の完全予約制、レジメンの承認登録制のもと以外来患者への治療を開始した。この時に、レジメン登録機能を組み込んだ病床予約システムを構築し、合わせて各種集計・検索機能を付加した。本システムを用いた化学療法の運用とその成果について報告する。【方法】本システムの集計・検索機能を用いて、2007年7月から2008年12月の運営状況及び特記事項、副作用の発生件数について調査し、事象の詳細について電子カルテから調査した。また、電子カルテ上保管絵より、同期間中の疑義照会件数、その内容および結果について調査した。【成績】調査期間中の実施件数は1880件、1日平均実施件数は5件、レジメン登録数は63件であった。特記事項・副作用の記録は293件であり、そのうち治療や安全管理に関するものは7件であった。点滴中に何らかの副作用が発生した患者は全適切な対処により帰宅が可能であった。疑義照会は70件であり、そのうち訂正なされたものは43件(61%)であった。訂正されたなかた27件のち、8件は「必要性に基づくため」であり、19件は「許容範囲内」との回答であった。【結論】本システムの導入により、レジメン登録がご業利投与までの各段階で業削が関与する体制が構築され、化学療法室の開設設はレジメン登録数、化学療法の実施件数ともに増加傾向がみられる。また、集計・検索機能を用いて得られる情報を多職種で共有し、レジメン管理や投与時の安全管理に役立ている。これらの取り組みにより、外来患者への安全な化学療法の提供が可能となった。今後はさらにデータを集計し化学療法室の規模拡大に向けた改善に生かしていきたい。",
    "abstract_en_normalized": null,
@@ -88375,8 +88403,8 @@
    "affiliations": [
     "東京電機大学"
    ],
-   "journal": "第69回システム制御情報学会研究発表講演会",
-   "journal_en": "Proceedings of the 69th Annual Conference of the Institute of Systems, Control and Information Engineers (ISCIE)",
+   "journal": null,
+   "journal_en": null,
    "year": 2025,
    "volume": null,
    "issue": null,
@@ -88514,7 +88542,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -88556,15 +88584,10 @@
     "期刊": [
      {
       "page": 0,
-      "uid": "u0_10",
-      "kind": "quote",
-      "quote": "SCI'25 第69回システム制御情報学会研究発表講演会"
-     },
-     {
-      "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "Proceedings of the 69th Annual Conference of the Institute of Systems, Control and Information Engineers (ISCIE)"
+      "kind": "counter",
+      "quote": "Proceedings of the 69th Annual Conference of the Institute of Systems, Control and Information Engineers (ISCIE)",
+      "how": "全文 5 页 58 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -88715,12 +88738,13 @@
     "会议论文：journal 取页脚和文名「第69回システム制御情報学会研究発表講演会」，journal_en 取页眉 Proceedings 全称；无卷/期，故「卷」「期」判 absent_in_source（32F1 是讲演番号，不作期号）",
     "软件只记 MATLAB/Simulink（HEV 模型与 Longitudinal Driver 块的建模/仿真平台）；Unreal Engin 4 仅用于 DR 视景渲染，不属分析软件，未计入 software 值",
     "数据集判 absent：4 个走行サイクル为法规标准车速曲线，作仿真输入而非引用的公开数据集/数据库；本文燃費データ 为自采实验数据",
-    "本会议论文无关键词行，摘要只有英文 Abstract，故 keywords 空、abstract 为 null、abstract_en 有值"
+    "本会议论文无关键词行，摘要只有英文 Abstract，故 keywords 空、abstract 为 null、abstract_en 有值",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=第69回システム制御情報学会研究発表講演会）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "燃費改善のための一次遅れ系応答を用いたアクセル動作補助システムの検討",
    "title_en_normalized": "Effectiveness Consideration via Fuel Consumption of Accelerator Operation Assist System with Simulations",
-   "journal_normalized": "第69回システム制御情報学会研究発表講演会",
-   "journal_en_normalized": "Proceedings of the 69th Annual Conference of the Institute of Systems, Control and Information Engineers (ISCIE)",
+   "journal_normalized": null,
+   "journal_en_normalized": null,
    "pages_range_normalized": "800-804",
    "abstract_normalized": null,
    "abstract_en_normalized": "Although HEVs are fuel-eficient and produce low CO2 emissions, not all drivers efectively utilize the accelerator. Therefore, a driving simulator was employed to assess gas pedal operation and examine the relationship between operation and low fuel consumption. The oper ations fall into two categories: rapid and slow-speed acceleration actions. Data are collected for the gas pedal and fuel consumption within each 5 km/h velocity band. Based on the data, the relationships between the velocity band, pedal operation, and fuel consumption are analyzed—the pedal action support system employs a first-order delay system. This paper presents the findings of these relationships and discusses fuel consumption using a support system in HEV simulations.",
@@ -99767,7 +99791,7 @@
     "福井大学大学院"
    ],
    "journal": null,
-   "journal_en": "The 35th Annual Conference of the Japanese Society for Artificial Intelligence",
+   "journal_en": null,
    "year": 2021,
    "volume": null,
    "issue": null,
@@ -99916,7 +99940,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -99959,8 +99983,9 @@
      {
       "page": 0,
       "uid": "u0_1",
-      "kind": "quote",
-      "quote": "The 35th Annual Conference of the Japanese Society for Artificial Intelligence, 2021"
+      "kind": "counter",
+      "quote": "The 35th Annual Conference of the Japanese Society for Artificial Intelligence, 2021",
+      "how": "全文 4 页 56 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -100104,12 +100129,13 @@
     "全国大会予稿集（4 页，论文番号 3G4-GS-2i-02）：卷/期均判 absent_in_source，卷靠「无第N巻/Vol.」反证、期靠「3G4-GS-2i-02 是论文番号不是期号」反证；页码 1(p0:u0_15)〜4(p3:u3_11) 取页脚连号",
     "摘要只有英文要旨（u0_5，接在所属机构行后、无 Abstract 标题），abstract 记 null、abstract_en 记该段；关键词在全文无任何标记行，判 absent_in_source",
     "软件判 present 两项：Blender（3D-CG 软件，用于生成立体鱼对象与阴影）与 Detectron2（実装・学習框架）；Mask R-CNN / ResNet50 FPN 是模型不是软件，未计入；数据集判 present：COCO データセット（u2_13，用于预训练迁移）与唐津魚市場实拍鱼图像（u2_5，1308 枚/5 种，构成本文实验数据集）；两者都在「用了该数据集」语境，不是泛指的『データ』",
-    "著者第三名 OCR 作「增田 花乃」（u0_3），按日文原形记「増田 花乃」；＊1/＊2 上标已剥除，所属 1)福井大学 2)福井大学大学院 按原文两条"
+    "著者第三名 OCR 作「增田 花乃」（u0_3），按日文原形记「増田 花乃」；＊1/＊2 上标已剥除，所属 1)福井大学 2)福井大学大学院 按原文两条",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=The 35th Annual Conference of the Japanese Society for Artificial Intelligence）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "オブジェクト自動生成による魚用インスタンスセグメンテーションのデータ拡張手法",
    "title_en_normalized": "Data Augmentation for Fish Instance Segmentation Using Automatic Object Generation",
    "journal_normalized": null,
-   "journal_en_normalized": "The 35th Annual Conference of the Japanese Society for Artificial Intelligence",
+   "journal_en_normalized": null,
    "pages_range_normalized": "1-4",
    "abstract_normalized": null,
    "abstract_en_normalized": "In the field of isneries, the management of isnery resources is one of the important tasks. Instance segmentation can be applied to fish species and fish body length estimation can be implemented using instance segmentation, which is expected to improve the fish-length estimation accuracy compared to the general object detection task that estimates rectangular regions. However, the annotation cost of training data is an issue to achieve instance segmentation. In this study, we propose a method of data augmentation by automatically generating and placing objects using the 3D-CG software Blender. By combining real images and computer graphics, our method achieves data augmentation such as random posing of fish and automatic generation of annotation data for instance segmentation. In the experiment, we evaluated the effectiveness of Mask-RCNN for instance segmentation on the dataset with our data augmentation, and found that the model trained on the data automatically generated by the proposed method is effective for instance segmentation for real images.",
@@ -112086,7 +112112,7 @@
    "affiliations": [
     "東北大学災害制御研究センター"
    ],
-   "journal": "水文・水資源学会2004年研究発表会要旨集",
+   "journal": null,
    "journal_en": null,
    "year": 2004,
    "volume": null,
@@ -112130,7 +112156,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -112173,8 +112199,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "水文・水資源学会2004年研究発表会要旨集"
+      "kind": "counter",
+      "quote": "水文・水資源学会2004年研究発表会要旨集",
+      "how": "全文 2 页 27 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -112295,11 +112322,12 @@
     "本册为「水文・水資源学会2004年研究発表会要旨集」的 2 页要约，题名后直接进入「1. はじめに」，无摘要标记段，故摘要判 absent_in_source（全文即要约体裁），与摘要的示例判法一致",
     "卷/期在原文均无：「(21)」是発表番号不是期号，页眉也无 Vol./No.；页码取两页页脚的 42、43",
     "基金证据在【謝辞】：平成15年度科学研究費補助金 2 件 + 平成14年度京大防災研特定共同研究 1 件，原文未给课题编号（按规范无编号也算）",
-    "数据集按「利用外部数据资源」宽口径判 present：gooリサーチ 16万3千人的登录モニタ（数据库）中抽取 1320 人，属边界案例，已在 how/notes 记明"
+    "数据集按「利用外部数据资源」宽口径判 present：gooリサーチ 16万3千人的登录モニタ（数据库）中抽取 1320 人，属边界案例，已在 how/notes 记明",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=水文・水資源学会2004年研究発表会要旨集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "リアルタイム豪雨防災情報webの質的評価の試み",
    "title_en_normalized": null,
-   "journal_normalized": "水文・水資源学会2004年研究発表会要旨集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "42-43",
    "abstract_normalized": null,
@@ -115467,8 +115495,8 @@
    "title_en": null,
    "authors": [],
    "affiliations": [],
-   "journal": "日本薬物動態学会 第37回年会 プログラム・抄録集",
-   "journal_en": "PROGRAM&ABSTRACTS",
+   "journal": null,
+   "journal_en": null,
    "year": 2022,
    "volume": null,
    "issue": null,
@@ -115507,7 +115535,7 @@
     "标题": "present",
     "作者": "unknown",
     "机构": "unknown",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -115534,20 +115562,9 @@
      {
       "page": 0,
       "uid": "u0_6",
-      "kind": "quote",
-      "quote": "プログラム・抄録集 PROGRAM&ABSTRACTS"
-     },
-     {
-      "page": 0,
-      "uid": "u0_0",
-      "kind": "quote",
-      "quote": "# 日本薬物動態学会"
-     },
-     {
-      "page": 0,
-      "uid": "u0_1",
-      "kind": "quote",
-      "quote": "《第37回年会 横浜》"
+      "kind": "counter",
+      "quote": "プログラム・抄録集",
+      "how": "全文 347 页 4879 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -115691,12 +115708,13 @@
     "本文件是「第37回年会 プログラム・抄録集」全 347 页（封面+目次+講演日程+約300篇の抄録+索引），doc 级按「卷册」判：题名取封面标语（u0_2），期刊取封面「日本薬物動態学会/《第37回年会 横浜》/プログラム・抄録集」，无卷・期・页码区间",
     "作者・机构判 unknown：全书是约 300 篇独立抄録的合集，每篇各有著者与所属，doc 级的单一著者集合不成立；封面上的年会長・実行委員長（平林英樹・山本俊輔）是主办职务，不能当著者",
     "关键词判 absent_in_source（全 347 页无关键词标记行），摘要/正文/引文句/参考文献则据全书普遍存在的抄録体例判 present；摘要值取 p191 首篇抄録作代表，不代表全书唯一值",
-    "基金・软件・数据集均是篇内证据：基金 p223（JSPS KAKENHI 22K18936・21K04852 / AMED-CREST JP-22gm1310001）、软件 p250（NONMEM ver 7.4.3）、数据集 p74・p170（大規模医療情報データベース／日本人ゲノムデータベース）；参考文献仅录 3 条示例，全书每篇抄録各附文献"
+    "基金・软件・数据集均是篇内证据：基金 p223（JSPS KAKENHI 22K18936・21K04852 / AMED-CREST JP-22gm1310001）、软件 p250（NONMEM ver 7.4.3）、数据集 p74・p170（大規模医療情報データベース／日本人ゲノムデータベース）；参考文献仅录 3 条示例，全书每篇抄録各附文献",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本薬物動態学会 第37回年会 プログラム・抄録集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "新規医療モダリティ時代を進む薬物動態研究の未来航海図",
    "title_en_normalized": null,
-   "journal_normalized": "日本薬物動態学会 第37回年会 プログラム・抄録集",
-   "journal_en_normalized": "PROGRAM&ABSTRACTS",
+   "journal_normalized": null,
+   "journal_en_normalized": null,
    "pages_range_normalized": null,
    "abstract_normalized": null,
    "abstract_en_normalized": "Mass spectrometry (MS) has a history of more than 100 years, starting with separating isotopes of chemical elements using magnetic and electric fields. Still, it has only made a serious contribution to the medical and pharmaceutical sciences in the last 20 years. However, if a compound is ionizable in sufficient quantity to ensure adequate S/N ratio, it can basically be detected and analyzed by the MS method. Therefore, with the development of various sample preparation, ionization, mass separation, and detection methods, the range of applications is rapidly expanding. For example, Kaneko et al. discovered amyloid related peptide that were not previously thought to be present in blood, they also developed a new sample preparation method and clarified correlation between blood amyloid peptides and a pathological change of Alzheimer's Disease.",
@@ -116132,7 +116150,7 @@
     "松江高専",
     "佐賀大"
    ],
-   "journal": "日本機械学会流体工学部門講演会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2015,
    "volume": null,
@@ -116366,7 +116384,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -116409,8 +116427,9 @@
      {
       "page": 0,
       "uid": "u0_2",
-      "kind": "quote",
-      "quote": "日本機械学会流体工学部門講演会講演論文集 (2015.11.7-8, 東京)"
+      "kind": "counter",
+      "quote": "日本機械学会流体工学部門講演会講演論文集 (2015.11.7-8, 東京)",
+      "how": "全文 4 页 40 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -116549,11 +116568,12 @@
     "目录名为原样 00734_jsmefed_2015_0_2015__GS15-1_（含双下划线与尾下划线），doc 字段照抄未改写",
     "日英双题同处一块（u0_3）：和文进 title、英文进 title_en；作者行的「正」「○学」是正会員/学生会員标记，已剥离后按 4 人记；机构用原文简称「松江高専」「佐賀大」",
     "页码判 absent_in_source：讲演論文集无印刷页码、全文无 Page-number 块，以论文番号 GS15-1 标识（卷・期同理无）",
-    "软件为 ANSYS Fluent 13.0（求解器）与 ICEM 13.0（网格生成），两者都是「用于计算/前处理」的实际工具；基金无，文末直接进 References"
+    "软件为 ANSYS Fluent 13.0（求解器）与 ICEM 13.0（网格生成），两者都是「用于计算/前处理」的实际工具；基金无，文末直接进 References",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=日本機械学会流体工学部門講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "超音速混合に対するキャビティ自励振動促進の効果",
    "title_en_normalized": "Enhancement of Cavity-induced Pressure Oscillation for Supersonic Mixing",
-   "journal_normalized": "日本機械学会流体工学部門講演会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": null,
    "abstract_normalized": null,
@@ -120263,7 +120283,7 @@
     "Department of Rehabilitation Medicine, Taoyuan Armed Forces General Hospital, Taoyuan, Taiwan"
    ],
    "journal": null,
-   "journal_en": "Third Asian Pacific Conference on Biomechanics",
+   "journal_en": null,
    "year": 2007,
    "volume": null,
    "issue": null,
@@ -120334,7 +120354,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -120383,8 +120403,9 @@
      {
       "page": 0,
       "uid": "u0_1",
-      "kind": "quote",
-      "quote": "Third Asian Pacific Conference on Biomechanics\n2007 Tokyo, JSME"
+      "kind": "counter",
+      "quote": "Third Asian Pacific Conference on Biomechanics",
+      "how": "全文 1 页 21 块扫描完毕；该行是裸大会名，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -120526,12 +120547,13 @@
     "英文稿：title 记英文原题，title_en 记 null；无摘要，摘要判 absent_in_source（正文自 Introduction 起，无 Abstract 段）",
     "卷/期判 absent_in_source：会议论文无卷期，页眉只有会议名与「2007 Tokyo, JSME」；页码 S116 的「S」是补页前缀，按规范 §3-8 直接记入 pages_range",
     "作者上标 OCR 为「H.S. Chang $^{13}$」（应为 $^{3}$），机构 3 家按脚注顺序取；Footscan/RSscan 为测量器材，未计入软件",
-    "2026-12-01 仲裁：期刊（present）p0:u0_1 页眉「Third Asian Pacific Conference on Biomechanics / 2007 Tokyo, JSME」（p0:u0_0「The Japan Society of Mechanical Engineers」）即该会议录的正式刊名，全文英文、无和文刊名，按 §3#4 记 "
+    "2026-12-01 仲裁：期刊（present）p0:u0_1 页眉「Third Asian Pacific Conference on Biomechanics / 2007 Tokyo, JSME」（p0:u0_0「The Japan Society of Mechanical Engineers」）即该会议录的正式刊名，全文英文、无和文刊名，按 §3#4 记 ",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值={'journal': None, 'journal_en': 'Third Asian Pacific Conference on Biomechanics'}）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "A STUDY OF DUAL TASK EFFECTS ON POSTURAL STABILITY IN STROKE PATIENTS",
    "title_en_normalized": null,
    "journal_normalized": null,
-   "journal_en_normalized": "Third Asian Pacific Conference on Biomechanics",
+   "journal_en_normalized": null,
    "pages_range_normalized": "S116",
    "abstract_normalized": null,
    "abstract_en_normalized": null,
@@ -125947,8 +125969,8 @@
    "affiliations": [
     "明星大学 明星教育センター"
    ],
-   "journal": "日本デジタルゲーム学会 第9回年次大会 予稿集",
-   "journal_en": "Proceedings of 9th Annual Conference",
+   "journal": null,
+   "journal_en": null,
    "year": 2019,
    "volume": "9",
    "issue": null,
@@ -126170,7 +126192,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "unknown",
     "卷": "unknown",
     "期": "absent_in_source",
@@ -126218,15 +126240,10 @@
     "期刊": [
      {
       "page": 0,
-      "uid": "u0_0",
-      "kind": "quote",
-      "quote": "日本デジタルゲーム学会"
-     },
-     {
-      "page": 0,
       "uid": "u0_1",
-      "kind": "quote",
-      "quote": "第 9 回年次大会 予稿集"
+      "kind": "counter",
+      "quote": "第 9 回年次大会 予稿集",
+      "how": "全文 4 页 65 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [],
@@ -126357,12 +126374,13 @@
     "刊名取页眉机构名＋大会名合成「日本デジタルゲーム学会 第9回年次大会 予稿集」，journal_en 取并列的 Proceedings of 9th Annual Conference；「第9回」按该刊的卷次编号记入 volume，故期判 absent",
     "关键词整行以全角逗号分隔，按样板口径记一条不硬拆；英文 Keyword 行并入同一摘要块（u0_6），未另计；作者只有一人，机构脚注与邮箱同块（u0_3），邮箱 yuki.fukuyama@meisei-u.ac.jp 按规范不计机构名",
     "参考文献 13 条中 [1][2] 为 n.d. 网页（无年），[3][6][8] 为英文专著，均按原样保留 raw 并尽量拆字段",
-    "2026-12-01 仲裁：参考文献（present）p3:u3_6 原表 13 条，B 的 raw 连斜体星号都逐字保留（[3]「*Circlr of learning: Cooperation in the classroom* (4th ed.)」、[6]「*Social relationships and peer support*」），A 删星号并把 (4th "
+    "2026-12-01 仲裁：参考文献（present）p3:u3_6 原表 13 条，B 的 raw 连斜体星号都逐字保留（[3]「*Circlr of learning: Cooperation in the classroom* (4th ed.)」、[6]「*Social relationships and peer support*」），A 删星号并把 (4th ",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值={'journal': '日本デジタルゲーム学会 第9回年次大会 予稿集', 'journal_en': 'Proceedings of 9th Annual Conference'}）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "チームビルディングを目的とした謎解きゲームの効果に関する検討",
    "title_en_normalized": "A Study on the Effect of a Problem-Solving Game for Team Building",
-   "journal_normalized": "日本デジタルゲーム学会 第9回年次大会 予稿集",
-   "journal_en_normalized": "Proceedings of 9th Annual Conference",
+   "journal_normalized": null,
+   "journal_en_normalized": null,
    "pages_range_normalized": "123-126",
    "abstract_normalized": "本研究では、近年流行している「謎解きゲーム」と「協同学習」の類似性に注目し、謎解きゲームが社会的・情動的なスキルに持つ効果を検討することを目指した。このためにチームビルディングを目的とした謎解きゲームを開発し、高校生を対象とした実践を行った。実践の結果、「チームへの貢献意識」と「チーム内でのコミュニケーション」に対して1%水準で有意差がみられた。また事後アンケートの「今日のチームメンバーとは普段の生活でも仲良くしたいと思う」などへの回答において高いスコアが見られ、チームビルディングを目的とした謎解きゲームが特別活動の目的である「望ましい人間関係を形成し、集団の一員としてよい生活づくりに参画すること」に効果的であることが示唆された。",
    "abstract_en_normalized": "In this research, we focused on the similarity of “Problem-solving game” which is prevailing in recent years and “cooperative learning”, and aimed to examine the effect of problem-solving game on social / emotional skill. For this purpose, we developed a problem-solving game for team building and practiced for high school students. As a result of the practice, significant differences at 1% level were in \"awareness of contribution to the team\" and \"communication in the team\". It was suggested that a problem-solving game aimed at team building is effective for \"forming desirable relationships and participating in building a good life as a member of group\" which is the purpose of \"special activities\".",
@@ -127300,7 +127318,7 @@
     "森川鑿泉工業所",
     "大阪市"
    ],
-   "journal": "空気調和・衛生工学会大会学術講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2017,
    "volume": "2",
@@ -127323,7 +127341,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "present",
     "期": "absent_in_source",
@@ -127384,8 +127402,9 @@
      {
       "page": 0,
       "uid": "u0_12",
-      "kind": "quote",
-      "quote": "空気調和・衛生工学会大会学術講演論文集 {2017. 9. 13 ~ 15 (高知)}"
+      "kind": "counter",
+      "quote": "空気調和・衛生工学会大会学術講演論文集 {2017. 9. 13 ~ 15 (高知)}",
+      "how": "全文 4 页 71 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -127507,11 +127526,12 @@
     "作者日文署名只 OCR 到 6 人（中曽・中尾・西岡・上田・中村・森川），英文署名 block 有第 7 人 Yuzo KAWAI（*⁶ Osaka City），日文名缺失故未补写；「正会員/非会員/技術フェロー/○」为标记已剥除；机构「三菱重工サマルシステムズ」OCR 缺长音符，按英文署名 Mitsubishi Heavy Industries Thermal Systems, Ltd. 记为「三菱重工サーマルシステムズ」",
     "本篇为大会学術講演論文集 4 页短报，无关键词、无参考文献表、正文无引文编号（引文句与参考文献均判 absent 并写反证）；卷取首页脚注「第2巻」，期判无",
     "摘要只有英文概要段（无 Abstract 标签，紧接署名后），abstract 记 null、abstract_en 存原文，presence 按合并口径判 present",
-    "2026-12-01 仲裁：基金（present）p3:u3_12（【あとがき】）逐字：「この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱の…技術開発｣の実施により得られたものです。」。A 与原句逐字相同（含半角｢｣、省略号前无空格）；B 截去句首「この成果は、」与句末「の実施により得られたものです。」，并把原文半角｢｣"
+    "2026-12-01 仲裁：基金（present）p3:u3_12（【あとがき】）逐字：「この成果は、平成27～29年度の環境省CO排出削減対策強化誘導型技術開発･実証事業の｢帯水層蓄熱の…技術開発｣の実施により得られたものです。」。A 与原句逐字相同（含半角｢｣、省略号前无空格）；B 截去句首「この成果は、」与句末「の実施により得られたものです。」，并把原文半角｢｣",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=空気調和・衛生工学会大会学術講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "帯水層蓄熱空調システムの普及に向けた研究開発(第1報)都市域での利用を目指した揚水・還水切替型熱源井の開発",
    "title_en_normalized": "Research and development for expanding aquifer thermal energy storage system (Part 1) Development of switched thermal well between abstraction and injection in urban area",
-   "journal_normalized": "空気調和・衛生工学会大会学術講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "197-200",
    "abstract_normalized": null,
@@ -131154,7 +131174,7 @@
     "島根県 東京事務所 産業振興部",
     "島根県 商工労働部 産業振興課 情報産業振興室"
    ],
-   "journal": "2015年春季全国研究発表大会",
+   "journal": null,
    "journal_en": null,
    "year": 2015,
    "volume": null,
@@ -131310,7 +131330,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -131359,8 +131379,9 @@
      {
       "page": 0,
       "uid": "u0_0",
-      "kind": "quote",
-      "quote": "2015年春季全国研究発表大会"
+      "kind": "counter",
+      "quote": "2015年春季全国研究発表大会",
+      "how": "全文 4 页 67 块扫描完毕；页眉只有大会名/学会名（无「予稿集/要旨集/講演論文集」行可引）；全文无「誌名, 巻(号), 頁」形态的刊名行，故判 absent_in_source"
      }
     ],
     "出版年": [
@@ -131506,11 +131527,12 @@
     "本稿为大会予稿 4 页短报：版面无卷号与期号（页眉仅「2015年春季全国研究発表大会＋会期＋会場」），故卷、期均判 absent 并写反证；文件名中的 2015s 是大会回次代号，不作为卷号填入",
     "刊名取页眉的大会名「2015年春季全国研究発表大会」原文，学会名（主催学会）在版面上未印出，journal_en 记 null；文献 4 页眉据此判 present",
     "作者与机构各有两套 OCR：u0_4 的符号乱码版与 u0_17/u0_5 的清晰版并存，按清晰版取值（丹生晃隆・堤孝志・杉原健司・渡部明・槇原由文，1~4 号机构），「○」为发表者标记已剥除",
-    "摘要为和文要旨（u0_5 末段）＋英文 Abstract（u0_18）双份；关键词在版面确实不存在（要旨后直接进入 1.はじめに），判 absent"
+    "摘要为和文要旨（u0_5 末段）＋英文 Abstract（u0_18）双份；关键词在版面确实不存在（要旨后直接进入 1.はじめに），判 absent",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2015年春季全国研究発表大会）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "ユーザ企業と IT 企業とのマッチングによる新事業開発—島根県パートナー型ビジネス創出支援事業の取り組み—",
    "title_en_normalized": "New Business Development by Matching IT and User Companies",
-   "journal_normalized": "2015年春季全国研究発表大会",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "25-28",
    "abstract_normalized": "島根県では、ソフト系 IT 産業の振興を重点施策の一つに掲げている。近年、情報関連産業においても、不確実性がさらに高まる(=顧客ニーズを的確に摀めない)なかで、従来からの下請け構造を打破するためにも、新たにサービスを開発することが求められている。島根県では、2012 年度に「パートナー型ビジネス創出支援事業」を設置し、県内のサービス事業者(県内に事務所を有する IT 産業以外の事業者)と県内 IT 企業(ソフトウェア開発を業とする企業)が相互の強みを活かして連携し、売れる IT サービスの開発を支援している。本発表では、これまでの取り組みとともに、この事業を活用して新事業開発を行った企業の事例を紹介する。",
@@ -133534,7 +133556,7 @@
     "都立大",
     "トーカロ"
    ],
-   "journal": "M&M2004材料力学カンファレンス講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2004,
    "volume": null,
@@ -133587,7 +133609,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -133642,8 +133664,9 @@
      {
       "page": 0,
       "uid": "u0_21",
-      "kind": "quote",
-      "quote": "日本機械学会〔No.04-6〕 M&M2004材料力学カンファレンス講演論文集 ('04.7.21~23 秋田市)"
+      "kind": "counter",
+      "quote": "日本機械学会〔No.04-6〕 M&M2004材料力学カンファレンス講演論文集 ('04.7.21~23 秋田市)",
+      "how": "全文 2 页 45 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -133785,11 +133808,12 @@
     "著者行带「○正」「正」会员资格标记与括号内所属简称(都立大／トーカロ)，按规范剥除标记、机构取括号内简称；英文行另有 Tsorke／Tocalo 的 OCR 异写，机构名取 Tocalo Co., Ltd.",
     "讲演论文集无巻号体系，卷/期判 absent_in_source；同样的原因导致无关键词与摘要，均按结构反证处理",
     "页码字段的第二条证据取自末页页脚 -222-，用于支撑「本文止于第 2 页」；参考文献仅 2 条，均为期刊论文",
-    "2026-12-01 仲裁：页码（present）p0:u0_22「{Page-number} -221」、p1:u1_17「{Page-number} -222-」：两页同位置（页脚 NII 行上方）连续印号，§3-8「-181-」「- 7 -」式破折号包页码照录并去破折号→221-222。A 的 407 出自 p0:u0_1 题名前的「407 プラズマ溶射 TBC"
+    "2026-12-01 仲裁：页码（present）p0:u0_22「{Page-number} -221」、p1:u1_17「{Page-number} -222-」：两页同位置（页脚 NII 行上方）连续印号，§3-8「-181-」「- 7 -」式破折号包页码照录并去破折号→221-222。A 的 407 出自 p0:u0_1 题名前的「407 プラズマ溶射 TBC",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=M&M2004材料力学カンファレンス講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "プラズマ溶射 TBC システムの室温ならびに高温における機械的損傷挙動のその場観察",
    "title_en_normalized": "In Situ Observation of Mechanical Failure Behavior for Plasma Sprayed Thermal Barrier Coating Systems at Ambient and Elevated Temperatures",
-   "journal_normalized": "M&M2004材料力学カンファレンス講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "221-222",
    "abstract_normalized": null,
@@ -135951,7 +135975,7 @@
    "affiliations": [
     "鳥取大学教育センター"
    ],
-   "journal": "平成21年度工学・工業教育研究講演会講演論文集",
+   "journal": null,
    "journal_en": null,
    "year": 2009,
    "volume": null,
@@ -136004,7 +136028,7 @@
     "标题": "present",
     "作者": "present",
     "机构": "present",
-    "期刊": "present",
+    "期刊": "absent_in_source",
     "出版年": "present",
     "卷": "absent_in_source",
     "期": "absent_in_source",
@@ -136047,8 +136071,9 @@
      {
       "page": 0,
       "uid": "u0_15",
-      "kind": "quote",
-      "quote": "（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集"
+      "kind": "counter",
+      "quote": "（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集",
+      "how": "全文 2 页 29 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
      }
     ],
     "出版年": [
@@ -136183,11 +136208,12 @@
     "刊名与年份同取首页页脚 «（社）日本工学教育協会 平成21年度工学・工業教育研究講演会講演論文集»；原文只写元号，按 平成21 = 2009 换算记数值，元号形态保留在证据原文里",
     "本页为講演論文集内页：页眉只有学会名，无巻/期行，故卷・期 按结构反证判 absent_in_source；页码 358(首页)/359(末页) 合成 358-359，講演番号 8-213 不是页码",
     "关键词行 «キーワード: 論理的思考力 評価 FD» 与并列英文行 «Keywords: Methodical Mind, Evaluation, FD» 互证，日文以空格分隔按 3 条记；英文行是同义对译，未另计条目",
-    "全文无摘要段 (关键词行后直接 «1. はじめに»)，也无正文引文标记 (文末 2 条书目在正文未标注引用位置)，两者均按结构反证判 absent_in_source"
+    "全文无摘要段 (关键词行后直接 «1. はじめに»)，也无正文引文标记 (文末 2 条书目在正文未标注引用位置)，两者均按结构反证判 absent_in_source",
+    "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=平成21年度工学・工業教育研究講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
    ],
    "title_normalized": "学生の論理的思考力を高めるノートの開発",
    "title_en_normalized": "Development of a Notebook to Improve Logical Thinking Power of Students",
-   "journal_normalized": "平成21年度工学・工業教育研究講演会講演論文集",
+   "journal_normalized": null,
    "journal_en_normalized": null,
    "pages_range_normalized": "358-359",
    "abstract_normalized": null,

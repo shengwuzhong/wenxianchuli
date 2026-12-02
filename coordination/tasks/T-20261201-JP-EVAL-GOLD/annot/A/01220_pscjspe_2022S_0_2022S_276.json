@@ -4,9 +4,16 @@
  "document_type": "article",
  "title": "高解像度化深層学習を用いたサブピクセルゴーストイメージングによる広域微小欠陥検査(第1報)―微小散乱物体を用いた実験による原理確認―",
  "title_en": null,
- "authors": ["片岡将磨", "水谷康弘", "上野原努", "高谷裕浩"],
- "affiliations": ["大阪大学"],
- "journal": "2022年度精密工学会春季大会学術講演会講演論文集",
+ "authors": [
+  "片岡将磨",
+  "水谷康弘",
+  "上野原努",
+  "高谷裕浩"
+ ],
+ "affiliations": [
+  "大阪大学"
+ ],
+ "journal": null,
  "journal_en": null,
  "year": 2022,
  "volume": null,
@@ -16,48 +23,233 @@
  "abstract": null,
  "abstract_en": null,
  "body_excerpt": "大口径光学素子の品質保証や半導体の欠陥検査などで，広域にわたる微小欠陥の位置検出が求められている．例えば，半導体ウエハの欠陥検査では，直径 300 mm のウエハから 10 nm の欠陥を検出する必要がある．",
- "citation_spans": ["[1]"],
- "references": [
-  {"raw": "[1] A. V. Belinskii et al.: Two-photon optics: diffraction, holography, and transformation of two-dimensional signals, JETP, 78, (1994) , 259.", "title": "Two-photon optics: diffraction, holography, and transformation of two-dimensional signals", "authors": ["A. V. Belinskii et al."], "year": 1994, "journal": "JETP", "volume": "78", "issue": null, "pages": "259", "doi": null},
-  {"raw": "[2] Y. Mizutani et al.: Ghost Imaging with Deep Learning for Position Mapping of Weakly Scattered Light Source, Nanomanuf. Metrol., 4, (2021), 37.", "title": "Ghost Imaging with Deep Learning for Position Mapping of Weakly Scattered Light Source", "authors": ["Y. Mizutani et al."], "year": 2021, "journal": "Nanomanuf. Metrol.", "volume": "4", "issue": null, "pages": "37", "doi": null}
+ "citation_spans": [
+  "[1]"
  ],
- "funding": ["JSPS 科研費 JP19H02154", "JP20H05886"],
+ "references": [
+  {
+   "raw": "[1] A. V. Belinskii et al.: Two-photon optics: diffraction, holography, and transformation of two-dimensional signals, JETP, 78, (1994) , 259.",
+   "title": "Two-photon optics: diffraction, holography, and transformation of two-dimensional signals",
+   "authors": [
+    "A. V. Belinskii et al."
+   ],
+   "year": 1994,
+   "journal": "JETP",
+   "volume": "78",
+   "issue": null,
+   "pages": "259",
+   "doi": null
+  },
+  {
+   "raw": "[2] Y. Mizutani et al.: Ghost Imaging with Deep Learning for Position Mapping of Weakly Scattered Light Source, Nanomanuf. Metrol., 4, (2021), 37.",
+   "title": "Ghost Imaging with Deep Learning for Position Mapping of Weakly Scattered Light Source",
+   "authors": [
+    "Y. Mizutani et al."
+   ],
+   "year": 2021,
+   "journal": "Nanomanuf. Metrol.",
+   "volume": "4",
+   "issue": null,
+   "pages": "37",
+   "doi": null
+  }
+ ],
+ "funding": [
+  "JSPS 科研費 JP19H02154",
+  "JP20H05886"
+ ],
  "software": [],
  "datasets": [],
  "presence": {
-  "标题": "present", "作者": "present", "机构": "present", "期刊": "present",
-  "出版年": "present", "卷": "absent_in_source", "期": "absent_in_source", "页码": "present",
-  "关键词": "absent_in_source", "摘要": "absent_in_source", "正文": "present", "引文句": "present",
-  "参考文献": "present", "基金": "present", "软件": "absent_in_source",
+  "标题": "present",
+  "作者": "present",
+  "机构": "present",
+  "期刊": "absent_in_source",
+  "出版年": "present",
+  "卷": "absent_in_source",
+  "期": "absent_in_source",
+  "页码": "present",
+  "关键词": "absent_in_source",
+  "摘要": "absent_in_source",
+  "正文": "present",
+  "引文句": "present",
+  "参考文献": "present",
+  "基金": "present",
+  "软件": "absent_in_source",
   "数据集": "absent_in_source"
  },
  "evidence": {
-  "标题": [{"page": 0, "uid": "u0_2", "kind": "quote", "quote": "高解像度化深層学習を用いたサブピクセルゴーストイメージングによる広域微小欠陥検査(第1報)―微小散乱物体を用いた実験による原理確認―"}],
-  "作者": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "大阪大学 ○片岡将磨, 水谷康弘, 上野原努, 高谷裕浩"}],
-  "机构": [{"page": 0, "uid": "u0_3", "kind": "quote", "quote": "大阪大学 ○片岡将磨, 水谷康弘, 上野原努, 高谷裕浩"}],
-  "期刊": [{"page": 0, "uid": "u0_11", "kind": "quote", "quote": "2022年度精密工学会春季大会学術講演会講演論文集"}],
-  "出版年": [{"page": 0, "uid": "u0_0", "kind": "quote", "quote": "Copyright © 2022 JSPE"},
-              {"page": 0, "uid": "u0_11", "kind": "quote", "quote": "2022年度精密工学会春季大会学術講演会講演論文集"}],
-  "卷": [{"page": 0, "uid": "u0_11", "kind": "counter", "quote": "2022年度精密工学会春季大会学術講演会講演論文集", "how": "全文 2 页逐块扫描；讲演论文集按大会名标识，页眉仅印「Copyright © 2022 JSPE」与论文番号 D25，无「第N巻/N巻/Vol.N」任一形态；此类 proceedings 不编卷"}],
-  "期": [{"page": 1, "uid": "u1_1", "kind": "counter", "quote": "D25", "how": "页眉与页脚仅有大会名、论文番号 D25 与页码，无「第N号/No.N/Suppl.」任一形态；2022 年度春季大会本身即会期标识，不另设期号"}],
-  "页码": [{"page": 0, "uid": "u0_12", "kind": "quote", "quote": "276"},
-            {"page": 1, "uid": "u1_17", "kind": "quote", "quote": "277"}],
-  "关键词": [{"page": 0, "uid": "u0_4", "kind": "counter", "quote": "1. 緒言", "how": "全文 2 页扫描；题名(p0:u0_2)下直接是作者所属行(p0:u0_3)，随后即「1. 緒言」，无「キーワード/Key words/Keywords/索引用語」标记行；文末为 5. 結言、謝辞、参考文献，亦无关键词区（讲演论文集体裁不设关键词）"}],
-  "摘要": [{"page": 0, "uid": "u0_4", "kind": "counter", "quote": "1. 緒言", "how": "文首无「概要/要旨/抄録/Abstract/Summary」标题行，题名与作者行之后紧接「1. 緒言」正文；全文 2 页共 6 节(緒言~結言)均为正文，无独立摘要段，属讲演论文集（2 页短稿）体裁"}],
-  "正文": [{"page": 0, "uid": "u0_4", "kind": "quote", "quote": "1. 緒言"},
-           {"page": 0, "uid": "u0_6", "kind": "quote", "quote": "大口径光学素子の品質保証や半導体の欠陥検査などで，広域にわたる微小欠陥の位置検出が求められている．"}],
-  "引文句": [{"page": 0, "uid": "u0_6", "kind": "quote", "quote": "照明光と応答光の揺らぎの二次相関を用いて画像を再構成するゴーストイメージング(GhosImaging: GI)がある[1]．"}],
-  "参考文献": [{"page": 1, "uid": "u1_13", "kind": "quote", "quote": "参考文献"},
-               {"page": 1, "uid": "u1_14", "kind": "quote", "quote": "[1] A. V. Belinskii et al.: Two-photon optics: diffraction, holography, and transformation of two-dimensional signals, JETP, 78, (1994) , 259."},
-               {"page": 1, "uid": "u1_14", "kind": "quote", "quote": "[2] Y. Mizutani et al.: Ghost Imaging with Deep Learning for Position Mapping of Weakly Scattered Light Source, Nanomanuf. Metrol., 4, (2021), 37."}],
-  "基金": [{"page": 1, "uid": "u1_11", "kind": "quote", "quote": "本研究は JSPS 科研費 JP19H02154, JP20H05886 の助成を受けたものである"}],
-  "软件": [{"page": 1, "uid": "u1_9", "kind": "counter", "quote": "エポック学習したときの学習曲線を に示す．", "how": "第 3 节学习条件段(p1:u1_6/u1_9)只给网络结构、损失函数(交差エントロピー誤差)与最適化手法，未点名任何深度学习框架或工具；全文 2 页无 TensorFlow/PyTorch/Keras/MATLAB/Python 等名称与版本号"}],
-  "数据集": [{"page": 1, "uid": "u1_6", "kind": "counter", "quote": "上記の条件で学習するデータセットを作成した．", "how": "训练/验证数据为按 PSF 条件自建的仿真数据集(p1:u1_6)，实验样本为自制シリカ粒子；无 PDB/NCBI/UniProt/GenBank 类登录号，也无○○データベース/統計調査 等外部数据集引用"}]
+  "标题": [
+   {
+    "page": 0,
+    "uid": "u0_2",
+    "kind": "quote",
+    "quote": "高解像度化深層学習を用いたサブピクセルゴーストイメージングによる広域微小欠陥検査(第1報)―微小散乱物体を用いた実験による原理確認―"
+   }
+  ],
+  "作者": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "大阪大学 ○片岡将磨, 水谷康弘, 上野原努, 高谷裕浩"
+   }
+  ],
+  "机构": [
+   {
+    "page": 0,
+    "uid": "u0_3",
+    "kind": "quote",
+    "quote": "大阪大学 ○片岡将磨, 水谷康弘, 上野原努, 高谷裕浩"
+   }
+  ],
+  "期刊": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "2022年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页 33 块扫描完毕；该行是「大会名 + 予稿集/要旨集」，后接開催日/会場/大会番号，属**会场名**；全文无「誌名, 巻(号), 頁」形态的独立刊名行，按 ANNOTATION §4 期刊 v3 判 absent_in_source（不据 J-STAGE 刊代码回填）"
+   }
+  ],
+  "出版年": [
+   {
+    "page": 0,
+    "uid": "u0_0",
+    "kind": "quote",
+    "quote": "Copyright © 2022 JSPE"
+   },
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "quote",
+    "quote": "2022年度精密工学会春季大会学術講演会講演論文集"
+   }
+  ],
+  "卷": [
+   {
+    "page": 0,
+    "uid": "u0_11",
+    "kind": "counter",
+    "quote": "2022年度精密工学会春季大会学術講演会講演論文集",
+    "how": "全文 2 页逐块扫描；讲演论文集按大会名标识，页眉仅印「Copyright © 2022 JSPE」与论文番号 D25，无「第N巻/N巻/Vol.N」任一形态；此类 proceedings 不编卷"
+   }
+  ],
+  "期": [
+   {
+    "page": 1,
+    "uid": "u1_1",
+    "kind": "counter",
+    "quote": "D25",
+    "how": "页眉与页脚仅有大会名、论文番号 D25 与页码，无「第N号/No.N/Suppl.」任一形态；2022 年度春季大会本身即会期标识，不另设期号"
+   }
+  ],
+  "页码": [
+   {
+    "page": 0,
+    "uid": "u0_12",
+    "kind": "quote",
+    "quote": "276"
+   },
+   {
+    "page": 1,
+    "uid": "u1_17",
+    "kind": "quote",
+    "quote": "277"
+   }
+  ],
+  "关键词": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "1. 緒言",
+    "how": "全文 2 页扫描；题名(p0:u0_2)下直接是作者所属行(p0:u0_3)，随后即「1. 緒言」，无「キーワード/Key words/Keywords/索引用語」标记行；文末为 5. 結言、謝辞、参考文献，亦无关键词区（讲演论文集体裁不设关键词）"
+   }
+  ],
+  "摘要": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "counter",
+    "quote": "1. 緒言",
+    "how": "文首无「概要/要旨/抄録/Abstract/Summary」标题行，题名与作者行之后紧接「1. 緒言」正文；全文 2 页共 6 节(緒言~結言)均为正文，无独立摘要段，属讲演论文集（2 页短稿）体裁"
+   }
+  ],
+  "正文": [
+   {
+    "page": 0,
+    "uid": "u0_4",
+    "kind": "quote",
+    "quote": "1. 緒言"
+   },
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "大口径光学素子の品質保証や半導体の欠陥検査などで，広域にわたる微小欠陥の位置検出が求められている．"
+   }
+  ],
+  "引文句": [
+   {
+    "page": 0,
+    "uid": "u0_6",
+    "kind": "quote",
+    "quote": "照明光と応答光の揺らぎの二次相関を用いて画像を再構成するゴーストイメージング(GhosImaging: GI)がある[1]．"
+   }
+  ],
+  "参考文献": [
+   {
+    "page": 1,
+    "uid": "u1_13",
+    "kind": "quote",
+    "quote": "参考文献"
+   },
+   {
+    "page": 1,
+    "uid": "u1_14",
+    "kind": "quote",
+    "quote": "[1] A. V. Belinskii et al.: Two-photon optics: diffraction, holography, and transformation of two-dimensional signals, JETP, 78, (1994) , 259."
+   },
+   {
+    "page": 1,
+    "uid": "u1_14",
+    "kind": "quote",
+    "quote": "[2] Y. Mizutani et al.: Ghost Imaging with Deep Learning for Position Mapping of Weakly Scattered Light Source, Nanomanuf. Metrol., 4, (2021), 37."
+   }
+  ],
+  "基金": [
+   {
+    "page": 1,
+    "uid": "u1_11",
+    "kind": "quote",
+    "quote": "本研究は JSPS 科研費 JP19H02154, JP20H05886 の助成を受けたものである"
+   }
+  ],
+  "软件": [
+   {
+    "page": 1,
+    "uid": "u1_9",
+    "kind": "counter",
+    "quote": "エポック学習したときの学習曲線を に示す．",
+    "how": "第 3 节学习条件段(p1:u1_6/u1_9)只给网络结构、损失函数(交差エントロピー誤差)与最適化手法，未点名任何深度学习框架或工具；全文 2 页无 TensorFlow/PyTorch/Keras/MATLAB/Python 等名称与版本号"
+   }
+  ],
+  "数据集": [
+   {
+    "page": 1,
+    "uid": "u1_6",
+    "kind": "counter",
+    "quote": "上記の条件で学習するデータセットを作成した．",
+    "how": "训练/验证数据为按 PSF 条件自建的仿真数据集(p1:u1_6)，实验样本为自制シリカ粒子；无 PDB/NCBI/UniProt/GenBank 类登录号，也无○○データベース/統計調査 等外部数据集引用"
+   }
+  ]
  },
  "notes": [
   "本文为 2 页讲演论文集短稿（论文番号 D25，页码 276-277），无摘要与关键词，皆按结构反证判 absent_in_source",
   "作者行含「○」讲演者标记与机构名「大阪大学」，按规范剥去 ○ 后按逗号拆 4 人，机构取「大阪大学」",
   "刊名为大会论文集名「2022年度精密工学会春季大会学術講演会講演論文集」，非期刊卷期，故卷、期均判 absent_in_source，出版年取版权行 2022",
-  "基金见謝辞段前的致助记（JSPS 科研費 JP19H02154, JP20H05886），照原文记两个课题编号；参考文献仅 2 条，为 [1][2] 编号制"
+  "基金见謝辞段前的致助记（JSPS 科研費 JP19H02154, JP20H05886），照原文记两个课题编号；参考文献仅 2 条，为 [1][2] 编号制",
+  "2026-12-02[JOURNAL-FP/路线A] 原判 期刊=present（值=2022年度精密工学会春季大会学術講演会講演論文集）改为 absent_in_source：该值是大会名/予稿集/要旨集（会场名）或 J-STAGE 刊代码兜底填入的会议录名，按 ANNOTATION §4 期刊 v3 不算刊名；反证见 evidence.期刊，原值留在本任务 journal_realign_plan.json 台账里。"
  ]
 }
