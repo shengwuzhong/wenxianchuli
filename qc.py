@@ -322,7 +322,7 @@ def _doc_scan(doc, dd):
     hit = _SCAN_CACHE.get(key)
     if hit and hit[0] == mt:
         return hit[1]
-    p0, texts, marks = [], [], False
+    p0, p1, texts, marks = [], [], [], False
     udir = os.path.join(dd, "unified")
     if os.path.isdir(udir):
         for f in sorted(os.listdir(udir)):
@@ -342,7 +342,9 @@ def _doc_scan(doc, dd):
                     marks = True
                 if int(mm.group(1)) == 0:
                     p0.append((u.get("type"), t))
-    info = {"p0": p0, "text": "\n".join(texts), "ref_marks": marks}
+                elif int(mm.group(1)) == 1:
+                    p1.append((u.get("type"), t))
+    info = {"p0": p0, "p1": p1, "text": "\n".join(texts), "ref_marks": marks}
     if len(_SCAN_CACHE) > 512:
         _SCAN_CACHE.clear()
     _SCAN_CACHE[key] = (mt, info)
@@ -392,12 +394,34 @@ def _abstract_head_state(p0, meta, lang):
     return ABSENT
 
 
+_ORG_HINT = re.compile(
+    u"大学|大学院|研究科|学部|学科|研究所|研究センター|センター|機構|株式会社|有限会社|会社|"
+    u"病院|財団|法人|学校|高校|専門学校|Univ|University|Institute|College|School|Department|"
+    u"Laborator|Inc\\.|Ltd", re.I)
+
+
+def _affil_absent_by_source(scan):
+    """首页(第 0/1 页)完全没有机构词 → 判原文无机构。
+
+    只用来把「源缺失」从 MISSING 里摘出来，不改有候选时的判定：
+    两页里一个机构词都没有时，抽取器不可能抽到机构。
+    """
+    for key in ("p0", "p1"):
+        for item in (scan or {}).get(key) or []:
+            t = item[1] if isinstance(item, (tuple, list)) and len(item) > 1 else str(item)
+            if _ORG_HINT.search(t or ""):
+                return False
+    return True
+
+
 def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
     """16 类字段的存在性三态(+未检测)。返回 {字段key: 状态}。
 
     保守原则: 只有拿到"原文结构反证"才判 absent_in_source; 其余空缺一律 missing
-    (算失败)。标题/作者/期刊/年/页码/正文/机构 永不判 absent —— 这些是论文的结构
-    必备件, 抽不到就是抽不到, 不该由程序替它开脱。
+    (算失败)。标题/作者/期刊/年/页码/正文 永不判 absent —— 这些是论文的结构
+    必备件, 抽不到就是抽不到。
+    机构是唯一例外(2026-12-02): 首页两页都找不到任何机构词时判 ABSENT,
+    否则「原文无机构」会被长期记成抽取失败(实测 86 篇)。
     """
     m = meta
     if m is None:
@@ -437,7 +461,15 @@ def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
     st["authors"] = PRESENT if m.get("authors") else MISSING
     recs = ner_lite_records(doc, ner_root)
     org_n = sum(1 for r in recs if isinstance(r, dict) and r.get("kind") == "org")
-    st["affiliations"] = PRESENT if affiliation_present(m, org_n) else MISSING
+    # 2026-12-02: 分清「抽不到」与「原文没有」。首页两页完全没有机构词时,
+    # 抽取器不可能抽到, 继续记 MISSING 会让「抽不出来」的分母长期虚高
+    # (实测 86 篇属此类; 见 coordination/eval/affiliation_signals/)。
+    if affiliation_present(m, org_n):
+        st["affiliations"] = PRESENT
+    elif _affil_absent_by_source(scan):
+        st["affiliations"] = ABSENT
+    else:
+        st["affiliations"] = MISSING
 
     # —— 卷/期: 免卷期刊(通卷编号)与 DOI 期位留空 = 原文结构里没有 ——
     jv = _journal_value(m)
