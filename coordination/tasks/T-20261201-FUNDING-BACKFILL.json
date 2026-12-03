@@ -1,0 +1,34 @@
+{
+ "id": "T-20261201-FUNDING-BACKFILL",
+ "title": "按 §5.1 定点回刷: funding 空的 627 篇补抽(规则+LLM兜底)",
+ "priority": "P1",
+ "owner": "deepseek",
+ "status": "done",
+ "depends_on": [],
+ "allowed_files": [
+  "out/**",
+  "coordination/backups/T-20261201-FUNDING-BACKFILL/**"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "main",
+ "base_commit": "main",
+ "acceptance": [
+  "dry-run 先出清单",
+  "--apply 前逐篇断言仅 funding 变化",
+  "备份+AUDIT+RESTORE 齐全"
+ ],
+ "handoff_to": "",
+ "created_at": "2026-12-01T05:26:30+00:00",
+ "updated_at": "2026-12-01T06:18:37+00:00"
+}

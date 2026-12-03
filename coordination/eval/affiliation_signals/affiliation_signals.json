@@ -1,0 +1,8204 @@
+{
+ "schema": 1,
+ "generated": "2026-12-02T10:49:27.454371",
+ "out_root": "D:\\处理工具\\2\\multidoc-ocr-compare-main\\out",
+ "doc_count": 645,
+ "resolved": {},
+ "docs": {
+  "00002_networkpolymer1996_26_Supplement_26_229": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00006_jasvet_33_1_33_17": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00009_use_25_0_25_KJ00005807509": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "© Hiroto Yamazaki, Osamu Matsuda and Oliver B. Wright",
+      "Graduate School of Engineering, Hokkaido University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "00025_jaee2001_8_4_8_4_16": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Master student, Dept. of Urban Management, Kyoto University, Kyoto, Japan",
+      "student, Dept. of Urban Management, Kyoto University, Kyoto",
+      "Member of JAEE, Associate Professor, Dept. of Urban Management, Kyoto University, Kyoto"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "00026_ieejpes_132_4_132_4_309": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "早稲田大学 大学院 先進理工学研究科 電気・情報生命専攻〒 169-8555 東京都新宿区大久保 3-4-1 63-6-6BGraduate School of Advanced Science and Engineering, Major"
+     ]
+    },
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "早稲田大学 大学院 先進理工学研究科 電気・情報生命専攻〒 169-8555 東京都新宿区大久保 3-4-1 63-6-6BGraduate School of Advanced Science and Engineering, Major"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "00028_itetr_35.10_0_35.10_43": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "NHK 放送技術研究所 ㊞157-8510 東京都世田谷区砧1-10-11"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "00032_kakyoshi_49_10_49_KJ00003522507": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "00038_tjem_208_3_208_3_261": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Gastroenterology, Affiliated Ruijin Hospital of Shanghai Second Medical University, Shanghai, P.R. China",
+      "Second Affiliated Hospital of Lanzhou University, Lanzhou, Gansu, P.R. China"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 7
+  },
+  "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "00052_jsmeiip_2001_0_2001_169": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Yusuke TAKAHASHI, Takashi NAKAZAWA",
+      "Hiroshi YAMAURA, Kyosuke ONO",
+      "Graduate Course of Tokyo Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "00053_jjsai_17_5_17_553": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00054_analsci_20_3_20_3_575": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Chemistry, Faculty of Integrated Arts and Sciences, The University of Tokushima",
+      "Department of Chemistry, Faculty of Education, Iwate University",
+      "Hitachi Sciencesystems Co. Ltd., Hitachinaka"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 8
+  },
+  "00057_jjca1963_43_2_43_2_AP3": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00066_internalmedicine_56_21_56_8968-17": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Neurology, Nara City Hospital, Japan",
+      "Department of Infectious Disease, Nara City Hospital, Japan",
+      "Department of Intensive Care Unit, Nara City Hospital, Japan"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 7
+  },
+  "00067_shogakushodoshi_2024_34_2024_1": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00068_bpb_43_10_43_b20-00050": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "China-Japan Union Hospital of Jilin University; 126 Sendai Street, Changchun, Jilin 130033, China;",
+      "Hospital of Xi'an Jiaotong University; 76 Yanta West Street, Xi'an, Shaanxi 710061, China."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "00074_jslis_71_1_71_18": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Niigata University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 16
+  },
+  "00082_ktpps_2018_65_2018_26": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "00083_jjshs1_81_1_81_1_67": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Faculty of Agriculture, Kyushu University, Fukuoka 812-8581, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "00084_jsis_2010_611_2010_611_157": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 8
+  },
+  "00088_kazekosymp_19_0_19_0_247": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "神奈川大学工学部建築学科 教授"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "00091_cpb_68_11_68_c20-00540": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Faculty of Pharmacy, Kindai University; 3–4–1 Kowakae, Higashi-Osaka, Osaka 577–8502, Japan."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 8
+  },
+  "00092_jsmemecjo_2007.4_0_2007.4_223": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "〔No.07-1〕 日本機械学会 2007年度年次大会講演論文集 (4) 〔2007-9.9~12,吹田市〕 Electro-abrasive Polishing by utilizing Conductive Lapping Tape"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "00093_analsci_31_10_31_1027": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "School of Chemistry and Chemical Engineering, Southeast University, Nanjing 211189, P. R. China"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "00094_shogakushodoshi_2010_20_2010_20_81": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00101_kyotoms1969_40_1_40_1_221": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00102_jes_13_3_13_3_93": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Equine Research Institute, Japan Racing Association"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 8
+  },
+  "00107_jiebiomassronbun_3_0_3_68": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Hiroto SASAKI, Yusuke EDASHIGE (Ehime Univ.) Toshiaki HANAOKA, Kinya SAKANISHI"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "00108_jie_97_7_97_171": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "00120_scs_38_5_38_5_323": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Neurosurgery, National Hospital Organization, Himeji Medical Center, Himeji, Hyogo, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 11
+  },
+  "00128_jsmermd_2017_0_2017_1P1-C07": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Takatoshi KINJO and Takeshi AOKI"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "00129_jshuppan_52_0_52_1": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00139_analsci_32_1_32_79": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Research Laboratory for Nuclear Reactors, Tokyo Institute of Technology, 2-12-1-N1-6 O-Okayama, Meguro, Tokyo 152–8550, "
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "00148_yoken_54_2_54_JJID.2001.47": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Virology, Okayama University Graduate School of Medicine and Dentistry, Shikata 2-5-1, Okayama 700-8558, J"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "00149_jsmemecjo_V.01.1_0_V.01.1_79": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00150_circj_82_2_82_CJ-66-0148": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Nagoya University Graduate School of Medicine, Aichi",
+      "Osaka University Graduate School of Medicine, Osaka",
+      "Aichi Medical University, Aichi"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 0
+  },
+  "00152_jaabe_5_2_5_2_435": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Professor, Tsukuba University of Technology",
+      "Associate Professor, Tianjin University, Tianjin, China",
+      "Associate Professor, The Hong Kong Polytechnic University"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 2
+  },
+  "00153_ijshs_3_Special_Issue_2005_3_Special_Issue_2005_245": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Life Sciences, University of Tokyo 3-8-1 Komaba, Meguro, Tokyo 153-8902 Japan pesu@sannet.ne.jp",
+      "Graduate School of Human Sciences, Waseda University 2-579-15 Mikajima, Tokorozawa, Saitama 359-1192 Japan",
+      "Faculty of Sports Sciences, Waseda University 2-579-15 Mikajima, Tokorozawa, Saitama 359-1192 Japan ["
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 10
+  },
+  "00154_avd_18_1_18_ar.25-00007": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Materials and Methods: To survey the current status of vascular treatments performed by vascular surgeons in Japan, the "
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00155_cpb_72_1_72_c23-00626": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Analytical Chemistry, Faculty of Pharmaceutical Sciences, Hoshi University, 2–4–41 Ebara, Shinagawa-ku, To",
+      "Department of Pharmaceutical Sciences, Tokyo Metropolitan Institute of Public Health, 3–24–1 Hyakunincho, Shinjuku-ku, T",
+      "Department of Clinical Pharmacy, Faculty of Pharmaceutical Sciences, Shonan University of Medical Sciences, 16–10 Kamish"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "00157_ekitou_2015_0_2015__1B03": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Molecular Engineering, Graduate school of Engineering, Kyoto University, Kyoto daigaku-katsura, Nishikyo-k",
+      "Department of Applied Chemistry, Graduate School of Engineering, Osaka University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "00162_epstemindsci_3_1_3_5": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "鹿児島大学教授 Email: siba@leh.kagoshima-u.ac.jp"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00170_arfe_56_3_56_124": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Agro-Industrial Technology, Faculty of Agro-industry, Kasetsart University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00174_jjps1957_46_2_46_2_185": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "岩手医科大学大学院歯学研究科歯科補綴学専攻（指導：田中久敏教授）"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "00180_ieejias_126_3_126_3_345": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Hiroshi Mochizuki Student Member",
+      "Akira Asano Non-member",
+      "Minoru Sano Member"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 4
+  },
+  "00184_jalps_49_1_49_59": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00185_circj_79_9_79_CJ-15-0811": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00191_jasj_57_7_57_KJ00001457723": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "TOA"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00199_jpsgaiyo_64.2.2_0_64.2.2_144_2": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "00201_matertrans_53_7_53_M2012059": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Geologic Environment Division, Korea Institute of Geoscience and Mineral Resources (KIGAM), Gwahang-no 92, Yuseong-gu, D",
+      "Resources Recycling Engineering Department, University of Science and Technology of Korea, Gwahang-no 113, Yuseong-gu, D"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "00204_isms_69_3_69_315": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "00206_bpb_25_8_25_8_970": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Environmental Biochemistry, Graduate School of Pharmaceutical Sciences, Osaka University; 1–6 Yamada-oka, ",
+      "Department of Molecular Biology, Graduate School of Pharmaceutical Sciences, Nagoya City University; 3–1 Tanabe-dori, Mi"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "00209_marketing_36_2_36_2016.041": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "流通科学大学 商学部 教授"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00212_jarc_5_1_5_2020-066": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Digestive Surgery, Niigata City General Hospital, Niigata, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 14
+  },
+  "00217_jsmermd_2012_0_2012__2A2-A07_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Hirokazu TANAKA, Univ. of Tokyo, hirokazu@ynl.t.u-tokyo.ac.jp",
+      "Hiroshi KAMINAGA, Univ. of Tokyo",
+      "Yoshihiko NAKAMURA, Univ. of Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 3
+  },
+  "00222_ajg_2018s_0_2018s_000028": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "00223_aija_70_596_70_KJ00004390318": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00225_ijaimd_3_2_3_Abstract-S303": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Venue: California State University, Bakersfield (CSUB), USA",
+      "Teikyo Heisei University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "00228_sanjigen_12_0_12_181": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Nagasaki University Faculty of Engineering, ‡Nagasaki University graduate school"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00229_gre_1_0_1_330": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Faculty of Agriculture, Tottori University",
+      "Graduate school of Sustainability Science, Department of Dryland Science, Tottori University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "00233_jsmekyushu_2005.58_0_2005.58_147": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Masaya NAKAHARA, Hiroyuki KIDO, Kenshiro NAKASHIMA, Shintaro YOSHIMITSU and Hirofumi NOGAMI, Kyushu University, Hakozaki"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "00460_itetr_34.11_0_34.11_39": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "近畿大学生物理工学部 〒649-6493 和歌山県紀の川市西三谷 930"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "00461_jssst_35_4_35_44": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "Akito Monden, 岡山大学大学院自然科学研究科, Grad-uate School of Natural Science and Technology,Okayama University."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "00465_jseeja_2017_0_2017_494": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "00469_jsceja_65_3_65_3_718": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東京都立大学名誉教授，財団法人国土技術研究センター"
+     ]
+    }
+   ],
+   "affil_n": 7,
+   "author_n": 0
+  },
+  "00473_transcom_E105.B_12_E105.B_2021EBP3193": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "The authors are with the Graduate School of Science and Technology, Tokyo University of Science, Noda-shi"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "00478_toxpt_52.1_0_52.1_IL-1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Environmental and Occupational Health, Faculty of Medicine and Health Sciences, Universiti Putra Malaysia",
+      "Malaysian Society of Toxicology",
+      "Malaysia faces significant challenges in toxicology due to industrialization, agricultural practices, environmental poll"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00484_jsee_64_4_64_4_53": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 7
+  },
+  "00486_isijinternational_54_4_54_970": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Metallurgical and Materials Engineering, Indian Institute of Technology Roorkee, Roorkee-247667 India."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "00487_jjapbot_92_1_92_92_1_10764": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Authors should submit manuscripts by electronic ways in principle. Send Microsoft files of Microsoft Office Word form fo",
+      "References should be cited as, for example, (Tanaka1989a), Tanaka (1989a) or (McNeill et al. 2006, Ohashi and Iokawa 200",
+      "kiki. huh.harvard.edu"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 0
+  },
+  "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Hubei Order parameterin \\mathrm{CKU}_2\\mathrm{SI}_2 and SP-NMR under pressure Himeji Institute of Technology, Hokkaido U"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "00491_tmrsj_33_3_33_737": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Faculty of Engineering, Department of Electronic Intelligence and Systems",
+      "Hachinohe Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 9
+  },
+  "00492_circj_73_8_73_CJ-08-1146": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 9
+  },
+  "00494_wmr1990_18_5_18_5_276": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "00495_ihj_62_5_62_21-106": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "This research was supported by the research grant D2 from Kansai Medical University."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 12
+  },
+  "00504_joh_59_5_59_17-0051-OA": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Hygiene and Preventive Medicine, Fukushima Medical University School of Medicine",
+      "Nakano Clinic",
+      "Fukushima Occupational Health Promotion Center"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 8
+  },
+  "00509_ajg_2013s_0_2013s_152": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00512_jat_10_2_10_2_93": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Third Department of Internal Medicine, Faculty of Medicine, Fukui Medical University, Fukui",
+      "Department of Radiology, Takamura Hospital, Fukui"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "00518_jjace_34_0_34_34-03": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "横浜国立大学 (Yokohama National University)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "00522_matertrans_53_12_53_M2012218": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Materials, Physics and Energy Engineering, Graduate School of Engineering, Nagoya University, Nagoya 464-8",
+      "Department of Materials Science and Engineering, Graduate School of Engineering, Kyoto University, Kyoto 606-8501, Japan",
+      "Department of Materials Science and Engineering, Graduate School of Engineering, Kyoto University"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "00526_jjrs_9_2_9_09020093": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "山形大学医学部内科学第一（循環・呼吸・腎臟内科学）"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "00530_jtsjs_133_0_133_43": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "00531_jscejhe_72_4_72_I_313": {
+   "signals": [
+    {
+     "kind": "empty_recovered",
+     "field": "affiliations",
+     "evidence": [
+      "正会員 株式会社ダイクレ 技術開発部 (〒737-8513 広島県呉市築地町1-24)"
+     ]
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "00534_jsmeatem_2011.10_0_2011.10__OS13-1-4-": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Mechanical Engineering, Keio University",
+      "DAIPLA WINTES Co. Ltd."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "00535_irdr_12_4_12_2023.01086": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Shanghai Health Development Research Center, Shanghai, China",
+      "School of Public Administration, Hainan University, Hainan, China",
+      "Center for Clinical Sciences, National Center for Global Health and Medicine, Tokyo, Japan."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 7
+  },
+  "00536_let_57_0_57_1": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00538_jsmekanto_2014.20_0_2014.20__10810-1_": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kazuyuki KOJIMA, Saitama University, 255 Shimo-Okubo, Sakura-ku, Saitama",
+      "Takahiro OKUMURA, Saitama Medical University, Shinanomachi 35, Shinjuku-ku, Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "00539_cookeryscience1995_38_3_38_221": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "畿央大学 (Kio University)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 7
+  },
+  "00546_ciqs_2015_0_2015_124": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "00547_pps_17_2_17_185": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Agricultural Science, Tohoku University, Sendai 981-8555, Japan",
+      "School of Food, Agricultural and Environmental Sciences, Miyagi University, Sendai 982-0215, Japan"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "00548_jjloa2008_2008_19_2008_19_28": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00549_ijerd_12_1_12_60": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "KEN N. FLORENTINO Visayas State University, Baybay City, Philippines Email: kennoya.florentino@vsu.edu.ph",
+      "ROMEL B. ARMECIN Visayas State University, Baybay City, Philippines",
+      "Visayas State University, Baybay City, Philippines"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 3
+  },
+  "00559_mycosci_58_4_58_MYC58297": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "CAS Key Laboratory of Forest Ecology and Management, Institute of Applied Ecology, Shenyang 110016, PR China",
+      "University of Chinese Academy of Sciences, Beijing 100049, PR China"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "00563_ibk_66_3_66_1115": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00567_jsmemecjo_2009.5_0_2009.5_159": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "〔No.09-1〕 日本機械学会 2009年度年次大会講演論文集 (5) 〔2009-9.13~16,盛岡市〕 ○ 佐藤 正和 (日大), 佐藤弘輝 (日大), 田村啓輔 (日大)"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 8
+  },
+  "00579_sabo_75_1_75_Pict01_2": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00580_mgkk_10_0_10_KJ00008993757": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00582_ieiej_43_8_43_503": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "和歌山工業高等専門学校電気情報工学科教授"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00584_kikaic1979_71_712_71_712_3486": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "岡山県立大学大学院情報系工学研究科(719-1197 総社市窪木 111)."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "00589_jsyap_13_0_13_KJ00001994344": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "聖德大学人文学部（Faculty of Humanities, Seitoku University）"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "00600_cha1953_2004_97_2004_97_1": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "00606_jsmeted_2005_0_2005_53": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "00607_amjspp_20_0_20_132": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "日本学術振興会特別研究員・岡山大学"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Nihon Univ., Nagoya Univ.",
+      "Univ. of Tokyo^A, JSPS^B, UEC^C, RIKEN^D"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "00612_aijjse_68B_0_68B_207": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "武葳野大学大学院工学研究科 准教授",
+      "岐阜工業高等專門学校 建築学科 教授"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "00615_rheology_32_5_32_5_303": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Faculty of Education, Shiga University",
+      "Department of Mechanophysics Engineering, Graduate School of Engineering, Osaka University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "00616_jsmemecjo_2003.2_0_2003.2_159": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Shigeo FUJIKAWA, Hokkaido University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "00621_ijat_15_5_15_581": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Doshisha University",
+      "IHI Corporation, Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 8
+  },
+  "00623_ihj_59_6_59_17-563": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 11
+  },
+  "00624_jjasas1989_2008_20_2008_20_190": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "おおいしたかし●神戸市外国語大学 南アジア近現代史"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "00794_jos_71_6_71_ess21435": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "State Key Laboratory of Solid Lubrication, Lanzhou Institute of Chemical Physics, Chinese Academy of Sciences, Lanzhou 7",
+      "University of Chinese Academy of Sciences, Beijing",
+      "Correspondence to: Qin Zhao, State Key Laboratory of Solid Lubrication, Lanzhou Institute of Chemical Physics, Chinese A"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "00799_jsmermd_2010_0_2010__2A2-D27_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Ryoma ARAI, Tokyo University of Science, j7506007@ed.noda.tus.ac.jp",
+      "Hiroshi TAKEMURA, Tokyo University of Science",
+      "Hiroshi MIZOGUCHI, Tokyo University of Science"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "00805_jecho_5_4_5_4_93": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Takashi Uehara, MS, Fuminobu Ishikura, MD, Kentaro Otani, PhD, Kasumi Masuda, MS, Toshihiko Asanuma, MD and Shintaro Bep",
+      "School of Allied Health Sciences, Osaka University, Faculty of Medicine"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 8
+  },
+  "00808_ieejjia_5_2_5_184": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Engineering, Nagasaki University 1-14, Bunkyo-machi",
+      "Graduate School of Life Science and System Engineering, Kyushu Institute of Technology Hibikino, Wakamatsu-ku",
+      "Green Electronics Research Institute, Kitakyushu 1-8, Hibikino, Wakamatsu-ku"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "00809_materia1994_41_10_41_10_668": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "京都大学助教授; 大学院工学研究科機械工学専攻"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "00813_fstr_13_4_13_4_418": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Humanities and Sciences, Nara Women's University, Kitauoya-Nishimachi",
+      "Department of Food Science and Nutrition, Nara Women's University, Kitauoya-Nishimachi",
+      "KYOUSEI Science Center for Life and Nature, Nara Women's University, Kitauoya-Nishimachi"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "00820_jpsgaiyo_63.2.3_0_63.2.3_548_3": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 7
+  },
+  "00825_jmath_69_3_69_893": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00826_jsaeronbun_45_6_45_20144785": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "鳥取大学(680-8552 鳥取市湖山町南 4-101)"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "鳥取大学(680-8552 鳥取市湖山町南 4-101)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "00833_jscta1974_29_4_29_4_184": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 8
+  },
+  "00839_bio1996_10_1-2_10_1-2_67": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Division of Chemical Engineering, Graduate School of Engineering Science, Osaka University, Toyonaka, Osaka 560-8531, Ja"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "00841_bmfm_48_0_48_77": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "00847_rtriqr_59_4_59_293": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Electromagnetic Systems Laboratory, Maglev Systems Technology Division"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "00852_bpb_34_1_34_1_135": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Medical ProteoScope Co., Ltd.; Tachibana-Kameido Bldg. 2F, 2–26–10 Kameido, Koto-ku, Tokyo 136–0071, Japan."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "00854_apg_64_2_64_KJ00008877423": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Botany, Graduate School of Science, Kyoto University, Kitashirakawa-oiwake-cho, Sakyo-ku",
+      "Forest Herbarium, Department of National Parks, Wildlife and Plant Conservation"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 12
+  },
+  "00856_jscejhe_71_4_71_164": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "九州大学大学院助教 農学研究院付属水産研究所",
+      "東京理科大学助教 理工学部土木工学科"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 8
+  },
+  "00857_jpsgaiyo_61.2.2_0_61.2.2_139_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tokyo Univ. Shuhei Numazawa, Zensho Yoshida, Masaru Furukawa",
+      "Graduate School of Energy Science"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "00859_pbsj_50_0_50_38": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00861_jcombsj_44_129_44_44.129_171": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "豊橋技術科学大学工学部 〒441-8580 豊橋市天伯町雲雀ヶ丘1-1",
+      "豊橋技術科学大学大学院 〒441-8580 豊橋市天伯町雲雀ヶ丘1-1 Toyohashi University of Technology, 1-1 Hibarigaoka, Tempaku, Toyohashi 441-8580, Ja"
+     ]
+    },
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "豊橋技術科学大学大学院 〒441-8580 豊橋市天伯町雲雀ヶ丘1-1 Toyohashi University of Technology, 1-1 Hibarigaoka, Tempaku, Toyohashi 441-8580, Ja"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "00863_jmsesdm_2012.8_0_2012.8_422": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Engine and Combustion (ECO), Kyushu University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 7
+  },
+  "00871_lsj_38_3_38_176": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Mechanical Sciences and Engineering, Tokyo Institute of Technology, 2-12-1 O-okayama, Meguro-ku, Tokyo 152"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "00872_jsmr_39_3_39_3_47": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Division of Veterinary Pharmacology, Nippon Veterinary and Animal Science University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "00873_jpnjurol_102_2_102_KJ00007186935": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "AUA Secretary",
+      "Loyola University Medical Center, Maywood, USA"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 0
+  },
+  "00874_ajbe_3_0_3_18": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Education, Hiroshima University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "00875_jjars_46_11_46_46110940": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "元879-5593 大分県由布市挾間町医大ヶ丘1—1大分大学医学部附属病院呼吸器内科（総合内科学第 ）（受付日平成20年3月17日）"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "00878_ibra_1_3_1_3_31": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "00880_yakushi_121_12_121_12_995": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Pharmacy, a Department of Obstetrics and Gynecology, b Department of Nursing, c Branch Hospital, Faculty o"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 17
+  },
+  "00881_ijwss_19_0_19_6": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Faculty of Science, Mahasarakham University, Mahasarakham",
+      "Silk Innovation Center, Mahasarakham University, Mahasarakham",
+      "Department of Sericulture of Thailand (Nongkai Province), Thail"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 2
+  },
+  "00884_yoken_64_5_64_64.428": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Internal Medicine, Izumikawa Hospital, Nagasaki 859-1504",
+      "Department of Molecular Microbiology and Immunology",
+      "Department of Investigative Pathology, Nagasaki University"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 7
+  },
+  "00885_jsmebio_2002.14_0_2002.14_237": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "血管新生によって成長した腫瘍に対する治療法の一つとして化学療法が挙げられる。しかし、化学療法における抗癌剤は薬効量と副作用量とが近接しているため、満足いく治療法としては一般的に認知されていない"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "00886_jpstj_66_1_66_28": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Senior Research Fellow, Department of Drug Metabolism",
+      "Merck Research Laboratories, Merck & Co., Inc. West Point, PA, USA"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "00887_ijae_12_2_12_155": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Architecture, National Cheng Kung University, No 1. University Rd. Tainan City, Taiwan",
+      "Department of Industrial Design, National Cheng Kung University, No 1. University Rd. Tainan City, Taiwan"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "00890_japannctam_60_0_60_0_199": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Shin-ichi TAKEHIRO, Kyoto University",
+      "Michio YAMADA, Kyoto University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 0
+  },
+  "00891_johokanri_54_12_54_12_788": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "東北大学附属図書館総務課 (〒980-8576 宮城県仙台市青葉区川内27-1) Tel: 022-795-5907 E-mail: myone@bureau.tohoku.ac.jp"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "00892_jjspe_75_2_75_2_307": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "岐阜女子大学家政学部（岐阜県岐阜市太郎丸80）"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "00893_tja1948_58_1_58_1_35": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "00897_use_36_0_36_KJ00010116265": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "00898_jpsgaiyo_61.1.3_0_61.1.3_542_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Magnetic and superconducting properties of (\\mathrm{MgZn})\\mathrm{C}_{y}\\mathrm{Ni}_{3} and CdCNi_{3} Yokohama National ",
+      "KEK-IMSS",
+      "T. Yamazaki, T. Kori, T. Kashida, Y. Kimishima, M. Uehara K. Oishi"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 6
+  },
+  "01167_timestudies_7_0_7_21": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01171_butsuri_68_5_68_KJ00008685941": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "応募締切 2013年10月～3月開催の国際学会：2013年7月15日(月)，2014年4月～9月開催の国際学会：2014年1月15日"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 2
+  },
+  "01187_internalmedicine_49_10_49_10_941": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Clinical Neuroscience and Therapeutics, Hiroshima University Graduate School of Biomedical Sciences, Hiros",
+      "Department of Hematology and Oncology, Division of Clinical and Experimental Oncology, Research Institute for Radiation "
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 7
+  },
+  "01190_jssoilphysics_144_0_144_9": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Central Region Agricultural Research Center, National Agriculture and Food Research Organization (NARO), 1–2–1 Inada, Jo"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01195_jjsps_42_6_42_KJ00004397698": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01197_kobunshi_73_4_73_141": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01200_jpsgaiyo_75.1_0_75.1_1245": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Spontaneous current, skin and proximity effects in non-Hermitian systems Graduate School of Advanced Sciences of Matter,",
+      "Department of Applied Physics, Hokkaido University",
+      "IIS, University of Tokyo Ken Shobe, Ken-Ichiro Imura, Hideaki Obuse"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 5
+  },
+  "01201_sabo_76_4_76_3": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "エイト日本技術開発 Member, Eight-Japan Engineering Consultants Inc. (tanehira-ka@ej-hds.co.jp) *2 国土交通省国土技術政策総合研究所（現 国土交通省阿蘇砂防事務所"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "01202_aija_75_657_75_657_2537": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "金沢大学理工研究域環境デザイン学系 助教"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "01205_asazoo_44_0_44_19": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01206_jjabcs_18_3_18_3_238": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "放射線医学総合研究所名誉研究員"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01207_jact_7_3_7_3_327": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Associate Professor, Department of Architecture and Building Science, Tohoku University, Sendai",
+      "Research Associate, Kwangwoon University, Seoul, Korea."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 0
+  },
+  "01213_jpsgaiyo_56.1.2_0_56.1.2_153_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Effect of Initial Vibrational Excitation of Molecular Hydrogen on Molecular Assisted Recombination in Divertor Plasmas S",
+      "S. Nakauchi, K. Sawada, T. Fujimoto",
+      "Yokohama Natl. Univ. M. Machida, A. Tsushima"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "01220_pscjspe_2022S_0_2022S_276": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "大阪大学 ○片岡将磨, 水谷康弘, 上野原努, 高谷裕浩"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "01223_jsmemecjo_2003.5_0_2003.5_127": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Katsuhiko KURODA Kanagawa University",
+      "Toru YAMAZAKI Kanagawa University",
+      "Shiro YOSHIDA Kanagawa University"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 3
+  },
+  "01226_pscjspe_2025S_0_2025S_255": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "千葉大学大学院 ○畑佐和香, 比田井洋史, 伊東翔"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "01238_jssssw_5_0_5_68": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01241_trol_7_3_7_132": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Evonik RohMax USA, Inc.",
+      "Powertrib Ltd.",
+      "The Oxford Science Park, Magdalen Centre, Robert Robinson Avenue, Oxford OX4 4GA, United Kingdom *Corresponding author: "
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 8
+  },
+  "01242_jssst_35_1_35_1_86": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "01250_miyako_41_0_41_KJ00004687623": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01252_tjsai_36_5_36_36-5_AG21-F": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "冨永 善視 株式会社エルブズ, 大阪大学Yoshimi Tominaga Elvez, Inc., Osaka Universityyoshimi.tominaga@elvez.co.jp, https:",
+      "田中 秀樹 株式会社エルブズHideki Tanaka Elvez, Inc.hideki.tanaka@elvez.co.jp",
+      "松原 仁 東京大学Hitoshi Matsubara The University of Tokyomatsubar@ai.u-tokyo.ac.jp"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 0
+  },
+  "01253_kotsushi_53_0_53_KJ00010037151": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01256_jjphcs2001_29_3_29_3_391": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Pharmacy, Kyoto University Hospital",
+      "Department of Surgery & Surgical Basic Science, Kyoto University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 9
+  },
+  "01258_kakyoshi_49_11_49_KJ00003522947": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01259_todaibusseironshu_8_0_8_2": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01261_lifology_43_0_43_1": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東洋学園大学人間科学部 専任講師 Faculty of Human Sciences, Toyo Gakuen University, Assistant Professor"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "01268_aija_67_561_67_KJ00004226626": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "北海道東海大学芸術工学部建築学科 助教授",
+      "北海道大学大学院工学研究科都市環境工学専攻教授",
+      "北海道大学大学院工学研究科都市環境工学専攻助教授 日本建築学会において海外の法規制等を扱った研究のうち，窪田・西村"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 3
+  },
+  "01270_jpsgaiyo_64.2.4_0_64.2.4_640_4": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Dept. Physics, Tokyo Institute of Technology",
+      "JST-CREST"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "01271_jcersj2_124_5_124_15282": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Institute of Engineering Innovation, The University of Tokyo",
+      "National Institute of Materials Science (NIMS)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 13
+  },
+  "01272_jsapmeeting_2016.2_0_2016.2_1586": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Nagaoka University of Technology",
+      "Natsumi Yagi, Akira Kawai"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "01274_jsaeronbun_56_5_56_20254606": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "神奈川大学大学院(221-8686 神奈川県横浜市神奈川区六角橋 3-27-1)",
+      "神奈川大学(221-8686 神奈川県横浜市神奈川区六角橋 3-27-1)",
+      "大同大学(457-8530 愛知県名古屋市南区滝春町10-3)"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "神奈川大学大学院(221-8686 神奈川県横浜市神奈川区六角橋 3-27-1)",
+      "神奈川大学(221-8686 神奈川県横浜市神奈川区六角橋 3-27-1)",
+      "大同大学(457-8530 愛知県名古屋市南区滝春町10-3)"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 8
+  },
+  "01278_jsmecmd_2006.19_0_2006.19_95": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tsukasa KOYAMA, Graduate School of Energy Science, Kyoto University, Sakyo-ku, Kyoto Japan Shoji IMATANI, Graduate Schoo"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "01281_fms_56_1_56_1_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Cardiology and Hematology, Fukushima Medical University, Fukushima, Japan",
+      "Division of Molecular Regenerative Medicine, Department of Biochemistry and Molecular Biology, Osaka University Graduat "
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 7
+  },
+  "01282_jsms_66_9_66_682": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Member: Dept. of Mech. Eng., Ritsumeikan Univ., Nojihigashi, Kusatsu"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "01283_fgtb_2_4_2_128": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01285_jse_30_4_30_4_289": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 10
+  },
+  "01289_bigaku_64_1_64_KJ00008760990": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01296_jrobomech_36_1_36_211": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Hirosaki University",
+      "Seikei University",
+      "The University of Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 2
+  },
+  "01303_jarq_46_4_46_277": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Surgery, Tokyo Medical University (Shinjuku, Tokyo 160-0023, Japan)"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01304_ijerd_3_1_3_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "ANAN POLTHANEE* Khon Kaen University, Khon Kaen, Thailand E-mail: panan@kku.ac.th",
+      "Khon Kaen University, Khon Kaen, Thail"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "01305_jaee_25_12_25_12_92": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "鹿島建設技術研究所, 主任研究員"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 7
+  },
+  "01307_jsaeronbun_42_6_42_6_1275": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "(独)理化学研究所 (463-0003 名古屋市守山区下志段味)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "01309_msjmag_33_6_2_33_0908MC0003": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Business Development Department, Technology Development Headquarters, Konica Minolta Opto, Inc. 2970 Ishikawa-machi, Hac",
+      "Optics and Mechatronics R&D Division, Device Technology R&D Laboratories, Konica Minolta Technology Center, Inc.",
+      "MEMS Device R&D Division, Device Technology R&D Laboratories, Konica Minolta Technology Center, Inc. 1-2 Sakura-machi, T"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "01313_circj_69_4_69_4_427": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Cardiology, Hiroshima City Hospital, Hiroshima"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 12
+  },
+  "01316_koron_70_12_70_2013-0057": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "福岡大学工学部 (〠 814–0180 福岡市城南区七隈 8–19–1)"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "福岡大学工学部 (〠 814–0180 福岡市城南区七隈 8–19–1)",
+      "(株) 東ソー分析センター (〠 510–8540 四日市市霞 1–8)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "01317_jpsgaiyo_63.2.4_0_63.2.4_642_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Nagoya University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01320_jsaeronbun_52_2_52_20214207": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "芝浦工業大学(337-8570 埼玉県さいたま市見沼区深作307)"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "芝浦工業大学(337-8570 埼玉県さいたま市見沼区深作307)"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "01322_jpsgaiyo_71.2_0_71.2_2890": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Dept. Phys., Chiba Univ.",
+      "IFW Dresden",
+      "TU Dresden"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "01324_internalmedicine_43_11_43_11_1084": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "From the Department of Internal Medicine and *the Department of Radiology, Okayama Rosai Hospital, Okayama"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "01490_softscis_2010_0_2010_0_373": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Systems and Information Engineering University of Tsukuba, Japan",
+      "University of Tsukuba 1-1-1 Tennoudai, Tsukuba, Ibaraki, 305-8577 Japan"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 9
+  },
+  "01498_isijinternational_62_12_62_ISIJINT-2022-165": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "School of Materials and Chemical Technology, Tokyo Institute of Technology",
+      "Laboratory for Zero-Carbon Energy, Institute of Innovative Research, Tokyo Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 8
+  },
+  "01499_kaigan_77_2_77_I_319": {
+   "signals": [
+    {
+     "kind": "empty_recovered",
+     "field": "affiliations",
+     "evidence": [
+      "嶋田 陽一¹ ¹正会員 水産大学校助教 海洋生産管理学科 (〒759-6595 山口県下関市永田本町2丁目7-1) E-mail: yshimada@fish-u.ac.jp(Corresponding Author)"
+     ]
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01500_kodaimath_32_2_32_2_179": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01502_jdsa_6_1_6_1_127": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Biology, Bogor Agricultural University, Darmaga. Bogor, West Java, Indonesia",
+      "Graduate School of English, Faculty of Pedagogy and Educational Science",
+      "Ibnu Khaldun University, Bogor, West Java, Indonesia"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "01503_indhealth1963_39_2_39_2_51": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Ekaterinburg Medical Research Center for Prevention and Health Protection of Industrial Workers, Ekaterinburg, Russia",
+      "Federal Center of the State of Sanitary-Epidemiological Supervision of the Russian Federation, Moscow, Russia"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "01504_sabo_62_4_62_01": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01508_jsme2_29_1_29_ME13128": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Bioagricultural Science, Nagoya University, Chikusa, Nagoya, 464-8601 Japan;",
+      "School of Agricultural Science, Nagoya University, Chikusa, Nagoya, 464-8601 Japan"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "01512_jsaeijae_2_4_2_20114631": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tsinghua University, State Key Laboratory of Automotive Safety and Energy",
+      "Beihang University, School of Transportation Science and Engineering Beijing",
+      "Toyota Motor Corporation, Toyota-cho, Aichi"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 8
+  },
+  "01513_rika_22_4_22_4_433": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "大分県立病院 リハビリテーション科：大分県大分市ぶにょう476 TEL 097-546-7227"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 6
+  },
+  "01516_ekitou_2023_0_2023_2AS9": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Ritsumeikan Univ.",
+      "Department of Physical Sciences, Ritsumeikan University, 1-1-1 Noji-higashi, Kusatsu, Shiga"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 0
+  },
+  "01519_jsmefed_2001_0_2001_App28": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01520_mes_24_0_24_251": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01522_jhrs_21_3_21_3_371": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "The Third Department of Internal Medicine, Showa University School of Medicine",
+      "METHODS: Patients with AF underwent elective cardioversion followed by measurement of ERP and CV before and after admini",
+      "RESULTS: ERP was significantly shorter immediately after termination of AF than at the 1-week time point (193.4 vs. 228."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 11
+  },
+  "01526_jar_24_3_24_3_201": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "独立行政法人産業技術総合研究所環境管理技術研究部門 (〒 305-8569 つくば市小野川 16-1)",
+      "北海道大学大学院工学研究科 (〒 060-8628 札幌市北区北 13 条西 8 丁目)",
+      "山梨大学大学院医学工学総合研究学部 (〒 400-8511 甲府市武田 4-3-11)"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 3
+  },
+  "01527_aija_72_611_72_KJ00004482484": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "大阪産業大学工学部環境デザイン学科 教授"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01530_elex_10_21_10_10.20138001": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Electronics & Electrical Engineering, University of Dankook",
+      "Department of Computer Engineering, University of Seokyeong"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 0
+  },
+  "01531_kona_38_0_38_2021010": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Institute of General Mechanics, RWTH Aachen University, Germany"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01536_ihj_62_5_62_21-054": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "01539_jfst_4_3_4_3_648": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "ShinMaywa Industries, Ltd.",
+      "E-mail:",
+      "Department of Mechanical Engineering, The University of Tokushima"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 8
+  },
+  "01541_gee_55_Supplement2_55_2551": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 7
+  },
+  "01543_prooe1986_24_0_24_0_1333": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "（財）土木研究センター理事なぎさ総合研究室長兼日本大学客員教授理工学部海洋建築工学科",
+      "日本大学教授 理工学部海洋建築工学科"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 6
+  },
+  "01548_analsci_20_11_20_11_1533": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "01549_jphs_95_2_95_2_240": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "01550_jjapbot_88_1_88_88_1_10410": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Basic Sciences, Faculty of Science and Technology, Ishinomaki Senshu University, Ishinomaki, 986-8580 JAPA",
+      "Botanical Gardens, Graduate School of Science, the University of Tokyo, 3-7-1, Hakusan, Bunkyo-ku, Tokyo, 112-0001 JAPAN"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "01552_bpb_46_9_46_b22-00729": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Biological Science and Technology, Faculty of Advanced Engineering, Tokyo University of Science, 6–3–1 Nii"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 8
+  },
+  "01556_transinf_E97.D_9_E97.D_2013LOP0013": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "The authors are with the Department of Electrical Engineering and Computer Science, Iwate University, Morioka-shi"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "01562_aohc_67_5_67_5_411": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Division of Reproductive Sciences, Oregon National Primate Research Center, Oregon Health & Sciences University, Beavert"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "01566_jjsem_21_4_21_294": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "青山学院大学理工学部 (〒252-5258 神奈川県相模原市中央区淵野辺 5-10-1)"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "青山学院大学理工学部 (〒252-5258 神奈川県相模原市中央区淵野辺 5-10-1)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "01570_jlem_22_2_22_KJ00010034003": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01574_ddt_18_1_18_2023.01102": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Parasitology, Tokai University School of Medicine, Isehara, Japan",
+      "Molecular Biology of Malaria and Opportunistic Parasites Research Unit, Department of Parasitology, Faculty of Medicine,",
+      "Community Public Health Program, Faculty of Health Science and Technology, Southern College of Technology, Nakorn Si Tha"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 9
+  },
+  "01576_kampomed_58_3_58_3_413": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01583_jssep_41_0_41_1": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01584_jmsj_88_5_88_5_799": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Climate Prediction Division, Japan Meteorological Agency, Tokyo, Japan",
+      "Climate Research Department, Meteorological Research Institute, Tsukuba, Japan"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 7
+  },
+  "01585_jkmu1956_59_2-4_59_185": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Otolaryngology"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01588_joh_51_2_51_N8007": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Institute of Occupational Medicine, Catholic University School of Medicine, Italy"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "01591_isijinternational_61_8_61_ISIJINT-2020-522": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Computer Science & Technology, Tangshan College, Tangshan",
+      "College of Metallurgy & Energy, North China University of Science and Technology, Tangshan",
+      "Institute of Sustainable Development Technology, Hegang Group Steel Research Institute, Shijiazhuang"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 8
+  },
+  "01597_koron_64_7_64_7_471": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "SPring-8（〓679-5198 佐用郡佐用町光都1-1-1）"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "SPring-8（〓679-5198 佐用郡佐用町光都1-1-1）",
+      "北九州市立大学国際環境工学部（〓808-0135 北九州市若松区ひびきの1-1）"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 3
+  },
+  "01600_islis_30_2_30_KJ00008157614": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01609_manms_13_2_13_71": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "自治医科大学医学部 助教授",
+      "日本医科大学老人病研究所 教授",
+      "日本医科大学大学医院医学研究科细胞生物学分野 大学院教授"
+     ]
+    }
+   ],
+   "affil_n": 8,
+   "author_n": 0
+  },
+  "01611_scej_2008f_0_2008f_0_244": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01614_jamdsm_4_5_4_5_1076": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "The Institute of Physical and Chemical Research",
+      "INADA Consulting Engineer Office, Japan",
+      "RIKEN (The Institute of Physical and Chemical Research) Wako, Japan"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 3
+  },
+  "01620_joh_61_1_61_121": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "01623_jpsgaiyo_62.2.4_0_62.2.4_834_3": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Dept. of Mater. Sci. & Tech., Tokyo University of Science",
+      "Department of Crystalline Materials Science, Nagoya University",
+      "EcoTopia Science Institute, Nagoya University"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "01625_islis_37_2_37_191": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "International Research Institute (IRI)",
+      "Aquavision Academy Co., Ltd.",
+      "International Research Institute (IRI) (Chiba, Japan)"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "01628_jjrm_65_2_65_144": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "〒399-8695 長野県北安曇郡池田町大字池田3207-1 北アルプス医療センターあづみ病院精神科"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "01633_jat_17_8_17_4051": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Bone and Joint Surgery, Ehime University Graduate School of Medicine, Ehime",
+      "Department of Medical Technology, Faculty of Health Sciences, Ehime Prefectural University of Health Sciences, Ehime"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 9
+  },
+  "01634_pacjpa_71_0_71_3EV029": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "中央大学理工学研究所・2駒澤大学文学部・3University of Wollongong・4東京女子医科大学・5日本学術振興会・6淑徳大学社会福祉学部・7中央大学文学部・8科学技術振興機構さきがけ"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 10
+  },
+  "01640_jpsa_54_1_54_0160012": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Animal Science, College of Agriculture and Life Science, Chonbuk National University, Jeollabuk-do, Jeonju",
+      "Bangladesh Livestock Research Institute, Savar, Dhaka, Bangladesh"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "01641_bunsekikagaku_56_9_56_9_705": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "矢部川電気工業株式会社：836-0844 福岡県大牟田市浄真町11",
+      "九州大学大学院工学研究院応用化学部門：819-0395 福岡県福岡市西区元岡744"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 7
+  },
+  "01644_jpsgaiyo_69.1.4_0_69.1.4_951_1": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "幹事大学(2008年度～)",
+      "各大学からの委員(2008年度～)"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 1
+  },
+  "01645_jnet_10_4_10_tn.2016-0047": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01652_bpb_44_10_44_b21-00520": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Clinical Pharmacy, Graduate School of Pharmaceutical Sciences, Nagoya City University; 3–1 Tanabe-dori, Mi",
+      "Educational Research Center for Clinical Pharmacy, Faculty of Pharmaceutical Sciences, Nagoya City University; 3–1 Tanab",
+      "Laboratory of Community Medicine, Showa Pharmaceutical University; 3–3165 Higashi-Tamagawa Gakuen, Machida, Tokyo 194–85"
+     ]
+    }
+   ],
+   "affil_n": 7,
+   "author_n": 7
+  },
+  "01663_jjspe_82_1_82_31": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "信州大学繊維学部（長野県上田市常田 3-15-1）",
+      "岐阜県生活技術研究所（岐阜県高山市山田町 1554）"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "01664_jjspe_75_1_75_1_89": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01665_jsms_58_1_58_1_76": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "01666_rika_28_5_28_619": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "関西福祉科学大学 保健医療学部 リハビリテーション学科: 大阪府柏原市旭ヶ丘3-11-1 TEL 072-978-0088"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "01667_ipsjtcva_7_0_7_89": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Institute of Industrial Science, The University of Tokyo, Meguro, Tokyo 153–8505, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "01669_matertrans_42_8_42_8_1575": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "School of Materials Science and Engineering, Seoul National University, Seoul 151-742, Korea",
+      "The feasibility of producing nano-sized WC and WC-Co powders by reduction and carburization of WO_{3} and Co_{3}O_{4} un"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "01680_jrobomech_33_6_33_1349": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kyoto Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 9
+  },
+  "01682_jemeabulletin_1_1_1_2": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東京工業大学大学院理工学研究科教授 和田 雄二"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "〒152-8552 東京都目黒区大岡山 2-12-1 東京工業大学 E4-3"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "01684_jcssjclayscience_15_4_15_KJ00007904383": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Correspondence concerning overseas subscriptions, back numbers and complaints of non-receipt should be sent to the Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "01686_hokkaidoshakai_33_0_33_85": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "01689_procm1993_14_0_14_0_155": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "01690_pps_8_1_8_1_3": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "National Agricultural Research Center for Hokkaido Region, National Agriculture and Bio-oriented Research Organization, "
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "01693_analscix_24_0_24_0_x17": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Chemistry, Faculty of Science, Tarbiat Modarres University, Tehran, Iran, P.O. Box: 14115-175"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "01696_soken_114_4_114_KJ00004541974": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01697_jshet2005_47_1_47_1_105": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Cambridge: Cambridge University Press, 2004, xviii + 341 pp."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01711_jsei_26_4_26_4_239": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tokyo Healthcare University Postgraduate School",
+      "Kinki University Hospital, Infection Control Section, Safty Management Department",
+      "Background: Some employees engaged in central services in a hospital have experienced irritation to the eyes and throat "
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 2
+  },
+  "01712_jsapmeeting_2016.1_0_2016.1_3939": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Grad. School Sci. & Eng., Ehime Univ., 2. Fac. Eng., Ehime Univ."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "01713_jjsnr_31_2_31_20080407006": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Key Words : Nursing in Outpatient Department, Adherence, Quantity of Nursing, Cardiometabolic"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01721_ast_32_5_32_5_194": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kajima Technical Research Institute",
+      "Environmental Acoustics Laboratory, Graduate School of Engineering, Kobe University, Rokko, Nada, Kobe"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "01722_jsmeicone_2011.19_0_2011.19__ICONE1943_19": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Junxian Deng China Nuclear Power Engineering Co. Ltd. djx0628@sina.com",
+      "Feng Deng China Nuclear Power Engineering Co. Ltd df22@sina.com",
+      "Xin Li China Nuclear Power Engineering Co. Ltd lx_montoya@126.com"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "01726_nishiseisai_52_4_52_4_781": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Orthopaedic Surgery, National Sanatorium Kikuchi-Keifuen, Kumamoto, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "01727_fts_2_4_2_177": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Division of Risk Assessment, Biological Safety Research Center, National Institute of Health Sciences",
+      "Safety Research Institute for Chemical Compounds Co., Ltd."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "01734_jvms_67_3_67_3_269": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Microbiology and Immunology, Faculty of Agriculture, Kobe University",
+      "Department of Bioresource and Agrobioscience, Graduate School of Science and Technology, Kobe University, Nada-ku, Kobe,",
+      "Hyogo Prefectural Awaji Inspection Center, Midorimachi, Mihara-gun"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 10
+  },
+  "01738_jssc_32_127_32_141": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "九州産業大学 建築都市工学部 都市デザイン工学科 准教授"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 2
+  },
+  "01739_jlve_34_3_34_3_138": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tottori University, Department of Electrical Engineering, Faculty of Engineering"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "01740_jsmermd_2018_0_2018_2P1-E10": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Masahiro WATANABE, Tokyo Institute of Technology, m.watanabe@cm.sc.e.titech.ac.jp Hideyuki TSUKAGOSHI, Tokyo Institute o"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "01741_riim_18_0_18_187": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01742_geosocabst_2012_0_2012_252": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Dept. Earth Sci., Tohoku Univ.",
+      "Dept. Earth and Planet. Sci., Kobe Univ."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 0
+  },
+  "01744_yuseijin_26_1_26_25": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "名古屋大学理学研究科sugiura.keisuke@a.mbox.nagoya-u.ac.jp"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "01751_jsmetokai_2013.62_0_2013.62_219": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Yosuke Akatsuka, Mie University, Kurimamachiya-cho 1577, Tsu-shi, Mie 514-8507 Koichi Tsujimoto, Toshihiko Shakouchi, To"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "01762_jsapmeeting_2011.2_0_2011.2_2092": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Sch. of Eng. Univ. of Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "01764_msb_27_3_27_98": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Research Institute for Sustainable Humanosphere, Kyoto University Gokasho, Uji",
+      "Graduate School of Life and Environmental Science, Kyoto Prefectural University",
+      "Faculty of Agriculture, University of the Ryukyus"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "01765_onseikenkyu_24_0_24_22": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "聖心女子大学 (University of the Sacred Heart, Tokyo)",
+      "東京海洋大学 (Tokyo University of Marine Science and Technology)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "01766_jat_31_1_31_ED248": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Cardiovascular Medicine, Okayama University Faculty of Medicine, Dentistry and Pharmaceutical Sciences Oka"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "01770_jhbl_98_0_98_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Plant Biology, Southern Illinois University, Carbondale, IL 62901–6509, U.S.A.",
+      "Current Address: Department of Biology, University of Louisiana at Lafayette, P. O. Box 42451, Lafayette, LA 70504-2451,"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "01772_jsapmeeting_2015.2_0_2015.2_2246": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Shinshu Univ. 1, ○Kenta Ishikawa, Musubu Ichikawa 1"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01779_jssdr_17_1_17_33": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "。そのため、CFDは補助犬ではないものの、補助犬の育成基盤があるからこそ被害を受けた子どもの支援が可能になっているといえる。日本の児童虐待の相談対応件数は過去32年にわたり増加の一途をたどり、2022年度には219"
+     ]
+    }
+   ],
+   "affil_n": 10,
+   "author_n": 10
+  },
+  "01787_sst_6_2_6_97": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "National Central University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "01789_trafst_17_1_17_47": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "武蔵野美術大学教授，日本デザイン学会会長"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "01791_jsapmeeting_2012.2_0_2012.2_1984": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "01797_jpess_21_1_21_13": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "日本体育大学大学院博士後期課程"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "01800_bunkou_65_6_65_303": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "01801_jjlawpsychology_19_1_19_67": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01802_jspmee_4_1_4_16": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "大阪大学接合科学研究所 (567-0047 大阪府茨木市美穂ヶ丘 11-1)"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "大阪大学接合科学研究所 (567-0047 大阪府茨木市美穂ヶ丘 11-1)"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "01804_jceeek_2012_0_2012_576": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "Yuka Shinki Daisuke Kanemoto Pokharel Ramesh Kuniaki Yoshitomi Haruichi Haruichi Keiji Yoshida（九州大学大学院 システム情報科学府, *E-JUS"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "01806_sjms_37_2_37_57": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Emergency and Critical Care Medicine, Shimane University Faculty of Medicine, Izumo, 693-8501, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "01813_rdj_2_0_2_102": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01823_jyio_53_1_53_3": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "01833_jaden_28_1_28_49": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "国立国際医療研究センター研究所 糖尿病情報センター Diabetes and Metabolism Information Center, Research Institute, National Center for Global Hea"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "01834_nano_5_1_5_31": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Orthodontics, Graduate School of Dental Medicine",
+      "Support Section for Education and Research, Graduate School of Dental Medicine",
+      "Department of Biomedical Materials and Engineering, Graduate School of Dental Medicine"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 9
+  },
+  "01836_scej_2008_0_2008_0_13": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01841_kitanihon_2017_68_2017_45": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "01842_jsceje_64_1_64_1_122": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Dr. Eng., Lecturer, Civil Engineering Department, Syiah Kuala University",
+      "Member of JSCE, Assistant Professor, Div. of Built Environment, Hokkaido University",
+      "Member of JSCE, Professor, Div. of Built Environment, Hokkaido University"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 3
+  },
+  "01848_jie_82_7_82_KJ00004077713": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "01852_kaigan_71_2_71_I_115": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "愛媛大学大学院理工学研究科講師"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "01855_transinf_E104.D_6_E104.D_2020EDL8129": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "01856_jjspe_84_9_84_801": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "日本工業大学（埼玉県南埼玉郡宮代町学園台4-1）"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "01857_jmicrowavesurg_22_0_22_0_73": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "01863_sccj_55_2_55_169": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Beauty Care Laboratory, Kracie Home Products, Ltd."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 12
+  },
+  "01_文藝言語研究_1984_犬井善壽": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02077_butsuri_68_4_68_KJ00008636348": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02078_jsmermd_2006_0_2006__1P1-E01_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Ayumi TOKUNO, Aoyama Gakuin University, 5-10-1 Fuchinobe, Sagamihara-shi, Kanagawa",
+      "Kengo TODA, Aoyama Gakuin University",
+      "Risa Nishiyama, Aoyama Gakuin University"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "02079_gyokei_57_2_57_39": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02080_ukiyoeart_141_0_141_1310": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 12
+  },
+  "02082_jsmeiip_2008_0_2008_277": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Takaya HIRANO, Hiromu HASHIMOTO, Tokai University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "02084_kaiganrin_22_1_22_1": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東京都市大学名誉教授，Professor Emeritus of Tokyo City University"
+     ]
+    },
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "東京都市大學環境學部，Faculty of Environment, Tokyo City University, Ushikubonishi 3-3-1, Tsuduki-ku, Yokohama City"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02087_jact_1_3_1_3_265": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "02088_jsapmeeting_2018.1_0_2018.1_1762": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02092_hokurikucs_58_0_58_4": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "農研機構中日本農業研究センター，上越市，〒943-0193"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "02093_ibk_57_2_57_KJ00005421787": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02094_tqs_2_1_2_48": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "University ofTsukuba, 1-1-1, Tennodai, Tsukuba-shi, 305-8577, Japan 2. Nagoya Institute ofTechonology : Gokiso-cho, Show"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02096_chikusan_82_2_82_2_147": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "大阪府環境農林水産総合研究所，羽曳野市583-0862",
+      "宮崎大学農学部，宮崎市889-2192"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02097_yam_62_2_62_2019.06.002": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Division of Pathological Biochemistry, Department of Biomedical Sciences, School of Life Science, Tottori University Fac"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02101_pbsj_46_0_46_188": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02102_matertrans_54_3_54_MBW201212": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Materials Science and Engineering, Graduate School of Engineering, Kyoto University, Kyoto 606-8501, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "02103_religionandsociety_25_0_25_246": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "皇學館大学教育開発センター准教授"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02106_josnusd_62_4_62_19-0399": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Endodontics Postgraduate Program, Faculty of Dentistry, San Luis Potosi University, San Luis Potosí, México",
+      "Institute of Metallurgy, Faculty of Engineering, San Luis Potosi University, San Luis Potosí, México",
+      "Basic Sciences Laboratory, Faculty of Dentistry, San Luis Potosi University, San Luis Potosí, México"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "02107_namjournal_2022_1_2022_5": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02113_jpsgaiyo_64.2.3_0_64.2.3_356_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "University of Florida, Gainesville, Florida 32611, USA",
+      "Kyushu Univ.",
+      "ISSP, Univ. of Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 8,
+   "author_n": 8
+  },
+  "02114_kisoyuki_17_0_17_0_358": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Chemistry, Rikkyo University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "02115_jieenermix_100_1_100_62": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "02117_jpsgaiyo_60.1.1_0_60.1.1_122_4": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "RCNP-Osaka Univ. Kenji Sato, Shiro Ninomiya",
+      "Tokyo Denki Univ. Shuji Obata"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "02118_bbb_74_7_74_100078": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Biotechnology, Kyoto Institute of Technology",
+      "Insect Biomedical Center, Kyoto Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02123_keidaironshu_66_2_66_247": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "本書を私が知ったのは, 中村秀明 ｢企業を目覚めさせる｣ (毎日新聞2014年10月8日｢水説｣) がこの本を好意的に紹介していたことからであった｡ もっとも, 私がここで好意的というのは, そのコラムには, 私が本誌前号に書いた論文 ｢学"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02124_faruawpsj_56_7_56_690_1": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02125_grj_94_1_94_43": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "研究グループの活動の成果は, その目的やテーマに応じて, 学術書の出版, 公益社団法人日本地理学会の学術大会でのシンポジウムや一般発表, 国際地理学連合の大会・コミッションでの発表, 地理学評論への投稿等に反映されるように努めるものとする."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "02128_japannctam_58_0_58_0_182": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Takashi NOMURA, Nihon University Shuta MIYATA, Nippon Engineering Consultants, Co. Ltd. Hiroshi HASEBE, Nihon University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "02133_nmc_54_1_54_oa2013-0201": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Neurosurgery, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki",
+      "Department of Endovascular Neurosurgery, Toranomon Hospital, Tokyo",
+      "Department of Neurosurgery, Graduate School of Medicine, University of Nagoya, Nagoya, Aichi"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "02135_roee_3_0_3_1": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02136_dojo_93_5_93_930516": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "北海道大学農学研究院 (060-8589 札幌市北区北9条西9丁目)"
+     ]
+    },
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "北海道大学農学研究院 (060-8589 札幌市北区北9条西9丁目)"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "02137_coopstudies_41_1_41_42": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "東京大学大学院（The University of Tokyo）"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02139_jsapmeeting_2015.1_0_2015.1_885": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "NICT",
+      "Univ. of Electro-Comm.",
+      "Waseda Univ."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "02142_iieej_49_1_49_33": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Showa Laboratory Co., Ltd."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02145_amjsphcs_19_0_19_316_2": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "(独) 国立病院機構大阪医療センター薬剤科、 (独) 国立病院機構大阪医療センターネ養管理室、 (独) 国立病院機構大阪医療センター外来化学療法室、 (独) 国立病院機構大阪医療センター外科"
+     ]
+    }
+   ],
+   "affil_n": 7,
+   "author_n": 18
+  },
+  "02146_kikaib1979_75_759_75_KJ00005879303": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "京都大学大学院工学研究科機械理工学専攻(606-8501 京都市左京区吉田本町)."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "02148_jjsre_23_1_23_KJ00002991057": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "アスペルギルスの菌塊により診断に苦慮した肺扁平上皮癌の2例 吉富 淳, 水嶋久乃, 成島道昭, 鈴木 隆(静岡赤十字病院呼吸器科) 桑田博史, 妹川史朗, 須田隆文, 千田金吾, 中村浩淑(浜松医科大学第2内科)"
+     ]
+    }
+   ],
+   "affil_n": 12,
+   "author_n": 2
+  },
+  "02152_radiatenvironmed_5_2_5_33": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Radiology and Diagnosis, Ohu University School of Dentistry",
+      "Department of Radiological Technology, Hirosaki University School of Health Sciences",
+      "Department of Radiological Life Sciences, Hirosaki University Graduate School of Health Sciences"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 12
+  },
+  "02154_sola_8_0_8_2012-012": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Section of Earth and Environmental Systems, Graduate School of Science and Engineering for Research, University of Toyam"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "02158_jscejj_81_16_81_24-16149": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "九州工業大学大学院教授 建設社会工学研究系 E-mail:",
+      "九州工業大学大学院教授 建設社会工学研究系 E-mail: (Corresponding Author)"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "02165_jnohs_12_1_12_62": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02170_citylife_24_0_24_109": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02172_cryobolcryotechnol_53_1_53_KJ00004949500": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02174_ellf_121_0_121_103": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "Cédric Chauvin, « Critique du sujet et traduction chez Pierre Klossowski », Doletiana: revista de traducció, Literatura "
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02175_cpe_30_2_30_Er30119": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Pediatrics, Oita University Faculty of Medicine, Oita",
+      "Department of Pediatrics, Osaka City University Graduate School of Medicine, Osaka",
+      "Department of Gastroenterology and Endocrinology, Osaka Women's and Children's Hospital, Osaka"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 0
+  },
+  "02179_apcche_2004_0_2004_0_178": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Chemical Engineering, Dong-A University, Pusan 604-714, Korea E-mail:",
+      "Department of Chemical Engineering, University of Hyogo"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "02181_jsmemag_106_1011_106_KJ00003146053": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "学術著作権協会 TEL : 03-3475-5618 FAX : 03-3475-5619"
+     ]
+    }
+   ],
+   "affil_n": 20,
+   "author_n": 0
+  },
+  "02191_jcersjsuppl_112_0_112_0_S477": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Applied Science for Electronics and Materials, Graduate School of Engineering Sciences, Kyushu University,",
+      "Department of Engineering Sciences for Electronics and Materials, Faculty of Engineering Sciences, Kyushu University, Ka",
+      "Department of Molecular and Material Sciences, Faculty of Engineering Sciences, Kyushu University, Kasuga"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 7
+  },
+  "02193_jibs2001_70_2_70_2_105": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Agro-Bioscience, Faculty of Agriculture, Iwate University, Ueda 3-18-8, Morioka 020-8550, Japan",
+      "Crop Biotechnology Center, Texas A & M University, College Station, Texas 77843-2123, USA A bivoltine race (Daizo) of th"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "02194_atcs_19_4_19_cr.12.01956": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "02196_kagakutoseibutsu_62_3_62_620211": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02198_sangakukanjournal_1_11_1_28": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02200_jsmehs_2004.41_0_2004.41_47": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kanazawa University, Kodatsuno 2-40-20, Kanazawa 920-8667, Ishikawa, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02204_isea_2005_0_2005_0_314": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Biological Science and Technology, Faculty of Engineering, University of Tokushima",
+      "Institute for Health Sciences, Tokushima Bunri University",
+      "Department of Biology, Graduate School of Science, Osaka University"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 7
+  },
+  "02206_river_17_0_17_17": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02210_jspfsm_59_1_59_1_69": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Applied Physiology, Graduate School of Human and Environmental Studies, Kyoto University, Kyoto, Japan",
+      "Laboratory of Sports and Exercise Medicine, Graduate School of Human and Environmental Studies, Kyoto University, Kyoto,"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "02213_scej_2009f_0_2009f_0_369": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02214_gensoken_2021_19_2021_167": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "社会学部非常勤講師・客員研究員"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 0
+  },
+  "02217_agcjchikyukagaku_73_1_73_15": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "福島支部，福島大学大学院共生システム理工学研究科 〒960-1296 福島県福島市金谷川 1番地Fukushima Branch, Graduate School of Symbiotic Systems Science and Techn",
+      "代表者：柴崎直明，福島大学共生システム理工学類 〒960-1296 福島県福島市金谷川1 番地"
+     ]
+    },
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "福島支部，福島大学大学院共生システム理工学研究科 〒960-1296 福島県福島市金谷川 1番地Fukushima Branch, Graduate School of Symbiotic Systems Science and Techn"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "02219_jeas_39_0_39_KJ00008952489": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02221_jpsgaiyo_59.1.3_0_59.1.3_495_3": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "福井大工 細川智也，藤井裕，菊地彦光，千葉明朗，目片守 NMR Study of Diluted Square-Lattice Antiferromagnet \\mathrm{Rb}_{2}\\mathrm{Co}_{3}\\mathrm{Mg"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 2
+  },
+  "02222_jscta1974_32_2_32_2_86": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02223_jsmermd_2010_0_2010__2A2-E22_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kazuyuki Hyodo, Toyota Technological Institute, 116-2 Hisakata, Tempaku, Nagoya, 468-8511",
+      "Tatsuo Narikiyo, Toyota Technological Institute",
+      "Michihiro Kawanishi, Toyota Technological Institute"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 3
+  },
+  "02225_jasmin_2010s_0_2010s_0_3": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02226_belf_42_1_42_KJ00008209226": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02228_jpsgaiyo_57.2.3_0_57.2.3_516_3": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Institute of Materials Science, University of Tsukuba"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 14
+  },
+  "02233_segj_64_4_64_227": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02235_jjsnr_33_2_33_20100114010": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "は介護肯定感には介護負担感を軽減する効果があると述べている。このように，介護者は，客観的には負担が大きい状況にありながらも，介護を自分の生きがいや役割と感じ，在宅介護を前向きに捉えていることが明ら"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 14
+  },
+  "02236_dmj_44_5_44_2025-028": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Oral Functional Prosthodontics, Faculty and Graduate School of Dental Medicine, Hokkaido University, kita-",
+      "Research Institute for Electronic Science, Hokkaido University, kita-20, Nishu-10",
+      "Graduate School of Environmental Science, Hokkaido University, kita-10, Nishu-5"
+     ]
+    }
+   ],
+   "affil_n": 7,
+   "author_n": 2
+  },
+  "02239_jjsem_13_Special_Issue_13_s209": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Engineering, Hokkaido University, Sapporo",
+      "Faculty of Engineering, Hokkaido University, Sapporo"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "02242_jbr_28_1_28_29": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Interdepartmental Research Center “E. Piaggio”, Faculty of Engineering, University of Pisa, via Diotisalvi",
+      "School of Engineering, University of Milan, via Bramante"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02243_bbb_71_7_71_70139": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Food Biochemistry, Division of Applied Bioscience, Graduate School of Agriculture, Hokkaido University, Sa"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02245_kakyoshi_57_1_57_KJ00007515338": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東京工業大学大学院 准教授"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02255_biophys_50_supplement2_50_KJ00006867412": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Koki Kamiya",
+      "Kanta Tsumoto",
+      "Tetsuro Yoshimura"
+     ]
+    }
+   ],
+   "affil_n": 7,
+   "author_n": 9
+  },
+  "02259_materia_63_4_63_269": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東京工業大学物質理工学院材料系；助教永島涼太"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "02260_giiij_77_3_77_171": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02262_faruawpsj_49_8_49_827_2": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "02264_elex_19_6_19_19.20210535": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Institute of Microelectronics of the Chinese Academy of Sciences, Beijing 100029, China",
+      "The University of Chinese Academy of Sciences, Beijing 100049, China"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "02268_jsapmeeting_2010.1_0_2010.1_2562": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Shinshu Univ.",
+      "JST-PRESTO",
+      "Hodogaya Chemical Co., Ltd."
+     ]
+    }
+   ],
+   "affil_n": 10,
+   "author_n": 10
+  },
+  "02269_jsmeth_2014.49_0_2014.49_137": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Takahiro Yajima, Graduate School of Engineering, Tohoku University, Sendai A.Toshimitsu Yokobori Jr., Graduate School of"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "02271_pscjspe_2013A_0_2013A_137": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "同志社大学大学院生, *2同志社大学理工学部"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02272_atemnew_27_0_27_45": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kumamoto University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02280_jpsgaiyo_70.1_0_70.1_606": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Dept. of Phys. Univ. Tokyo",
+      "Center of Emergent Matter Science (CEMS), RIKEN, Y. Horinouchi",
+      "and M. Ueda"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "02281_jpssuppl_96_0_96_3-B-P-194": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Dept. Pharmacol., Fac. Med., Univ. Miyazaki.",
+      "Dept. Nutritional Sci., Fac. Human Life Sci., Univ. Shokei.",
+      "Dept. Pharmacol., Fac. Med., Univ. Miyazaki., Japan, Dept. Nutritional Sci., Fac. Human Life Sci., Univ. Shokei."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 3
+  },
+  "02283_rsjars_87_Suppl_87_KJ00009362928": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02284_eaef_9_3_9_201": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Biomechatronic Engineering, National Chiayi University, 300 University Road, Chiayi 60004, Taiwan",
+      "Department of Bio-Industrial Mechatronics Engineering, National Chung Hsing University, 250 Kuo Kuang Road, Taichung 402",
+      "Department of Mechanical and Energy Engineering, National Chiayi University, 300 University Road, Chiayi 60004, Taiwan"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 2
+  },
+  "02285_arr_5_3_5_1199": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "02289_seikatsukeizaigaku_31_0_31_KJ00006325550": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "千葉商科大学大学院 教授 本荘 康夫"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "02290_jssoilphysics_150_0_150_5": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02294_jmps_96_5_96_5_175": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Geosphere Research Institute of Saitama University",
+      "Department of Geology, Faculty of Education, Saitama University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "02296_bpb_44_7_44_b20-00959": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "School of Medicine, Jiaying University; Meizhou 514031, China:",
+      "Guangdong Provincial Key Laboratory of",
+      "Conservation and Precision Utilization of Characteristic Agricultural Resources in Mountainous Areas, Jiaying University"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 1
+  },
+  "02297_jstnews_2024_7_2024_8": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02300_jhs_57_1_57_1_53": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kyoto Pharmaceutical University, 5 Nakauchi-cho, Misasagi, Yamashina-ku, Kyoto 607–8414, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 7
+  },
+  "02304_biophys_52_supplement_52_KJ00008542235": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Shunsuke Shimobayashi",
+      "Takafumi Iwaki",
+      "Toshiaki Mori"
+     ]
+    }
+   ],
+   "affil_n": 10,
+   "author_n": 9
+  },
+  "02305_jiban_JGS39_0_JGS39_0_715": {
+   "signals": [
+    {
+     "kind": "empty_recovered",
+     "field": "affiliations",
+     "evidence": [
+      "鹿島技術研究所 正会員 ○山田岳峰 〃 国際会員 吉田 輝"
+     ]
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "02310_jjahca_16_2_16_26": {
+   "signals": [
+    {
+     "kind": "empty_recovered",
+     "field": "affiliations",
+     "evidence": [
+      "北村恵美子高崎健康福祉大学大学院健康福祉学研究科保健福祉学専攻博士後期課程"
+     ]
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 14
+  },
+  "02313_pscjspe_2019S_0_2019S_278": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "静岡理工科大学 ○劉棟揚, 鈴木健友, 後藤昭弘、RTM (株) 高橋衛"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "02317_jjsre_24_4_24_KJ00001997932": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "小細胞肺癌に合併した気管原発 MALT lymphoma の1例 小暮啓人, 上村光弘, 竹田雄一郎, 放生雅章, 小林 信之, 工藤宏一郎(国立国際医療センター呼吸器科) 森田敬知",
+      "小細胞肺癌に合併した気管原発 MALT lymphoma の1例 小暮啓人, 上村光弘, 竹田雄一郎, 放生雅章, 小林 信之, 工藤宏一郎(国立国際医療センター呼吸器科) 森田敬知(同呼吸器外科)",
+      "肺小細胞癌完全寛解後, 肺扁平上皮癌が出現した1例 中川晃志, 中村清一, 三上正志, 馬場美智子, 橋本恭士, 瀬尾宣嗣, 辻 隆夫, 上村なつ, 後藤芳江(都立広尾病院呼吸器科)"
+     ]
+    }
+   ],
+   "affil_n": 19,
+   "author_n": 1
+  },
+  "02320_designresearch_78_0_78_12": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "松隈洋 京都工芸繊維大学 教授",
+      "木村博昭 京都工芸繊維大学 特定教授"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "02322_jsapmeeting_2013.2_0_2013.2_4082": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02323_tjsass_60_2_60_T-16-26": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Mechanical and Aerospace Engineering, Tokyo Institute of Technology, Tokyo 152–8552",
+      "Department of Physics, Tokyo Institute of Technology, Tokyo 152–8551",
+      "Research Institute for Science and Engineering, Waseda University, Tokyo 169–8555"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "02326_generalist_35_3_35_234": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02329_analsci_30_2_30_257": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "College of Chemical Engineering, Xiangtan University, Xiangtan 411105, P. R. China"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "02331_jlem_8_1_8_KJ00008196740": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "名古屋工業大学：〒466-8555 名古屋市昭和区御器所町"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02338_jsmemecj_2018_0_2018_J0320305": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "JGC Corporation, EN Technology Center, 2-3-1, Minato Mirai, Nishi-ku, Yokohama, 220-6001 Japan",
+      "The University of Tokyo, School of Engineering, 7-3-1, Bunkyo-ku, Tokyo, 113-8656 Japan"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02343_jsee_70_2_70_2_94": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02344_jscejam_70_2_70_I_375": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東北大学教授 大学院工学研究科土木工学専攻",
+      "信州大学准教授 工学部土木工学科"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02347_jtappij_61_8_61_8_966": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "02353_jpsgaiyo_70.1_0_70.1_2349": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tokyo Tech., JAEA",
+      "Univ. of Ryukyus"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "02355_matertrans_47_8_47_8_2038": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Metallurgical System Engineering, Yonsei University, Seoul"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "02357_reajshinrai_27_2_27_KJ00003458150": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02358_sicejl_61_12_61_906": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "石田講師「電動機制御に関する講義」風景慶應義塾大学日吉・来往舎会議室にて"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "02359_matertrans_43_8_43_8_2000": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "U.S. Naval Research Laboratory, Materials Physics Branch, Code 6340, Washington, DC 20375, USA",
+      "Department of Materials Science and Engineering, Carnegie Mellon University, Pittsburgh, PA 15213, USA"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "02362_ijerd_1_1_1_74": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Agriculture, Hokkaido University, Hokkaido, Japan Email: hasan@env.agr.hokudai.ac.jp",
+      "Research Faculty of Agriculture, Hokkaido University, Hokkaido, Japan"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 6
+  },
+  "02364_jpsgaiyo_73.1_0_73.1_2338": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kyoto University, Tokyo University $^A$"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 10
+  },
+  "02366_jsmeted_2018_0_2018_0185": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department Education, Integrated Graduate School of Medicine, Engineering and Agricultural Sciences, University of Yaman",
+      "Department Research, Interdisciplinary Graduate School of Engineering, University of Yamanashi",
+      "Department of Applied Physics, National Defense Academy"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "02372_jat_16_6_16_1503": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Chemistry, College of Liberal Arts and Sciences, Tokyo Medical and Dental University, Chiba",
+      "Methods: Twenty HDLC",
+      "Chiba Prefectural Institute of Public Health, Chiba"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 14
+  },
+  "02374_photopolymer_24_3_24_3_251": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Advanced Materials Development Project, New Materials Development Center, Mitsui Chemicals, Inc., 580-32 Nagaura, Sodega"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02376_jsssj_34_10_34_547": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "大阪市立大学 〠 558-8585 大阪府大阪市住吉区杉本3-3-138",
+      "関東学院大学 〠 236-0004 神奈川県横浜市金沢区福浦 1-1-1",
+      "首都大学東京 〠 192"
+     ]
+    }
+   ],
+   "affil_n": 10,
+   "author_n": 10
+  },
+  "02381_stmlib_36_0_36_KJ00002425166": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02383_photopolymer_23_5_23_5_749": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "02388_rousha_41_4_41_409": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "02389_jsmecs_2012.50_0_2012.50_130601": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kohei KAMINAKA, Hiroshima University, 1-4-1 Kagamiyama, Higashi-Hiroshima, Hiroshima, 739-8527 Japan",
+      "Shuhei INOUE, Hiroshima University, 1-4-1 Kagamiyama, Higashi-Hiroshima, Hiroshima, 739-8527 Japan",
+      "Yukihiko MATSUMURA*, Hiroshima University, 1-4-1 Kagamiyama, Higashi-Hiroshima, Hiroshima, 739-8527 Japan"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 5
+  },
+  "02398_jsapmeeting_2018.1_0_2018.1_447": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "in engineering science laboratory of Chubu University."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 13
+  },
+  "02399_naika1913_94_7_94_7_1362": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02401_fms_70_4_70_23-00012": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Epidemiology, Fukushima Medical University School of Medicine, Hikarigaoka 1, Fukushima 960-1295, Japan",
+      "Department of Neuropsychiatry, Fukushima Medical University School of Medicine, Hikarigaoka 1, Fukushima 960-1295, Japan",
+      "Department of Mind & Brain Medicine, Fukushima Medical University School of Medicine, Hikarigaoka 1, Fukushima 960-1295,"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "02402_jpssuppl_97_0_97_1-B-SL03": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Scientific Director, Helmholtz Centre for Infection Research, Germany"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "02404_jjrmc_59_8_59_59.762": {
+   "signals": [
+    {
+     "kind": "empty_recovered",
+     "field": "affiliations",
+     "evidence": [
+      "海老原 覚 東北大学大学院医学系研究科内部障害学分野"
+     ]
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02410_faruawpsj_45_11_45_KJ00009581189": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 7
+  },
+  "02411_jieij1980_86_10_86_10_770": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "02414_amsj_24_3_24_KJ00010135324": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Utsunomiya University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "02416_nmc_65_3_65_2024-0196": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Neurology, Nippon Medical School, Tokyo",
+      "Department of Neurosurgery, Institute of Medicine, University of Tsukuba, Tsukuba, Ibaraki",
+      "Department of Neurosurgery, Seisho Hospital, Odawara, Kanagawa"
+     ]
+    }
+   ],
+   "affil_n": 11,
+   "author_n": 14
+  },
+  "02418_jsmehokkaido_2011.50_0_2011.50_219": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Muroran Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "02425_arerugi_72_3_72_214": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02426_jpsgaiyo_71.1_0_71.1_1890": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Osaka Univ., Osaka Prefecture Univ.",
+      "JASRI",
+      "CRIEPI"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 9
+  },
+  "02429_jpsgaiyo_60.2.2_0_60.2.2_114_2": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "実験は, 東北大学 Q_T-Upgrade Machineにおいて, 電子源 (LaB_6 熱陰極) とイオン源 (ホットプレート) をどちらも同心円状に三分割して対向に設置し, 電子およびイオンを別々に供給することによってプラズマ"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02431_pttochigi_8_1_8_8-37": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "医療法人親仁会佐藤病院リハビリテーション部：栃木県宇都宮市西3-1-11 TEL：028-633-9261"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02433_ger_11_2_11_11-2_02": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Conservation Biology, UFZ-Helmholtz Centre for Environmental Research Permoser Str. 15, 04818 Leipzig, Ger"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02434_ijsmer1993_12_1_12_1_11": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Precision & Intelligence Laboratory Tokyo Institute of Technology",
+      "Department of Biological Information, Graduate School of Tokyo Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 0
+  },
+  "02436_theworldofislam_77_0_77_98": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02438_tetsutohagane1955_91_9_91_9_719": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "防衛大学校システム工学群（現：航空自衛隊） (National Defense Academy, School of Systems Engineering, now Japan Air Self-Defense Force)"
+     ]
+    },
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "防衛大学校システム工学群（現：航空自衛隊） (National Defense Academy, School of Systems Engineering, now Japan Air Self-Defense Force)",
+      "東京工業大学大学院理工学研究科 (Graduate School of Science and Engineering, Tokyo Institute of Technology)"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "02440_kagakutoseibutsu_51_8_51_534": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02441_jpsgaiyo_69.2.4_0_69.2.4_658_4": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Nara Institute of Science and Technology"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02442_kantoh1988_2005_18_2005_18_53": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02443_jpsgaiyo_73.2_0_73.2_379": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kyushu Univ., ILE, Osaka Univ.",
+      "Graduate School of Science, Osaka Univ.",
+      "Aoyama gakuin Univ."
+     ]
+    }
+   ],
+   "affil_n": 19,
+   "author_n": 21
+  },
+  "02446_jpsgaiyo_70.1_0_70.1_1428": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02447_nictjournal_64_2_64_111": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "The National Institute of Information and Communications Technology (NICT) has experimented using a 1"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 11
+  },
+  "02448_jmps_114_2_114_181115": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Integrated Sciences for Global Society, Kyushu University",
+      "Division of Earth Sciences, Faculty of Social and Cultural Studies, Kyushu University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "02835_jsmermd_2003_0_2003_67_6": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 9
+  },
+  "02837_jsaem_32_2_32_480": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "旭川高専 *2 室蘭工大 *3 豊橋技大"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "02838_jjcanth_79_2_79_KJ00009574258": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "カルガリー大学 E-mail : naotaka.hayashi@ucalgary.ca"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "02840_eastpro_2007_0_2007_0_286": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Korea Institute of Construction Technology"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "02841_nmc_49_12_49_EC23": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 21
+  },
+  "02843_jsmermd_2016_0_2016_1A2-19b3": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kouhei FUKUDA, University of Tsukuba",
+      "Hiromi MOCHIYAMA, University of Tsukuba",
+      "Toshinobu TAKEI, Hirosaki University"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 5
+  },
+  "02848_ningendock2005_22_3_22_349": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02849_aijt_11_21_11_KJ00004656504": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "宇於崎勝也 [日本大学理工学部建築学科 助教授・工博]"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02850_amsj_16_2_16_KJ00009598585": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02852_jsapmeeting_2019.2_0_2019.2_3563": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Osaka Univ.",
+      "Shuhei Ichikawa, Jun Tatebayashi, Yasufumi Fujiwara E-mail:"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "02855_clinicalneurol_50_11_50_11_957": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02858_jnsv_57_3_57_3_251": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Research and Development Division, Toyo Shinyaku Co., Ltd.",
+      "Contract Research Center, Mercian Cleantec Corporation",
+      "Division of Rheumatology, Department of Medicine, St. Marianna University School of Medicine"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "02861_suirikagaku_50_3_50_52": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02864_jaamkanto_43_4_43_143": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "02865_soken_114_6_114_KJ00004574850": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Physics, Faculty of Science, University of Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02877_jfe_50_3_50_KJ00005070177": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02883_imj_15_1_15_8": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02884_jhej_67_11_67_653": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "02888_jpsgaiyo_65.2.3_0_65.2.3_367_3": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tokyo Univ. of Science, Yamaguchi Univ."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02893_jpsgaiyo_57.2.1_0_57.2.1_6_4": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02894_jjcanth_87_3_87_387": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02898_yeiwa_15_0_15_1": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02899_nmccrj_8_1_8_cr.2020-0178": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Neurosurgery, Kagawa Rosai Hospital, Marugame, Kagawa"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "02904_gi1990_14_0_14_0_438": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Bioinformatics Center, Institute for Chemical Research, Kyoto University, Gokasho, Uji",
+      "Human Genome Center, Institute of Medical Science, University of Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "02905_isijinternational_46_11_46_11_1674": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Materials Science and Metallurgy, Pontifícia Universidade Católica do Rio de Janeiro, Rua Marquês de São V"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 9
+  },
+  "02906_nmccrj_10_0_10_2023-0139": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Neurosurgery, Saiseikai Utsunomiya Hospital, Utsunomiya, Tochigi"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "02907_shinzo1969_39_Supplement4_39_30": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02911_jjhnc_47_1_47_5": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Head and Neck Surgery, Iwate Medical University",
+      "From March 2013 to December 2018"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 1
+  },
+  "02914_jjsth_17_3_17_3_279": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "02919_kikaic_77_775_77_775_569": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "機素潤滑設計部門は，おもに 4 つの分野 ME1（機械要素 1：伝動機構，締結，歯車，ねじ，ベルト），TR･ME2（トライボロジ・機械要素 2：トライボロジ，摩擦・摩耗，潤滑，軸受， \\therefore，案内・支持機構，マイクロマシン），"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 0
+  },
+  "02928_geochemproc_59_0_59_80": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02931_matertrans_45_10_45_10_3039": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Materials Science and Engineering, National Cheng-Kung University, Tainan 70101, Taiwan, R.O. China",
+      "Graduate Student, National Cheng-Kung University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02935_jjsa_80_1_80_186": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "02936_geosocabst_2004_0_2004_04008": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "神奈川県西部で行われたボーリング調査の結果，地質学会講演受付が終了した後の最近になって，新たな活断層を想定しなければならない事が判明した．このことは首都圏の地震防災上，非常にインパクトが大きいと考えられるので速報する．"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02939_otsaitama_3_1_3_41": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "吉備国際大学（通信制）保健科学研究科 理学療法学・作業療法学専攻 修士課程"
+     ]
+    },
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "吉備国際大学（通信制）保健科学研究科 理学療法学・作業療法学専攻 修士課程"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "02941_jsapmeeting_2014.2_0_2014.2_1903": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Osaka Univ.",
+      "Kyoto Univ.",
+      "Kyushu Univ."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 8
+  },
+  "02944_jsapmeeting_2011.1_0_2011.1_4152": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Yamaguchi Univ.",
+      "Nozomi Itou, Masahiro Ueda, Hideki Okada and Naoya Kawamoto E-mail:"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "02945_riim_15_0_15_131": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "02949_jsapmeeting_2021.1_0_2021.1_1687": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "University of Tsukuba",
+      "National Institute for Materials Science",
+      "The University of Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 8
+  },
+  "02951_fms_64_3_64_2018-13": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Cardiovascular Medicine, Fukushima Medical University",
+      "Department of Pulmonary Hypertension",
+      "Department of Advanced Cardiac therapeutics"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 10
+  },
+  "02952_jacc_63_0_63_637": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "東京都市大学 ○安井隆裕，菅野遼太郎，関口和真，野中謙一郎"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "02953_ejsm_2_0_2_0_25": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Plastics and Rubber, Faculty of Chemical and Food Technology, Slovak University of Technology, Radlinského",
+      "Faculty of Mathematics, Physics and Informatics Commenius University, Bratislava, Slovakia",
+      "Rubber Research Institute Matador, a.s. Púchov, Slovak Republic"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 2
+  },
+  "02954_ijoms_13_3_13_102": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Departments of",
+      "Preventive and Public Oral Health",
+      "Oral Microbiology"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 19
+  },
+  "02959_jpsgaiyo_56.1.4_0_56.1.4_857_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Res. Inst. Electronic Science Hokkaido Univ.",
+      "Material & Structures Lab. Tokyo Inst. Technology A"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "02960_jpstj_80_5_80_253": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "研究生活のスタート（学部生時代）"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 0
+  },
+  "02962_intnaturalprod_2006_0_2006__P-556_": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Science, Hokkaido University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "02970_psaj_37_0_37_37018": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "02971_jsaeronbun_39_3_39_3_3_71": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "トヨタテクニカルディベ ロップ メント(株)(470-0334 豊田市花本町井前 1-21)"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "02972_jpts_27_10_27_jpts-2015-500": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Physical Therapy, College of Biomedical Science and Engineering, Inje University: 607 Obangdong, Gimhae, G"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "02979_jsmeicone_2003_0_2003_250": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Institute of Engineering Mechanics and Systems",
+      "University of Tsukuba",
+      "Mitsubisi Heavy Industries, LTD."
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 3
+  },
+  "02980_jsapmeeting_2013.1_0_2013.1_2203": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Interdisciplinary Graduate School of Science and Engineering, Tokyo Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "02981_jsapmeeting_2018.1_0_2018.1_3001": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kentaro Kawai, Kazuya Yamamura, Kenta Arima"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 7
+  },
+  "02983_nbs_12_0_12_150": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "台湾逢甲大学中国文学系助理教授",
+      "北京大学哲学系仏教・道教研究室准教授"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 3
+  },
+  "02985_shigentosozai_122_6-7_122_6-7_330": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "北海道大学大学院教授 工学研究科環境循環システム専攻"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "02989_tjsass_56_6_56_T-12-57": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "National Key Laboratory of Transient Physics, Nanjing University of Science and Technology, Nanjing, China",
+      "China Academy of Space Technology, Beijing, China"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "02992_jsmcwm_33_0_33_513": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Tohoku University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "02_文藝言語研究_2011_清登典子": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03000_endocrj_63_5_63_EJ15-0629": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Tumor and Diagnostic Pathology, Atomic Bomb Disease Institute, Nagasaki University",
+      "Division of Surgical Oncology, Department of Translational Medical Sciences, Nagasaki University",
+      "Department of Gastroenterology and Hepatology, Nagasaki University Hospital"
+     ]
+    }
+   ],
+   "affil_n": 10,
+   "author_n": 22
+  },
+  "03001_jsapmeeting_2017.2_0_2017.2_1417": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "SLAC, Saga Univ.",
+      "NSRRC",
+      "Kyushu Univ."
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 11
+  },
+  "03002_biomedres_36_1_36_11": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Division of Organ Regeneration Surgery, Tottori University Faculty of Medicine, Yonago",
+      "Division of Regenerative Medicine and Therapeutics, Department of Genetic Medicine and Regenerative Therapeutics, Tottor",
+      "Center for Clinical Residency Program, Tottori University Hospital, Yonago"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 11
+  },
+  "03003_aez_37_4_37_4_649": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Biology, Faculty of Arts and Sciences, Karadeniz Technical University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "03005_jiban_JGS39_0_JGS39_0_2195": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03007_jasea_54_0_54_KJ00009847114": {
+   "signals": [
+    {
+     "kind": "empty_recovered",
+     "field": "affiliations",
+     "evidence": [
+      "聖徳大学大学院児童学研究科博士後期課程 谷 俊 和"
+     ]
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03010_jscejseee_74_3_74_417": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "山梨大学助教 大学院 総合研究部 工学域 E-mail:"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 0
+  },
+  "03011_kisoyuki_37_0_37_0_150": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "03012_fishsci1994_68_sup1_68_sup1_33": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Agricultural Science, Tohoku University, Sendai"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "03014_jvms_69_2_69_2_171": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "College of Bioresource Sciences, Nihon University",
+      "Nagamine Animal Clinic",
+      "Faculty of Education, Science and Mathematics, Shinshu University"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 9
+  },
+  "03016_jmds_54_4_54_540402": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Complete Denture Prosthodontics, Department of Masticatory Function Rehabilitation, Division of Oral Health Sciences, Gr"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 8
+  },
+  "03017_tmrsj_35_4_35_905": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Physics, Faculty of Engineering, Yokohama National University, Tokiwadai 79-5. Hodogaya-ku"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "03018_jsmehokkaido_2014.53_0_2014.53_57": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Yuta TOKUNOU, Muroran Institute of Technology",
+      "Hideki FUNAMIZU, Muroran Institute of Technology",
+      "Yoshihisa AIZU, Muroran Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "03020_sekiyu_2010f_0_2010f_0_83": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "北陸先端大*・出光興産株式会社"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "03021_ipsjtsldm_16_0_16_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "University, Hiroshima 731–3194"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "03024_jjsre_36_3_36_KJ00009379448": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "ALK 融合遺伝子陽性非小細胞肺癌症例の検討 福田実, 福田紘介, 嶋田緑, 北崎健, 橋口浩二, 松本博文, 佐野功, 谷口英樹, 小川直美, 松山直弘, 森雅一, 大坪まゆみ, 重松和人, 林靖之 (日本赤十字社長崎原爆病院) 中村洋一",
+      "術後再発した EGFR 遺伝子変異陽性 (Ex.19) 多型肺癌で gefitinib での治療が奏効した 1 例 坂田絵梨, 牛島 淳, 中島 啓, 濱田昌平, 稲葉 恵, 平田奈穂美, 吉永 健 (熊本中央病院呼吸器内科)",
+      "ALK 融合遺伝子陽性非小細胞肺癌症例の検討 福田実, 福田紘介, 嶋田緑, 北崎健, 橋口浩二, 松本博文, 佐野功, 谷口英樹, 小川直美, 松山直弘, 森雅一, 大坪まゆみ, 重松和人, 林靖之 (日本赤十字社長崎原爆病院) 中村洋一"
+     ]
+    }
+   ],
+   "affil_n": 12,
+   "author_n": 1
+  },
+  "03026_bpb_26_3_26_3_303": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Biological Chemistry, Aristotelian University of Thessaloniki Medical School",
+      "Organ Transplantation Unit, Aristotelian University of Thessaloniki Medical School; 54006, Thessaloniki, Greece:",
+      "Department of Pathophysiology, University of Vienna; AKH, Waehringer Guertel 18–20"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 8
+  },
+  "03027_shiho1949_2003_65_2003_65_232": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "03028_transcom_E104.B_12_E104.B_2021ITI0003": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "The author is with the Division of Information Science, Graduate School of Science and Technology, Nara Institute of Sci"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "03040_sstj_6_0_6_13": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03043_jmath_62_1_62_1_83": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03044_jsapmeeting_2010.2_0_2010.2_3318": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 12
+  },
+  "03046_jsmemag_104_986_104_KJ00003959761": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "03047_jssxmeeting_21_0_21_0_127_1": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Pharmacology, University of Michigan, Ann Arbor, MI 48109, USA.",
+      "Department of Medicinal Chemistry, University of Mississippi, MS 38677, USA.",
+      "Department of Anesthesiology, University of Michigan and Veteran Affairs Health Service, Ann Arbor, MI 48105, USA."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 15
+  },
+  "03080_kikaib1979_74_737_74_737_177": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "岡山県立大学情報系工学研究科(719-1197 総社市窪木 111)."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "03082_jpssuppl_92_0_92_1-YS-4": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Pharmacology, Graduate School of Pharmaceutical Sciences, Hokkaido University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "03083_jpsgaiyo_60.1.4_0_60.1.4_735_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Keio Univ. T. Hattori, K. Tsuji",
+      "Kanazawa Univ., Kumamoto Univ.",
+      "and Hiroshima Univ."
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 10
+  },
+  "03086_syntheng_11_3_11_111": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03087_conf_27_0_27_377": {
+   "signals": [
+    {
+     "kind": "author_leak",
+     "field": "affiliations",
+     "evidence": [
+      "三井海洋開発株式会社（研究当時 三井造船（株））"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "03088_jpsgaiyo_60.2.2_0_60.2.2_205_4": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 9
+  },
+  "03089_jpsgaiyo_59.1.4_0_59.1.4_957_4": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "CIRSE, Nagoya Univ., N. Tanaka, T. Kawai and J. Yamasaki",
+      "Application of the statistical dynamical theory to electron diffraction II IMRAM, Tohoku Univ. and Fujitsu",
+      "K. Tsuda, M. Terauchi, K. Kawamura"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "03094_kakyoshi_58_3_58_KJ00007515788": {
+   "signals": [
+    {
+     "kind": "member_marker",
+     "field": "affiliations",
+     "evidence": [
+      "日本化学会会員が購入する場合，定価の2割引"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "03095_jsmeted_2011_0_2011_285": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "03096_circj_71_10_71_10_1649": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory, Medical College of Wisconsin, Milwaukee, WI, USA"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "03099_fss_26_0_26_0_45": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03100_jpsgaiyo_69.1.4_0_69.1.4_741_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Saga University, Synchrotron Light Application Center",
+      "ISSP Univ. of Tokyo",
+      "JST-CREST"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "03101_transinf_E108.D_8_E108.D_2024EDP7262": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Shanghai Jiao Tong University, China.",
+      "South China University of Technology, China.",
+      "Copyright © 2025 The Institute of Electronics, Information and Communication Engineers"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "03104_elex_14_15_14_14.20170576": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "National ASIC System Engineering Center, Southeast University, Nanjing",
+      "School of Electronic & Information Engineering, Suzhou University of Science and Technology, Suzhou",
+      "Suzhou Innotion Tech. Co., Ltd., Suzhou"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "03106_allergolint_62_1_62_12-OA-0482": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Pediatrics, Faculty of Medicine, University of Toyama, Toyama",
+      "Department of Pediatrics, Tokai University School of Medicine, Kanagawa",
+      "Department of Pediatrics, Graduate School of Medicine, Chiba University, Chiba"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 7
+  },
+  "03108_jsapmeeting_2018.2_0_2018.2_1635": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "IMRAM, Tohoku Univ."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 0
+  },
+  "03109_jrsj1983_25_3_25_3_343": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "そしてこの COE プログラムが取り組むのは，東工大機械系が世界に誇る最先端の機械系工学技術，構造・機構学，制御・情報学，計測学，エネルギー工学，人間・環境工学などの関連分野の研究者を大岡山キャンパス（機械系4専攻）とすずかけ台キャンパス（"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 0
+  },
+  "03111_tmrsj_35_4_35_797": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Koji Funato, Keiko Fukuda, Yoshiko Miura* School of Materials Science, Japan Advanced Institute of Science and Technolog",
+      "The following reagents were used as"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "03112_dohikouen_48_0_48_20_1": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03122_jpssuppl_WCP2018_0_WCP2018_SY20-3": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "03129_jjsai_28_4_28_621": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Faculty of Economics, Keio University."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "03130_jjcs_34_6_34_6_1110": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Emergency & Disaster Medicine, Gifu University"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "03_中国文化_1980_小谷一郎": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "04_中国文化_1980_小谷一郎": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "05_漢文學會々報_1935_小澤文四郎": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "06_漢文學會々報_1934_上島一夫": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "06_漢文學會々報_1935_小澤文四郎": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "09_漢文學會々報_1934_渡邊末吾": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "10_平家部会論集_2002_千草聡": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "111_0_111_47": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "11_3_11_3_97": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Environmental Health, School of Medicine, University of Occupational and Environmental Health, Kitakyushu",
+      "Department of Preventive Medicine, College of Medicine, Chungbuk National University, Cheongju, Korea",
+      "Department of Environmental Health, University of Occupational and Environmental Health"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 12
+  },
+  "11_漢文學會々報_1934_上島一夫": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "12": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "123_3_123_3_623": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Kumamoto National College of Technology 2659-2 Suya Nishigoshi Kikuchi 861-1102",
+      "Hiroshima Kokusai Gakuin University 6-20-1, Nakano, Akiku",
+      "Sojo University"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 0
+  },
+  "126_3_126_3_345": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Hiroshi Mochizuki Student Member",
+      "Akira Asano Non-member",
+      "Minoru Sano Member"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 4
+  },
+  "12_1_": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 7
+  },
+  "12_2_12_34": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "12_漢文學會々報_1934_市川本太郎": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "132_4_132_4_309": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "早稲田大学 大学院 先進理工学研究科 電気・情報生命専攻〒 169-8555 東京都新宿区大久保 3-4-1 63-6-6BGraduate School of Advanced Science and Engineering, Major"
+     ]
+    },
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "早稲田大学 大学院 先進理工学研究科 電気・情報生命専攻〒 169-8555 東京都新宿区大久保 3-4-1 63-6-6BGraduate School of Advanced Science and Engineering, Major"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 5
+  },
+  "15509_3": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "15517_11": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "16_東大国文学論集_2016_宋晗": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "17_5_17_553": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "18992_10": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "18_2_18_cr.11.01688": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of General Thoracic Surgery, National Hospital Organization Tokyo Medical Center, Tokyo",
+      "Department of Pathology, National Hospital Organization Tokyo Medical Center, Tokyo",
+      "Department of Respiratory Medicine, National Hospital Organization Tokyo Medical Center, Tokyo"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 7
+  },
+  "19_2_19_19-2_03": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Global Environmental Studies, Sophia University",
+      "Faculty of Integrated Arts and Social Sciences, Japan Women's University",
+      "Faculty of Sociology, Kansai University"
+     ]
+    }
+   ],
+   "affil_n": 6,
+   "author_n": 6
+  },
+  "19_平家部会論集_2002_千草聡": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "2001_0_2001_169": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Hiroshi YAMAURA, Kyosuke ONO",
+      "Graduate Course of Tokyo Institute of Technology",
+      "Tokyo Institute of Technology"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "2002.51_0_2002.51_201": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "日本機械学会東海支部第51期総会講演会講演論文集 ('02. 3. 8-9) No.023-1 ○学 小田武広(名城大院) 正 杉下潤二(名城大理工) 正 宇佐美初彦(名城大理工)"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "2011_13_2011_02": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "早稲田大学スポーツ科学研究科博士課程"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 1
+  },
+  "2012.2_0_2012.2_3095": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "2019_0_2019_7": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "2025S_0_2025S_15": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "208_3_208_3_261": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Gastroenterology, Affiliated Ruijin Hospital of Shanghai Second Medical University, Shanghai, P.R. China",
+      "Second Affiliated Hospital of Lanzhou University, Lanzhou, Gansu, P.R. China"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 7
+  },
+  "20_3_20_3_575": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Chemistry, Faculty of Integrated Arts and Sciences, The University of Tokushima",
+      "Department of Chemistry, Faculty of Education, Iwate University",
+      "Hitachi Sciencesystems Co. Ltd., Hitachinaka"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 8
+  },
+  "20_日本語と日本文学_2010_隋源遠": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "21_20_21_21.20240479": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "School of Physics, University of Electronic Science and Technology of China, China",
+      "Microwave Applications Research Institute, The 13th Research Institute of China Electronics Technology Group Corporation"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "25_0_25_KJ00005807509": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "© Hiroto Yamazaki, Osamu Matsuda and Oliver B. Wright",
+      "Graduate School of Engineering, Hokkaido University"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "25_8_25_8_970": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Environmental Biochemistry, Graduate School of Pharmaceutical Sciences, Osaka University; 1–6 Yamada-oka, ",
+      "Department of Molecular Biology, Graduate School of Pharmaceutical Sciences, Nagoya City University; 3–1 Tanabe-dori, Mi"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "26_Supplement_26_229": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "2_9_2_CR-20-0036": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 25
+  },
+  "30_11_30_11_2031": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Drug Evaluation Department, Life Science Institute, SSP CO., LTD.; 1143 Nanpeidai, Narita 286–8511, Japan."
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "33_1_33_17": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "34_3_34_3_335": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Food Toxicology Research Division, Food Directorate, Health Products and Food Branch, Health Canada, Ottawa, Ontario, K1",
+      "Pacific Agri-Food Research Centre, Agriculture and Agri-Food Canada, Summerland, British Columbia, VOH 1R0, Canada"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 14
+  },
+  "34_3_34_KJ00008076054": {
+   "signals": [
+    {
+     "kind": "too_long",
+     "field": "affiliations",
+     "evidence": [
+      "果樹栽培農家に発症した過敏性肺炎の1例 白石和輝, 由良博一, 中島章太, 原 敦子, 原信太郎, 角川智之, 坂本憲穂, 石松祐二 (長崎大学病院第2内科) 林徳真吉 (同病理部) 河野 茂",
+      "肺癌術後の断端気管支に発生し抗真菌薬が奏功したアスペルギルス症の1例 串間尚子, 時松一成, 鳥羽聡史, 石井 寛, 門田淳一 (大分大学医学部総合内科学第2講座) 宮脇美千代, 徳石恵太, 川原克信 (同総合外科学第2講座)",
+      "果樹栽培農家に発症した過敏性肺炎の1例 白石和輝, 由良博一, 中島章太, 原 敦子, 原信太郎, 角川智之, 坂本憲穂, 石松祐二 (長崎大学病院第2内科) 林徳真吉 (同病理部) 河野 茂 (同第2内科)"
+     ]
+    }
+   ],
+   "affil_n": 11,
+   "author_n": 0
+  },
+  "35.10_0_35.10_43": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "NHK 放送技術研究所 〒157-8510 東京都世田谷区砧 1-10-11"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "38_0_38_78": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "42_1_42_2022-048": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Food Hygiene, Department of Food Science and Technology, Nippon Veterinary and Life Science University, 1-"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "43_1-2_43_KJ00010256970": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "43_10_43_b20-00050": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "China-Japan Union Hospital of Jilin University; 126 Sendai Street, Changchun, Jilin 130033, China:",
+      "Hospital of Xi'an Jiaotong University; 76 Yanta West Street, Xi'an, Shaanxi 710061, China."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "43_2_43_2_AP3": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "48_3_48_327": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "首都大学東京都市環境科学研究科 教授 Dept. of Urban System Science, Tokyo Metropolitan Univ."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 2
+  },
+  "49_10_49_KJ00003522507": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 5
+  },
+  "49_1_49_59": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "4_1_4_1": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "5": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "50_1_50_1_25": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Laboratory of Applied Aquatic Botany, Graduate School of Agricultural Science, Tohoku University, 1-1 Tsutsumidori-Amami"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 3
+  },
+  "50_5_50_MC200809": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 4
+  },
+  "50_supplement2_50_KJ00006867238": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Mitsuaki Nambo, Kanako Nakagawa, Kazuo Fujiwara, Masamichi Ikeguchi",
+      "Institute for Molecular Science"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 5
+  },
+  "51_3+4_51_3+4_21": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Research Team for Molecular Biomarkers, Tokyo Metropolitan Institute of Gerontology.",
+      "Faculty of Pharmaceutical Sciences, Teikyo Heisei University."
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 4
+  },
+  "53_4_53_53.1412": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Hematology, Toyokawa City Hospital, Japan",
+      "Department of Medical Oncology and Immunology, Nagoya City University Graduate School of Medical Sciences, Japan",
+      "Department of Pathology, Toyokawa City Hospital, Japan"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 5
+  },
+  "53_7_53_M2012059": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Geologic Environment Division, Korea Institute of Geoscience and Mineral Resources (KIGAM), Gwahang-no 92, Yuseong-gu, D",
+      "Resources Recycling Engineering Department, University of Science and Technology of Korea, Gwahang-no 113, Yuseong-gu, D"
+     ]
+    }
+   ],
+   "affil_n": 2,
+   "author_n": 3
+  },
+  "56_21_56_8968-17": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Neurology, Nara City Hospital, Japan",
+      "Department of Infectious Disease, Nara City Hospital, Japan",
+      "Department of Intensive Care Unit, Nara City Hospital, Japan"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 7
+  },
+  "57_7_57_KJ00001457723": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "TOA"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 2
+  },
+  "5_55": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "フォーネスライフ株式会社：103-0023 東京都中央区日本橋本町 3-8-3",
+      "東京大学大学院医学系研究科リピドミクス社会連携講座：113-8654 東京都文京区本郷 7-3-1 東京大学医学部教育研究棟 13F",
+      "NEC ソリューションイノベータ株式会社デジタルヘルスケア事業推進室：136-8608 東京都江東区新木場 1-18-7"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 3
+  },
+  "61_0_61_123": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Engineering, Hokkaido University, Sapporo, Hokkaido, Japan"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "62.2.4_0_62.2.4_743_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Grad. Sch. of Eng. Sci., Osaka Univ.; JASRI",
+      "Grad. Sch. of Sci., Osaka Univ. B. M. Yano, A. Sekiyama, H. Fujiwara, S. Imada, T. Muro",
+      "Y. Onuki"
+     ]
+    }
+   ],
+   "affil_n": 10,
+   "author_n": 11
+  },
+  "62_7_62_7_331": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "福岡女子大学人間環境学部生活環境学科(☎813-8529 福岡市東区香住ヶ丘 1-1-1)"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 4
+  },
+  "64.1.2_0_64.1.2_188_4": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Graduate School of Science, Kyoto Univ. A, JST-CRESTB",
+      "Quantum degenerate heteronuclear Fermi-Fermi mixture of Yb atoms Kyoto Univ.",
+      "JST-CREST"
+     ]
+    }
+   ],
+   "affil_n": 5,
+   "author_n": 12
+  },
+  "64.2.2_0_64.2.2_144_2": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Modification of neutron and \\alpha -particle emission spectrum in NBI-heated DT plasmas Applied Quantum Physics and Nucl",
+      "Graduate School of Engineering, Nagoya Univ.",
+      "EcoTopia Science Institute, Nagoya Univ."
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 1
+  },
+  "65_11_65_ess15300": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Department of Chemistry, College of Applied Sciences, Umm Al-Qura University",
+      "Department of Chemistry, College of Science, University of Benha, EGYPT",
+      "Department of Chemistry, Faculty of Science, Mansoura University, Mansoura"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "66_540_66_KJ00004226029": {
+   "signals": [
+    {
+     "kind": "title_noise",
+     "field": "affiliations",
+     "evidence": [
+      "東京電機大学工学部建築学科 教授"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "69_3_69_315": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 3
+  },
+  "70_2_70_68": {
+   "signals": [
+    {
+     "kind": "citation_leak",
+     "field": "affiliations",
+     "evidence": [
+      "Food Research Institute NARO 原稿受付：2017年12月15日 原稿受理：2018年11月2日"
+     ]
+    }
+   ],
+   "affil_n": 4,
+   "author_n": 4
+  },
+  "74_0_74_1PM042": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 6
+  },
+  "79_6_79_592": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "79_9_79_CJ-15-0811": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 2
+  },
+  "7_0_7_2405074": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "Makoto OKADA, Yuki EDAO, Hiroaki OKITSU and Satoshi FUKADA Interdisciplinary Graduate School of Engineering Sciences, Ky"
+     ]
+    }
+   ],
+   "affil_n": 1,
+   "author_n": 6
+  },
+  "8": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "8_1_": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "8_4_8_4_16": {
+   "signals": [
+    {
+     "kind": "latin_only",
+     "field": "affiliations",
+     "evidence": [
+      "student, Dept. of Urban Management, Kyoto University, Kyoto",
+      "Member of JAEE, Associate Professor, Dept. of Urban Management, Kyoto University, Kyoto",
+      "Master student, Dept. of Urban Management, Kyoto University, Kyoto"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 4
+  },
+  "9": {
+   "signals": [
+    {
+     "kind": "empty_no_org_text",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "90_6_90_415": {
+   "signals": [
+    {
+     "kind": "empty_fused_org",
+     "field": "affiliations"
+    }
+   ],
+   "affil_n": 0,
+   "author_n": 1
+  },
+  "9_1": {
+   "signals": [
+    {
+     "kind": "address_noise",
+     "field": "affiliations",
+     "evidence": [
+      "新潟大学医学部医学科：951-8510 新潟市中央区旭町通 1 番町 757",
+      "九州大学生体防御医学研究所：812-8582 福岡市東区馬出 3-1-1",
+      "新潟大学医歯学総合病院薬剤部：951-8520 新潟市中央区旭町通 1 番町 754"
+     ]
+    }
+   ],
+   "affil_n": 3,
+   "author_n": 6
+  }
+ }
+}
