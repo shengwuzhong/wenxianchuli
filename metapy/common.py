@@ -700,7 +700,13 @@ def clean_affiliations(affs):
         s = clean_affiliation_text(s)
         # (2026-12-02 T-20261202-JP-AFFIL-VALUE) 只留本体: 砍同义英译尾巴;
         # 连一个机构词都没有的条(纯人名行/正文句/别刷请求先)不是机构。
-        s = affil_unit_body(s)
+        # 迭代到不动点: 砍掉英译后可能露出前导人名/职称，再砍一次才稳定（回刷脚本实证，
+        # 单次调用不收敛会让 normalize 链与回刷脚本产出不同）。
+        for _ in range(3):
+            _nxt = affil_unit_body(s)
+            if _nxt == s:
+                break
+            s = _nxt
         if not s or is_affil_noise(s) or is_fake_affiliation(s):
             continue
         k = _fold(s)

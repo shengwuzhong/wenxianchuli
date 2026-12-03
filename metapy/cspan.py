@@ -593,6 +593,17 @@ def _ref_pages(pdata, pages):
     改一处必须同步另一处)。"""
     ref_pages = [p for p in pages if pdata[p].get("in_ref")]
     if not ref_pages:
+        # 2026-12-03[T-20261203-JP-REFRESH] 回退①: refs==[] 时 in_ref 全空, 参考文献页会被当正文
+        # (00857/00481 的 "A69, 033805 (2004)." 就是这么进 citation_spans 的)。改按页标题识别。
+        # 只在多页文档生效: 单页予稿集的文献表与正文同页, 把整页标成文献页会把正文全吞掉。
+        if len(pages) > 1:
+            for p in pages:
+                if p == 0:
+                    continue
+                for u in pdata[p].get("unified") or []:
+                    head = ((u.get("main_text") or "").strip().split("\n") or [""])[0]
+                    if _REF_HEAD_LINE.match(head.strip()):
+                        return sorted(set(range(p, max(pages) + 1)))
         return []
     p0 = min(ref_pages) - 1
     if p0 >= 0 and any(u["type"] == "Section-header"
@@ -600,6 +611,97 @@ def _ref_pages(pdata, pages):
                        for u in pdata[p0]["unified"]):
         ref_pages = sorted(set(ref_pages) | set(range(p0, max(ref_pages) + 1)))
     return ref_pages
+
+
+# 文献页标题（行首匹配，避免正文里的「文献[2]において」误判）
+_REF_HEAD_LINE = re.compile(
+    u"^(?:参\\s*考\\s*文\\s*献|引\\s*用\\s*文\\s*献|文\\s*献\\s*リ\\s*ス\\s*ト|References?|REFERENCES|"
+    u"Bibliography|Works\\s+Cited|Literature\\s+Cited)", re.I)
+# 文献条目行首: '[1] …' / '1) …' / '1. …'
+_REF_ENTRY_LINE = re.compile(u"^\\s*(?:\\[\\d{1,3}\\]|\\d{1,3}[)）.．])\\s*\\S")
+_REF_YEARISH = re.compile(u"[(（]\\s*(?:19|20)\\d{2}[a-z]?\\s*[)）]|(?:19|20)\\d{2}[.．]\\s*$")
+_REF_JOURNAL_HINT = re.compile(
+    u"et\\s+al|\\bVol\\.?\\s*\\d+|\\d+\\s*,\\s*\\d+|\\bpp?\\.\\s*\\d+|"
+    u"学会|論文集|研究|誌|Journal|Phys\\.|Chem\\.|Proc\\.|Lett\\.|Rev\\.", re.I)
+
+
+def _looks_like_ref_block(t):
+    """整块是不是文献表的条目列表（无 in_ref 标注时唯一的证据）。
+
+    00857 的 `1) T. Kawachi et al. Phys. Rev. A69, 033805 (2004).`、
+    00481 的 `[1] G. Peleckis, et al., Appl. Phys. Lett. 88, 132507 (2006).`、
+    29_0_29_91 的 `[1] 梅田信・桑原亮: …, Vol. 71, I_127 ~ I_134, 2015.`
+    —— 都是「编号 + 作者 + 刊名卷页 + 年份」，正文句子不长这样。
+
+    **别把正文里的编号行当文献**：`1) Bligh & Dyer 法にて抽出した…`（9_1）、
+    `1) 学会賞選考委員（2003, 2004年度…）`（00844）都曾因为「行首编号 + 有年份/刊名词」
+    被整块跳过，一篇丢 5~7 条真引文（40_10569/9_1 实证）。所以：
+      · 方括号 `[n]` 条目 —— 强信号，只要有年份收尾即可；
+      · `n)` 条目 —— 必须无日文助词、无句号，且同时有 et al/Vol./pp/卷页 与 (年)。
+    """
+    lines = [x for x in (t or "").split("\n") if x.strip()]
+    if not lines:
+        return False
+    hits = [x for x in lines if _REF_ENTRY_LINE.match(x)]
+    if len(hits) >= 2:
+        # 多个「编号行」≠ 文献表：正文里的「1) … 2) …」步骤列表也长这样
+        # （9_1 的 "1) Bligh & Dyer 法にて…" 段被整块跳过，一篇丢 7 条真引文）。
+        # 要求：至少 2 条命中行带年份收尾，且命中行占全块多数。
+        yearish = [x for x in hits if _REF_YEARISH.search(x)]
+        return len(yearish) >= 2 and len(hits) * 2 >= len(lines)
+    if not hits:
+        return False
+    h = hits[0]
+    if re.match(u"^\\s*\\[\\d{1,3}\\]", h):
+        return bool(_REF_YEARISH.search(h) or _REF_JOURNAL_HINT.search(h))
+    if _HIRA_PARTICLE.search(h) or u"。" in h or u"．" in h:
+        return False          # 日文正文句子
+    return bool(_REF_YEARISH.search(h)) and bool(_REF_STRONG.search(h))
+
+
+# 日文助词/句末（正文句的强信号，文献条目里一般没有）
+_HIRA_PARTICLE = re.compile(u"[はがをにでとものへや]")
+# 文献条目的强信号：et al / Vol. / pp. / 卷页「卷,页」
+_REF_STRONG = re.compile(u"et\\s+al|\\bVol\\.?\\s*\\d+|\\bpp?\\.\\s*\\d+|\\d+\\s*,\\s*\\d+", re.I)
+
+
+# 无链接 span 的「非引文」形态：纯日期 / 表图号 / 期間·年度说明 / 书刊条目残片
+_CITE_DATE_ONLY = re.compile(
+    u"^[（(]?\\s*(?:19|20)\\d\\d\\s*[./年-]\\s*\\d{1,2}\\s*(?:[./月-]\\s*\\d{1,2}\\s*日?)?"
+    u"(?:\\s*[)）]?\\s*(?:編成|現在|時点|版|年度))?\\s*[)）]?$")
+_CITE_TABLE = re.compile(u"^[（(]?\\s*(?:表|図|Fig\\.?|Table|式)\\s*\\d+", re.I)
+_CITE_PERIOD = re.compile(u"期間|年度|月\\s*\\d+\\s*日号|受付|受理|投稿日|掲載|巻\\s*\\d+\\s*号")
+# 括注里带完整日期（00057「（…調査の1/10,000発生地（2004.10.24 編成））」）
+_CITE_FULL_DATE = re.compile(u"(?:19|20)\\d\\d\\s*[./]\\s*\\d{1,2}\\s*[./]\\s*\\d{1,2}")
+# 年开头的事件说明（02180「（1992年、IT振興策「IT2000」計画発表）」）
+_CITE_YEAR_LEAD = re.compile(u"^[（(]?\\s*(?:19|20)\\d{2}\\s*[年.,、]")
+# 刊名卷(期), 年 / 卷 (年)：文献条目残片（00864「（科博研報B 類 18(4), 1992）」/「87 (1997)」）
+_CITE_VOL_YEAR = re.compile(u"\\d+\\s*\\(\\s*\\d+\\s*\\),?\\s*(?:19|20)\\d{2}|^[（(]?\\s*\\d{1,4}\\s*[（(]\\s*(?:19|20)\\d{2}\\s*[)）]\\s*$")
+# 出版者+年（00191「（誠文堂新光社1992）」）：汉字/假名串紧贴 4 位年份、中间无逗号
+_CITE_CJK_PUB_YEAR = re.compile(u"^[（(]?\\s*[一-鿿ァ-ヶ]{2,}\\s*(?:19|20)\\d{2}\\s*[)）]?$")
+
+
+# 「卷页(年)」残片：'132507 (2006)' / '441 (1993)'（00481/00857 的文献条目被切句后剩下的）
+_CITE_VOL_PAGE = re.compile(u"^\\d{1,7}\\s*[（(]\\s*(?:19|20)\\d{2}\\s*[)）]\\s*\\.?$")
+
+
+def _unlinked_is_noise(span):
+    """无链接 span 里明显不是引文的形态（日期/表图号/期間·年度/文献条目行/卷页残片）。
+
+    只挡这些**强形态**，不按「无链接」一刀切：gold 里有 26 篇的引文是纯散文式
+    （`Bradford (1976)` / `Hanson et al., 2006`），一体丢弃会让引文句召回掉 9pp。
+    """
+    ct = (span.get("citation_text") or "").strip()
+    s = (span.get("sentence") or span.get("raw") or "").strip()
+    if ct and (_CITE_DATE_ONLY.match(ct) or _CITE_TABLE.match(ct) or _CITE_PERIOD.search(ct)
+               or _CITE_FULL_DATE.search(ct) or _CITE_YEAR_LEAD.match(ct)
+               or _CITE_VOL_YEAR.search(ct) or _CITE_CJK_PUB_YEAR.match(ct)):
+        return True
+    # 卷页残片：整个引文文本就是「数字 (年)」，且所在句没有日文助词（不是正文句）
+    if ct and _CITE_VOL_PAGE.match(ct) and not re.search(u"[はがをにでとものへや]", s):
+        return True
+    return bool(_REF_ENTRY_LINE.match(s))
+
 
 
 
@@ -742,6 +844,8 @@ def cspan_doc(doc, out_root):
             t = (u["main_text"] or "").strip()
             if not t:
                 continue
+            if _looks_like_ref_block(t):
+                continue      # 文献表条目块(无 in_ref 标注时的兜底), 详见 _looks_like_ref_block
             n_num += len(NUM_LOOSE.findall(t))
             n_sup_blk_strict = len(SUP_STRICT.findall(t))
             n_sup_strict += n_sup_blk_strict
@@ -977,6 +1081,13 @@ def cspan_doc(doc, out_root):
             spans.append(x)
         spans.sort(key=lambda x: (x["page"], x["offset"][0]))
 
+    # 2026-12-03[T-20261203-JP-REFRESH] ② 无链接的 span 不得写进 citation_spans：
+    # linked_refs 为空说明**没有任何对号目标**，写进来等于虚报召回（00857/00481 的文献串就是这么进来的）。
+    # 但只剔「明显非引文」的强形态，散文式作者-年份（Bradford (1976)）保留，否则召回掉 9pp。
+    _before = len(spans)
+    spans = [s for s in spans if s.get("linked_refs") or not _unlinked_is_noise(s)]
+    if _before != len(spans):
+        print("== cspan %s == 剔除无链接非引文 span %d 条" % (doc, _before - len(spans)))
     meta["citation_spans"] = spans
     # 2026-12-02[T-20261202-JP-CITE-UNLINKED] 只对「有文本标记但没对号目标」的篇启用：
     # spans 为空（无文献表 / 文献表无编号 / 编号全被守卫挡掉）时才收未链接标记。

@@ -19,6 +19,9 @@ import time
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 TASK = 'T-20261203-JP-REFRESH'
 BK = os.path.join(ROOT, 'coordination', 'backups', TASK)
+if '--suffix' in sys.argv:
+    # 第二轮(只重跑后处理)单独一套, 不覆盖刷新前的备份
+    BK = BK + '_' + sys.argv[sys.argv.index('--suffix') + 1]
 ZONES = (('A', os.path.join(ROOT, 'out')), ('B', os.path.join(ROOT, 'zones', 'zone_b', 'out')))
 
 

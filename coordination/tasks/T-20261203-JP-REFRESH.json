@@ -3,7 +3,7 @@
  "title": "全库元数据刷新: 2690 篇统一到当前规则(不重跑 OCR), 清半成品, 保 golden/指标",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "in_progress",
+ "status": "review",
  "depends_on": [],
  "allowed_files": [
   "coordination/tasks/T-20261203-JP-REFRESH/",
@@ -43,7 +43,20 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-03T11:10:00+08:00",
- "updated_at": "2026-12-03T13:35:00+08:00",
+ "updated_at": "2026-12-03T15:05:00+08:00",
  "notes": "背景: 12-03 10:41 之前处理的文档缺当天陆续合入的规则(机构清洗/QC 机构首页判据/卷期召回/引文未链接/实体值形态等)。当前 2690 篇里只有 17 篇是在 10:41 之后生成的。刷新不改抽取逻辑, 只让产物追上代码。\n2026-12-03 13:25 复核不通过(超预算): 宏 P 95.25->94.56(-0.69pp > 0.5pp); 引文句 P 99.5->94.4(FP+10), 期刊 P 93.6->90.8(FP+7); 作者值级 61.1->46.5, 机构 37.3->34.8(后处理规则未在刷新链里)。要求: 先修 cspan 参考文献串泄漏 + journal gate 不清值, 再把 author/affil 后处理并回抽取链, 然后只重跑后处理链(不重抽)复评。",
- "review": "coordination/reviews/T-20261203-JP-REFRESH.json"
+ "review": "coordination/reviews/T-20261203-JP-REFRESH.json",
+ "result": {
+  "macro_P": "95.25% -> 95.08% (Δ-0.17pp, 门槛<=0.5pp)",
+  "cite_P": "99.5% (FP 11 -> 1)",
+  "journal_P": "94.1% (FP 21 -> 13)",
+  "author_value": "61.1% (>=60)",
+  "affil_value": "41.4% (>=37)",
+  "golden": "15/15 (00074 authors 改善已 add)",
+  "unittest": "573 OK / 33 skip",
+  "compileall": "0",
+  "normalize_all": "2690 篇 98s ok=2690",
+  "backup": "coordination/backups/T-20261203-JP-REFRESH_post (MANIFEST+RESTORE, 2690 篇/8081 文件)",
+  "residual": "期刊 13 篇 FP = 兜底回填真实刊名 vs gold 结构反证; 需另定口径"
+ }
 }
