@@ -1,0 +1,585 @@
+{
+ "annotated_docs": 295,
+ "classes": [
+  {
+   "cls": "标题",
+   "f1": 0.9892857142857142,
+   "fn": 2,
+   "fp": 4,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 279,
+   "n_pred_pos": 281,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.964,
+    0.9945
+   ],
+   "partial": 0,
+   "precision": 0.9857651245551602,
+   "r_ci": [
+    0.9742,
+    0.998
+   ],
+   "r_fn": 82,
+   "r_fp": 0,
+   "r_tp": 195,
+   "recall": 0.992831541218638,
+   "relaxed": {
+    "f1": 0.826271186440678,
+    "precision": 1.0,
+    "recall": 0.703971119133574
+   },
+   "rule_miss": 2,
+   "tp": 277,
+   "value_ok": 187,
+   "value_rate": 0.6750902527075813,
+   "value_tot": 277
+  },
+  {
+   "cls": "作者",
+   "f1": 0.9021956087824351,
+   "fn": 47,
+   "fp": 2,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 273,
+   "n_pred_pos": 228,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.9686,
+    0.9976
+   ],
+   "partial": 0,
+   "precision": 0.9912280701754386,
+   "r_ci": [
+    0.7786,
+    0.868
+   ],
+   "r_fn": 223,
+   "r_fp": 269,
+   "r_tp": 595,
+   "recall": 0.8278388278388278,
+   "relaxed": {
+    "f1": 0.7074910820451843,
+    "precision": 0.6886574074074074,
+    "recall": 0.7273838630806846
+   },
+   "rule_miss": 47,
+   "tp": 226,
+   "value_ok": 105,
+   "value_rate": 0.4646017699115044,
+   "value_tot": 226
+  },
+  {
+   "cls": "机构",
+   "f1": 0.9087221095334684,
+   "fn": 42,
+   "fp": 3,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 266,
+   "n_pred_pos": 227,
+   "ocr_miss": 1,
+   "p_ci": [
+    0.9619,
+    0.9955
+   ],
+   "partial": 1,
+   "precision": 0.986784140969163,
+   "r_ci": [
+    0.7935,
+    0.881
+   ],
+   "r_fn": 174,
+   "r_fp": 265,
+   "r_tp": 309,
+   "recall": 0.8421052631578947,
+   "relaxed": {
+    "f1": 0.5846736045411542,
+    "precision": 0.5383275261324042,
+    "recall": 0.639751552795031
+   },
+   "rule_miss": 40,
+   "tp": 224,
+   "value_ok": 78,
+   "value_rate": 0.3482142857142857,
+   "value_tot": 224
+  },
+  {
+   "cls": "期刊",
+   "f1": 0.9409090909090909,
+   "fn": 5,
+   "fp": 21,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 212,
+   "n_pred_pos": 228,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.8633,
+    0.939
+   ],
+   "partial": 0,
+   "precision": 0.9078947368421053,
+   "r_ci": [
+    0.946,
+    0.9899
+   ],
+   "r_fn": 69,
+   "r_fp": 0,
+   "r_tp": 138,
+   "recall": 0.9764150943396226,
+   "relaxed": {
+    "f1": 0.8,
+    "precision": 1.0,
+    "recall": 0.6666666666666666
+   },
+   "rule_miss": 5,
+   "tp": 207,
+   "value_ok": 147,
+   "value_rate": 0.7101449275362319,
+   "value_tot": 207
+  },
+  {
+   "cls": "出版年",
+   "f1": 0.9534368070953437,
+   "fn": 20,
+   "fp": 1,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 235,
+   "n_pred_pos": 216,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.9742,
+    0.9992
+   ],
+   "partial": 0,
+   "precision": 0.9953703703703703,
+   "r_ci": [
+    0.8722,
+    0.9442
+   ],
+   "r_fn": 3,
+   "r_fp": 0,
+   "r_tp": 212,
+   "recall": 0.9148936170212766,
+   "relaxed": {
+    "f1": 0.9929742388758782,
+    "precision": 1.0,
+    "recall": 0.986046511627907
+   },
+   "rule_miss": 0,
+   "tp": 215,
+   "value_ok": 212,
+   "value_rate": 0.986046511627907,
+   "value_tot": 215
+  },
+  {
+   "cls": "卷",
+   "f1": 0.9090909090909092,
+   "fn": 25,
+   "fp": 7,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 185,
+   "n_pred_pos": 167,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.916,
+    0.9795
+   ],
+   "partial": 0,
+   "precision": 0.9580838323353293,
+   "r_ci": [
+    0.8081,
+    0.9068
+   ],
+   "r_fn": 3,
+   "r_fp": 0,
+   "r_tp": 157,
+   "recall": 0.8648648648648649,
+   "relaxed": {
+    "f1": 0.9905362776025236,
+    "precision": 1.0,
+    "recall": 0.98125
+   },
+   "rule_miss": 25,
+   "tp": 160,
+   "value_ok": 158,
+   "value_rate": 0.9875,
+   "value_tot": 160
+  },
+  {
+   "cls": "期",
+   "f1": 0.9125,
+   "fn": 25,
+   "fp": 3,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 171,
+   "n_pred_pos": 149,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.9425,
+    0.9931
+   ],
+   "partial": 0,
+   "precision": 0.9798657718120806,
+   "r_ci": [
+    0.7931,
+    0.899
+   ],
+   "r_fn": 6,
+   "r_fp": 0,
+   "r_tp": 140,
+   "recall": 0.8538011695906432,
+   "relaxed": {
+    "f1": 0.9790209790209791,
+    "precision": 1.0,
+    "recall": 0.958904109589041
+   },
+   "rule_miss": 25,
+   "tp": 146,
+   "value_ok": 145,
+   "value_rate": 0.9931506849315068,
+   "value_tot": 146
+  },
+  {
+   "cls": "页码",
+   "f1": 0.9847908745247149,
+   "fn": 3,
+   "fp": 5,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 262,
+   "n_pred_pos": 264,
+   "ocr_miss": 1,
+   "p_ci": [
+    0.9564,
+    0.9919
+   ],
+   "partial": 0,
+   "precision": 0.9810606060606061,
+   "r_ci": [
+    0.9669,
+    0.9961
+   ],
+   "r_fn": 22,
+   "r_fp": 0,
+   "r_tp": 237,
+   "recall": 0.9885496183206107,
+   "relaxed": {
+    "f1": 0.9556451612903225,
+    "precision": 1.0,
+    "recall": 0.915057915057915
+   },
+   "rule_miss": 2,
+   "tp": 259,
+   "value_ok": 240,
+   "value_rate": 0.9266409266409267,
+   "value_tot": 259
+  },
+  {
+   "cls": "关键词",
+   "f1": 0.9919137466307278,
+   "fn": 3,
+   "fp": 0,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 187,
+   "n_pred_pos": 184,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.9795,
+    1.0
+   ],
+   "partial": 0,
+   "precision": 1.0,
+   "r_ci": [
+    0.9539,
+    0.9945
+   ],
+   "r_fn": 101,
+   "r_fp": 393,
+   "r_tp": 568,
+   "recall": 0.983957219251337,
+   "relaxed": {
+    "f1": 0.6969325153374234,
+    "precision": 0.5910509885535901,
+    "recall": 0.8490284005979073
+   },
+   "rule_miss": 3,
+   "tp": 184,
+   "value_ok": 150,
+   "value_rate": 0.8152173913043478,
+   "value_tot": 184
+  },
+  {
+   "cls": "摘要",
+   "f1": 0.6954177897574124,
+   "fn": 86,
+   "fp": 27,
+   "fp_unverifiable": 49,
+   "n_gold_pos": 215,
+   "n_pred_pos": 156,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.7599,
+    0.8782
+   ],
+   "partial": 0,
+   "precision": 0.8269230769230769,
+   "r_ci": [
+    0.5333,
+    0.6632
+   ],
+   "r_fn": 76,
+   "r_fp": 0,
+   "r_tp": 53,
+   "recall": 0.6,
+   "relaxed": {
+    "f1": 0.5824175824175825,
+    "precision": 1.0,
+    "recall": 0.4108527131782946
+   },
+   "rule_miss": 37,
+   "tp": 129,
+   "value_ok": 48,
+   "value_rate": 0.37209302325581395,
+   "value_tot": 129
+  },
+  {
+   "cls": "正文",
+   "f1": 0.976491862567812,
+   "fn": 3,
+   "fp": 10,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 273,
+   "n_pred_pos": 280,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.9355,
+    0.9805
+   ],
+   "partial": 0,
+   "precision": 0.9642857142857143,
+   "r_ci": [
+    0.9682,
+    0.9963
+   ],
+   "r_fn": 0,
+   "r_fp": 0,
+   "r_tp": 0,
+   "recall": 0.989010989010989,
+   "relaxed": {
+    "f1": null,
+    "precision": null,
+    "recall": null
+   },
+   "rule_miss": 0,
+   "tp": 270,
+   "value_ok": 220,
+   "value_rate": 0.8148148148148148,
+   "value_tot": 270
+  },
+  {
+   "cls": "引文句",
+   "f1": 0.8597701149425288,
+   "fn": 50,
+   "fp": 11,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 237,
+   "n_pred_pos": 198,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.9033,
+    0.9687
+   ],
+   "partial": 0,
+   "precision": 0.9444444444444444,
+   "r_ci": [
+    0.7327,
+    0.8362
+   ],
+   "r_fn": 1190,
+   "r_fp": 2679,
+   "r_tp": 763,
+   "recall": 0.7890295358649789,
+   "relaxed": {
+    "f1": 0.28285449490268766,
+    "precision": 0.22167344567112143,
+    "recall": 0.3906810035842294
+   },
+   "rule_miss": 0,
+   "tp": 187,
+   "value_ok": 89,
+   "value_rate": 0.47593582887700536,
+   "value_tot": 187
+  },
+  {
+   "cls": "参考文献",
+   "f1": 0.9187935034802783,
+   "fn": 34,
+   "fp": 1,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 232,
+   "n_pred_pos": 199,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.9721,
+    0.9991
+   ],
+   "partial": 0,
+   "precision": 0.9949748743718593,
+   "r_ci": [
+    0.8022,
+    0.8932
+   ],
+   "r_fn": 562,
+   "r_fp": 148,
+   "r_tp": 2778,
+   "recall": 0.853448275862069,
+   "relaxed": {
+    "f1": 0.8866900734120652,
+    "precision": 0.949419002050581,
+    "recall": 0.8317365269461078
+   },
+   "rule_miss": 34,
+   "tp": 198,
+   "value_ok": 86,
+   "value_rate": 0.43434343434343436,
+   "value_tot": 198
+  },
+  {
+   "cls": "基金",
+   "f1": 0.8783783783783784,
+   "fn": 8,
+   "fp": 10,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 73,
+   "n_pred_pos": 75,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.7717,
+    0.9259
+   ],
+   "partial": 1,
+   "precision": 0.8666666666666667,
+   "r_ci": [
+    0.7984,
+    0.9434
+   ],
+   "r_fn": 57,
+   "r_fp": 57,
+   "r_tp": 34,
+   "recall": 0.8904109589041096,
+   "relaxed": {
+    "f1": 0.37362637362637363,
+    "precision": 0.37362637362637363,
+    "recall": 0.37362637362637363
+   },
+   "rule_miss": 7,
+   "tp": 65,
+   "value_ok": 19,
+   "value_rate": 0.2923076923076923,
+   "value_tot": 65
+  },
+  {
+   "cls": "软件",
+   "f1": 0.8587570621468926,
+   "fn": 12,
+   "fp": 13,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 88,
+   "n_pred_pos": 89,
+   "ocr_miss": 0,
+   "p_ci": [
+    0.766,
+    0.9126
+   ],
+   "partial": 0,
+   "precision": 0.8539325842696629,
+   "r_ci": [
+    0.7766,
+    0.9202
+   ],
+   "r_fn": 42,
+   "r_fp": 52,
+   "r_tp": 91,
+   "recall": 0.8636363636363636,
+   "relaxed": {
+    "f1": 0.6594202898550725,
+    "precision": 0.6363636363636364,
+    "recall": 0.6842105263157895
+   },
+   "rule_miss": 12,
+   "tp": 76,
+   "value_ok": 32,
+   "value_rate": 0.42105263157894735,
+   "value_tot": 76
+  },
+  {
+   "cls": "数据集",
+   "f1": 0.8,
+   "fn": 19,
+   "fp": 6,
+   "fp_unverifiable": 0,
+   "n_gold_pos": 69,
+   "n_pred_pos": 56,
+   "ocr_miss": 6,
+   "p_ci": [
+    0.7853,
+    0.95
+   ],
+   "partial": 2,
+   "precision": 0.8928571428571429,
+   "r_ci": [
+    0.6095,
+    0.8161
+   ],
+   "r_fn": 62,
+   "r_fp": 75,
+   "r_tp": 40,
+   "recall": 0.7246376811594203,
+   "relaxed": {
+    "f1": 0.36866359447004615,
+    "precision": 0.34782608695652173,
+    "recall": 0.39215686274509803
+   },
+   "rule_miss": 11,
+   "tp": 50,
+   "value_ok": 12,
+   "value_rate": 0.24,
+   "value_tot": 50
+  }
+ ],
+ "docs_used": 283,
+ "docs_without_pred": [
+  "00033_jje_47_1_47_Cover1",
+  "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3",
+  "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+  "00186_toxpt_48.1_0_48.1_AWL2",
+  "00207_jfsc_130_0_130_628",
+  "00575_lepid_67_1_67_Cover1",
+  "00579_sabo_75_1_75_Pict01_2",
+  "00819_jksna_2001_236_2001_KJ00001484784",
+  "01171_butsuri_68_5_68_KJ00008685941",
+  "01298_lepid_56_2_56_KJ00005425785",
+  "00722_jssxmeeting_37_0_37_2",
+  "01351_faruawpsj_48_5_48_KJ00009750106"
+ ],
+ "gold": "eval16_gold.json",
+ "macro": {
+  "f1": 0.9050283482578568,
+  "precision": 0.9456335723086762,
+  "recall": 0.8722144387526027,
+  "relaxed_f1": 0.7124811635891982,
+  "value_rate": 0.622322135972
+ },
+ "micro": {
+  "f1": 0.9187719859290054,
+  "fn": 384,
+  "fp": 124,
+  "n_gold_pos": 3257,
+  "n_pred_pos": 2997,
+  "precision": 0.9586252919586253,
+  "recall": 0.8821000921093031,
+  "tp": 2873,
+  "value_ok": 1928,
+  "value_tot": 2873
+ },
+ "note": "存在性: gold present 为分母; absent_in_source/unknown 不入召回分母; pred 正例=字段非空。值级: 折叠后比较, 列表按多重集全等, 正文比前 600 字。归因只对 'gold present 但 pred 漏' 的样本做 16 字滑窗存在度判定。"
+}

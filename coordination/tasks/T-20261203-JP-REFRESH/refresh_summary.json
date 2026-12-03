@@ -1,0 +1,29 @@
+{
+ "started": "2026-12-03T12:48:28+0800",
+ "workers": 2,
+ "ids": [
+  "m3",
+  "refs",
+  "frefs",
+  "front",
+  "abs",
+  "issue",
+  "cspan",
+  "entity",
+  "vertical",
+  "normalize"
+ ],
+ "zones": {
+  "B": {
+   "docs": 2,
+   "ok": 2,
+   "failed": 0,
+   "elapsed_s": 1,
+   "failures": [],
+   "failed_total": 0
+  }
+ },
+ "done": 2,
+ "failed": 0,
+ "elapsed_s": 1
+}
