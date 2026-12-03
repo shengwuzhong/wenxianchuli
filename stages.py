@@ -640,12 +640,16 @@ def _child_entry(job, q, out_root, ner_root=None):
         res = {"doc": doc, "results": {}, "ok": False,
                "error": "%s: %s" % (type(e).__name__, str(e)[:200])}
     finally:
+        # 先送结果再清锁: 2026-12-03 全库刷新实证 —— 沙箱的批量删除守卫(SAFE_DELETE_BULK_CONFIRM_REQUIRED,
+        # 每 50 次删除要确认一次)会拒删 .run.lock 并抛非 OSError, 子进程在 _emit("done") 之前就死了,
+        # 父进程只看到 "子进程异常退出(exitcode=1)", 而业务其实已经跑完 —— 1161/1210 篇被误判失败。
+        # 锁文件留着无害(workbench 用 pid_alive 判定), 结果丢了才是真问题。
+        _emit("done", res)
         if lock_fp:
             try:
                 os.remove(lock_fp)
-            except OSError:
+            except Exception:
                 pass
-    _emit("done", res)
 
 
 def run_batch(jobs, workers=5, log=print, out_root=None, ner_root=None):
