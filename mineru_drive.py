@@ -5,6 +5,8 @@
 """
 import os, re, io, json, time, socket, subprocess, sys
 
+from crossproc import no_window_kwargs
+
 def _ts():
     return time.strftime("%H:%M:%S")
 
@@ -22,10 +24,15 @@ def _cdp_up():
         return False
 
 def _launch():
-    subprocess.run("taskkill /IM MinerU.exe /F >nul 2>&1", shell=True)
+    # 原来是 shell=True 的字符串命令（还会起一个 cmd.exe 控制台窗口）—— 改成 argv + 不分配控制台
+    subprocess.run(["taskkill", "/IM", "MinerU.exe", "/F"],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                   **no_window_kwargs())
     time.sleep(2)
+    # MinerU.exe 自身是 GUI 子系统，不会开控制台窗口；仍带统一参数，免得以后换成 console 程序又踩坑
     subprocess.Popen([EXE, "--remote-debugging-port=%d" % PORT, "--remote-allow-origins=*"],
-                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                     **no_window_kwargs())
     for _ in range(30):
         time.sleep(1)
         if _cdp_up():

@@ -6,6 +6,13 @@ pipeline.py 保留同名 re-export；log 在运行时转发到 pipeline.log，�
 import os, re, io, json, hashlib, shutil, subprocess, datetime, time, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+
+try:                                # 统一「子进程不弹控制台」的参数
+    from crossproc import no_window_kwargs
+except ImportError:                 # 只把本文件目录放进 sys.path 的极端用法
+    def no_window_kwargs():
+        return {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
+
 INBOX = os.path.join(ROOT, "inbox")
 CFG = None
 DPI = 150
@@ -494,7 +501,9 @@ def try_auto(pdf, work):
         odir = os.path.join(work, "auto_" + ch)
         cmd = cmd_t.format(pdf=pdf, out=odir)
         log("自动执行渠道[%s]: %s" % (ch, cmd))
-        r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=meta.get("timeout", 1800))
+        # shell=True 会先起 cmd.exe：父进程无控制台时那就是一个黑框，所以必须带 NO_WINDOW
+        r = subprocess.run(cmd, shell=True, capture_output=True, text=True,
+                           timeout=meta.get("timeout", 1800), **no_window_kwargs())
         if r.returncode == 0: outs[ch] = odir
         else: log("渠道[%s] 失败: %s" % (ch, r.stderr[-300:]))
     return outs

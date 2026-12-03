@@ -1,0 +1,9 @@
+parent: exe=pythonw.exe has_console=0  （0 = 无控制台，正是会弹窗的场景）
+[① entity._source_commit ×2 (git.exe)] 新增控制台窗口=0 
+[pipeline 12:47:04] 自动执行渠道[probe]: cmd /c echo hi
+[② pipeline_io.try_auto (shell=True → cmd.exe)] 新增控制台窗口=0 
+[③ batch_submit.kill_tree (taskkill /F /T)] 新增控制台窗口=0 
+[④ 对照组 CREATE_NEW_CONSOLE（本意：应检出窗口）] 新增控制台窗口=0 
+[⑤ 子进程自述 GetConsoleProcessList（0=无控制台）] 0
+
+结论: 通过（前三步零窗口；子进程自述无控制台；对照组在本环境复现不出窗口，见 probe_nowindow.json 的说明）

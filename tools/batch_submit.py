@@ -33,6 +33,9 @@ import time
 import traceback
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)          # `python tools/batch_submit.py` 时根目录不在 sys.path，取不到 crossproc
+from crossproc import no_window_kwargs   # noqa: E402
 UPLOADS = os.path.join(ROOT, "uploads")
 OUT = os.path.join(ROOT, "out")
 
@@ -130,7 +133,7 @@ def kill_tree(pid):
     try:
         if os.name == "nt":
             subprocess.run(["taskkill", "/F", "/T", "/PID", str(pid)],
-                           capture_output=True, timeout=30)
+                           capture_output=True, timeout=30, **no_window_kwargs())
         else:
             os.killpg(os.getpgid(pid), signal.SIGKILL)
     except Exception:
@@ -245,7 +248,10 @@ class Batch(object):
                 proc = subprocess.Popen(
                     [sys.executable, os.path.join(ROOT, "pipeline.py"), pdf],
                     cwd=ROOT, stdout=fh, stderr=subprocess.STDOUT, env=env,
-                    creationflags=(subprocess.CREATE_NEW_PROCESS_GROUP if os.name == "nt" else 0),
+                    # NEW_PROCESS_GROUP 留着（Ctrl-Break 信号组），再 OR 上 NO_WINDOW：
+                    # 否则每篇 pipeline 都会在无控制台的父进程下弹一个黑框
+                    creationflags=((subprocess.CREATE_NEW_PROCESS_GROUP
+                                    | subprocess.CREATE_NO_WINDOW) if os.name == "nt" else 0),
                     start_new_session=(os.name != "nt"))
             except Exception as e:
                 fh.close()

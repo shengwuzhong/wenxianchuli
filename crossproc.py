@@ -21,11 +21,33 @@
 """
 import io
 import os
+import subprocess
 import time
 import uuid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOCK_ROOT = os.path.join(HERE, ".locks")
+
+
+def no_window_kwargs():
+    """起子进程时统一附带的关键字参数：Windows 下不分配控制台窗口。
+
+    **为什么必须有**：父进程没有控制台时（GUI 用 pythonw 起、或 agent 起的 python.exe），
+    Windows 会给**每一个** console 子进程（git.exe / taskkill / cmd / python.exe）新开一个
+    控制台窗口 —— 重定向到 PIPE 也挡不住，只有显式 `CREATE_NO_WINDOW` 才行。
+    2026-12-03 全库刷新时清锁脚本逐个 `tasklist`，桌面被上千个黑框堆满；同一天批量子进程
+    每删一个文件又被沙箱守卫起一个 node.exe，同样逐个子窗口。凡是 `subprocess.run/Popen/
+    call/check_call/check_output` 都应该带上它：
+
+        subprocess.run(["git", "rev-parse", "HEAD"], **no_window_kwargs())
+
+    非 Windows 返回 `{}`，调用点不用分平台。判活别用它 —— 用 `workbench_state.pid_alive()`
+    （OpenProcess，纯 ctypes，根本不起进程）。
+    """
+    if os.name == "nt":
+        return {"creationflags": subprocess.CREATE_NO_WINDOW}
+    return {}
+
 
 
 def _slot_dir(name):

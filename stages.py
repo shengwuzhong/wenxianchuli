@@ -32,6 +32,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
+from crossproc import no_window_kwargs   # noqa: E402  (子进程一律不分配控制台)
+
 OUT = os.path.join(HERE, "out")
 UP = os.path.join(HERE, "uploads")
 CH = ("mineru", "dots", "paddle")
@@ -640,12 +642,16 @@ def _child_entry(job, q, out_root, ner_root=None):
         res = {"doc": doc, "results": {}, "ok": False,
                "error": "%s: %s" % (type(e).__name__, str(e)[:200])}
     finally:
+        # 先送结果再清锁: 2026-12-03 全库刷新实证 —— 沙箱的批量删除守卫(SAFE_DELETE_BULK_CONFIRM_REQUIRED,
+        # 每 50 次删除要确认一次)会拒删 .run.lock 并抛非 OSError, 子进程在 _emit("done") 之前就死了,
+        # 父进程只看到 "子进程异常退出(exitcode=1)", 而业务其实已经跑完 —— 1161/1210 篇被误判失败。
+        # 锁文件留着无害(workbench 用 pid_alive 判定), 结果丢了才是真问题。
+        _emit("done", res)
         if lock_fp:
             try:
                 os.remove(lock_fp)
-            except OSError:
+            except Exception:
                 pass
-    _emit("done", res)
 
 
 def run_batch(jobs, workers=5, log=print, out_root=None, ner_root=None):
@@ -814,12 +820,17 @@ def _main(argv):
         return audit_value._main(argv[1:])
     if app in ("serve", "web"):
         import subprocess, sys as _sys
+        # webapp 是控制台程序：父进程(工作台/agent)没有控制台时直接起会弹一个黑框
         return subprocess.call([_sys.executable,
-                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "webapp.py")])
+                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "webapp.py")],
+                               **no_window_kwargs())
     if app in ("ui", "gui"):
         import subprocess, sys as _sys
-        return subprocess.call([_sys.executable,
-                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "gui.py")])
+        # GUI 走 pythonw（GUI 子系统，整条链无 console 进程）；拿不到 pythonw 时退回 NO_WINDOW
+        exe = batch_child_python() or _sys.executable
+        return subprocess.call([exe,
+                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "gui.py")],
+                               **no_window_kwargs())
 
     doc = argv[0]
     # 已归档的文档不该再从命令行重跑: 产物在 archive/ 里, 再跑一遍会在 out/ 分裂出一份同名产物,

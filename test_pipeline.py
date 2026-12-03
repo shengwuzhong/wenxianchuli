@@ -3098,3 +3098,34 @@ class PaddleKeyFallbackTest(unittest.TestCase):
             out = pipeline_io.fetch_paddle_api(str(self.pdf), self.out)
         self.assertEqual(out, self.out)
         self.assertEqual([t for k, t in self.seen if k == "submit"], [self.MAIN, self.BACK])
+
+
+class ChildEntryResultTest(unittest.TestCase):
+    """子进程必须把结果送到父进程, 清锁失败不算失败。
+
+    2026-12-03 全库刷新实证: 沙箱批量删除守卫(每 50 次删除要确认)拒删 `.run.lock` 并抛非 OSError,
+    子进程在 _emit("done") 之前就死了, 父进程只看到 exitcode=1 —— 1161/1210 篇业务已完成却被判失败。
+    """
+
+    def test_done_emitted_when_lock_removal_raises(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        doc = "d1"
+        os.makedirs(os.path.join(tmp.name, doc))
+        q = mock.MagicMock()
+        old_out, old_err = sys.stdout, sys.stderr
+        old_plog = getattr(pipeline, "log", None)
+        try:
+            with mock.patch.object(stages, "run", return_value={"doc": doc, "results": {}, "ok": True}), \
+                    mock.patch.object(stages.os, "remove",
+                                      side_effect=RuntimeError("SAFE_DELETE_BULK_CONFIRM_REQUIRED")):
+                stages._child_entry({"doc": doc, "ids": []}, q, tmp.name)
+        finally:
+            sys.stdout, sys.stderr = old_out, old_err
+            if old_plog is not None:
+                pipeline.log = old_plog
+        # q.put((kind, doc, payload), timeout=5) —— 一个位置参数, 所以看 args[0][0]
+        msgs = [c.args[0] for c in q.put.call_args_list]
+        self.assertIn("done", [m[0] for m in msgs], "清锁被拒时结果仍必须送出去")
+        payload = [m[2] for m in msgs if m[0] == "done"][0]
+        self.assertTrue(payload.get("ok"))
