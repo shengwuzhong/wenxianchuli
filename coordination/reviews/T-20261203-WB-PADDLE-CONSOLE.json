@@ -1,0 +1,19 @@
+{
+ "task": "T-20261203-WB-PADDLE-CONSOLE",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "verified": {
+  "golden": "15/15(本机实跑, 33.2s)",
+  "tests": "562 OK / 33 skip(本机实跑); PaddleKeyFallbackTest 7/7 单跑 OK",
+  "fallback_logic": "_paddle_keys 读 token/token_fallback; _paddle_order 优先上次可用 key; 鉴权失败换下一把(最多两把), 两把都失败抛「主/备 key 都失败(key#1 …; key#2 …)」",
+  "secret_safety": ".workbench/paddle_key.json 只存 sha256 前16 + 序号 + ts(12h TTL), .workbench/ 已 gitignore; _paddle_scrub 抹掉回显明文; 日志只带 key 序号",
+  "auth_classification": "401/403/429 直接判鉴权; 400/402 需响应体命中鉴权/额度词; 5xx/超时仍走 _net_retry(不换 key)",
+  "console": "stages.run_batch 用 mp.spawn.set_executable(pythonw); 保留 KCI_BATCH_CONSOLE=1 退回旧行为; BatchConsoleTest 5 例通过",
+  "config": "channels.local.json 已配 token(主)/token_fallback(备), 该文件不提交"
+ },
+ "minor": [
+  "pipeline_io 新增的 io.open 读取/写入未显式关闭, unittest 有 ResourceWarning(不影响功能, 建议顺手 with)",
+  "全量 discover 在本机负载下曾耗时 455s(单测单跑 BatchConsoleTest 仅 0.3s), 暂判为并发负载, 后续观察"
+ ],
+ "notes": "主备切换实现完整、可回退、无明文泄露; 但这张卡只解决『我们批处理』的子进程黑框, WorkBuddy 自身服务(dumate-*/sandbox-*/browser-mcp/node 插件)的控制台窗口不在本卡范围。"
+}
