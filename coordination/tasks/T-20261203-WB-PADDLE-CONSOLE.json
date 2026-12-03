@@ -1,0 +1,41 @@
+{
+ "id": "T-20261203-WB-PADDLE-CONSOLE",
+ "title": "paddle token 失败自动切备用 + 批处理子进程不弹控制台",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [],
+ "allowed_files": [
+  "pipeline_io.py",
+  "stages.py",
+  "test_pipeline.py",
+  "coordination/tasks/T-20261203-WB-PADDLE-CONSOLE/",
+  "coordination/audit/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261203-WB-PADDLE-CONSOLE",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "pipeline_io paddle 提交/轮询：读到 paddle_api.token 与 token_fallback；遇 401/403/额度/鉴权失败自动换 fallback 重试一次",
+  "同一次运行记住可用 key（后续篇不再先撞一次失败）；两个都失败时报错里写「主/备都失败」，并只记 key 序号不落 token 明文",
+  "stages.run_batch 的 spawn 子进程不再产生新的控制台窗口（pythonw 或 CREATE_NO_WINDOW，二选一实现并说明）",
+  "补测试：模拟主 key 401 -> 自动用备 key 成功；控制台标志位断言（或手工验证步骤写进 handoff）",
+  "golden 15/15; unittest 全绿; compileall 0"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-03T09:10:00+08:00",
+ "updated_at": "2026-12-03T09:10:00+08:00",
+ "notes": "背景：12-02 夜间机器睡眠 15h + 12-03 早上 paddle 全部『缺渠道』。channels.local.json 已配 token=主 / token_fallback=备（该文件不提交）。GUI 侧黑框已由 Integrator 改掉（gui.py DETACHED / start.bat pythonw），本卡只动 wb 侧 pipeline_io.py 与 stages.py。"
+}
