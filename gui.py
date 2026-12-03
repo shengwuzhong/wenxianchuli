@@ -1493,8 +1493,13 @@ class App(tk.Tk):
                 "浏览器工作台同样会监视 uploads；两处同时解析同一篇会写坏产物。\n仍要启动吗？",
                 parent=self):
             return
+        # 2026-12-03: 不再新开控制台(黑框)。webapp 需要脱离 GUI 独立存活,
+        # 用 DETACHED_PROCESS 而不是 CREATE_NEW_CONSOLE —— 两者都无父控制台,
+        # 但 DETACHED 不会弹窗。
         subprocess.Popen([sys.executable, os.path.join(ROOT, "webapp.py")],
-                         creationflags=getattr(subprocess, "CREATE_NEW_CONSOLE", 0))
+                         close_fds=True,
+                         creationflags=getattr(subprocess, "DETACHED_PROCESS", 0)
+                         | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0))
         self._log("[web] 已启动浏览器工作台(新窗口)，稍候自动打开 http://127.0.0.1:8765")
 
     def _restart(self):
