@@ -1,0 +1,42 @@
+{
+ "id": "T-20261203-JP-REFRESH",
+ "title": "全库元数据刷新: 2690 篇统一到当前规则(不重跑 OCR), 清半成品, 保 golden/指标",
+ "priority": "P0",
+ "owner": "workbuddy",
+ "status": "claimed",
+ "depends_on": [],
+ "allowed_files": [
+  "coordination/tasks/T-20261203-JP-REFRESH/",
+  "coordination/audit/",
+  "coordination/eval/",
+  "golden/main/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261203-JP-REFRESH",
+ "base_commit": "main@HEAD",
+ "acceptance": [
+  "刷新范围: out/ 与 zones/zone_b/out/ 下全部有 metadata 的文档(约 2690 篇), 只重跑元数据阶段 m3,refs,frefs,front,abs,issue,cspan,entity,vertical,normalize, 复用 pages/raw/unified, 不重跑 OCR",
+  "刷新前按 §5.1 备份到 coordination/backups/T-20261203-JP-REFRESH/{A,B}/<doc>/ (metadata 三件套 + MANIFEST sha256 + RESTORE.md)",
+  "14 个无 metadata 的残留目录: 逐个说明是重跑还清空, 清空需审计; 4 个带 .run.lock 的先清陈旧锁",
+  "刷新后: 所有文档 metadata.generated >= 本次刷新开始时间(抽 20 篇验证); JSON 全部可解析",
+  "golden 15/15; 若刷新导致 gold 文档取值变化, 逐条判定改善/回归, 改善才 golden add, 回归则停下报告",
+  "16 类存在性宏 P/R/F1 与刷新前相比降幅 <=0.5pp(用 coordination/eval/eval_16class.py v4 前后各跑一次)",
+  "unittest 全绿; compileall 0; 回刷期间不做其它 out/ 写入(单写者)"
+ ],
+ "handoff_to": "deepseek",
+ "created_at": "2026-12-03T11:10:00+08:00",
+ "updated_at": "2026-12-03T11:10:00+08:00",
+ "notes": "背景: 12-03 10:41 之前处理的文档缺当天陆续合入的规则(机构清洗/QC 机构首页判据/卷期召回/引文未链接/实体值形态等)。当前 2690 篇里只有 17 篇是在 10:41 之后生成的。刷新不改抽取逻辑, 只让产物追上代码。"
+}
