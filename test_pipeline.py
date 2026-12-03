@@ -3,6 +3,7 @@ import io
 import json
 import os
 import pathlib
+import sys
 import tempfile
 import threading
 import time
@@ -2863,3 +2864,237 @@ class CiteUnlinkedTest(unittest.TestCase):
     def test_dedup_same_number_same_block(self):
         ms = self._markers(u"先行研究 $ ^{2} $ と別の研究 $ ^{2} $ がある。")
         self.assertEqual(len(ms), 1)
+
+
+# ---------------- paddle 主备 key / 批量子进程无控制台 (2026-12-03 T-20261203-WB-PADDLE-CONSOLE) ----------------
+
+def _console_probe_child(q):
+    """spawn 子进程探针: 回报"我自己有没有控制台、用的哪个解释器"。
+
+    必须模块顶层 —— Windows spawn 会在子进程里重新 import 本模块再反序列化入口。
+    GetConsoleWindow 在 ConPTY 下恒为 0(伪控制台没有窗口), 不能用来判别;
+    GetConsoleProcessList 与 CONOUT$ 才分得清"挂在某个控制台上"和"根本没有控制台"。
+    """
+    import ctypes
+    k32 = ctypes.windll.kernel32
+    buf = (ctypes.c_ulong * 8)()
+    console_procs = k32.GetConsoleProcessList(buf, 8)          # 0 = 没有控制台
+    conout = k32.CreateFileW("CONOUT$", 0x40000000, 3, None, 3, 0, None)   # -1 = 打不开
+    q.put((sys.stdout is None, console_procs, conout,
+           os.path.basename(sys.executable or "")))
+
+
+class BatchConsoleTest(unittest.TestCase):
+    """批量子进程不弹控制台(stages.ensure_console_free_child)。
+
+    窗口是"console 子系统进程 + 父进程没有控制台"的产物: DETACHED 起的 python.exe 拉 spawn
+    子进程, Windows 给每个子进程新开一个窗口。做法是把 spawn 解释器换成同目录 pythonw.exe
+    (GUI 子系统, 不分配控制台) —— multiprocessing 的 CreateProcess 不暴露 creationflags,
+    猴补 _winapi 是改 stdlib 内部, 官方钩子 spawn.set_executable 才是稳的。
+    """
+
+    def test_prefers_pythonw_next_to_python(self):
+        if os.name != "nt":
+            self.skipTest("Windows only")
+        pyw = os.path.join(os.path.dirname(sys.executable), "pythonw.exe")
+        if not os.path.isfile(pyw):
+            self.skipTest("本机没有 pythonw.exe")
+        self.assertIn("pythonw.exe", (stages.batch_child_python() or "").lower())
+
+    def test_opt_out_env_keeps_default(self):
+        with mock.patch.dict(os.environ, {"KCI_BATCH_CONSOLE": "1"}):
+            self.assertIsNone(stages.batch_child_python())
+
+    def test_missing_pythonw_keeps_default(self):
+        with mock.patch.object(sys, "executable", r"C:/Python311/python.exe"), \
+                mock.patch("os.path.isfile", return_value=False):
+            self.assertIsNone(stages.batch_child_python())
+
+    def test_already_pythonw_left_alone(self):
+        with mock.patch.object(sys, "executable", r"C:/Python311/pythonw.exe"):
+            self.assertIsNone(stages.batch_child_python())
+
+    def test_spawn_child_gets_no_console(self):
+        """真起一个 spawn 子进程: 换过解释器后它必须没有控制台, 且结果/exitcode 照常回得来。"""
+        if os.name != "nt":
+            self.skipTest("Windows only")
+        if not stages.batch_child_python():
+            self.skipTest("本机没有可用的 pythonw.exe")
+        from multiprocessing import get_context, spawn as _mp_spawn
+        old = _mp_spawn.get_executable()
+        try:
+            stages.ensure_console_free_child()
+            self.assertIn("pythonw", _mp_spawn.get_executable().lower())
+            ctx = get_context("spawn")
+            q = ctx.Queue()
+            p = ctx.Process(target=_console_probe_child, args=(q,))
+            p.start()
+            try:
+                stdout_none, console_procs, conout, exe = q.get(timeout=90)
+            finally:
+                p.join(90)
+            self.assertTrue(stdout_none, "子进程 sys.stdout 不是 None, 说明没换成 GUI 子系统解释器")
+            self.assertEqual(console_procs, 0, "子进程仍挂在某个控制台上(GetConsoleProcessList>0)")
+            self.assertEqual(conout, -1, "子进程能打开 CONOUT$, 说明它还有控制台")
+            self.assertIn("pythonw.exe", exe.lower())
+            self.assertEqual(p.exitcode, 0)
+        finally:
+            _mp_spawn.set_executable(old)
+            stages._CONSOLE_FREE_READY = False
+
+
+class PaddleKeyFallbackTest(unittest.TestCase):
+    """paddle 主备 key 自动切换(pipeline_io.fetch_paddle_api)。
+
+    12-03 早上 paddle 全线"缺渠道"就是主 key 鉴权失效, 当时只能手工换 key。这里锁四件事:
+    ① 401 自动换备 key 跑完; ② 轮询期 401 也换(重新提交); ③ 用过的 key 落盘, 后续篇直接先用它;
+    ④ 两把都失败时报「主/备 key 都失败」, 且日志/异常/状态文件里都没有 token 明文。
+    """
+
+    MAIN = "main-key-0000000001"
+    BACK = "backup-key-00000002"
+    API = "https://paddle.test"
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = pathlib.Path(self.tmp.name)
+        self.pdf = self.dir / "p.pdf"
+        self.pdf.write_bytes(b"%PDF-1.4 test")
+        self.out = str(self.dir / "raw" / "paddle_api")
+        self.state = self.dir / "paddle_key.json"
+        self.logs = []
+        self.seen = []
+        self.patches = [
+            mock.patch.object(pipeline_io, "PADDLE_KEY_STATE", str(self.state)),
+            mock.patch.object(pipeline_io, "log", side_effect=self.logs.append),
+            mock.patch("time.sleep", lambda *a: None),      # 轮询 5s / 退避 4s 不能真等
+        ]
+        for p in self.patches:
+            p.start()
+            self.addCleanup(p.stop)
+        self.addCleanup(self.tmp.cleanup)
+
+    # ---- 假服务端 ----
+    class _Resp(object):
+        def __init__(self, raw):
+            self._raw = raw
+        def read(self):
+            return self._raw
+        def __enter__(self):
+            return self
+        def __exit__(self, *a):
+            return False
+
+    def _cfg(self, back=True):
+        m = {"token": self.MAIN, "run_timeout": 60, "queue_timeout": 60, "base": self.API}
+        if back:
+            m["token_fallback"] = self.BACK
+        return {"paddle_api": m}
+
+    def _http_error(self, url, code):
+        import urllib.error
+        return urllib.error.HTTPError(url, code, "Unauthorized", None,
+                                      io.BytesIO(b'{"code":%d,"msg":"invalid token"}' % code))
+
+    def _urlopen(self, dead=(), poll_dead=()):
+        """dead: 提交就 401 的 token; poll_dead: 能提交但轮询 401 的 token。"""
+        def go(req, timeout=60, context=None):
+            url = req.full_url
+            tok = ""
+            for k, v in (req.headers or {}).items():
+                if k.lower() == "authorization":
+                    tok = str(v).split()[-1]
+            kind = "submit" if url.endswith("/ocr/jobs") else ("poll" if "/ocr/jobs/" in url else "download")
+            self.seen.append((kind, tok))
+            if kind == "submit":
+                if tok in dead:
+                    raise self._http_error(url, 401)
+                return self._Resp(json.dumps({"code": 0, "data": {"jobId": "J-1"}}).encode())
+            if kind == "poll":
+                if tok in poll_dead:
+                    raise self._http_error(url, 401)
+                return self._Resp(json.dumps({"data": {"state": "done",
+                                                       "resultUrl": {"jsonUrl": self.API + "/r.jsonl"}}}).encode())
+            line = {"result": {"layoutParsingResults": [
+                {"prunedResult": {"width": 100.0, "height": 200.0,
+                                  "parsing_res_list": [{"block_label": "text", "block_bbox": [0, 0, 100, 20],
+                                                        "block_content": "こんにちは"}]},
+                 "markdown": {"text": "こんにちは"}}]}}
+            return self._Resp((json.dumps(line, ensure_ascii=False) + "\n").encode("utf-8"))
+        return go
+
+    def _run(self, **kw):
+        cfg = kw.pop("cfg", None) or self._cfg()
+        with mock.patch.object(pipeline_io, "load_cfg", return_value=cfg), \
+                mock.patch("urllib.request.urlopen", side_effect=self._urlopen(**kw)):
+            return pipeline_io.fetch_paddle_api(str(self.pdf), self.out)
+
+    # ---- 用例 ----
+    def test_main_401_switches_to_fallback(self):
+        out = self._run(dead=(self.MAIN,))
+        self.assertEqual(out, self.out)
+        submits = [t for k, t in self.seen if k == "submit"]
+        self.assertEqual(submits, [self.MAIN, self.BACK], "应先撞主 key 再换备 key")
+        self.assertTrue(os.path.isfile(os.path.join(self.out, "page_0.json")))
+        self.assertTrue(os.path.isfile(os.path.join(self.out, "api_result.jsonl")))
+        self.assertIn("换 key#2", "".join(self.logs))
+
+    def test_auth_error_is_not_retried_five_times(self):
+        """401 要立刻换 key, 不能走 _net_retry 的 5 次退避(旧行为: 一把死 key 烧 60s)。"""
+        self._run(dead=(self.MAIN,))
+        self.assertEqual(len([1 for k, _ in self.seen if k == "submit"]), 2)
+
+    def test_poll_401_also_switches(self):
+        self._run(dead=(), poll_dead=(self.MAIN,))
+        submits = [t for k, t in self.seen if k == "submit"]
+        self.assertEqual(submits, [self.MAIN, self.BACK])
+
+    def test_working_key_is_remembered_across_runs(self):
+        self._run(dead=(self.MAIN,))
+        self.assertTrue(self.state.exists())
+        raw = self.state.read_text(encoding="utf-8")
+        self.assertNotIn(self.MAIN, raw)
+        self.assertNotIn(self.BACK, raw)
+        # 模拟"下一篇"(新进程也会读同一个文件): 主 key 依然失效, 但这次不该先撞它
+        self.seen = []
+        self._run(dead=(self.MAIN,))
+        self.assertEqual([t for k, t in self.seen if k == "submit"][0], self.BACK)
+
+    def test_both_keys_fail_message_and_no_plaintext(self):
+        with self.assertRaises(RuntimeError) as cm:
+            self._run(dead=(self.MAIN, self.BACK))
+        msg = str(cm.exception)
+        self.assertIn("主/备 key 都失败", msg)
+        self.assertIn("key#1", msg)
+        self.assertIn("key#2", msg)
+        self.assertNotIn(self.MAIN, msg)
+        self.assertNotIn(self.BACK, msg)
+        joined = "".join(self.logs)
+        self.assertNotIn(self.MAIN, joined)
+        self.assertNotIn(self.BACK, joined)
+
+    def test_single_key_failure_not_called_main_backup(self):
+        with self.assertRaises(RuntimeError) as cm:
+            self._run(dead=(self.MAIN,), cfg=self._cfg(back=False))
+        self.assertIn("paddle key 失败", str(cm.exception))
+        self.assertNotIn("主/备", str(cm.exception))
+
+    def test_quota_code_in_body_switches(self):
+        """HTTP 200 但业务码说额度/鉴权不对 —— 也要换 key(服务端把 401 包在 code 里时)。"""
+        inner = self._urlopen()
+
+        def go(req, timeout=60, context=None):
+            tok = ""
+            for k, v in (req.headers or {}).items():
+                if k.lower() == "authorization":
+                    tok = str(v).split()[-1]
+            if tok == self.MAIN and req.full_url.endswith("/ocr/jobs"):
+                self.seen.append(("submit", tok))
+                return self._Resp(json.dumps({"code": 1001, "msg": "token 已过期"}).encode())
+            return inner(req, timeout=timeout, context=context)
+
+        with mock.patch.object(pipeline_io, "load_cfg", return_value=self._cfg()), \
+                mock.patch("urllib.request.urlopen", side_effect=go):
+            out = pipeline_io.fetch_paddle_api(str(self.pdf), self.out)
+        self.assertEqual(out, self.out)
+        self.assertEqual([t for k, t in self.seen if k == "submit"], [self.MAIN, self.BACK])

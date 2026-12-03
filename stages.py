@@ -532,6 +532,58 @@ def run(doc, ids, pdf=None, out_root=None, log=print, ner_root=None):
 #   并发的代价不在本机, 在 LLM/渠道 API 这些共享且失败静默的外部资源上。
 
 
+# ---------- 批量子进程不弹控制台 (2026-12-03 T-20261203-WB-PADDLE-CONSOLE) ----------
+# 现象: 工作台在"没有控制台的 python.exe"父进程里跑批量(DETACHED 启动、计划任务、pythonw 缺失
+#       时退回 python.exe), 每个 spawn 子进程都会被 Windows 新分配一个控制台窗口 —— 5 篇闪 5 个黑框。
+# 做法: 换解释器, 不注入创建标志。multiprocessing 的 spawn 走 popen_spawn_win32, 它调
+#       _winapi.CreateProcess 时把 creationflags 写死 0 且不对外暴露; 想注入只能猴补
+#       _winapi.CreateProcess(改 stdlib 内部, 版本一升就脆)。而 multiprocessing.spawn.set_executable()
+#       是官方钩子, popen_spawn_win32 每次 spawn 都现读它; 指向同目录 pythonw.exe 即可 ——
+#       GUI 子系统解释器不会分配/继承控制台窗口。
+# 代价: 子进程 bootstrap 期 sys.stdout/stderr 为 None。本项目子进程本来就在 _child_entry 第一件事
+#       把 stdout/stderr 接到 mp.Queue, 业务日志一路不丢; 只有"模块 import 就崩"的 traceback 会静默,
+#       那种情况只能靠 exitcode 判断, 与"父进程本来就没控制台"的现状一致。
+# 实测 2026-12-03 / Python 3.11.9: set_executable(pythonw) 后子进程 sys.stdout is None、
+#       GetConsoleWindow()==0、mp.Queue 收发与 exitcode 均正常(见任务目录 handoff.md)。
+_CONSOLE_FREE_READY = False
+
+
+def batch_child_python():
+    """批量子进程该用的解释器路径; 不需要/无法换时返回 None(保持默认 python.exe)。
+
+    只在 Windows、当前解释器是 python.exe、且同目录确实有 pythonw.exe 时才换 ——
+    控制台窗口是"console 子系统 + 父进程无控制台"的产物, 与业务代码无关, 换解释器最省事。
+    KCI_BATCH_CONSOLE=1 强制保留原行为(排查"子进程静默退出"时用, pythonw 下看不到 bootstrap 报错)。
+    """
+    if os.name != "nt" or os.environ.get("KCI_BATCH_CONSOLE") == "1":
+        return None
+    exe = sys.executable or ""
+    if not exe.lower().endswith("python.exe"):
+        return None                      # 已是 pythonw.exe / 其它发行版: 不动
+    pyw = os.path.join(os.path.dirname(exe), "pythonw.exe")
+    return pyw if os.path.isfile(pyw) else None
+
+
+def ensure_console_free_child(log=None):
+    """把 multiprocessing 的 spawn 解释器切成 pythonw(进程内一次性)。返回所用路径或 None。"""
+    global _CONSOLE_FREE_READY
+    if _CONSOLE_FREE_READY:
+        return None
+    pyw = batch_child_python()
+    if pyw:
+        try:
+            from multiprocessing import spawn as _mp_spawn
+            _mp_spawn.set_executable(pyw)
+        except Exception as e:           # 切不了就退回默认: 黑框可以忍, 批量不能挂
+            if log:
+                log("[批量] 子进程解释器切换失败(%s), 继续用 %s" % (e, os.path.basename(sys.executable or "")))
+            return None
+        if log:
+            log("[批量] 子进程用 %s 启动(不弹控制台)" % os.path.basename(pyw))
+    _CONSOLE_FREE_READY = True
+    return pyw
+
+
 def _child_entry(job, q, out_root, ner_root=None):
     """子进程体: 跑一篇。所有日志(含第三方 print)逐行经 q 回主进程。
 
@@ -602,6 +654,8 @@ def run_batch(jobs, workers=5, log=print, out_root=None, ner_root=None):
     jobs  = [{"doc":..., "ids":[...], "pdf":... or None}, ...]
     workers 上限受 len(jobs) 约束; 任一子进程崩溃只影响它自己, 其余照跑(失败隔离)。
     日志顺序即到达顺序(多篇交错), 每行带 [doc] 前缀 —— 并发下"哪篇在说什么"比"顺序好看"重要。
+    Windows 上子进程一律用 pythonw 起(CREATE_NO_WINDOW 的替代实现), 父进程没有控制台时也不会
+    每篇弹一个黑框; 见 ensure_console_free_child()。
     """
     import multiprocessing as mp
     from queue import Empty
@@ -613,6 +667,7 @@ def run_batch(jobs, workers=5, log=print, out_root=None, ner_root=None):
         return results
     workers = max(1, min(int(workers), len(jobs)))
     ctx = mp.get_context("spawn")
+    ensure_console_free_child(log)     # 子进程用 pythonw 起, 不弹控制台(见上方说明)
     q = ctx.Queue()
     pending = list(jobs)
     running = {}                       # doc -> Process

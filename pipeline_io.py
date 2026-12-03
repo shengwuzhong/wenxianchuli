@@ -3,7 +3,7 @@
 
 pipeline.py 保留同名 re-export；log 在运行时转发到 pipeline.log，兼容工作台日志接管。
 """
-import os, re, io, json, shutil, subprocess, datetime, time, sys
+import os, re, io, json, hashlib, shutil, subprocess, datetime, time, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 INBOX = os.path.join(ROOT, "inbox")
@@ -116,12 +116,15 @@ def write_calib_marker(dirpath, key):
 
 _XTERM = set(u".”」』)）》…")
 
-def _net_retry(desc, fn, tries=5, pause=4.0):
+def _net_retry(desc, fn, tries=5, pause=4.0, fatal=None):
     """网络瞬断容错(三家 API 共用): 提交/下载等"单次调用"环节最多试 tries 次;
     轮询循环不用它, 用各自的 try/continue(稀疏日志, 错误不杀渠道, 总时长仍受 timeout 约束)。
 
     tries 3->5 且改指数退避(4/8/16/32s, 上限 60): 2026-11-24 复现显示服务端 502/连接重置
     常连发两三次, 固定 3 次 4s 间隔会在一个短抖动窗口里全部打空, 该路直接变 None。
+
+    fatal(e) 为真时立刻抛出、不重试: 鉴权/额度类失败重试是纯等待(key 失效时 5 次退避要烧 60s),
+    该由上层换 key(paddle 主备切换), 不是等网络。
     """
     import time as _t
     last = None
@@ -129,6 +132,8 @@ def _net_retry(desc, fn, tries=5, pause=4.0):
         try:
             return fn()
         except Exception as e:
+            if fatal is not None and fatal(e):
+                raise
             last = e
             log("   %s 网络错误(%d/%d): %s" % (desc, i + 1, tries, e))
             if i + 1 < tries:
@@ -517,26 +522,135 @@ def preserve_raw(src, rawd):
         shutil.copy2(src, rawd)
     return sum(len(fs) for _, _, fs in os.walk(rawd))
 
+
+# ---- paddle key 主备自动切换 (2026-12-03 T-20261203-WB-PADDLE-CONSOLE) ----
+# 背景: 12-03 早上 paddle 全线「缺渠道」, 事后确认是主 key 鉴权失效; 手工换 key 才恢复。
+# channels.local.json 已配 token(主)/token_fallback(备), 这里让"配了备 key"就自动接管:
+#   ① 提交或轮询遇 401/403/429/明确鉴权文案 -> 换备 key 重试一次;
+#   ② 主备都失败才抛错, 错误里写「主/备 key 都失败」并只带 key 序号;
+#   ③ 能用的 key 记到 .workbench/paddle_key.json(只有 sha256 指纹+序号, 无明文) ——
+#      批处理是一篇一子进程, 进程内变量活不过一篇, 不落盘就"每篇都先撞一次失效 key"。
+# 不换 key 的错(5xx/连接重置/超时)仍走 _net_retry 原路重试: 换 key 对它们没有用。
+PADDLE_KEY_STATE = os.path.join(ROOT, ".workbench", "paddle_key.json")
+_PADDLE_KEY_PREF_TTL = 12 * 3600   # 偏好只信 12h: 之后再撞一次主 key, 免得长期赖在备用上
+
+
+class PaddleAuthError(RuntimeError):
+    """paddle key 的鉴权/额度类失败(换 key 可能有用); 与网络抖动分开 —— 前者不该重试, 后者该。"""
+
+
+# 鉴权/额度的信号词(HTTP 体、JSON msg、errorMsg 共用)。命中 = 换 key 可能有用。
+_PADDLE_AUTH_RE = re.compile(
+    r"unauthori|forbidden|invalid[\s_-]*(token|key|credential)|token[\s_-]*(expired|invalid|missing)|"
+    r"expired|quota|rate[\s_-]*limit|too many requests|"
+    r"鉴权|认证|未授权|无权限|令牌|密钥|凭证|额度|配额|超出|过期|失效|达到上限", re.I)
+
+
+def _paddle_keys(meta):
+    """主/备 token 候选 [(key 序号, token)], 1=主 2=备; 空值与重复值丢掉(重复时只留主)。"""
+    out = []
+    for n, k in ((1, "token"), (2, "token_fallback")):
+        t = str((meta or {}).get(k) or "").strip()
+        if t and all(t != x for _, x in out):
+            out.append((n, t))
+    return out
+
+
+def _paddle_sig(keys):
+    """key 集合的指纹, 只用来判断"配置变没变"; 落盘时不写 token 明文。"""
+    return hashlib.sha256("\x00".join(t for _, t in keys).encode("utf-8")).hexdigest()[:16]
+
+
+def _paddle_key_pref(sig):
+    """上次成功的 key 序号; 指纹不符或过期就当没有(返回 0)。读不了也不算错。"""
+    try:
+        d = json.load(io.open(PADDLE_KEY_STATE, encoding="utf-8"))
+        if d.get("sig") == sig and d.get("n") in (1, 2):
+            if time.time() - float(d.get("ts") or 0) <= _PADDLE_KEY_PREF_TTL:
+                return int(d["n"])
+    except Exception:
+        pass
+    return 0
+
+
+def _paddle_key_remember(sig, n):
+    """记下能用的 key。写不了(只读盘/权限)就算了, 不该让整篇失败。"""
+    try:
+        d = os.path.dirname(PADDLE_KEY_STATE)
+        if d:
+            os.makedirs(d, exist_ok=True)
+        tmp = "%s.tmp%d" % (PADDLE_KEY_STATE, os.getpid())
+        with io.open(tmp, "w", encoding="utf-8") as fh:
+            fh.write(json.dumps({"sig": sig, "n": int(n), "ts": time.time()}))
+        os.replace(tmp, PADDLE_KEY_STATE)   # 并发多篇同时写: 原子替换, 后写者覆盖即可
+    except Exception:
+        pass
+
+
+def _paddle_order(keys):
+    """尝试顺序: 上次能用的排最前, 其余按序号(主在前)。"""
+    pref = _paddle_key_pref(_paddle_sig(keys))
+    return sorted(keys, key=lambda kv: (0 if kv[0] == pref else 1, kv[0]))
+
+
+def _paddle_scrub(text, keys):
+    """抹掉文本里可能回显的 token 明文。日志与异常文案都必须过这一步。"""
+    s = str(text)
+    for _, t in keys:
+        if t and t in s:
+            s = s.replace(t, "***")
+    return s
+
+
+def _paddle_http_auth(err):
+    """HTTPError 是否属"换 key 可能有用"。返回可写日志的原因, 否则 ""。
+
+    401/403 是鉴权、429 是额度/限流(卡上归到同一类); 400/402 带鉴权文案也算。
+    其余(5xx/超时/证书)返回 "" —— 交给 _net_retry 照常重试。
+    """
+    code = getattr(err, "code", None)
+    body = ""
+    try:
+        rd = getattr(err, "read", None)
+        if callable(rd):
+            body = (rd() or b"").decode("utf-8", "ignore")[:300]
+    except Exception:
+        body = ""
+    hit = _PADDLE_AUTH_RE.search(body or "")
+    if code in (401, 403, 429) or (hit and code in (400, 402)):
+        return "HTTP %s%s" % (code, (" " + hit.group(0)) if hit else "")
+    return ""
+
+
 def fetch_paddle_api(pdf_path, out_dir):
     """PaddleOCR 云端 API: 提交->轮询->转换。产物: page_N.json(归一化块)+page_N.md+api_result.jsonl。
-    需 channels.json 配置 "paddle_api": {"token": "...", "model": "PaddleOCR-VL-1.6"}。返回产物目录或 None。"""
+    配置 channels.json "paddle_api": {"token": 主, "token_fallback": 备, "model": ...}, 返回产物目录或 None。
+
+    主 key 鉴权/额度失败时自动换备 key 重试一次(见上方 _paddle_* 说明); 两把都失败才抛
+    RuntimeError, 文案「主/备 key 都失败」, 只带 key 序号不落 token。
+    """
     try:
         cfg = load_cfg()
     except Exception:
         return None
     meta = cfg.get("paddle_api") or {}
-    token = meta.get("token")
-    if not token:
+    keys = _paddle_keys(meta)
+    if not keys:
         return None
-    import ssl, urllib.request
+    import ssl, urllib.request, urllib.error
     ctx = ssl._create_unverified_context()  # 服务端证书链缺AKI, 严格校验不过(浏览器宽松可通过)
     base = meta.get("base", "https://paddleocr.aistudio-app.com")
     model = meta.get("model", "PaddleOCR-VL-1.6")
-    max_wait = int(meta.get("timeout", 900))
 
     def http(req, timeout=60):
-        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
-            return json.loads(r.read().decode())
+        try:
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:      # 401/403/429: 直接抛给上层换 key, 不当网络错误重试
+            reason = _paddle_http_auth(e)
+            if reason:
+                raise PaddleAuthError(_paddle_scrub(reason, keys))
+            raise
 
     boundary = "----kciapi1"
     body = io.BytesIO()
@@ -545,48 +659,80 @@ def fetch_paddle_api(pdf_path, out_dir):
     for k, v in [("model", model), ("optionalPayload", json.dumps({"useDocOrientationClassify": False, "useDocUnwarping": False, "useChartRecognition": False}))]:
         body.write(("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n" % (boundary, k, v)).encode())
     body.write(("--%s--\r\n" % boundary).encode())
-    resp = _net_retry("paddle 提交", lambda: http(urllib.request.Request(base + "/api/v2/ocr/jobs", data=body.getvalue(), headers={
-        "Authorization": "Bearer " + token, "Content-Type": "multipart/form-data; boundary=" + boundary}), 120))
-    if resp.get("code") != 0:
-        raise RuntimeError("提交失败: %s" % resp.get("msg"))
-    job = resp["data"]["jobId"]
-    log("   paddle job %s 已提交, 轮询中..." % job)
-    import time as _t
-    run_cap = int(meta.get("run_timeout", 300))     # 仅"解析中(running)"累计上限
-    queue_cap = int(meta.get("queue_timeout", 7200))  # 排队总兜底( generous, 正常远不会触到)
-    run_spent = 0.0
-    last_state = None
-    last_net = 0.0
-    t0 = _t.time()
-    while True:
-        _t.sleep(5)
-        try:
-            st = http(urllib.request.Request(base + "/api/v2/ocr/jobs/" + job, headers={"Authorization": "Bearer " + token}), 30)["data"]
-        except Exception as e:
-            # 网络抖动不杀渠道: 稀疏日志后继续轮询, 解析计时只认 running 状态
-            if _t.time() - last_net > 60:
-                last_net = _t.time()
-                log("   paddle 状态查询网络错误(重试中): %s" % e)
-            continue
-        state = st.get("state")
-        if state != last_state:
-            log("   paddle 状态 -> %s" % state)
-            last_state = state
-        if state == "running":
-            run_spent += 5
-            prog = st.get("extractProgress") or {}
-            log("   paddle running %s/%s页 (累计 %ds/%ds)" % (prog.get("extractedPages"), prog.get("totalPages"), run_spent, run_cap))
-            if run_spent > run_cap:
-                raise RuntimeError("paddle 解析超时(running>%ds, 排队时间不计)" % run_cap)
-        if state == "done":
-            url = st["resultUrl"]["jsonUrl"]
-            break
-        if state == "failed":
-            raise RuntimeError("解析失败: %s" % st.get("errorMsg"))
-        if _t.time() - t0 > queue_cap:
-            raise RuntimeError("排队总超时(>%ds): 服务端一直没开始解析" % queue_cap)
+    payload = body.getvalue()          # multipart 与 key 无关, 建一次复用(换 key 时不用重读 PDF)
 
-    raw = _net_retry("paddle 结果下载", lambda: urllib.request.urlopen(urllib.request.Request(url), timeout=180, context=ctx).read())
+    def _with_key(kn, token):
+        """用第 kn 把 key 跑完 提交->轮询->下载->落页, 返回产物目录。鉴权类失败向上抛。"""
+        resp = _net_retry("paddle 提交", lambda: http(urllib.request.Request(base + "/api/v2/ocr/jobs", data=payload, headers={
+            "Authorization": "Bearer " + token, "Content-Type": "multipart/form-data; boundary=" + boundary}), 120),
+            fatal=lambda e: isinstance(e, PaddleAuthError))
+        if resp.get("code") != 0:
+            msg = str(resp.get("msg") or resp.get("message") or "")
+            if _PADDLE_AUTH_RE.search(msg):
+                raise PaddleAuthError(_paddle_scrub("提交被拒: " + msg, keys))
+            raise RuntimeError("提交失败: %s" % _paddle_scrub(msg, keys))
+        job = resp["data"]["jobId"]
+        log("   paddle job %s 已提交(key#%d), 轮询中..." % (job, kn))
+        import time as _t
+        run_cap = int(meta.get("run_timeout", 300))     # 仅"解析中(running)"累计上限
+        queue_cap = int(meta.get("queue_timeout", 7200))  # 排队总兜底( generous, 正常远不会触到)
+        run_spent = 0.0
+        last_state = None
+        last_net = 0.0
+        t0 = _t.time()
+        while True:
+            _t.sleep(5)
+            try:
+                st = http(urllib.request.Request(base + "/api/v2/ocr/jobs/" + job, headers={"Authorization": "Bearer " + token}), 30)["data"]
+            except PaddleAuthError:
+                raise                       # 轮询期 key 失效: 不吞, 交给上层换 key 重新提交
+            except Exception as e:
+                # 网络抖动不杀渠道: 稀疏日志后继续轮询, 解析计时只认 running 状态
+                if _t.time() - last_net > 60:
+                    last_net = _t.time()
+                    log("   paddle 状态查询网络错误(重试中): %s" % e)
+                continue
+            state = st.get("state")
+            if state != last_state:
+                log("   paddle 状态 -> %s" % state)
+                last_state = state
+            if state == "running":
+                run_spent += 5
+                prog = st.get("extractProgress") or {}
+                log("   paddle running %s/%s页 (累计 %ds/%ds)" % (prog.get("extractedPages"), prog.get("totalPages"), run_spent, run_cap))
+                if run_spent > run_cap:
+                    raise RuntimeError("paddle 解析超时(running>%ds, 排队时间不计)" % run_cap)
+            if state == "done":
+                url = st["resultUrl"]["jsonUrl"]
+                break
+            if state == "failed":
+                msg = str(st.get("errorMsg") or "")
+                if _PADDLE_AUTH_RE.search(msg):
+                    raise PaddleAuthError(_paddle_scrub("解析被拒: " + msg, keys))
+                raise RuntimeError("解析失败: %s" % _paddle_scrub(msg, keys))
+            if _t.time() - t0 > queue_cap:
+                raise RuntimeError("排队总超时(>%ds): 服务端一直没开始解析" % queue_cap)
+
+        raw = _net_retry("paddle 结果下载", lambda: urllib.request.urlopen(urllib.request.Request(url), timeout=180, context=ctx).read())
+        return raw
+
+    order = _paddle_order(keys)
+    fails = []
+    for i, (kn, token) in enumerate(order):
+        try:
+            raw = _with_key(kn, token)
+            _paddle_key_remember(_paddle_sig(keys), kn)      # 记住能用的 key, 后续篇直接先用它
+            if i:                                            # 换了 key 才提示, 正常单 key 不多话
+                log("   paddle key#%d 可用, 本机后续篇优先用它" % kn)
+            break
+        except PaddleAuthError as e:
+            fails.append("key#%d %s" % (kn, str(e)[:60]))
+            nxt = order[i + 1][0] if i + 1 < len(order) else None
+            log("   paddle key#%d 鉴权/额度失败(%s)%s" % (
+                kn, e, (", 换 key#%d 重试" % nxt) if nxt else ""))
+    else:
+        tag = "主/备 key 都失败" if len(keys) > 1 else "key 失败"
+        raise RuntimeError("paddle %s(%s)" % (tag, "; ".join(fails)))
     os.makedirs(out_dir, exist_ok=True)
     io.open(os.path.join(out_dir, "api_result.jsonl"), "wb").write(raw)
     CAT = {"doc_title": "Section-header", "paragraph_title": "Section-header", "text": "Text", "abstract": "Text",
@@ -999,7 +1145,10 @@ def fetch_mineru_api(pdf_path, out_dir):
 LOCAL_CFG = os.path.join(ROOT, "channels.local.json")   # 本机覆盖层(不入库); 兼容旧名 CFG_LOCAL
 CFG_LOCAL = LOCAL_CFG
 CFG_FP = os.path.join(ROOT, "channels.json")   # main(--channels) 可改指向
-ENV_KEYS = {("mineru_api", "token"): "MINERU_API_TOKEN", ("paddle_api", "token"): "PADDLE_API_TOKEN"}
+# token_fallback 也走环境变量: 批处理子进程只带自己账号的 PADDLE_API_TOKEN, 备用 key 需要单独一路
+# (2026-12-03 T-20261203-WB-PADDLE-CONSOLE)
+ENV_KEYS = {("mineru_api", "token"): "MINERU_API_TOKEN", ("paddle_api", "token"): "PADDLE_API_TOKEN",
+            ("paddle_api", "token_fallback"): "PADDLE_API_TOKEN_FALLBACK"}
 _ENV_CACHE = {}
 
 

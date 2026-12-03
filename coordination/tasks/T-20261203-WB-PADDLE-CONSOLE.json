@@ -3,7 +3,7 @@
  "title": "paddle token 失败自动切备用 + 批处理子进程不弹控制台",
  "priority": "P0",
  "owner": "workbuddy",
- "status": "claimed",
+ "status": "review",
  "depends_on": [],
  "allowed_files": [
   "pipeline_io.py",
@@ -36,6 +36,13 @@
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-03T09:10:00+08:00",
- "updated_at": "2026-12-03T09:10:00+08:00",
- "notes": "背景：12-02 夜间机器睡眠 15h + 12-03 早上 paddle 全部『缺渠道』。channels.local.json 已配 token=主 / token_fallback=备（该文件不提交）。GUI 侧黑框已由 Integrator 改掉（gui.py DETACHED / start.bat pythonw），本卡只动 wb 侧 pipeline_io.py 与 stages.py。"
+ "updated_at": "2026-12-03T09:45:00+08:00",
+ "notes": "背景：12-02 夜间机器睡眠 15h + 12-03 早上 paddle 全部『缺渠道』。channels.local.json 已配 token=主 / token_fallback=备（该文件不提交）。GUI 侧黑框已由 Integrator 改掉（gui.py DETACHED / start.bat pythonw），本卡只动 wb 侧 pipeline_io.py 与 stages.py。",
+ "result": {
+  "paddle_keys": "token(主)/token_fallback(备) 已接; 401/403/429/鉴权文案 -> 自动换备 key 重试一次; 主备都失败抛「主/备 key 都失败」",
+  "key_memory": ".workbench/paddle_key.json (sha256 前16 + 序号 + ts, 无 token 明文), 12h TTL, os.replace 原子写",
+  "console": "spawn 解释器改 pythonw (multiprocessing.spawn.set_executable), 未用 CREATE_NO_WINDOW: popen_spawn_win32 的 CreateProcess 把 flags 写死 0, 注入只能猴补 stdlib 内部",
+  "tests": "562 OK / 33 skip (新增 12 例); golden 15/15; compileall 0",
+  "env_note": "channels.local.json 于 09:14:18 被外部改写, token_fallback 现不在文件里(09:06 还在); 本卡未动该文件, 单 key 退化路径已测"
+ }
 }
