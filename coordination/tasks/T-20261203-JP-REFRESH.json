@@ -33,11 +33,17 @@
   "刷新后: 所有文档 metadata.generated >= 本次刷新开始时间(抽 20 篇验证); JSON 全部可解析",
   "golden 15/15; 若刷新导致 gold 文档取值变化, 逐条判定改善/回归, 改善才 golden add, 回归则停下报告",
   "16 类存在性宏 P/R/F1 与刷新前相比降幅 <=0.5pp(用 coordination/eval/eval_16class.py v4 前后各跑一次)",
-  "unittest 全绿; compileall 0; 回刷期间不做其它 out/ 写入(单写者)"
+  "unittest 全绿; compileall 0; 回刷期间不做其它 out/ 写入(单写者)",
+  "修 cspan 参考文献串泄漏: 无 refs 时按页标题识别 ref_pages; narrative/数字 span 若 linked_refs 为空不得写入 citation_spans",
+  "修 journal_proceedings gate: flag 置位即清 journal/journal_en 值(00043/00094/00889 抽验)",
+  "author 闸门与 clean_affiliations 并回 normalize_doc 的 repair/apply_values 路径, 刷新后仍生效",
+  "修好后只重跑后处理链(不重抽): 全库 normalize + 问题篇 cspan",
+  "复评: 宏 P 相对 39e87be 降幅 <=0.5pp; 引文句 P>=99.0; 期刊 P>=93.0; 作者值级>=60; 机构值级>=37; golden 15/15; unittest 全绿",
+  "交付: 引文 FP 11 篇与期刊 FP 14 篇清单 + 修复前后逐类对照"
  ],
  "handoff_to": "deepseek",
  "created_at": "2026-12-03T11:10:00+08:00",
- "updated_at": "2026-12-03T13:25:00+08:00",
+ "updated_at": "2026-12-03T13:35:00+08:00",
  "notes": "背景: 12-03 10:41 之前处理的文档缺当天陆续合入的规则(机构清洗/QC 机构首页判据/卷期召回/引文未链接/实体值形态等)。当前 2690 篇里只有 17 篇是在 10:41 之后生成的。刷新不改抽取逻辑, 只让产物追上代码。\n2026-12-03 13:25 复核不通过(超预算): 宏 P 95.25->94.56(-0.69pp > 0.5pp); 引文句 P 99.5->94.4(FP+10), 期刊 P 93.6->90.8(FP+7); 作者值级 61.1->46.5, 机构 37.3->34.8(后处理规则未在刷新链里)。要求: 先修 cspan 参考文献串泄漏 + journal gate 不清值, 再把 author/affil 后处理并回抽取链, 然后只重跑后处理链(不重抽)复评。",
  "review": "coordination/reviews/T-20261203-JP-REFRESH.json"
 }
