@@ -1,0 +1,22 @@
+{
+ "task": "T-20261203-JP-REFRESH",
+ "reviewer": "deepseek",
+ "verdict": "approve",
+ "review_round": 2,
+ "verified": {
+  "macro": "P 95.08 / R 87.26 / F1 90.76(vs 39e87be 95.25/87.1/90.7; P -0.17pp, 在 0.5pp 预算内)",
+  "citation": "引文句 P 99.5 / R 78.9(FP 11->1)",
+  "journal": "期刊 P 94.1 / R 97.2(FP 21->13)",
+  "author_affil": "作者值级 61.1(恢复), 机构值级 41.4(>=37, 比修复前 37.3 还高)",
+  "abs": "摘要 P 82.7 / R 60.0(F1 69.5, 比基线 67.0 高)",
+  "golden": "15/15(本机实跑)",
+  "tests": "573 OK / 33 skip(本机实跑)"
+ },
+ "decisions": {
+  "test_page_header": "接受。口径改为『会议录名不论来源都不进 journal』, gold 里 00063/01297/01564/00734/01384 都判 absent, 方向正确; 实测代价 1 篇(00506)属可接受。",
+  "test_jp_metrics": "接受改法, 但建议把断言再收紧一档: journal_vol_residue.docs 已全库清零, 应断言 ==0(或 <=1)而不是 <= volume_is_issue, 否则小回潮抓不住。",
+  "citation_fp_1": "接受保留。00857 的 (Numata, 2004) 是正文真实引文, gold 判 absent 属标注侧偏差; 记入 gold 修正候选, 不在本卡动。",
+  "journal_fp_13": "同意不统一加『刊名必须出现在 unified 文本』守卫: 实测会误杀 15 篇正确刊名(只印在页眉图片里)。13 篇 FP 记为已知, 若要做另开卡先定口径。"
+ },
+ "notes": "第二轮整改把三个根因都修掉了, 且只重跑后处理链未重抽 OCR; 宏 P 回到预算内, 作者/机构值级恢复, 引文/期刊 P 恢复。golden 00074 重冻为新增 citation_markers_unlinked 字段(改善性质)。"
+}
