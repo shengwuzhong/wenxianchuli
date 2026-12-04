@@ -1,0 +1,71 @@
+{
+ "blind_views": 300,
+ "note": "盲标视图只含页文本，不含 metadata；回填只改 metadata，故与回填并行安全",
+ "picked": 300,
+ "population": 1250,
+ "population_rule": "corpus_direct_audit.csv 中 id 在 3309..5411 的 article 文档（11:00 只读快照）",
+ "seed": 20261204,
+ "strata": {
+  "other|000": {
+   "alloc": 61,
+   "pool": 253
+  },
+  "other|001": {
+   "alloc": 6,
+   "pool": 27
+  },
+  "other|010": {
+   "alloc": 38,
+   "pool": 157
+  },
+  "other|011": {
+   "alloc": 7,
+   "pool": 30
+  },
+  "other|100": {
+   "alloc": 45,
+   "pool": 189
+  },
+  "other|101": {
+   "alloc": 5,
+   "pool": 20
+  },
+  "other|110": {
+   "alloc": 65,
+   "pool": 276
+  },
+  "other|111": {
+   "alloc": 24,
+   "pool": 99
+  },
+  "top15|000": {
+   "alloc": 30,
+   "pool": 125
+  },
+  "top15|001": {
+   "alloc": 4,
+   "pool": 17
+  },
+  "top15|010": {
+   "alloc": 6,
+   "pool": 26
+  },
+  "top15|011": {
+   "alloc": 1,
+   "pool": 3
+  },
+  "top15|100": {
+   "alloc": 6,
+   "pool": 24
+  },
+  "top15|101": {
+   "alloc": 1,
+   "pool": 1
+  },
+  "top15|110": {
+   "alloc": 1,
+   "pool": 3
+  }
+ },
+ "target": 300
+}
