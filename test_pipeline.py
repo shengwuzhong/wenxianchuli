@@ -600,12 +600,13 @@ class StageRunTest(unittest.TestCase):
             app.filter_var.set("未通过")
             app._apply_view()
             self.assertEqual(app.tree.get_children(), ("doc4",))
-            app._qc_results["doc1"] = {"language": "韩文", "label": "◇ 非正规论文",
-                                        "level": "nonregular", "issues": ["摘要"]}
-            app.filter_var.set("非正规")
+            app._qc_results["doc1"] = {"language": "韩文", "label": "✔", "level": "",
+                                        "issues": [], "doc_class": "multi_abstract",
+                                        "type_special": True}
+            app.filter_var.set("类型特殊")
             app._apply_view()
             self.assertEqual(app.tree.get_children(), ("doc1",))
-            self.assertEqual(str(app.tree.tag_configure("qc_nonregular", "foreground")), "#2563eb")
+            self.assertEqual(app.tree.item("doc1", "values")[3], "講演概要")
             app.filter_var.set("异常")
             app._apply_view()
             self.assertNotIn("doc1", app.tree.get_children())
@@ -1162,9 +1163,12 @@ class WorkbenchNoteTest(unittest.TestCase):
                 self.assertEqual(gui.load_notes(), {"doc1": "人工复核备注"})
                 app._apply_view()
                 self.assertIn("note", app.tree["columns"])
-                self.assertEqual(app.tree.item("doc1", "values")[8], "人工复核备注")
+                self.assertEqual(app.tree.item("doc1", "values")[-1], "人工复核备注")
                 app._save_note("doc1", "")
-                self.assertEqual(app.tree.item("doc1", "values")[8], "")
+                # 人工备注清空后回落到自动说明：qc 仍报"出版年"缺失，
+                # 但不能把自动说明误当成人工备注持久化。
+                self.assertIn(u"原文未见", app.tree.item("doc1", "values")[-1])
+                self.assertNotIn("doc1", gui.load_notes())
         finally:
             app.destroy()
 

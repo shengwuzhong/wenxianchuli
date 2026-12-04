@@ -1,0 +1,32 @@
+{
+ "live": {
+  "bad": 2760,
+  "pass": 1065,
+  "nonregular": 13,
+  "warn": 8,
+  "no_meta": 6
+ },
+ "review_queue": 816,
+ "live_old_nonregular_to_bad": 360,
+ "archive_old_nonregular_to_bad": 456,
+ "archive": {
+  "A": {
+   "items": 444,
+   "v2": {
+    "bad": 309,
+    "": 81,
+    "nonregular": 9,
+    "warn": 45
+   }
+  },
+  "B": {
+   "items": 345,
+   "v2": {
+    "bad": 255,
+    "": 62,
+    "warn": 25,
+    "nonregular": 3
+   }
+  }
+ }
+}

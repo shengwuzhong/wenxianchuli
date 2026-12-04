@@ -271,6 +271,11 @@ def _snapshot(doc, dd):
         "authors": [x for x in aus if x], "affiliations": affs,
         "qc_level": q.get("level") or "", "qc_issues": list(q.get("issues") or []),
         "language": q.get("language"),
+        # 2026-12-04 A 版：归档时冻结判定依据，后续重评/查看不用重算
+        "doc_class": q.get("doc_class") or "article",
+        "type_special": bool(q.get("type_special")),
+        "auto_note": q.get("auto_note") or "",
+        "presence": q.get("presence") or {},
     }
 
 

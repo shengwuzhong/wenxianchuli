@@ -1704,7 +1704,7 @@ def _entity_counts(ents):
 def _meta_checklist(meta, ents, body_chars, presence=None):
     """16 类实体清单(2026-11-26 从上游移植): 分组一眼看全抽出/未抽。
 
-    有 presence(qc.presence_of)时按四态出标记: ✓有 / ○原文献无 / ✗未抽到 / ?未检测;
+    有 presence(qc.presence_of)时按四态出标记: ✓有 / ○原文未见 / ✗未抽到 / ?未检测;
     无 presence 时退回旧的 ✓/✗ 二态(兼容旧调用与归档预览)。
     口径全部取自 qc, 本函数不做第二套判断。
     """
@@ -1764,6 +1764,22 @@ def _meta_checklist(meta, ents, body_chars, presence=None):
                          % ("ok" if ok else "no", u"✓" if ok else u"✗", name)
                          for name, ok in items)
     return cells
+
+
+def _presence_summary(presence):
+    """实体清单后的一行摘要：原文未见/未检测分开，口径与 QC 同一份。"""
+    if not presence:
+        return ""
+    labels = (("affiliations", u"机构"), ("funding", u"基金"),
+              ("software", u"软件"), ("datasets", u"数据集"))
+    absent = [zh for k, zh in labels if presence.get(k) == qc.ABSENT]
+    unknown = [zh for k, zh in labels if presence.get(k) == qc.UNKNOWN]
+    bits = []
+    if absent:
+        bits.append(u'<span class="mfwnote">○ 原文未见：%s</span>' % "、".join(absent))
+    if unknown:
+        bits.append(u'<span class="mfwnote">? 未检测：%s</span>' % "、".join(unknown))
+    return (" " + "；".join(bits)) if bits else ""
 
 
 def viewer_state_cls(state):
@@ -1869,7 +1885,7 @@ def _meta_cell(meta, pno, audit=None, choices=None, evidence=None):
                 # 英文顶替: 主项写"原文献无", 不把英文摆到原文摘要的位置
                 grp.append(("摘要", row("supp", None,
                                         dot(0) + "<b>%s</b> " % lab
-                                        + '<span class="mftag">原文献无</span>'
+                                        + '<span class="mftag">原文未见</span>'
                                         + '<span class="mfwnote">原文仅提供英文摘要，见下方补充</span>')))
                 continue
             v = f["value"]
@@ -2088,7 +2104,8 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
     grp.append(("实体清单", row("mid", None,
                                 dot() + "<b>实体清单</b> " + _meta_checklist(meta, ents, body_chars,
                                                                             presence=presence)
-                                + (u'<span class="ckl">✓有 ○原文献无 ✗未抽到 ?未检测'
+                                + _presence_summary(presence)
+                                + (u'<span class="ckl">✓有 ○原文未见 ✗未抽到 ?未检测'
                                    u'(不计准确率: ○ 与 ?)</span>' if presence else ""))))
     # —— 题录 ——
     def _p1_uid(f):

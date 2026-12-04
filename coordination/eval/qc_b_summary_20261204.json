@@ -1,0 +1,34 @@
+{
+ "live": {
+  "n": 3846,
+  "levels": {
+   "bad": 2767,
+   "pass": 1065,
+   "no_meta": 6,
+   "warn": 8
+  },
+  "type_special": 192,
+  "nonregular": 0
+ },
+ "archive": {
+  "A": {
+   "items": 444,
+   "v2": {
+    "bad": 318,
+    "": 81,
+    "warn": 45
+   },
+   "type_special": 55
+  },
+  "B": {
+   "items": 351,
+   "v2": {
+    "bad": 264,
+    "": 62,
+    "warn": 25
+   },
+   "type_special": 28
+  }
+ },
+ "type_special_total": 275
+}
