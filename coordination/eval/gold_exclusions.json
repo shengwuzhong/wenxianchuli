@@ -1,0 +1,79 @@
+{
+ "annotated": 295,
+ "excluded": [
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00033_jje_47_1_47_Cover1",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00186_toxpt_48.1_0_48.1_AWL2",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00207_jfsc_130_0_130_628",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00575_lepid_67_1_67_Cover1",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00579_sabo_75_1_75_Pict01_2",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00819_jksna_2001_236_2001_KJ00001484784",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "01171_butsuri_68_5_68_KJ00008685941",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "01298_lepid_56_2_56_KJ00005425785",
+   "reason": "missing_metadata",
+   "zone": "A"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "00722_jssxmeeting_37_0_37_2",
+   "reason": "missing_metadata",
+   "zone": "B"
+  },
+  {
+   "detail": "out/<doc>/metadata.json 不存在（文档可能已被刷新删除或未产出），评测时无法比对",
+   "doc": "01351_faruawpsj_48_5_48_KJ00009750106",
+   "reason": "missing_metadata",
+   "zone": "B"
+  }
+ ],
+ "gold_file": "eval16_gold.json",
+ "note": "评测分母 = annotated - excluded；不得静默丢样本，改口径必须更新本文件"
+}
