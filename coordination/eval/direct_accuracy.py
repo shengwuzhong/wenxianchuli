@@ -102,20 +102,25 @@ def same(cls, gold, pred):
     if not gold or not pred:
         return False
     if cls == "引文句":
-        # 编号集合口径：按逗号拆分、去重后比较（重复与拆分形态不罚）
-        def nums(xs):
-            out = set()
+        # 2026-12-07 口径修正: 引文有两种形态——编号型(^{1)}, [1], 1)) 与 年型((著者 2004))。
+        # 旧口径把所有数字并成一个集合，年份与编号互相污染（17.3% 里有相当比例是口径假错）。
+        # 新口径: 分别取「编号集合(1-999)」与「年份集合(1900-2030)」，两者都相等才算正确。
+        def marks(xs):
+            num, year = set(), set()
             for x in els(xs):
                 for tok in re.split(u"[,\uff0c\u3001;\uff1b/]", str(x)):
                     for n in re.findall(r"\d+", tok):
-                        out.add(int(n))
-            return out
-        g, p = nums(gold), nums(pred)
-        if not g:
+                        v = int(n)
+                        if 1900 <= v <= 2030:
+                            year.add(v)
+                        elif 1 <= v <= 999:
+                            num.add(v)
+            return num, year
+        gn, gy = marks(gold)
+        pn, py = marks(pred)
+        if not gn and not gy:
             return False
-        cov = len(g & p) / float(len(g))
-        extra = len(p - g) / float(len(g))
-        return cov >= 0.9 and extra <= 0.2
+        return gn == pn and gy == py
     if cls == "参考文献":
         # 条目口径：年份+首作者+首页 的键集合，gold 全覆盖且 pred 额外不超过 10%
         def keys(xs):
