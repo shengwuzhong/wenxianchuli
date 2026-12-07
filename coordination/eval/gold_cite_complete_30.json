@@ -1,0 +1,7107 @@
+{
+ "00005_jjsrt_46_4_46_400": {
+  "zone": "A",
+  "class": "A",
+  "pages": 5,
+  "strict_ok": "1",
+  "refs_n": 12,
+  "gold_n": 11,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup",
+   "bare_num",
+   "uni_sup"
+  ],
+  "n_occ": 31,
+  "n_accept": 31,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{*1)}",
+     "\n1）",
+     "^{1)}",
+     "1）"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "田中 淳 ^{*1)} · 吉原敬嗣 ^{2)} ·"
+   },
+   {
+    "key": "2",
+    "kind": "bare_num",
+    "raws": [
+     "\n2)",
+     "^{2)}",
+     "^{2}",
+     "2）",
+     "²"
+    ],
+    "n": 7,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "1) 国土防災技術株式会社 2) 紅大貿易株式会社 3) 亀井林業株"
+   },
+   {
+    "key": "3",
+    "kind": "bare_num",
+    "raws": [
+     "\n3)",
+     "^{3)}"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "技術株式会社 2) 紅大貿易株式会社 3) 亀井林業株式会社"
+   },
+   {
+    "key": "11",
+    "kind": "latex_sup",
+    "raws": [
+     "^{11)}",
+     "^{11}"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_10",
+    "ctx": "の排出率についての調査結果はある ^{11)} が、その発芽率については調査されて"
+   },
+   {
+    "key": "4",
+    "kind": "latex_sup",
+    "raws": [
+     "^{4)}",
+     "4）"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_15",
+    "ctx": "うにシカを緑化斜面へ入れない方法 ^{4)} ，採食被害の軽減 ^{8,10)"
+   },
+   {
+    "key": "8,10",
+    "kind": "latex_sup",
+    "raws": [
+     "^{8,10)}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_15",
+    "ctx": " ^{4)} ，採食被害の軽減 ^{8,10)} を図るなどのシカ被害を物理的に低減"
+   },
+   {
+    "key": "12",
+    "kind": "latex_sup",
+    "raws": [
+     "^{12)}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_15",
+    "ctx": "方法，不嗜好性の植物を利用した例 ^{12)} が報告されている。これらの方法は，"
+   },
+   {
+    "key": "7",
+    "kind": "latex_sup",
+    "raws": [
+     "^{7)}"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_12",
+    "ctx": "は，古くから海外でも発芽促進処理 ^{7)} が行われている。自然界の日本産のノ"
+   },
+   {
+    "key": "6",
+    "kind": "latex_sup",
+    "raws": [
+     "^{6}"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_7",
+    "ctx": "葉を採食できる利用しやすい植物 $ ^{6} $といえる。高槻 $ ^{11} "
+   },
+   {
+    "key": "5",
+    "kind": "uni_sup",
+    "raws": [
+     "⁵"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_8",
+    "ctx": "では814頭/km²分の生産性がある⁵）としている。このような高密度のシカ"
+   },
+   {
+    "key": "9",
+    "kind": "latex_sup",
+    "raws": [
+     "^{9)}"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_5",
+    "ctx": "芽率は5%ほどしかないという報告 ^{9)} もある。平吉 ^{1)} は自然"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "11",
+   "12",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8,10",
+   "9"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [],
+  "gold": [
+   "^{11)}",
+   "^{4)}",
+   "^{8,10)}",
+   "^{12)}",
+   "^{1)}",
+   "^{9)}",
+   "^{7)}",
+   "^{6)}",
+   "^{3)}",
+   "^{5)}",
+   "^{2)}"
+  ],
+  "gold_keys": [
+   "1",
+   "11",
+   "12",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8,10",
+   "9"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "11",
+   "12",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8,10",
+   "9"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00010_arepj_53_0_53_199": {
+  "zone": "A",
+  "class": "A",
+  "pages": 6,
+  "strict_ok": "0",
+  "refs_n": 2,
+  "gold_n": 2,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "author_year",
+   "bare_num"
+  ],
+  "n_occ": 30,
+  "n_accept": 3,
+  "n_drop": 27,
+  "markers": [
+   {
+    "key": "（市川,2004,2008)",
+    "kind": "author_year",
+    "raws": [
+     "（市川,2004,2008)"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "であろうというのが市川の主張であった（市川,2004,2008)。"
+   },
+   {
+    "key": "2",
+    "kind": "bare_num",
+    "raws": [
+     "002)"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_9",
+    "ctx": "市川伸一 (2002). 学力低下論争 ちくま新書 市川伸"
+   },
+   {
+    "key": "（市川,2004,2008）",
+    "kind": "author_year",
+    "raws": [
+     "（市川, 2004, 2008）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_4",
+    "ctx": "であろうというのが市川の主張であった（市川, 2004, 2008）。"
+   }
+  ],
+  "complete_keys": [
+   "2",
+   "（市川,2004,2008)",
+   "（市川,2004,2008）"
+  ],
+  "added_vs_gold": [
+   "2"
+  ],
+  "missing_vs_gold": [],
+  "gold": [
+   "（市川,2004,2008)",
+   "（市川, 2004, 2008）"
+  ],
+  "gold_keys": [
+   "（市川,2004,2008)",
+   "（市川,2004,2008）"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "2)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "001年のことであった（Figure2)。その後，この枠組みは，쓕習得―活用",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "005)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "―活用―探究」となって中教審答申（2005)，学習指導要領（2008）にも取り入",
+    "reason": "编号 5 > refs 2"
+   },
+   {
+    "raw": "008）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "審答申（2005)，学習指導要領（2008）にも取り入れられることとなった。ただ",
+    "reason": "编号 8 > refs 2"
+   },
+   {
+    "raw": "1)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": "けが経過し可能性もある（Figure1)。",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "008)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "川の主張であった（市川,2004,2008)。",
+    "reason": "编号 8 > refs 2"
+   },
+   {
+    "raw": "004)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "市川伸一 (2004). 学ぶ意欲とスキルを育てる―いま求",
+    "reason": "编号 4 > refs 2"
+   },
+   {
+    "raw": "003)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_9",
+    "ctx": " ちくま新書 市川伸一 (編) (2003). 学力から人間力へ 教育出版",
+    "reason": "编号 3 > refs 2"
+   },
+   {
+    "raw": "008）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "主張であった（市川, 2004, 2008）。",
+    "reason": "编号 8 > refs 2"
+   },
+   {
+    "raw": "008)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "学力向上策― 小学館 市川伸一 (2008). 쓕教えて考えさせる授業」を創る図",
+    "reason": "编号 8 > refs 2"
+   },
+   {
+    "raw": " 1)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_5",
+    "ctx": "同学習の要素を入れている（Table 1)。たとえば，教師から教わったことを理",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "009)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "文化 市川伸一・鏑木良夫（編) (2009). 新版 教えて考えさせる授業 小学",
+    "reason": "编号 9 > refs 2"
+   },
+   {
+    "raw": "012)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "業 小学校 図書文化 市川伸一 (2012). 教えて考えさせる授業 中学校図書",
+    "reason": "编号 12 > refs 2"
+   },
+   {
+    "raw": "013）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "せる授業 中学校図書文化市川伸一（2013）．「教えて考えさせる授業」の挑戦—学",
+    "reason": "编号 13 > refs 2"
+   },
+   {
+    "raw": " 3）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "ではないかと考えられる（Figure 3）。",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "3)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_5",
+    "ctx": "め ないかと考えられる（Figure3)。",
+    "reason": "紧跟 図/表/式 编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "2",
+   "（市川,2004,2008)",
+   "（市川,2004,2008）"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00028_itetr_35.10_0_35.10_43": {
+  "zone": "A",
+  "class": "A",
+  "pages": 4,
+  "strict_ok": "1",
+  "refs_n": 2,
+  "gold_n": 2,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 3,
+  "style": [
+   "bracket",
+   "latex_sup"
+  ],
+  "n_occ": 27,
+  "n_accept": 11,
+  "n_drop": 16,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "bracket",
+    "raws": [
+     "[1]",
+     "^{[1]}",
+     "^{-1}"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "容量拡大に向けた基礎実験を行ってきた[1][2]。今回、これまでの成果を基本に"
+   },
+   {
+    "key": "2",
+    "kind": "bracket",
+    "raws": [
+     "[2]",
+     "^{[2]}"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "大に向けた基礎実験を行ってきた[1][2]。今回、これまでの成果を基本に、サブ"
+   },
+   {
+    "key": "1,2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{[1][2]}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_13",
+    "ctx": "拡大に向けた基礎実験を行ってきた ^{[1][2]} ．今回，これまでの成果を基本に，サ"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "1,2",
+   "2"
+  ],
+  "added_vs_gold": [
+   "1,2"
+  ],
+  "missing_vs_gold": [],
+  "gold": [
+   "[1]",
+   "[2]"
+  ],
+  "gold_keys": [
+   "1",
+   "2"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "朝倉 慎悟 $ ^{\\dagger} $ 村山 研一 $ ^{\\dagg",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": "Shingo ASAKURA $ ^{\\dagger} $ Kenichi MURAYAM",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{†}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_3",
+    "ctx": "OFDMの伝送特性- 朝倉 慎悟 ^{†} 村山 研一 ^{†} 田口 ",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "dagger} $ 村山 研一 $ ^{\\dagger} $ 田口 誠 $ ^{\\dagge",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{†}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_3",
+    "ctx": " 慎悟 ^{†} 村山 研一 ^{†} 田口 誠 ^{†} 郡 拓也",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "\\dagger} $ 田口 誠 $ ^{\\dagger} $ 蔀 拓也 $ ^{\\dagge",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": "enichi MURAYAMA $ ^{\\dagger} $ Makoto TAGUCHI ",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{†}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_3",
+    "ctx": "山 研一 ^{†} 田口 誠 ^{†} 郡 拓也 ^{†} 渋谷 一",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{†}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_3",
+    "ctx": "田口 誠 ^{†} 郡 拓也 ^{†} 渋谷 一彦 ^{†}",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "\\dagger} $ 蔀 拓也 $ ^{\\dagger} $ 渋谷 一彦 $ ^{\\dagg",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{†}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_3",
+    "ctx": " 拓也 ^{†} 渋谷 一彦 ^{†}",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": " Makoto TAGUCHI $ ^{\\dagger} $ Takuya SHITOMI ",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "dagger} $ 渋谷 一彦 $ ^{\\dagger} $ $ ^{†} $NHK 放送",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{†}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "$ ^{\\dagger} $ $ ^{†} $NHK 放送技術研究所 ㊞157",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": " Takuya SHITOMI $ ^{\\dagger} $ and Kazuhiko SH",
+    "reason": "无编号（†/上标符号）"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "1,2",
+   "2"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00067_shogakushodoshi_2024_34_2024_1": {
+  "zone": "A",
+  "class": "B",
+  "pages": 16,
+  "strict_ok": "0",
+  "refs_n": 0,
+  "gold_n": 16,
+  "text_confirm_cov": 0.812,
+  "garbage_blocks": 0,
+  "style": [
+   "paren_num",
+   "html_sup"
+  ],
+  "n_occ": 385,
+  "n_accept": 21,
+  "n_drop": 364,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "paren_num",
+    "raws": [
+     "（1）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_1",
+    "ctx": "愔「</sup>文<sub>字志目」（1）や梁・</sub><sup>張彦遠『"
+   },
+   {
+    "key": "2",
+    "kind": "paren_num",
+    "raws": [
+     "（２）"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_0",
+    "ctx": "代北宋あたりには次第に散佚したらしい（２）。"
+   },
+   {
+    "key": "3",
+    "kind": "paren_num",
+    "raws": [
+     "(3)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_9",
+    "ctx": "以寫紫眞經三卷、後遂遊、人有得之其室(3)。"
+   },
+   {
+    "key": "4",
+    "kind": "paren_num",
+    "raws": [
+     "(4)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_8",
+    "ctx": "也、若搶風遠望、寒雲片飛、世絕人學矣(4)。"
+   },
+   {
+    "key": "5",
+    "kind": "paren_num",
+    "raws": [
+     "(5)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_1",
+    "ctx": "書斷』に材を取った可能性は小さくない(5)。いずれにせよ、以上の六体に対し『篆"
+   },
+   {
+    "key": "6",
+    "kind": "paren_num",
+    "raws": [
+     "（6）"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_6",
+    "ctx": "略するが、対応する書体の組を次に示す（6）。上段の毘沙門堂本は、順に倒韭篆書、"
+   },
+   {
+    "key": "8",
+    "kind": "paren_num",
+    "raws": [
+     "(8)"
+    ],
+    "n": 2,
+    "first_page": 6,
+    "first_uid": "u5_3",
+    "ctx": "英書、龍爪書、懸針篆、填書、科斗虫書(8)、垂露篆。毘沙門堂本の鳥書と金錯書に"
+   },
+   {
+    "key": "7",
+    "kind": "paren_num",
+    "raws": [
+     "(7)"
+    ],
+    "n": 2,
+    "first_page": 7,
+    "first_uid": "u6_1",
+    "ctx": "し、足本に国立国語研究所蔵写本がある(7)。その書名や編者の韋懿に関しては中国"
+   },
+   {
+    "key": "9",
+    "kind": "paren_num",
+    "raws": [
+     "（9）"
+    ],
+    "n": 1,
+    "first_page": 8,
+    "first_uid": "u7_1",
+    "ctx": "古今文字讃』固有の体裁と認められよう（9）。ここで一つの素朴な疑問を投じたい。"
+   },
+   {
+    "key": "12",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>ぞれ影印本がある（12。萬</sup>"
+    ],
+    "n": 1,
+    "first_page": 9,
+    "first_uid": "u8_3",
+    "ctx": "ub>福寺に『集篆金剛般</sub><sup>ぞれ影印本がある（12。萬</sup>福<sub>寺蔵『集篆』</sub>"
+   },
+   {
+    "key": "15",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>体篆（15、南宋・姚</sup>"
+    ],
+    "n": 2,
+    "first_page": 10,
+    "first_uid": "u9_0",
+    "ctx": "b>体篆のほか、英宗の</sub>き<sup>体篆（15、南宋・姚</sup>敦<sub>臨の二十体篆</sub>"
+   },
+   {
+    "key": "16",
+    "kind": "paren_num",
+    "raws": [
+     "（16）"
+    ],
+    "n": 2,
+    "first_page": 10,
+    "first_uid": "u9_0",
+    "ctx": "><sup>）</sup><sub>（16）のあ</sub><sup>、これらも"
+   },
+   {
+    "key": "17",
+    "kind": "paren_num",
+    "raws": [
+     "(17)"
+    ],
+    "n": 1,
+    "first_page": 12,
+    "first_uid": "u11_1",
+    "ctx": "ように字例を備えたものであったらしい(17)。しかし、その十体とは古文、大篆、八"
+   },
+   {
+    "key": "18",
+    "kind": "paren_num",
+    "raws": [
+     "(18)"
+    ],
+    "n": 1,
+    "first_page": 12,
+    "first_uid": "u11_1",
+    "ctx": "篆は夢英以前に名称すら見出されないが(18)、三十二体篆には継承されている。資料"
+   },
+   {
+    "key": "19",
+    "kind": "paren_num",
+    "raws": [
+     "(19)"
+    ],
+    "n": 1,
+    "first_page": 12,
+    "first_uid": "u11_1",
+    "ctx": "非古失實。一時人又從而贈詩、使人愧笑(19)。"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "12",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "added_vs_gold": [
+   "12",
+   "15"
+  ],
+  "missing_vs_gold": [
+   "13",
+   "14",
+   "［二〇二三・九］"
+  ],
+  "gold": [
+   "（1）",
+   "（２）",
+   "(3)",
+   "(4)",
+   "(5)",
+   "（6）",
+   "(7)",
+   "(8)",
+   "（9）",
+   "(13)",
+   "(14)",
+   "（16）",
+   "(17)",
+   "(18)",
+   "(19)",
+   "［二〇二三・九］"
+  ],
+  "gold_keys": [
+   "1",
+   "13",
+   "14",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "［二〇二三・九］"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "<sup>村</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": "<sup>村</sup>康<sub>太</sub>",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "<sup>代には雑体書が</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "<sup>代には雑体書が</sup>流<sub>行した。そのことを伝</",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "<sup>か残されている。そのうち、南</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "b>行した。そのことを伝</sub><sup>か残されている。そのうち、南</sup>斉<sub>・蕭子良</sub><s",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>古今）篆隷文体』は、</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "p>斉<sub>・蕭子良</sub><sup>古今）篆隷文体』は、</sup>多<sub>数の書体を収載する</s",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>ある。南朝宋・王愔「</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "ub>数の書体を収載する</sub><sup>ある。南朝宋・王愔「</sup>文<sub>字志目」（1）や梁・</",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>張彦遠『法書</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "b>字志目」（1）や梁・</sub><sup>張彦遠『法書</sup>要<sub>録』所収）なども、かつて",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>たことを伝えるが、これらが単</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "録』所収）なども、かつて</sub><sup>たことを伝えるが、これらが単</sup>に<sub>書体の名称</sub><",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>のに対し、</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": ">に<sub>書体の名称</sub><sup>のに対し、</sup> <sup>『篆隷文</sup>体<",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>『篆隷文</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "><sup>のに対し、</sup> <sup>『篆隷文</sup>体<sub>』は書体ごとにその制</",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>トと、その実際を示</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "b>』は書体ごとにその制</sub><sup>トと、その実際を示</sup>す<sub>図像を具える。本書は</",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>も影響が大きく、後</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "b>図像を具える。本書は</sub><sup>も影響が大きく、後</sup>述<sub>する唐・韋懿『古今文</",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>十八体篆書碑」などは</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "b>する唐・韋懿『古今文</sub><sup>十八体篆書碑」などは</sup>後<sub>継著作と呼べるもの</s",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>内容の豊富さ、</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "ub>継著作と呼べるもの</sub><sup>内容の豊富さ、</sup> <sup>そして後</sup><s",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>そして後</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "sup>内容の豊富さ、</sup> <sup>そして後</sup><sub>世への影響の大きさ</su",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>』は雑体書の歴</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_1",
+    "ctx": "ub>世への影響の大きさ</sub><sup>』は雑体書の歴</sup>史<sub>において中核を占めるとい",
+    "reason": "无编号（†/上标符号）"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 3 个 gold 形态：13, 14, ［二〇二三・九］",
+  "asserted_complete": [
+   "1",
+   "13",
+   "14",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "［二〇二三・九］"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00052_jsmeiip_2001_0_2001_169": {
+  "zone": "A",
+  "class": "A",
+  "pages": 6,
+  "strict_ok": "1",
+  "refs_n": 1,
+  "gold_n": 1,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "bare_num",
+   "bracket"
+  ],
+  "n_occ": 102,
+  "n_accept": 2,
+  "n_drop": 100,
+  "markers": [
+   {
+    "key": "0",
+    "kind": "bare_num",
+    "raws": [
+     "0)"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_5",
+    "ctx": "$ (10) $$ (\\theta=0) $$ (11)"
+   },
+   {
+    "key": "1",
+    "kind": "bracket",
+    "raws": [
+     "[1]"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_1",
+    "ctx": "筒面における変形応答であり、灰色は、[1]をもとに本研究室で従来に求めた弾性半"
+   }
+  ],
+  "complete_keys": [
+   "0",
+   "1"
+  ],
+  "added_vs_gold": [
+   "0"
+  ],
+  "missing_vs_gold": [],
+  "gold": [
+   "[1]"
+  ],
+  "gold_keys": [
+   "1"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "}{r}\\frac{\\partial^{2}u}{\\partial\\theta\\",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{5}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "は、ゴムと比較してヤング率で 10^{5} \\sim 10^{6} 倍の硬さを",
+    "reason": "编号 5 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "ft\\{\\frac{\\partial^{2}u}{\\partial r^{2}}",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{6}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "率で 10^{5} \\sim 10^{6} 倍の硬さを持つので、これらを剛体と",
+    "reason": "编号 6 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "r}+\\frac{\\kappa}{r^{2}}\\left\\{\\frac{\\par",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "l^{2}u}{\\partial r^{2}}+\\frac{1}{r}\\frac",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "ta}+\\frac{\\partial^{2}v}{\\partial\\theta^",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "tial r}-\\frac{u}{r^{2}}\\right\\}+\\frac{\\b",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "}v}{\\partial\\theta^{2}}\\right\\}\\\\ &\\quad",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "}{r}\\frac{\\partial^{2}v^{^{\\prime}}}{\\pa",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{\\prime}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "ac{\\partial^{2}v^{^{\\prime}}}{\\partial r\\part",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "\\quad+\\frac{\\kappa^{2}-\\beta^{2}}{2(1+\\n",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "c{\\kappa^{2}-\\beta^{2}}{2(1+\\nu)}\\left\\{",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "}\\left\\{\\frac{1}{r^{2}}\\frac{\\partial u}",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "^{2}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "left\\{\\frac{\\kappa^{2}-\\beta^{2}}{2(1+\\n",
+    "reason": "编号 2 > refs 1"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "0",
+   "1"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00179_fpj_130_5_130_5_362": {
+  "zone": "A",
+  "class": "B",
+  "pages": 5,
+  "strict_ok": "0",
+  "refs_n": 23,
+  "gold_n": 32,
+  "text_confirm_cov": 0.688,
+  "garbage_blocks": 0,
+  "style": [
+   "paren_num",
+   "bare_num",
+   "latex_sup"
+  ],
+  "n_occ": 60,
+  "n_accept": 46,
+  "n_drop": 14,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "bare_num",
+    "raws": [
+     " 1)",
+     "^{1}",
+     "（1）",
+     "<sup>1）</sup>"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "中川 裕之 1) , 西原 恵利 2)"
+   },
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2}",
+     "（2）",
+     "<sup>2）</sup>"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": " $ ^{1} $，西原 惠利 $ ^{2} $ 目状構造が存在している．アクチ"
+   },
+   {
+    "key": "3",
+    "kind": "paren_num",
+    "raws": [
+     "（3）",
+     "3)",
+     "3）"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "チン繊維はその内部で束を形成している（3）．糸状仮足のアクチン繊維は，葉状仮足"
+   },
+   {
+    "key": "4",
+    "kind": "paren_num",
+    "raws": [
+     "（4）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "，葉状仮足が伸展すると考えられている（4）．葉状仮足内のアクチン重合は，低分子"
+   },
+   {
+    "key": "5",
+    "kind": "paren_num",
+    "raws": [
+     "（5）"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "質のRacの活性化によって誘導される（5）．非神経細胞では，細胞外からの刺激に"
+   },
+   {
+    "key": "6",
+    "kind": "paren_num",
+    "raws": [
+     "（6）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "され，アクチン繊維の重合が誘導される（6）．さらに Ena/VASP ファミリ"
+   },
+   {
+    "key": "10",
+    "kind": "paren_num",
+    "raws": [
+     "（10）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "合体のアクチン繊維重合能を活性化する（10）そのため，細胞膜に移行した活性化 C"
+   },
+   {
+    "key": "7",
+    "kind": "paren_num",
+    "raws": [
+     "（7）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": " によって葉状仮足の形成は誘導される（7）．しかし，成長円錐では葉状仮足の形成"
+   },
+   {
+    "key": "11",
+    "kind": "paren_num",
+    "raws": [
+     "（11）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "P が糸状仮足先端に局在しないことや（11），N-WASP ノックアウトマウスか"
+   },
+   {
+    "key": "8",
+    "kind": "paren_num",
+    "raws": [
+     "（8）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "接誘導している可能性が指摘されている（8）このようにアクチン繊維重合の制御機構"
+   },
+   {
+    "key": "12",
+    "kind": "paren_num",
+    "raws": [
+     "（12）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "維芽細胞が糸状仮足を形成することから（12），現在では N-WASP は糸状仮足"
+   },
+   {
+    "key": "13",
+    "kind": "paren_num",
+    "raws": [
+     "（13）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "の形成に必須ではないと考えられている（13）．加えて，WAVE/Scar ファミ"
+   },
+   {
+    "key": "9",
+    "kind": "paren_num",
+    "raws": [
+     "（9）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "チン繊維が網目状の構造を形成している（9）"
+   },
+   {
+    "key": "14",
+    "kind": "paren_num",
+    "raws": [
+     "（14）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "された細胞でも，糸状仮足が形成された（14）．これらの結果は，糸状仮足においてア"
+   },
+   {
+    "key": "15",
+    "kind": "paren_num",
+    "raws": [
+     "（15）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "in）ファミリー分子が示唆されている（15）．興味深いことに，非神経細胞では糸状"
+   },
+   {
+    "key": "16",
+    "kind": "paren_num",
+    "raws": [
+     "（16）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "状仮足を誘導することが報告されている（16）．したがって，糸状仮足の伸長における"
+   },
+   {
+    "key": "19,20",
+    "kind": "paren_num",
+    "raws": [
+     "（19，20）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_5",
+    "ctx": "Lasp-1 とLasp-2 である（19，20） 2. ファシン ファシンは，197"
+   },
+   {
+    "key": "20",
+    "kind": "paren_num",
+    "raws": [
+     "（20）",
+     "(20)"
+    ],
+    "n": 5,
+    "first_page": 2,
+    "first_uid": "u1_6",
+    "ctx": "端側に SH3 ドメインを持っている（20）．両者のアミノ酸配列の相同性は，LI"
+   },
+   {
+    "key": "22",
+    "kind": "paren_num",
+    "raws": [
+     "(22)",
+     "（22）"
+    ],
+    "n": 3,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "リン酸化されるセリン残基を含んでいる(22)．この残基のリン酸化は，試験管内でフ"
+   },
+   {
+    "key": "21",
+    "kind": "paren_num",
+    "raws": [
+     "（21）",
+     "(21)"
+    ],
+    "n": 3,
+    "first_page": 2,
+    "first_uid": "u1_5",
+    "ctx": "発現していることが明らかにされている（21）．哺乳類には，遺伝子が異なる 3つの"
+   },
+   {
+    "key": "18,19",
+    "kind": "paren_num",
+    "raws": [
+     "(18, 19)",
+     "（18，19）"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "ン繊維束の全体にわたって分布している(18, 19)． Lasp-1 は，ヒトのガン細胞"
+   },
+   {
+    "key": "23",
+    "kind": "paren_num",
+    "raws": [
+     "(23)"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "進されているタンパク質として同定され(23)，胃壁細胞をヒスタミンで刺激した際に"
+   },
+   {
+    "key": "2,18,20",
+    "kind": "paren_num",
+    "raws": [
+     "（2，18，20）"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_6",
+    "ctx": "した基質上で大きな成長円錐を形成する（2，18，20）．成長円錐におけるアクチン繊維結合タ"
+   },
+   {
+    "key": "18,20",
+    "kind": "paren_num",
+    "raws": [
+     "（18，20）"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_4",
+    "ctx": "全体にも分布することが報告されている（18，20）"
+   },
+   {
+    "key": "18",
+    "kind": "paren_num",
+    "raws": [
+     "(18)",
+     "（18）"
+    ],
+    "n": 3,
+    "first_page": 3,
+    "first_uid": "u2_3",
+    "ctx": "タンパク質分子で大きな違いはなかった(18)。単量体アクチン分子が仮足先端から取"
+   },
+   {
+    "key": "17",
+    "kind": "paren_num",
+    "raws": [
+     "（17）"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_6",
+    "ctx": "ン繊維の重合を誘導する構造が存在する（17）．細胞外部からの刺激によってこの構造"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "18,19",
+   "18,20",
+   "19,20",
+   "2",
+   "2,18,20",
+   "20",
+   "21",
+   "22",
+   "23",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "added_vs_gold": [
+   "18,19",
+   "18,20",
+   "2,18,20",
+   "20"
+  ],
+  "missing_vs_gold": [
+   "20,31",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28,29",
+   "30",
+   "32",
+   "33",
+   "34"
+  ],
+  "gold": [
+   "（1）",
+   "（2）",
+   "（3）",
+   "（4）",
+   "（5）",
+   "（6）",
+   "（7）",
+   "（8）",
+   "（9）",
+   "（10）",
+   "（11）",
+   "（12）",
+   "（13）",
+   "（14）",
+   "（15）",
+   "（16）",
+   "（17）",
+   "（18）",
+   "（19，20）",
+   "（21）",
+   "（22）",
+   "（23）",
+   "（24）",
+   "（25）",
+   "（26）",
+   "（27）",
+   "（28，29）",
+   "（30）",
+   "（20，31）",
+   "（32）",
+   "（33）",
+   "（34）"
+  ],
+  "gold_keys": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19,20",
+   "2",
+   "20,31",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28,29",
+   "3",
+   "30",
+   "32",
+   "33",
+   "34",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "（20，31）",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_6",
+    "ctx": "活性を持つタンパク質として報告された（20，31）．Lasp-2 も Lasp-1 と",
+    "reason": "编号 31 > refs 23"
+   },
+   {
+    "raw": "（32）",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_6",
+    "ctx": "プライシングアイソフォームとも言える（32）",
+    "reason": "编号 32 > refs 23"
+   },
+   {
+    "raw": "(24)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "化されるタンパク質としても報告された(24)．Lasp-1 の分子 N 端側には",
+    "reason": "编号 24 > refs 23"
+   },
+   {
+    "raw": "(25)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "はアクチン繊維との結合に関与している(25)．Lasp-1 においても，LIM ",
+    "reason": "编号 25 > refs 23"
+   },
+   {
+    "raw": "(26)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "クチン繊維に結合すると報告されている(26)．Lasp-1 は，細胞内で主に c",
+    "reason": "编号 26 > refs 23"
+   },
+   {
+    "raw": "(27)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "クチン繊維結合活性を持つが抑制される(27)．Lasp-1 の SH3 ドメイン",
+    "reason": "编号 27 > refs 23"
+   },
+   {
+    "raw": "(28, 29)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "パク質が結合することが報告されている(28, 29)．培養細胞において Lasp-1 は",
+    "reason": "编号 29 > refs 23"
+   },
+   {
+    "raw": "(30)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "の制御にかかわっている考えられている(30)． ## 3. Lasp-1 と L",
+    "reason": "编号 30 > refs 23"
+   },
+   {
+    "raw": "（20，31）",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "活性を持つタンパク質として報告された（20，31）．Lasp-2 も Lasp-1 と",
+    "reason": "编号 31 > refs 23"
+   },
+   {
+    "raw": "（32）",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "プライシングアイソフォームとも言える（32）",
+    "reason": "编号 32 > refs 23"
+   },
+   {
+    "raw": "(32)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_2",
+    "ctx": "プライシングアイソフォームとも言える(32).",
+    "reason": "编号 32 > refs 23"
+   },
+   {
+    "raw": "(33)",
+    "kind": "paren_num",
+    "page": 4,
+    "uid": "u3_5",
+    "ctx": "ン繊維の束を形成する (33). 葉状仮足内のファシンは、仮足先端",
+    "reason": "编号 33 > refs 23"
+   },
+   {
+    "raw": "33)",
+    "kind": "bare_num",
+    "page": 4,
+    "uid": "u3_5",
+    "ctx": "ン繊維の束を形成する (33). 葉状仮足内のファシンは、仮足先端",
+    "reason": "编号 33 > refs 23"
+   },
+   {
+    "raw": "（33）",
+    "kind": "paren_num",
+    "page": 4,
+    "uid": "u3_7",
+    "ctx": "のそろったアクチン繊維の束を形成する（33）．葉状仮足内のファシンは，仮足先端の",
+    "reason": "编号 33 > refs 23"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 10 个 gold 形态：20,31, 24, 25, 26, 27, 28,29, 30, 32 …",
+  "asserted_complete": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19,20",
+   "2",
+   "20,31",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28,29",
+   "3",
+   "30",
+   "32",
+   "33",
+   "34",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00099_japannctam_66_0_66_157": {
+  "zone": "A",
+  "class": "A",
+  "pages": 2,
+  "strict_ok": "1",
+  "refs_n": 2,
+  "gold_n": 2,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "html_sup"
+  ],
+  "n_occ": 2,
+  "n_accept": 2,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>1)</sup>"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "べる異常診断法が広く用いられている <sup>1)</sup>．また，この方法では表面近傍の亀裂や"
+   },
+   {
+    "key": "2",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>2)</sup>"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_10",
+    "ctx": "スが干渉した波の特徴を評価している <sup>2)</sup>．提案手法ではパルス同士が干渉するた"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [],
+  "gold": [
+   "<sup>1)</sup>",
+   "<sup>2)</sup>"
+  ],
+  "gold_keys": [
+   "1",
+   "2"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "2"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00340_ieejeiss_123_3_123_3_623": {
+  "zone": "B",
+  "class": "A",
+  "pages": 2,
+  "strict_ok": "0",
+  "refs_n": 3,
+  "gold_n": 2,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "bracket"
+  ],
+  "n_occ": 8,
+  "n_accept": 3,
+  "n_drop": 5,
+  "markers": [
+   {
+    "key": "2",
+    "kind": "bracket",
+    "raws": [
+     "[2]"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_11",
+    "ctx": "sed by Hara et al.[2]. By controlling t"
+   },
+   {
+    "key": "1",
+    "kind": "bracket",
+    "raws": [
+     "[1]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "ootstrap circuits [1] and Hara et al pr"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [],
+  "gold": [
+   "[1]",
+   "[2]"
+  ],
+  "gold_keys": [
+   "1",
+   "2"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "(1)",
+    "kind": "paren_num",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": "dots,N\\} $. In Eq.(1), P and Q denote t",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": " 4)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": " ( (i = 1, \\ldots, 4) and (j = 1, 2, \\",
+    "reason": "编号 4 > refs 3"
+   },
+   {
+    "raw": "^{k}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "ulses \\Phi_{4,j}^{k} ( k = 1, \\ldots",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{k}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": " M ) for S_{4,j}^{k} are set to",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "(1)",
+    "kind": "paren_num",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": "rameters P and Q. (1)",
+    "reason": "落在行首 → 列举编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "2"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00124_jsmermd_2016_0_2016_2A2-03a5": {
+  "zone": "A",
+  "class": "A",
+  "pages": 4,
+  "strict_ok": "1",
+  "refs_n": 2,
+  "gold_n": 2,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "bracket"
+  ],
+  "n_occ": 2,
+  "n_accept": 2,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "bracket",
+    "raws": [
+     "[1]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "能障害を持つ子供は全国に約七千人いる[1]．自立した移動は日常生活に不可欠であ"
+   },
+   {
+    "key": "2",
+    "kind": "bracket",
+    "raws": [
+     "[2]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "可能とすることを目的とした研究がある[2]．子供用のものにハートステップがあり"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [],
+  "gold": [
+   "[1]",
+   "[2]"
+  ],
+  "gold_keys": [
+   "1",
+   "2"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "2"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00539_cookeryscience1995_38_3_38_221": {
+  "zone": "A",
+  "class": "B",
+  "pages": 5,
+  "strict_ok": "0",
+  "refs_n": 39,
+  "gold_n": 19,
+  "text_confirm_cov": 0.737,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup",
+   "bare_num"
+  ],
+  "n_occ": 28,
+  "n_accept": 28,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "4",
+    "kind": "bare_num",
+    "raws": [
+     "4)",
+     "^{4)}"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "パク質との関係が盛んに研究されており4)、その結果から、グリシニンおよびコン"
+   },
+   {
+    "key": "1,2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1)2)}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "代）の研究の全般的な内容について ^{1)2)} は省略し，大豆タンパク質（11Sグ"
+   },
+   {
+    "key": "13",
+    "kind": "latex_sup",
+    "raws": [
+     "^{13)}"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_7",
+    "ctx": "ンパク質のゲル化に関するレビュー ^{13)} にもあるように，鎖状ストランド（s"
+   },
+   {
+    "key": "10,12",
+    "kind": "latex_sup",
+    "raws": [
+     "^{10)\\sim 12)}",
+     "^{10) \\sim 12)}"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_2",
+    "ctx": "相違点が明らかになってきているので$^{10)\\sim 12)}$、その要点を以下に述べる。そら豆レ"
+   },
+   {
+    "key": "7,9",
+    "kind": "latex_sup",
+    "raws": [
+     "^{7)~9)}"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_6",
+    "ctx": "が形成されることが報告されている ^{7)~9)} 。大豆タンパク質全体のゲル化現象の"
+   },
+   {
+    "key": "5",
+    "kind": "latex_sup",
+    "raws": [
+     "^{5)}"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_4",
+    "ctx": "なる挙動を示すことが知られている ^{5)}^{6)} 。そのような性質の異なる"
+   },
+   {
+    "key": "6",
+    "kind": "latex_sup",
+    "raws": [
+     "^{6)}"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_4",
+    "ctx": "示すことが知られている ^{5)}^{6)} 。そのような性質の異なるサブユニッ"
+   },
+   {
+    "key": "19",
+    "kind": "latex_sup",
+    "raws": [
+     "^{19}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "ている。Hermanssonら $ ^{19} $～ $ ^{21} $は，β-ラ"
+   },
+   {
+    "key": "21",
+    "kind": "latex_sup",
+    "raws": [
+     "^{21}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "sonら $ ^{19} $～ $ ^{21} $は，β-ラクトグロプリンの加熱ゲ"
+   },
+   {
+    "key": "17",
+    "kind": "latex_sup",
+    "raws": [
+     "^{17}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_8",
+    "ctx": "ている。1981年，Clark $ ^{17} $ および Hermansson "
+   },
+   {
+    "key": "31",
+    "kind": "bare_num",
+    "raws": [
+     "31)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "_3$の含量が関係することが示された31)。再構成法により単一サブユニットから"
+   },
+   {
+    "key": "16",
+    "kind": "bare_num",
+    "raws": [
+     "16)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_6",
+    "ctx": "明されるようになってきた13)15)16)。そして、最近では、ゲルの物性に関わ"
+   },
+   {
+    "key": "18",
+    "kind": "latex_sup",
+    "raws": [
+     "^{18}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_8",
+    "ctx": " および Hermansson $ ^{18} $ により，タンパク質ゲルの微細構"
+   },
+   {
+    "key": "32",
+    "kind": "bare_num",
+    "raws": [
+     "32)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "$A_3$との相関性が指摘されている32)。さらに、この再構成11Sグロブリン"
+   },
+   {
+    "key": "22",
+    "kind": "latex_sup",
+    "raws": [
+     "^{22}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "細構造への影響が調べられている $ ^{22} $～ $ ^{24} $。Foeg"
+   },
+   {
+    "key": "24",
+    "kind": "latex_sup",
+    "raws": [
+     "^{24}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "れている $ ^{22} $～ $ ^{24} $。Foegedingら $ ^{"
+   },
+   {
+    "key": "25",
+    "kind": "latex_sup",
+    "raws": [
+     "^{25}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "4} $。Foegedingら $ ^{25} $は，食品加工用に使われている乳清"
+   },
+   {
+    "key": "26",
+    "kind": "latex_sup",
+    "raws": [
+     "^{26}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "を変える試みを行った。Doiら $ ^{26} $は，オボアルブミンの加熱ゲルにつ"
+   },
+   {
+    "key": "33",
+    "kind": "bare_num",
+    "raws": [
+     "33)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "る例としてグリシニンの加熱ゲルの結果33)を表1に示した。レグミンにおいても同"
+   },
+   {
+    "key": "14",
+    "kind": "latex_sup",
+    "raws": [
+     "^{14}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_3",
+    "ctx": "れたアイデアとして提示されている ^{14} 。すなわち，Molecular o"
+   },
+   {
+    "key": "34",
+    "kind": "bare_num",
+    "raws": [
+     "34)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "いても同様な相関性が見いだされている34)。なお、ゲルの物性（およびゲル構造）"
+   },
+   {
+    "key": "27",
+    "kind": "latex_sup",
+    "raws": [
+     "^{27}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "。この他に，加熱温度と加熱時間 $ ^{27} $（ $ ^{28} $），脂肪酸"
+   },
+   {
+    "key": "28",
+    "kind": "latex_sup",
+    "raws": [
+     "^{28}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": "加熱時間 $ ^{27} $（ $ ^{28} $），脂肪酸 $ ^{29} $，"
+   },
+   {
+    "key": "35",
+    "kind": "bare_num",
+    "raws": [
+     "35)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "結合力の役割が見いだされている16)35)。"
+   },
+   {
+    "key": "29",
+    "kind": "latex_sup",
+    "raws": [
+     "^{29}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": " $ ^{28} $），脂肪酸 $ ^{29} $，還元剤DTT $ ^{30} "
+   },
+   {
+    "key": "30",
+    "kind": "latex_sup",
+    "raws": [
+     "^{30}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_10",
+    "ctx": " ^{29} $，還元剤DTT $ ^{30} $によるゲル微細構造の変化について"
+   }
+  ],
+  "complete_keys": [
+   "1,2",
+   "10,12",
+   "13",
+   "14",
+   "16",
+   "17",
+   "18",
+   "19",
+   "21",
+   "22",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "4",
+   "5",
+   "6",
+   "7,9"
+  ],
+  "added_vs_gold": [
+   "16",
+   "19",
+   "21",
+   "22",
+   "24",
+   "27",
+   "28",
+   "29",
+   "30",
+   "35",
+   "5",
+   "6"
+  ],
+  "missing_vs_gold": [
+   "19,21",
+   "22,24",
+   "3",
+   "39,40",
+   "5,6"
+  ],
+  "gold": [
+   "^{1)2)}",
+   "^{3)}",
+   "^{4)}",
+   "^{5)}^{6)}",
+   "^{7)~9)}",
+   "^{10)~12)}",
+   "^{13)}",
+   "^{14)}",
+   "^{17)}",
+   "^{18)}",
+   "^{19)}~^{21)}",
+   "^{22)}~^{24)}",
+   "^{25)}",
+   "^{26)}",
+   "^{31)}",
+   "^{32)}",
+   "^{33)}",
+   "^{34)}",
+   "^{39)40)}"
+  ],
+  "gold_keys": [
+   "1,2",
+   "10,12",
+   "13",
+   "14",
+   "17",
+   "18",
+   "19,21",
+   "22,24",
+   "25",
+   "26",
+   "3",
+   "31",
+   "32",
+   "33",
+   "34",
+   "39,40",
+   "4",
+   "5,6",
+   "7,9"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "文本未确证 5 个 gold 形态：19,21, 22,24, 3, 39,40, 5,6",
+  "asserted_complete": [
+   "1,2",
+   "10,12",
+   "13",
+   "14",
+   "17",
+   "18",
+   "19,21",
+   "22,24",
+   "25",
+   "26",
+   "3",
+   "31",
+   "32",
+   "33",
+   "34",
+   "39,40",
+   "4",
+   "5,6",
+   "7,9"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00173_jjscc_58_2_58_87": {
+  "zone": "A",
+  "class": "B",
+  "pages": 5,
+  "strict_ok": "1",
+  "refs_n": 11,
+  "gold_n": 12,
+  "text_confirm_cov": 0.636,
+  "garbage_blocks": 0,
+  "style": [
+   "bare_num"
+  ],
+  "n_occ": 26,
+  "n_accept": 19,
+  "n_drop": 7,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "bare_num",
+    "raws": [
+     "1)",
+     " 1)"
+    ],
+    "n": 5,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "神原 雅巳1) 野田 大孝1,2) 増田 一吉2)"
+   },
+   {
+    "key": "1,2",
+    "kind": "bare_num",
+    "raws": [
+     "1,2)"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "神原 雅巳1) 野田 大孝1,2) 増田 一吉2) 由谷 親夫2) 社"
+   },
+   {
+    "key": "2",
+    "kind": "bare_num",
+    "raws": [
+     "2)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "1) 野田 大孝1,2) 増田 一吉2) 由谷 親夫2) 社会医療法人中央会"
+   },
+   {
+    "key": "3,5",
+    "kind": "bare_num",
+    "raws": [
+     "3,5）",
+     "3,5)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "tene（Am80）治療にかかわらず3,5），再発性APLを経験し，脳脊髄液中の"
+   },
+   {
+    "key": "3",
+    "kind": "bare_num",
+    "raws": [
+     "3)",
+     " 3)",
+     "3）"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_11",
+    "ctx": "目の完全寛解に達し，種々の地固め療法3)を行ったが，729 病日目に再発した"
+   },
+   {
+    "key": "4",
+    "kind": "bare_num",
+    "raws": [
+     "4)"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "発例が 1～5% 存在するとされ2～4)．特に中枢神経系では 5.3% や "
+   },
+   {
+    "key": "5",
+    "kind": "bare_num",
+    "raws": [
+     "5)"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": ".3% や 7.6% といわれている5)． 今回われわれは，ATRA と他の"
+   },
+   {
+    "key": "2,3",
+    "kind": "bare_num",
+    "raws": [
+     " 2，3）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_9",
+    "ctx": "が脳脊髄液中にみられた（Photo. 2，3）．同日施行された骨髄検査の結果はTa"
+   },
+   {
+    "key": "6",
+    "kind": "bare_num",
+    "raws": [
+     "6）"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_7",
+    "ctx": "様の治療抵抗性を獲得したと考えられる6）．初発と再発時ではAPL細胞内の顆粒"
+   },
+   {
+    "key": "5,7,8",
+    "kind": "bare_num",
+    "raws": [
+     "5,7,8）"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_7",
+    "ctx": "種を起こしうる文献的リスクファクター5,7,8）として以下のものを有していた"
+   },
+   {
+    "key": "3,7,9,10",
+    "kind": "bare_num",
+    "raws": [
+     "3,7,9,10)"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_3",
+    "ctx": "抜け、髄膜腔に入っていた可能性が高い3,7,9,10)。"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "1,2",
+   "2",
+   "2,3",
+   "3",
+   "3,5",
+   "3,7,9,10",
+   "4",
+   "5",
+   "5,7,8",
+   "6"
+  ],
+  "added_vs_gold": [
+   "1,2",
+   "2",
+   "2,3",
+   "4"
+  ],
+  "missing_vs_gold": [
+   "2,4",
+   "7",
+   "⑪",
+   "⑵"
+  ],
+  "gold": [
+   "^{1)}",
+   "^{2～4)}",
+   "^{5)}",
+   "^{3)}",
+   "^{3,5)}",
+   "^{5,7,8)}",
+   "^{3,7,9,10)}",
+   "^{6)}",
+   "^{7)}",
+   "^{(1)}",
+   "^{⑵}",
+   "^{⑪}"
+  ],
+  "gold_keys": [
+   "1",
+   "2,4",
+   "3",
+   "3,5",
+   "3,7,9,10",
+   "5",
+   "5,7,8",
+   "6",
+   "7",
+   "⑪",
+   "⑵"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "17)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "PL) は遺伝子相互転座 t(15;17) (q22;q21) による PML",
+    "reason": "编号 17 > refs 11"
+   },
+   {
+    "raw": "21)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "転座 t(15;17) (q22;q21) による PML-RARα (pro",
+    "reason": "编号 21 > refs 11"
+   },
+   {
+    "raw": "80）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "認め，tamibarotene（Am80）治療にかかわらず3,5），再発性AP",
+    "reason": "编号 80 > refs 11"
+   },
+   {
+    "raw": "80)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_6",
+    "ctx": "め，tamibarotene (Am80) 治療にかかわらず3,5)，再発性 ",
+    "reason": "编号 80 > refs 11"
+   },
+   {
+    "raw": "80)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "療法 (ATO) や維持療法 (Am80) 中に再度，痙攣発作を認めたが，末梢",
+    "reason": "编号 80 > refs 11"
+   },
+   {
+    "raw": "17）",
+    "kind": "bare_num",
+    "page": 4,
+    "uid": "u3_7",
+    "ctx": "る CD56 を発現し，（t 11；17）型染色体異常をもつAPLと同様の治療",
+    "reason": "编号 17 > refs 11"
+   },
+   {
+    "raw": " 2）",
+    "kind": "bare_num",
+    "page": 4,
+    "uid": "u3_4",
+    "ctx": "の所見はほぼ同様であった（Table 2）．核小体の数においては，有意差は認め",
+    "reason": "紧跟 図/表/式 编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 4 个 gold 形态：2,4, 7, ⑪, ⑵",
+  "asserted_complete": [
+   "1",
+   "2,4",
+   "3",
+   "3,5",
+   "3,7,9,10",
+   "5",
+   "5,7,8",
+   "6",
+   "7",
+   "⑪",
+   "⑵"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00621_ijat_15_5_15_581": {
+  "zone": "A",
+  "class": "A",
+  "pages": 9,
+  "strict_ok": "0",
+  "refs_n": 21,
+  "gold_n": 12,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "bracket",
+   "paren_num",
+   "bare_num"
+  ],
+  "n_occ": 79,
+  "n_accept": 43,
+  "n_drop": 36,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "bracket",
+    "raws": [
+     "[1]",
+     "^{-1}",
+     "1)"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "ot, was developed [1]. During that peri"
+   },
+   {
+    "key": "2",
+    "kind": "bracket",
+    "raws": [
+     "[2]",
+     "2)",
+     "(2)",
+     "^{2}"
+    ],
+    "n": 7,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "is time-consuming [2]. To date, most in"
+   },
+   {
+    "key": "3",
+    "kind": "bracket",
+    "raws": [
+     "[3]",
+     "3)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "ctor of the robot [3]. The factors caus"
+   },
+   {
+    "key": "4,5",
+    "kind": "bracket",
+    "raws": [
+     "[4, 5]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "d link deflection [4, 5]. Generally, kinem"
+   },
+   {
+    "key": "6,8",
+    "kind": "bracket",
+    "raws": [
+     "[6–8]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "berg (D-H) method [6–8]. The product of e"
+   },
+   {
+    "key": "9,11",
+    "kind": "bracket",
+    "raws": [
+     "[9–11]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "del are redundant [9–11]. The POE formula "
+   },
+   {
+    "key": "11",
+    "kind": "bracket",
+    "raws": [
+     "[11]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "s, and minimality [11]. However, the per"
+   },
+   {
+    "key": "12,13",
+    "kind": "bracket",
+    "raws": [
+     "[12, 13]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "have been modeled [12, 13], but these studie"
+   },
+   {
+    "key": "13,17",
+    "kind": "bracket",
+    "raws": [
+     "[13–17]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "g neural networks [13–17]. However, it is d"
+   },
+   {
+    "key": "7",
+    "kind": "paren_num",
+    "raws": [
+     "(7)",
+     "7)"
+    ],
+    "n": 3,
+    "first_page": 2,
+    "first_uid": "u1_17",
+    "ctx": "\\quad \\dots \\quad (7) $$ The branching "
+   },
+   {
+    "key": "5",
+    "kind": "paren_num",
+    "raws": [
+     "(5)",
+     "5)"
+    ],
+    "n": 3,
+    "first_page": 2,
+    "first_uid": "u1_12",
+    "ctx": "\\quad \\dots \\quad (5) $$ where \\bar{y"
+   },
+   {
+    "key": "4",
+    "kind": "paren_num",
+    "raws": [
+     "(4)",
+     "4)"
+    ],
+    "n": 3,
+    "first_page": 2,
+    "first_uid": "u1_7",
+    "ctx": "\\quad \\dots \\quad (4) $$ A decision tre"
+   },
+   {
+    "key": "6",
+    "kind": "bare_num",
+    "raws": [
+     "6)"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_12",
+    "ctx": " is given by Eq. (6)."
+   },
+   {
+    "key": "18",
+    "kind": "bracket",
+    "raws": [
+     "[18]"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_7",
+    "ctx": "semble learning [18] . In ensemble lea"
+   },
+   {
+    "key": "19,20",
+    "kind": "bracket",
+    "raws": [
+     "[19, 20]"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_7",
+    "ctx": "suitable output [19, 20] ."
+   },
+   {
+    "key": "21",
+    "kind": "bracket",
+    "raws": [
+     "[21]"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_10",
+    "ctx": "ructed as follows [21]. The explained va"
+   },
+   {
+    "key": "8",
+    "kind": "bare_num",
+    "raws": [
+     "8)"
+    ],
+    "n": 4,
+    "first_page": 4,
+    "first_uid": "u3_9",
+    "ctx": " is given by Eq. (8)."
+   },
+   {
+    "key": "9",
+    "kind": "bare_num",
+    "raws": [
+     "9)"
+    ],
+    "n": 2,
+    "first_page": 6,
+    "first_uid": "u5_8",
+    "ctx": " is given by Eq. (9)."
+   },
+   {
+    "key": "10",
+    "kind": "paren_num",
+    "raws": [
+     "(10)",
+     "10)"
+    ],
+    "n": 3,
+    "first_page": 6,
+    "first_uid": "u5_11",
+    "ctx": "\\quad \\dots \\quad (10) $$ where Err is t"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "10",
+   "11",
+   "12,13",
+   "13,17",
+   "18",
+   "19,20",
+   "2",
+   "21",
+   "3",
+   "4",
+   "4,5",
+   "5",
+   "6",
+   "6,8",
+   "7",
+   "8",
+   "9",
+   "9,11"
+  ],
+  "added_vs_gold": [
+   "10",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "missing_vs_gold": [],
+  "gold": [
+   "[1]",
+   "[2]",
+   "[3]",
+   "[4, 5]",
+   "[6–8]",
+   "[9–11]",
+   "[11]",
+   "[12, 13]",
+   "[13–17]",
+   "[18]",
+   "[19, 20]",
+   "[21]"
+  ],
+  "gold_keys": [
+   "1",
+   "11",
+   "12,13",
+   "13,17",
+   "18",
+   "19,20",
+   "2",
+   "21",
+   "3",
+   "4,5",
+   "6,8",
+   "9,11"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "Daiki Kato ^{*} , \\dagger , Ken",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "Kenya Yoshitsugu ^{*} , Naoki Maeda ^{",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "*} , Naoki Maeda ^{*} , Toshiki Hirogak",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "Toshiki Hirogaki ^{*} , Eiichi Aoyama ",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": " , Eiichi Aoyama ^{*} , and Kenichi Tak",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{**}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "enichi Takahashi ^{**} *Doshisha Univers",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\dagger}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_4",
+    "ctx": "o 610-0394, Japan ^{\\dagger} Corresponding aut",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(2)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_15",
+    "ctx": "m is given by Eq. (2).",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "^{\\prime}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "theta_{\\mathrm{r}}^{\\prime}, \\theta_{\\mathrm{",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\prime}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "theta_{\\mathrm{p}}^{\\prime}, \\theta_{\\mathrm{",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "(6)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_12",
+    "ctx": "y is given by Eq. (6).",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "^{\\prime}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "theta_{\\mathrm{y}}^{\\prime}) , and the postur",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "(4)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "r is given by Eq. (4). (3)",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "(3)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "given by Eq. (4). (3)",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(1)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_11",
+    "ctx": "r is given by Eq. (1).",
+    "reason": "紧跟 図/表/式 编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "10",
+   "11",
+   "12,13",
+   "13,17",
+   "18",
+   "19,20",
+   "2",
+   "21",
+   "3",
+   "4",
+   "4,5",
+   "5",
+   "6",
+   "6,8",
+   "7",
+   "8",
+   "9",
+   "9,11"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00185_circj_79_9_79_CJ-15-0811": {
+  "zone": "A",
+  "class": "B",
+  "pages": 2,
+  "strict_ok": "1",
+  "refs_n": 12,
+  "gold_n": 10,
+  "text_confirm_cov": 0.5,
+  "garbage_blocks": 0,
+  "style": [
+   "uni_sup"
+  ],
+  "n_occ": 8,
+  "n_accept": 8,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "4",
+    "kind": "uni_sup",
+    "raws": [
+     "⁴"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "esolution of IVUS.⁴ Recent studies sh"
+   },
+   {
+    "key": "5,6",
+    "kind": "uni_sup",
+    "raws": [
+     "⁵,⁶"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "predictors of PMI.⁵,⁶ Although IVUS and"
+   },
+   {
+    "key": "1,2",
+    "kind": "uni_sup",
+    "raws": [
+     "¹,²"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "h the risk of PMI.¹,² However, IVUS has"
+   },
+   {
+    "key": "7",
+    "kind": "uni_sup",
+    "raws": [
+     "⁷"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": " be complementary.⁷ Article p 1944"
+   },
+   {
+    "key": "3",
+    "kind": "uni_sup",
+    "raws": [
+     "³"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "olution of 250 μm,³ whereas OCT is a "
+   }
+  ],
+  "complete_keys": [
+   "1,2",
+   "3",
+   "4",
+   "5,6",
+   "7"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [
+   "10",
+   "11",
+   "12",
+   "8",
+   "9"
+  ],
+  "gold": [
+   "¹,²",
+   "³",
+   "⁴",
+   "⁵,⁶",
+   "⁷",
+   "⁸",
+   "⁹",
+   "¹⁰",
+   "¹¹",
+   "¹²"
+  ],
+  "gold_keys": [
+   "1,2",
+   "10",
+   "11",
+   "12",
+   "3",
+   "4",
+   "5,6",
+   "7",
+   "8",
+   "9"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "文本未确证 5 个 gold 形态：10, 11, 12, 8, 9",
+  "asserted_complete": [
+   "1,2",
+   "10",
+   "11",
+   "12",
+   "3",
+   "4",
+   "5,6",
+   "7",
+   "8",
+   "9"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00813_fstr_13_4_13_4_418": {
+  "zone": "A",
+  "class": "B",
+  "pages": 4,
+  "strict_ok": "0",
+  "refs_n": 6,
+  "gold_n": 15,
+  "text_confirm_cov": 0.0,
+  "garbage_blocks": 4,
+  "style": [
+   "latex_sup"
+  ],
+  "n_occ": 25,
+  "n_accept": 8,
+  "n_drop": 17,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1}"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "Anuradha BHADRA $ ^{1} $, Yuko OOTAKE $ "
+   },
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2}",
+     "^{2*}"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": " $, Yuko OOTAKE $ ^{2} $, Tomoko YAMAGUC"
+   },
+   {
+    "key": "2,3",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2,3}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "itoshi TAKAMURA $ ^{2,3} $ and Teruyoshi M"
+   },
+   {
+    "key": "3",
+    "kind": "latex_sup",
+    "raws": [
+     "^{3}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "30-8506, Japan $ ^{3} $ KYOUSEI Science"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2",
+   "2,3",
+   "3"
+  ],
+  "added_vs_gold": [
+   "1",
+   "2",
+   "2,3",
+   "3"
+  ],
+  "missing_vs_gold": [
+   "(bhadraetal.,2004)",
+   "(chenetal.,1995)",
+   "(katayamaetal.,2003)",
+   "(khanumetal.,1999)",
+   "(mansuretal.,2002)",
+   "(ohtaetal.,1997)",
+   "(okadaandokada,2000)",
+   "(parketal.,2001)",
+   "(sakakibaraetal.,2002)",
+   "(srinivasetal.,1992)",
+   "(suetsunaandosajima,1986)",
+   "(wayneretal.,1987)",
+   "(xueetal.,1998)",
+   "(yamaguchietal.,1998)",
+   "6,197"
+  ],
+  "gold": [
+   "(Khanum et al., 1999)",
+   "(Mansur et al., 2002)",
+   "(Bhadra et al., 2004)",
+   "(Yamaguchi et al., 1998)",
+   "(Sakakibara et al., 2002)",
+   "(Srinivas et al., 1992)",
+   "(Chen et al., 1995)",
+   "(Park et al., 2001)",
+   "(Suetsuna and Osajima, 1986)",
+   "(Ohta et al., 1997)",
+   "(Katayama et al., 2003)",
+   "(Okada and Okada, 2000)",
+   "(Wayner et al., 1987)",
+   "(Xue et al., 1998)",
+   "Bradford (1976)"
+  ],
+  "gold_keys": [
+   "(bhadraetal.,2004)",
+   "(chenetal.,1995)",
+   "(katayamaetal.,2003)",
+   "(khanumetal.,1999)",
+   "(mansuretal.,2002)",
+   "(ohtaetal.,1997)",
+   "(okadaandokada,2000)",
+   "(parketal.,2001)",
+   "(sakakibaraetal.,2002)",
+   "(srinivasetal.,1992)",
+   "(suetsunaandosajima,1986)",
+   "(wayneretal.,1987)",
+   "(xueetal.,1998)",
+   "(yamaguchietal.,1998)",
+   "6,197"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "<sup>\u0003</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_9",
+    "ctx": "d from Nacalai+.* <sup>\u0003</sup>Tesque Inc. (Kyoto",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>\u0003 \u0003</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_9",
+    "ctx": "dinopropane), , , <sup>\u0003 \u0003</sup>dihydrochloride (A",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{\\circ}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_13",
+    "ctx": "$ for 5min at $ 4^{\\circ} $C, the supernata",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>-</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "emperature and, \u0004 <sup>-</sup>was centrifuged at",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>-</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_10",
+    "ctx": " at , g for,1 *** <sup>-</sup>min at C. The supe",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>TM</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_9",
+    "ctx": " Aldrich Chemical <sup>TM</sup>Co. (Milwaukee, WI",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>\u0003</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": " (DPPH)-HPLC+ + , <sup>\u0003</sup>method (Yamaguchi ",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>\u0003</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "ineet al., +332 , <sup>\u0003</sup>( -dG) oxidation m",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "976)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "hod of Bradford (1976).",
+    "reason": "编号 976 > refs 6"
+   },
+   {
+    "raw": "<sup>\u0003</sup>",
+    "kind": "html_sup",
+    "page": 2,
+    "uid": "u1_9",
+    "ctx": "ng -dG oxidation, <sup>\u0003</sup>Suppression of -hy",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>\u0003</sup>",
+    "kind": "html_sup",
+    "page": 2,
+    "uid": "u1_9",
+    "ctx": "t al. ,**, /** +m <sup>\u0003</sup>-dG solution was m",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>-</sup>",
+    "kind": "html_sup",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "at room tempera-/ <sup>-</sup>ture ( C). DPPH ra",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "976)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_11",
+    "ctx": "hod of Bradford (1976).",
+    "reason": "编号 976 > refs 6"
+   },
+   {
+    "raw": "<sup>\u0003</sup>",
+    "kind": "html_sup",
+    "page": 2,
+    "uid": "u1_7",
+    "ctx": "-+0 / +** +*32 *m <sup>\u0003</sup>mol Trolox eq./ g ",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>-</sup>",
+    "kind": "html_sup",
+    "page": 2,
+    "uid": "u1_9",
+    "ctx": "f mM AAPH solu-/* <sup>-</sup>tion ( L). The rea",
+    "reason": "无编号（†/上标符号）"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 15 个 gold 形态：(bhadraetal.,2004), (chenetal.,1995), (katayamaetal.,2003), (khanumetal.,1999), (mansuretal.,2002), (ohtaetal.,1997), (okadaandokada,2000), (parketal.,2001) …",
+  "asserted_complete": [
+   "(bhadraetal.,2004)",
+   "(chenetal.,1995)",
+   "(katayamaetal.,2003)",
+   "(khanumetal.,1999)",
+   "(mansuretal.,2002)",
+   "(ohtaetal.,1997)",
+   "(okadaandokada,2000)",
+   "(parketal.,2001)",
+   "(sakakibaraetal.,2002)",
+   "(srinivasetal.,1992)",
+   "(suetsunaandosajima,1986)",
+   "(wayneretal.,1987)",
+   "(xueetal.,1998)",
+   "(yamaguchietal.,1998)",
+   "6,197"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00222_ajg_2018s_0_2018s_000028": {
+  "zone": "A",
+  "class": "B",
+  "pages": 1,
+  "strict_ok": "1",
+  "refs_n": 0,
+  "gold_n": 1,
+  "text_confirm_cov": 0.0,
+  "garbage_blocks": 0,
+  "style": [
+   "bare_num"
+  ],
+  "n_occ": 3,
+  "n_accept": 3,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "48",
+    "kind": "bare_num",
+    "raws": [
+     " 48）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "災対策の強化に関わり，1973（昭和 48）年に「活動火山対策特別措置法」が施行"
+   },
+   {
+    "key": "25",
+    "kind": "bare_num",
+    "raws": [
+     "25）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "】「災害危険区域」は，1950（昭和25）年に公布された建築基準法第39条の規"
+   },
+   {
+    "key": "27",
+    "kind": "bare_num",
+    "raws": [
+     "27）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "一部を改正する法律」が2015（平成27）年12月10日施行されてきた。これに"
+   }
+  ],
+  "complete_keys": [
+   "25",
+   "27",
+   "48"
+  ],
+  "added_vs_gold": [
+   "25",
+   "27",
+   "48"
+  ],
+  "missing_vs_gold": [
+   "（えびの市hp）"
+  ],
+  "gold": [
+   "（えびの市HP）"
+  ],
+  "gold_keys": [
+   "（えびの市hp）"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "文本未确证 1 个 gold 形态：（えびの市hp）",
+  "asserted_complete": [
+   "（えびの市hp）"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01045_cookeryscience_43_2_43_57": {
+  "zone": "B",
+  "class": "B",
+  "pages": 7,
+  "strict_ok": "0",
+  "refs_n": 38,
+  "gold_n": 11,
+  "text_confirm_cov": 0.636,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup",
+   "html_sup",
+   "bare_num"
+  ],
+  "n_occ": 28,
+  "n_accept": 22,
+  "n_drop": 6,
+  "markers": [
+   {
+    "key": "7",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>\u0018―7）</sup>"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "は，調理科学会誌会に投稿した研究課題<sup>\u0018―7）</sup>以外にも，パッケージデザインの色やテ"
+   },
+   {
+    "key": "0,8",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>8―\u00180）</sup>"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "果を与えるかなど視覚情報に関わる研究<sup>8―\u00180）</sup>を行っています。いずれの研究も遂行す"
+   },
+   {
+    "key": "5",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>\u00185）</sup>",
+     "5）"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_11",
+    "ctx": "正反射光が「つや」を生むとし，高宮ら<sup>\u00185）</sup>は，食品の「つや」には，両眼対比光沢"
+   },
+   {
+    "key": "1,7",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1-7}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_9",
+    "ctx": "理科学会誌会に投稿した研究課題 $ ^{1-7} $以外にも、パッケージデザインの色"
+   },
+   {
+    "key": "8,10",
+    "kind": "latex_sup",
+    "raws": [
+     "^{8-10}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_9",
+    "ctx": "えるかなど視覚情報に関わる研究 $ ^{8-10} $を行っています。いずれの研究も遂"
+   },
+   {
+    "key": "6",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>6）</sup>"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "デル系を化工でんぷんにも応用しました<sup>6）</sup>。化工澱粉<sup>\u00186―\u00180）</"
+   },
+   {
+    "key": "0,6",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>\u00186―\u00180）</sup>"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "<sup>6）</sup>。化工澱粉<sup>\u00186―\u00180）</sup>は，でんぷん分子を切断したり，粒構造"
+   },
+   {
+    "key": "1",
+    "kind": "bare_num",
+    "raws": [
+     "1)",
+     "^{1}"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_3",
+    "ctx": "カラーパレットを用いることにしました1)。当時はプリンターの性能がそれほど高"
+   },
+   {
+    "key": "3",
+    "kind": "bare_num",
+    "raws": [
+     "3)",
+     "^{3}"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_3",
+    "ctx": "次に紹介させていただく椀盛の色彩分析3)へと発展していきました。"
+   },
+   {
+    "key": "25",
+    "kind": "latex_sup",
+    "raws": [
+     "^{25}"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_9",
+    "ctx": "生産量，消費量の多い飲料である $ ^{25} $ことから，すでにビールの成分とお"
+   },
+   {
+    "key": "26,30",
+    "kind": "latex_sup",
+    "raws": [
+     "^{26-30}"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_9",
+    "ctx": "ては数多くの研究が成されており $ ^{26-30} $，今さら，成分とおいしさについて"
+   },
+   {
+    "key": "31,34",
+    "kind": "latex_sup",
+    "raws": [
+     "^{31-34}"
+    ],
+    "n": 2,
+    "first_page": 4,
+    "first_uid": "u3_9",
+    "ctx": "のおいしさに深く関わっています $ ^{31-34} $。そこで，他の人がやっていない研"
+   },
+   {
+    "key": "36",
+    "kind": "latex_sup",
+    "raws": [
+     "^{36)}",
+     "^{36}"
+    ],
+    "n": 2,
+    "first_page": 5,
+    "first_uid": "u4_2",
+    "ctx": "徐々に新生されるためとされています$^{36)}$。空気を気泡核とした小さな気泡の場"
+   },
+   {
+    "key": "37",
+    "kind": "latex_sup",
+    "raws": [
+     "^{37)}",
+     "^{37}"
+    ],
+    "n": 2,
+    "first_page": 5,
+    "first_uid": "u4_2",
+    "ctx": "は、不均化により破壊が促進されます$^{37)}$。濡れ性が大きな（親水性が強い）場"
+   },
+   {
+    "key": "7,9",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>\u00187―\u00189）</sup>"
+    ],
+    "n": 1,
+    "first_page": 6,
+    "first_uid": "u5_7",
+    "ctx": "を用いた研究が一般的となっていますが<sup>\u00187―\u00189）</sup>，これは常に同一色を評価することが可"
+   }
+  ],
+  "complete_keys": [
+   "0,6",
+   "0,8",
+   "1",
+   "1,7",
+   "25",
+   "26,30",
+   "3",
+   "31,34",
+   "36",
+   "37",
+   "5",
+   "6",
+   "7",
+   "7,9",
+   "8,10"
+  ],
+  "added_vs_gold": [
+   "0,6",
+   "0,8",
+   "1",
+   "3",
+   "5",
+   "6",
+   "7",
+   "7,9"
+  ],
+  "missing_vs_gold": [
+   "1,3",
+   "17,19",
+   "2,6",
+   "4"
+  ],
+  "gold": [
+   "^{1-7}",
+   "^{8-10}",
+   "^{2,6)}",
+   "^{1,3)}",
+   "^{4)}",
+   "^{25)}",
+   "^{26-30)}",
+   "^{31-34)}",
+   "^{36)}",
+   "^{37)}",
+   "^{17-19)}"
+  ],
+  "gold_keys": [
+   "1,3",
+   "1,7",
+   "17,19",
+   "2,6",
+   "25",
+   "26,30",
+   "31,34",
+   "36",
+   "37",
+   "4",
+   "8,10"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "<sup>\u0018\u0018）</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "。「つや」や「光沢」については，蓮沼<sup>\u0018\u0018）</sup>は「つやは「光沢」と同義語に使用され",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>\u0018\u0018）</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "沢」と同義語に使用されるとし，JIS<sup>\u0018\u0018）</sup>によると，「光沢」には正反射成分の大",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>\u0018\u0018）</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "関係するとあり，色彩科学ハンドブック<sup>\u0018\u0018）</sup>では，「光沢感」は，本来の形，色，模",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "<sup>\u0018\u0018）</sup>",
+    "kind": "html_sup",
+    "page": 1,
+    "uid": "u0_11",
+    "ctx": "どが関与するとありました。一方，江崎<sup>\u0018\u0018）</sup>は拡散反射光が色を生み，正反射光が「",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "（58）",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_9",
+    "ctx": "（58）",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "<sup>\u0018\u0018―\u0018\u0018）</sup>",
+    "kind": "html_sup",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "ウンも起こらないという特性があります<sup>\u0018\u0018―\u0018\u0018）</sup>。",
+    "reason": "无编号（†/上标符号）"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 4 个 gold 形态：1,3, 17,19, 2,6, 4",
+  "asserted_complete": [
+   "1,3",
+   "1,7",
+   "17,19",
+   "2,6",
+   "25",
+   "26,30",
+   "31,34",
+   "36",
+   "37",
+   "4",
+   "8,10"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00506_jssep_31_0_31_183": {
+  "zone": "A",
+  "class": "B",
+  "pages": 4,
+  "strict_ok": "1",
+  "refs_n": 1,
+  "gold_n": 1,
+  "text_confirm_cov": 0.0,
+  "garbage_blocks": 0,
+  "style": [
+   "paren_num"
+  ],
+  "n_occ": 40,
+  "n_accept": 7,
+  "n_drop": 33,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "paren_num",
+    "raws": [
+     "(1)",
+     "1)",
+     " 1)"
+    ],
+    "n": 7,
+    "first_page": 2,
+    "first_uid": "u1_21",
+    "ctx": "- 都道府県別地図を描画（以下、(1) と同様）"
+   }
+  ],
+  "complete_keys": [
+   "1"
+  ],
+  "added_vs_gold": [
+   "1"
+  ],
+  "missing_vs_gold": [
+   "5,200"
+  ],
+  "gold": [
+   "国勢調査 (2005)"
+  ],
+  "gold_keys": [
+   "5,200"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "(2)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_15",
+    "ctx": "(2) 地理情報分析支援システム「MAND",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(3)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_23",
+    "ctx": "(3) オリジナルの社会統計地図の制作 ・",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "2)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_15",
+    "ctx": "(2) 地理情報分析支援システム「MAND",
+    "reason": "编号 2 > refs 1"
+   },
+   {
+    "raw": "3)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_23",
+    "ctx": "(3) オリジナルの社会統計地図の制作 ・",
+    "reason": "编号 3 > refs 1"
+   },
+   {
+    "raw": "005)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "- 国勢調査 (2005) のデータのダウンロード (Exce",
+    "reason": "编号 5 > refs 1"
+   },
+   {
+    "raw": "(1)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_15",
+    "ctx": "ム「MANDARA」を利用した実習 (1) と同じ社会統計地図を作成（データ入",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(1)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_22",
+    "ctx": "A」を生徒用 PC にインストール (1) 「地図を描く！」を利用した実習 #",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": " 3)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_22",
+    "ctx": "地図を描く！」を利用した実習 ### 3) 授業の流れ ・ データの基本統計量",
+    "reason": "编号 3 > refs 1"
+   },
+   {
+    "raw": "(2)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_3",
+    "ctx": "(2) 検索結果を Excel に項目名、",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(4)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_5",
+    "ctx": "(4) Web ページによる情報の発信 -",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(4)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_6",
+    "ctx": "(4) 作成された KML ファイルをダブ",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(5)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_7",
+    "ctx": "(5) オリジナルのプレースマーク集を作成",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(2)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_11",
+    "ctx": "(2) グループごとに GPS レシーバ、",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(4)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_13",
+    "ctx": "(4) PC 教室に戻り、GPS レシーバ",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(5)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_14",
+    "ctx": "(5) 学校周辺のテーマ項目の分布について",
+    "reason": "落在行首 → 列举编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 1 个 gold 形态：5,200",
+  "asserted_complete": [
+   "5,200"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01178_jcul_78_0_78_1231": {
+  "zone": "A",
+  "class": "A",
+  "pages": 12,
+  "strict_ok": "0",
+  "refs_n": 22,
+  "gold_n": 23,
+  "text_confirm_cov": 0.864,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup",
+   "bare_num"
+  ],
+  "n_occ": 35,
+  "n_accept": 31,
+  "n_drop": 4,
+  "markers": [
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2)}",
+     "2)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "UIUCのモーテンソン・センター ^{2)} が受入先であった。モーテンソン・セ"
+   },
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1)}",
+     "^{[1]}",
+     "[1]",
+     "1)"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "ウェブページから全文が入手できる ^{1)} 。"
+   },
+   {
+    "key": "3",
+    "kind": "bare_num",
+    "raws": [
+     "3)"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_7",
+    "ctx": "、満足度については、LibQUAL+3) というAssociation of"
+   },
+   {
+    "key": "5",
+    "kind": "latex_sup",
+    "raws": [
+     "^{5}"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_29",
+    "ctx": "ンス質問ができるようになっている ^{5} 。また，このAsk A Libra"
+   },
+   {
+    "key": "4",
+    "kind": "latex_sup",
+    "raws": [
+     "^{4}"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_20",
+    "ctx": "トLibrary Gateway ^{4} を通して受けられる。"
+   },
+   {
+    "key": "8",
+    "kind": "bare_num",
+    "raws": [
+     "8)",
+     "^{8)}",
+     "⁸"
+    ],
+    "n": 3,
+    "first_page": 3,
+    "first_uid": "u2_2",
+    "ctx": "ている。サーキュレーション・ポリシー8)については、ウェブ上に詳細が記されて"
+   },
+   {
+    "key": "6",
+    "kind": "latex_sup",
+    "raws": [
+     "^{6)}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_4",
+    "ctx": "スサービスの役割の変化と言えよう ^{6)} 。技術の進歩により，情報が紙媒体か"
+   },
+   {
+    "key": "10",
+    "kind": "latex_sup",
+    "raws": [
+     "^{10)}"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_13",
+    "ctx": ",299万7千ドル（2003年） ^{10)} である。以前に比べて州からの補助金"
+   },
+   {
+    "key": "12",
+    "kind": "latex_sup",
+    "raws": [
+     "^{12)}",
+     "^{12}"
+    ],
+    "n": 2,
+    "first_page": 4,
+    "first_uid": "u3_11",
+    "ctx": "ンの採用や育成が追いついていない ^{12)} 。日本でもやがて訪れる団塊の世代の"
+   },
+   {
+    "key": "9",
+    "kind": "latex_sup",
+    "raws": [
+     "^{9}"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_4",
+    "ctx": "ンジャー工学図書館のウェブページ ^{9} では，OPAC，各種データベース，"
+   },
+   {
+    "key": "14",
+    "kind": "latex_sup",
+    "raws": [
+     "^{14}"
+    ],
+    "n": 1,
+    "first_page": 5,
+    "first_uid": "u4_3",
+    "ctx": "その件については，別途報告したい ^{14} 。"
+   },
+   {
+    "key": "13",
+    "kind": "latex_sup",
+    "raws": [
+     "^{13)}"
+    ],
+    "n": 1,
+    "first_page": 5,
+    "first_uid": "u4_8",
+    "ctx": "search Libraries ^{13)} という資料を中心に説明がなされ，"
+   },
+   {
+    "key": "17",
+    "kind": "latex_sup",
+    "raws": [
+     "^{17}"
+    ],
+    "n": 1,
+    "first_page": 6,
+    "first_uid": "u5_10",
+    "ctx": "当する額を職員研修に支出している ^{17} 。この数値は178校の平均で，最高"
+   },
+   {
+    "key": "15",
+    "kind": "latex_sup",
+    "raws": [
+     "^{15}"
+    ],
+    "n": 1,
+    "first_page": 6,
+    "first_uid": "u5_24",
+    "ctx": "約980万点）よりも下回っている ^{15} 。なお，④と⑤は学期ごとに採用され"
+   },
+   {
+    "key": "18",
+    "kind": "latex_sup",
+    "raws": [
+     "^{18)}"
+    ],
+    "n": 1,
+    "first_page": 6,
+    "first_uid": "u5_26",
+    "ctx": "算委員会へ予算要求も行われている ^{18)} 。"
+   },
+   {
+    "key": "16",
+    "kind": "latex_sup",
+    "raws": [
+     "^{16}"
+    ],
+    "n": 1,
+    "first_page": 6,
+    "first_uid": "u5_8",
+    "ctx": "onal transition. ^{16} ”情報テクノロジーの急激な進歩に対"
+   },
+   {
+    "key": "20",
+    "kind": "latex_sup",
+    "raws": [
+     "^{20)}"
+    ],
+    "n": 1,
+    "first_page": 7,
+    "first_uid": "u6_5",
+    "ctx": "えば2006年8月のスケジュール ^{20)} によると，さまざまな研修プログラム"
+   },
+   {
+    "key": "19",
+    "kind": "bare_num",
+    "raws": [
+     "19)",
+     "^{19}"
+    ],
+    "n": 2,
+    "first_page": 7,
+    "first_uid": "u6_2",
+    "ctx": "ent Programが存在している19)。また、ライブラリアンは専門職として"
+   },
+   {
+    "key": "21",
+    "kind": "latex_sup",
+    "raws": [
+     "^{21}"
+    ],
+    "n": 1,
+    "first_page": 8,
+    "first_uid": "u7_4",
+    "ctx": "業務用ウェブサイトに掲載してある ^{21} 。各自にこれらのチェックリストを入"
+   },
+   {
+    "key": "22",
+    "kind": "bare_num",
+    "raws": [
+     "22)",
+     "^{22}"
+    ],
+    "n": 2,
+    "first_page": 8,
+    "first_uid": "u7_2",
+    "ctx": "ary to many users.22)”と、図書館利用者に対しては自分が図"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "10",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "20",
+   "21",
+   "22",
+   "3",
+   "4",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "added_vs_gold": [
+   "9"
+  ],
+  "missing_vs_gold": [
+   "23",
+   "24",
+   "25"
+  ],
+  "gold": [
+   "^{1)}",
+   "^{2)}",
+   "LibQUAL+3)",
+   "^{4}",
+   "^{5}",
+   "^{6)}",
+   "8)",
+   "^{[1]}",
+   "^{10)}",
+   "^{12)}",
+   "^{13)}",
+   "^{14)}",
+   "^{15)}",
+   "^{16)}",
+   "^{17)}",
+   "^{18)}",
+   "^{19)}",
+   "^{20)}",
+   "^{21)}",
+   "^{22)}",
+   "^{23)}",
+   "24)",
+   "^{25)}"
+  ],
+  "gold_keys": [
+   "1",
+   "10",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "3",
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "^{23)}",
+    "kind": "latex_sup",
+    "page": 8,
+    "uid": "u7_9",
+    "ctx": "態度を習得させる試みがされている ^{23)} 。",
+    "reason": "编号 23 > refs 22"
+   },
+   {
+    "raw": "25)",
+    "kind": "bare_num",
+    "page": 9,
+    "uid": "u8_2",
+    "ctx": "63人から6,841人に減少している25)。そのような風潮の中で、大学図書館の",
+    "reason": "编号 25 > refs 22"
+   },
+   {
+    "raw": "24)",
+    "kind": "bare_num",
+    "page": 9,
+    "uid": "u8_7",
+    "ctx": ")共同人材育成の3項目を提案している24)。2ヶ月間にわたってじっくりとアメリ",
+    "reason": "编号 24 > refs 22"
+   },
+   {
+    "raw": "^{25}",
+    "kind": "latex_sup",
+    "page": 9,
+    "uid": "u8_13",
+    "ctx": "人から6,841人に減少している ^{25} 。そのような風潮の中で，大学図書館",
+    "reason": "编号 25 > refs 22"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "10",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "2",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "3",
+   "4",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "00724_fstr_23_2_23_237": {
+  "zone": "B",
+  "class": "B",
+  "pages": 4,
+  "strict_ok": "1",
+  "refs_n": 7,
+  "gold_n": 6,
+  "text_confirm_cov": 0.333,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup",
+   "author_year",
+   "bare_num"
+  ],
+  "n_occ": 39,
+  "n_accept": 25,
+  "n_drop": 14,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1}",
+     "001)",
+     "(1)",
+     "1)"
+    ],
+    "n": 5,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "Takenobu OGAWA $ ^{1} $ and Shuji ADACH"
+   },
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2*}",
+     "^{2}",
+     "(2)",
+     "2)"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "nd Shuji ADACHI $ ^{2*} $ $ ^{1} $Divisi"
+   },
+   {
+    "key": "(ogawaandadachi,2014)",
+    "kind": "author_year",
+    "raws": [
+     "(Ogawa and Adachi, 2014)"
+    ],
+    "n": 5,
+    "first_page": 1,
+    "first_uid": "u0_9",
+    "ctx": "f sub-micrometers (Ogawa and Adachi, 2014)."
+   },
+   {
+    "key": "(yoshinoetal.,2013)",
+    "kind": "author_year",
+    "raws": [
+     "(Yoshino et al., 2013)"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_10",
+    "ctx": "In previous study (Yoshino et al., 2013), we examined the "
+   },
+   {
+    "key": "3",
+    "kind": "latex_sup",
+    "raws": [
+     "^{3}",
+     "(3)",
+     "3)"
+    ],
+    "n": 4,
+    "first_page": 3,
+    "first_uid": "u2_8",
+    "ctx": "mathrm{AVE}\\right)^{3}/\\left(2^{8}\\cdot "
+   },
+   {
+    "key": "4",
+    "kind": "bare_num",
+    "raws": [
+     "4)"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_9",
+    "ctx": "s defined by Eq. (4)."
+   }
+  ],
+  "complete_keys": [
+   "(ogawaandadachi,2014)",
+   "(yoshinoetal.,2013)",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "added_vs_gold": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "missing_vs_gold": [
+   "(donnelly,1982;dalbonetal.,1996;dawa,2001)",
+   "(iso)",
+   "(jis)",
+   "(wrigleyetal.,2004;feilletanddexter,1996)"
+  ],
+  "gold": [
+   "(Yoshino et al., 2013)",
+   "(Ogawa and Adachi, 2014)",
+   "(Wrigley et al., 2004; Feillet and Dexter, 1996)",
+   "(Donnelly, 1982; Dalbon et al., 1996; Dawa, 2001)",
+   "(ISO)",
+   "(JIS)"
+  ],
+  "gold_keys": [
+   "(donnelly,1982;dalbonetal.,1996;dawa,2001)",
+   "(iso)",
+   "(jis)",
+   "(ogawaandadachi,2014)",
+   "(wrigleyetal.,2004;feilletanddexter,1996)",
+   "(yoshinoetal.,2013)"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "996)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_10",
+    "ctx": "llet and Dexter, 1996). Dies made of bro",
+    "reason": "编号 996 > refs 7"
+   },
+   {
+    "raw": "013)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_9",
+    "ctx": "oshino *et al.*, 2013). Additionally, th",
+    "reason": "编号 13 > refs 7"
+   },
+   {
+    "raw": "014)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_9",
+    "ctx": "gawa and Adachi, 2014).",
+    "reason": "编号 14 > refs 7"
+   },
+   {
+    "raw": "013)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_10",
+    "ctx": "(Yoshino et al., 2013), we examined the ",
+    "reason": "编号 13 > refs 7"
+   },
+   {
+    "raw": "013)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_10",
+    "ctx": "(Yoshino et al., 2013). Additionally, th",
+    "reason": "编号 13 > refs 7"
+   },
+   {
+    "raw": "014)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_10",
+    "ctx": "gawa and Adachi, 2014).",
+    "reason": "编号 14 > refs 7"
+   },
+   {
+    "raw": "013)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_5",
+    "ctx": "(Yoshino et al., 2013). Briefly, 700 g d",
+    "reason": "编号 13 > refs 7"
+   },
+   {
+    "raw": "014)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_12",
+    "ctx": "gawa and Adachi, 2014). The frequency di",
+    "reason": "编号 14 > refs 7"
+   },
+   {
+    "raw": "014)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_12",
+    "ctx": "gawa and Adachi, 2014). The frequency di",
+    "reason": "编号 14 > refs 7"
+   },
+   {
+    "raw": "013)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_5",
+    "ctx": "(Yoshino et al., 2013).",
+    "reason": "编号 13 > refs 7"
+   },
+   {
+    "raw": "014)",
+    "kind": "bare_num",
+    "page": 3,
+    "uid": "u2_4",
+    "ctx": "gawa and Adachi, 2014). The frequency di",
+    "reason": "编号 14 > refs 7"
+   },
+   {
+    "raw": "^{8}",
+    "kind": "latex_sup",
+    "page": 3,
+    "uid": "u2_8",
+    "ctx": "right)^{3}/\\left(2^{8}\\cdot VAR^{3}\\righ",
+    "reason": "编号 8 > refs 7"
+   },
+   {
+    "raw": " 3)",
+    "kind": "bare_num",
+    "page": 3,
+    "uid": "u2_7",
+    "ctx": "scopy method (Fig. 3). The average (AVE",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "(4)",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_9",
+    "ctx": "is defined by Eq. (4).",
+    "reason": "紧跟 図/表/式 编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 4 个 gold 形态：(donnelly,1982;dalbonetal.,1996;dawa,2001), (iso), (jis), (wrigleyetal.,2004;feilletanddexter,1996)",
+  "asserted_complete": [
+   "(donnelly,1982;dalbonetal.,1996;dawa,2001)",
+   "(iso)",
+   "(jis)",
+   "(ogawaandadachi,2014)",
+   "(wrigleyetal.,2004;feilletanddexter,1996)",
+   "(yoshinoetal.,2013)"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01275_pacjpa_74_0_74_2PM141": {
+  "zone": "A",
+  "class": "B",
+  "pages": 1,
+  "strict_ok": "0",
+  "refs_n": 1,
+  "gold_n": 7,
+  "text_confirm_cov": 0.0,
+  "garbage_blocks": 0,
+  "style": [],
+  "n_occ": 0,
+  "n_accept": 0,
+  "n_drop": 0,
+  "markers": [],
+  "complete_keys": [],
+  "added_vs_gold": [],
+  "missing_vs_gold": [
+   "0,199",
+   "0,200",
+   "1,200",
+   "5,200",
+   "6,200",
+   "8,200"
+  ],
+  "gold": [
+   "天谷(2005)",
+   "天谷(2008)",
+   "石毛・無藤，2006",
+   "杉浦(2001)",
+   "竹澤,2008",
+   "宮城,1990",
+   "酒井,2000"
+  ],
+  "gold_keys": [
+   "0,199",
+   "0,200",
+   "1,200",
+   "5,200",
+   "6,200",
+   "8,200"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "文本未确证 6 个 gold 形态：0,199, 0,200, 1,200, 5,200, 6,200, 8,200",
+  "asserted_complete": [
+   "0,199",
+   "0,200",
+   "1,200",
+   "5,200",
+   "6,200",
+   "8,200"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00826_jsaeronbun_45_6_45_20144785": {
+  "zone": "A",
+  "class": "B",
+  "pages": 6,
+  "strict_ok": "1",
+  "refs_n": 7,
+  "gold_n": 7,
+  "text_confirm_cov": 0.714,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup",
+   "html_sup",
+   "uni_sup"
+  ],
+  "n_occ": 36,
+  "n_accept": 29,
+  "n_drop": 7,
+  "markers": [
+   {
+    "key": "4",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>4）</sup>",
+     "^{4)}",
+     "⁴",
+     "(4)"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "川添 博光 <sup>4）</sup> 酒井 康行 <sup>5）</su"
+   },
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1)}",
+     "(1)",
+     "^{n-1}"
+    ],
+    "n": 5,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "北田 泰造 $ ^{1)} $ 口田 征人 $ ^{2)} $"
+   },
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2)}",
+     "(2)"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": "$ ^{1)} $ 口田 征人 $ ^{2)} $ 林 伸治 $ ^{3)} $ "
+   },
+   {
+    "key": "5",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>5）</sup>",
+     "^{5)}",
+     "⁵"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "up>4）</sup> 酒井 康行 <sup>5）</sup> 安東 弘光 <sup>6）</su"
+   },
+   {
+    "key": "3",
+    "kind": "latex_sup",
+    "raws": [
+     "^{3)}",
+     "³",
+     "(3)",
+     "^{-3}"
+    ],
+    "n": 8,
+    "first_page": 1,
+    "first_uid": "u0_3",
+    "ctx": " $ ^{2)} $ 林 伸治 $ ^{3)} $ 川添 博光 $ ^{4)} $"
+   },
+   {
+    "key": "6",
+    "kind": "html_sup",
+    "raws": [
+     "<sup>6）</sup>",
+     "^{6)}",
+     "⁶"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "up>5）</sup> 安東 弘光 <sup>6）</sup>"
+   },
+   {
+    "key": "7",
+    "kind": "uni_sup",
+    "raws": [
+     "⁷"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "，拡大Zeldovich機構の3式⁽⁷⁾をR30～R32に加えて，28化学"
+   },
+   {
+    "key": "1,7",
+    "kind": "latex_sup",
+    "raws": [
+     "^{-1.7}"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_6",
+    "ctx": "rac{P}{P o}\\right)^{-1.7}\\Phi^{-0.445}\\left"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "1,7",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "added_vs_gold": [
+   "1",
+   "1,7",
+   "2"
+  ],
+  "missing_vs_gold": [
+   "①",
+   "②"
+  ],
+  "gold": [
+   "^{①}",
+   "^{②}",
+   "^{3)}",
+   "^{4)}",
+   "^{5)}",
+   "^{6)}",
+   "^{7)}"
+  ],
+  "gold_keys": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "①",
+   "②"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "^{①}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_9",
+    "ctx": "で計算できるソフトウェアを作成 $ ^{①} $し，エンジン開発に利用している。",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{②}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_9",
+    "ctx": "Livengood-Wu積分法 $ ^{②} $によるモデル計算（以下，簡易計算",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{n}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_7",
+    "ctx": "$$ [X_{i}]^{n}=\\frac{[X_{i}]^{n-",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{n}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_7",
+    "ctx": "(k+j\\prod_{m}[X m]^{n})~d t}{1+\\sum_{j}(",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{n}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_7",
+    "ctx": "l(l\\neq i)}[X_{l}]^{n})~d t} $$ ここで，dtは",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{-0.445}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_6",
+    "ctx": "\\right)^{-1.7}\\Phi^{-0.445}\\left(\\frac{P O2}{",
+    "reason": "编号 445 > refs 7"
+   },
+   {
+    "raw": "^{-0.445}",
+    "kind": "latex_sup",
+    "page": 3,
+    "uid": "u2_4",
+    "ctx": "\\right)^{-1.7}\\Phi^{-0.445}\\left(\\frac{P O2}{",
+    "reason": "编号 445 > refs 7"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 2 个 gold 形态：①, ②",
+  "asserted_complete": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "①",
+   "②"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01532_jin_125_0_125_KJ00007563162": {
+  "zone": "A",
+  "class": "B",
+  "pages": 7,
+  "strict_ok": "0",
+  "refs_n": 0,
+  "gold_n": 8,
+  "text_confirm_cov": 0.625,
+  "garbage_blocks": 0,
+  "style": [
+   "paren_num",
+   "latex_sup",
+   "uni_sup"
+  ],
+  "n_occ": 87,
+  "n_accept": 45,
+  "n_drop": 42,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "paren_num",
+    "raws": [
+     "(1)",
+     "¹",
+     "1)"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "小型船舶の船名読み取りには、(1)船のカラー画像から文字列の抽出⁽¹⁾"
+   },
+   {
+    "key": "2",
+    "kind": "paren_num",
+    "raws": [
+     "(2)",
+     "2)",
+     "^{2}"
+    ],
+    "n": 18,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "船のカラー画像から文字列の抽出⁽¹⁾(2)(3)(4)(5)(6)(7)(8)"
+   },
+   {
+    "key": "3",
+    "kind": "paren_num",
+    "raws": [
+     "(3)",
+     "3)"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "ラー画像から文字列の抽出⁽¹⁾(2)(3)(4)(5)(6)(7)(8)を行い"
+   },
+   {
+    "key": "4",
+    "kind": "paren_num",
+    "raws": [
+     "(4)",
+     "4)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "像から文字列の抽出⁽¹⁾(2)(3)(4)(5)(6)(7)(8)を行い、(2"
+   },
+   {
+    "key": "5",
+    "kind": "paren_num",
+    "raws": [
+     "(5)",
+     "5)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "文字列の抽出⁽¹⁾(2)(3)(4)(5)(6)(7)(8)を行い、(2)OC"
+   },
+   {
+    "key": "6",
+    "kind": "paren_num",
+    "raws": [
+     "(6)",
+     "6)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "の抽出⁽¹⁾(2)(3)(4)(5)(6)(7)(8)を行い、(2)OCR 文"
+   },
+   {
+    "key": "7",
+    "kind": "paren_num",
+    "raws": [
+     "(7)",
+     "7)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "⁽¹⁾(2)(3)(4)(5)(6)(7)(8)を行い、(2)OCR 文字識別"
+   },
+   {
+    "key": "8",
+    "kind": "paren_num",
+    "raws": [
+     "(8)",
+     "8)",
+     "^{(8)}"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "(2)(3)(4)(5)(6)(7)(8)を行い、(2)OCR 文字識別⁽⁹⁾"
+   },
+   {
+    "key": "9",
+    "kind": "uni_sup",
+    "raws": [
+     "⁹",
+     "^{(9)}"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "8)を行い、(2)OCR 文字識別⁽⁹⁾(10)(11)により文字列を認識"
+   },
+   {
+    "key": "10",
+    "kind": "paren_num",
+    "raws": [
+     "(10)",
+     "^{(10)}"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "を行い、(2)OCR 文字識別⁽⁹⁾(10)(11)により文字列を認識しコード化"
+   },
+   {
+    "key": "11",
+    "kind": "paren_num",
+    "raws": [
+     "(11)"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_12",
+    "ctx": "(2)OCR 文字識別⁽⁹⁾(10)(11)により文字列を認識しコード化するとい"
+   },
+   {
+    "key": "1,2,3,4,5",
+    "kind": "latex_sup",
+    "raws": [
+     "^{(1)(2)(3)(4)(5)}"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_13",
+    "ctx": "空間から文字列領域を抽出する方法 ^{(1)(2)(3)(4)(5)} と色空間を分割して文字列領域を抽出"
+   },
+   {
+    "key": "6,7",
+    "kind": "latex_sup",
+    "raws": [
+     "^{(6)(7)}"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_13",
+    "ctx": "分割して文字列領域を抽出する方法 ^{(6)(7)} が提案されている。前者では、エッジ"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "1,2,3,4,5",
+   "10",
+   "11",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "6,7",
+   "7",
+   "8",
+   "9"
+  ],
+  "added_vs_gold": [
+   "1",
+   "11",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "missing_vs_gold": [
+   "1,2,3,4,5,6,7,8",
+   "12",
+   "9,10,11"
+  ],
+  "gold": [
+   "^{(1)(2)(3)(4)(5)(6)(7)(8)}",
+   "^{(9)(10)(11)}",
+   "^{(1)(2)(3)(4)(5)}",
+   "^{(6)(7)}",
+   "^{(8)}",
+   "^{(9)}",
+   "^{(10)}",
+   "^{(12)}"
+  ],
+  "gold_keys": [
+   "1,2,3,4,5",
+   "1,2,3,4,5,6,7,8",
+   "10",
+   "12",
+   "6,7",
+   "8",
+   "9",
+   "9,10,11"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "(1)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "(1) 画像領域分割 (2) 各領域分割の",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(2)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "(1) 画像領域分割 (2) 各領域分割の色分解画像作成 (3)",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(3)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "(2) 各領域分割の色分解画像作成 (3) 各色分解画像の文字列パターン候補構",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "(4)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "色分解画像の文字列パターン候補構築 (4) SVMによる文字列パターン候補識別",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_17",
+    "ctx": "色空間に写像する。均等色空間は $L^{*}a^{*}b^{*}$空間（知覚と装",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_17",
+    "ctx": "像する。均等色空間は $L^{*}a^{*}b^{*}$空間（知覚と装置の違いに",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "(5)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "SVMによる文字列パターン候補識別 (5) 文字列パターンの重畳による文字列画",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_17",
+    "ctx": "等色空間は $L^{*}a^{*}b^{*}$空間（知覚と装置の違いによる色差を",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "(6)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "パターンの重畳による文字列画像作成 (6) 文字列画像の文字列パターン構築 (",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_17",
+    "ctx": "るために派生したものである）と $L^{*}u^{*}v^{*}$空間（光の波長",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "(7)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": ") 文字列画像の文字列パターン構築 (7) 文字列パターン識別 (8) 認識結",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_17",
+    "ctx": "生したものである）と $L^{*}u^{*}v^{*}$空間（光の波長を基礎に考",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_17",
+    "ctx": "である）と $L^{*}u^{*}v^{*}$空間（光の波長を基礎に考案され、波",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "(8)",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_10",
+    "ctx": "ン構築 (7) 文字列パターン識別 (8) 認識結果の修正とデータベースへの登",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 2,
+    "uid": "u1_17",
+    "ctx": "処理の分野でよく用いられている $L^{*}a^{*}b^{*}$空間において色",
+    "reason": "无编号（†/上标符号）"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 3 个 gold 形态：1,2,3,4,5,6,7,8, 12, 9,10,11",
+  "asserted_complete": [
+   "1,2,3,4,5",
+   "1,2,3,4,5,6,7,8",
+   "10",
+   "12",
+   "6,7",
+   "8",
+   "9",
+   "9,10,11"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "00856_jscejhe_71_4_71_164": {
+  "zone": "A",
+  "class": "B",
+  "pages": 6,
+  "strict_ok": "1",
+  "refs_n": 10,
+  "gold_n": 11,
+  "text_confirm_cov": 0.727,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup"
+  ],
+  "n_occ": 53,
+  "n_accept": 39,
+  "n_drop": 14,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1}",
+     "<sup>1)</sup>",
+     "1）",
+     "¹"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_2",
+    "ctx": "$ ^{1} $正会員 修（工）東日本旅客鉄道 "
+   },
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2}",
+     "2-2-2）",
+     "<sup>2)</sup>",
+     "²",
+     "2)"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_1",
+    "ctx": "志 $ ^{1} $・大槻順朗 $ ^{2} $・二瓶泰雄 $ ^{3} $・広"
+   },
+   {
+    "key": "3",
+    "kind": "latex_sup",
+    "raws": [
+     "^{3}",
+     "<sup>3)</sup>",
+     "<sup>3</sup>",
+     "³"
+    ],
+    "n": 9,
+    "first_page": 1,
+    "first_uid": "u0_1",
+    "ctx": "朗 $ ^{2} $・二瓶泰雄 $ ^{3} $・広瀬雄太郎 $ ^{4} $・"
+   },
+   {
+    "key": "4",
+    "kind": "latex_sup",
+    "raws": [
+     "^{4}",
+     "<sup>4)</sup>"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_1",
+    "ctx": " $ ^{3} $・広瀬雄太郎 $ ^{4} $・吉森佑介 $ ^{5} $・鼻"
+   },
+   {
+    "key": "5",
+    "kind": "latex_sup",
+    "raws": [
+     "^{5}"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_7",
+    "ctx": "査を開始し、堆積物の縦断的分析 $ ^{5} $や浮遊土砂の質量の測定・分析 $"
+   },
+   {
+    "key": "6",
+    "kind": "latex_sup",
+    "raws": [
+     "^{6}",
+     "6-6）"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_1",
+    "ctx": "介 $ ^{5} $・鼻崎拓郎 $ ^{6} $・伊豫岡宏樹 $ ^{7} $・"
+   },
+   {
+    "key": "7",
+    "kind": "latex_sup",
+    "raws": [
+     "^{7}"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_1",
+    "ctx": " $ ^{6} $・伊豫岡宏樹 $ ^{7} $・鬼倉徳雄 $ ^{8} $ T"
+   },
+   {
+    "key": "8",
+    "kind": "latex_sup",
+    "raws": [
+     "^{8}",
+     "<sup>8)</sup>"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_1",
+    "ctx": "樹 $ ^{7} $・鬼倉徳雄 $ ^{8} $ Takashi KAWASAK"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [
+   "10",
+   "11",
+   "9"
+  ],
+  "gold": [
+   "<sup>1)</sup>",
+   "<sup>2)</sup>",
+   "<sup>3)</sup>",
+   "<sup>4)</sup>",
+   "<sup>5)</sup>",
+   "<sup>6)</sup>",
+   "<sup>7)</sup>",
+   "<sup>8)</sup>",
+   "<sup>9)</sup>",
+   "<sup>10)</sup>",
+   "<sup>11)</sup>"
+  ],
+  "gold_keys": [
+   "1",
+   "10",
+   "11",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "641）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_2",
+    "ctx": "278-8510 千葉県野田市山崎2641） $ ^{3} $正会員 博（工） ",
+    "reason": "编号 641 > refs 10"
+   },
+   {
+    "raw": "641）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_2",
+    "ctx": "278-8510 千葉県野田市山崎2641） $ ^{6} $非会員 東京理科",
+    "reason": "编号 641 > refs 10"
+   },
+   {
+    "raw": "8-19-1）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_2",
+    "ctx": "4-0180 福岡県福岡市城南区七隈8-19-1） 8非会員 博（農）九州大学大学院助",
+    "reason": "编号 19 > refs 10"
+   },
+   {
+    "raw": "<sup>9)</sup>",
+    "kind": "html_sup",
+    "page": 3,
+    "uid": "u2_5",
+    "ctx": "，断面データに芦田・道上の掃流砂量式<sup>9)</sup>，岩垣の限界摩擦速度式<sup>10",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "<sup>10)</sup>",
+    "kind": "html_sup",
+    "page": 3,
+    "uid": "u2_5",
+    "ctx": ")</sup>，岩垣の限界摩擦速度式<sup>10)</sup>を適用し，粒径別の流砂量の推定を行っ",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "(2)",
+    "kind": "paren_num",
+    "page": 4,
+    "uid": "u3_2",
+    "ctx": "でやや堆積速度が大きい結果となる。 (2) 河口干潟から海域",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "11）",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_4",
+    "ctx": "に対する水位を対応付けて与えた（図-11）。計算の前段階として、上記の方法を1",
+    "reason": "编号 11 > refs 10"
+   },
+   {
+    "raw": "12）",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_4",
+    "ctx": "、河床がほぼ平衡状態になる状態（図-12）を作り初期河床とした。計算ケースは上",
+    "reason": "编号 12 > refs 10"
+   },
+   {
+    "raw": "<sup>11)</sup>",
+    "kind": "html_sup",
+    "page": 5,
+    "uid": "u4_4",
+    "ctx": "響を大きく受けているものと考えられる<sup>11)</sup>．ここでは，ダム湖の水位操作の有無に",
+    "reason": "编号 11 > refs 10"
+   },
+   {
+    "raw": "11）",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_8",
+    "ctx": "に対する水位を対応付けて与えた（図-11）．計算の前段階として，上記の方法を1",
+    "reason": "编号 11 > refs 10"
+   },
+   {
+    "raw": "12）",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_8",
+    "ctx": "，河床がほぼ平衡状態になる状態（図-12）を作り初期河床とした．計算ケースは上",
+    "reason": "编号 12 > refs 10"
+   },
+   {
+    "raw": "11）",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_8",
+    "ctx": "に対する水位を対応付けて与えた（図-11）。計算の前段階として、上記の方法を1",
+    "reason": "编号 11 > refs 10"
+   },
+   {
+    "raw": "12）",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_8",
+    "ctx": "、河床がほぼ平衡状態になる状態（図-12）を作り初期河床とした。計算ケースは上",
+    "reason": "编号 12 > refs 10"
+   },
+   {
+    "raw": "<sup>11)</sup>",
+    "kind": "html_sup",
+    "page": 5,
+    "uid": "u4_8",
+    "ctx": "響を大きく受けているものと考えられる<sup>11)</sup>．ここでは，ダム湖の水位操作の有無に",
+    "reason": "编号 11 > refs 10"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 3 个 gold 形态：10, 11, 9",
+  "asserted_complete": [
+   "1",
+   "10",
+   "11",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01792_sfj_54_12_54_12_840": {
+  "zone": "A",
+  "class": "B",
+  "pages": 5,
+  "strict_ok": "0",
+  "refs_n": 4,
+  "gold_n": 7,
+  "text_confirm_cov": 0.286,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup",
+   "bare_num"
+  ],
+  "n_occ": 13,
+  "n_accept": 4,
+  "n_drop": 9,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1)}",
+     " 1）"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_10",
+    "ctx": "などについて削減目標を設けている ^{1)} 。エネルギー起源二酸化炭素について"
+   },
+   {
+    "key": "2",
+    "kind": "bare_num",
+    "raws": [
+     "2）",
+     "^{2)}"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_18",
+    "ctx": "型式と市場流通量，消費電力など）と，2）環境関連データ（各製品の廃棄を含めた"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [
+   "3,4",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "gold": [
+   "^{1)}",
+   "^{2)}",
+   "^{(3),4)}",
+   "^{5)}",
+   "^{6)}",
+   "^{8)}",
+   "^{9)}"
+  ],
+  "gold_keys": [
+   "1",
+   "2",
+   "3,4",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_5",
+    "ctx": "Jun FUJIMOTO $ ^{*} $ $ ^{*} $Rcast.",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_5",
+    "ctx": "IMOTO $ ^{*} $ $ ^{*} $Rcast. The Unive",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "1)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_12",
+    "ctx": "どIT機器の使用で消費されている(図1)。",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "2)",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_15",
+    "ctx": "視点からの対策を考える必要がある(図2)。これに，太陽発電や風力発電などを利",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "2）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_7",
+    "ctx": "視点からの対策を考える必要がある（図2）。これに，太陽発電や風力発電などを利",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "^{6}",
+    "kind": "latex_sup",
+    "page": 4,
+    "uid": "u3_18",
+    "ctx": "化を推進しようとする動きがある $ ^{6} $。これは，オフィスや家庭における",
+    "reason": "编号 6 > refs 4"
+   },
+   {
+    "raw": "^{7)}",
+    "kind": "latex_sup",
+    "page": 4,
+    "uid": "u3_8",
+    "ctx": "転者に提示する実験が行われている ^{7)} 。車に設けたセンサにより，燃料噴射",
+    "reason": "编号 7 > refs 4"
+   },
+   {
+    "raw": "^{5)}",
+    "kind": "latex_sup",
+    "page": 4,
+    "uid": "u3_16",
+    "ctx": "細かい使用実態を知ることができる ^{5)} 。",
+    "reason": "编号 5 > refs 4"
+   },
+   {
+    "raw": "⁸",
+    "kind": "uni_sup",
+    "page": 4,
+    "uid": "u3_14",
+    "ctx": "リケーションでの削減率をプロットした⁸)。電子書籍・新聞, E-ラーニング",
+    "reason": "编号 8 > refs 4"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 5 个 gold 形态：3,4, 5, 6, 8, 9",
+  "asserted_complete": [
+   "1",
+   "2",
+   "3,4",
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01192_jsmemecjo_2009.4_0_2009.4_147": {
+  "zone": "A",
+  "class": "B",
+  "pages": 2,
+  "strict_ok": "1",
+  "refs_n": 3,
+  "gold_n": 3,
+  "text_confirm_cov": 0.667,
+  "garbage_blocks": 0,
+  "style": [
+   "latex_sup"
+  ],
+  "n_occ": 2,
+  "n_accept": 2,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1)}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_9",
+    "ctx": "用いた人工関節が注目されている． ^{1)} これまでの研究では部分安定化ジルコ"
+   },
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2)}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_9",
+    "ctx": "ライボロジー特性を明らかにした。 ^{2)} ③) そこで，本報ではアルミナと部"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [
+   "③)"
+  ],
+  "gold": [
+   "^{1)}",
+   "^{2)}",
+   "③)"
+  ],
+  "gold_keys": [
+   "1",
+   "2",
+   "③)"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "文本未确证 1 个 gold 形态：③)",
+  "asserted_complete": [
+   "1",
+   "2",
+   "③)"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "02046_jans_40_0_40_40529": {
+  "zone": "B",
+  "class": "B",
+  "pages": 8,
+  "strict_ok": "0",
+  "refs_n": 4,
+  "gold_n": 14,
+  "text_confirm_cov": 0.643,
+  "garbage_blocks": 0,
+  "style": [
+   "author_year",
+   "latex_sup"
+  ],
+  "n_occ": 57,
+  "n_accept": 24,
+  "n_drop": 33,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "latex_sup",
+    "raws": [
+     "^{1)}",
+     "1)",
+     " 1)"
+    ],
+    "n": 3,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "西上あゆみ $ ^{1)} $,*,山崎達枝 $ ^{2)} "
+   },
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2)}",
+     "^{2}",
+     "<sup>2</sup>",
+     "2)"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": " ^{1)} $,*,山崎達枝 $ ^{2)} $，久保田聰美 $ ^{3)} $"
+   },
+   {
+    "key": "3",
+    "kind": "latex_sup",
+    "raws": [
+     "^{3)}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "$ ^{2)} $，久保田聰美 $ ^{3)} $ Ayumi Nishigami"
+   },
+   {
+    "key": "（西上,2015）",
+    "kind": "author_year",
+    "raws": [
+     "（西上，2015）"
+    ],
+    "n": 4,
+    "first_page": 2,
+    "first_uid": "u1_8",
+    "ctx": "から病院看護部対象の調査を行った経験（西上，2015）があり，このリストからもれていた災害"
+   },
+   {
+    "key": "（小林,2012）",
+    "kind": "author_year",
+    "raws": [
+     "（小林，2012）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "ける災害対策の実施状況に関する研究」（小林，2012）においても「災害発生時に医療提供機能"
+   },
+   {
+    "key": "（久保田ら,2018）",
+    "kind": "author_year",
+    "raws": [
+     "（久保田ら，2018）"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_2",
+    "ctx": "中心とする対応が必須である病院もある（久保田ら，2018）。日常業務において，看護師は医療的な"
+   },
+   {
+    "key": "（厚生労働省,2019）",
+    "kind": "author_year",
+    "raws": [
+     "（厚生労働省，2019）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "部の病院に留まっているのが現状である（厚生労働省，2019）．研究者は，これまでに災害拠点病院や"
+   },
+   {
+    "key": "（西上ら,2009,2011,2016a,2016b）",
+    "kind": "author_year",
+    "raws": [
+     "（西上ら，2009，2011，2016a，2016b）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "る病院看護部に対して備えに関する調査（西上ら，2009，2011，2016a，2016b）を行ってきた．しかし，マニュアルはあ"
+   },
+   {
+    "key": "（nishigami,2019）",
+    "kind": "author_year",
+    "raws": [
+     "（Nishigami，2019）",
+     "（Nishigami,2019）"
+    ],
+    "n": 2,
+    "first_page": 2,
+    "first_uid": "u1_2",
+    "ctx": "，原因について探索をする必要を感じた（Nishigami，2019）。病院看護部が病院の防災対策にかかわ"
+   },
+   {
+    "key": "（ochietal.,2015）",
+    "kind": "author_year",
+    "raws": [
+     "（Ochi et al., 2015）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_3",
+    "ctx": "6）や施設の整備面の備えに関する調査（Ochi et al., 2015）が行われてきているが，実際に災害対策"
+   },
+   {
+    "key": "（西上ら,2011,2016a,2016b）",
+    "kind": "author_year",
+    "raws": [
+     "（西上ら，2011，2016a，2016b）"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "容は，回答者の属性に加えて，先行研究（西上ら，2011，2016a，2016b）を参考に病院看護部の災害に関する備え"
+   },
+   {
+    "key": "（大畠ら,2015）",
+    "kind": "author_year",
+    "raws": [
+     "（大畠ら，2015）"
+    ],
+    "n": 1,
+    "first_page": 7,
+    "first_uid": "u6_7",
+    "ctx": "いるところは，課題ではないかと考える（大畠ら，2015）．災害支援後は，支援者も惨事ストレス"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "2",
+   "3",
+   "（nishigami,2019）",
+   "（ochietal.,2015）",
+   "（久保田ら,2018）",
+   "（厚生労働省,2019）",
+   "（大畠ら,2015）",
+   "（小林,2012）",
+   "（西上,2015）",
+   "（西上ら,2009,2011,2016a,2016b）",
+   "（西上ら,2011,2016a,2016b）"
+  ],
+  "added_vs_gold": [
+   "1",
+   "2",
+   "3"
+  ],
+  "missing_vs_gold": [
+   "8,201",
+   "（öztekinetal.,2016）",
+   "（山崎,2020）",
+   "（西上ら,2016a）",
+   "（高橋ら,2017）"
+  ],
+  "gold": [
+   "（久保田ら，2018）",
+   "（西上，2015）",
+   "（Nishigami，2019）",
+   "（小林，2012）",
+   "（厚生労働省，2019）",
+   "（西上ら，2009，2011，2016a，2016b）",
+   "（Öztekin et al., 2016）",
+   "（Ochi et al., 2015）",
+   "（西上ら，2011，2016a，2016b）",
+   "（西上ら，2016a）",
+   "（大畠ら，2015）",
+   "（山崎，2020）",
+   "（高橋ら，2017）",
+   "総務省 (2018)"
+  ],
+  "gold_keys": [
+   "8,201",
+   "（nishigami,2019）",
+   "（ochietal.,2015）",
+   "（öztekinetal.,2016）",
+   "（久保田ら,2018）",
+   "（厚生労働省,2019）",
+   "（大畠ら,2015）",
+   "（小林,2012）",
+   "（山崎,2020）",
+   "（西上,2015）",
+   "（西上ら,2009,2011,2016a,2016b）",
+   "（西上ら,2011,2016a,2016b）",
+   "（西上ら,2016a）",
+   "（高橋ら,2017）"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "015）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_8",
+    "ctx": "護部対象の調査を行った経験（西上，2015）があり，このリストからもれていた災害",
+    "reason": "编号 15 > refs 4"
+   },
+   {
+    "raw": "012）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "策の実施状況に関する研究」（小林，2012）においても「災害発生時に医療提供機能",
+    "reason": "编号 12 > refs 4"
+   },
+   {
+    "raw": "018）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_2",
+    "ctx": "が必須である病院もある（久保田ら，2018）。日常業務において，看護師は医療的な",
+    "reason": "编号 18 > refs 4"
+   },
+   {
+    "raw": "019）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "ているのが現状である（厚生労働省，2019）．研究者は，これまでに災害拠点病院や",
+    "reason": "编号 19 > refs 4"
+   },
+   {
+    "raw": "015）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_2",
+    "ctx": "の備え測定尺度」を作成した（西上，2015）。しかし，その回答者は多いとは言えず",
+    "reason": "编号 15 > refs 4"
+   },
+   {
+    "raw": "019）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_2",
+    "ctx": "必要を感じた（Nishigami，2019）。病院看護部が病院の防災対策にかかわ",
+    "reason": "编号 19 > refs 4"
+   },
+   {
+    "raw": "016）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "（Öztekin et al., 2016）や施設の整備面の備えに関する調査（O",
+    "reason": "编号 16 > refs 4"
+   },
+   {
+    "raw": "015）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "る調査（Ochi et al., 2015）が行われてきているが，実際に災害対策",
+    "reason": "编号 15 > refs 4"
+   },
+   {
+    "raw": "018）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "が必須である病院もある（久保田ら，2018）．日常業務において，看護師は医療的な",
+    "reason": "编号 18 > refs 4"
+   },
+   {
+    "raw": "015）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "の備え測定尺度」を作成した（西上，2015）．しかし，その回答者は多いとは言えず",
+    "reason": "编号 15 > refs 4"
+   },
+   {
+    "raw": "019）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_3",
+    "ctx": "必要を感じた（Nishigami,2019）．病院看護部が病院の防災対策にかかわ",
+    "reason": "编号 19 > refs 4"
+   },
+   {
+    "raw": "015）",
+    "kind": "bare_num",
+    "page": 3,
+    "uid": "u2_1",
+    "ctx": "護部対象の調査を行った経験（西上，2015）があり，このリストからもれていた災害",
+    "reason": "编号 15 > refs 4"
+   },
+   {
+    "raw": "1）",
+    "kind": "bare_num",
+    "page": 3,
+    "uid": "u2_3",
+    "ctx": "72 施設（79.2%）であった（表1） 病院種別については，公益社団法人日",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": " 1,496）",
+    "kind": "bare_num",
+    "page": 3,
+    "uid": "u2_8",
+    "ctx": "up>2</sup> 乗検定（n = 1,496）したところ，派遣経験のある病院では「",
+    "reason": "编号 496 > refs 4"
+   },
+   {
+    "raw": "05）",
+    "kind": "bare_num",
+    "page": 3,
+    "uid": "u2_5",
+    "ctx": "有意水準は危険率5%未満（p < .05）とした",
+    "reason": "编号 5 > refs 4"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 5 个 gold 形态：8,201, （öztekinetal.,2016）, （山崎,2020）, （西上ら,2016a）, （高橋ら,2017）",
+  "asserted_complete": [
+   "8,201",
+   "（nishigami,2019）",
+   "（ochietal.,2015）",
+   "（öztekinetal.,2016）",
+   "（久保田ら,2018）",
+   "（厚生労働省,2019）",
+   "（大畠ら,2015）",
+   "（小林,2012）",
+   "（山崎,2020）",
+   "（西上,2015）",
+   "（西上ら,2009,2011,2016a,2016b）",
+   "（西上ら,2011,2016a,2016b）",
+   "（西上ら,2016a）",
+   "（高橋ら,2017）"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01220_pscjspe_2022S_0_2022S_276": {
+  "zone": "A",
+  "class": "A",
+  "pages": 2,
+  "strict_ok": "1",
+  "refs_n": 2,
+  "gold_n": 1,
+  "text_confirm_cov": 1.0,
+  "garbage_blocks": 0,
+  "style": [
+   "bracket"
+  ],
+  "n_occ": 1,
+  "n_accept": 1,
+  "n_drop": 0,
+  "markers": [
+   {
+    "key": "1",
+    "kind": "bracket",
+    "raws": [
+     "[1]"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "hosImaging: GI)がある[1]．2 次元検出器を用いた一般的なイメ"
+   }
+  ],
+  "complete_keys": [
+   "1"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [],
+  "gold": [
+   "[1]"
+  ],
+  "gold_keys": [
+   "1"
+  ],
+  "dropped_sample": [],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "02217_agcjchikyukagaku_73_1_73_15": {
+  "zone": "A",
+  "class": "B",
+  "pages": 6,
+  "strict_ok": "0",
+  "refs_n": 2,
+  "gold_n": 8,
+  "text_confirm_cov": 0.25,
+  "garbage_blocks": 0,
+  "style": [
+   "author_year"
+  ],
+  "n_occ": 25,
+  "n_accept": 5,
+  "n_drop": 20,
+  "markers": [
+   {
+    "key": "（汚染水処理対策委員会2013）",
+    "kind": "author_year",
+    "raws": [
+     "（汚染水処理対策委員会 2013）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_8",
+    "ctx": "に及ぶ“中粒砂岩層”が報告されている（汚染水処理対策委員会 2013）．この“中粒砂岩層”は，敷地内の主要"
+   },
+   {
+    "key": "（久保ほか1990）",
+    "kind": "author_year",
+    "raws": [
+     "（久保ほか 1990）"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_7",
+    "ctx": "できた凹地を埋積した地層とされている（久保ほか 1990）．D の分布域は南相馬市南部を北限と"
+   },
+   {
+    "key": "（久保ほか1990,1994）",
+    "kind": "author_year",
+    "raws": [
+     "（久保ほか 1990, 1994）"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_7",
+    "ctx": "を北限とし，南限は富岡町となっている（久保ほか 1990, 1994）"
+   },
+   {
+    "key": "（柳沢ほか2003）",
+    "kind": "author_year",
+    "raws": [
+     "（柳沢ほか 2003）"
+    ],
+    "n": 1,
+    "first_page": 2,
+    "first_uid": "u1_4",
+    "ctx": " SF α，β，γ が確認されている（柳沢ほか 2003）"
+   }
+  ],
+  "complete_keys": [
+   "（久保ほか1990,1994）",
+   "（久保ほか1990）",
+   "（柳沢ほか2003）",
+   "（汚染水処理対策委員会2013）"
+  ],
+  "added_vs_gold": [
+   "（久保ほか1990,1994）",
+   "（柳沢ほか2003）"
+  ],
+  "missing_vs_gold": [
+   "0,199",
+   "3,200",
+   "7,201",
+   "（久保ほか1990,1994,2002;柳沢ほか1996,2003）",
+   "（柴崎2015）",
+   "（西村・横川1991）"
+  ],
+  "gold": [
+   "（久保ほか1990, 1994,2002 ; 柳沢ほか 1996, 2003）",
+   "（久保ほか 1990）",
+   "（汚染水処理対策委員会 2013）",
+   "（柴崎 2015）",
+   "柳沢ほか（2003）",
+   "（西村・横川 1991）",
+   "久保ほか（1990）",
+   "佐藤ほか（2017）"
+  ],
+  "gold_keys": [
+   "0,199",
+   "3,200",
+   "7,201",
+   "（久保ほか1990,1994,2002;柳沢ほか1996,2003）",
+   "（久保ほか1990）",
+   "（柴崎2015）",
+   "（汚染水処理対策委員会2013）",
+   "（西村・横川1991）"
+  ],
+  "dropped_sample": [
+   {
+    "raw": "003）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_7",
+    "ctx": "002 ; 柳沢ほか 1996, 2003）．大年寺層は層相から D ，D ，\\",
+    "reason": "编号 3 > refs 2"
+   },
+   {
+    "raw": "013）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "されている（汚染水処理対策委員会 2013）．この“中粒砂岩層”は，敷地内の主要",
+    "reason": "编号 13 > refs 2"
+   },
+   {
+    "raw": "015）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_8",
+    "ctx": "理対策委員会 2013 ; 柴崎 2015），南相馬市に分布する本論の未固結砂層",
+    "reason": "编号 15 > refs 2"
+   },
+   {
+    "raw": "990）",
+    "kind": "bare_num",
+    "page": 1,
+    "uid": "u0_7",
+    "ctx": "積した地層とされている（久保ほか 1990）．D の分布域は南相馬市南部を北限と",
+    "reason": "编号 990 > refs 2"
+   },
+   {
+    "raw": "^{*}",
+    "kind": "latex_sup",
+    "page": 1,
+    "uid": "u0_3",
+    "ctx": "efecture, Japan $ ^{*} $",
+    "reason": "无编号（†/上标符号）"
+   },
+   {
+    "raw": "（164）",
+    "kind": "paren_num",
+    "page": 2,
+    "uid": "u1_2",
+    "ctx": "，Loc. 42，31，37，172（164），173（ 位 置 は 第 4 図に",
+    "reason": "编号 164 > refs 2"
+   },
+   {
+    "raw": "003）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "を埋積した堆積物であり，柳沢ほか（2003）は，大年寺層 \\mathrm { D",
+    "reason": "编号 3 > refs 2"
+   },
+   {
+    "raw": "990）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "如すると報告されている（久保ほか 1990）．小佐野ほか（2007）は，大年寺層",
+    "reason": "编号 990 > refs 2"
+   },
+   {
+    "raw": "007）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "久保ほか 1990）．小佐野ほか（2007）は，大年寺層 D 分布域の南部におい",
+    "reason": "编号 7 > refs 2"
+   },
+   {
+    "raw": "003）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "石学的特徴と年代層序は，柳沢ほか（2003）・高橋ほか（2003）・長橋ほか（2",
+    "reason": "编号 3 > refs 2"
+   },
+   {
+    "raw": "003）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "，柳沢ほか（2003）・高橋ほか（2003）・長橋ほか（2004）によって明らか",
+    "reason": "编号 3 > refs 2"
+   },
+   {
+    "raw": "004）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "・高橋ほか（2003）・長橋ほか（2004）によって明らかになっている柳沢ほか（",
+    "reason": "编号 4 > refs 2"
+   },
+   {
+    "raw": "003）",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_4",
+    "ctx": "よって明らかになっている柳沢ほか（2003）によると，大年寺層 \\mathrm ",
+    "reason": "编号 3 > refs 2"
+   },
+   {
+    "raw": "（ 17 ）",
+    "kind": "paren_num",
+    "page": 3,
+    "uid": "u2_8",
+    "ctx": "（ 17 ）",
+    "reason": "落在行首 → 列举编号"
+   },
+   {
+    "raw": "017）",
+    "kind": "bare_num",
+    "page": 3,
+    "uid": "u2_7",
+    "ctx": "これらの柱状図は，佐藤ほか（2017）が作成したものを一部改変している．柱",
+    "reason": "编号 17 > refs 2"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 6 个 gold 形态：0,199, 3,200, 7,201, （久保ほか1990,1994,2002;柳沢ほか1996,2003）, （柴崎2015）, （西村・横川1991）",
+  "asserted_complete": [
+   "0,199",
+   "3,200",
+   "7,201",
+   "（久保ほか1990,1994,2002;柳沢ほか1996,2003）",
+   "（久保ほか1990）",
+   "（柴崎2015）",
+   "（汚染水処理対策委員会2013）",
+   "（西村・横川1991）"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ },
+ "01290_jssst_27_1_27_1_1_37": {
+  "zone": "A",
+  "class": "A",
+  "pages": 11,
+  "strict_ok": "1",
+  "refs_n": 14,
+  "gold_n": 15,
+  "text_confirm_cov": 0.933,
+  "garbage_blocks": 0,
+  "style": [
+   "bracket"
+  ],
+  "n_occ": 59,
+  "n_accept": 51,
+  "n_drop": 8,
+  "markers": [
+   {
+    "key": "10",
+    "kind": "bracket",
+    "raws": [
+     "[10]"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "インタラクション手法が研究されてきた[10][11][3][4][1][8]。し"
+   },
+   {
+    "key": "11",
+    "kind": "bracket",
+    "raws": [
+     "[11]"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "クション手法が研究されてきた[10][11][3][4][1][8]。しかし、従"
+   },
+   {
+    "key": "3",
+    "kind": "bracket",
+    "raws": [
+     "[3]",
+     "(3)",
+     "3)"
+    ],
+    "n": 10,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "手法が研究されてきた[10][11][3][4][1][8]。しかし、従来の "
+   },
+   {
+    "key": "4",
+    "kind": "bracket",
+    "raws": [
+     "[4]"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "研究されてきた[10][11][3][4][1][8]。しかし、従来の Int"
+   },
+   {
+    "key": "1",
+    "kind": "bracket",
+    "raws": [
+     "[1]",
+     "(1)",
+     "1)"
+    ],
+    "n": 6,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "れてきた[10][11][3][4][1][8]。しかし、従来の Intera"
+   },
+   {
+    "key": "8",
+    "kind": "bracket",
+    "raws": [
+     "[8]"
+    ],
+    "n": 4,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "た[10][11][3][4][1][8]。しかし、従来の Interacti"
+   },
+   {
+    "key": "2",
+    "kind": "bracket",
+    "raws": [
+     "[2]",
+     "²",
+     "(2)",
+     "2)"
+    ],
+    "n": 5,
+    "first_page": 3,
+    "first_uid": "u2_3",
+    "ctx": "urface [1]、Sphere [2] は、ディスプレイ面付近に赤外線を照"
+   },
+   {
+    "key": "13",
+    "kind": "bracket",
+    "raws": [
+     "[13]"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "置をリアルタイムに検出する手法もある[13] [8] [9]。このようなシステム"
+   },
+   {
+    "key": "9",
+    "kind": "bracket",
+    "raws": [
+     "[9]",
+     " 9)"
+    ],
+    "n": 3,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "検出する手法もある[13] [8] [9]。このようなシステムは，ステレオ視を"
+   },
+   {
+    "key": "7",
+    "kind": "bracket",
+    "raws": [
+     "[7]"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "iyama らの GelForce [7] がある．GelForce は弾性体"
+   },
+   {
+    "key": "12",
+    "kind": "bracket",
+    "raws": [
+     "[12]"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "が可能であり，ロボットの触覚センサ [12] への応用や拡張現実用の入力デバイス"
+   },
+   {
+    "key": "5",
+    "kind": "bracket",
+    "raws": [
+     "[5]"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "への応用や拡張現実用の入力デバイス [5] への応用がなされている．また，弾性"
+   },
+   {
+    "key": "6",
+    "kind": "bracket",
+    "raws": [
+     "[6]"
+    ],
+    "n": 2,
+    "first_page": 3,
+    "first_uid": "u2_5",
+    "ctx": "kehi らの ForceTile [6] は，GelForce と同様の力ベ"
+   },
+   {
+    "key": "14",
+    "kind": "bracket",
+    "raws": [
+     "[14]"
+    ],
+    "n": 1,
+    "first_page": 5,
+    "first_uid": "u4_7",
+    "ctx": "処理による解析の自動化が行われている[14][15]．本システムでは，弾性体に対"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "added_vs_gold": [],
+  "missing_vs_gold": [
+   "15"
+  ],
+  "gold": [
+   "[10]",
+   "[11]",
+   "[3]",
+   "[4]",
+   "[1]",
+   "[8]",
+   "[2]",
+   "[5]",
+   "[6]",
+   "[7]",
+   "[9]",
+   "[12]",
+   "[13]",
+   "[14]",
+   "[15]"
+  ],
+  "gold_keys": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "dropped_sample": [
+   {
+    "raw": " 1)",
+    "kind": "bare_num",
+    "page": 2,
+    "uid": "u1_5",
+    "ctx": "cTouch は，透明な弾性体 (図 1) でできたタンジブルオブジェクトを認",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "[15]",
+    "kind": "bracket",
+    "page": 5,
+    "uid": "u4_7",
+    "ctx": "る解析の自動化が行われている[14][15]．本システムでは，弾性体に対するユー",
+    "reason": "编号 15 > refs 14"
+   },
+   {
+    "raw": " 30)",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_4",
+    "ctx": "heet(アスカー C硬度 15及び 30) と，熱による成形が可能なアルテクノ",
+    "reason": "编号 30 > refs 14"
+   },
+   {
+    "raw": " 4)",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_11",
+    "ctx": "一定の閾値により 2 値化する (図 4)．次に，得られた高輝度領域に対し連結",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": " 4)",
+    "kind": "bare_num",
+    "page": 6,
+    "uid": "u5_4",
+    "ctx": "一定の閾値により 2 値化する (図 4)．次に，得られた高輝度領域に対し連結",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": " 7)",
+    "kind": "bare_num",
+    "page": 7,
+    "uid": "u6_8",
+    "ctx": "の方向を変化させることができる (図 7)．このことを利用すると，タッチパネル",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": "13）",
+    "kind": "bare_num",
+    "page": 10,
+    "uid": "u9_5",
+    "ctx": "こで今後は，弾性体に現れる等色線（図13）の縞画像や，複屈折の位相差等を用いた",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": " 13)",
+    "kind": "bare_num",
+    "page": 10,
+    "uid": "u9_9",
+    "ctx": "で今後は，弾性体に現れる等色線 (図 13) の縞画像や，複屈折の位相差等を用い",
+    "reason": "紧跟 図/表/式 编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "",
+  "asserted_complete": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "assert_scope": "A: 文本全量确证，可直接入 gold"
+ },
+ "02329_analsci_30_2_30_257": {
+  "zone": "A",
+  "class": "B",
+  "pages": 6,
+  "strict_ok": "0",
+  "refs_n": 38,
+  "gold_n": 9,
+  "text_confirm_cov": 0.667,
+  "garbage_blocks": 1,
+  "style": [
+   "latex_sup",
+   "bare_num"
+  ],
+  "n_occ": 49,
+  "n_accept": 47,
+  "n_drop": 2,
+  "markers": [
+   {
+    "key": "2",
+    "kind": "latex_sup",
+    "raws": [
+     "^{2+}",
+     "²",
+     "^{2-}"
+    ],
+    "n": 24,
+    "first_page": 1,
+    "first_uid": "u0_5",
+    "ctx": "nce, sensor, $ Hg^{2+} $, mesoporous sil"
+   },
+   {
+    "key": "1,15",
+    "kind": "bare_num",
+    "raws": [
+     "15-1)"
+    ],
+    "n": 2,
+    "first_page": 1,
+    "first_uid": "u0_4",
+    "ctx": "ica material (SBA-15-1), prepared by immo"
+   },
+   {
+    "key": "1",
+    "kind": "bare_num",
+    "raws": [
+     " 1)",
+     "1)",
+     "^{1}",
+     "¹,",
+     "(1)",
+     "¹"
+    ],
+    "n": 11,
+    "first_page": 1,
+    "first_uid": "u0_9",
+    "ctx": "rivative (compound 1) was synthesized a"
+   },
+   {
+    "key": "15",
+    "kind": "bare_num",
+    "raws": [
+     "15)"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_9",
+    "ctx": "orous silica (SBA-15), which is used as"
+   },
+   {
+    "key": "25,30",
+    "kind": "latex_sup",
+    "raws": [
+     "^{25-30}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "$\\text{Hg}^{2+}$,$^{25-30}$ $\\text{Cu}^{2+}$"
+   },
+   {
+    "key": "31,32",
+    "kind": "latex_sup",
+    "raws": [
+     "^{31,32}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "$\\text{Cu}^{2+}$,$^{31,32}$ and $\\text{Fe}^{"
+   },
+   {
+    "key": "3",
+    "kind": "latex_sup",
+    "raws": [
+     "^{3+}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "2}$ and $\\text{Fe}^{3+}$.$^{33}$ Because "
+   },
+   {
+    "key": "33",
+    "kind": "latex_sup",
+    "raws": [
+     "^{33}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "$\\text{Fe}^{3+}$.$^{33}$ Because of the p"
+   },
+   {
+    "key": "29,33",
+    "kind": "latex_sup",
+    "raws": [
+     "^{29-33}"
+    ],
+    "n": 1,
+    "first_page": 1,
+    "first_uid": "u0_6",
+    "ctx": "nching mechanism.$^{29-33}$ The construction"
+   },
+   {
+    "key": "7",
+    "kind": "latex_sup",
+    "raws": [
+     "^{-7}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_6",
+    "ctx": "n $ 1.0 \\times 10^{-7} $ and $ 1.0 \\tim"
+   },
+   {
+    "key": "5",
+    "kind": "latex_sup",
+    "raws": [
+     "^{-5}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_6",
+    "ctx": "d $ 1.0 \\times 10^{-5} $ M. Also, the de"
+   },
+   {
+    "key": "8",
+    "kind": "latex_sup",
+    "raws": [
+     "^{-8}"
+    ],
+    "n": 1,
+    "first_page": 3,
+    "first_uid": "u2_6",
+    "ctx": "s $ 5.0 \\times 10^{-8} $ M (3σ/slope). A"
+   },
+   {
+    "key": "37,38",
+    "kind": "latex_sup",
+    "raws": [
+     "^{37,38}"
+    ],
+    "n": 1,
+    "first_page": 4,
+    "first_uid": "u3_6",
+    "ctx": "-Weller equation:$^{37,38}$ $\\Delta G_{\\text"
+   }
+  ],
+  "complete_keys": [
+   "1",
+   "1,15",
+   "15",
+   "2",
+   "25,30",
+   "29,33",
+   "3",
+   "31,32",
+   "33",
+   "37,38",
+   "5",
+   "7",
+   "8"
+  ],
+  "added_vs_gold": [
+   "1,15",
+   "15",
+   "2",
+   "3",
+   "5",
+   "7",
+   "8"
+  ],
+  "missing_vs_gold": [
+   "2,4",
+   "5,8",
+   "9,14"
+  ],
+  "gold": [
+   "1",
+   "2–4",
+   "5–8",
+   "9–14",
+   "25-30",
+   "31,32",
+   "33",
+   "29-33",
+   "37,38"
+  ],
+  "gold_keys": [
+   "1",
+   "2,4",
+   "25,30",
+   "29,33",
+   "31,32",
+   "33",
+   "37,38",
+   "5,8",
+   "9,14"
+  ],
+  "dropped_sample": [
+   {
+    "raw": " 10)",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_10",
+    "ctx": "then studied (Fig. 10). Because of the h",
+    "reason": "紧跟 図/表/式 编号"
+   },
+   {
+    "raw": " 8)",
+    "kind": "bare_num",
+    "page": 5,
+    "uid": "u4_5",
+    "ctx": "respectively (Fig. 8). It can be seen t",
+    "reason": "紧跟 図/表/式 编号"
+   }
+  ],
+  "notes": "",
+  "unresolved_reason": "文本未确证 3 个 gold 形态：2,4, 5,8, 9,14",
+  "asserted_complete": [
+   "1",
+   "2,4",
+   "25,30",
+   "29,33",
+   "31,32",
+   "33",
+   "37,38",
+   "5,8",
+   "9,14"
+  ],
+  "assert_scope": "B: 只保留 gold 原文，机器新增项见 added_vs_gold（待看图确认）"
+ }
+}
