@@ -69,15 +69,13 @@ class KanjiVolumeIssueTest(unittest.TestCase):
         self.assertEqual(res["issue"]["value"], 4)
 
     def test_tongkwan_go_still_volume(self):
-        # 原有语义不能回退: 裸「N号」是通巻号, 入卷
-        # 2026-12-02[T-20261202-JP-VOL-RECALL] 改：通巻号期刊的 issue 也记同一个 N。
-        # 依据 gold：01218/01532/2025_1/01048 的「期」都标成该通巻号，卷反而标 absent；
-        # J-STAGE 目录名把它们写成 `<卷>_0_<卷>_<页>`。只写卷会让这 4 篇期号全漏，
-        # 期召回卡在 84.2%（要求 ≥85）。双填后 issue_from_tongkwan 记下来源，可单独回滚。
+        # 2026-12-07 人类裁决 B: 刊头裸「N号」= 期号, 卷留空。
+        # 依据 gold: 01218/01532/2025_1/01048 的「期」都标该 N、卷标 absent。
+        # 旧口径(12-02)为补期召回而双填卷与期, 等于凭空造卷号 —— 已按裁决回退。
         res = issue.extract(
             [(0, "h", u"活断層研究 63号 1~17 2025", "header")],
             1, set())
-        self.assertEqual(res["volume"]["value"], 63)
+        self.assertIsNone(res["volume"]["value"])
         self.assertEqual(res["issue"]["value"], 63)
         self.assertEqual(res["_audit"].get("issue_from_tongkwan"), 63)
 
@@ -191,11 +189,12 @@ class KanjiVolumeIssueTest(unittest.TestCase):
         self.assertEqual(res["journal"]["value"], u"映像情報メディア学会冬季大会")
 
     def test_tongkwan_go_alone_counts_as_volume(self):
-        # 同行无「第N巻」时, 「第42号」是通巻号=卷(00541 女性学年報); 有第N巻时才是期号
+        # 2026-12-07 裁决 B: 同行无「第N巻」时, 「第42号」是期号, 卷留空(00541 女性学年報);
+        # 有第N巻时 42 号仍是期号、卷取 N。
         res = issue.extract(
             [(0, "h", u"日本女性学研究会 女性学年報 第 42 号 2021年 12 月", "header")], 1, set())
-        self.assertEqual(res["volume"]["value"], 42)
-        self.assertEqual(res["issue"]["value"], 42)   # 通巻双填，见上一条
+        self.assertIsNone(res["volume"]["value"])
+        self.assertEqual(res["issue"]["value"], 42)
         res2 = issue.extract([(0, "h", u"日消誌 2016 第113巻 第 2 号", "header")], 1, set())
         self.assertEqual(res2["volume"]["value"], 113)
         self.assertEqual(res2["issue"]["value"], 2)
@@ -404,11 +403,12 @@ class BareVolumeIssueTest(unittest.TestCase):
         self.assertIsNone(res["issue"]["value"])
 
     def test_tongkwan_journal_unchanged(self):
-        # 反例: 无任何 N巻 的刊, 「63号」仍是通巻号=卷(活断層研究)
+        # 2026-12-07 裁决 B: 无任何 N巻 的刊, 「63号」是**期号**, 卷留空
+        # (gold 2025_1: 卷=absent_in_source / 期=63)
         res = issue.extract(
             [(0, "h", u"活断層研究 63号 1~17 2025", "header")], 1, set())
-        self.assertEqual(res["volume"]["value"], 63)
-        self.assertEqual(res["issue"]["value"], 63)   # 通巻双填
+        self.assertIsNone(res["volume"]["value"])
+        self.assertEqual(res["issue"]["value"], 63)
 
 class EnglishVolumeFormTest(unittest.TestCase):
     """2026-11-30[JP-VOL] 「卷.期: 页」与「卷 (年)」两种英文卷号形态。"""

@@ -919,16 +919,19 @@ def extract(source, n_pages, excluded_folds):
             # 上面的分支就把号记进 issue 了, 不会落到这里。
             vol_source = ("header_kugou" if vol_w in vol_on_hdr
                           else "issue_fallback")
+    # 2026-12-07[人类裁决 B] 通巻号口径：刊头只写「N号」、没有任何卷形态时，
+    # 这个 N 是**期号**，原文没有卷号（gold: 2025_1 活断層研究 63号 →
+    # 卷=absent_in_source / 期=63；同类 23 篇）。旧口径(12-02)双填卷与期，
+    # 等于凭空造一个卷号换覆盖率 —— 按人类裁决改回 gold 语义。
+    # 正文里的裸「N号」不在此列（vol_on_hdr=False），仍按 issue_fallback 标记留给人看。
     issue_from_tongkwan = None
-    if (i_w is None and vol_w is not None and vol_w in vol_go
-            and vol_w not in vol_shape and vol_source == "header_kugou"):
-        # 2026-12-02[T-20261202-JP-VOL-RECALL] 通巻号期刊：「N号」既是卷也是期
-        # （活断層研究 63号 / 大学入試研究ジャーナル第31号 / 都市住宅学85号）。
-        # 这类刊没有独立卷号体系，J-STAGE 把 volume 与 issue 写成同一个 N，
-        # gold 也是两边都记。只在卷确实来自「N号」（vol_go 且非卷形态）时补。
-        i_w, i_sup = vol_w, list(vol_sup)
+    if (vol_w is not None and vol_w in vol_go
+            and vol_w not in vol_shape and vol_w not in vol_doi
+            and vol_w in vol_on_hdr):
         issue_from_tongkwan = vol_w
-        i_dropped = None    # 不再算「被吸收」：期号确实写出来了
+        if i_w is None:
+            i_w, i_sup = vol_w, list(vol_sup)
+        vol_w, vol_sup, vol_source = None, [], "none"
     # 2026-12-01[JP-AUDIT-FIX] volume_conflict 改为「有冲突才出现」。
     # 旧写法恒写 None, 而判据只比 vol_juan(刊头「N巻」) 与最终卷号 —— 「N巻」本身
     # 就在 vol_vol 组里, 实际只有「권 与 N巻 同时出现」才算, 日文库全库 0 样本,
@@ -1437,6 +1440,82 @@ def excluded_heads(meta):
     return excluded
 
 
+_RE_ID_NAME = re.compile(r"^(\d+)_([A-Za-z][A-Za-z0-9.\-]{2,})_(\d+)_(\d+)_")
+_RE_VOL_BARE = re.compile(u"(?<!\\d)(\\d{1,3})\\s*[\\(（]\\s*(\\d{1,2})\\s*[\\)）]")
+
+
+def _num_seg(s):
+    s = str(s or "").strip()
+    if not re.fullmatch(r"\d{1,3}", s):
+        return None
+    if set(s) <= {"0"}:
+        return None
+    return s
+
+
+def _filename_vol_issue(doc):
+    """目录名形态 id_code_vol_issue_*: 取上传元数据里的卷/期（非 OCR 来源）。"""
+    m = _RE_ID_NAME.match(str(doc or ""))
+    if not m:
+        return None, None
+    return _num_seg(m.group(3)), _num_seg(m.group(4))
+
+
+def _header_bare_volume(source, issue_value, fissue):
+    """页眉「刊名 N (M)」形态: N=卷, M=期。仅当括号里的期号与已知期一致时采用。"""
+    for item in (source or [])[:8]:
+        try:
+            pg, uid, text = item[0], item[1], item[2]
+        except Exception:
+            continue
+        if pg not in (0, 1):
+            continue
+        t = str(text or "")
+        if len(t) > 160:
+            continue
+        m = _RE_VOL_BARE.search(t)
+        if not m:
+            continue
+        vol, iss = m.group(1), m.group(2)
+        if str(vol) == str(iss):
+            continue
+        if issue_value and iss != str(issue_value):
+            continue
+        if fissue and iss != fissue:
+            continue
+        if not (issue_value or fissue):
+            continue          # 期号全无时不做猜测
+        return vol, {"page": pg, "uid": uid, "text": t[:120]}
+    return None, None
+
+
+def _joint_fill(doc, source, res, audit):
+    """卷/期兜底: 只填空值。页眉裸数字(OCR) 优先, 其次文件名(非 OCR, 标 source=filename)。"""
+    fvol, fiss = _filename_vol_issue(doc)
+    # 通巻号刊（gold: 卷 absent / 期 N）: 文件名第 3 段就是那个号, 不能拿它补卷,
+    # 否则等于把刚按裁决清掉的假卷又填回来。
+    _tk = int(audit.get("issue_from_tongkwan") or 0)
+    filled = {}
+    vol = (res.get("volume") or {}).get("value")
+    iss = (res.get("issue") or {}).get("value")
+    if vol is None:
+        v, ev = _header_bare_volume(source, iss, fiss)
+        if v is not None:
+            res["volume"] = {"value": int(v), "confidence": {"level": "mid", "source": "header_bare"}}
+            filled["volume"] = {"value": int(v), "source": "header_bare", "evidence": ev}
+            vol = int(v)
+        elif fvol is not None and str(fvol) != str(iss) and int(fvol) != _tk:
+            res["volume"] = {"value": int(fvol), "confidence": {"level": "mid", "source": "filename"}}
+            filled["volume"] = {"value": int(fvol), "source": "filename"}
+            vol = int(fvol)
+    if iss is None and fiss is not None and str(fiss) != str(vol):
+        res["issue"] = {"value": int(fiss), "confidence": {"level": "mid", "source": "filename"}}
+        filled["issue"] = {"value": int(fiss), "source": "filename"}
+    if filled:
+        audit["joint_fill"] = filled
+    return res, audit
+
+
 def issue_doc(doc, out_root):
     """单篇: 来源行收集 → extract() → 页码推断兜底 → metadata.json 新字段 + audit.issue。"""
     doc_dir = os.path.join(out_root, doc)
@@ -1500,6 +1579,9 @@ def issue_doc(doc, out_root):
         }
         audit["journal_fallback_from_en"] = True
         audit["journal_fallback_value"] = _je.get("value")
+
+    # —— 卷/期兜底（2026-12-07）: 页眉裸数字形态 + 上传元数据(文件名)，只填空值 ——
+    res, audit = _joint_fill(doc, source, res, audit)
 
     # —— 落盘 ——
     # 2026-12-01[JP-KW-FIX] 原文关键词一旦抽到, 推定词必须退场:
@@ -1668,14 +1750,14 @@ def _selftest():
     r = extract([(0, "u0", "診断病理 2025, 42 (2)")], 1, set())
     ok21 = (r["journal"]["value"] == u"診断病理" and r["volume"]["value"] == 42
             and r["issue"]["value"] == 2 and r["year"]["value"] == 2025)
-    # 22) 日文页眉「刊名 N号 页 年」(「活断層研究 63号 1~17 2025」, 2026-11-13): 卷=63(通巻号),
-    #     英名行「Active Fault Research, No. 63, P. 1~17, 2025」→ journal_en; 同号不再重复记期
+    # 22) 日文页眉「刊名 N号 页 年」(「活断層研究 63号 1~17 2025」): 只有号、无卷形态 →
+    #     63 是**期号**, 卷留空（gold 2025_1: 卷=absent_in_source / 期=63，2026-12-07 裁决 B）
     src = [(p, "u%d" % p, u"活断層研究 63号 1~17 2025") for p in (0, 1, 2)] + \
           [(0, "u9", "Active Fault Research, No. 63, P. 1~17, 2025")]
     r = extract(src, 3, set())
     ok22 = (r["journal"]["value"] == u"活断層研究"
             and r["journal_en"]["value"] == "Active Fault Research"
-            and r["volume"]["value"] == 63 and r["issue"]["value"] is None
+            and r["volume"]["value"] is None and r["issue"]["value"] == 63
             and r["year"]["value"] == 2025 and r["pages"]["value"] == "1-17")
     # 23) J-STAGE 型 DOI 补期号(Proteome Letters 2020 ; 5 : 55-63 / Doi:10.14889/jpros.5.2_55):
     #     页眉只有拉丁刊名 → DOI 前缀定 journal, jpros.5.2_55 → 卷5/期2

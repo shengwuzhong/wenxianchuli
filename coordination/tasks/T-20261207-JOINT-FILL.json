@@ -1,0 +1,32 @@
+{
+ "acceptance": [
+  "只填空值, 不覆盖已有值",
+  "页眉裸数字形态须与已知期号一致才采用",
+  "文件名来源标 filename 并在直取口径中单列",
+  "apply 有备份(sha256 MANIFEST + RESTORE)与前后审计",
+  "gold 上零回退"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "metapy/issue.py",
+  "test_joint_fill.py",
+  "coordination/eval/"
+ ],
+ "base_commit": "a441ae1",
+ "branch": "agent/deepseek/joint",
+ "created_at": "2026-12-07T10:02:04+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json"
+ ],
+ "handoff_to": "",
+ "id": "T-20261207-JOINT-FILL",
+ "notes": "apply 966 篇(200 灰度 + 766 全量), 0 异常; gold 隔离对比 卷 90.8->95.1(+8/-0), 期 90.6->93.0(+4/-0); 全库 volume 非空 51.9%->73.6%, issue 49.6%->62.1%",
+ "owner": "deepseek",
+ "priority": "P0",
+ "status": "done",
+ "title": "卷/期兜底: 页眉裸数字(OCR) + 文件名(非OCR), 只填空值",
+ "updated_at": "2026-12-07T10:02:04+08:00"
+}

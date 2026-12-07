@@ -1,0 +1,21 @@
+{
+ "branch": "agent/deepseek/joint",
+ "checks": {
+  "no_frozen_changes": true,
+  "no_generated_changes": true,
+  "no_secrets": true,
+  "scope_match": true,
+  "tests_pass": true
+ },
+ "evidence": "全量 594+ 例 OK(34 skip); issue 自检 25/25; gold 隔离对比 卷 90.8->95.1(+8/-0)、期 90.6->93.0(+4/-0); 兜底 apply 966 篇 0 异常、备份 68.4MB sha256 校验; 通巻 B 回刷 35 篇、备份 70/70 sha256 通过",
+ "follow_up": [
+  "合并后需在 GUI 侧确认 volume/issue 展示无异常",
+  "通巻号来源非 OCR(文件名)部分须在直取口径单列"
+ ],
+ "head": "f4cefa3",
+ "must_fix": [],
+ "reviewed_at": "2026-12-07T10:36:07+08:00",
+ "reviewer": "deepseek",
+ "task": "T-20261207-JOINT-INTEG",
+ "verdict": "approve"
+}
