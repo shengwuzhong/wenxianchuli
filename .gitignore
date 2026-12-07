@@ -103,3 +103,11 @@ coordination/tasks/*/fetch_log*.jsonl
 
 # 盲评页图(46MB, 可由 blind_view.py 重建)
 coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/
+
+# 2026-12-07 生成物入库边界：派生大表/补丁快照/字节码不入库
+*.pyc
+coordination/eval/*.csv
+coordination/patches/*.patch
+coordination/tasks/*/p1_plan.json
+coordination/tasks/*/p1_dryrun.json
+coordination/tasks/*/api_result.jsonl

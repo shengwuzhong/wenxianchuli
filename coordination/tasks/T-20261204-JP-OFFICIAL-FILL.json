@@ -1,0 +1,29 @@
+{
+ "id": "T-20261204-JP-OFFICIAL-FILL",
+ "title": "官方回填 P1/P3: 作者/机构填空 + 页码修正",
+ "priority": "P1",
+ "owner": "workbuddy",
+ "status": "review",
+ "depends_on": [],
+ "allowed_files": [
+  "coordination/tasks/T-20261204-JP-OFFICIAL-FILL/"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/",
+  "channels.local.json",
+  "_server.lock",
+  ".workbuddy/",
+  "__pycache__/"
+ ],
+ "allow_frozen": [],
+ "branch": "agent/workbuddy/T-20261204-JP-OFFICIAL-FILL",
+ "base_commit": "main",
+ "acceptance": [],
+ "handoff_to": "",
+ "created_at": "2026-12-04T08:28:58+00:00",
+ "updated_at": "2026-12-04T09:28:32+00:00"
+}

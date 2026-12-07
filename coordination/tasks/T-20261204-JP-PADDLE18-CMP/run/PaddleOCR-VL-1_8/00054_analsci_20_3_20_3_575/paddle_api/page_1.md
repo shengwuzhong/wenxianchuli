@@ -1,0 +1,39 @@
+<div style="text-align: center;">Table 1 Standard operation conditions</div>
+
+
+
+<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Stage</td><td style='text-align: center; word-wrap: break-word;'>Atomizer operation</td><td style='text-align: center; word-wrap: break-word;'>Temperature/°C</td><td style='text-align: center; word-wrap: break-word;'>Time/s</td><td style='text-align: center; word-wrap: break-word;'>Ar/ml min $^{-1}$</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>Dry</td><td style='text-align: center; word-wrap: break-word;'>80 - 150</td><td style='text-align: center; word-wrap: break-word;'>30</td><td style='text-align: center; word-wrap: break-word;'>200</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>Pyrolysis</td><td style='text-align: center; word-wrap: break-word;'>150 - 360</td><td style='text-align: center; word-wrap: break-word;'>20</td><td style='text-align: center; word-wrap: break-word;'>200</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3</td><td style='text-align: center; word-wrap: break-word;'>Pyrolysis</td><td style='text-align: center; word-wrap: break-word;'>360 - 360</td><td style='text-align: center; word-wrap: break-word;'>20</td><td style='text-align: center; word-wrap: break-word;'>200</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4</td><td style='text-align: center; word-wrap: break-word;'>Atomizing $^{a}$</td><td style='text-align: center; word-wrap: break-word;'>2560 - 2560</td><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>0</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'>Cleaning</td><td style='text-align: center; word-wrap: break-word;'>2560 - 2560</td><td style='text-align: center; word-wrap: break-word;'>3</td><td style='text-align: center; word-wrap: break-word;'>200</td></tr></table>
+
+a. Optical temperature controller was used.
+
+Wavelength, 228.8 nm; bandwidth, 1.3 nm; time constant, 0.1 s.
+
+Ltd., Marunouchi Tokyo, Japan). The maximum absorbance was monitored throughout the present study. The standard operation conditions are summarized in Table 1. A Cd hollow-cathode lamp of Hitachi 208-2008 was used as a radiation source. A pyrolytic graphite-coated graphite furnace (Part No. 190-6003, Hitachi) was utilized throughout. The furnace inner wall temperature during pyrolysis was observed with a Pt-Rh thermocouple. The maximum temperature during atomizing was measured by a Chino Model IR-AH1S radiation thermometer. Gilson micropipettes (Gilson Medical Electronics, Villier-leBel, France) were used for sample injection and to prepare solutions with the checking periodically by weighing. A portable clean booth of Iuchi Model PC-100S (Tenmann, Osaka, Japan) corresponding to class 100 with a HEPA filter was used for sample preparations. A Milli-Q Academic system after being deionized by an Elix 5 system (Millipore Co., Inc.) was used for water purification.
+
+## Reagents and samples
+
+A commercially available stock solution of Cd was used (Kanto Chemical Co., Nihonbashihoncho, Tokyo, Japan). An aliquot of this solution was diluted as required before use. A reagent of  $ NH_{4}H_{2}PO_{4} $ and  $ (NH_{4})_{2}HPO_{4} $ (Kanto Chemical Co.) was used as a chemical modifier. A blank test for the modifier solution was undertaken. Aqueous 0.1 mol dm $ ^{-3} $ solutions of tungsten were prepared as a treatment solution. Sodium tungstate(VI) dihydrate (Kanto Chemical Co.) was used. Other solutions were prepared from analytical-reagent grade chemicals.
+
+Tap-water samples were taken in Tokushima, Kitajima and Aizumi cities in Tokushima; the sample was taken after running the tap for a few minutes and analyzed without further treatment. Snow samples were taken on the campus of Iwate University in Morioka sited in North Japan and the campus of the University of Tokushima in Tokushima in South West Japan. No filtration was carried out. River-water samples were taken from the Sonose and Yoshino River in an unpolluted river in Tokushima.
+
+A certified reference material of Ottawa River water SLRS-4 prepared by National Research Council Canada (NRC) was used.
+
+## Recommended procedure
+
+The surface treatment was carried out by a single-drop coating method, viz., 100 µl of a 0.1 mol  $ l^{-1} $ solution of tungsten injected into the PG furnace and the atomization cycle was carried out. $ ^{8} $ A 5-µl volume of phosphate modifier (4 w/v%  $ NH_{4}H_{2}PO_{4} $) was introduced additionally into a W-treated PG furnace by manual pipetting after a 100 µl portion of the sample solution had been introduced. The maximum and integrated absorbance values corresponding to Cd were obtained during atomizing in the
+
+<div style="text-align: center;"><img src="imgs/img_in_chart_box_661_159_1020_474.jpg" alt="Image" width="30%" /></div>
+
+
+<div style="text-align: center;">Fig. 1 Effect of the pyrolysis temperature on the maximum absorbance of 200 ng  $ l^{-1} $ of Cd in the presence of a phosphate chemical modifier with the W-treated PG furnace. Sample, 100 μl; modifier, 5 μl. Matrix modifier: ■, no modifier; ●, 4 w/v%  $ NH_{4}H_{2}PO_{4} $; ▲, 1 w/v%  $ NH_{4}H_{2}PO_{4} $; ○, 4 w/v%  $ (NH_{4})_{2}HPO_{4} $; △, 4 w/v%  $ (NH_{4})_{2}HPO_{4} $.</div>
+
+
+standard atomization cycle. Sample operations were carried out in a clean booth. The blank solution was tested for Cd contamination from the experimental environment.
+
+## Results and Discussion
+
+Figure 1 shows that the effect of the pyrolysis temperature on the maximum absorbance for 200 ng  $ l^{-1} $ of Cd with the W-treated PG furnace with phosphate modifiers. When the modifier was absent, the maximum absorbance was decreased at temperatures above 360°C. When 1 and 4 w/v%  $ NH_{4}H_{2}PO_{4} $ was added, the maximum absorbance was decreased at temperatures above 540 and 600°C, respectively. When 1 and 4 w/v%  $ (NH_{4})_{2}HPO_{4} $ was added, the maximum absorbance was decreased at temperatures above 360 and 480°C, respectively. At this time, 4 w/v%  $ NH_{4}H_{2}PO_{4} $ was selected as a working modifier because of its better tolerable pyrolysis temperature, relatively low background absorption and sensitivity enhancement. A pyrolysis temperature of 360°C was selected as an optimum one from the view point of a better standard deviation.
+
+Table 2 shows the effect of the  $ NH_{4}H_{2}PO_{4} $ modifier on the maximum absorbance of Cd, which was examined in the presence of nitrate, chloride and sulfate of major alkaline and alkaline earth ions and in the presence of heavy metal ions, commonly found in snow, rain, river and tap water according to the recommended procedure. Up to the matrix concentration of  $ NaNO_{3} $,  $ KNO_{3} $,  $ Na_{2}SO_{4} $ and  $ K_{2}SO_{4} $ of 100 mg  $ l^{-1} $ of cation,  $ Mg(NO_{3})_{2} $,  $ Ca(NO_{3})_{2} $, NaCl, KCl, and  $ CaCl_{2} $ of 50 mg  $ l^{-1} $,  $ MgSO_{4} $ of 20 mg  $ l^{-1} $, and  $ Fe(NO_{3})_{3} $,  $ MnCl_{2} $,  $ Ni(NO_{3})_{2} $, and  $ Co(NO_{3})_{2} $ of 1 mg  $ l^{-1} $, the relative absorbance for 200 ng  $ l^{-1} $ of Cd was recovered in the range of 0.91 - 1.08 using each chemical modifier.
+
+The slope of the calibration curve (sensitivity), the calculated limit of detection (LOD, 3σ) and the relative standard deviation (RSD) at 100 ng  $ l^{-1} $ of Cd was obtained (n = 5) under the recommended procedure. The sensitivity, LOD and RSD were 0.807  $ ng^{-1} $ l, 1.1 ng  $ l^{-1} $ and 2.0% for the  $ NH_{4}H_{2}PO_{4} $ modifier, respectively. The observed LOD was better than that (2.5 ng  $ l^{-1} $) with the Pd modifier and the W-treated PG. The dynamic

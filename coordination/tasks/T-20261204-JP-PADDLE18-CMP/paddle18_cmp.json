@@ -1,0 +1,249 @@
+{
+ "models": [
+  "PaddleOCR-VL-1.6",
+  "PaddleOCR-VL-1.8"
+ ],
+ "docs": [
+  {
+   "doc": "00010_arepj_53_0_53_199",
+   "zone": "out",
+   "models": {
+    "PaddleOCR-VL-1.8": {
+     "pages": 6,
+     "blocks": 95,
+     "per_page": 15.8,
+     "tables": 4,
+     "chars": 8483,
+     "cats": {
+      "Page-header": 4,
+      "Section-header": 10,
+      "Text": 44,
+      "Table": 4,
+      "Caption": 16,
+      "Page-number": 6,
+      "Picture": 11
+     },
+     "bbox_range": [
+      0.081,
+      0.06,
+      0.92,
+      0.934
+     ]
+    }
+   },
+   "error": {
+    "PaddleOCR-VL-1.6": "RuntimeError: 解析失败: OCR服务请求失败，状态码 500"
+   },
+   "elapsed": {
+    "PaddleOCR-VL-1.8": 89.0
+   }
+  },
+  {
+   "doc": "00054_analsci_20_3_20_3_575",
+   "zone": "out",
+   "models": {
+    "PaddleOCR-VL-1.6": {
+     "pages": 3,
+     "blocks": 71,
+     "per_page": 23.7,
+     "tables": 4,
+     "chars": 17531,
+     "cats": {
+      "Page-header": 3,
+      "Page-number": 3,
+      "Text": 42,
+      "Section-header": 9,
+      "Footnote": 1,
+      "Caption": 8,
+      "Table": 4,
+      "Picture": 1
+     },
+     "bbox_range": [
+      0.082,
+      0.061,
+      0.914,
+      0.947
+     ]
+    },
+    "PaddleOCR-VL-1.8": {
+     "pages": 3,
+     "blocks": 72,
+     "per_page": 24.0,
+     "tables": 4,
+     "chars": 18010,
+     "cats": {
+      "Page-header": 3,
+      "Page-number": 3,
+      "Text": 43,
+      "Section-header": 9,
+      "Footnote": 1,
+      "Caption": 8,
+      "Table": 4,
+      "Picture": 1
+     },
+     "bbox_range": [
+      0.083,
+      0.059,
+      0.914,
+      0.947
+     ]
+    }
+   },
+   "elapsed": {
+    "PaddleOCR-VL-1.6": 21.1,
+    "PaddleOCR-VL-1.8": 342.1
+   },
+   "text_similarity": 0.9726,
+   "chars_delta": 397
+  },
+  {
+   "doc": "00021_brte_24_1_24_7",
+   "zone": "out",
+   "models": {
+    "PaddleOCR-VL-1.6": {
+     "pages": 6,
+     "blocks": 99,
+     "per_page": 16.5,
+     "tables": 7,
+     "chars": 16667,
+     "cats": {
+      "Page-header": 7,
+      "Page-number": 6,
+      "Section-header": 7,
+      "Text": 51,
+      "Footnote": 3,
+      "Caption": 18,
+      "Table": 7
+     },
+     "bbox_range": [
+      0.08,
+      0.043,
+      0.919,
+      0.911
+     ]
+    },
+    "PaddleOCR-VL-1.8": {
+     "pages": 6,
+     "blocks": 103,
+     "per_page": 17.2,
+     "tables": 9,
+     "chars": 16148,
+     "cats": {
+      "Page-header": 6,
+      "Page-number": 6,
+      "Text": 50,
+      "Section-header": 8,
+      "Footnote": 4,
+      "Caption": 20,
+      "Table": 9
+     },
+     "bbox_range": [
+      0.079,
+      0.043,
+      0.919,
+      0.912
+     ]
+    }
+   },
+   "elapsed": {
+    "PaddleOCR-VL-1.6": 23.5,
+    "PaddleOCR-VL-1.8": 99.0
+   },
+   "text_similarity": 0.9795,
+   "chars_delta": -353
+  },
+  {
+   "doc": "00082_ktpps_2018_65_2018_26",
+   "zone": "out",
+   "models": {
+    "PaddleOCR-VL-1.6": {
+     "pages": 3,
+     "blocks": 80,
+     "per_page": 26.7,
+     "tables": 3,
+     "chars": 6963,
+     "cats": {
+      "Page-number": 3,
+      "Page-header": 3,
+      "Section-header": 21,
+      "Text": 33,
+      "Footnote": 5,
+      "Caption": 10,
+      "Table": 3,
+      "Picture": 2
+     },
+     "bbox_range": [
+      0.066,
+      0.052,
+      0.933,
+      0.939
+     ]
+    }
+   },
+   "elapsed": {
+    "PaddleOCR-VL-1.6": 47.7
+   },
+   "error": {
+    "PaddleOCR-VL-1.8": "RuntimeError: 排队总超时(>900s): 服务端一直没开始解析"
+   }
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "zone": "out",
+   "models": {
+    "PaddleOCR-VL-1.6": {
+     "pages": 8,
+     "blocks": 130,
+     "per_page": 16.2,
+     "tables": 2,
+     "chars": 17618,
+     "cats": {
+      "Page-header": 8,
+      "Section-header": 17,
+      "Text": 80,
+      "Footnote": 4,
+      "Page-number": 14,
+      "Caption": 3,
+      "Table": 2,
+      "Picture": 2
+     },
+     "bbox_range": [
+      0.076,
+      0.064,
+      0.922,
+      0.932
+     ]
+    },
+    "PaddleOCR-VL-1.8": {
+     "pages": 8,
+     "blocks": 130,
+     "per_page": 16.2,
+     "tables": 2,
+     "chars": 17881,
+     "cats": {
+      "Page-header": 9,
+      "Section-header": 18,
+      "Text": 79,
+      "Footnote": 4,
+      "Page-number": 13,
+      "Caption": 3,
+      "Table": 2,
+      "Picture": 2
+     },
+     "bbox_range": [
+      0.076,
+      0.063,
+      0.923,
+      0.932
+     ]
+    }
+   },
+   "elapsed": {
+    "PaddleOCR-VL-1.6": 16.2,
+    "PaddleOCR-VL-1.8": 567.4
+   },
+   "text_similarity": 0.966,
+   "chars_delta": -73
+  }
+ ]
+}

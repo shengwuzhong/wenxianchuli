@@ -1,0 +1,95 @@
+{
+ "base": 3677,
+ "corpus_total": 3846,
+ "excluded": {
+  "announcement": 2,
+  "cover": 6,
+  "magazine": 5,
+  "multi_abstract": 126,
+  "program": 11,
+  "toc": 19
+ },
+ "fields": {
+  "abstract": {
+   "backfill_excluded": 0,
+   "nonempty": 1779,
+   "traceable": 1779
+  },
+  "affiliations": {
+   "backfill_excluded": 0,
+   "nonempty": 2878,
+   "traceable": 2862
+  },
+  "authors": {
+   "backfill_excluded": 0,
+   "nonempty": 2975,
+   "traceable": 2969
+  },
+  "body": {
+   "backfill_excluded": 0,
+   "nonempty": 3642,
+   "traceable": 3638
+  },
+  "citation_spans": {
+   "backfill_excluded": 0,
+   "nonempty": 2140,
+   "traceable": 2138
+  },
+  "datasets": {
+   "backfill_excluded": 0,
+   "nonempty": 317,
+   "traceable": 317
+  },
+  "funding": {
+   "backfill_excluded": 0,
+   "nonempty": 644,
+   "traceable": 644
+  },
+  "issue": {
+   "backfill_excluded": 0,
+   "nonempty": 1824,
+   "traceable": 1824
+  },
+  "journal": {
+   "backfill_excluded": 381,
+   "nonempty": 2353,
+   "traceable": 2353
+  },
+  "keywords": {
+   "backfill_excluded": 0,
+   "nonempty": 1904,
+   "traceable": 1904
+  },
+  "pages": {
+   "backfill_excluded": 0,
+   "nonempty": 3341,
+   "traceable": 1753
+  },
+  "references": {
+   "backfill_excluded": 0,
+   "nonempty": 2159,
+   "traceable": 2159
+  },
+  "software": {
+   "backfill_excluded": 0,
+   "nonempty": 434,
+   "traceable": 434
+  },
+  "title": {
+   "backfill_excluded": 0,
+   "nonempty": 3642,
+   "traceable": 3517
+  },
+  "volume": {
+   "backfill_excluded": 0,
+   "nonempty": 1908,
+   "traceable": 1908
+  },
+  "year": {
+   "backfill_excluded": 0,
+   "nonempty": 2703,
+   "traceable": 2637
+  }
+ },
+ "note": "分母=base（16 类共用）；准确率需原文事实标注，全库仅 295 篇有标注，故本表给直取抽到率与可回溯率"
+}

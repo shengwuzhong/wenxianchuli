@@ -1,0 +1,249 @@
+{
+ "anchor": {
+  "abstract": 192,
+  "issue": 500,
+  "journal": 189,
+  "keywords": 440,
+  "pages": 699,
+  "references": 470,
+  "volume": 443,
+  "year": 795
+ },
+ "date": "12-04",
+ "entity_source": {
+  "both": 0,
+  "llm": 0,
+  "none": 767,
+  "rule": 249
+ },
+ "meta": {
+  "abstract": 473,
+  "affiliations": 768,
+  "authors": 816,
+  "body": 999,
+  "citation_spans": 473,
+  "datasets": 64,
+  "funding": 152,
+  "issue": 471,
+  "journal": 718,
+  "keywords": 459,
+  "pages": 906,
+  "references": 495,
+  "software": 70,
+  "title": 1002,
+  "volume": 473,
+  "year": 696
+ },
+ "n_docs": 1016,
+ "ocr": {
+  "chars": 13180882,
+  "empty_pages": 3,
+  "ge3_pages": 551,
+  "has_unified": 1016,
+  "lt200chars": 7,
+  "no_text": 0,
+  "pages": 4747
+ },
+ "ocr_extract": {
+  "abstract": 192,
+  "affiliations": 745,
+  "authors": 721,
+  "issue": 262,
+  "journal": 232,
+  "keywords": 430,
+  "pages": 620,
+  "references": 470,
+  "title": 1014,
+  "volume": 244,
+  "year": 680
+ },
+ "rates": {
+  "empty_page_ratio": 0.0006,
+  "ocr_has_text": 1.0,
+  "ocr_lt200": 0.0069
+ },
+ "suspect": [
+  {
+   "chars": 23314,
+   "doc": "04871_shokuiku_12_1_12_41",
+   "signals": [
+    "有参考文献表",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "視覚教材を用いた食育プログラム実施の効果 —「一汁三菜」のランチシートと実物大そ",
+   "type": "program",
+   "zone": "A"
+  },
+  {
+   "chars": 64753,
+   "doc": "05006_mhc_10_3_10_167",
+   "signals": [
+    "有参考文献表",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "MHC Vol. 10, No. 3 171",
+   "type": "multi_abstract",
+   "zone": "A"
+  },
+  {
+   "chars": 9238,
+   "doc": "05056_enrihappyou_10_0_10_1",
+   "signals": [
+    "有参考文献表",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "電子航法研究所の国際技術交流プログラム",
+   "type": "program",
+   "zone": "A"
+  },
+  {
+   "chars": 4340,
+   "doc": "05226_bag_6_2_6_167",
+   "signals": [
+    "有要旨/Abstract 段",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "関連学会集会案内および公募案内《《",
+   "type": "announcement",
+   "zone": "A"
+  },
+  {
+   "chars": 4732,
+   "doc": "05266_jpsgaiyo_60.1.4_0_60.1.4_727_2",
+   "signals": [
+    "有参考文献表",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "高エネルギー電子線とフォトニック結晶との 相互作用に関する実験Ⅶ",
+   "type": "multi_abstract",
+   "zone": "A"
+  },
+  {
+   "chars": 34191,
+   "doc": "04122_jaabe_7_1_7_1_85",
+   "signals": [
+    "有要旨/Abstract 段",
+    "有参考文献表",
+    "正文>=3000字"
+   ],
+   "title": "Korea Experience Project Management Cons",
+   "type": "program",
+   "zone": "B"
+  },
+  {
+   "chars": 4838,
+   "doc": "04133_jpsgaiyo_63.2.2_0_63.2.2_147_2",
+   "signals": [
+    "有参考文献表",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "Multiple ionization of atoms and cluster",
+   "type": "multi_abstract",
+   "zone": "B"
+  },
+  {
+   "chars": 5556,
+   "doc": "04266_jpsgaiyo_60.1.3_0_60.1.3_570_4",
+   "signals": [
+    "有参考文献表",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "La2-2xSr1+2xMn2O7(x=0.35) の Tc 近傍における磁気コ",
+   "type": "multi_abstract",
+   "zone": "B"
+  },
+  {
+   "chars": 5835,
+   "doc": "04791_jpsgaiyo_57.1.2_0_57.1.2_278_3",
+   "signals": [
+    "有参考文献表",
+    "正文>=3000字",
+    "有署名+所属"
+   ],
+   "title": "27aXK-9 一般化シフト写像における異常拡散の Tsallis 統計による特",
+   "type": "multi_abstract",
+   "zone": "B"
+  }
+ ],
+ "types": {
+  "announcement": 1,
+  "article": 973,
+  "cover": 3,
+  "multi_abstract": 30,
+  "program": 4,
+  "toc": 5
+ },
+ "verifiable": {
+  "abstract": [
+   473,
+   473
+  ],
+  "affiliations": [
+   764,
+   768
+  ],
+  "authors": [
+   815,
+   816
+  ],
+  "body": [
+   997,
+   999
+  ],
+  "citation_spans": [
+   471,
+   473
+  ],
+  "datasets": [
+   64,
+   64
+  ],
+  "funding": [
+   152,
+   152
+  ],
+  "issue": [
+   471,
+   471
+  ],
+  "journal": [
+   608,
+   718
+  ],
+  "keywords": [
+   459,
+   459
+  ],
+  "pages": [
+   510,
+   906
+  ],
+  "references": [
+   495,
+   495
+  ],
+  "software": [
+   70,
+   70
+  ],
+  "title": [
+   965,
+   1002
+  ],
+  "volume": [
+   473,
+   473
+  ],
+  "year": [
+   680,
+   696
+  ]
+ }
+}
