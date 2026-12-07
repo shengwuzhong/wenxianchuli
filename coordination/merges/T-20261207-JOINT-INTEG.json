@@ -1,0 +1,16 @@
+{
+ "base": "bd5e8f8",
+ "merge_commit": "5b56c66",
+ "merged_at": "2026-12-07T11:02:57+08:00",
+ "note": "golden.py run 因耗时/阻塞未在本闸门执行, 已列入合并后验证项",
+ "pushed": false,
+ "source_branch": "agent/deepseek/joint",
+ "source_head": "cb9f351",
+ "task": "T-20261207-JOINT-INTEG",
+ "tasks": [
+  "T-20261207-JOINT-FILL",
+  "T-20261207-JOINT-INTEG"
+ ],
+ "tool": "deepseek",
+ "verification": "全量单测 594+ OK(34 skip); issue 自检 25/25; merge_check OK(范围/评审闸门); gold apply 隔离对比 卷 90.8->95.1(+8/-0)、期 90.6->93.0(+4/-0); 兜底 apply 966 篇 0 异常, 备份 68.4MB sha256 校验; 通巻B 回刷 35 篇, 备份 70/70 sha256 通过"
+}
