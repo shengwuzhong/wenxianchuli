@@ -29,7 +29,7 @@
  "notes": "输入: coordination/eval/author_affil_targets.csv。作者 68.1%、机构 70.3%，是 W2 的主要目标。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py 与 metapy/cspan.py(Integrator 在改)。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "claimed",
+ "status": "review",
  "title": "作者/机构各 40 篇值错分类",
- "updated_at": "2026-12-07T14:45:27+08:00"
+ "updated_at": "2026-12-07T07:15:53+00:00"
 }

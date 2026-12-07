@@ -30,7 +30,7 @@
  "notes": "摘要 gold 29.8%，其中「没抽到」86 篇。先判定是 OCR 侧还是规则侧，再决定改谁。 规则: 只在自己的分支 agent/workbuddy/<task> 上工作, 禁止直推 main; 交付时写 coordination/reviews/<task>.json(verdict=approve/request_changes); 不改 metapy/refs.py 与 metapy/cspan.py(Integrator 正在改)。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "claimed",
+ "status": "review",
  "title": "摘要「没抽到」归因（86 篇）",
- "updated_at": "2026-12-07T14:34:41+08:00"
+ "updated_at": "2026-12-07T07:15:54+00:00"
 }
