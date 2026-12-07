@@ -3,7 +3,10 @@
  "_keep_api_zip_note": "true=API 抓取时保留 api_result.zip 归档(每篇 4-12MB); 默认 false 不落盘——适配器只读解压产物, zip 无任何读取方(2026-10-30 清理验证)",
  "acquire_retry": {
   "rounds": 1,
-  "backoff": [30, 120],
+  "backoff": [
+   30,
+   120
+  ],
   "_note": "② 渠道获取缺一路时自动补取的轮数与退避秒数(stages._st_acquire)。默认 1 轮: 每轮 = 重新抢名额 + 按 paddle/mineru 的 queue_timeout 重排一次队, 默认太大时某路整天挂会让批量耗时成倍放大。rounds=0 关闭。"
  },
  "mineru": {
@@ -66,7 +69,8 @@
   "model": "dots.mocr",
   "prompt": "prompt_layout_all_en",
   "timeout": 1800,
-  "_note": "dots.ocr 云端 Gradio5 实例(小红书): /config拉组件态 -> /upload -> fn1预热 -> fn0解析prompt文本 -> fn6推理 -> 同会话下载结果zip。产物 page_N.json 按页 jpg 尺寸归一化(免标定)。prompt 可换 prompt_ocr/prompt_general 等; 站点失效时 enabled:false 或改 base。"
+  "_note": "dots.ocr 云端 Gradio5 实例(小红书): /config拉组件态 -> /upload -> fn1预热 -> fn0解析prompt文本 -> fn6推理 -> 同会话下载结果zip。产物 page_N.json 按页 jpg 尺寸归一化(免标定)。prompt 可换 prompt_ocr/prompt_general 等; 站点失效时 enabled:false 或改 base。 | 2026-12-07 11:30 停用: 服务端 /config 与 / 持续 HTTP 500(0.6s 内立即返回, 非我方鉴权/超时), 12-05 20:04 后无任何成功产物; 批量每篇空转 60-90s 且 HIGH 置信不可达。恢复后删掉 enabled 键即可。",
+  "enabled": false
  },
  "llm": {
   "enabled": false,
