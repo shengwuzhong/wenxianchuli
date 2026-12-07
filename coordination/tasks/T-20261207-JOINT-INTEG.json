@@ -1,0 +1,41 @@
+{
+ "acceptance": [
+  "全量测试 + issue 自检 25/25 通过",
+  "卷/期兜底只填空值, 已有值零覆盖",
+  "通巻号按 B 记期、卷留空, 与 gold 23 篇对齐",
+  "apply/回刷均有主工作区备份(sha256)与审计",
+  "gold 隔离对比零回退"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "metapy/issue.py",
+  "test_pipeline.py",
+  "test_issue_header_year.py",
+  "test_joint_fill.py",
+  "coordination/eval/",
+  "coordination/tasks/"
+ ],
+ "base_commit": "a441ae1",
+ "branch": "agent/deepseek/joint",
+ "created_at": "2026-12-07T10:36:07+08:00",
+ "depends_on": [
+  "T-20261207-JOINT-FILL"
+ ],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "out_llm_trial/"
+ ],
+ "handoff_to": "",
+ "id": "T-20261207-JOINT-INTEG",
+ "notes": "人工裁决 B(通巻号=期, 卷空); 已 apply 966 篇兜底 + 清空 35 篇假卷; 全量 594+ 例 OK(34 skip)",
+ "owner": "deepseek",
+ "priority": "P0",
+ "status": "review",
+ "title": "集成: 卷/期兜底(页眉裸数字+文件名) + 通巻号裁决B + 测试闸门修复",
+ "updated_at": "2026-12-07T10:36:07+08:00"
+}
