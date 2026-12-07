@@ -112,7 +112,8 @@ def _split_entries_block(t, style):
             out.append((int(m.group(1)) if m else None, seg.strip()))
         return [x for x in out if x[1]]
     if style == "numbered":
-        parts = re.split(r"(?m)(?=^\s*\d{1,3}\s*[.、)]\s)", t)
+        # 2026-12-07: 行首编号允许带括号 `(1)`/`（1）`（00141 实证）
+        parts = re.split(r"(?m)(?=^\s*[\(（]?\d{1,3}[\)）.．、]\s)", t)
         out = []
         for seg in parts:
             seg = seg.strip()
@@ -151,13 +152,16 @@ def _split_entries_block(t, style):
     return [(None, t)] if len(_fold(t)) >= ENTRY_MIN_LEN else []
 
 def _detect_style(page_blocks):
+    # 2026-12-07[T-20261207-JP-REF-NUMPAREN] 编号式补「带括号」形态：(1) (2) / （1） / 1） / 1. 。
+    # 00141_jsmemecj 的文献是 `(1) 著者, “題名”, 誌名, (1990), pp.53-55.`，旧正则只认行首裸数字，
+    # 整篇被判 authoryear → 切分要求行首作者名 → 一条都切不出来（references=0）。
     for u in page_blocks:
         t = u["main_text"] or ""
         if re.search(r"(?m)^\s*\[\s*\d{1,3}\s*\]", t):
             return "bracketed"
     for u in page_blocks:
         t = u["main_text"] or ""
-        if re.search(r"(?m)^\s*\d{1,3}\s*[.、)]\s", t):
+        if re.search(r"(?m)^\s*[\(（]?\d{1,3}[\)）.．、]\s", t):
             return "numbered"
     return "authoryear"
 
@@ -168,6 +172,22 @@ def _looks_cite(etext):
         return True
     return bool(re.search(r"pp?\.\s?\d|학\s*회|회\s*지|제\s*\d+\s*[권호]|출판사|University|Press|Journal|학술",
                           etext))
+
+def _paren_num_entry_ok(t):
+    """「(1) …」形态的条目准入：有年份 + 至少一处文献著录证据。
+
+    正文列举项（「(2) 例えば、G20では2020年5月に…」）只有年份、没有著录证据 → 拒。
+    """
+    has_y = any(int(m.group(1)) in YEAR_OK for m in YEAR_RE.finditer(t or ""))
+    if not has_y:
+        return False
+    ev = (re.search(r"pp?\.\s*\d", t)
+          or QUOTE_TITLE.search(t) or ITALIC_TITLE.search(t)
+          or re.search(r"\d+\s*\(\s*(?:19|20)\d{2}\s*\)", t)
+          or re.search(r"\d+\s*[,，]\s*\d+\s*[-\u2013~\uff5e]\s*\d+", t)
+          or re.search(u"\u8a8c|\u5dfb|\u53f7|\u9801|\u5b66\u4f1a|\u7814\u7a76\u4f1a|\u51fa\u7248", t))
+    return bool(ev)
+
 
 def _entry_like(etext, num):
     """条目准入: 编号条目=有合法年/引号/来源线索(编号本身强信号, 结论编号项无年);
@@ -1773,11 +1793,17 @@ def refs_doc(doc, out_root):
             blocks.append({"p": p, "col": _col_of_b(u, colb[p], j["w"]), "y": u["box"][1],
                            "uid": u["uid"], "u": u, "t": t})
     style = _detect_style([b["u"] for b in blocks])
+    if os.environ.get("KCI_REFS_DEBUG"):
+        print("[refs-debug] ref_pages=%s blocks=%d style=%s" % (
+            ref_pages, len(blocks), style))
+        for _b in blocks[:12]:
+            print("[refs-debug]   p%d %-12s %s" % (_b["p"], _b["u"].get("type"),
+                                                  (_b["t"] or "")[:60].replace("\n", " / ")))
     # —— L2: 块→条目(保持页/栏/纵序); 块级风格(bracketed>numbered>authoryear)防跨流污染 ——
     entries = []
     for b in sorted(blocks, key=lambda x: (x["p"], x["col"], x["u"]["box"][3])):  # 栏内按底边(M3跨页块并集框顶会跨页)
         bstyle = "bracketed" if re.search(r"(?m)^\s*\[\s*\d{1,3}\s*\]", b["t"]) else (
-            "numbered" if re.search(r"(?m)^\s*\d{1,3}\s*[.、)]\s", b["t"]) else "authoryear")
+            "numbered" if re.search(r"(?m)^\s*[\(（]?\d{1,3}[\)）.．、]\s", b["t"]) else "authoryear")
         pieces = _split_entries_block(b["t"], bstyle)
         glued = None
         if bstyle in ("numbered", "authoryear") and len(_fold(b["t"])) >= 200:
@@ -1807,6 +1833,12 @@ def refs_doc(doc, out_root):
     entries = []
     for e in merged:
         if not _entry_like(e["text"], e["num"]):
+            continue
+        # 2026-12-07[T-20261207-JP-REF-NUMPAREN] 「(n) 开头」的条目要额外过文献证据闸：
+        # 01510 实证——正文里的列举项「(2) 例えば、G20では2020年5月に…」会被当条目收进来。
+        # 文献条目通常带 pp./卷页区间/(年)形态/引号题名/誌名线索；正文列举经常一个都没有。
+        if e["num"] is not None and re.match(u"^[（(]\\s*\\d{1,3}\\s*[)）]", e["text"]) \
+                and not _paren_num_entry_ok(e["text"]):
             continue
         if e["num"] is None:
             # 无编号条目: 作者-年头起 + 带 引号/斜体题名/来源线索 之一(防正文句含年份混入)
