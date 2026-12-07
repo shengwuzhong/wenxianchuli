@@ -98,6 +98,20 @@ def hit(text_f, value, win=16):
     return sum(1 for w in wins if w in text_f) / float(len(wins) or 1)
 
 
+def cite_marks(xs):
+    """引文标记拆两组：编号(1-999) 与 年份(1900-2030)。same() 与召回/多余统计共用。"""
+    num, year = set(), set()
+    for x in els(xs):
+        for tok in re.split(u"[,\uff0c\u3001;\uff1b/]", str(x)):
+            for n in re.findall(r"\d+", tok):
+                v = int(n)
+                if 1900 <= v <= 2030:
+                    year.add(v)
+                elif 1 <= v <= 999:
+                    num.add(v)
+    return num, year
+
+
 def same(cls, gold, pred):
     if not gold or not pred:
         return False
@@ -105,19 +119,8 @@ def same(cls, gold, pred):
         # 2026-12-07 口径修正: 引文有两种形态——编号型(^{1)}, [1], 1)) 与 年型((著者 2004))。
         # 旧口径把所有数字并成一个集合，年份与编号互相污染（17.3% 里有相当比例是口径假错）。
         # 新口径: 分别取「编号集合(1-999)」与「年份集合(1900-2030)」，两者都相等才算正确。
-        def marks(xs):
-            num, year = set(), set()
-            for x in els(xs):
-                for tok in re.split(u"[,\uff0c\u3001;\uff1b/]", str(x)):
-                    for n in re.findall(r"\d+", tok):
-                        v = int(n)
-                        if 1900 <= v <= 2030:
-                            year.add(v)
-                        elif 1 <= v <= 999:
-                            num.add(v)
-            return num, year
-        gn, gy = marks(gold)
-        pn, py = marks(pred)
+        gn, gy = cite_marks(gold)
+        pn, py = cite_marks(pred)
         if not gn and not gy:
             return False
         return gn == pn and gy == py
@@ -186,6 +189,11 @@ def main():
     stat = {c: dict(present=0, absent=0, undetected=0, correct=0, wrong=0, miss=0,
                     backfill=0, tp_noise=0, neg_ok=0, extra_noise=0,
                     root_full=0, root_partial=0, root_absent=0) for c, *_ in CLASSES}
+    # 2026-12-07 引文句另报「召回/多余」两维：gold 标注是抽样，严格全等会被"多抽的真引文"误判。
+    cite_cov_sum = 0.0
+    cite_cov_n = 0
+    cite_cov90 = 0
+    cite_extra_sum = 0.0
     text_cache = {}
 
     for d in docs:
@@ -209,6 +217,17 @@ def main():
                 st["present"] += 1
                 gvals = d.get(gfield)
                 pvals = val(m, pfield) if m else None
+                if cls == "引文句":
+                    gn, gy = cite_marks(gvals)
+                    pn, py = cite_marks(pvals)
+                    gset, pset = gn | gy, pn | py
+                    if gset:
+                        _cov = len(gset & pset) / float(len(gset))
+                        cite_cov_sum += _cov
+                        cite_cov_n += 1
+                        cite_extra_sum += len(pset - gset) / float(len(gset))
+                        if _cov >= 0.9:
+                            cite_cov90 += 1
                 if not els(pvals):
                     st["miss"] += 1
                     r = max([hit(ft, x) for x in els(gvals)] or [0.0])
@@ -275,7 +294,16 @@ def main():
                          noise_denom=st["absent"],
                          noise_rate=round(st["tp_noise"] / st["absent"], 4) if st["absent"] else None))
 
+    cite_recall = round(cite_cov_sum / cite_cov_n, 4) if cite_cov_n else None
+    cite_cov90_rate = round(cite_cov90 / float(cite_cov_n), 4) if cite_cov_n else None
+    cite_extra_rate = round(cite_extra_sum / cite_cov_n, 4) if cite_cov_n else None
     out = {"gold_docs": len(docs), "rows": rows,
+           "citation_metrics": {"n": cite_cov_n,
+                                "mean_recall": cite_recall,
+                                "recall90_rate": cite_cov90_rate,
+                                "mean_extra_rate": cite_extra_rate,
+                                "note": "gold 标注为抽样；严格全等会被'多抽的真引文'惩罚，"
+                                        "故另报召回与多余两维"},
            "assumption": "上限按规则问题 80% 可修复估算；OCR质量与文本缺失不计入可达上限"}
     p = a.out
     with io.open(p, "w", encoding="utf-8", newline="\n") as f:
@@ -290,6 +318,8 @@ def main():
         print("%-8s %6d %6d %6d %6d %6d %6s %6s" % (
             r["cls"], r["denom"], r["correct"], r["wrong"], r["miss"], r["backfill"],
             pc(r["accuracy"]), pc(r["ceiling"])))
+    print("引文句另报: 平均召回 %s · 召回>=90%% 的篇 %s · 平均多余率 %s (分母 %d)"
+          % (pc(cite_recall), pc(cite_cov90_rate), pc(cite_extra_rate), cite_cov_n))
     print("written:", p)
 
 
