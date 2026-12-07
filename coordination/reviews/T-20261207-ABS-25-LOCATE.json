@@ -1,0 +1,46 @@
+{
+ "task": "T-20261207-ABS-25-LOCATE",
+ "owner": "workbuddy",
+ "date": "2026-12-07",
+ "verdict": "delivered",
+ "deliverable": "coordination/eval/abs_rule_miss_targets.csv",
+ "coverage": {"input_rows": 34, "valid_docs": 25, "located": 25, "not_located": 0, "images": 0},
+ "distribution": {
+  "摘要头缺失": 12,
+  "摘要在 in_ref 误标页": 4,
+  "口径·已抽到（字段不同）": 4,
+  "粘连": 2,
+  "摘要在后页": 2,
+  "边界错": 1
+ },
+ "headline": "25 篇没有一篇是图片里的：12 篇块内无头词（10 篇摘要接在作者/机构/关键词行后）、4 篇整块落在 in_ref 误标页、4 篇本来就已抽到（gold 把英文记进 abstract）、2 粘连、2 后页、1 头形态不认。",
+ "method": {
+  "locate": "gold.abstract 去头后与每个块的文本做 fold 后最长公共子串（LCS>=24 判命中），取最长、同长取页码小",
+  "why_not_fixed_fragment": "固定 22 字锚点在 8 篇上失配：00600 最大公共串仅 13 字，01568 的块与 gold 完全一致但整页 in_ref=True 被跳过；只有 LCS + 全页检索才能既命中又不误判",
+  "evidence_columns": ["block_uid", "page", "block_type", "block_len", "abs_offset", "cover_pct", "head_word", "head_offset", "prefix_40", "expect_start", "abs_basis"]
+ },
+ "key_findings": [
+  "in_ref 误标是上游结构问题：00198/00600/01291/01568 的日文摘要整块位于第 10/7/10/9 页且该页 in_ref=True，abs 阶段整页跳过；同类页还会连带丢 references 与 citation_spans",
+  "12 篇「无头」中 10 篇摘要紧接作者/机构/关键词行（prefix_40 可证），2 篇独立成块（01177 u0_6、01372 u0_3），后两篇本应被 ③ 无头首段接住但 basis 均为「无摘要: 无标签且无结构证据」",
+  "00501/02156 的 abs_basis 直接写出否决原因「段中(紧贴节头…之上)」——正确的摘要块被'段中'规则否掉",
+  "01049_ckg 自相矛盾：abs_basis=界限干净 但 abstract.value=null，_conf() 缺一条 value 为空的断言",
+  "4 篇（00543/01209/01212/01859）gold 把英文摘要记入 abstract，pred 收在 abstract_en 且相似度 1.00 —— 不是漏抽，属字段口径"
+ ],
+ "input_defect": {
+  "file": "coordination/eval/tasks_inputs/abs_rule_miss_targets.csv",
+  "issue": "34 行中 9 行 doc 列不是文档 ID，是 CSV 列错位后的正文片段（字段含逗号/换行未加引号）",
+  "impact": "25 篇有效行全部在 eval16_gold 中，结论不受影响",
+  "ask": "生成侧对含逗号/换行的字段加引号，并校验 doc 列符合 ^[0-9A-Za-z]"
+ },
+ "checks": {
+  "wrote_out_dir": false,
+  "touched_abs_py": false,
+  "grep_out_diff": "全程只读 out/，未写任何产物",
+  "rows_verified": "25/25 逐篇人工核对块内容与 head 位置"
+ },
+ "follow_up": [
+  "Integrator 修 metapy/abs.py：① 头词表补 あらまし/梗概 + 【要旨】方括号与无冒号形态；② 摘要块先剥作者/机构/关键词前缀；③ 去掉'段中'对摘要块的否决；④ 日文摘要查找放开到首页+in_ref 页",
+  "in_ref 误标应单独开卡（涉及 merge_out 文献区起点），否则 abs/references/citation_spans 会持续共漏",
+  "abstract 字段口径需人类拍板：英文摘要是否算 abstract（决定这 4 篇是 bug 还是口径）"
+ ]
+}
