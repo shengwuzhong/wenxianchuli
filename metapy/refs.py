@@ -1700,13 +1700,18 @@ def refs_doc(doc, out_root):
         # '文 献' 字间空格形态 regress.ref_region 不认, 2025_1 实证)时, 本地扫描 unified 页——
         # 找 Section-header/Page-header/Text 首行匹配 '文\s*献/引用文献/参考文献/References' 的
         # 最后一页, 从该页到文末作为 ref_pages。不改 unified 的 in_ref 字段(只扩不写), 免重跑 M3。
-        _jp_head = re.compile(u"^(?:参\\s*考\\s*文\\s*献|引\\s*用\\s*文\\s*献|文\\s*献|References?|REFERENCES|Bibliography)\\s*$")
+        # 2026-12-07[T-20261207-JP-REF-HEAD] 两处补强（00141 实证）：
+        # ① 繁体「文獻/參考文獻/引用文獻」；② OCR/markdown 前缀「## 文 献」「- 参考文献」。
+        _jp_head = re.compile(u"^(?:参\\s*考\\s*文\\s*[献獻]|引\\s*用\\s*文\\s*[献獻]|文\\s*[献獻]|"
+                              u"References?|REFERENCES|Bibliography|Literatures?)\\s*[:：]?\\s*$")
+        _head_prefix = re.compile(u"^[#>*\\-\\s　]+")
         last_ref_head = None
         for p in pages:
             for u in pdata[p]["unified"]:
                 if u["type"] not in ("Section-header", "Page-header", "Text"):
                     continue
                 first = (u["main_text"] or "").split("\n")[0].strip()
+                first = _head_prefix.sub("", first).strip()
                 if _jp_head.match(first):
                     last_ref_head = p
         if last_ref_head is not None:
