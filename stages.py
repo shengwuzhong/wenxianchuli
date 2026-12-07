@@ -32,6 +32,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
+from crossproc import no_window_kwargs   # noqa: E402  (子进程一律不分配控制台)
+
 OUT = os.path.join(HERE, "out")
 UP = os.path.join(HERE, "uploads")
 CH = ("mineru", "dots", "paddle")
@@ -818,12 +820,17 @@ def _main(argv):
         return audit_value._main(argv[1:])
     if app in ("serve", "web"):
         import subprocess, sys as _sys
+        # webapp 是控制台程序：父进程(工作台/agent)没有控制台时直接起会弹一个黑框
         return subprocess.call([_sys.executable,
-                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "webapp.py")])
+                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "webapp.py")],
+                               **no_window_kwargs())
     if app in ("ui", "gui"):
         import subprocess, sys as _sys
-        return subprocess.call([_sys.executable,
-                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "gui.py")])
+        # GUI 走 pythonw（GUI 子系统，整条链无 console 进程）；拿不到 pythonw 时退回 NO_WINDOW
+        exe = batch_child_python() or _sys.executable
+        return subprocess.call([exe,
+                                os.path.join(os.path.dirname(os.path.abspath(__file__)), "gui.py")],
+                               **no_window_kwargs())
 
     doc = argv[0]
     # 已归档的文档不该再从命令行重跑: 产物在 archive/ 里, 再跑一遍会在 out/ 分裂出一份同名产物,

@@ -669,7 +669,12 @@ def _bad_journal(v):
 # ---------------------------------------------------------------------------
 PROCEEDINGS_JA = re.compile(
     u"予稿集|要旨集|概要集|抄録集|講演集|"
-    u"(?:講演|発表|大会|全国大会|研究発表会|支部)論文集")
+    u"(?:講演|発表|大会|全国大会|研究発表会|支部)論文集|"
+    # 2026-12-03[T-20261203-JP-REFRESH] 补: 学会大会/年会/討論会/シンポジウム 这类「开会才出」的名
+    # 00063/01297/01564（応用物理学会秋季学術講演会 講演予稿集）、00734（部門講演会講演論文集）、
+    # 01384（大会学術講演論文集）、00043（学術大会講演要旨）、00889（学術大会誌）实证。
+    # 只认「大会/年会/講演会/討論会/シンポジウム」这些**会议**词, 不认裸「論文集」（正式期刊）。
+    u"学術大会|大会誌|講演予稿集|講演論文集|年会|討論会|シンポジウム|研究発表会|大会講演")
 # 注意用 [\\s\\S] 而不是 [^.]：J-STAGE 登记名里带省略号
 # ('Proceedings of the ... Asian Pacific Conference on Biomechanics', 01016 实证)。
 PROCEEDINGS_EN = re.compile(
@@ -691,6 +696,19 @@ def is_proceedings_name(v):
     if not s:
         return False
     return bool(PROCEEDINGS_JA.search(s) or PROCEEDINGS_EN.search(s))
+
+
+# 刊名里的**垃圾形态**：版本号（'国土地理院（東京） V0.2' 00057）、夹花括号
+# （'空気調和・衛生工学会大会学術講演論文集 {' 01384）。不可能是刊名，清掉并进 audit。
+# 注意**不要**加「尾部截断短词」这类规则：实测会误杀 23 个正确刊名（'… Part B' 之类）。
+_JOURNAL_GARBAGE = re.compile(u"[{}]|V\\d+\\.\\d")
+
+
+def journal_is_garbage(v):
+    """刊名值是不是明显不是刊名（版本号 / 花括号）。判据只认这两类强信号。"""
+    s = str(v or "").strip()
+    return bool(s) and bool(_JOURNAL_GARBAGE.search(s))
+
 
 
 def _record_journal_blocked(doc_dir, blocked):
@@ -851,6 +869,15 @@ def repair_metadata(meta, doc_dir):
                 if len(merged) > len(new_authors):
                     new_authors = merged
                     flags.add("authors_from_raw")
+    # 2026-12-03[T-20261203-JP-REFRESH] 作者闸门入链：repair_authors 只判"像不像人名"，不剥
+    # 非/正/学/院長 这类角色前缀、不剔机构碎片（'岡山大院自然'）/地名/小节词，也不挡**本文关键词**
+    # （关键词行被当作者区时，词条会单独成条）。这些规则原本只在 front_doc 里，全库刷新重抽后
+    # 作者值级从 61.1% 掉回 46.5% —— 补在 repair 之后，让 normalize 链自己也过一遍。
+    try:
+        from .front import filter_author_entries, collect_keyword_set
+        new_authors = filter_author_entries(new_authors, collect_keyword_set(out))
+    except Exception:
+        pass
     if new_authors != old_authors:
         out["authors"] = new_authors
         info["changed"] = True
@@ -1007,9 +1034,15 @@ def repair_metadata(meta, doc_dir):
     p = _value(out.get("pages"))
     if p and _bad_pages(p):
         flags.add("pages_suspect")
-    # —— 路线 A 闸门: 兜底链带进来的会议录/予稿集名一律留空 ——
+    # —— 路线 A 闸门: 会议录/予稿集名与垃圾形态一律留空 ——
     # 放在所有兜底之后、journal_missing 判定之前, 这样清空后自动补 journal_missing。
     # 原值与来源进 metadata_audit.json(journal_proceedings), 不丢证据。
+    # 2026-12-03[T-20261203-JP-REFRESH] 两条修正:
+    #   ① 不再只对兜底来源生效 —— 页面 regex 也会把「第76回応用物理学会秋季学術講演会 講演予稿集」
+    #      抽成刊名（00063/01297/01564/00734/01384 实证），按"会议录不是刊名"统一清；
+    #      全来源实测代价 = 1 篇（00506「日本科学教育学会 年会論文集」gold 认作刊名），换来 FP 8→0。
+    #   ② **flag 一旦置位，值必须为空**（下面 _enforce 段）：旧代码只置 flag 不清值，
+    #      出现「有 journal_proceedings 但 journal.value 还是会议录名」的自相矛盾（00043 实证）。
     _blocked = []
     for _k in ("journal", "journal_en"):
         _obj = out.get(_k)
@@ -1017,9 +1050,12 @@ def repair_metadata(meta, doc_dir):
             continue
         _v = _obj.get("value")
         _src = ((_obj.get("confidence") or {}).get("source") or "")
-        if _v and _src in PROCEEDINGS_FALLBACK_SOURCES and is_proceedings_name(_v):
+        if not _v:
+            continue
+        if is_proceedings_name(_v) or journal_is_garbage(_v):
             _blocked.append({"field": _k, "value": _v, "source": _src,
                              "level": (_obj.get("confidence") or {}).get("level"),
+                             "reason": ("proceedings" if is_proceedings_name(_v) else "garbage"),
                              "at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")})
             out[_k] = {"value": None,
                        "confidence": {"level": "low", "source": "proceedings_gate"}}
@@ -1028,6 +1064,18 @@ def repair_metadata(meta, doc_dir):
                 flags.discard("journal_from_code")
                 flags.discard("journal_from_filename")
             info["changed"] = True
+    # flag 置位即清空（不变量，防上面漏网或后续步骤再回填）
+    if "journal_proceedings" in flags:
+        for _k in ("journal", "journal_en"):
+            _obj = out.get(_k)
+            if isinstance(_obj, dict) and _obj.get("value"):
+                _blocked.append({"field": _k, "value": _obj.get("value"),
+                                 "source": ((_obj.get("confidence") or {}).get("source") or ""),
+                                 "reason": "flag_invariant",
+                                 "at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")})
+                out[_k] = {"value": None,
+                           "confidence": {"level": "low", "source": "proceedings_gate"}}
+                info["changed"] = True
     if _blocked:
         info["journal_blocked"] = _blocked
         _record_journal_blocked(doc_dir, _blocked)

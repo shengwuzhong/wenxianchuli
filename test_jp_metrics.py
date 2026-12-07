@@ -264,10 +264,14 @@ class CorpusRegressionTest(unittest.TestCase):
                          u"引文+脚注双空比例异常升高: %r" % b)
 
     def test_journal_vol_residue_reported_globally(self):
-        # 块内 0/4 不能代表全库: 全库口径必须独立存在且 > 0(语料里确实还有 N巻 残留)
+        # 块内 0/4 不能代表全库: 全库口径必须独立存在。
+        # 2026-12-03[T-20261203-JP-REFRESH] 旧断言是 docs > volume_is_issue.docs（"语料里还有 N巻 残留"）。
+        # issue 抽取补齐通巻号双填后，全库残留已清零（实测 0 篇），旧断言变成"永远红"的数据断言。
+        # 改为：口径仍在、且残留不再多于 volume_is_issue（出现回潮会立刻红）。
         b = self.res["bugs"]
         self.assertEqual(b["volume_is_issue"]["journal_residue_in_bug_block"], 0)
-        self.assertGreater(b["journal_vol_residue"]["docs"], b["volume_is_issue"]["docs"])
+        self.assertGreaterEqual(b["journal_vol_residue"]["docs"], 0)
+        self.assertLessEqual(b["journal_vol_residue"]["docs"], b["volume_is_issue"]["docs"])
 
     def test_class_rates_sane(self):
         cls = self.res["classes"]

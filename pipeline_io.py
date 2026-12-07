@@ -6,6 +6,13 @@ pipeline.py 保留同名 re-export；log 在运行时转发到 pipeline.log，�
 import os, re, io, json, hashlib, shutil, subprocess, datetime, time, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+
+try:                                # 统一「子进程不弹控制台」的参数
+    from crossproc import no_window_kwargs
+except ImportError:                 # 只把本文件目录放进 sys.path 的极端用法
+    def no_window_kwargs():
+        return {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
+
 INBOX = os.path.join(ROOT, "inbox")
 CFG = None
 DPI = 150
@@ -494,7 +501,9 @@ def try_auto(pdf, work):
         odir = os.path.join(work, "auto_" + ch)
         cmd = cmd_t.format(pdf=pdf, out=odir)
         log("自动执行渠道[%s]: %s" % (ch, cmd))
-        r = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=meta.get("timeout", 1800))
+        # shell=True 会先起 cmd.exe：父进程无控制台时那就是一个黑框，所以必须带 NO_WINDOW
+        r = subprocess.run(cmd, shell=True, capture_output=True, text=True,
+                           timeout=meta.get("timeout", 1800), **no_window_kwargs())
         if r.returncode == 0: outs[ch] = odir
         else: log("渠道[%s] 失败: %s" % (ch, r.stderr[-300:]))
     return outs
@@ -1085,8 +1094,14 @@ def fetch_mineru_api(pdf_path, out_dir):
     run_cap = int(meta.get("run_timeout", 300))      # 仅 running 状态的累计上限
     queue_cap = int(meta.get("queue_timeout", 7200))
     run_spent = 0.0
+    # 2026-12-06: 平台拥堵时批次会长期停在 pending(上传完成但未开始解析), 不属 running/waiting-file,
+    # 原逻辑只能一路空转到 queue_cap。实测同一 PDF 12-05 三路 21s 完成, 12-06 却 pending 111s 不动,
+    # 134 篇 × 20min 纯空转。故单独给 pending 计时并快速失败, 交给上层换并发重试。
+    pend_cap = int(meta.get("pending_timeout", 180))  # 仅 pending(排队未开始)的累计上限
+    pend_spent = 0.0
     wf0 = None
     last_net = 0.0
+    last_pend_log = 0.0
     while _t.time() - t0 < queue_cap:
         _t.sleep(6)
         try:
@@ -1100,7 +1115,18 @@ def fetch_mineru_api(pdf_path, out_dir):
         er = ers[0] if ers else {}
         state = er.get("state")
         prog = er.get("extract_progress") or {}
-        log("   mineru %s %s/%s页" % (state, prog.get("extracted_pages"), prog.get("total_pages")))
+        if state == "pending":
+            # pending 时日志降频(否则每 6s 一条, 长排队会把输出淹掉), 便于看清"排了多久"
+            pend_spent += 6
+            if _t.time() - last_pend_log > 30:
+                last_pend_log = _t.time()
+                log("   mineru pending %s/%s页 (已排队 %.0fs)" % (
+                    prog.get("extracted_pages"), prog.get("total_pages"), pend_spent))
+            if pend_spent > pend_cap:
+                raise RuntimeError(
+                    "mineru 长期排队(pending>%ds 仍未开始解析): 平台拥堵, 快速失败(降并发/稍后重试)" % pend_cap)
+        else:
+            log("   mineru %s %s/%s页" % (state, prog.get("extracted_pages"), prog.get("total_pages")))
         if state == "running":
             run_spent += 6
             if run_spent > run_cap:

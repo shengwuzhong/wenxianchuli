@@ -23,6 +23,12 @@ from .common import (_fold, _foldv, load_audit, save_audit, CONTENT_TYPES, STRUC
                      _is_margin, _content_blocks, _col_of, _col_blocks, _line_h,
                      ROOT, YEAR_RE, YEAR_OK, KW_LINE)
 
+try:                        # crossproc 与 metapy/ 同级（仓库根）
+    from crossproc import no_window_kwargs
+except ImportError:         # 极端情况（只把 metapy/ 放进 sys.path）：退化成等价内联实现
+    def no_window_kwargs():
+        return {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
+
 # ================= 闭合词典(追加制) =================
 
 # 软件: 名称 -> 别名/大小写无关匹配键(全部小写)
@@ -811,14 +817,24 @@ def _write_json(fp, obj):
     os.replace(tmp, fp)
 
 
+_SOURCE_COMMIT = []         # 进程内只算一次（见 _source_commit）
+
+
 def _source_commit():
+    """仓库 HEAD（写进审计）。**进程内缓存**：曾每篇都起一次 git.exe —— 慢，且父进程没有
+    控制台时每篇多一个黑框。第一次算完就记住，'unknown' 也记住（环境坏时不必反复试）。"""
+    if _SOURCE_COMMIT:
+        return _SOURCE_COMMIT[0]
     fallback = r"D:\workbuddy\resources\vendor\PortableGit\cmd\git.exe"
     git_exe = os.environ.get("GIT_EXE") or (fallback if os.path.isfile(fallback) else "git")
     try:
-        return subprocess.check_output([git_exe, "rev-parse", "HEAD"], cwd=ROOT,
-                                       stderr=subprocess.DEVNULL, text=True).strip()
+        val = subprocess.check_output([git_exe, "rev-parse", "HEAD"], cwd=ROOT,
+                                      stderr=subprocess.DEVNULL, text=True,
+                                      **no_window_kwargs()).strip()
     except Exception:
-        return os.environ.get("SOURCE_COMMIT") or "unknown"
+        val = os.environ.get("SOURCE_COMMIT") or "unknown"
+    _SOURCE_COMMIT.append(val)
+    return val
 
 
 def _rule_records(groups):

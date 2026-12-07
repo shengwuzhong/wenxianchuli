@@ -1,0 +1,39 @@
+{
+ "exe": "C:\\Users\\zj\\AppData\\Local\\Programs\\Python\\Python311\\pythonw.exe",
+ "has_console": 0,
+ "steps": [
+  {
+   "step": "① entity._source_commit ×2 (git.exe)",
+   "new_console_windows": 0,
+   "windows": [],
+   "error": "",
+   "elapsed_s": 2.53
+  },
+  {
+   "step": "② pipeline_io.try_auto (shell=True → cmd.exe)",
+   "new_console_windows": 0,
+   "windows": [],
+   "error": "",
+   "elapsed_s": 2.53
+  },
+  {
+   "step": "③ batch_submit.kill_tree (taskkill /F /T)",
+   "new_console_windows": 0,
+   "windows": [],
+   "error": "",
+   "elapsed_s": 2.52
+  },
+  {
+   "step": "④ 对照组 CREATE_NEW_CONSOLE（本意：应检出窗口）",
+   "new_console_windows": 0,
+   "windows": [],
+   "error": "",
+   "elapsed_s": 3.0
+  },
+  {
+   "step": "⑤ 子进程自述 GetConsoleProcessList（0=无控制台）",
+   "stdout": "0"
+  }
+ ],
+ "ok": true
+}

@@ -253,6 +253,11 @@ Trae 停止参与协作；其工作树已于 2026-11-25 删除（删除前确认
 - 禁止提交 `channels.local.json`、`_server.lock`、`__pycache__`、`.workbuddy/`、`.worktrees/`。
 - 禁止同时运行两个 `pipeline.py`/`webapp.py` 处理同一文档；实验用 `--out out_agent/<tool>/<doc>`。
 - 禁止在未领 task、未加锁的情况下编辑共享文件。
+- **禁止用 `subprocess` 调 `tasklist`/`taskkill`/`wmic` 查进程存活**：父进程（GUI 的 pythonw 或 agent 起的
+  python.exe）没有控制台时，Windows 会给**每一个**控制台子进程新开一个窗口。2026-12-03 清 1161 个
+  `.run.lock` 逐个 `tasklist`，桌面被上千个黑框堆满。判活一律用 `workbench_state.pid_alive()`
+  （OpenProcess + GetExitCodeProcess，纯 ctypes）；必须起子进程时加 `creationflags=CREATE_NO_WINDOW`，
+  或直接用 `pythonw.exe`。清锁用 `coordination/tasks/T-20261203-JP-REFRESH/sweep_locks.py`。
 
 ## 9. Git 路径
 

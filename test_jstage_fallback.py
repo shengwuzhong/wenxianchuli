@@ -218,15 +218,19 @@ class ProceedingsGateTest(unittest.TestCase):
             self.assertEqual(meta["journal"]["value"], u"日本消化器病学会雑誌")
             self.assertNotIn("journal_proceedings", meta["quality"]["flags"])
 
-    def test_page_header_source_is_not_gated(self):
-        # 页眉 regex 抽到的同名值不动（那是「原文印了这一行」，风险另计）
+    def test_page_header_source_is_also_gated(self):
+        # 2026-12-03[T-20261203-JP-REFRESH] 口径变更：会议录名**不论来源**都不进 journal。
+        # 旧实现只拦兜底来源（jstage_code/filename/...），页面 regex 抽到的值放行；
+        # 但 gold 里 00063/01297/01564（応用物理学会「講演予稿集」）、00734・01384（大会講演論文集）
+        # 都判 期刊 absent_in_source —— 页面上的「予稿集名」是会议名不是刊名。
+        # 全来源生效的实测代价：1 篇（00506「日本科学教育学会 年会論文集」，gold 认作刊名）。
         with tempfile.TemporaryDirectory() as tmp:
             dd = _doc(tmp, "00023_nisshoshi_113_2_113_235")
             meta, _ = doc_quality.repair_metadata(
                 {"journal": {"value": u"日本物理学会講演概要集",
                              "confidence": {"level": "high", "source": "regex"}}}, dd)
-            self.assertEqual(meta["journal"]["value"], u"日本物理学会講演概要集")
-            self.assertNotIn("journal_proceedings", meta["quality"]["flags"])
+            self.assertIsNone(meta["journal"]["value"])
+            self.assertIn("journal_proceedings", meta["quality"]["flags"])
 
     def test_journal_en_fallback_is_gated(self):
         # issue.py 的 journal_en 回填也是兜底来源
