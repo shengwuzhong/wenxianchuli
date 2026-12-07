@@ -1,0 +1,33 @@
+{
+ "task": "T-20261207-GUI-FIELD-SOURCE",
+ "owner": "workbuddy",
+ "date": "2026-12-07",
+ "verdict": "delivered",
+ "deliverable": ["viewer.py", "coordination/tasks/T-20261207-GUI-FIELD-SOURCE/shots/*.png (6 张)", "coordination/tasks/T-20261207-GUI-FIELD-SOURCE/handoff.md"],
+ "changed_files": {"viewer.py": "+42 行（_src_badge 辅助函数 + 6 条 CSS + 来源循环挂标）"},
+ "acceptance": {
+  "6 类来源中文标签": "header_bare=页眉(OCR) / filename=文件名·非OCR / tongkwan_issue=通巻号 / ledger=同刊账本 / regex=正则 / none=未取到",
+  "颜色区分": "页眉绿 / 文件名黄 / 通巻靛蓝 / 账本紫 / 正则灰 / 未取到灰虚线",
+  "文件名非 OCR 提示": "tooltip 明写「非 OCR：由文件名/doc id 反推，未在页面上读到」",
+  "冲突角标": "volume_conflict→⚠冲突；issue_dropped_same_as_volume→⚠期=卷；issue_from_tongkwan→通巻蓝标",
+  "6 篇样例截图": "5 篇按原 CSV + 1 篇替换（原 00040 无产物）"
+ },
+ "screenshots": [
+  {"doc": "2025_1", "expect": "通巻号 卷空/期有", "shown": "期 63 + ⚠期=卷 + 通巻"},
+  {"doc": "01218_dncjournal_31_0_31_56", "expect": "tongkwan_issue 卷空/期=31", "shown": "期 31 + 正则 + 通巻"},
+  {"doc": "00021_brte_24_1_24_7", "expect": "header_bare 卷 24", "shown": "卷 24 + 页眉(OCR)"},
+  {"doc": "00011_jacc_51_0_51_0_133", "expect": "filename 卷 51", "shown": "卷 51 + 文件名·非OCR"},
+  {"doc": "00005_jjsrt_46_4_46_400", "expect": "正常 卷46/期4", "shown": "卷 46 + 期 4（均正则）"},
+  {"doc": "01609_manms_13_2_13_71", "expect": "混合 卷页眉/期文件名", "shown": "卷 13 页眉(OCR) + 期 2 文件名·非OCR"}
+ ],
+ "deviations": [
+  "样例 6 原为 00040_cement_75_1_75_388（CSV exists=0，无 metadata.json），已替换为同型真实样本 01609_manms_13_2_13_71"
+ ],
+ "not_demoed": "volume_conflict 全库 0 样本（扫 2034 篇 audit 无命中），该分支只有代码保证，无截图",
+ "checks": {
+  "rebuild_path": "metapy.llmrep.rebuild_viewer（与 GUI 重建查看器同一路径），6 篇全部重建成功",
+  "unittest": "613 tests, failures=3 errors=9 skipped=50；已确认其中 3 例在干净 worktree（main 0e0cda0）同样失败，非本次改动引入，且 traceback 无 viewer.py",
+  "scope_match": true,
+  "no_metapy_change": true
+ }
+}

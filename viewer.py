@@ -434,6 +434,14 @@ section{margin:20px 0}h2{font-size:15px;color:#374151;border-left:4px solid #256
 .mfg table.cspt td{white-space:normal;word-break:break-word}   /* 引文句句子换行, 引文高亮不再被裁掉 */
 .mftag{display:inline-block;font-size:9px;color:#6b7280;border:1px solid #e5e7eb;border-radius:3px;padding:0 3px;margin-right:4px;vertical-align:1px}
 .mfwarn{display:inline-block;font-size:9px;color:#b91c1c;background:#fee2e2;border:1px solid #fca5a5;border-radius:3px;padding:0 4px;margin:0 4px 0 2px;vertical-align:1px}
+.mfsrc{display:inline-block;font-size:9px;border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:1px;border:1px solid;cursor:help}
+.mfsrc.ocr{color:#065f46;background:#d1fae5;border-color:#6ee7b7}
+.mfsrc.file{color:#92400e;background:#fef3c7;border-color:#fcd34d}
+.mfsrc.tk{color:#3730a3;background:#e0e7ff;border-color:#a5b4fc}
+.mfsrc.ledger{color:#5b21b6;background:#ede9fe;border-color:#c4b5fd}
+.mfsrc.regex{color:#374151;background:#f3f4f6;border-color:#d1d5db}
+.mfsrc.none{color:#9ca3af;background:#f9fafb;border-color:#e5e7eb;border-style:dashed}
+.mfconf{display:inline-block;font-size:9px;color:#991b1b;background:#fee2e2;border:1px solid #fca5a5;border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:1px;font-weight:600;cursor:help}
 .mfwnote{font-size:10px;color:#b45309;margin-right:4px}
 .mf.warn{border-left-color:#dc2626;background:#fff7ed}
 .mf.warn .md{background:#dc2626}
@@ -1539,6 +1547,42 @@ _EN_AFFIL = re.compile(u"\\b(?:University|College|Institute|Laborator(?:y|ies)|D
 _JP_SECTION_WORDS = (u"はじめに", u"おわりに", u"対象と方法", u"対象および方法", u"まとめ")
 
 
+# 2026-12-07[T-20261207-GUI-FIELD-SOURCE] 卷/期来源标签：把 confidence.source / audit.volume_source
+# 翻成中文并上色；文件名来源额外标注「非 OCR」（那是从 doc id 反推的，不是从页面上读到的）。
+_SRC_ZH = {"header_bare": ("页眉(OCR)", "ocr"), "filename": ("文件名·非OCR", "file"),
+           "tongkwan_issue": ("通巻号", "tk"), "ledger": ("同刊账本", "ledger"),
+           "regex": ("正则", "regex"), "none": ("未取到", "none")}
+
+
+def _src_badge(k, f, iss):
+    """字段来源徽标 + 卷/期冲突角标。只在 卷/期 上挂（其它字段来源已由 confidence.level 表达）。"""
+    def esc(x):
+        return html.escape(str(x if x is not None else ""), quote=True)
+    if k not in ("volume", "issue"):
+        return ""
+    src = (((f.get("confidence") or {}).get("source")) or "").strip()
+    if not src:
+        src = (iss.get("volume_source") if k == "volume" else "") or "none"
+    zh, cls = _SRC_ZH.get(src, (src, "regex"))
+    tip = u"字段来源：%s" % zh
+    if src == "filename":
+        tip += u"（非 OCR：由文件名/doc id 反推，未在页面上读到）"
+    out = '<span class="mfsrc %s" title="%s">%s</span>' % (cls, esc(tip), esc(zh))
+    if k == "volume" and iss.get("volume_conflict"):
+        c = iss["volume_conflict"] or {}
+        out += ('<span class="mfconf" title="卷号冲突：%s 组给出 %s（%s 页支持），已选 %s（来自 %s）">⚠ 冲突</span>'
+                % (esc(str(c.get("from"))), esc(str(c.get("value"))), esc(str(c.get("pages"))),
+                   esc(str(c.get("chosen"))), esc(str(c.get("chosen_from")))))
+    if k == "issue":
+        if iss.get("issue_dropped_same_as_volume") is not None:
+            out += ('<span class="mfconf" title="期号 %s 与卷号同值，判为通巻号，已从「期」剔除">⚠ 期=卷</span>'
+                    % esc(str(iss.get("issue_dropped_same_as_volume"))))
+        if iss.get("issue_from_tongkwan") is not None:
+            out += ('<span class="mfsrc tk" title="期号取自通巻号 %s">通巻</span>'
+                    % esc(str(iss.get("issue_from_tongkwan"))))
+    return out
+
+
 def _meta_is_ja(meta):
     """日文正文判定(只决定面板文案/警告是否启用): 标题/摘要/关键词出现假名即视为日文。
     韩文(谚文)/中文(纯汉字)文献不会命中, 面板保持原有行为。
@@ -2150,12 +2194,14 @@ def _meta_overview(meta, audit=None, evidence=None, ents=None, body_chars=0, pre
             return evidence.span(f.get("value"))
         return _uid(f.get("value"), None, f.get("page") or 1)
 
+    _iss = ((audit or {}).get("issue") or {})
     for k in ("journal", "journal_en", "year", "volume", "issue", "pages"):
         f = meta.get(k) or {}
         if f.get("value") is not None:
             grp.append(("来源", row((f.get("confidence") or {}).get("level", "mid"),
                                      _source_uid(k, f),
-                                     dot() + "<b>%s</b> %s" % (L[k], esc(f["value"])))))
+                                     dot() + "<b>%s</b> %s" % (L[k], esc(f["value"]))
+                                     + _src_badge(k, f, _iss))))
     # —— 关键词(韩/英双字段, 2026-11-09 用户拍板: 有双板的都提取) ——
     # 行带 evidence uid(audit.issue.keywords.source*): 点击=跳到原文关键词行所在块并橙框闪烁。
     kw_src = (((audit or {}).get("issue") or {}).get("keywords") or {})
