@@ -912,11 +912,23 @@ def cspan_doc(doc, out_root):
     # 「N)」会与「手順 1) 2)」列举混淆), 29 篇双空篇的正文只有 1~2 条 `[n]`, 同样被
     # 「候选 >=3」压掉。条件与 sup_on 同构: 有候选 + 无脚注候选 + 文献表有编号。
     # span 侧仍受 `n0 > ridx.max_num` 上限保护, 超表编号不会出。
-    num_on = bool(n_num) and not n_fn and bool(ridx.max_num)
+    # 2026-12-07[T-20261207-JP-CITE-FN] 放开「有脚注编号就整篇禁用」：
+    # 00026 实证：正文引文写成 (3) (4) (5)…，只因该篇另有脚注编号体系(n_fn>0)，
+    # numeric/bare 两道闸门全关 → 整篇 0 条。改为**整篇放开 + 逐条要求对号命中**
+    # （见下方 `n_fn and kind != "superscript" and not best` 守卫），
+    # 脚注编号对不上文献表时仍然不收。
+    # KCI_CSPAN_FN_NEW=1 才启用「有脚注编号也放行 + 逐条要求对号」的新行为。
+    # A/B 实测(gold 237): 42→42 中性（3 篇变对、3 篇变错），且 00026 那族真正的瓶颈是
+    # references=0（无对号目标），不是闸门，故默认保持旧行为，避免未验证的噪声。
+    _fn_relax = os.environ.get("KCI_CSPAN_FN_NEW") == "1"
+    num_on = bool(n_num) and bool(ridx.max_num) and (_fn_relax or not n_fn)
     # 提案 B 的跨页守卫：文末存在 >=3 条编号条目才收新形态（裸编号/带前缀/上标变体）。
     # ridx.max_num 是本篇文献表最大编号，>=3 即「至少 3 条编号条目」；n_fn>0 说明脚注
     # 另有编号体系，混用会灌噪声，故一并排除。
-    num_tail_ok = (ridx.max_num >= 3) and not n_fn
+    # 提案 B 的跨页守卫：文末存在 >=3 条编号条目才收新形态（裸编号/带前缀/上标变体）。
+    # 2026-12-07[T-20261207-JP-CITE-FN] 去掉 `not n_fn`：有脚注编号的篇同样要收，
+    # 由逐条「必须对号命中」守卫挡掉真实脚注编号。
+    num_tail_ok = (ridx.max_num >= 3) and (_fn_relax or not n_fn)
     ambiguous = (not numeric_on) and (not sup_on) and (not num_on) and (n_num + n_sup) > 0
 
     def _extract(extended):
@@ -1065,6 +1077,8 @@ def cspan_doc(doc, out_root):
                                     continue
                                 year, authors = None, None
                                 best, ncand = ridx.link_num(n0, p + 1)
+                                if n_fn and kind != "superscript" and not best:
+                                    continue   # 有脚注体系时, 未对号命中的裸编号视为脚注号
                                 conf = "exact" if best else "unlinked"
                                 s_off, e_off = base + ds, base + ds + len(str(ni))
                                 out.append({
@@ -1085,6 +1099,8 @@ def cspan_doc(doc, out_root):
                             continue   # 超文献表编号上限（裸编号/方括号适用）
                         year, authors = None, None
                         best, ncand = ridx.link_num(n0, p + 1)
+                        if n_fn and kind != "superscript" and not best:
+                            continue   # 同上: 脚注编号对不上文献表就不收
                         conf = "exact" if best else "unlinked"
                     out.append({
                         "page": p + 1, "uid": u["uid"], "kind": kind,
