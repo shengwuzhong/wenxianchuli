@@ -777,8 +777,12 @@ def _script_kind(t):
 
 # 日文特征词正则(与韩文/英文对照, 供各 stage 补充识别)
 JP_KW_HEAD = re.compile(u"^(?:キー\\s*ワード|キーワード|キー\\s*ワーズ|鍵\\s*語|キイ\\s*ワード)\\s*[:：]?", re.I)
-JP_ABS_HEAD = re.compile(u"^(?:要\\s*旨|概\\s*要|抄\\s*録|要\\s*約)\\s*[:：]?$")
-JP_ABS_INLINE = re.compile(u"^(?:要\\s*旨|概\\s*要|抄\\s*録|要\\s*約)\\s*[:：]")
+JP_ABS_HEAD = re.compile(u"^(?:[【〔\\[■◆]\\s*)?(?:要\\s*旨|概\\s*要|抄\\s*録|要\\s*約)\\s*[】〕\\]]?\\s*[:：]?$")
+# 2026-12-07[T-20261207-JP-ABS-BRACKET] 允许「【要旨】」方括号式与无冒号内联：
+# 00109 的摘要块是 `【要旨】原発性進行性失語症（以下、PPA=…`，既无冒号也不在行首单词形式，
+# 旧正则只认「要旨：」→ 整篇 abstract 为空。
+JP_ABS_INLINE = re.compile(
+    u"^(?:[【〔\\[■◆]\\s*)?(?:要\\s*旨|概\\s*要|抄\\s*録|要\\s*約)\\s*(?:[】〕\\]]|[:：])\\s*")
 JP_REF_HEAD = re.compile(u"^(?:参\\s*考\\s*文\\s*献|引\\s*用\\s*文\\s*献|References|REFERENCES|Bibliography)\\s*$", re.I)
 JP_AFFIL_HEAD = re.compile(u"(大学|大学院|研究科|研究部|研究所|研究センター|研究会|研究ネットワーク|学部|学科|病院|学会|協会|株式会社|財団|センター|機構|部門|駐在|事業所|支社|本社|University|College|Institute|Laboratory|Dept\\.|School of|Hospital"
                             # 2026-12-01[T-20261202-JP-AFFIL-RECALL] 日文机构名的其余常见尾词:

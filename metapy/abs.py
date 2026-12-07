@@ -164,6 +164,12 @@ def _collect_jp_inline(pdata, pages, blk, li):
     first_rest = re.split(r"[:：]", first, maxsplit=1)
     if len(first_rest) > 1 and first_rest[1].strip():
         lines.append(first_rest[1].strip())
+    else:
+        # 2026-12-07[T-20261207-JP-ABS-BRACKET] 无冒号形态「【要旨】原発性…」：
+        # 剥掉头部标记后整行即摘要正文（00109 实证）。
+        _stripped = JP_ABS_INLINE.sub("", first).strip()
+        if _stripped:
+            lines.append(_stripped)
     # 同块后续行: 至 Keywords/另一个摘要头/HTML 表格标签 止
     for ln in (blk["main_text"] or "").split("\n")[li + 1:]:
         s = ln.strip()
