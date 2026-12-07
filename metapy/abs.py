@@ -150,6 +150,36 @@ def _collect_abstract(pdata, pages, head_u, max_pages=3, skip_fold=None, stop_on
                 return "\n".join(out_lines).strip(), uids
     return "\n".join(out_lines).strip(), uids
 
+_JP_ABS_STRUCT = re.compile(
+    u"[【〔\\[\\s]*(?:目的|背景|方法|対象と方法|結果|結果と考察|結論|まとめ)\\s*[】〕\\]]")
+_ABS_STRUCT_OK = os.environ.get("KCI_ABS_STRUCT") != "0"
+
+
+def _collect_jp_struct(pdata, blk, li, offset):
+    """结构词式日文摘要「【目的】…【方法】…」收集：从块内 offset 起切到 Keywords/节头止。
+
+    2026-12-07[T-20261207-JP-ABS-STRUCT] 无摘要头但块内有【目的】/【背景】/【方法】/【結果】/【結論】
+    结构词时，这些标签本身就是摘要的正证据（WB ABS-25-LOCATE：25 篇无头里 10 篇是这种形态）。
+    """
+    lines = []
+    uids = [blk["uid"]]
+    text = blk["main_text"] or ""
+    rows = text.split("\n")
+    first = rows[li][offset:] if li < len(rows) else ""
+    if first.strip():
+        lines.append(first.strip())
+    for ln in rows[li + 1:]:
+        s = ln.strip()
+        if not s:
+            continue
+        if KW_LINE.match(s) or JP_ABS_INLINE.match(s):
+            break
+        if s.startswith("<table") or s.startswith("<"):
+            break
+        lines.append(s)
+    return " ".join(lines).strip() or None, uids
+
+
 def _collect_jp_inline(pdata, pages, blk, li):
     """日文内联摘要头「要旨：…」收集(2026-11-12 T-20261112-WB-ABS): 从定位到的
     「要旨：」行起收集摘要正文, 至 Keywords/新节头/文献区/跨页续接外止。返回 (txt, uids)。
@@ -468,6 +498,7 @@ def abstract_doc(doc, out_root):
         # ② 内联头: 韩文(요약：) 或 日文(要旨：/【目的】), 遍历首页各块各行(含块内非首行)
         found = None
         jp_found = None
+        jp_struct = None
         for u in pdata[0]["unified"]:
             if u.get("cross_page", {}).get("role"):
                 continue
@@ -478,6 +509,10 @@ def abstract_doc(doc, out_root):
                 if JP_ABS_INLINE.match(ln.strip()):
                     jp_found = (u, i)
                     break
+                if _ABS_STRUCT_OK and jp_struct is None:
+                    m = _JP_ABS_STRUCT.search(ln)
+                    if m and len(ln) - m.start() >= 40:
+                        jp_struct = (u, i, m.start())
                 if found is None and ABS_INLINE_KO.match(ln.strip()):
                     found = (u, i)
             if jp_found or found:
@@ -486,6 +521,12 @@ def abstract_doc(doc, out_root):
             # 日文内联「要旨：…」(40_10569/43_10814/42_93 形态)
             blk, li = jp_found
             txt, uids = _collect_jp_inline(pdata, pages, blk, li)
+            res["abstract"] = {"value": txt or None, "page": 1, "box": blk["box"],
+                               "confidence": _conf(blk, uids)}
+        elif jp_struct and not found:
+            # 结构词式「【目的】…【結論】…」：标签即正证据（WB ABS-25-LOCATE 实证 10 篇）
+            blk, li, off = jp_struct
+            txt, uids = _collect_jp_struct(pdata, blk, li, off)
             res["abstract"] = {"value": txt or None, "page": 1, "box": blk["box"],
                                "confidence": _conf(blk, uids)}
         elif found:
