@@ -1,0 +1,39 @@
+{
+ "task": "T-20261207-REF-ZERO-19",
+ "owner": "workbuddy",
+ "date": "2026-12-07",
+ "verdict": "delivered",
+ "deliverable": "coordination/eval/ref_zero_19_review.csv",
+ "coverage": {"input_rows": 19, "output_rows": 19, "gold_refs_total": 203, "extracted_now": 0, "footnote_refs_present": 8},
+ "headline": "19 篇无一是源缺失、无一是文献在图片；17 篇规则漏抽（可修），2 篇为指标口径（已在 footnote_refs）。",
+ "checks": {
+  "current_code_reprobe": "19/19 在隔离副本里用 main 现码重跑 refs_doc 仍为 0 —— 排除产物陈旧",
+  "gold_cross_check": "eval16_gold.json 中 19 篇 gold references 分别为 42/3/3/4/15/2/12/4/12/19/9/26/2/1/7/9/1/16/16，合计 203",
+  "visual_check": "00048 单页四摘要的 [1]-[3] 小表已在页面图中确认存在（文本块 u0_9/u0_10/u0_30 有 OCR 文本）",
+  "no_code_touched": true,
+  "scope_match": true
+},
+ "classes": [
+  {"id": "R1", "name": "裸点号年份条目头不认", "docs": ["02096", "01550", "01110", "00563", "00881"], "gold_refs": 88,
+   "point": "metapy/common.py:276 AY_HEAD 只认 (2006) 或 , 2006；'Surname A.B. 2006.' 零命中 → 整块成 1 条 + num=None 闸拒"},
+  {"id": "R2", "name": "阅读序/版面错乱", "docs": ["00046", "01532", "126_3"], "gold_refs": 63,
+   "point": "参考文献头后插进下一节、正文块混入 in_ref 页、in_ref 起点落到著者紹介页；属 merge_out/阅读序 + in_ref 起点，非正则可修"},
+  {"id": "R3", "name": "水印前缀整块被丢", "docs": ["01716", "01979"], "gold_refs": 25,
+   "point": "块首 'NII-Electronic Library Service' 使整块被判 running 丢弃；01716 的条目形态本可过 AY_HEAD"},
+  {"id": "R4", "name": "标题/区形态", "docs": ["00067", "00419", "00048"], "gold_refs": 7,
+   "point": "【先行研究書誌】不在 REF_HEAD 且年份是漢数字；【参考文献】与条目同块；无标题 [n] 小表因 _REF_TAIL_HINT 不认缩写刊名而不触发兜底"},
+  {"id": "R5", "name": "其他形态", "docs": ["00593", "02340", "00165", "02138"], "gold_refs": 15,
+   "point": "文献被 OCR 判成 Table 块；[标签 两位年] 式；文献紹介/トピックス体裁的引文散在正文"},
+  {"id": "R6", "name": "指标口径", "docs": ["01297", "02311"], "gold_refs": 5,
+   "point": "文献已抽到 metadata.json 的 footnote_refs（4 与 1，与 gold 完全一致），references 只收 in_ref 区故记 0"}
+ ],
+ "source_missing": [],
+ "image_only": [],
+ "recommended_order": ["R1 (88 条, 一条正则)", "R3 (25 条, 水印剥离 20 行内)", "R6 (5 条, 口径决定)", "R4 (7 条, 词表)", "R5 (15 条, 三种小形态)", "R2 (63 条, 需版面侧)"],
+ "side_effect": "排查初期在真实产物上直跑 refs_doc 两次（01532、02340），references 值前后均为 []，仅 metadata.json 的 generated 时间戳与 metadata_audit 的 ref_validation 段被刷新；后续 17 篇改为隔离副本。详见 handoff.md §6。",
+ "follow_up": [
+  "R1 建议先做：AY_HEAD 增裸点号年份分支，改完在 19 篇 + golden 15 篇上验，预期 00563/00881/01550/02096/01110 五篇直接非 0",
+  "R6 需 Integrator 定义 references 是否并入 footnote_refs，再决定是否动代码",
+  "R2 三篇需版面侧（merge_out 阅读序 / in_ref 起点），与 refs.py 解耦"
+ ]
+}
