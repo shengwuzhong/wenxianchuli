@@ -1,0 +1,23 @@
+{
+ "task": "T-20261207-ABS-MISSING-86",
+ "owner": "workbuddy",
+ "date": "2026-12-07",
+ "verdict": "delivered",
+ "deliverable": "coordination/eval/abs_missing_86.csv",
+ "coverage": {"rows": 86, "filled": 86},
+ "distribution": {"无摘要": 54, "规则漏抽": 25, "图片里": 7},
+ "headline": "73/86 的 abstract_en 有值而 abstract 全空——主因不是抽不到，而是日英双摘要只写了英文分支；其中 46 篇 gold 的 abstract 本来就是 None。",
+ "key_findings": [
+  "54 篇「无摘要」里 46 篇 gold.abstract=None：这批不该进「没抽到」名单，是名单口径问题",
+  "25 篇规则漏抽 = 7 篇摘要头与正文同块（【要旨】… 内联）+ 18 篇作者行与摘要粘连（上标后直接接 120 字日文）",
+  "7 篇图片里：首页/次页无摘要文本块但图块≥1，只能走 OCR/人工",
+  "RE_ABS_HEAD 只认独占行，【要旨】内联与 `## 要旨` markdown 前缀都不认"
+ ],
+ "checks": {"no_code_touched": true, "scope_match": true,
+            "evidence_per_row": "每行 citable_rule 都给了页码 + 块号（或图块数）",
+            "manual_spot_check": "抽查 00109（要旨内联）、00049（粘连）、00028（无日文摘要，gold 摘要疑为人工概括）"},
+ "caveats": ["00543/00600 的摘要头是英文 ABSTRACT/Summary，是否算「摘要」需 Integrator 定口径",
+             "00028 类（gold 摘要为人工概括、正文无对应块）被现有启发式归到规则漏抽，实际应为无摘要"],
+ "follow_up": ["先把「abstract 是否只算日文」的口径定下来，再谈 29.8% 这个数",
+               "摘要头判据放宽到内联形态；作者行粘连按「上标后 120 字」切分"]
+}
