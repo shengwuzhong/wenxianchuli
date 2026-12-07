@@ -33,7 +33,13 @@ class ScanDocsTest(unittest.TestCase):
 
             os.remove(os.path.join(dd, "raw", "dots", "page_1.json"))
             os.rmdir(os.path.join(dd, "raw", "dots"))
-            rows = wr.scan_docs(z)
+            # 2026-12-07: dots 渠道在 channels.json 里可能被停用(false)，
+            # 停用时"缺 dots"不算异常 —— 这里把 channel_status 钉成"缺 dots"，
+            # 让本用例与运维开关解耦，避免随 channels.json 变红。
+            from unittest import mock
+            with mock.patch.object(wr.pipeline, "channel_status",
+                                   return_value={"missing": ["dots"]}):
+                rows = wr.scan_docs(z)
             self.assertEqual(rows["paper"]["state"], "部分异常")
             self.assertEqual(rows["paper"]["miss"], ["dots"])
 

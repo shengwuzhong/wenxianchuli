@@ -1,0 +1,31 @@
+{
+ "docs": 3840,
+ "fills": {
+  "issue/header": 1,
+  "volume/filename": 1,
+  "volume/header": 33,
+  "volume/ledger": 4,
+  "year/header": 7
+ },
+ "gold_fill_accuracy": {
+  "volume/header": {
+   "correct": 2,
+   "n": 2
+  },
+  "year/header": {
+   "correct": 1,
+   "n": 1
+  }
+ },
+ "ledger_journals": 608,
+ "would_change": {
+  "issue/filename": 2,
+  "issue/header": 18,
+  "pages/header": 9,
+  "volume/filename": 1,
+  "volume/header": 11,
+  "volume/ledger": 162,
+  "year/header": 8,
+  "year/regex": 2
+ }
+}
