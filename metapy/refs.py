@@ -1704,6 +1704,41 @@ def _reanchor_reference_entries(entries, doc_dir, pdata):
     return changed
 
 
+_REF_TAIL_HINT = re.compile(
+    u"誌|學會|学会|研究所|出版|書店|書房|編集|Press|Journal|Vol\\.?\\s*\\d|vol\\.?\\s*\\d|"
+    u"pp?\\.\\s*\\d|\u9801|편|호|권", re.I)
+
+
+def _noheader_ref_pages(pdata, pages, need=3):
+    """无文献标题时的兜底：末几页里连续存在「含年 + 著录线索」的行。
+
+    只看最后 4 页，从末页往前取连续命中的页段；命中行总数 < need 则不认，
+    避免把正文里的年份句当成文献表。
+    """
+    tail = [p for p in pages][-4:]
+    counts = {}
+    for p in tail:
+        n = 0
+        for u in pdata[p]["unified"]:
+            if u["type"] not in ("Text", "Footnote"):
+                continue
+            for ln in (u["main_text"] or "").split("\n"):
+                ln = ln.strip()
+                if len(ln) >= 20 and YEAR_RE.search(ln) and _REF_TAIL_HINT.search(ln):
+                    n += 1
+        counts[p] = n
+    run = []
+    for p in reversed(tail):
+        if counts.get(p, 0) > 0:
+            run.append(p)
+        elif run:
+            break
+    run.reverse()
+    if sum(counts.get(p, 0) for p in run) >= need:
+        return run
+    return []
+
+
 def refs_doc(doc, out_root):
     """单篇①: 文献区定位(页级 in_ref + 条目模式过滤) → 条目切分(跨块缝合) → 字段抽取 → 校验。
     产出 out 中文档目录下 metadata.json 的 references 段 + 校验摘要。"""
@@ -1740,6 +1775,14 @@ def refs_doc(doc, out_root):
                     last_ref_head = p
         if last_ref_head is not None:
             ref_pages = list(range(last_ref_head, max(pages) + 1))
+        else:
+            # 2026-12-07[T-20261207-JP-REF-NOHEAD] 无头兜底：整篇没有任何文献标题，
+            # 但末几页有「作者 + 年 + 刊名/出版社/卷页」式著录行（00048/00067/01167 等 8 篇实证）。
+            # 判据要求命中行 >=3 且来自同一段连续页，避免把正文年份句当文献。
+            _fb = _noheader_ref_pages(pdata, pages)
+            if _fb:
+                ref_pages = _fb
+                print("== ① %s == 无文献头, 按著录行兜底: 页 %s" % (doc, ref_pages))
     if not ref_pages:
         print("== ① %s == 无文献区" % doc)
         return None

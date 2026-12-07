@@ -289,17 +289,17 @@
    "denom": 232,
    "extra_noise": 40,
    "fixable": 99,
-   "miss": 21,
-   "neg_ok": 59,
+   "miss": 19,
+   "neg_ok": 58,
    "noise_denom": 60,
-   "noise_rate": 0.0167,
+   "noise_rate": 0.0333,
    "present": 232,
    "root_absent": 0,
    "root_full": 99,
    "root_partial": 0,
-   "tp_noise": 1,
+   "tp_noise": 2,
    "undetected": 3,
-   "wrong": 78
+   "wrong": 80
   },
   {
    "absent": 220,
