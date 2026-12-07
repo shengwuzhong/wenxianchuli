@@ -100,6 +100,16 @@ _HTML_SUP = re.compile(r"</?sup[^>]{0,40}>", re.I)
 # KCI_CSPAN_SUP_CAP=1 时上标也受 max_num 限制（A/B 实验用）。
 _SUP_OVER_CAP_OK = os.environ.get("KCI_CSPAN_SUP_CAP") != "1"
 
+# 2026-12-07[T-20261207-JP-CITE-NOLINK] 文献表「没有编号条目」(max_num=0) 时，
+# 上标是否仍作为引文标记输出（作者-年体的表本来就没有数字编号，但正文用 ^{n)} 标引文）。
+# KCI_CSPAN_SUP_NOLINK=0 关闭（回到旧行为）。
+_SUP_NOLINK_OK = os.environ.get("KCI_CSPAN_SUP_NOLINK") != "0"
+
+# 2026-12-07[T-20261207-JP-CITE-PAGELOC] citation_text 是否剥掉尾部页位标。
+_STRIP_PAGELOC = os.environ.get("KCI_CSPAN_KEEP_PAGELOC") != "1"
+_PAGELOC_TAIL = re.compile(
+    u"(?:[\\s,，、]*(?:pp?\\.?|頁|page|pages)\\s*\\d{1,5}(?:\\s*[-–~～]\\s*\\d{1,5})?)+\\s*$", re.I)
+
 
 _UNI_TO_DIGIT = dict(list(zip(u"⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")) +
                      list(zip(u"①②③④⑤⑥⑦⑧⑨⑩", ["1", "2", "3", "4", "5",
@@ -111,8 +121,14 @@ def _clean_cite_text(s):
 
     值级口径按 citation_text 里的数字比，'¹' 若不归一就会被判成"这条引文没抓到"
     （00383 的 gold `^{(1)}` vs pred `¹` 实证）。
+
+    2026-12-07[T-20261207-JP-CITE-PAGELOC] 去掉尾部的页位标（`p.13` / `pp.43-44` / `頁13`）：
+    gold 的 marker 只记「著者+年」，页位不是引文标记；带页位会让编号集合多出 13/43/44 这类
+    假编号（00084 实证：pred `(池尾［2010］pp.43-44)` vs gold `池尾［2010］`）。
     """
     t = _HTML_SUP.sub("", s or "").strip()
+    if _STRIP_PAGELOC:
+        t = _PAGELOC_TAIL.sub("", t).strip()
     return u"".join(_UNI_TO_DIGIT.get(c, c) for c in t)
 
 
@@ -1054,8 +1070,8 @@ def cspan_doc(doc, out_root):
                             continue   # 公式里的 ^{2} 是指数
                         if kind == "superscript" and author_blk:
                             continue   # 作者机构上标, 不是引文(见 _ORG_TXT)
-                        if not ridx.max_num:
-                            continue   # 文献表无编号 → 数字/上标无可对号目标
+                        if not ridx.max_num and kind != "superscript" and not _SUP_NOLINK_OK:
+                            continue   # 文献表无编号 → 数字无可对号目标(上标另议, 见下)
                         if kind == "superscript":
                             # SUP_ANY 有命名组(s_html/s_tex/s_uni)；严格路径走 SUP_STRICT，
                             # 只有 group(1)，必须直接取数字（用 _sup_nums 会因无命名组返回 []）。
