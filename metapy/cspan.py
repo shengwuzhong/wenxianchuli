@@ -110,6 +110,22 @@ _STRIP_PAGELOC = os.environ.get("KCI_CSPAN_KEEP_PAGELOC") != "1"
 _PAGELOC_TAIL = re.compile(
     u"(?:[\\s,，、]*(?:pp?\\.?|頁|page|pages)\\s*\\d{1,5}(?:\\s*[-–~～]\\s*\\d{1,5})?)+\\s*$", re.I)
 
+# 2026-12-07[T-20261207-JP-CITE-BARECAP] 裸编号（`27)` 等）的上限放宽。
+# WB GOLDCITE-MISS90 实证：refs 只抽到 23 条，正文编号连续到 34，24~34 被当越界整批丢掉（17 条）。
+# 放宽到 max(max_num*1.5, max_num+5)，仍挡住离谱大数；KCI_CSPAN_BARE_STRICT=1 回到旧行为。
+_BARE_SLACK_OK = os.environ.get("KCI_CSPAN_BARE_STRICT") != "1"
+
+
+def _num_cap_ok(kind, n0, max_num):
+    """编号是否在允许范围内（上标另有一套 _SUP_OVER_CAP_OK 口径）。"""
+    if not max_num:
+        return True
+    if kind == "superscript":
+        return (not _SUP_OVER_CAP_OK) or n0 <= max_num
+    if _BARE_SLACK_OK:
+        return n0 <= max(int(max_num * 1.5), max_num + 5)
+    return n0 <= max_num
+
 
 _UNI_TO_DIGIT = dict(list(zip(u"⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")) +
                      list(zip(u"①②③④⑤⑥⑦⑧⑨⑩", ["1", "2", "3", "4", "5",
@@ -1098,8 +1114,7 @@ def cspan_doc(doc, out_root):
                                 n0 = ni
                                 # 上标是明确引文标记，不受文献表编号上限约束（文献表常抽缺条目）；
                                 # 裸编号歧义大，仍按上限挡。
-                                if ridx.max_num and n0 > ridx.max_num and (
-                                        kind != "superscript" or not _SUP_OVER_CAP_OK):
+                                if not _num_cap_ok(kind, n0, ridx.max_num):
                                     continue
                                 year, authors = None, None
                                 best, ncand = ridx.link_num(n0, p + 1)
@@ -1121,9 +1136,8 @@ def cspan_doc(doc, out_root):
                         n0 = int(nums[0]) if nums else None
                         if n0 is None:
                             continue
-                        if ridx.max_num and n0 > ridx.max_num and (
-                                kind != "superscript" or not _SUP_OVER_CAP_OK):
-                            continue   # 超文献表上限（KCI_CSPAN_SUP_CAP=1 时上标也受限）
+                        if not _num_cap_ok(kind, n0, ridx.max_num):
+                            continue   # 超允许上限（裸编号放宽见 _num_cap_ok）
                         year, authors = None, None
                         best, ncand = ridx.link_num(n0, p + 1)
                         if n_fn and kind != "superscript" and not best:
