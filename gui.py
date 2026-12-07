@@ -589,7 +589,7 @@ class ApiConfigWindow(tk.Toplevel):
 class App(tk.Tk):
     def __init__(self):
         tk.Tk.__init__(self)
-        self.title("KCI 解析工作台")
+        self.title("JSTAGE解析工作台")
         self.geometry("980x640")
         self.q = queue.Queue()
         self._qc_queue = queue.Queue()
