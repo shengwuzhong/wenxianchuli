@@ -95,6 +95,12 @@ _SUP_CIRCLED = {u"①": u"1", u"②": u"2", u"③": u"3", u"④": u"4", u"⑤": 
 _HTML_SUP = re.compile(r"</?sup[^>]{0,40}>", re.I)
 
 
+# 2026-12-07[T-20261207-JP-CITE-CAP] 上标编号是否豁免「文献表最大编号」上限。
+# 默认豁免（旧行为）：文献表常抽缺条目，上标 1..N 里超出表号的不在少数，硬砍会丢召回。
+# KCI_CSPAN_SUP_CAP=1 时上标也受 max_num 限制（A/B 实验用）。
+_SUP_OVER_CAP_OK = os.environ.get("KCI_CSPAN_SUP_CAP") != "1"
+
+
 _UNI_TO_DIGIT = dict(list(zip(u"⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")) +
                      list(zip(u"①②③④⑤⑥⑦⑧⑨⑩", ["1", "2", "3", "4", "5",
                                                  "6", "7", "8", "9", "10"])))
@@ -1073,7 +1079,8 @@ def cspan_doc(doc, out_root):
                                 n0 = ni
                                 # 上标是明确引文标记，不受文献表编号上限约束（文献表常抽缺条目）；
                                 # 裸编号歧义大，仍按上限挡。
-                                if ridx.max_num and n0 > ridx.max_num and kind != "superscript":
+                                if ridx.max_num and n0 > ridx.max_num and (
+                                        kind != "superscript" or not _SUP_OVER_CAP_OK):
                                     continue
                                 year, authors = None, None
                                 best, ncand = ridx.link_num(n0, p + 1)
@@ -1095,8 +1102,9 @@ def cspan_doc(doc, out_root):
                         n0 = int(nums[0]) if nums else None
                         if n0 is None:
                             continue
-                        if ridx.max_num and n0 > ridx.max_num and kind != "superscript":
-                            continue   # 超文献表编号上限（裸编号/方括号适用）
+                        if ridx.max_num and n0 > ridx.max_num and (
+                                kind != "superscript" or not _SUP_OVER_CAP_OK):
+                            continue   # 超文献表上限（KCI_CSPAN_SUP_CAP=1 时上标也受限）
                         year, authors = None, None
                         best, ncand = ridx.link_num(n0, p + 1)
                         if n_fn and kind != "superscript" and not best:
