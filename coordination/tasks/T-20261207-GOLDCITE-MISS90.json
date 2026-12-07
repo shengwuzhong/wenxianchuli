@@ -1,0 +1,36 @@
+{
+ "acceptance": [
+  "90 条逐条判：gold 抽样遗漏 / WB 漏收 / 形态差异(如 8,10 与 8、10)",
+  "漏收的给出现位置（页码+上下文 20 字）",
+  "三分类计数 + 结论（基准是否可用）"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/goldcite_missing_vs_gold.csv",
+  "coordination/tasks/T-20261207-GOLDCITE-MISS90/",
+  "coordination/reviews/T-20261207-GOLDCITE-MISS90.json"
+ ],
+ "base_commit": "50c46ba",
+ "branch": "agent/workbuddy/T-20261207-GOLDCITE-MISS90",
+ "created_at": "2026-12-07T16:09:14+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "metapy/refs.py",
+  "metapy/cspan.py",
+  "metapy/abs.py"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-GOLDCITE-MISS90",
+ "notes": "输入 tasks_inputs/goldcite_missing_vs_gold.csv。这决定 gold_cite_complete_30 能否作为引文召回的可信基准。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py、cspan.py、abs.py(Integrator 在改)。",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "claimed",
+ "title": "gold 引文补全的 90 条 missing_vs_gold 判定",
+ "updated_at": "2026-12-07T16:09:14+08:00"
+}

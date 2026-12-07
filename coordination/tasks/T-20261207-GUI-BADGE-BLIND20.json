@@ -1,0 +1,36 @@
+{
+ "acceptance": [
+  "20 篇逐篇截图 + 填 actual_badge 与 verdict(对/错/该有没显示)",
+  "列出错判的具体形态（如 通巻角标缺失、来源颜色错）",
+  "汇总：正确率、错误类型计数"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/gui_badge_blind20.csv",
+  "coordination/tasks/T-20261207-GUI-BADGE-BLIND20/",
+  "coordination/reviews/T-20261207-GUI-BADGE-BLIND20.json"
+ ],
+ "base_commit": "50c46ba",
+ "branch": "agent/workbuddy/T-20261207-GUI-BADGE-BLIND20",
+ "created_at": "2026-12-07T16:09:14+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "metapy/refs.py",
+  "metapy/cspan.py",
+  "metapy/abs.py"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-GUI-BADGE-BLIND20",
+ "notes": "输入 tasks_inputs/gui_badge_blind20.csv（20 篇，含卷/期来源）。只看显示正确性，不改代码；发现问题的由 Integrator 修 viewer.py。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py、cspan.py、abs.py(Integrator 在改)。",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "来源标签/冲突角标盲测 20 篇",
+ "updated_at": "2026-12-07T16:09:14+08:00"
+}

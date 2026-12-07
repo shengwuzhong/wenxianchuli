@@ -1,0 +1,36 @@
+{
+ "acceptance": [
+  "25 篇逐篇填 block_uid 与 expect_start（摘要首句原文前 30 字）",
+  "标出被误当成摘要的块（作者行/关键词行/正文首段）",
+  "给出「摘要头缺失/粘连/边界错」三分类计数"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/abs_rule_miss_targets.csv",
+  "coordination/tasks/T-20261207-ABS-25-LOCATE/",
+  "coordination/reviews/T-20261207-ABS-25-LOCATE.json"
+ ],
+ "base_commit": "50c46ba",
+ "branch": "agent/workbuddy/T-20261207-ABS-25-LOCATE",
+ "created_at": "2026-12-07T16:09:14+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "metapy/refs.py",
+  "metapy/cspan.py",
+  "metapy/abs.py"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-ABS-25-LOCATE",
+ "notes": "输入 tasks_inputs/abs_rule_miss_targets.csv（25 行，来自 WB 自己的 ABS 归因）。Integrator 据此改 metapy/abs.py，不需要 WB 改代码。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py、cspan.py、abs.py(Integrator 在改)。",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "claimed",
+ "title": "摘要 25 篇「规则漏抽」逐篇定位单",
+ "updated_at": "2026-12-07T16:09:14+08:00"
+}
