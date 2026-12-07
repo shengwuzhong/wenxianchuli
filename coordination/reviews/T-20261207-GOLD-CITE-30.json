@@ -1,0 +1,23 @@
+{
+ "task": "T-20261207-GOLD-CITE-30",
+ "owner": "workbuddy",
+ "date": "2026-12-07",
+ "verdict": "delivered",
+ "deliverable": ["coordination/eval/gold_cite_complete_30.json", "coordination/eval/gold_cite_spec.md"],
+ "coverage": {"docs": 30, "class_A": 11, "class_B": 19},
+ "definition": "citation_spans 改为「按形态去重」的标记清单（同一编号的不同外壳归一为一条），规范见 gold_cite_spec.md 第 1 节。",
+ "class_A": {"docs": 11, "meaning": "文本可确证率>=0.8 且 references>0，可出完整清单", "added_vs_gold": 11, "missing_vs_gold": 4},
+ "class_B": {"docs": 19, "meaning": "文本无法完整确证，只保留 gold 原文 + 列出机器新增项待人工看图"},
+ "findings": [
+  "A 类 11 篇里 gold 基本正确：合计只补出 11 个 gold 漏标的形态（00005/00621/01178 各 1-7 个），4 个 gold 形态文本找不到（多为作者行上标被算进引文）",
+  "B 类 19 篇的主因是体例变体与 OCR 退化，不是 gold 错：著者(年) 无外层括号（01275/00506）、多引合并 (a; b)（00724）、网页引用（00222）、年份被 OCR 打成符号（00813 实测 'Khanum ; ... et al., +333'）",
+  "00813 的 OCR 已退化到年份不可读，该篇引文只能按页面图标注，文本侧不可能确证"
+ ],
+ "not_done": [
+  "B 类 19 篇未做逐页看图确认（约需 2-3 小时人工），本轮只给证据与待确认项；不建议把这 19 篇的 added_vs_gold 直接写进 gold",
+  "author-year 的「著者(年)」「(a; b)」两种变体尚未进扫描器，属抽取侧（cspan.py）与本扫描器共同的缺口"
+ ],
+ "checks": {"no_code_touched": true, "scope_match": true, "spec_written": true,
+            "reproducible": "build_gold.py 可重跑；每篇保留 markers/accepted/dropped 三级证据"},
+ "follow_up": ["若要把 B 类收口，建议按页面图逐篇补（Integrator 定优先级，00813/01275/00222 最值得先看）"]
+}
