@@ -22,7 +22,26 @@ TASK = "T-20261207-CSPAN-ALL"
 BACKUP = os.path.join(ROOT, "coordination", "backups", TASK)
 AUDIT = os.path.join(ROOT, "coordination", "audit", "20261207-deepseek.jsonl")
 ROOTS = (("A", os.path.join(ROOT, "out")), ("B", os.path.join(ROOT, "zones", "zone_b", "out")))
-ALLOWED = {"citation_spans", "citation_resolve", "cite_markers", "generated"}
+ALLOWED = {"citation_spans", "citation_resolve", "cite_markers", "citation_markers_unlinked",
+           "generated", "quality_flags", "quality"}
+
+
+import re
+
+
+def _keys(spans):
+    """引文标记键集合(编号与年份并集)，用于「新不劣于旧」判定。"""
+    num, year = set(), set()
+    for x in (spans or []):
+        t = x.get("citation_text") if isinstance(x, dict) else x
+        for tok in re.split(r"[,，、;；/]", str(t or "")):
+            for n in re.findall(r"\d+", tok):
+                v = int(n)
+                if 1900 <= v <= 2030:
+                    year.add(v)
+                elif 1 <= v <= 999:
+                    num.add(v)
+    return num | year
 
 
 def sha(fp):
@@ -66,6 +85,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--gate-superset", action="store_true",
+                    help="只写「新标记集合是存量超集」的篇(召回只增不减)")
+    ap.add_argument("--gate-keysize", action="store_true",
+                    help="只写「新标记集合大小不减少」的篇(允许等量换值)")
     a = ap.parse_args()
     todo = []
     skipped = 0
@@ -76,6 +99,12 @@ def main():
             skipped += 1
             continue
         if o == n:
+            continue
+        if getattr(a, "gate_superset", False) and not (_keys(n) >= _keys(o)):
+            skipped += 1
+            continue
+        if getattr(a, "gate_keysize", False) and len(_keys(n)) < len(_keys(o)):
+            skipped += 1
             continue
         diff = set(k for k in set(oldm) | set(newm) if oldm.get(k) != newm.get(k))
         if diff - ALLOWED:

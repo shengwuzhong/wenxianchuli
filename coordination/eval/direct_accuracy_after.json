@@ -1,11 +1,11 @@
 {
  "assumption": "上限按规则问题 80% 可修复估算；OCR质量与文本缺失不计入可达上限",
  "citation_metrics": {
-  "mean_extra_rate": 0.4445,
-  "mean_recall": 0.5519,
+  "mean_extra_rate": 0.4607,
+  "mean_recall": 0.5971,
   "n": 232,
   "note": "gold 标注为抽样；严格全等会被'多抽的真引文'惩罚，故另报召回与多余两维",
-  "recall90_rate": 0.3276
+  "recall90_rate": 0.3448
  },
  "gold_docs": 295,
  "rows": [
@@ -271,19 +271,19 @@
    "cls": "引文句",
    "correct": 34,
    "denom": 237,
-   "extra_noise": 127,
+   "extra_noise": 136,
    "fixable": 203,
-   "miss": 45,
-   "neg_ok": 55,
+   "miss": 30,
+   "neg_ok": 52,
    "noise_denom": 56,
-   "noise_rate": 0.0179,
+   "noise_rate": 0.0714,
    "present": 237,
    "root_absent": 0,
    "root_full": 203,
    "root_partial": 0,
-   "tp_noise": 1,
+   "tp_noise": 4,
    "undetected": 2,
-   "wrong": 158
+   "wrong": 173
   },
   {
    "absent": 60,

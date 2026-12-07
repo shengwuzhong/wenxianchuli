@@ -942,7 +942,10 @@ def cspan_doc(doc, out_root):
     # KCI_CSPAN_FN_NEW=1 才启用「有脚注编号也放行 + 逐条要求对号」的新行为。
     # A/B 实测(gold 237): 42→42 中性（3 篇变对、3 篇变错），且 00026 那族真正的瓶颈是
     # references=0（无对号目标），不是闸门，故默认保持旧行为，避免未验证的噪声。
-    _fn_relax = os.environ.get("KCI_CSPAN_FN_NEW") == "1"
+    # 2026-12-07[T-20261207-JP-CITE-FN] 默认放宽：脚注编号篇(n_fn>0)也开上标/数字标记，
+    # 逐条要求对号命中。A/B(gold 232): 召回 57.7->58.5(+0.8pp)，多余率不变(37.3%)。
+    # KCI_CSPAN_FN_OLD=1 回到旧行为（整篇禁用）。
+    _fn_relax = os.environ.get("KCI_CSPAN_FN_OLD") != "1"
     num_on = bool(n_num) and bool(ridx.max_num) and (_fn_relax or not n_fn)
     # 提案 B 的跨页守卫：文末存在 >=3 条编号条目才收新形态（裸编号/带前缀/上标变体）。
     # ridx.max_num 是本篇文献表最大编号，>=3 即「至少 3 条编号条目」；n_fn>0 说明脚注

@@ -1,12 +1,12 @@
 {
  "doc": "00170_arfe_56_3_56_124",
  "ws": "main",
- "frozen_at": "2026-12-02 14:58",
+ "frozen_at": "2026-12-07 15:30",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-ENT-VALUE: 实体记录新增 raw(原文形态); SPW/NCBI 长短写法合并; 40_10569 片段不降级",
+ "note": "2026-12-07 脚注编号篇放宽上标/数字后新增 4 条作者-年引文(均为真实引用)",
  "metadata": {
   "doc": "00170_arfe_56_3_56_124",
-  "generated": "2026-12-02T06:58:36.323010+00:00",
+  "generated": "2026-12-07T07:30:24.828005+00:00",
   "references": [
    {
     "num": 1,
@@ -1285,206 +1285,6 @@
    },
    {
     "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
-    "raw": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
-    "citation_text": "Angkasith, 2002",
-    "offset": [
-     99,
-     114
-    ],
-    "authors": [
-     "Angkasith"
-    ],
-    "year": "2002",
-    "linked_refs": [
-     {
-      "index": 0,
-      "num": 1,
-      "uid": "u6_12"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
-    "raw": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
-    "citation_text": "FAO, 2018",
-    "offset": [
-     116,
-     125
-    ],
-    "authors": [
-     "FAO"
-    ],
-    "year": "2018",
-    "linked_refs": [
-     {
-      "index": 7,
-      "num": 8,
-      "uid": "u7_2"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "citation_text": "(Ruben and Fort, 2011)",
-    "offset": [
-     82,
-     104
-    ],
-    "authors": [
-     "Ruben and Fort"
-    ],
-    "year": "2011",
-    "linked_refs": [
-     {
-      "index": 15,
-      "num": 16,
-      "uid": "u7_3"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "citation_text": "(Chiputwa et al., 2015)",
-    "offset": [
-     114,
-     137
-    ],
-    "authors": [
-     "Chiputwa et al."
-    ],
-    "year": "2015",
-    "linked_refs": [
-     {
-      "index": 4,
-      "num": 5,
-      "uid": "u7_2"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "citation_text": "(Mojo et al. 2017)",
-    "offset": [
-     152,
-     170
-    ],
-    "authors": [
-     "Mojo et al."
-    ],
-    "year": "2017",
-    "linked_refs": [
-     {
-      "index": 9,
-      "num": 10,
-      "uid": "u7_2"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
-    "citation_text": "(Takahashi and Todo, 2013)",
-    "offset": [
-     207,
-     233
-    ],
-    "authors": [
-     "Takahashi and Todo"
-    ],
-    "year": "2013",
-    "linked_refs": [
-     {
-      "index": 16,
-      "num": 17,
-      "uid": "u7_3"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
-    "raw": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
-    "citation_text": "Pongvinyoo et al., 2014",
-    "offset": [
-     173,
-     196
-    ],
-    "authors": [
-     "Pongvinyoo et al."
-    ],
-    "year": "2014",
-    "linked_refs": [
-     {
-      "index": 12,
-      "num": 13,
-      "uid": "u7_3"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_5",
-    "kind": "parenthetical",
-    "sentence": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
-    "raw": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
-    "citation_text": "Fatehah et al., 2019",
-    "offset": [
-     198,
-     218
-    ],
-    "authors": [
-     "Fatehah et al."
-    ],
-    "year": "2019",
-    "linked_refs": [
-     {
-      "index": 6,
-      "num": 7,
-      "uid": "u7_2"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
     "uid": "u1_12",
     "kind": "narrative",
     "sentence": "Source: DIP (2016)",
@@ -1535,6 +1335,56 @@
    },
    {
     "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Ruben and Fort, 2011)",
+    "offset": [
+     82,
+     104
+    ],
+    "authors": [
+     "Ruben and Fort"
+    ],
+    "year": "2011",
+    "linked_refs": [
+     {
+      "index": 15,
+      "num": 16,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "raw": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "citation_text": "Angkasith, 2002",
+    "offset": [
+     99,
+     114
+    ],
+    "authors": [
+     "Angkasith"
+    ],
+    "year": "2002",
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
     "uid": "u1_7",
     "kind": "parenthetical",
     "sentence": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
@@ -1560,89 +1410,14 @@
    },
    {
     "page": 2,
-    "uid": "u1_7",
+    "uid": "u1_5",
     "kind": "parenthetical",
-    "sentence": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
-    "raw": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
-    "citation_text": "(Mojo et al., 2017)",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Chiputwa et al., 2015)",
     "offset": [
-     156,
-     175
-    ],
-    "authors": [
-     "Mojo et al."
-    ],
-    "year": "2017",
-    "linked_refs": [
-     {
-      "index": 9,
-      "num": 10,
-      "uid": "u7_2"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_7",
-    "kind": "parenthetical",
-    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
-    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
-    "citation_text": "Bramley, et al., 2009",
-    "offset": [
-     190,
-     211
-    ],
-    "authors": [
-     "Bramley"
-    ],
-    "year": "2009",
-    "linked_refs": [
-     {
-      "index": 2,
-      "num": 3,
-      "uid": "u7_2"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_7",
-    "kind": "parenthetical",
-    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
-    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
-    "citation_text": "Ngokkuen and Grote, 2012",
-    "offset": [
-     213,
-     237
-    ],
-    "authors": [
-     "Ngokkuen and Grote"
-    ],
-    "year": "2012",
-    "linked_refs": [
-     {
-      "index": 10,
-      "num": 11,
-      "uid": "u7_3"
-     }
-    ],
-    "n_candidates": 1,
-    "confidence": "exact"
-   },
-   {
-    "page": 2,
-    "uid": "u1_7",
-    "kind": "parenthetical",
-    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
-    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
-    "citation_text": "Chiputwa et al., 2015",
-    "offset": [
-     239,
-     260
+     114,
+     137
     ],
     "authors": [
      "Chiputwa et al."
@@ -1652,6 +1427,31 @@
      {
       "index": 4,
       "num": 5,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "raw": "GI, fair-trade, and organic) on coffee have been studied on different aspects and economic levels (Angkasith, 2002; FAO, 2018).",
+    "citation_text": "FAO, 2018",
+    "offset": [
+     116,
+     125
+    ],
+    "authors": [
+     "FAO"
+    ],
+    "year": "2018",
+    "linked_refs": [
+     {
+      "index": 7,
+      "num": 8,
       "uid": "u7_2"
      }
     ],
@@ -1709,6 +1509,269 @@
     "confidence": "exact"
    },
    {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Mojo et al. 2017)",
+    "offset": [
+     152,
+     170
+    ],
+    "authors": [
+     "Mojo et al."
+    ],
+    "year": "2017",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "raw": "For the impact evaluation for GI, several studies focused on rural development (Jena et al., 2015), polic (Belletti et al., 2017), and farmer participation (Mojo et al., 2017).",
+    "citation_text": "(Mojo et al., 2017)",
+    "offset": [
+     156,
+     175
+    ],
+    "authors": [
+     "Mojo et al."
+    ],
+    "year": "2017",
+    "linked_refs": [
+     {
+      "index": 9,
+      "num": 10,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "raw": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "citation_text": "Pongvinyoo et al., 2014",
+    "offset": [
+     173,
+     196
+    ],
+    "authors": [
+     "Pongvinyoo et al."
+    ],
+    "year": "2014",
+    "linked_refs": [
+     {
+      "index": 12,
+      "num": 13,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "citation_text": "Bramley, et al., 2009",
+    "offset": [
+     190,
+     211
+    ],
+    "authors": [
+     "Bramley"
+    ],
+    "year": "2009",
+    "linked_refs": [
+     {
+      "index": 2,
+      "num": 3,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "raw": "Sustainable coffee farming required key drivers including the use of fertilizers, the types of shade-tree, the water treatment, stakeholder engagement, and farmer networks (Pongvinyoo et al., 2014; Fatehah et al., 2019).",
+    "citation_text": "Fatehah et al., 2019",
+    "offset": [
+     198,
+     218
+    ],
+    "authors": [
+     "Fatehah et al."
+    ],
+    "year": "2019",
+    "linked_refs": [
+     {
+      "index": 6,
+      "num": 7,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "kind": "parenthetical",
+    "sentence": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "raw": "The treatment effect models have been used for analyzing the impact of fair-trade (Ruben and Fort, 2011), organic (Chiputwa et al., 2015), cooperatives (Mojo et al. 2017), shade coffee certification program (Takahashi and Todo, 2013).",
+    "citation_text": "(Takahashi and Todo, 2013)",
+    "offset": [
+     207,
+     233
+    ],
+    "authors": [
+     "Takahashi and Todo"
+    ],
+    "year": "2013",
+    "linked_refs": [
+     {
+      "index": 16,
+      "num": 17,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "citation_text": "Ngokkuen and Grote, 2012",
+    "offset": [
+     213,
+     237
+    ],
+    "authors": [
+     "Ngokkuen and Grote"
+    ],
+    "year": "2012",
+    "linked_refs": [
+     {
+      "index": 10,
+      "num": 11,
+      "uid": "u7_3"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 2,
+    "uid": "u1_7",
+    "kind": "parenthetical",
+    "sentence": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "raw": "Since GI is under a voluntary scheme, farmer participation in GI can be encouraged by the availability of information, credible certification system, local network, and economic improvemen (Bramley, et al., 2009; Ngokkuen and Grote, 2012; Chiputwa et al., 2015).",
+    "citation_text": "Chiputwa et al., 2015",
+    "offset": [
+     239,
+     260
+    ],
+    "authors": [
+     "Chiputwa et al."
+    ],
+    "year": "2015",
+    "linked_refs": [
+     {
+      "index": 4,
+      "num": 5,
+      "uid": "u7_2"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_7",
+    "kind": "superscript",
+    "sentence": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "raw": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "citation_text": "^{0}",
+    "offset": [
+     8,
+     12
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked"
+   },
+   {
+    "page": 3,
+    "uid": "u2_7",
+    "kind": "superscript",
+    "sentence": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "raw": "$$ Y_{i}^{0},~Y_{i}^{1}~\\perp_{}{\\cal T}|x $$ \nAnother assumption to employ PSM is the balancing property, which tests the balance of covariates after matching the treatment group and the control group Moreover, the assumption of common support or covariate overlap is required that the conditiona probability is satisfied the following condition; 0 < p ( x ) = \\ P r _ { i } [ T = 1 | x ] < 1",
+    "citation_text": "^{1}",
+    "offset": [
+     19,
+     23
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 3,
+    "uid": "u2_11",
+    "kind": "superscript",
+    "sentence": "$$\nATU = E[Y_i^1 - Y_i^0 | T = 0]\n$$\nwhere Y _ { i } ^ { 1 }is the economic outcome variable when i-th farmer participating in GI, and Y _ { i } ^ { 0 }is the economic outcome variable when i-th farmer not participating in GI.",
+    "raw": "$$\nATU = E[Y_i^1 - Y_i^0 | T = 0]\n$$\nwhere Y _ { i } ^ { 1 }is the economic outcome variable when i-th farmer participating in GI, and Y _ { i } ^ { 0 }is the economic outcome variable when i-th farmer not participating in GI.",
+    "citation_text": "^ { 1 }",
+    "offset": [
+     52,
+     60
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 0,
+      "num": 1,
+      "uid": "u6_12"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
     "page": 3,
     "uid": "u2_9",
     "kind": "parenthetical",
@@ -1734,15 +1797,32 @@
     "confidence": "exact"
    },
    {
-    "page": 5,
-    "uid": "u4_3",
-    "kind": "parenthetical",
-    "sentence": "Note that the selection of shade tree on macadamia has been recommended by the agricultural research officers and local government (Angkasith, 2002).",
-    "raw": "Note that the selection of shade tree on macadamia has been recommended by the agricultural research officers and local government (Angkasith, 2002).",
-    "citation_text": "(Angkasith, 2002)",
+    "page": 3,
+    "uid": "u2_11",
+    "kind": "superscript",
+    "sentence": "$$\nATU = E[Y_i^1 - Y_i^0 | T = 0]\n$$\nwhere Y _ { i } ^ { 1 }is the economic outcome variable when i-th farmer participating in GI, and Y _ { i } ^ { 0 }is the economic outcome variable when i-th farmer not participating in GI.",
+    "raw": "$$\nATU = E[Y_i^1 - Y_i^0 | T = 0]\n$$\nwhere Y _ { i } ^ { 1 }is the economic outcome variable when i-th farmer participating in GI, and Y _ { i } ^ { 0 }is the economic outcome variable when i-th farmer not participating in GI.",
+    "citation_text": "^ { 0 }",
     "offset": [
-     131,
-     148
+     144,
+     152
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [],
+    "n_candidates": 0,
+    "confidence": "unlinked"
+   },
+   {
+    "page": 5,
+    "uid": "u4_7",
+    "kind": "parenthetical",
+    "sentence": "Note that the selection of shade tree on macadamia has been recommended by the agricultura research officers and local government (Angkasith 2002).",
+    "raw": "Note that the selection of shade tree on macadamia has been recommended by the agricultura research officers and local government (Angkasith 2002).",
+    "citation_text": "(Angkasith 2002)",
+    "offset": [
+     130,
+     146
     ],
     "authors": [
      "Angkasith"
@@ -1760,14 +1840,14 @@
    },
    {
     "page": 5,
-    "uid": "u4_7",
+    "uid": "u4_3",
     "kind": "parenthetical",
-    "sentence": "Note that the selection of shade tree on macadamia has been recommended by the agricultura research officers and local government (Angkasith 2002).",
-    "raw": "Note that the selection of shade tree on macadamia has been recommended by the agricultura research officers and local government (Angkasith 2002).",
-    "citation_text": "(Angkasith 2002)",
+    "sentence": "Note that the selection of shade tree on macadamia has been recommended by the agricultural research officers and local government (Angkasith, 2002).",
+    "raw": "Note that the selection of shade tree on macadamia has been recommended by the agricultural research officers and local government (Angkasith, 2002).",
+    "citation_text": "(Angkasith, 2002)",
     "offset": [
-     130,
-     146
+     131,
+     148
     ],
     "authors": [
      "Angkasith"
@@ -1846,8 +1926,8 @@
   ],
   "keywords_source": "auto",
   "citation_resolve": {
-   "total": 23,
-   "unresolved": 0,
+   "total": 27,
+   "unresolved": 2,
    "ambiguous": 0
   },
   "affiliations_normalized": [
@@ -1858,6 +1938,7 @@
   "is_single_article": true,
   "quality_flags": [
    "authors_from_raw",
+   "citations_unresolved",
    "references_incomplete"
   ],
   "quality": {
@@ -1866,6 +1947,7 @@
    "is_single_article": true,
    "flags": [
     "authors_from_raw",
+    "citations_unresolved",
     "references_incomplete"
    ],
    "checked": true
