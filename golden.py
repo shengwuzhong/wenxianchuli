@@ -168,6 +168,23 @@ def cmd_run(ws=None, workers=4):
     t0 = time.time()
     results = stages.run_batch(jobs, workers=workers,
                                log=lambda s: print("  " + s), out_root=out_root)
+    # 2026-12-07: 无桌面/受限环境里 pythonw 子进程会立刻退出(exitcode=1),
+    # 表现为「全部 ✗ 阶段失败」而不是真的回归。此时用 KCI_BATCH_CONSOLE=1
+    # 强制回到 python.exe 再跑一次（stages.batch_child_python 的官方 opt-out）。
+    if samples and all(not (results.get(d) or {}).get("ok") for d in samples):
+        os.environ["KCI_BATCH_CONSOLE"] = "1"
+        try:
+            from multiprocessing import spawn as _mp_spawn
+            _mp_spawn.set_executable(sys.executable)   # 撤掉之前的 pythonw 切换
+        except Exception:
+            pass
+        try:
+            stages._CONSOLE_FREE_READY = True          # 阻止再次切回 pythonw
+        except Exception:
+            pass
+        print("[golden] 全部子进程失败，疑似 pythonw 子进程不可用 → 用 python.exe 重跑一次")
+        results = stages.run_batch(jobs, workers=workers,
+                                   log=lambda s: print("  " + s), out_root=out_root)
     wall = time.time() - t0
     n_ok = n_diff = n_fail = 0
     for doc in samples:

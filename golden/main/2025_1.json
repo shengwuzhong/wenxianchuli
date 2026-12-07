@@ -1,12 +1,12 @@
 {
  "doc": "2025_1",
  "ws": "main",
- "frozen_at": "2026-12-02 15:19",
+ "frozen_at": "2026-12-07 12:28",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-VOL-RECALL: 通巻号期刊 issue 由「63号」双填(与 volume 同值)",
+ "note": "2026-12-07 人类裁决B: 通巻号63记期, 卷留空(gold: 卷 absent/期 present)",
  "metadata": {
   "doc": "2025_1",
-  "generated": "2026-12-02T07:18:40.873463+00:00",
+  "generated": "2026-12-07T04:28:34.643210+00:00",
   "title": {
    "value": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
    "page": 1,
@@ -3265,26 +3265,11 @@
    ]
   },
   "volume": {
-   "value": 63,
+   "value": null,
    "confidence": {
-    "level": "high",
+    "level": "low",
     "source": "regex"
-   },
-   "normalized": "63",
-   "normalized_map": [
-    {
-     "raw_span": [
-      0,
-      2
-     ],
-     "norm_span": [
-      0,
-      2
-     ],
-     "protected": false,
-     "kind": "text"
-    }
-   ]
+   }
   },
   "issue": {
    "value": 63,
