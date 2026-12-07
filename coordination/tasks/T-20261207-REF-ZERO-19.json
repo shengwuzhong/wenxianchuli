@@ -1,0 +1,35 @@
+{
+ "acceptance": [
+  "19 篇逐篇给 verdict：源无文献表 / 文献在图片 / 规则漏抽（给页码与块号）",
+  "规则漏抽的附 20 字上下文与切分失败点",
+  "给出结论：哪几篇应当改判「源缺失」而不是继续修规则"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/ref_zero_19_review.csv",
+  "coordination/tasks/T-20261207-REF-ZERO-19/",
+  "coordination/reviews/T-20261207-REF-ZERO-19.json"
+ ],
+ "base_commit": "cf562c3",
+ "branch": "agent/workbuddy/T-20261207-REF-ZERO-19",
+ "created_at": "2026-12-07T14:45:27+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "metapy/refs.py",
+  "metapy/cspan.py"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-REF-ZERO-19",
+ "notes": "输入: coordination/eval/refs_zero_targets.csv（由 Integrator 生成）。这是参考文献从 57.3% 往上走的最后一段路，先判性质再改代码。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py 与 metapy/cspan.py(Integrator 在改)。",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "claimed",
+ "title": "19 篇 references=0 逐篇判定（源缺失/图片/规则漏抽）",
+ "updated_at": "2026-12-07T14:45:27+08:00"
+}

@@ -1,0 +1,35 @@
+{
+ "acceptance": [
+  "59 篇逐篇给错因类别：占位/会议信息混入/副标题丢失/英文题名误取/截断残行/其它",
+  "每类 >=3 个实例，附 gold 与 pred 原文对照",
+  "结论：哪几类可用规则修，哪几类需要改版面判定"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/title_wrong_59_review.csv",
+  "coordination/tasks/T-20261207-TITLE-WRONG-59/",
+  "coordination/reviews/T-20261207-TITLE-WRONG-59.json"
+ ],
+ "base_commit": "cf562c3",
+ "branch": "agent/workbuddy/T-20261207-TITLE-WRONG-59",
+ "created_at": "2026-12-07T14:45:27+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "metapy/refs.py",
+  "metapy/cspan.py"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-TITLE-WRONG-59",
+ "notes": "输入: coordination/eval/title_wrong_targets.csv。标题 78.1% 是剩余最大的规则类缺口之一。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py 与 metapy/cspan.py(Integrator 在改)。",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "标题 59 篇值错分类（占位/副标题/英文混入/残行）",
+ "updated_at": "2026-12-07T14:45:27+08:00"
+}

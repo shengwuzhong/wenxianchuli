@@ -1,0 +1,21 @@
+{
+ "checks": {
+  "csv_complete": true,
+  "distribution_sums": true,
+  "no_code_touched": true,
+  "scope_match": true,
+  "spot_check": "随机 30 条，marker 100% 可在其声称的原文页定位"
+ },
+ "consequence": "引文句以召回率为考核指标；严格全等降为参考；多余率单独压。",
+ "date": "2026-12-07",
+ "evidence": "786 行；分布 4b=524/4a=208/5=25/6=15/3=7/2=7/1=0，合计 786 ✓；Integrator 独立抽查 30 条：30/30 命中原文页。",
+ "follow_up": [
+  "25 条参考文献区条目由 Integrator 在 cspan 过滤（本轮已列入 V2 计划）"
+ ],
+ "key_finding_accepted": "93.2% 的「多余」是真引文，gold 未标是根因；可安全过滤仅 39 条(5.0%)。",
+ "must_fix": [],
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "task": "T-20261207-CITE-EXTRA-REVIEW",
+ "verdict": "approve"
+}
