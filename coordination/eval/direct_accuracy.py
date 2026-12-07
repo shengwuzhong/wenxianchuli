@@ -188,7 +188,7 @@ def main():
     docs = [d for d in (gold.get("docs") or []) if d.get("presence")]
     stat = {c: dict(present=0, absent=0, undetected=0, correct=0, wrong=0, miss=0,
                     backfill=0, tp_noise=0, neg_ok=0, extra_noise=0,
-                    root_full=0, root_partial=0, root_absent=0) for c, *_ in CLASSES}
+                    root_full=0, root_partial=0, root_absent=0, unverifiable=0) for c, *_ in CLASSES}
     # 2026-12-07 引文句另报「召回/多余」两维：gold 标注是抽样，严格全等会被"多抽的真引文"误判。
     cite_cov_sum = 0.0
     cite_cov_n = 0
@@ -228,6 +228,11 @@ def main():
                         cite_extra_sum += len(pset - gset) / float(len(gset))
                         if _cov >= 0.9:
                             cite_cov90 += 1
+                if not els(gvals):
+                    # 2026-12-07 口径诚实性: presence=present 但 gold 没给值 → **不可核验**,
+                    # 不得记成"没抽到/值错"(86 篇摘要里 49 篇属于此类, 会把准确率压低十几个点)。
+                    st["unverifiable"] += 1
+                    continue
                 if not els(pvals):
                     st["miss"] += 1
                     r = max([hit(ft, x) for x in els(gvals)] or [0.0])
@@ -283,7 +288,8 @@ def main():
     rows = []
     for cls, *_ in CLASSES:
         st = stat[cls]
-        denom = st["present"]
+        # 2026-12-07: 分母剔除「presence=present 但 gold 无值」的不可核验篇
+        denom = st["present"] - st.get("unverifiable", 0)
         acc = round(st["correct"] / denom, 4) if denom else None
         fixable = st["root_full"]
         # 可达上限：规则问题按 80% 修复率（规划假设，依据见报告）

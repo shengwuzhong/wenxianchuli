@@ -30,6 +30,7 @@
    "root_partial": 2,
    "tp_noise": 3,
    "undetected": 9,
+   "unverifiable": 0,
    "wrong": 59
   },
   {
@@ -53,6 +54,7 @@
    "root_partial": 0,
    "tp_noise": 2,
    "undetected": 6,
+   "unverifiable": 0,
    "wrong": 68
   },
   {
@@ -76,17 +78,18 @@
    "root_partial": 0,
    "tp_noise": 5,
    "undetected": 6,
+   "unverifiable": 0,
    "wrong": 65
   },
   {
    "absent": 60,
-   "accuracy": 0.7028,
+   "accuracy": 0.7842,
    "backfill": 4,
-   "backfill_rate": 0.0189,
-   "ceiling": 0.816,
+   "backfill_rate": 0.0211,
+   "ceiling": 0.9105,
    "cls": "期刊",
    "correct": 149,
-   "denom": 212,
+   "denom": 190,
    "extra_noise": 0,
    "fixable": 30,
    "miss": 5,
@@ -94,12 +97,13 @@
    "noise_denom": 60,
    "noise_rate": 0.1667,
    "present": 212,
-   "root_absent": 29,
+   "root_absent": 7,
    "root_full": 30,
    "root_partial": 0,
    "tp_noise": 10,
    "undetected": 23,
-   "wrong": 58
+   "unverifiable": 22,
+   "wrong": 36
   },
   {
    "absent": 31,
@@ -122,6 +126,7 @@
    "root_partial": 0,
    "tp_noise": 1,
    "undetected": 29,
+   "unverifiable": 0,
    "wrong": 3
   },
   {
@@ -145,6 +150,7 @@
    "root_partial": 0,
    "tp_noise": 21,
    "undetected": 30,
+   "unverifiable": 0,
    "wrong": 2
   },
   {
@@ -168,6 +174,7 @@
    "root_partial": 0,
    "tp_noise": 17,
    "undetected": 37,
+   "unverifiable": 0,
    "wrong": 1
   },
   {
@@ -191,6 +198,7 @@
    "root_partial": 0,
    "tp_noise": 5,
    "undetected": 11,
+   "unverifiable": 0,
    "wrong": 19
   },
   {
@@ -214,30 +222,32 @@
    "root_partial": 0,
    "tp_noise": 0,
    "undetected": 1,
+   "unverifiable": 0,
    "wrong": 17
   },
   {
    "absent": 76,
-   "accuracy": 0.2977,
+   "accuracy": 0.4923,
    "backfill": 0,
    "backfill_rate": 0.0,
-   "ceiling": 0.5358,
+   "ceiling": 0.8862,
    "cls": "摘要",
    "correct": 64,
-   "denom": 215,
+   "denom": 130,
    "extra_noise": 0,
    "fixable": 64,
-   "miss": 86,
+   "miss": 37,
    "neg_ok": 49,
    "noise_denom": 76,
    "noise_rate": 0.3553,
    "present": 215,
-   "root_absent": 85,
+   "root_absent": 0,
    "root_full": 64,
    "root_partial": 2,
    "tp_noise": 27,
    "undetected": 4,
-   "wrong": 65
+   "unverifiable": 85,
+   "wrong": 29
   },
   {
    "absent": 17,
@@ -260,6 +270,7 @@
    "root_partial": 4,
    "tp_noise": 10,
    "undetected": 5,
+   "unverifiable": 0,
    "wrong": 50
   },
   {
@@ -283,6 +294,7 @@
    "root_partial": 0,
    "tp_noise": 4,
    "undetected": 2,
+   "unverifiable": 0,
    "wrong": 173
   },
   {
@@ -306,6 +318,7 @@
    "root_partial": 0,
    "tp_noise": 2,
    "undetected": 3,
+   "unverifiable": 0,
    "wrong": 80
   },
   {
@@ -329,6 +342,7 @@
    "root_partial": 3,
    "tp_noise": 10,
    "undetected": 2,
+   "unverifiable": 0,
    "wrong": 19
   },
   {
@@ -352,6 +366,7 @@
    "root_partial": 0,
    "tp_noise": 13,
    "undetected": 2,
+   "unverifiable": 0,
    "wrong": 14
   },
   {
@@ -375,6 +390,7 @@
    "root_partial": 3,
    "tp_noise": 6,
    "undetected": 2,
+   "unverifiable": 0,
    "wrong": 23
   }
  ]

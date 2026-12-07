@@ -29,7 +29,7 @@
  "notes": "输入: coordination/eval/refs_zero_targets.csv（由 Integrator 生成）。这是参考文献从 57.3% 往上走的最后一段路，先判性质再改代码。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py 与 metapy/cspan.py(Integrator 在改)。",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "review",
+ "status": "done",
  "title": "19 篇 references=0 逐篇判定（源缺失/图片/规则漏抽）",
- "updated_at": "2026-12-07T06:56:34+00:00"
+ "updated_at": "2026-12-07T16:07:37+08:00"
 }

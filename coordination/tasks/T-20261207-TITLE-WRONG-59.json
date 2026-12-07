@@ -29,7 +29,7 @@
  "notes": "输入: coordination/eval/title_wrong_targets.csv。标题 78.1% 是剩余最大的规则类缺口之一。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py 与 metapy/cspan.py(Integrator 在改)。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "review",
+ "status": "done",
  "title": "标题 59 篇值错分类（占位/副标题/英文混入/残行）",
- "updated_at": "2026-12-07T07:15:53+00:00"
+ "updated_at": "2026-12-07T16:07:37+08:00"
 }

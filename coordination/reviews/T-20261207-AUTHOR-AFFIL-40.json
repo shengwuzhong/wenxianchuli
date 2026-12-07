@@ -1,28 +1,19 @@
 {
- "task": "T-20261207-AUTHOR-AFFIL-40",
- "owner": "workbuddy",
- "date": "2026-12-07",
- "verdict": "delivered",
- "deliverable": ["coordination/eval/author_40_review.csv", "coordination/eval/affil_40_review.csv"],
- "input_defect": "tasks_inputs/author_affil_targets.csv 的 pred 列被截到 120 字（只剩第一作者），无法直接比对；已改从 out/<doc>/metadata.json 读真实 authors/affiliations，建议 Integrator 重新生成输入时不要截断。",
- "distribution": {
-  "author": {"漏切": 16, "取错块/邻篇串味": 16, "多出": 5, "英文名替代日文名": 3,
-             "fixability": {"规则": 24, "版面": 16, "源缺失": 0}},
-  "affil": {"取错块/邻篇串味": 12, "截断/粘连": 7, "多机构粘连": 7, "漏切": 5,
-            "英文名替代日文名": 3, "多出": 3, "英日不一致": 1, "地址残留": 1, "值级差异": 1,
-            "fixability": {"规则": 27, "版面": 12, "归一": 1, "源缺失": 0}}
+ "checks": {
+  "files_present": true,
+  "rows": 80,
+  "scope_match": true,
+  "spot_check": "抽查 2 行：漏切(00006/00010)、多机构粘连(00026) 均成立"
  },
- "headline": "作者 24/40、机构 27/40 可规则修；各 16/12 篇必须改版面；没有一篇是源缺失。",
- "key_findings": [
-  "作者与机构的版面类（16+12）与标题卡的 C1（12）完全同源——同页多条目未切分，建议合并成一张版面卡，一次解 40 篇",
-  "漏切的主因是分隔符：作者行同时出现「，」「・」「、」「and」，当前只按逗号切",
-  "机构截断的主因是职称/学位后缀（主任研究員・教頭・工学修士。）与前缀（The authors are with / Member: Dept. of）未剥",
-  "00874 属归一化差异（全角逗号 vs 半角），不该算值错；00026 的地址是否计入机构值需先定口径"
+ "date": "2026-12-07",
+ "evidence": "author_40/affil_40 各 40 行，含 primary(主因)/fix(规则|版面)/miss/extra/gold/pred。",
+ "follow_up": [
+  "漏切与截断粘连两类先做（规则可修）",
+  "版面类交给 W2 的版面判定"
  ],
- "checks": {"no_code_touched": true, "scope_match": true,
-            "normalization": "NFKC + 去空格/・/。/〒 + 去邮编；作者按姓名合并比，机构按全串比",
-            "no_source_missing": "40+40 篇逐篇确认 gold 元素在产物中有对应块，无源缺失"},
- "follow_up": ["输入 CSV 别截断 pred 列（本轮最大的返工点）",
-               "版面卡：标题 12 + 作者 16 + 机构 12 合并处理",
-               "机构地址/电话/邮箱的去留口径需 Integrator 定义"]
+ "must_fix": [],
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "task": "T-20261207-AUTHOR-AFFIL-40",
+ "verdict": "approve"
 }
