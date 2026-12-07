@@ -703,6 +703,38 @@ def _unlinked_is_noise(span):
     return bool(_REF_ENTRY_LINE.match(s))
 
 
+# 2026-12-07[T-20261207-JP-CITE-REF-FRAGMENT]
+# 投稿/受理/改訂等**编辑流程日期**：永不是引文，且常带链接（00054 的 Received 有 linked_refs）。
+_EDITORIAL_DATE = re.compile(
+    u"(?:Received|Accepted|Revised|Published|受理|改訂|掲載|采録|採録|受付|"
+    u"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+    u"[ \\u3000]*\\d{1,2}[ \\u3000]*,?[ \\u3000]*\\d{4})", re.I)
+
+# 文献表行的强形态（整条引文就是片段时才判）：
+#   JPSJ.71.162-173(2002)   刊名缩写.卷.页(年)
+#   4986 (2000) / 036405 (2007)   文献首页(年)
+#   55 (1986) 2457          卷(年) 首页
+_REF_FRAG_LATIN = re.compile(
+    r"^[A-Z][A-Za-z\.\-]{1,14}\.?\s*\d{1,3}\s*[.:]\s*\d{1,5}(?:\s*[-\u2013]\s*\d{1,5})?"
+    r"\s*\(\s*(?:19|20)\d{2}\s*\)")
+_REF_FRAG_PAGE_YEAR = re.compile(r"^\d{3,6}\s*\(\s*(?:19|20)\d{2}\s*\)\s*$")
+_REF_FRAG_VOL_YEAR = re.compile(
+    r"^\d{1,4}\s*\(\s*(?:19|20)\d{2}\s*\)\s*[\d\-]{1,8}\s*$")
+_REF_FRAG_VOL_PAGE = re.compile(r"^\d{1,3}\s*[:\uff1a]\s*\d{1,5}(?:\s*[-\u2013]\s*\d{1,5})?$")
+
+
+def _is_ref_or_editorial(span):
+    """文献表残片 / 编辑流程日期 —— 不是引文，有无链接都剔。"""
+    ct = (span.get("citation_text") or "").strip()
+    if not ct:
+        return False
+    if _EDITORIAL_DATE.search(ct):
+        return True
+    c = ct.strip(u"()\uff08\uff09[]\uff3b\uff3d ")
+    return bool(_REF_FRAG_LATIN.match(c) or _REF_FRAG_PAGE_YEAR.match(c)
+                or _REF_FRAG_VOL_YEAR.match(c) or _REF_FRAG_VOL_PAGE.match(c))
+
+
 
 
 # ===========================================================================
@@ -1088,6 +1120,14 @@ def cspan_doc(doc, out_root):
     spans = [s for s in spans if s.get("linked_refs") or not _unlinked_is_noise(s)]
     if _before != len(spans):
         print("== cspan %s == 剔除无链接非引文 span %d 条" % (doc, _before - len(spans)))
+    # 2026-12-07[T-20261207-JP-CITE-REF-FRAGMENT] 参考文献残片 / 编辑流程日期：**不论有没有链接**
+    # 一律剔除。gold 实证（00048/00054）：`4986 (2000)`、`JPSJ.71.162-173(2002)`、
+    # `Received October 8, 2003`、`Accepted January 6, 2004` 都是文献表行或投稿日期，
+    # 不是正文引文；旧逻辑只挡"无链接"的，带链接的那条（00054 的 Received）因此漏网。
+    _before2 = len(spans)
+    spans = [s for s in spans if not _is_ref_or_editorial(s)]
+    if _before2 != len(spans):
+        print("== cspan %s == 剔除文献残片/流程日期 span %d 条" % (doc, _before2 - len(spans)))
     meta["citation_spans"] = spans
     # 2026-12-02[T-20261202-JP-CITE-UNLINKED] 只对「有文本标记但没对号目标」的篇启用：
     # spans 为空（无文献表 / 文献表无编号 / 编号全被守卫挡掉）时才收未链接标记。
