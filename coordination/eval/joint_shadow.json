@@ -1,0 +1,377 @@
+{
+ "changes": [
+  {
+   "cls": "卷",
+   "cons": "51",
+   "cur": null,
+   "doc": "00011_jacc_51_0_51_0_133",
+   "gold": "51",
+   "shadow": "51",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "3",
+   "cur": null,
+   "doc": "00038_tjem_208_3_208_3_261",
+   "gold": "3",
+   "shadow": "3",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "34",
+   "cur": null,
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "gold": "34",
+   "shadow": "34",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "13",
+   "cur": null,
+   "doc": "00102_jes_13_3_13_3_93",
+   "gold": "13",
+   "shadow": "13",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "3",
+   "cur": null,
+   "doc": "00102_jes_13_3_13_3_93",
+   "gold": "3",
+   "shadow": "3",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "52",
+   "cur": null,
+   "doc": "00129_jshuppan_52_0_52_1",
+   "gold": "52",
+   "shadow": "52",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "2",
+   "cur": null,
+   "doc": "00150_circj_82_2_82_CJ-66-0148",
+   "gold": "2",
+   "shadow": "2",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "8",
+   "cur": null,
+   "doc": "00492_circj_73_8_73_CJ-08-1146",
+   "gold": "8",
+   "shadow": "8",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "97",
+   "cur": null,
+   "doc": "00600_cha1953_2004_97_2004_97_1",
+   "gold": "97",
+   "shadow": "97",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "59",
+   "cur": null,
+   "doc": "00623_ihj_59_6_59_17-563",
+   "gold": "59",
+   "shadow": "59",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "13",
+   "cur": null,
+   "doc": "00813_fstr_13_4_13_4_418",
+   "gold": "13",
+   "shadow": "13",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "4",
+   "cur": null,
+   "doc": "00813_fstr_13_4_13_4_418",
+   "gold": "4",
+   "shadow": "4",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "1",
+   "cur": null,
+   "doc": "00850_tits_26_1_26_1_3",
+   "gold": "1",
+   "shadow": "1",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "3",
+   "cur": null,
+   "doc": "01304_ijerd_3_1_3_1",
+   "gold": "3",
+   "shadow": "3",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "1",
+   "cur": null,
+   "doc": "01304_ijerd_3_1_3_1",
+   "gold": "1",
+   "shadow": "1",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "62",
+   "cur": null,
+   "doc": "01536_ihj_62_5_62_21-054",
+   "gold": "62",
+   "shadow": "62",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "22",
+   "cur": null,
+   "doc": "02084_kaiganrin_22_1_22_1",
+   "gold": "22",
+   "shadow": "22",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "1",
+   "cur": null,
+   "doc": "02084_kaiganrin_22_1_22_1",
+   "gold": "1",
+   "shadow": "1",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "82",
+   "cur": null,
+   "doc": "02096_chikusan_82_2_82_2_147",
+   "gold": "82",
+   "shadow": "82",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "54",
+   "cur": null,
+   "doc": "02133_nmc_54_1_54_oa2013-0201",
+   "gold": "54",
+   "shadow": "54",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "112",
+   "cur": null,
+   "doc": "02191_jcersjsuppl_112_0_112_0_S477",
+   "gold": "112",
+   "shadow": "112",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "44",
+   "cur": 14,
+   "doc": "02254_jls_44_2_44_2_90",
+   "gold": "44",
+   "shadow": "44",
+   "src": "header",
+   "support": 6
+  },
+  {
+   "cls": "卷",
+   "cons": "51",
+   "cur": null,
+   "doc": "51_3+4_51_3+4_21",
+   "gold": "51",
+   "shadow": "51",
+   "src": "header",
+   "support": 6
+  },
+  {
+   "cls": "卷",
+   "cons": "20",
+   "cur": null,
+   "doc": "00660_asafas_20_2_20_195",
+   "gold": "20",
+   "shadow": "20",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "23",
+   "cur": null,
+   "doc": "00724_fstr_23_2_23_237",
+   "gold": "23",
+   "shadow": "23",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "19",
+   "cur": null,
+   "doc": "00930_ijoms_19_2_19_71",
+   "gold": "19",
+   "shadow": "19",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "2",
+   "cur": null,
+   "doc": "00930_ijoms_19_2_19_71",
+   "gold": "2",
+   "shadow": "2",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "80",
+   "cur": null,
+   "doc": "01113_jnms_80_1_80_25",
+   "gold": "80",
+   "shadow": "80",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "55",
+   "cur": null,
+   "doc": "01433_jsdt_55_10_55_581",
+   "gold": "55",
+   "shadow": "55",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "10",
+   "cur": null,
+   "doc": "01433_jsdt_55_10_55_581",
+   "gold": "10",
+   "shadow": "10",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "74",
+   "cur": null,
+   "doc": "01907_jsr_74_3_74_469",
+   "gold": "74",
+   "shadow": "74",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "39",
+   "cur": null,
+   "doc": "01978_jsppe_39_1_39_39-1-03",
+   "gold": "39",
+   "shadow": "39",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "1",
+   "cur": null,
+   "doc": "01978_jsppe_39_1_39_39-1-03",
+   "gold": "1",
+   "shadow": "1",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "卷",
+   "cons": "34",
+   "cur": null,
+   "doc": "02019_jbr_34_2_34_71",
+   "gold": "34",
+   "shadow": "34",
+   "src": "filename",
+   "support": 0
+  },
+  {
+   "cls": "期",
+   "cons": "2",
+   "cur": null,
+   "doc": "02019_jbr_34_2_34_71",
+   "gold": "2",
+   "shadow": "2",
+   "src": "filename",
+   "support": 0
+  }
+ ],
+ "ledger_journals": 602,
+ "stat": {
+  "卷": {
+   "agg": 178,
+   "cons": 178,
+   "cur": 157,
+   "imp_agg": 21,
+   "imp_cons": 21,
+   "n": 185,
+   "reg_agg": 0,
+   "reg_cons": 0
+  },
+  "期": {
+   "agg": 156,
+   "cons": 159,
+   "cur": 145,
+   "imp_agg": 15,
+   "imp_cons": 14,
+   "n": 171,
+   "reg_agg": 4,
+   "reg_cons": 0
+  }
+ }
+}
