@@ -1,0 +1,35 @@
+{
+ "acceptance": [
+  "覆盖 cite_extra_targets.csv 中 extra_n 最大的 40 篇",
+  "每条多余标记分类：①图/表/式号 ②作者/机构上标 ③页位/年份残留 ④gold 未标(实为真引文) ⑤其它",
+  "每类 >=3 个实例，附前后 20 字上下文",
+  "给出结论：哪几类可规则过滤、哪几类不可"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/cite_extra_review.csv",
+  "coordination/eval/tasks_inputs/",
+  "coordination/tasks/T-20261207-CITE-EXTRA-REVIEW/",
+  "coordination/reviews/T-20261207-CITE-EXTRA-REVIEW.json"
+ ],
+ "base_commit": "40d47b6",
+ "branch": "agent/workbuddy/T-20261207-CITE-EXTRA-REVIEW",
+ "created_at": "2026-12-07T14:34:41+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-CITE-EXTRA-REVIEW",
+ "notes": "输入: coordination/eval/tasks_inputs/cite_extra_targets.csv（107 篇池，按 extra_n 降序）。输出 CSV 列: doc,page,marker,kind,context,category,evidence。这是 Integrator 下一步写过滤规则的唯一依据，分类要可复核。 规则: 只在自己的分支 agent/workbuddy/<task> 上工作, 禁止直推 main; 交付时写 coordination/reviews/<task>.json(verdict=approve/request_changes); 不改 metapy/refs.py 与 metapy/cspan.py(Integrator 正在改)。",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "claimed",
+ "title": "引文「多余」标记归因采样（40 篇）",
+ "updated_at": "2026-12-07T14:34:41+08:00"
+}

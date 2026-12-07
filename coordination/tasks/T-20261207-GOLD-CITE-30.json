@@ -1,0 +1,36 @@
+{
+ "acceptance": [
+  "30 篇逐页核对，citation_spans 补成「正文全部标记的完整清单」",
+  "上标(^{n)}、[n]、<sup>)与作者-年(著者 [年]、著者（年）)都收；页位(p.13/pp.4-5)不带",
+  "与现有 eval16_gold 的差异逐条说明（新增/近似/判定理由）",
+  "产出 gold_cite_spec.md 写明填写规范，供后续扩标复用"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/gold_cite_complete_30.json",
+  "coordination/eval/gold_cite_spec.md",
+  "coordination/eval/tasks_inputs/",
+  "coordination/tasks/T-20261207-GOLD-CITE-30/",
+  "coordination/reviews/T-20261207-GOLD-CITE-30.json"
+ ],
+ "base_commit": "40d47b6",
+ "branch": "agent/workbuddy/T-20261207-GOLD-CITE-30",
+ "created_at": "2026-12-07T14:34:41+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-GOLD-CITE-30",
+ "notes": "输入: coordination/eval/tasks_inputs/gold_cite_30.csv（strict_ok 各 15）。这是把「引文句」指标从抽样口径变成可信口径的前提。 规则: 只在自己的分支 agent/workbuddy/<task> 上工作, 禁止直推 main; 交付时写 coordination/reviews/<task>.json(verdict=approve/request_changes); 不改 metapy/refs.py 与 metapy/cspan.py(Integrator 正在改)。",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "claimed",
+ "title": "gold 引文句标注补全（30 篇，pass/fail 各半）",
+ "updated_at": "2026-12-07T14:34:41+08:00"
+}

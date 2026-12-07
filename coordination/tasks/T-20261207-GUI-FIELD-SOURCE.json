@@ -1,0 +1,38 @@
+{
+ "acceptance": [
+  "卷/期来源显示中文标签：header_bare=页眉(OCR)、filename=文件名、tongkwan_issue=通巻号、ledger=同刊账本、regex=正则、none/空=未取到",
+  "不同来源用不同颜色，文件名来源要有「非 OCR」提示",
+  "qc/audit 有冲突键时显示角标（volume_conflict / issue_dropped_same_as_volume）",
+  "6 篇样例逐篇截图，显示正确"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "webapp.py",
+  "app.js",
+  "static/",
+  "viewer.py",
+  "coordination/eval/tasks_inputs/",
+  "coordination/tasks/T-20261207-GUI-FIELD-SOURCE/",
+  "coordination/reviews/T-20261207-GUI-FIELD-SOURCE.json"
+ ],
+ "base_commit": "40d47b6",
+ "branch": "agent/workbuddy/T-20261207-GUI-FIELD-SOURCE",
+ "created_at": "2026-12-07T14:34:41+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261207-GUI-FIELD-SOURCE",
+ "notes": "样例: coordination/eval/tasks_inputs/gui_field_source_samples.csv。QC 冲突分支暂不做，等 QC A/B 方案定。 规则: 只在自己的分支 agent/workbuddy/<task> 上工作, 禁止直推 main; 交付时写 coordination/reviews/<task>.json(verdict=approve/request_changes); 不改 metapy/refs.py 与 metapy/cspan.py(Integrator 正在改)。",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "GUI 字段来源可视化（卷/期来源标签 + 冲突角标）",
+ "updated_at": "2026-12-07T14:34:41+08:00"
+}
