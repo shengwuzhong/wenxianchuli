@@ -74,6 +74,8 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--count-only", action="store_true",
                     help="只回刷条目数发生变化的篇（内容等长变化不动）")
+    ap.add_argument("--gate-grow", action="store_true",
+                    help="只写「条目数不减少」的篇（防止覆盖掉已有条目）")
     a = ap.parse_args()
     todo = []
     for zone, doc, dd in candidates():
@@ -85,6 +87,8 @@ def main():
         if o == n:
             continue
         if a.count_only and len(o) == len(n):
+            continue
+        if a.gate_grow and len(n) < len(o):
             continue
         # 断言: 只有 references 变（generated 是运行时间戳，不作为内容变化）
         diff = set(k for k in set(oldm) | set(newm) if oldm.get(k) != newm.get(k)) - {"generated"}

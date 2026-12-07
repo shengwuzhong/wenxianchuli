@@ -1704,6 +1704,11 @@ def _reanchor_reference_entries(entries, doc_dir, pdata):
     return changed
 
 
+# 2026-12-07[T-20261207-REF-WATERMARK] NDL 电子图书馆水印前缀（01716/01979 实证）：
+# 块首若带 `NII-Electronic Library Service`，先剥掉再判 running 行，否则整块被丢。
+_WATERMARK_PREFIX = re.compile(u"^\\s*NII[\\-\\s]*(?:Electronic\\s+Library\\s+Service)?\\s*[:：]?\\s*",
+                               re.I)
+
 _REF_TAIL_HINT = re.compile(
     u"誌|學會|学会|研究所|出版|書店|書房|編集|Press|Journal|Vol\\.?\\s*\\d|vol\\.?\\s*\\d|"
     u"pp?\\.\\s*\\d|\u9801|편|호|권", re.I)
@@ -1823,6 +1828,10 @@ def refs_doc(doc, out_root):
             t = (u["main_text"] or "").strip()
             if not t:
                 continue
+            # 2026-12-07[T-20261207-REF-WATERMARK] 先剥 NDL 水印前缀再判 running 行：
+            # 01716/01979 的文献块首行是 `NII-Electronic Library Service Clément, R. …`，
+            # 旧逻辑整块判成 running 行 → blocks=0（WB REF-ZERO-19 实证 25 条）。
+            t = _WATERMARK_PREFIX.sub("", t)
             t, _ = _clean_lines(t, (), doc_heads)   # 条目级再剔 running 行
             if not t or _is_running(t, doc_heads):
                 continue
