@@ -1,0 +1,2458 @@
+{
+ "docs": 3952,
+ "losses": 4229,
+ "by_transition": {
+  "T-20261126-RERUN-META/A -> T-20261126-AFFIL-MAP/A": {
+   "keywords": 567,
+   "keywords_normalized": 567,
+   "affiliations_normalized": 35,
+   "affiliations": 35,
+   "citation_spans": 1,
+   "authors": 8,
+   "footnote_refs": 1,
+   "references": 1,
+   "quality_flags": 1,
+   "keywords_lines": 1
+  },
+  "T-20261202-JP-ABS-PRECISION/A -> T-20261201-JP-CITE/A": {
+   "citation_spans": 5
+  },
+  "T-20261202-JP-KW-RECALL/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "keywords_auto": 85,
+   "keywords_source": 85
+  },
+  "T-20261202-JP-ABS-PRECISION/A -> T-20261202-AFFIL-CLEAN/A": {
+   "citation_spans": 1
+  },
+  "T-20261202-JP-KW-RECALL/A -> T-20261202-JP-AFFIL-RECALL/A": {
+   "keywords_auto": 139,
+   "keywords_source": 139
+  },
+  "T-20261202-JP-JOURNAL-FP/A -> T-20261202-AFFIL-CLEAN/A": {
+   "citation_spans": 1
+  },
+  "T-20261202-JP-ENT-FP/A -> T-20261202-JP-CITE-SPAN/A": {
+   "software": 5,
+   "funding": 5,
+   "datasets": 2
+  },
+  "T-20261201-JP-KW-FIX/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "keywords_auto": 25,
+   "keywords_source": 25
+  },
+  "T-20261203-JP-REFRESH/A -> T-20261203-JP-REFRESH_post/A": {
+   "keywords_en": 17,
+   "keywords_lines": 48,
+   "software": 27,
+   "quality_flags": 6,
+   "citation_spans": 32,
+   "funding": 46,
+   "affiliations": 20,
+   "affiliations_normalized": 20,
+   "keywords": 1,
+   "keywords_normalized": 1,
+   "authors": 8,
+   "datasets": 6,
+   "body": 2
+  },
+  "T-20261202-JP-KW-RECALL/A -> T-20261202-AFFIL-CLEAN/A": {
+   "keywords_auto": 19,
+   "keywords_source": 19
+  },
+  "T-20261201-JP-KW-FIX/A -> T-20261201-JP-PAGES-2/A": {
+   "keywords_auto": 15,
+   "keywords_source": 15
+  },
+  "T-20261202-JP-JOURNAL-FP/A -> T-20261201-JP-CITE/A": {
+   "citation_spans": 1
+  },
+  "T-20261202-JP-AFFIL-RECALL/A -> T-20261201-JP-CITE/A": {
+   "citation_spans": 9
+  },
+  "T-20261202-JP-CITE-SPAN/A -> T-20261203-JP-REFRESH/A": {
+   "citation_spans": 5
+  },
+  "T-20261204-JP-OFFICIAL-FILL/A -> current": {
+   "datasets": 2,
+   "quality_flags": 15,
+   "authors": 1,
+   "software": 1
+  },
+  "T-20261202-JP-ABS-PRECISION/A -> T-20261203-JP-REFRESH/A": {
+   "funding": 1
+  },
+  "T-20261202-JP-KW-RECALL/A -> T-20261201-JP-CITE/A": {
+   "citation_spans": 12
+  },
+  "T-20261201-JP-CITE/A -> T-20261202-JP-AFFIL-RECALL/A": {
+   "keywords_auto": 5,
+   "keywords_source": 5
+  },
+  "T-20261201-JP-KW-FIX/A -> T-20261202-JP-AFFIL-RECALL/A": {
+   "keywords_auto": 15,
+   "keywords_source": 15
+  },
+  "T-20261202-JP-ENT-FP/A -> T-20261201-JP-CITE/A": {
+   "citation_spans": 2
+  },
+  "T-20261201-JP-AUTHORS-FIX/A -> T-20261201-JP-PAGES-2/A": {
+   "affiliations": 5,
+   "affiliations_normalized": 6
+  },
+  "T-20261201-JP-KW-FIX/A -> T-20261201-JP-AUTHORS-FIX/A": {
+   "keywords_auto": 2,
+   "keywords_source": 2
+  },
+  "T-20261202-JP-AFFIL-RECALL/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "affiliations": 7
+  },
+  "T-20261202-JP-JOURNAL-FP/A -> T-20261202-JP-ENT-FP/A": {
+   "datasets": 1
+  },
+  "T-20261203-JP-REFRESH_post/A -> T-20261204-JP-OFFICIAL-FILL/A": {
+   "quality_flags": 40,
+   "affiliations_normalized": 6,
+   "keywords_en": 1,
+   "keywords": 1,
+   "keywords_normalized": 1,
+   "affiliations": 5,
+   "footnote_refs": 1,
+   "body": 2,
+   "references": 1,
+   "citation_spans": 5,
+   "funding": 4,
+   "citation_markers_unlinked": 2,
+   "authors": 1
+  },
+  "T-20261201-JP-CITE/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "keywords_auto": 4,
+   "keywords_source": 4
+  },
+  "T-20261202-JP-ENT-FP/A -> T-20261203-JP-REFRESH/A": {
+   "funding": 1,
+   "datasets": 1,
+   "software": 1
+  },
+  "T-20261202-JP-VALUE-NORM/A -> T-20261202-JP-CITE-SPAN/A": {
+   "funding": 1,
+   "datasets": 1
+  },
+  "T-20261201-JP-KW-FIX/A -> T-20261201-FUNDING-BACKFILL/A": {
+   "keywords_auto": 1,
+   "keywords_source": 1
+  },
+  "T-20261201-JP-CITE/A -> T-20261202-AFFIL-CLEAN/A": {
+   "keywords_auto": 1,
+   "keywords_source": 1
+  },
+  "T-20261126-AFFIL-MAP/A -> T-20261201-JP-AUTHORS-FIX/A": {
+   "affiliations": 1
+  },
+  "T-20261202-JP-JOURNAL-FP/A -> T-20261202-JP-BODYSTART/A": {
+   "normalized_body": 8,
+   "body": 8
+  },
+  "T-20261126-RERUN-META/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "keywords": 1,
+   "keywords_normalized": 1
+  },
+  "T-20261201-JP-AUTHORS-FIX/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "affiliations": 1,
+   "affiliations_normalized": 1
+  },
+  "T-20261202-JP-CITE-SPAN/A -> T-20261202-JP-AUTHOR-VALUE/A": {
+   "citation_spans": 3
+  },
+  "T-20261204-JP-OFFICIAL-FILL/A -> T-20261207-JOINT-FILL/A": {
+   "quality_flags": 5
+  },
+  "T-20261202-JP-KW-RECALL/A -> T-20261202-JP-BODYSTART/A": {
+   "normalized_body": 1,
+   "body": 1
+  },
+  "T-20261202-JP-AFFIL-RECALL/A -> T-20261202-JP-BODYSTART/A": {
+   "normalized_body": 5,
+   "body": 5
+  },
+  "T-20261202-JP-BODYSTART/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "affiliations": 1
+  },
+  "T-20261126-AFFIL-MAP/A -> T-20261201-JP-PAGES-2/A": {
+   "software": 1,
+   "affiliations": 1,
+   "affiliations_normalized": 1
+  },
+  "T-20261201-JP-KW-FIX/A -> T-20261202-AFFIL-CLEAN/A": {
+   "keywords_auto": 2,
+   "keywords_source": 2
+  },
+  "T-20261126-AFFIL-MAP/A -> T-20261202-JP-AFFIL-RECALL/A": {
+   "affiliations": 1,
+   "affiliations_normalized": 1,
+   "keywords_auto": 2,
+   "keywords_source": 2
+  },
+  "T-20261202-JP-AUTHOR-VALUE/A -> T-20261202-JP-BODYSTART/A": {
+   "normalized_body": 1,
+   "body": 1
+  },
+  "T-20261203-JP-REFRESH/A -> T-20261202-JP-BODYSTART/A": {
+   "normalized_body": 2,
+   "body": 2
+  },
+  "T-20261126-AFFIL-MAP/A -> T-20261202-JP-KW-RECALL/A": {
+   "software": 1
+  },
+  "T-20261126-AFFIL-MAP/A -> T-20261202-JP-ABS-PRECISION/A": {
+   "keywords_auto": 8,
+   "keywords_source": 8
+  },
+  "T-20261201-JP-KW-FIX/A -> T-20261201-JP-CITE-BLOCK/A": {
+   "keywords_auto": 1,
+   "keywords_source": 1
+  },
+  "T-20261202-JP-ABS-PRECISION/A -> T-20261202-JP-BODYSTART/A": {
+   "normalized_body": 2,
+   "body": 2
+  },
+  "T-20261126-RERUN-META/B -> T-20261126-AFFIL-MAP/B": {
+   "keywords": 497,
+   "affiliations_normalized": 52,
+   "affiliations": 52,
+   "keywords_normalized": 497,
+   "keywords_lines": 1,
+   "quality_flags": 2,
+   "authors": 10,
+   "references": 1
+  },
+  "T-20261201-JP-KW-FIX/B -> T-20261202-JP-ABS-PRECISION/B": {
+   "keywords_auto": 24,
+   "keywords_source": 24
+  },
+  "T-20261203-JP-REFRESH/B -> T-20261203-JP-REFRESH_post/B": {
+   "keywords_en": 26,
+   "keywords_lines": 34,
+   "funding": 15,
+   "datasets": 12,
+   "citation_spans": 24,
+   "software": 23,
+   "affiliations": 15,
+   "authors": 7,
+   "affiliations_normalized": 14,
+   "quality_flags": 4,
+   "references": 1
+  },
+  "T-20261202-JP-KW-RECALL/B -> T-20261202-JP-AFFIL-RECALL/B": {
+   "keywords_auto": 121,
+   "keywords_source": 121
+  },
+  "T-20261202-JP-KW-RECALL/B -> T-20261202-JP-ABS-PRECISION/B": {
+   "keywords_auto": 78,
+   "keywords_source": 78
+  },
+  "T-20261201-JP-KW-FIX/B -> T-20261201-JP-CITE-BLOCK/B": {
+   "keywords_auto": 10,
+   "keywords_source": 10
+  },
+  "T-20261201-JP-KW-FIX/B -> T-20261201-JP-PAGES-2/B": {
+   "keywords_auto": 5,
+   "keywords_source": 5
+  },
+  "T-20261203-JP-REFRESH_post/B -> T-20261204-JP-OFFICIAL-FILL/B": {
+   "quality_flags": 24,
+   "affiliations_normalized": 1,
+   "citation_spans": 2,
+   "funding": 1,
+   "citation_markers_unlinked": 3,
+   "authors": 1
+  },
+  "T-20261201-JP-KW-FIX/B -> T-20261202-JP-AFFIL-RECALL/B": {
+   "keywords_auto": 22,
+   "keywords_source": 22
+  },
+  "T-20261202-JP-KW-RECALL/B -> T-20261201-JP-CITE/B": {
+   "citation_spans": 7
+  },
+  "T-20261201-JP-CITE/B -> T-20261202-JP-ABS-PRECISION/B": {
+   "keywords_auto": 1,
+   "keywords_source": 1,
+   "affiliations": 1
+  },
+  "T-20261202-JP-AFFIL-RECALL/B -> T-20261201-JP-CITE/B": {
+   "citation_spans": 6
+  },
+  "T-20261203-JP-REFRESH/B -> T-20261201-JP-CITE/B": {
+   "citation_spans": 2
+  },
+  "T-20261201-JP-CITE/B -> T-20261203-JP-REFRESH_post/B": {
+   "datasets": 1,
+   "keywords_lines": 1
+  },
+  "T-20261201-JP-CITE/B -> T-20261202-JP-AFFIL-RECALL/B": {
+   "keywords_auto": 7,
+   "keywords_source": 7
+  },
+  "T-20261201-JP-KW-FIX/B -> T-20261201-JP-AUTHORS-FIX/B": {
+   "keywords_auto": 2,
+   "keywords_source": 2
+  },
+  "T-20261202-JP-AUTHOR-VALUE/B -> T-20261201-JP-CITE/B": {
+   "citation_spans": 1
+  },
+  "T-20261202-JP-CITE-SPAN/B -> T-20261202-JP-AUTHOR-VALUE/B": {
+   "citation_spans": 1
+  },
+  "T-20261126-RERUN-META/B -> T-20261202-JP-ABS-PRECISION/B": {
+   "keywords": 1,
+   "keywords_normalized": 1
+  },
+  "T-20261126-AFFIL-MAP/B -> T-20261202-JP-KW-RECALL/B": {
+   "software": 1,
+   "keywords": 1,
+   "keywords_normalized": 1
+  },
+  "T-20261202-JP-JOURNAL-FP/B -> T-20261201-JP-CITE/B": {
+   "citation_spans": 2
+  },
+  "T-20261202-JP-AFFIL-RECALL/B -> T-20261202-JP-ABS-PRECISION/B": {
+   "affiliations": 3
+  },
+  "T-20261201-JP-AUTHORS-FIX/B -> T-20261201-JP-PAGES-2/B": {
+   "affiliations": 3,
+   "affiliations_normalized": 4
+  },
+  "T-20261202-JP-CITE-SPAN/B -> T-20261203-JP-REFRESH/B": {
+   "citation_spans": 1
+  },
+  "T-20261202-JP-ABS-PRECISION/B -> T-20261201-JP-CITE/B": {
+   "citation_spans": 2
+  },
+  "T-20261202-JP-CITE-SPAN/B -> T-20261202-JP-AFFIL-VALUE/B": {
+   "citation_spans": 2
+  },
+  "T-20261202-JP-ENT-FP/B -> T-20261202-JP-CITE-SPAN/B": {
+   "datasets": 1,
+   "funding": 1
+  },
+  "T-20261202-JP-ENT-FP/B -> T-20261201-JP-CITE/B": {
+   "citation_spans": 1
+  },
+  "T-20261202-JP-AUTHOR-VALUE/A -> T-20261201-JP-CITE/A": {
+   "citation_spans": 1
+  },
+  "T-20261203-JP-REFRESH/A -> T-20261201-JP-CITE/A": {
+   "citation_spans": 1
+  },
+  "T-20261202-GUI-STALE-FIX/A -> T-20261203-JP-REFRESH/A": {
+   "quality_flags": 2
+  },
+  "T-20261202-JP-ABS-PRECISION/B -> T-20261203-JP-REFRESH/B": {
+   "footnote_refs": 1
+  },
+  "T-20261204-JP-OFFICIAL-FILL/B -> T-20261207-JOINT-FILL/B": {
+   "quality_flags": 1
+  }
+ },
+ "details": [
+  {
+   "doc": "00002_networkpolymer1996_26_Supplement_26_229",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['樹脂', 'エポキシ', 'ナノコンポジット', 'マトリックス', 'アクリレート', '変性', '性質', '"
+  },
+  {
+   "doc": "00002_networkpolymer1996_26_Supplement_26_229",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['樹脂', 'エポキシ', 'ナノコンポジット', 'マトリックス', 'アクリレート', '変性', '性質', '"
+  },
+  {
+   "doc": "00002_networkpolymer1996_26_Supplement_26_229",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-ABS-PRECISION/A",
+   "to": "T-20261201-JP-CITE/A",
+   "before": "[{'page': 1, 'uid': 'u0_4', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00004_itetr_32.22_0_32.22_117",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ウェアラブル', 'システム', '信号', '取得', '基盤', '導電', '展開', '環境']"
+  },
+  {
+   "doc": "00004_itetr_32.22_0_32.22_117",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ウェアラブル', 'システム', '信号', '取得', '基盤', '導電', '展開', '環境']"
+  },
+  {
+   "doc": "00004_itetr_32.22_0_32.22_117",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['ウェアラブル', 'システム', '信号', '取得', '基盤', '導電', '展開', '環境']"
+  },
+  {
+   "doc": "00004_itetr_32.22_0_32.22_117",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00005_jjsrt_46_4_46_400",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-ABS-PRECISION/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "[{'page': 1, 'uid': 'u0_4', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00006_jasvet_33_1_33_17",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['認知', 'コンダクト', 'スキル', '五輪', '使用', '技能', '提案', '方略']"
+  },
+  {
+   "doc": "00006_jasvet_33_1_33_17",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['認知', 'コンダクト', 'スキル', '五輪', '使用', '技能', '提案', '方略']"
+  },
+  {
+   "doc": "00006_jasvet_33_1_33_17",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['認知', 'コンダクト', 'スキル', '五輪', '使用', '技能', '提案', '方略']"
+  },
+  {
+   "doc": "00006_jasvet_33_1_33_17",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00007_jpsgaiyo_61.1.4_0_61.1.4_671_1",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['量子', '転写', '光子', 'スピン', 'ドット', 'ホール', '状態', '電子']"
+  },
+  {
+   "doc": "00007_jpsgaiyo_61.1.4_0_61.1.4_671_1",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['量子', '転写', '光子', 'スピン', 'ドット', 'ホール', '状態', '電子']"
+  },
+  {
+   "doc": "00009_use_25_0_25_KJ00005807509",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アコースティック', 'イメージング', 'リアルタイム', 'オブ']"
+  },
+  {
+   "doc": "00009_use_25_0_25_KJ00005807509",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アコースティック', 'イメージング', 'リアルタイム', 'オブ']"
+  },
+  {
+   "doc": "00010_arepj_53_0_53_199",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['学習者', '教育', '話し合い', '活動性', '協同', '学習', '時間', '活動']"
+  },
+  {
+   "doc": "00010_arepj_53_0_53_199",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['学習者', '教育', '話し合い', '活動性', '協同', '学習', '時間', '活動']"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['システム', '同定', '実現', '支援', '睡眠', '空間', '脳波', '診断']"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['システム', '同定', '実現', '支援', '睡眠', '空間', '脳波', '診断']"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['システム', '同定', '実現', '支援', '睡眠', '空間', '脳波', '診断']"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-JOURNAL-FP/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "[{'page': 3, 'uid': 'u2_1', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "field": "software",
+   "from": "T-20261202-JP-ENT-FP/A",
+   "to": "T-20261202-JP-CITE-SPAN/A",
+   "before": "[{'kind': 'software', 'name_model': 'R', 'source': 'rule', '"
+  },
+  {
+   "doc": "00014_jsswc_3_1_3_1_24",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['慢性', '植皮', '臀部']"
+  },
+  {
+   "doc": "00014_jsswc_3_1_3_1_24",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['慢性', '植皮', '臀部']"
+  },
+  {
+   "doc": "00014_jsswc_3_1_3_1_24",
+   "field": "keywords_auto",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['慢性', '植皮', '臀部']"
+  },
+  {
+   "doc": "00014_jsswc_3_1_3_1_24",
+   "field": "keywords_source",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00014_jsswc_3_1_3_1_24",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-ABS-PRECISION/A",
+   "to": "T-20261201-JP-CITE/A",
+   "before": "[{'page': 1, 'uid': 'u0_16', 'kind': 'bare', 'sentence': '殿部"
+  },
+  {
+   "doc": "00014_jsswc_3_1_3_1_24",
+   "field": "keywords_en",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['殿部慢性膿皮症', '戻し植皮']"
+  },
+  {
+   "doc": "00021_brte_24_1_24_7",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['検査値', '蛋白質', '亜鉛', '同時', '影響', '欠乏', '脂質', '血中']"
+  },
+  {
+   "doc": "00021_brte_24_1_24_7",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['検査値', '蛋白質', '亜鉛', '同時', '影響', '欠乏', '脂質', '血中']"
+  },
+  {
+   "doc": "00021_brte_24_1_24_7",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "['検査値', '蛋白質', '亜鉛', '同時', '影響', '欠乏', '脂質', '血中']"
+  },
+  {
+   "doc": "00021_brte_24_1_24_7",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00022_jietaikaiyoushi_33_0_33_38",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['測定', 'バイアル', '試料', 'ハイドレート', 'サブ', '質量', '重量', 'ガス']"
+  },
+  {
+   "doc": "00022_jietaikaiyoushi_33_0_33_38",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['測定', 'バイアル', '試料', 'ハイドレート', 'サブ', '質量', '重量', 'ガス']"
+  },
+  {
+   "doc": "00023_nisshoshi_113_2_113_235",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['診断', '除菌', '内視鏡', '胃癌', '先進的', '発見', '粘膜', '表層']"
+  },
+  {
+   "doc": "00023_nisshoshi_113_2_113_235",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['診断', '除菌', '内視鏡', '胃癌', '先進的', '発見', '粘膜', '表層']"
+  },
+  {
+   "doc": "00023_nisshoshi_113_2_113_235",
+   "field": "keywords_auto",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261201-JP-PAGES-2/A",
+   "before": "['診断', '除菌', '内視鏡', '胃癌', '先進的', '発見', '粘膜', '表層']"
+  },
+  {
+   "doc": "00023_nisshoshi_113_2_113_235",
+   "field": "keywords_source",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261201-JP-PAGES-2/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00023_nisshoshi_113_2_113_235",
+   "field": "keywords_lines",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['索引用語：早期胃癌，画像強調内視鏡，NBI 拡大内視鏡，胃炎類似所見，表面微細構造']"
+  },
+  {
+   "doc": "00025_jaee2001_8_4_8_4_16",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['プロバブリスティック', 'ケーススタディー', 'アースクエーク', 'グラウンド', 'レスポンス', 'デザイ"
+  },
+  {
+   "doc": "00025_jaee2001_8_4_8_4_16",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00025_jaee2001_8_4_8_4_16",
+   "field": "software",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "[{'kind': 'software', 'name_model': 'MEGA', 'source': 'rule'"
+  },
+  {
+   "doc": "00027_kontyu_23_4_23_163_2",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['会員', '山本', '発展', '若手', '代議員', '体系学', '奨励賞', '昆虫学']"
+  },
+  {
+   "doc": "00027_kontyu_23_4_23_163_2",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['会員', '山本', '発展', '若手', '代議員', '体系学', '奨励賞', '昆虫学']"
+  },
+  {
+   "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['特徴', '屋久島', '河川', '世界', '気候', '水質', '遺産', '東シナ海']"
+  },
+  {
+   "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['特徴', '屋久島', '河川', '世界', '気候', '水質', '遺産', '東シナ海']"
+  },
+  {
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ティルト', 'テーパー', 'テーブル', 'コーン', '円錐', '加工', 'ワーク', '位置']"
+  },
+  {
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ティルト', 'テーパー', 'テーブル', 'コーン', '円錐', '加工', 'ワーク', '位置']"
+  },
+  {
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-JOURNAL-FP/A",
+   "to": "T-20261201-JP-CITE/A",
+   "before": "[{'page': 1, 'uid': 'u0_11', 'kind': 'superscript', 'sentenc"
+  },
+  {
+   "doc": "00038_tjem_208_3_208_3_261",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アセスメント', 'マトリックス', 'マーカー', 'シビア', 'セラム', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00038_tjem_208_3_208_3_261",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アセスメント', 'マトリックス', 'マーカー', 'シビア', 'セラム', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00042_taikaip_70_0_70_KJ00007752777",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['博物館', '学校教育', '連携', '現状', '一般', '今後', '学習', '実践']"
+  },
+  {
+   "doc": "00042_taikaip_70_0_70_KJ00007752777",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['博物館', '学校教育', '連携', '現状', '一般', '今後', '学習', '実践']"
+  },
+  {
+   "doc": "00042_taikaip_70_0_70_KJ00007752777",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-AFFIL-RECALL/A",
+   "to": "T-20261201-JP-CITE/A",
+   "before": "[{'page': 1, 'uid': 'u0_13', 'kind': 'superscript', 'sentenc"
+  },
+  {
+   "doc": "00043_geosocabst_2005_0_2005_222_2",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['生野', '火山岩', '白亜紀', '吉川', '図幅', '地域', '地層', '地質']"
+  },
+  {
+   "doc": "00043_geosocabst_2005_0_2005_222_2",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['生野', '火山岩', '白亜紀', '吉川', '図幅', '地域', '地層', '地質']"
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['自己', '免疫性', '発症', '膵炎', '関与', 'テーマ', '今月', '展開']"
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['自己', '免疫性', '発症', '膵炎', '関与', 'テーマ', '今月', '展開']"
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "field": "keywords_auto",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261201-JP-PAGES-2/A",
+   "before": "['自己', '免疫性', '発症', '膵炎', '関与', 'テーマ', '今月', '展開']"
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "field": "keywords_source",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261201-JP-PAGES-2/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "field": "keywords_lines",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['索引用語：自己免疫性膵炎，IgG4，HLA，FCRL3，CTLA4']"
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "field": "quality_flags",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['authors_filtered']"
+  },
+  {
+   "doc": "00047_seikatsukeizaigaku_32_0_32_KJ00006771014",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['問題', '地域', '課題', '貧困']"
+  },
+  {
+   "doc": "00047_seikatsukeizaigaku_32_0_32_KJ00006771014",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['問題', '地域', '課題', '貧困']"
+  },
+  {
+   "doc": "00047_seikatsukeizaigaku_32_0_32_KJ00006771014",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['問題', '地域', '課題', '貧困']"
+  },
+  {
+   "doc": "00047_seikatsukeizaigaku_32_0_32_KJ00006771014",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['電子', 'バンド', '温度', '変化', '局在', '構造', '測定', '計算']"
+  },
+  {
+   "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['電子', 'バンド', '温度', '変化', '局在', '構造', '測定', '計算']"
+  },
+  {
+   "doc": "00052_jsmeiip_2001_0_2001_169",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['マイクロメカニクス', 'ローラ', 'ゴム', '媒体', '持ち', '搬送']"
+  },
+  {
+   "doc": "00052_jsmeiip_2001_0_2001_169",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['マイクロメカニクス', 'ローラ', 'ゴム', '媒体', '持ち', '搬送']"
+  },
+  {
+   "doc": "00052_jsmeiip_2001_0_2001_169",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['マイクロメカニクス', 'ローラ', 'ゴム', '媒体', '持ち', '搬送']"
+  },
+  {
+   "doc": "00052_jsmeiip_2001_0_2001_169",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00053_jjsai_17_5_17_553",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['自然言語処理', 'ベイジアン', 'ネット', '統計的']"
+  },
+  {
+   "doc": "00053_jjsai_17_5_17_553",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['自然言語処理', 'ベイジアン', 'ネット', '統計的']"
+  },
+  {
+   "doc": "00053_jjsai_17_5_17_553",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['自然言語処理', 'ベイジアン', 'ネット', '統計的']"
+  },
+  {
+   "doc": "00053_jjsai_17_5_17_553",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00056_sfj_57_5_57_5_383",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['クラック', 'フリー', '非晶質', '合金', '常温', '有機', '添加', '溶媒']"
+  },
+  {
+   "doc": "00056_sfj_57_5_57_5_383",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['クラック', 'フリー', '非晶質', '合金', '常温', '有機', '添加', '溶媒']"
+  },
+  {
+   "doc": "00056_sfj_57_5_57_5_383",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['クラック', 'フリー', '非晶質', '合金', '常温', '有機', '添加', '溶媒']"
+  },
+  {
+   "doc": "00056_sfj_57_5_57_5_383",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00061_jsr1950_52_4_52_4_573",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['情報', '社会', 'カテゴリー', '現実', '事実', '基本的', '総合的', '仮想']"
+  },
+  {
+   "doc": "00061_jsr1950_52_4_52_4_573",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['情報', '社会', 'カテゴリー', '現実', '事実', '基本的', '総合的', '仮想']"
+  },
+  {
+   "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ソーラー', 'フィルム']"
+  },
+  {
+   "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ソーラー', 'フィルム']"
+  },
+  {
+   "doc": "00064_chiikiigaku_31_6_31_27",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['医療', '地域', '掛かり付け医', '横須賀市', '障害児', '人口', '在宅', '実践']"
+  },
+  {
+   "doc": "00064_chiikiigaku_31_6_31_27",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['医療', '地域', '掛かり付け医', '横須賀市', '障害児', '人口', '在宅', '実践']"
+  },
+  {
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ペーシェント', 'ウィズ', 'ライク']"
+  },
+  {
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "field": "affiliations_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['Department of Neurology, Nara City Hospital, Japan, $ ^{2}"
+  },
+  {
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "field": "affiliations",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['Department of Neurology, Nara City Hospital, Japan,  $ ^{2"
+  },
+  {
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ペーシェント', 'ウィズ', 'ライク']"
+  },
+  {
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['ペーシェント', 'ウィズ', 'ライク']"
+  },
+  {
+   "doc": "00066_internalmedicine_56_21_56_8968-17",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['断絶', '歴史', '継承', '隸文']"
+  },
+  {
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['断絶', '歴史', '継承', '隸文']"
+  },
+  {
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-CITE-SPAN/A",
+   "to": "T-20261203-JP-REFRESH/A",
+   "before": "[{'page': 14, 'uid': 'u13_12', 'sentence': '13 以下、三十二体篆の引用は注"
+  },
+  {
+   "doc": "00068_bpb_43_10_43_b20-00050",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ダメージ', 'ブレーン']"
+  },
+  {
+   "doc": "00068_bpb_43_10_43_b20-00050",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ダメージ', 'ブレーン']"
+  },
+  {
+   "doc": "00068_bpb_43_10_43_b20-00050",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['ダメージ', 'ブレーン']"
+  },
+  {
+   "doc": "00068_bpb_43_10_43_b20-00050",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00069_jvs1990_26_Supplement1_26_Supplement1_359",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['エコー', '可視化', '超音波', '信号', '沸騰']"
+  },
+  {
+   "doc": "00069_jvs1990_26_Supplement1_26_Supplement1_359",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['エコー', '可視化', '超音波', '信号', '沸騰']"
+  },
+  {
+   "doc": "00069_jvs1990_26_Supplement1_26_Supplement1_359",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['エコー', '可視化', '超音波', '信号', '沸騰']"
+  },
+  {
+   "doc": "00069_jvs1990_26_Supplement1_26_Supplement1_359",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00069_jvs1990_26_Supplement1_26_Supplement1_359",
+   "field": "citation_spans",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "[{'page': 1, 'uid': 'u0_8', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00074_jslis_71_1_71_18",
+   "field": "datasets",
+   "from": "T-20261204-JP-OFFICIAL-FILL/A",
+   "to": "current",
+   "before": "[{'kind': 'dataset', 'name_model': '国立国会図書館の書誌データ', 'locatio"
+  },
+  {
+   "doc": "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['検出器', 'ステライルニュートリノ', 'ニュートリノ', '前置', 'ダブル', '存在', '探査', '測"
+  },
+  {
+   "doc": "00075_jpsgaiyo_69.2.1_0_69.2.1_24_3",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['検出器', 'ステライルニュートリノ', 'ニュートリノ', '前置', 'ダブル', '存在', '探査', '測"
+  },
+  {
+   "doc": "00078_jsms_62_2_62_60",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['クリープ', '非線形', '変化', '微細', '特性', '組織', '関係', '音響']"
+  },
+  {
+   "doc": "00078_jsms_62_2_62_60",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['クリープ', '非線形', '変化', '微細', '特性', '組織', '関係', '音響']"
+  },
+  {
+   "doc": "00078_jsms_62_2_62_60",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['クリープ', '非線形', '変化', '微細', '特性', '組織', '関係', '音響']"
+  },
+  {
+   "doc": "00078_jsms_62_2_62_60",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00082_ktpps_2018_65_2018_26",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['はさみ', '伝染', '効果', '消毒', '防除', 'トマト', '作業', '潰瘍']"
+  },
+  {
+   "doc": "00082_ktpps_2018_65_2018_26",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['はさみ', '伝染', '効果', '消毒', '防除', 'トマト', '作業', '潰瘍']"
+  },
+  {
+   "doc": "00083_jjshs1_81_1_81_1_67",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ジベレリン', 'レギュレーション', 'トランジション', 'ストレージ', 'ウィズ']"
+  },
+  {
+   "doc": "00083_jjshs1_81_1_81_1_67",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ジベレリン', 'レギュレーション', 'トランジション', 'ストレージ', 'ウィズ']"
+  },
+  {
+   "doc": "00083_jjshs1_81_1_81_1_67",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['ジベレリン', 'レギュレーション', 'トランジション', 'ストレージ', 'ウィズ']"
+  },
+  {
+   "doc": "00083_jjshs1_81_1_81_1_67",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00084_jsis_2010_611_2010_611_157",
+   "field": "affiliations",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['自由化が保険研究に与えた影響について，保険関連の学会の動向を分析することによって考察する。保険研究を取り巻く大きな流"
+  },
+  {
+   "doc": "00084_jsis_2010_611_2010_611_157",
+   "field": "affiliations_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['自由化が保険研究に与えた影響について,保険関連の学会の動向を分析することによって考察する。保険研究を取り巻く大きな流"
+  },
+  {
+   "doc": "00086_jsmemag_116_1134_116_KJ00008685804",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ロボット', '実現', '機能', '環境', '聴覚', '提案', '活動', '物音']"
+  },
+  {
+   "doc": "00086_jsmemag_116_1134_116_KJ00008685804",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ロボット', '実現', '機能', '環境', '聴覚', '提案', '活動', '物音']"
+  },
+  {
+   "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ユーザビリティー', 'メンタルモデル', '個人差', '見た目', '影響', '指標', '製品', '選択'"
+  },
+  {
+   "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ユーザビリティー', 'メンタルモデル', '個人差', '見た目', '影響', '指標', '製品', '選択'"
+  },
+  {
+   "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['ユーザビリティー', 'メンタルモデル', '個人差', '見た目', '影響', '指標', '製品', '選択'"
+  },
+  {
+   "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00088_kazekosymp_19_0_19_0_247",
+   "field": "citation_spans",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "[{'page': 1, 'uid': 'u0_1', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00091_cpb_68_11_68_c20-00540",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'アクティビティー', 'ベアリアス', 'アンド']"
+  },
+  {
+   "doc": "00091_cpb_68_11_68_c20-00540",
+   "field": "citation_spans",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "[{'page': 2, 'uid': 'u1_6', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00091_cpb_68_11_68_c20-00540",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'アクティビティー', 'ベアリアス', 'アンド']"
+  },
+  {
+   "doc": "00091_cpb_68_11_68_c20-00540",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['オブ', 'アクティビティー', 'ベアリアス', 'アンド']"
+  },
+  {
+   "doc": "00091_cpb_68_11_68_c20-00540",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ラッピング', 'テープ', '導電', '研磨', '砥粒', '電解']"
+  },
+  {
+   "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ラッピング', 'テープ', '導電', '研磨', '砥粒', '電解']"
+  },
+  {
+   "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['ラッピング', 'テープ', '導電', '研磨', '砥粒', '電解']"
+  },
+  {
+   "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00093_analsci_31_10_31_1027",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['オブ', 'ビヘイビア', 'カーボン', 'ベースト', 'ウィズ']"
+  },
+  {
+   "doc": "00093_analsci_31_10_31_1027",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00094_shogakushodoshi_2010_20_2010_20_81",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['芸術', '生涯', '以外', '作品', '割愛', '探索', '活用', '篆刻']"
+  },
+  {
+   "doc": "00094_shogakushodoshi_2010_20_2010_20_81",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['芸術', '生涯', '以外', '作品', '割愛', '探索', '活用', '篆刻']"
+  },
+  {
+   "doc": "00095_scej_2007f_0_2007f_0_873",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['免疫', '解離', '抗体', '抗原', '機能', 'センサー', '化学', '反応']"
+  },
+  {
+   "doc": "00095_scej_2007f_0_2007f_0_873",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['免疫', '解離', '抗体', '抗原', '機能', 'センサー', '化学', '反応']"
+  },
+  {
+   "doc": "00099_japannctam_66_0_66_157",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['反射', '異常', '手法', '提案', '機械的', '超音波', '高感度', '位相']"
+  },
+  {
+   "doc": "00099_japannctam_66_0_66_157",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['反射', '異常', '手法', '提案', '機械的', '超音波', '高感度', '位相']"
+  },
+  {
+   "doc": "00101_kyotoms1969_40_1_40_1_221",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['エクステンション', 'スペース', 'デュアル', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00101_kyotoms1969_40_1_40_1_221",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['エクステンション', 'スペース', 'デュアル', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00101_kyotoms1969_40_1_40_1_221",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['エクステンション', 'スペース', 'デュアル', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00101_kyotoms1969_40_1_40_1_221",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00102_jes_13_3_13_3_93",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オーストラリアン', 'アウトブレーク', 'ジャパン', 'オブ']"
+  },
+  {
+   "doc": "00102_jes_13_3_13_3_93",
+   "field": "affiliations_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['$ ^{1} $Equine Research Institute, Japan Racing Associatio"
+  },
+  {
+   "doc": "00102_jes_13_3_13_3_93",
+   "field": "affiliations",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['$ ^{1} $Equine Research Institute, Japan Racing Associatio"
+  },
+  {
+   "doc": "00102_jes_13_3_13_3_93",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オーストラリアン', 'アウトブレーク', 'ジャパン', 'オブ']"
+  },
+  {
+   "doc": "00102_jes_13_3_13_3_93",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['オーストラリアン', 'アウトブレーク', 'ジャパン', 'オブ']"
+  },
+  {
+   "doc": "00102_jes_13_3_13_3_93",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00102_jes_13_3_13_3_93",
+   "field": "keywords_lines",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['**Key words:** Australian stringhalt, baclofen, electromyo"
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['中国', '原油', '確保', '船員', '船隊', '輸入']"
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['中国', '原油', '確保', '船員', '船隊', '輸入']"
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['中国', '原油', '確保', '船員', '船隊', '輸入']"
+  },
+  {
+   "doc": "00104_jin_135_0_135_70",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['教育', '学習', '教育課程', '評価方法', 'ツール', '可能性', '在り方', '病弱児']"
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['教育', '学習', '教育課程', '評価方法', 'ツール', '可能性', '在り方', '病弱児']"
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['教育', '学習', '教育課程', '評価方法', 'ツール', '可能性', '在り方', '病弱児']"
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "field": "funding",
+   "from": "T-20261202-JP-ENT-FP/A",
+   "to": "T-20261202-JP-CITE-SPAN/A",
+   "before": "[{'kind': 'funding', 'name_model': '(2012)', 'source': 'rule"
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "field": "keywords_lines",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['＜Key-words＞', '特別支援教育, 病弱児, 自立活動, HRQOL 2011 年、中央教育審議会初等中等"
+  },
+  {
+   "doc": "00107_jiebiomassronbun_3_0_3_68",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ガス', 'バイオマスガス', '元素', '合成', '固定', '木質', '装置', '製造']"
+  },
+  {
+   "doc": "00107_jiebiomassronbun_3_0_3_68",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ガス', 'バイオマスガス', '元素', '合成', '固定', '木質', '装置', '製造']"
+  },
+  {
+   "doc": "00108_jie_97_7_97_171",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'トリートメント', 'プロダクション', 'プラズマ', 'モノマー', 'リキッド', 'リグニン',"
+  },
+  {
+   "doc": "00108_jie_97_7_97_171",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'トリートメント', 'プロダクション', 'プラズマ', 'モノマー', 'リキッド', 'リグニン',"
+  },
+  {
+   "doc": "00108_jie_97_7_97_171",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['オブ', 'トリートメント', 'プロダクション', 'プラズマ', 'モノマー', 'リキッド', 'リグニン',"
+  },
+  {
+   "doc": "00108_jie_97_7_97_171",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-AFFIL-RECALL/A",
+   "to": "T-20261201-JP-CITE/A",
+   "before": "[{'page': 1, 'uid': 'u0_7', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00110_sicejl_56_4_56_243",
+   "field": "funding",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "[{'kind': 'funding', 'name_model': '内閣府戦略的イノベーション創造プログラム革新的設"
+  },
+  {
+   "doc": "00120_scs_38_5_38_5_323",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['エバキュエーション', 'トリートメント', 'ウィズ', 'ロール', 'オブ']"
+  },
+  {
+   "doc": "00120_scs_38_5_38_5_323",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00122_pde_92_1_92_146",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ステント', '内視鏡', '留置', '直腸癌', '大腸', '胆管', '転移', 'サイド']"
+  },
+  {
+   "doc": "00122_pde_92_1_92_146",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ステント', '内視鏡', '留置', '直腸癌', '大腸', '胆管', '転移', 'サイド']"
+  },
+  {
+   "doc": "00122_pde_92_1_92_146",
+   "field": "keywords_auto",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['ステント', '内視鏡', '留置', '直腸癌', '大腸', '胆管', '転移', 'サイド']"
+  },
+  {
+   "doc": "00122_pde_92_1_92_146",
+   "field": "keywords_source",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00122_pde_92_1_92_146",
+   "field": "keywords_lines",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['〔Key Words〕 内視鏡的胆管ステント，内視鏡的，大腸ステント']"
+  },
+  {
+   "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['システム', '歩行器', '空気圧', '動作', '搭載', '支援', '開発', '障害']"
+  },
+  {
+   "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['システム', '歩行器', '空気圧', '動作', '搭載', '支援', '開発', '障害']"
+  },
+  {
+   "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['システム', '歩行器', '空気圧', '動作', '搭載', '支援', '開発', '障害']"
+  },
+  {
+   "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['分光器', '分解能', '化学', 'ユニバーシティー', '兵庫県立大学', 'けいはん', 'センター', '"
+  },
+  {
+   "doc": "00125_jpsgaiyo_62.2.2_0_62.2.2_176_1",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['分光器', '分解能', '化学', 'ユニバーシティー', '兵庫県立大学', 'けいはん', 'センター', '"
+  },
+  {
+   "doc": "00127_ajames_28_2_28_KJ00008584604",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ユニバーシティー', 'グラデュエート', 'アフリカン', 'スタディー', 'アジアン', 'スクール', 'ア"
+  },
+  {
+   "doc": "00127_ajames_28_2_28_KJ00008584604",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ユニバーシティー', 'グラデュエート', 'アフリカン', 'スタディー', 'アジアン', 'スクール', 'ア"
+  },
+  {
+   "doc": "00128_jsmermd_2017_0_2017_1P1-C07",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ロボット', '動作', '外殻', '実現', '歩容', '歩行', '球体', '跳躍']"
+  },
+  {
+   "doc": "00128_jsmermd_2017_0_2017_1P1-C07",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ロボット', '動作', '外殻', '実現', '歩容', '歩行', '球体', '跳躍']"
+  },
+  {
+   "doc": "00128_jsmermd_2017_0_2017_1P1-C07",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['ロボット', '動作', '外殻', '実現', '歩容', '歩行', '球体', '跳躍']"
+  },
+  {
+   "doc": "00128_jsmermd_2017_0_2017_1P1-C07",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00131_sor_65_2_65_cover1",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['促進', '工夫', '方略', '統合', '読解', '選択']"
+  },
+  {
+   "doc": "00131_sor_65_2_65_cover1",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['促進', '工夫', '方略', '統合', '読解', '選択']"
+  },
+  {
+   "doc": "00132_jappstat1971_33_1_33_1_51",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['モデル', '適合', '過剰', 'スプラインノンパラメトリック', '回帰', '回避', '平滑', '手法'"
+  },
+  {
+   "doc": "00132_jappstat1971_33_1_33_1_51",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['モデル', '適合', '過剰', 'スプラインノンパラメトリック', '回帰', '回避', '平滑', '手法'"
+  },
+  {
+   "doc": "00132_jappstat1971_33_1_33_1_51",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['モデル', '適合', '過剰', 'スプラインノンパラメトリック', '回帰', '回避', '平滑', '手法'"
+  },
+  {
+   "doc": "00132_jappstat1971_33_1_33_1_51",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['線量', '多機能', '実効', '患者', '推定', '歯科', '組織', '臓器']"
+  },
+  {
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['線量', '多機能', '実効', '患者', '推定', '歯科', '組織', '臓器']"
+  },
+  {
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['線量', '多機能', '実効', '患者', '推定', '歯科', '組織', '臓器']"
+  },
+  {
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "field": "affiliations",
+   "from": "T-20261203-JP-REFRESH/A",
+   "to": "T-20261203-JP-REFRESH_post/A",
+   "before": "['別刷請求先：']"
+  },
+  {
+   "doc": "00134_jiep_21_2_21_130",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['標準化', 'マネージメント', 'グループ', 'サーマル', '実装', '動向', '変遷', '対応']"
+  },
+  {
+   "doc": "00134_jiep_21_2_21_130",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['標準化', 'マネージメント', 'グループ', 'サーマル', '実装', '動向', '変遷', '対応']"
+  },
+  {
+   "doc": "00135_jergo_48spl_0_48spl_386",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['違反', '行動', 'マージン', '監視員', '出現', '報酬', '安全', '影響']"
+  },
+  {
+   "doc": "00135_jergo_48spl_0_48spl_386",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['違反', '行動', 'マージン', '監視員', '出現', '報酬', '安全', '影響']"
+  },
+  {
+   "doc": "00136_jjsps_42_5_42_KJ00004362624",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'ジャパニーズ', 'ソサエティー', 'ジャーナル', 'ボリューム', 'ナンバー']"
+  },
+  {
+   "doc": "00136_jjsps_42_5_42_KJ00004362624",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'ジャパニーズ', 'ソサエティー', 'ジャーナル', 'ボリューム', 'ナンバー']"
+  },
+  {
+   "doc": "00138_jjsai_23_3_23_404",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['コンピューティング', '生命']"
+  },
+  {
+   "doc": "00138_jjsai_23_3_23_404",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['コンピューティング', '生命']"
+  },
+  {
+   "doc": "00138_jjsai_23_3_23_404",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "['コンピューティング', '生命']"
+  },
+  {
+   "doc": "00138_jjsai_23_3_23_404",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00138_jjsai_23_3_23_404",
+   "field": "datasets",
+   "from": "T-20261202-JP-ENT-FP/A",
+   "to": "T-20261202-JP-CITE-SPAN/A",
+   "before": "[{'kind': 'dataset', 'name_model': '標準レジストリ', 'locations': ["
+  },
+  {
+   "doc": "00138_jjsai_23_3_23_404",
+   "field": "funding",
+   "from": "T-20261202-JP-ENT-FP/A",
+   "to": "T-20261202-JP-CITE-SPAN/A",
+   "before": "[{'kind': 'funding', 'name_model': '特定領域「分子プログラミング」', 'locat"
+  },
+  {
+   "doc": "00139_analsci_32_1_32_79",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['コントロール', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00139_analsci_32_1_32_79",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['コントロール', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00139_analsci_32_1_32_79",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['コントロール', 'フォー', 'オブ']"
+  },
+  {
+   "doc": "00139_analsci_32_1_32_79",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00140_finexjournal_28_164_28_KJ00010198351",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['講演会', '女性', '建築', '発表', 'ネットワーク', '仕上げ', '大会', '学会']"
+  },
+  {
+   "doc": "00140_finexjournal_28_164_28_KJ00010198351",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['講演会', '女性', '建築', '発表', 'ネットワーク', '仕上げ', '大会', '学会']"
+  },
+  {
+   "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ナノストライプ', '摩擦', '構造', '機構', '発現']"
+  },
+  {
+   "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ナノストライプ', '摩擦', '構造', '機構', '発現']"
+  },
+  {
+   "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "['ナノストライプ', '摩擦', '構造', '機構', '発現']"
+  },
+  {
+   "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-AFFIL-CLEAN/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00143_japannctam_tam51_0_tam51_0_46",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['レーザー', '干渉', '応用', '波形', '計測', 'シル', '低減', '到達']"
+  },
+  {
+   "doc": "00143_japannctam_tam51_0_tam51_0_46",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['レーザー', '干渉', '応用', '波形', '計測', 'シル', '低減', '到達']"
+  },
+  {
+   "doc": "00143_japannctam_tam51_0_tam51_0_46",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-AFFIL-RECALL/A",
+   "to": "T-20261201-JP-CITE/A",
+   "before": "[{'page': 1, 'uid': 'u0_5', 'kind': 'superscript', 'sentence"
+  },
+  {
+   "doc": "00144_jjrt_73_5_73_2017_JSRT_73.5.411",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['治療', '放射線', '療法', '肝細胞癌', '照射', '適応', 'セラピー', '動脈']"
+  },
+  {
+   "doc": "00144_jjrt_73_5_73_2017_JSRT_73.5.411",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['治療', '放射線', '療法', '肝細胞癌', '照射', '適応', 'セラピー', '動脈']"
+  },
+  {
+   "doc": "00148_yoken_54_2_54_JJID.2001.47",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アンド', 'トランスミッション', 'ヒューマン', 'モード', 'オブ']"
+  },
+  {
+   "doc": "00148_yoken_54_2_54_JJID.2001.47",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アンド', 'トランスミッション', 'ヒューマン', 'モード', 'オブ']"
+  },
+  {
+   "doc": "00149_jsmemecjo_V.01.1_0_V.01.1_79",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ダイヤグラム', 'ボンディング', 'プロセス', 'フォー', 'レジン']"
+  },
+  {
+   "doc": "00149_jsmemecjo_V.01.1_0_V.01.1_79",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ダイヤグラム', 'ボンディング', 'プロセス', 'フォー', 'レジン']"
+  },
+  {
+   "doc": "00149_jsmemecjo_V.01.1_0_V.01.1_79",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['ダイヤグラム', 'ボンディング', 'プロセス', 'フォー', 'レジン']"
+  },
+  {
+   "doc": "00149_jsmemecjo_V.01.1_0_V.01.1_79",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00150_circj_82_2_82_CJ-66-0148",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['エディトリアル', 'アワード', 'アンド', 'フォー', 'ベスト']"
+  },
+  {
+   "doc": "00150_circj_82_2_82_CJ-66-0148",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['エディトリアル', 'アワード', 'アンド', 'フォー', 'ベスト']"
+  },
+  {
+   "doc": "00151_jpsgaiyo_57.1.4_0_57.1.4_887_3",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['温度', '測定', '結晶', 'ブリッジマン', '付近', '再度', '冷却', '処女']"
+  },
+  {
+   "doc": "00151_jpsgaiyo_57.1.4_0_57.1.4_887_3",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['温度', '測定', '結晶', 'ブリッジマン', '付近', '再度', '冷却', '処女']"
+  },
+  {
+   "doc": "00152_jaabe_5_2_5_2_435",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'コンディショニング', 'レジデンシャル', 'クライメート', 'チェンジ', 'チャイナ', 'アン"
+  },
+  {
+   "doc": "00152_jaabe_5_2_5_2_435",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'コンディショニング', 'レジデンシャル', 'クライメート', 'チェンジ', 'チャイナ', 'アン"
+  },
+  {
+   "doc": "00152_jaabe_5_2_5_2_435",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['オブ', 'コンディショニング', 'レジデンシャル', 'クライメート', 'チェンジ', 'チャイナ', 'アン"
+  },
+  {
+   "doc": "00152_jaabe_5_2_5_2_435",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00153_ijshs_3_Special_Issue_2005_3_Special_Issue_2005_245",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アンテリアー', 'ファイバー', 'インビボ', 'フォース', 'レングス', 'アンド']"
+  },
+  {
+   "doc": "00153_ijshs_3_Special_Issue_2005_3_Special_Issue_2005_245",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['アンテリアー', 'ファイバー', 'インビボ', 'フォース', 'レングス', 'アンド']"
+  },
+  {
+   "doc": "00153_ijshs_3_Special_Issue_2005_3_Special_Issue_2005_245",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['アンテリアー', 'ファイバー', 'インビボ', 'フォース', 'レングス', 'アンド']"
+  },
+  {
+   "doc": "00153_ijshs_3_Special_Issue_2005_3_Special_Issue_2005_245",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['サージェリー', 'バスキュラー', 'ジャパニーズ', 'ソサエティー', 'アニュアル', 'ジャパン', 'レ"
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['サージェリー', 'バスキュラー', 'ジャパニーズ', 'ソサエティー', 'アニュアル', 'ジャパン', 'レ"
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['サージェリー', 'バスキュラー', 'ジャパニーズ', 'ソサエティー', 'アニュアル', 'ジャパン', 'レ"
+  },
+  {
+   "doc": "00154_avd_18_1_18_ar.25-00007",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'ベンゾジアゼピン', 'ニトラゼパム', 'スタディー', 'ストマック', 'ビヘイビア', 'アンダ"
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "field": "affiliations_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['$ ^{a} $ Department of Analytical Chemistry, Faculty of Ph"
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "field": "affiliations",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['$ ^{a} $ Department of Analytical Chemistry, Faculty of Ph"
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['オブ', 'ベンゾジアゼピン', 'ニトラゼパム', 'スタディー', 'ストマック', 'ビヘイビア', 'アンダ"
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "field": "keywords_auto",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "['オブ', 'ベンゾジアゼピン', 'ニトラゼパム', 'スタディー', 'ストマック', 'ビヘイビア', 'アンダ"
+  },
+  {
+   "doc": "00155_cpb_72_1_72_c23-00626",
+   "field": "keywords_source",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261202-JP-ABS-PRECISION/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00157_ekitou_2015_0_2015__1B03",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['分子', '電子', 'アクセプター', '構造', '混合', 'ドナー', '材料', '積層']"
+  },
+  {
+   "doc": "00157_ekitou_2015_0_2015__1B03",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['分子', '電子', 'アクセプター', '構造', '混合', 'ドナー', '材料', '積層']"
+  },
+  {
+   "doc": "00159_consumercoopstudies_561_0_561_71",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ワイン', '人間', '新書', '科学', '著者', 'ワイナリー', 'ページ', 'モラル']"
+  },
+  {
+   "doc": "00159_consumercoopstudies_561_0_561_71",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['ワイン', '人間', '新書', '科学', '著者', 'ワイナリー', 'ページ', 'モラル']"
+  },
+  {
+   "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['建設機械', 'エンジン', '認定', '排出ガス', '機関', '規制', '鉄道車両', '仕様']"
+  },
+  {
+   "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['建設機械', 'エンジン', '認定', '排出ガス', '機関', '規制', '鉄道車両', '仕様']"
+  },
+  {
+   "doc": "00162_epstemindsci_3_1_3_5",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['発達', 'サルトル', '他者', '現代', '理論', '心理学', '批判的', '指摘']"
+  },
+  {
+   "doc": "00162_epstemindsci_3_1_3_5",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['発達', 'サルトル', '他者', '現代', '理論', '心理学', '批判的', '指摘']"
+  },
+  {
+   "doc": "00164_hikakuseiriseika1990_20_2_20_2_96",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['摂食', '行動', '血糖', '神経系', '中枢', '影響', '役割', '昆虫']"
+  },
+  {
+   "doc": "00164_hikakuseiriseika1990_20_2_20_2_96",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['摂食', '行動', '血糖', '神経系', '中枢', '影響', '役割', '昆虫']"
+  },
+  {
+   "doc": "00165_jjsre_32_5_32_KJ00006628872",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['クーパー', 'バイラテラル', 'ディジーズ', 'ボリューム', 'その後', 'フォー', '多く', '強調"
+  },
+  {
+   "doc": "00165_jjsre_32_5_32_KJ00006628872",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['クーパー', 'バイラテラル', 'ディジーズ', 'ボリューム', 'その後', 'フォー', '多く', '強調"
+  },
+  {
+   "doc": "00165_jjsre_32_5_32_KJ00006628872",
+   "field": "quality_flags",
+   "from": "T-20261204-JP-OFFICIAL-FILL/A",
+   "to": "current",
+   "before": "['authors_missing', 'needs_manual_review']"
+  },
+  {
+   "doc": "00166_jtsjs_130_0_130_247",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['実践', '理論', '事例', '往還', '教育', '取り組み', '具体的', '国語']"
+  },
+  {
+   "doc": "00166_jtsjs_130_0_130_247",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['実践', '理論', '事例', '往還', '教育', '取り組み', '具体的', '国語']"
+  },
+  {
+   "doc": "00167_endocrine_87_Supplement-2_87_5",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['診断', '再発', '腺腫', '形態学', '向上', '困難', '局在', '描出']"
+  },
+  {
+   "doc": "00167_endocrine_87_Supplement-2_87_5",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['診断', '再発', '腺腫', '形態学', '向上', '困難', '局在', '描出']"
+  },
+  {
+   "doc": "00170_arfe_56_3_56_124",
+   "field": "funding",
+   "from": "T-20261202-JP-ABS-PRECISION/A",
+   "to": "T-20261203-JP-REFRESH/A",
+   "before": "[{'kind': 'funding', 'name_model': 'amed', 'source': 'rule',"
+  },
+  {
+   "doc": "00170_arfe_56_3_56_124",
+   "field": "authors",
+   "from": "T-20261204-JP-OFFICIAL-FILL/A",
+   "to": "current",
+   "before": "[{'name': 'Apichaya Lilavanichakul', 'markers': [], 'affilia"
+  },
+  {
+   "doc": "00170_arfe_56_3_56_124",
+   "field": "datasets",
+   "from": "T-20261204-JP-OFFICIAL-FILL/A",
+   "to": "current",
+   "before": "[{'kind': 'dataset', 'name_model': 'DIP database', 'location"
+  },
+  {
+   "doc": "00173_jjscc_58_2_58_87",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['細胞', '骨髄', '脳脊髄', '急性', '異常', '白血病', '液中', '腫瘍']"
+  },
+  {
+   "doc": "00173_jjscc_58_2_58_87",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['細胞', '骨髄', '脳脊髄', '急性', '異常', '白血病', '液中', '腫瘍']"
+  },
+  {
+   "doc": "00173_jjscc_58_2_58_87",
+   "field": "citation_spans",
+   "from": "T-20261202-JP-KW-RECALL/A",
+   "to": "T-20261201-JP-CITE/A",
+   "before": "[{'page': 1, 'uid': 'u0_4', 'kind': 'bare', 'sentence': '神原 "
+  },
+  {
+   "doc": "00173_jjscc_58_2_58_87",
+   "field": "keywords_auto",
+   "from": "T-20261201-JP-CITE/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['細胞', '骨髄', '脳脊髄', '急性', '異常', '白血病', '液中', '腫瘍']"
+  },
+  {
+   "doc": "00173_jjscc_58_2_58_87",
+   "field": "keywords_source",
+   "from": "T-20261201-JP-CITE/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00174_jjps1957_46_2_46_2_185",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['機能', '咬合', '臼歯', '高次', 'ラット', '喪失', '影響', '支持']"
+  },
+  {
+   "doc": "00174_jjps1957_46_2_46_2_185",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['機能', '咬合', '臼歯', '高次', 'ラット', '喪失', '影響', '支持']"
+  },
+  {
+   "doc": "00174_jjps1957_46_2_46_2_185",
+   "field": "keywords_auto",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "['機能', '咬合', '臼歯', '高次', 'ラット', '喪失', '影響', '支持']"
+  },
+  {
+   "doc": "00174_jjps1957_46_2_46_2_185",
+   "field": "keywords_source",
+   "from": "T-20261201-JP-KW-FIX/A",
+   "to": "T-20261202-JP-AFFIL-RECALL/A",
+   "before": "auto"
+  },
+  {
+   "doc": "00176_jpsgaiyo_72.2_0_72.2_2647",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['粒子', 'ヤヌス', '運動', '集団', '電場', '揺らぎ', '非対称', '交流']"
+  },
+  {
+   "doc": "00176_jpsgaiyo_72.2_0_72.2_2647",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['粒子', 'ヤヌス', '運動', '集団', '電場', '揺らぎ', '非対称', '交流']"
+  },
+  {
+   "doc": "00178_jssvte_31_1_31_KJ00009201115",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['検査技師', '臨床', '名称', '問題', '教育', '一般', '位置', '使用']"
+  },
+  {
+   "doc": "00178_jssvte_31_1_31_KJ00009201115",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['検査技師', '臨床', '名称', '問題', '教育', '一般', '位置', '使用']"
+  },
+  {
+   "doc": "00179_fpj_130_5_130_5_362",
+   "field": "software",
+   "from": "T-20261202-JP-ENT-FP/A",
+   "to": "T-20261202-JP-CITE-SPAN/A",
+   "before": "[{'kind': 'software', 'name_model': 'VASP', 'source': 'rule'"
+  },
+  {
+   "doc": "00182_vconf_2022_0_2022_108",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['福井', 'クラフテックラボ', 'ドクター', '小中学生', '育成', '高専', '工業高等専門学校', '"
+  },
+  {
+   "doc": "00182_vconf_2022_0_2022_108",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['福井', 'クラフテックラボ', 'ドクター', '小中学生', '育成', '高専', '工業高等専門学校', '"
+  },
+  {
+   "doc": "00183_pscjspe_2025S_0_2025S_15",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['接合', 'リベット', 'アルミニウム', 'スタディー', 'ブラインド', 'マンドレル', 'スリーブ', "
+  },
+  {
+   "doc": "00183_pscjspe_2025S_0_2025S_15",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['接合', 'リベット', 'アルミニウム', 'スタディー', 'ブラインド', 'マンドレル', 'スリーブ', "
+  },
+  {
+   "doc": "00184_jalps_49_1_49_59",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['システム', '被害者', '事故', '原発', '救済']"
+  },
+  {
+   "doc": "00184_jalps_49_1_49_59",
+   "field": "keywords_normalized",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['システム', '被害者', '事故', '原発', '救済']"
+  },
+  {
+   "doc": "00185_circj_79_9_79_CJ-15-0811",
+   "field": "keywords",
+   "from": "T-20261126-RERUN-META/A",
+   "to": "T-20261126-AFFIL-MAP/A",
+   "before": "['トモグラフィー', 'オプティカル', 'アンド', 'ザン', 'モア', 'ワン']"
+  }
+ ]
+}
