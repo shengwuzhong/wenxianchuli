@@ -49,6 +49,14 @@ def qc_display(qr):
     return qr["label"]
 
 
+def type_display(qr):
+    """B 版：类型列只显示非 article 的类型；普通论文留空，避免满屏「論文」。"""
+    dc = (qr or {}).get("doc_class") or "article"
+    if dc == "article":
+        return ""
+    return qc.DOC_CLASS_ZH.get(dc, dc)
+
+
 def load_notes(fp=None):
     fp = fp or NOTES_FP
     try:
@@ -68,7 +76,11 @@ def save_notes(notes, fp=None):
 
 
 def auto_note(qr):
-    issues = set((qr or {}).get("issues") or [])
+    """A 版：优先用 qc 生成的结构化说明；旧 issues 兜底保留给老调用/测试。"""
+    qr = qr or {}
+    if qr.get("auto_note"):
+        return qr["auto_note"]
+    issues = set(qr.get("issues") or [])
     notes = []
     if issues & {"期刊", "出版年", "卷", "期"}:
         notes.append("原文未见年卷期/DOI证据")
@@ -686,7 +698,8 @@ class App(tk.Tk):
         ttk.Label(viewbar, text="状态").pack(side="left")
         self.filter_var = tk.StringVar(value="全部")
         filter_box = ttk.Combobox(viewbar, textvariable=self.filter_var, width=8, state="readonly",
-                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "待定", "非正规", "特殊", "未跑", "未跑NER", "完成"))
+                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "待定",
+                                          "类型特殊", "免卷", "未跑", "未跑NER", "完成"))
         filter_box.pack(side="left", padx=4)
         filter_box.bind("<<ComboboxSelected>>", lambda _ev: self._apply_view())
         ttk.Label(viewbar, text="语言").pack(side="left", padx=(8, 0))
@@ -717,9 +730,10 @@ class App(tk.Tk):
         table.pack(fill="both", expand=True)
         self.tree = ttk.Treeview(table, columns=(), show="tree headings", height=12,
                                  selectmode="extended")
-        # 列规格(列名, 基准宽, 表头, 对齐)——文档视图 9 列; 实体视图 4 列(entview.KINDS 顺序)
+        # 列规格(列名, 基准宽, 表头, 对齐)——文档视图 10 列; 实体视图 4 列(entview.KINDS 顺序)
         self._doc_colspec = (("state", 64, "状态", "center"), ("qc", 190, "质检 · 必抽项", "w"),
-                             ("language", 58, "语言", "center"), ("channels", 58, "渠道", "center"),
+                             ("language", 58, "语言", "center"), ("type", 84, "类型", "center"),
+                             ("channels", 58, "渠道", "center"),
                              ("ner", 54, "NER", "center"), ("timing", 104, "时间分析(OCR:LLM)", "center"),
                              ("done_at", 100, "上次完成", "center"), ("runs", 64, "历史", "center"),
                              ("note", 220, "备注", "w"))
@@ -727,7 +741,6 @@ class App(tk.Tk):
         self._ent_colspec = tuple((k, w, zh, "w") for k, zh, w in entview.COLUMNS)
         self._set_columns(self._doc_colspec)
         self.tree.tag_configure("qc_bad", foreground="#b03030")
-        self.tree.tag_configure("qc_nonregular", foreground="#2563eb")
         self.tree.tag_configure("qc_novol", foreground="#7c3aed")   # 免卷期刊: 紫
         self.tree.tag_configure("qc_warn", foreground="#b45309")    # 待定: 必有项齐但三类实体未检测
         self.tree.tag_configure("state_complete", foreground="#000000")
@@ -750,7 +763,7 @@ class App(tk.Tk):
         self.tree.configure(xscrollcommand=hsb.set)
         hsb.grid(row=1, column=0, sticky="ew")
         self._column_base = {"#0": 150, "state": 64, "qc": 190, "language": 58,
-                             "channels": 58, "ner": 54, "timing": 104,
+                             "type": 84, "channels": 58, "ner": 54, "timing": 104,
                              "done_at": 100, "runs": 64, "note": 220}
         wrap.bind("<Configure>", lambda _ev: self._fit_tree_columns())
         self.tree.bind("<<TreeviewSelect>>", lambda e: self._sync_buttons())
@@ -976,8 +989,6 @@ class App(tk.Tk):
             return "qc_bad"
         if qr and qr.get("level") == "novol":
             return "qc_novol"
-        if qr and qr.get("level") == "nonregular":
-            return "qc_nonregular"
         if qr and qr.get("level") == "warn":
             return "qc_warn"
         state = self._display_state(doc)
@@ -1096,9 +1107,9 @@ class App(tk.Tk):
                 continue
             if mode == "待定" and not (qr and qr.get("level") == "warn"):
                 continue
-            if mode == "非正规" and not (qr and qr.get("level") == "nonregular"):
+            if mode == "类型特殊" and not (qr and qr.get("type_special")):
                 continue
-            if mode == "特殊" and not (qr and qr.get("level") == "novol"):
+            if mode == "免卷" and not (qr and qr.get("level") == "novol"):
                 continue
             if mode == "未跑" and state != "未跑":
                 continue
@@ -1119,12 +1130,13 @@ class App(tk.Tk):
                     state,
                     qc_display(qr) if qr else "质检中",
                     "-" if d["state"] == "未跑" else (qr or {}).get("language", "检查中"),
+                    "-" if d["state"] == "未跑" else type_display(qr),
                     channel_display(d),
                     "已跑" if d.get("ner") else "未跑",
                     timing_display(h),
                     time.strftime("%m-%d %H:%M", time.localtime(d["done_at"])) if d["done_at"] else "-",
                     runs,
-                    self._notes.get(doc, ""))
+                    self._notes.get(doc, "") or auto_note(qr))
             self.tree.insert("", "end", iid=doc, text=doc, tags=(self._row_tag(doc, qr),), values=_vals)
         visible = [d for d in sels if self.tree.exists(d)]
         if visible:
@@ -1146,7 +1158,10 @@ class App(tk.Tk):
                 self._qc_queue.put((generation, None, None))
                 return
             state = (self.docs.get(doc) or {}).get("state")
-            qr = qc_of(doc, out_dir=self.workspace.out, ner_root=self.workspace.ner_root) \
+            _h = self.hist.get(doc) or []
+            run_state = _h[-1] if _h and isinstance(_h[-1], dict) else None
+            qr = qc_of(doc, out_dir=self.workspace.out, ner_root=self.workspace.ner_root,
+                       run_state=run_state) \
                 if state != "未跑" else {"label": "-", "level": "", "issues": []}
             self._qc_queue.put((generation, doc, qr))
         self._qc_queue.put((generation, None, None))
@@ -1173,12 +1188,13 @@ class App(tk.Tk):
                     if not self.entity_view.get():
                         values[1] = qc_display(qr)
                         values[2] = qr.get("language", "未知")
-                    if len(values) >= 9:
-                        values[8] = self._notes.get(doc, "")
+                        values[3] = type_display(qr)
+                        if len(values) >= 10:
+                            values[9] = self._notes.get(doc, "") or auto_note(qr)
                     self.tree.item(doc, values=values, tags=(self._row_tag(doc, qr),))
         except queue.Empty:
             pass
-        if got and (self.filter_var.get() in ("异常", "未通过", "非正规", "特殊")
+        if got and (self.filter_var.get() in ("异常", "未通过", "类型特殊", "免卷")
                     or self.lang_filter_var.get() != "全部"):
             self._apply_view()
         if restart:
@@ -1311,7 +1327,7 @@ class App(tk.Tk):
 
 
     def _on_double_click(self, ev):
-        if not self.entity_view.get() and self.tree.identify_column(ev.x) == "#10":
+        if not self.entity_view.get() and self.tree.identify_column(ev.x) == "#11":
             self._edit_note()
         else:
             self._open_viewer()
@@ -1322,10 +1338,22 @@ class App(tk.Tk):
             return
         win = tk.Toplevel(self)
         win.title("备注 — %s" % doc)
-        win.geometry("560x260")
+        win.geometry("580x340")
         win.transient(self)
+        qr = self._qc_results.get(doc) or {}
+        auto = qr.get("auto_note") or auto_note(qr)
+        ttk.Label(win, text="判定依据（自动，只读）", foreground="#4b5563").pack(
+            anchor="w", padx=10, pady=(10, 2))
+        auto_box = tk.Text(win, wrap="word", height=4, font=("Microsoft YaHei", 9),
+                           foreground="#4b5563", background="#f9fafb", relief="solid",
+                           borderwidth=1)
+        auto_box.pack(fill="x", padx=10, pady=(0, 6))
+        auto_box.insert("1.0", auto or "（无自动说明）")
+        auto_box.configure(state="disabled")
+        ttk.Label(win, text="人工备注（可编辑，优先显示）", foreground="#111827").pack(
+            anchor="w", padx=10, pady=(0, 2))
         text = tk.Text(win, wrap="word", font=("Microsoft YaHei", 10))
-        text.pack(fill="both", expand=True, padx=10, pady=(10, 4))
+        text.pack(fill="both", expand=True, padx=10, pady=(0, 4))
         text.insert("1.0", self._notes.get(doc, ""))
         text.focus_set()
         actions = ttk.Frame(win)
@@ -1706,7 +1734,8 @@ class ArchiveWindow(tk.Toplevel):
     """
 
     COLS = (("title", 300, "标题"), ("journal", 120, "刊名"), ("year", 50, "年"),
-            ("language", 50, "语言"), ("qc", 130, "质检(归档时)"), ("when", 126, "归档时间"),
+            ("language", 50, "语言"), ("type", 80, "类型"),
+            ("qc", 130, "质检"), ("when", 126, "归档时间"),
             ("reason", 150, "归档原因"), ("note", 150, "备注"))
 
     def __init__(self, app):
@@ -1761,7 +1790,8 @@ class ArchiveWindow(tk.Toplevel):
         self.hint.pack(side="left", padx=12)
 
     def _fit_columns(self):
-        available = max(400, self.tree.master.winfo_width() - 24)
+        # B 版多了一个「类型」列；留 28px 给滚动条/边框，避免贴边溢出 1px。
+        available = max(400, self.tree.master.winfo_width() - 28)
         total = float(sum(self._archive_column_base.values()))
         ratio = available / total
         for name, width in self._archive_column_base.items():
@@ -1776,8 +1806,23 @@ class ArchiveWindow(tk.Toplevel):
             self.items = []
         self.tree.delete(*self.tree.get_children())
         for it in self.items:
-            miss = it.get("qc_issues") or []
-            if not miss:
+            lv2 = it.get("qc_level_v2")
+            miss = (it.get("qc_issues_v2") if "qc_level_v2" in it else it.get("qc_issues")) or []
+            is_bad = (lv2 == "bad") if lv2 is not None else bool(miss)
+            if lv2 is not None:
+                # B 版：nonregular 是 A 版旧档，按「通过 + 类型」兼容解释。
+                if lv2 == "nonregular":
+                    qtxt = "✔ 通过"
+                elif lv2 == "warn":
+                    qtxt = "? 待定"
+                elif lv2 == "novol":
+                    qtxt = "◆ 免卷"
+                elif lv2 == "bad":
+                    head = "/".join(miss[:4]) + ("…" if len(miss) > 4 else "")
+                    qtxt = "✘ %d 项 %s" % (len(miss), head) if miss else "✘ 未通过"
+                else:
+                    qtxt = "✔ 通过"
+            elif not miss:
                 qtxt = "✔ 通过"
             else:
                 # 与工作台质检列同口径(qc.label = "✘ N 项 前四项"): 同一篇两处不再长得不一样
@@ -1785,13 +1830,22 @@ class ArchiveWindow(tk.Toplevel):
                 qtxt = "✘ %d 项 %s" % (len(miss), head)
             # 老索引无 reason 字段: 退备注, 再退 "—"(加 reason 之前的归档只有 note)
             reason = it.get("reason") or it.get("note") or "—"
-            self.tree.insert("", "end", iid=it["doc"], tags=("qc_bad",) if miss else (),
+            auto = it.get("auto_note") or ""
+            old_note = it.get("note") or ""
+            note_disp = auto or old_note
+            if auto and old_note:
+                note_disp = auto + "；历史：" + old_note
+            dc = it.get("doc_class") or "article"
+            type_txt = "" if dc == "article" else qc.DOC_CLASS_ZH.get(dc, dc)
+            self.tree.insert("", "end", iid=it["doc"], tags=("qc_bad",) if is_bad else (),
                              values=(it.get("doc"), it.get("title") or "",
                                      it.get("journal") or "", it.get("year") or "",
-                                     it.get("language") or "",
+                                     it.get("language") or "", type_txt,
                                      qtxt, (it.get("archived_at") or "").replace("T", " ")[:16],
-                                     reason, it.get("note") or ""))
-        n_bad = sum(1 for it in self.items if it.get("qc_issues"))
+                                     reason, note_disp))
+        n_bad = sum(1 for it in self.items
+                    if ((it.get("qc_level_v2") == "bad") if "qc_level_v2" in it
+                        else bool(it.get("qc_issues"))))
         self.cnt.configure(text="共 %d 篇%s" % (
             len(self.items), "，其中 %d 篇有缺项" % n_bad if n_bad else ""))
 

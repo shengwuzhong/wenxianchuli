@@ -199,6 +199,13 @@ def main():
     a = ap.parse_args()
 
     gold = json.load(io.open(a.gold, encoding="utf-8"))
+    _ex_path = os.path.join(ROOT, "coordination", "eval", "gold_exclusions.json")
+    _excluded = 0
+    if os.path.isfile(_ex_path):
+        try:
+            _excluded = len(json.load(io.open(_ex_path, encoding="utf-8")).get("excluded") or [])
+        except Exception:
+            _excluded = 0
     docs = gold.get("docs") or []
     stat = {k: dict(n_gold_pos=0, n_pred_pos=0, tp=0, fp=0, fn=0,
                     value_ok=0, value_tot=0, r_tp=0, r_fp=0, r_fn=0, ocr_miss=0, rule_miss=0, partial=0, fp_unverifiable=0)
@@ -375,6 +382,7 @@ def main():
         "gold": os.path.basename(a.gold),
         "annotated_docs": len(docs),
         "docs_used": used,
+        "excluded_missing_metadata": _excluded,
         "docs_without_pred": missing_pred[:20],
         "classes": rows,
         "macro": {"precision": avg("precision"), "recall": avg("recall"), "f1": avg("f1"),

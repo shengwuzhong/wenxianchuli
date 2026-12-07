@@ -261,19 +261,19 @@ Trae 停止参与协作；其工作树已于 2026-11-25 删除（删除前确认
 
 ## 9. Git 路径
 
-本机 Git 不在 PATH。统一使用：
+本机 Git 不在 PATH。2026-12-04 起用官方 MinGit 2.56.1（winget 安装，无需管理员）：
 
 ```text
-D:\workbuddy\resources\vendor\PortableGit\cmd\git.exe
+%LOCALAPPDATA%\Microsoft\WinGet\Packages\Git.MinGit_Microsoft.Winget.Source_8wekyb3d8bbwe\cmd\git.exe
 ```
 
-或：
+统一入口：
 
 ```bat
 coordination\git.cmd status
 ```
 
-脚本会自动使用上述路径；如需覆盖，设置环境变量 `GIT_EXE`。
+`git.cmd` 会自动查找上述 MinGit；如需覆盖，设置有效的 `GIT_EXE`（指向不存在的路径会被忽略，继续回落 MinGit/`where git`）。
 
 ## 10. 升级 / 求助
 

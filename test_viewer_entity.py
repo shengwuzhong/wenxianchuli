@@ -286,7 +286,7 @@ class LanguageTierTest(unittest.TestCase):
                              "fallback": True},
                 "abstract_en": {"value": en, "confidence": {"source": "regex"}}}
         html = self._ov(meta, {"abstract": "absent_in_source"})
-        self.assertIn(u"原文献无", html)
+        self.assertIn(u"原文未见", html)
         self.assertIn(u"原文仅提供英文摘要", html)
         # 英文正文只能出现在"摘要补充"组里, 不能出现在摘要主行
         self.assertIn(u"摘要补充", html)
@@ -302,7 +302,7 @@ class LanguageTierTest(unittest.TestCase):
         self.assertIn(u'class="mauto"', html)
         self.assertIn(u"推定词·非原文", html)
         main = html.split(u"关键词补充")[0]
-        self.assertIn(u"原文献无", main)
+        self.assertIn(u"原文未见", main)
         self.assertNotIn(u"反応", main)          # 推定词不进主行
 
     def test_legacy_auto_keywords_without_keywords_auto(self):
@@ -310,7 +310,7 @@ class LanguageTierTest(unittest.TestCase):
         meta = {"keywords": [u"反応"], "keywords_source": "auto"}
         html = self._ov(meta, {"keywords": "absent_in_source"})
         main = html.split(u"关键词补充")[0]
-        self.assertIn(u"原文献无", main)
+        self.assertIn(u"原文未见", main)
         self.assertNotIn(u"反応", main)
 
     def test_title_en_is_supplementary_row(self):

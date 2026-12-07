@@ -161,7 +161,7 @@ PRESENCE_FIELDS = (("title", u"标题"), ("authors", u"作者"), ("affiliations"
 def _presence_report(docs):
     """存在性四态汇总(2026-11-26): 准确率分母只算 present+missing。
 
-    absent_in_source(原文献无)与 unknown(未检测)都不该算"抽错", 但两者含义不同:
+    absent_in_source(原文未见)与 unknown(未检测)都不该算"抽错", 但两者含义不同:
     前者有原文结构反证, 后者是根本没跑 NER —— 混在一起会把"没抽"洗成"原文没有"。
     """
     try:
@@ -184,8 +184,8 @@ def _presence_report(docs):
             stat[k][p.get(k, qc.UNKNOWN)] += 1
     if not n:
         return
-    print(u"—— 存在性四态（分母 = 有 + 未抽到；原文献无/未检测 剔除）——")
-    print(u"%-14s %7s %7s %7s %7s   %s" % (u"字段", u"有", u"原文献无", u"未抽到", u"未检测",
+    print(u"—— 存在性四态（分母 = 有 + 未抽到；原文未见/未检测 剔除）——")
+    print(u"%-14s %7s %7s %7s %7s   %s" % (u"字段", u"有", u"原文未见", u"未抽到", u"未检测",
                                           u"应有篇数/命中率"))
     for k, zh in PRESENCE_FIELDS:
         c = stat[k]
