@@ -1745,13 +1745,15 @@ def _selftest():
     ok21 = (r["journal"]["value"] == u"診断病理" and r["volume"]["value"] == 42
             and r["issue"]["value"] == 2 and r["year"]["value"] == 2025)
     # 22) 日文页眉「刊名 N号 页 年」(「活断層研究 63号 1~17 2025」, 2026-11-13): 卷=63(通巻号),
-    #     英名行「Active Fault Research, No. 63, P. 1~17, 2025」→ journal_en; 同号不再重复记期
+    #     英名行「Active Fault Research, No. 63, P. 1~17, 2025」→ journal_en。
+    #     2026-12-02 起通巻号**双填**(卷与期同值, issue_from_tongkwan 记来源),
+    #     本条长期停在旧语义(issue=None)导致自检 24/25; 2026-12-07 与单测口径对齐。
     src = [(p, "u%d" % p, u"活断層研究 63号 1~17 2025") for p in (0, 1, 2)] + \
           [(0, "u9", "Active Fault Research, No. 63, P. 1~17, 2025")]
     r = extract(src, 3, set())
     ok22 = (r["journal"]["value"] == u"活断層研究"
             and r["journal_en"]["value"] == "Active Fault Research"
-            and r["volume"]["value"] == 63 and r["issue"]["value"] is None
+            and r["volume"]["value"] == 63 and r["issue"]["value"] == 63
             and r["year"]["value"] == 2025 and r["pages"]["value"] == "1-17")
     # 23) J-STAGE 型 DOI 补期号(Proteome Letters 2020 ; 5 : 55-63 / Doi:10.14889/jpros.5.2_55):
     #     页眉只有拉丁刊名 → DOI 前缀定 journal, jpros.5.2_55 → 卷5/期2
