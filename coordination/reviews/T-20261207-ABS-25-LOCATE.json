@@ -1,0 +1,33 @@
+{
+ "checks": {
+  "class_distribution": {
+   "口径·已抽到": 4,
+   "摘要在 in_ref 误标页": 4,
+   "摘要在后页": 2,
+   "摘要头缺失": 12,
+   "粘连": 2,
+   "边界错": 1
+  },
+  "cols": 20,
+  "filled_columns": [
+   "block_uid",
+   "page",
+   "head_word",
+   "expect_start",
+   "class"
+  ],
+  "rows": 25,
+  "scope_match": true
+ },
+ "date": "2026-12-07",
+ "evidence": "abs_rule_miss_targets.csv 25 行×20 列；抽查 3 行（00028 粘连/00049 无头/00109 边界错）与原文一致。关键发现：4 篇日文摘要整块落在 in_ref=True 页，属上游结构问题（不只摘要，references/citation_spans 同页也会漏）。",
+ "follow_up": [
+  "12 篇摘要头缺失：abs.py 的「无头首段」路线 + 先剥前导作者行",
+  "4 篇 in_ref 误标：单列版面任务，不在 abs 规则内修"
+ ],
+ "must_fix": [],
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "task": "T-20261207-ABS-25-LOCATE",
+ "verdict": "approve"
+}

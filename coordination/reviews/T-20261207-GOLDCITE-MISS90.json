@@ -1,43 +1,31 @@
 {
- "task": "T-20261207-GOLDCITE-MISS90",
- "owner": "workbuddy",
- "date": "2026-12-07",
- "verdict": "delivered",
- "deliverable": "coordination/eval/goldcite_missing_vs_gold.csv",
- "coverage": {"rows": 90, "docs": 21, "judged": 90, "unknown": 0},
- "distribution": {"WB 漏收": 66, "gold 抽样遗漏": 20, "形态差异": 4},
- "miss_causes_primary": {
-  "编号>refs_n 越界过滤": 17,
-  "in_ref 页整页跳过": 11,
-  "体例:编号)": 11,
-  "体例:字符串": 10,
-  "体例:上标": 6,
-  "体例:圆括号": 5,
-  "体例/边界不明": 3,
-  "块类型不在扫描范围(Table/Footnote/Picture)": 3
- },
- "headline": "gold_cite_complete_30 现在不能当引文召回基准：90 条里 66 条是我方漏收（17 条编号越界 + 11 条 in_ref 整页跳过 + 32 条体例未覆盖），20 条是 gold 查无实据的键，仅 4 条是丸数字形态差异。",
- "key_findings": [
-  "00179 refs_n=23 但参考文献编号连续到 34（23 条里含合并条目），24-34 的正文引用被'编号>refs_n'越界规则整批丢掉；00185 同型（refs_n=12, 编号到 12 但 8/9/10/11 在 in_ref 页）",
-  "in_ref 页整页跳过是第二个结构性缺口：00539 #39、00185 #8、00813 三处都在被标成文献区的页上，与摘要卡的 4 篇 in_ref 误标同源",
-  "体例缺口 32 条：编号) 11、字符串 10、上标 6、圆括号 5；其中 00813 的 (Bhadra et al., 2004) 这类整串在文本层存在但扫描器未取",
-  "20 条 gold 抽样遗漏集中在 00813(10)、00185(4)、02046(3)、00724(2)、01192(1)，任何块任何页都查不到引用实例",
-  "4 条形态差异是丸数字：00173 的 ⑪/⑵、00826 的 ①/②"
- ],
- "benchmark_verdict": {
-  "as_recall_baseline": "不可用 —— 分母含 20 条噪声、分子少 66 条，召回率无解释力",
-  "as_defect_list": "可用 —— 每条带 page/block_uid/block_type/in_ref/40 字上下文",
-  "fix_order": "先修越界判据+in_ref 页（28 条），再补 4 类体例（32 条），最后人工确认 20 条 gold 噪声，重跑应剩 ≤5 条"
- },
  "checks": {
-  "touched_cspan_py": false,
-  "wrote_out_dir": false,
-  "bare_number_guard": "裸数字命中加了前后数字/单位过滤（℃/%/年月日/kg/ml 等），宁可少算也不虚报",
-  "rerun": "python coordination/tasks/T-20261207-GOLDCITE-MISS90/judge.py"
+  "filled_columns": [
+   "kind",
+   "verdict",
+   "page",
+   "block_uid",
+   "block_type",
+   "in_ref",
+   "evidence"
+  ],
+  "rows": 90,
+  "scope_match": true,
+  "verdict_counts": {
+   "WB 漏收": 66,
+   "gold 抽样遗漏": 20,
+   "形态差异": 4
+  }
  },
+ "date": "2026-12-07",
+ "evidence": "90 行逐条带页码/块号/证据；关键结论被接受：**gold_cite_complete_30 现在不能当基准**，73% 的 missing 是自己漏收。四类主因（编号>refs_n 越界 17 / in_ref 页跳过 11 / 编号) 体例 11 / 字符串体例 10）直接转成 cspan 修复队列。",
  "follow_up": [
-  "cspan 侧：编号上界不应取 refs_n（条数），应取 references 里解析出的最大编号 refs_max",
-  "cspan 侧：扫描范围应含 in_ref 页、Table、Footnote 与'编号)'体例",
-  "gold 侧：20 条查无实据的键需人工确认后从 gold 删除，否则基准永远偏低"
- ]
+  "这四类主因进入 Integrator 的 cspan 队列（引文召回）",
+  "gold 里 20 条「查无实据」的键需从基准剔除"
+ ],
+ "must_fix": [],
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "task": "T-20261207-GOLDCITE-MISS90",
+ "verdict": "approve"
 }

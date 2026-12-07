@@ -30,7 +30,7 @@
  "notes": "输入 tasks_inputs/gui_badge_blind20.csv（20 篇，含卷/期来源）。只看显示正确性，不改代码；发现问题的由 Integrator 修 viewer.py。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py、cspan.py、abs.py(Integrator 在改)。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "claimed",
+ "status": "done",
  "title": "来源标签/冲突角标盲测 20 篇",
- "updated_at": "2026-12-07T16:09:14+08:00"
+ "updated_at": "2026-12-07T16:56:30+08:00"
 }

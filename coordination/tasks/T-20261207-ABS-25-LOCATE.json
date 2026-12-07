@@ -30,7 +30,7 @@
  "notes": "输入 tasks_inputs/abs_rule_miss_targets.csv（25 行，来自 WB 自己的 ABS 归因）。Integrator 据此改 metapy/abs.py，不需要 WB 改代码。 规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 coordination/reviews/<task>.json; 不碰 metapy/refs.py、cspan.py、abs.py(Integrator 在改)。",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "claimed",
+ "status": "done",
  "title": "摘要 25 篇「规则漏抽」逐篇定位单",
- "updated_at": "2026-12-07T16:09:14+08:00"
+ "updated_at": "2026-12-07T16:56:30+08:00"
 }
