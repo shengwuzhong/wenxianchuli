@@ -73,6 +73,12 @@ class JointFillTest(unittest.TestCase):
         res, audit = I._joint_fill("00099_xj_7_7_7_1", [], self._res(iss=7), {})
         self.assertIsNone(res["volume"]["value"])
 
+    def test_filename_vol_skipped_for_tongkwan_journal(self):
+        # 通巻号刊（gold: 卷 absent / 期 N）: 文件名第 3 段就是那个号, 不能补卷
+        res, audit = I._joint_fill("00021_brte_24_1_24_7", [], self._res(iss=24),
+                                   {"issue_from_tongkwan": 24})
+        self.assertIsNone(res["volume"]["value"])
+
 
 class IntegrationTest(unittest.TestCase):
     def test_extract_then_fill_biomed_case(self):
