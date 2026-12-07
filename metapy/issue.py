@@ -1437,6 +1437,79 @@ def excluded_heads(meta):
     return excluded
 
 
+_RE_ID_NAME = re.compile(r"^(\d+)_([A-Za-z][A-Za-z0-9.\-]{2,})_(\d+)_(\d+)_")
+_RE_VOL_BARE = re.compile(u"(?<!\\d)(\\d{1,3})\\s*[\\(（]\\s*(\\d{1,2})\\s*[\\)）]")
+
+
+def _num_seg(s):
+    s = str(s or "").strip()
+    if not re.fullmatch(r"\d{1,3}", s):
+        return None
+    if set(s) <= {"0"}:
+        return None
+    return s
+
+
+def _filename_vol_issue(doc):
+    """目录名形态 id_code_vol_issue_*: 取上传元数据里的卷/期（非 OCR 来源）。"""
+    m = _RE_ID_NAME.match(str(doc or ""))
+    if not m:
+        return None, None
+    return _num_seg(m.group(3)), _num_seg(m.group(4))
+
+
+def _header_bare_volume(source, issue_value, fissue):
+    """页眉「刊名 N (M)」形态: N=卷, M=期。仅当括号里的期号与已知期一致时采用。"""
+    for item in (source or [])[:8]:
+        try:
+            pg, uid, text = item[0], item[1], item[2]
+        except Exception:
+            continue
+        if pg not in (0, 1):
+            continue
+        t = str(text or "")
+        if len(t) > 160:
+            continue
+        m = _RE_VOL_BARE.search(t)
+        if not m:
+            continue
+        vol, iss = m.group(1), m.group(2)
+        if str(vol) == str(iss):
+            continue
+        if issue_value and iss != str(issue_value):
+            continue
+        if fissue and iss != fissue:
+            continue
+        if not (issue_value or fissue):
+            continue          # 期号全无时不做猜测
+        return vol, {"page": pg, "uid": uid, "text": t[:120]}
+    return None, None
+
+
+def _joint_fill(doc, source, res, audit):
+    """卷/期兜底: 只填空值。页眉裸数字(OCR) 优先, 其次文件名(非 OCR, 标 source=filename)。"""
+    fvol, fiss = _filename_vol_issue(doc)
+    filled = {}
+    vol = (res.get("volume") or {}).get("value")
+    iss = (res.get("issue") or {}).get("value")
+    if vol is None:
+        v, ev = _header_bare_volume(source, iss, fiss)
+        if v is not None:
+            res["volume"] = {"value": int(v), "confidence": {"level": "mid", "source": "header_bare"}}
+            filled["volume"] = {"value": int(v), "source": "header_bare", "evidence": ev}
+            vol = int(v)
+        elif fvol is not None and str(fvol) != str(iss):
+            res["volume"] = {"value": int(fvol), "confidence": {"level": "mid", "source": "filename"}}
+            filled["volume"] = {"value": int(fvol), "source": "filename"}
+            vol = int(fvol)
+    if iss is None and fiss is not None and str(fiss) != str(vol):
+        res["issue"] = {"value": int(fiss), "confidence": {"level": "mid", "source": "filename"}}
+        filled["issue"] = {"value": int(fiss), "source": "filename"}
+    if filled:
+        audit["joint_fill"] = filled
+    return res, audit
+
+
 def issue_doc(doc, out_root):
     """单篇: 来源行收集 → extract() → 页码推断兜底 → metadata.json 新字段 + audit.issue。"""
     doc_dir = os.path.join(out_root, doc)
@@ -1500,6 +1573,9 @@ def issue_doc(doc, out_root):
         }
         audit["journal_fallback_from_en"] = True
         audit["journal_fallback_value"] = _je.get("value")
+
+    # —— 卷/期兜底（2026-12-07）: 页眉裸数字形态 + 上传元数据(文件名)，只填空值 ——
+    res, audit = _joint_fill(doc, source, res, audit)
 
     # —— 落盘 ——
     # 2026-12-01[JP-KW-FIX] 原文关键词一旦抽到, 推定词必须退场:
