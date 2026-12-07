@@ -1,0 +1,34 @@
+{
+ "task": "T-20261207-GUI-BADGE-BLIND20",
+ "owner": "workbuddy",
+ "date": "2026-12-07",
+ "verdict": "delivered",
+ "deliverable": "coordination/eval/gui_badge_blind20.csv",
+ "coverage": {"docs": 20, "screenshots": 20, "vision_rechecked": 4,
+              "conflict_samples": 0, "conflict_path_covered": false},
+ "distribution": {"对": 20, "错": 0, "该有没显示": 0},
+ "headline": "徽标显示 20/20 正确（含 1 篇混合来源：卷=页眉OCR 绿、期=文件名非OCR 黄），但盲测集里 0 个冲突样本，角标路径本次未被验证；另发现字段为空时整行不渲染的真实缺口。",
+ "method": {
+  "actual_badge": "从重建后的 viewer_compare.html 抓 <b>卷 · 巻</b>/<b>期 · 号</b> 后紧跟的 <span class=mfsrc 类名>文字</span>，取页面真实渲染值",
+  "expect_badge": "由 metadata.volume/issue.confidence.source 映射中文标签+颜色类，再与实渲染比对",
+  "conflict": "volume_conflict→⚠冲突 / issue_dropped_same_as_volume→⚠期=卷 / issue_from_tongkwan→通巻，缺则判错",
+  "vision_check": "00005(双正则)、02133(双文件名)、01978(页眉+文件名混合)、01716(期为空) 四张人工看图确认不是 HTML 有而页面看不到"
+ },
+ "key_findings": [
+  "混合来源渲染成立：01978 同页「卷=页眉(OCR)」绿 +「期=文件名·非OCR」黄，颜色与文字都可区分，这是本卡最有价值的场景",
+  "01716 期为空时整行不渲染（既无行也无「未取到」徽标），使用者无法区分「本来没有期号」与「期号没抽到」——建议空值也渲染一行并用 none 灰徽标",
+  "20 篇里 0 个 volume_conflict / issue_dropped_same_as_volume / issue_from_tongkwan 样本，三条角标路径本卡未覆盖；角标能力只由上一张卡 GUI-FIELD-SOURCE 的 2025_1/01218/01609 手工验证过",
+  "可用性：徽标 9px 浅底浅字，1:1 缩放下几乎读不出（00005 最明显），若给人看建议提到 10-11px 或加深字色"
+ ],
+ "screenshots": "coordination/tasks/T-20261207-GUI-BADGE-BLIND20/shots/*.png（20 张）",
+ "checks": {
+  "touched_viewer_py": false,
+  "wrote_out_dir": "重建了 20 篇 viewer_compare.html（Generated 目录下的对照视图，属再生成产物，未改 metadata）",
+  "blind_principle": "未自行挑选/补充冲突样本，避免破坏盲测性质"
+ },
+ "follow_up": [
+  "viewer.py：字段值为空也渲染该行，徽标用 none 虚线灰 +「未取到」，以区分「无此字段」与「未抽到」",
+  "下一轮盲测集请覆盖 volume_conflict / issue_dropped_same_as_volume / issue_from_tongkwan 各≥2 篇，否则角标正确率无法判定",
+  "徽标字号/对比度若要给人看需调整"
+ ]
+}
