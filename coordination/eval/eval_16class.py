@@ -215,6 +215,7 @@ def main():
     used = 0
     missing_pred = []
     english_excluded = []
+    unknown_lang_excluded = []
     cache = {}
 
     for d in docs:
@@ -228,8 +229,12 @@ def main():
             continue
         # 2026-12-08 A3: 纯英文文献单列, 不进日文准确率分母
         try:
-            if qc.language_of(doc, dd) == u"英文":
+            _lang = qc.language_of(doc, dd)
+            if _lang == u"英文":
                 english_excluded.append(doc)
+                continue
+            if _lang == u"未知":
+                unknown_lang_excluded.append(doc)
                 continue
         except Exception:
             pass
@@ -393,6 +398,7 @@ def main():
         "annotated_docs": len(docs),
         "docs_used": used,
         "english_excluded": english_excluded,
+        "unknown_lang_excluded": unknown_lang_excluded,
         "excluded_missing_metadata": _excluded,
         "docs_without_pred": missing_pred[:20],
         "classes": rows,
@@ -413,8 +419,8 @@ def main():
         return "-" if x is None else "%.1f%%" % (100.0 * x)
 
     lines = [u"# 16 类实体评估报告（日文语料）", u"",
-             u"- gold: `%s`（标注 %d 篇，参与评估 **%d** 篇；英文单列 %d 篇未计入）" % (
-                 report["gold"], len(docs), used, len(english_excluded)),
+             u"- gold: `%s`（标注 %d 篇，参与评估 **%d** 篇；英文单列 %d 篇、语种未知单列 %d 篇均未计入）" % (
+                 report["gold"], len(docs), used, len(english_excluded), len(unknown_lang_excluded)),
              u"- 口径：存在性（文档级）+ 值级（折叠后比较）；absent_in_source/unknown 不入召回分母",
              u"", u"## 逐类结果", u"",
              u"| 类别 | gold正例 | pred正例 | TP | FP | FN | Precision | Recall | F1 | 值级严格 | 值级宽松F1 | 归因(规则/OCR/部分) |",

@@ -81,6 +81,7 @@ def main():
     excluded = {}
     base_docs = []
     english_docs = []
+    unknown_docs = []
     for zone, r in ROOTS.items():
         if not os.path.isdir(r):
             continue
@@ -106,6 +107,11 @@ def main():
                 excluded["english"] = excluded.get("english", 0) + 1
                 english_docs.append((zone, d, os.path.dirname(fp), m))
                 continue
+            if lang == u"未知":
+                # 语种无法判定(正文过短/无脚本字符) → 单列, 不污染日文分母
+                excluded["unknown_lang"] = excluded.get("unknown_lang", 0) + 1
+                unknown_docs.append((zone, d, os.path.dirname(fp), m))
+                continue
             base_docs.append((zone, d, os.path.dirname(fp), m))
 
     def scan(docs):
@@ -128,13 +134,15 @@ def main():
     base = len(base_docs)
     stat = scan(base_docs)
     en_stat = scan(english_docs)
+    un_stat = scan(unknown_docs)
 
     out = {"corpus_total": total, "excluded": excluded, "base": base,
            "fields": stat,
            "english": {"docs": len(english_docs), "fields": en_stat},
-           "note": "分母=base(日文等非英文 article)；英文文献单列在 english.fields，"
-                   "不进日文分母。准确率需原文事实标注，全库仅 295 篇有标注，"
-                   "故本表给直取抽到率与可回溯率"}
+           "unknown_lang": {"docs": len(unknown_docs), "fields": un_stat},
+           "note": "分母=base(日文等非英文 article, 已剔除英文与语种未知)；英文单列在 "
+                   "english.fields, 语种未知单列在 unknown_lang.fields。准确率需原文事实标注，"
+                   "全库仅 295 篇有标注，故本表给直取抽到率与可回溯率"}
     p = os.path.join(ROOT, "coordination", "eval", "corpus_direct_coverage.json")
     with io.open(p, "w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=True)
@@ -152,6 +160,14 @@ def main():
         print("%-16s %6s %6s %8s %8s" % ("字段", "直取非空", "分母", "抽到率", "可回溯率"))
         for f in FIELDS:
             s = en_stat[f]
+            print("%-16s %6d %6d %7.1f%% %7.1f%%" % (
+                f, s["nonempty"], n, 100.0 * s["nonempty"] / n, 100.0 * s["traceable"] / n))
+    if unknown_docs:
+        print("\n[语种未知单列] docs=%d（不进上面分母）" % len(unknown_docs))
+        n = len(unknown_docs)
+        print("%-16s %6s %6s %8s %8s" % ("字段", "直取非空", "分母", "抽到率", "可回溯率"))
+        for f in FIELDS:
+            s = un_stat[f]
             print("%-16s %6d %6d %7.1f%% %7.1f%%" % (
                 f, s["nonempty"], n, 100.0 * s["nonempty"] / n, 100.0 * s["traceable"] / n))
     print("written:", p)
