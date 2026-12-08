@@ -1,0 +1,31 @@
+{
+ "accepted_followups": [
+  "度量对齐：实体类 els() 改为 name_model 优先 -> 基金 63.0% -> 65.8%（已实施）",
+  "in_ref 页与 Picture/Section-header 块类型：需改 entity.py 的块集合，属结构性改动，另开任务",
+  "13 行 gold 在文本层查无实据：从基准剔除或标注"
+ ],
+ "checks": {
+  "block_uid_filled": "90/95",
+  "blocker_distribution": {
+   "LLM": 12,
+   "gold": 10,
+   "后缀": 16,
+   "词典·软件": 17
+  },
+  "cause_distribution": {
+   "值截断": 11,
+   "其它": 61,
+   "命中错误行": 11,
+   "多值粘连": 8
+  },
+  "rows": 95,
+  "scope_match": true
+ },
+ "date": "2026-12-08",
+ "evidence": "95 行全部给 block_uid/offending/expect_fix/note/cause/blocker/mech；handoff 三条结论可复核：①pred 取的是 raw（85/95 逐字相同）②规则只能全中 5/95、部分 21/95、全不中 69/95 ③53 篇有结构性阻塞（in_ref 页 28 行、Picture/Section-header 11 行）。",
+ "must_fix": [],
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "task": "T-20261208-ENTITY-LOCATE",
+ "verdict": "approve"
+}

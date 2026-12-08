@@ -1,0 +1,67 @@
+{
+ "task": "T-20261208-TITLE-RULE-LOCATE",
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "verdict": "ready_for_review",
+ "date": "2026-12-08",
+ "base_commit": "2d8e6ee",
+ "branch": "agent/workbuddy/T-20261208-TITLE-RULE-LOCATE",
+ "scope": "34 篇标题值错（fixability=规则）逐篇定位；未改任何抽取代码",
+ "headline": "34 篇没有一篇该改 metapy/issue.py —— 标题值错全在 front-matter 取题名段，落点只有 front.py / common.py / front_vertical.py / vertical_meta.py / doc_quality.py",
+ "checks": {
+  "rows": 34,
+  "columns": 13,
+  "block_uid_filled": "34/34",
+  "page_matches_block": "34/34",
+  "offending_is_block_substring": "34/34（fold 后子串，不是转写）",
+  "no_code_touched": true,
+  "input_defect_found": "表头 11 列 / 数据 12 列（多一个空字段）"
+ },
+ "counts_by_cause": {
+  "栏目标题": 6,
+  "英文题名误取": 10,
+  "其它": 10,
+  "截断残行": 5,
+  "副标题误取": 2,
+  "会议信息": 1
+ },
+ "counts_by_mechanism": {
+  "M1_jp_lead_判成非日文": 5,
+  "M3a_首行过短被长度闸丢": 5,
+  "M3b_整块超长无截断": 3,
+  "M8_竖排链路len>60判坏": 3,
+  "M4_TITLE_ZONE硬边界": 3,
+  "M6_栏目行同牌竞争": 3,
+  "M7_只在页眉/与页眉同文": 3,
+  "M2_纯汉字题名被jr拒": 2,
+  "M5_长块奖励压过题名": 2,
+  "M12_OCR或LaTeX残留": 2,
+  "M9_地址行正则误杀": 1,
+  "M10_日文题不在首页": 1,
+  "M11_tail_matter兜底": 1
+ },
+ "top_findings": [
+  "jp_lead = _japanese_ratio(...)>=0.05，分母不含汉字；被判非日文后日文题名走韩文分支（要求谚文≥0.3）必全拒。实测强开 want_japanese 时 00063/00600/01568/00734/02046 五篇的日文题名全部命中 gold（得分 5.64-6.98）。",
+  "长度闸 10-220 在 t.split('\\n')[0] 之后判：01096 题名块两行（首行 fold=8、合并 23）、01177 首行只 6 字；00844 学会記事 4 字、02163 産業機械 4 字、00165 外国文献紹介 6 字、00793 12·1月部会案内 9 字。",
+  "common._ADDR_LINE 的行末国名分支 (?i:\\bJapan\\b\\.?\\s*$) 把 'Transition and Distribution of Dental Hygienists and Nurses in Japan'（得分 7.53，本页最高）判成地址行，题名退到 'Article History'。",
+  "vertical_meta._bad_title 用 len>60 判坏正确英文题名（01207 71 字、01281 82 字），随后用第 8/10 页页眉 running 行顶替；title_en 仍正确。",
+  "TITLE_ZONE 硬边界 0.06/0.52：00228(y1=0.04)、00889(0.05)、00481(0.53) 只差 0.01 被排除，三块本都是最高分。",
+  "01258 的 '動く→動＜' 是 OCR 字符混淆，不建议规则修；01564 的 \\mathbf 拆字可以做 de-LaTeX（确定性变换）。"
+ ],
+ "must_fix": [],
+ "follow_up": [
+  "按 M1 > M3a/M3b > M4 > M6/M7 顺序改；M1 是一行判据，收益 5 篇且零风险",
+  "M8(3 篇) 属竖排/版面链路，建议并入版面卡；M10(1 篇) 需跨页取题名，单独评估",
+  "全库扫一遍以 Japan / U.S.A. 等行末国名结尾的英文题名，量化 M9 的误伤面（本卡只命中 1 篇）",
+  "front 阶段单独重跑复现不了存量题名（存量含 mineru_h1 / tail_matter / vertical / 官方回填多路来源），修完须整链验证",
+  "输入生成侧：title_rule_targets.csv 表头 11 列 / 数据 12 列；连续第三张卡的输入有列/宽度缺陷",
+  "修完预期这 34 篇全部对齐 gold（01258 除外）"
+ ],
+ "deliverables": [
+  "coordination/eval/tasks_inputs/title_rule_targets.csv（34 行 × 13 列，新增 block_uid/page/offending/expect_fix/note/cause/mech）",
+  "coordination/tasks/T-20261208-TITLE-RULE-LOCATE/handoff.md",
+  "coordination/tasks/T-20261208-TITLE-RULE-LOCATE/probe.py + review.txt（765 行块原文）",
+  "coordination/tasks/T-20261208-TITLE-RULE-LOCATE/diag.py + diag.txt（300 行，复刻打分循环的跳过原因）",
+  "coordination/tasks/T-20261208-TITLE-RULE-LOCATE/annotate.py（写盘 + 三条硬断言）"
+ ]
+}

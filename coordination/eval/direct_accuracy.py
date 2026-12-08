@@ -63,8 +63,10 @@ def els(x):
         out = []
         for y in x:
             if isinstance(y, dict):
-                out.append(str(y.get("citation_text") or y.get("raw") or y.get("title")
-                               or y.get("name") or y.get("name_model") or y.get("text") or ""))
+                # 2026-12-08: 实体类(数据集/软件/基金)的 gold 记的是**实体名**，不是原文证据串。
+                # 这里让 name_model 优先于 raw —— 度量对齐 gold 口径（WB ENTITY-LOCATE 结论一）。
+                out.append(str(y.get("citation_text") or y.get("title") or y.get("name")
+                               or y.get("name_model") or y.get("raw") or y.get("text") or ""))
             else:
                 out.append(str(y))
         return [s for s in out if s.strip()]

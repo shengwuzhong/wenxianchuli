@@ -1,0 +1,422 @@
+[01] 00102_jes_13_3_13_3_93                         数据集  A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Utsunomiya Local Meteorological Observatory (monthly preci 文本:是  p1/u0_0      pred:无
+[02] 00124_jsmermd_2016_0_2016_2A2-03a5             数据集  A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 内閣府 平成25年版障害者白書（下肢機能障害児童数 約七千人）                            文本:是  p4/u3_1      pred:无
+[03] 00182_vconf_2022_0_2022_108                    软件   A  G3/P2 命中eq=2 文本无=0 有未抽=0 多出=0
+    G Unity                                                      文本:是  p1/u0_1      pred:eq
+    G Cluster                                                    文本:是  p1/u0_1      pred:eq
+    G Cluster Creator Kit                                        文本:是  p1/u0_7      pred:b_in_a
+    P Cluster                                                    文本:是  p1/u0_1      gold:eq,b_in_a
+    P Unity                                                      文本:是  p1/u0_1      gold:eq
+[04] 00201_matertrans_53_7_53_M2012059              基金   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Utilization and Sequestration of CO2 by using Industrial M 文本:是  p4/u3_8      pred:无
+[05] 00206_bpb_25_8_25_8_970                        基金   A  G1/P1 命中eq=0 文本无=0 有未抽=1 多出=1
+    G Ministry of Education， Culture， Sports， Science and Techno 文本:是  p4/u3_3      pred:无
+    P respectively. This work was supported in part by grants fr 文本:是  p1/u0_5      gold:无
+[06] 00214_jjrt_66_11_66_11_1485                    基金   A  G1/P1 命中eq=0 文本无=0 有未抽=1 多出=1
+    G JST 戦略的創造研究推進事業さきがけ                                        文本:是  p6/u5_7      pred:无
+    P 科学技術振興機構さきがけ                                               文本:是  p1/u0_5      gold:无
+[07] 00228_sanjigen_12_0_12_181                     数据集  A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G フリーの顔座標データ [3]                                             文本:是  p1/u0_10     pred:无
+[08] 00228_sanjigen_12_0_12_181                     软件   A  G2/P1 命中eq=1 文本无=0 有未抽=1 多出=0
+    G c 言語                                                       文本:是  p3/u2_6      pred:无
+    G OpenGL                                                     文本:是  p3/u2_6      pred:eq
+    P OpenGL                                                     文本:是  p3/u2_6      gold:eq
+[09] 00492_circj_73_8_73_CJ-08-1146                 基金   A  G3/P1 命中eq=0 文本无=0 有未抽=2 多出=0
+    G Grant-in-Aid for Scientific Research (No. C20590829) from  文本:是  p5/u4_11     pred:a_in_b
+    G Japan Arteriosclerosis Prevention Fund                     文本:是  p5/u4_11     pred:无
+    G Smoking Research Foundation grant for Biom                 文本:是  p5/u4_11     pred:无
+    P a grant-in-aid for Scientific Research (No. C20590829) fro 文本:是  p5/u4_11     gold:a_in_b
+[10] 00506_jssep_31_0_31_183                        软件   A  G10/P9 命中eq=8 文本无=0 有未抽=0 多出=0
+    G Word                                                       文本:是  p1/u0_6      pred:eq
+    G Excel                                                      文本:是  p1/u0_8      pred:a_in_b
+    G PowerPoint                                                 文本:是  p1/u0_6      pred:eq
+    G ホームページ・ビルダー                                                文本:是  p1/u0_6      pred:eq
+    G 「地図を描く！」                                                   文本:是  p1/u0_4      pred:eq
+    G 地理情報分析支援システム (MANDARA)                                     文本:是  p2/u1_15     pred:b_in_a
+    G GoogleEarth                                                文本:是  p3/u2_3      pred:eq
+    G カシミール3D                                                    文本:是  p3/u2_13     pred:eq
+    G 「住所2KML for Excel」                                         文本:是  p3/u2_3      pred:eq
+    G Paint                                                      文本:是  p2/u1_10     pred:eq
+    P GoogleEarth                                                文本:是  p3/u2_3      gold:eq
+    P MANDARA                                                    文本:是  p1/u0_4      gold:b_in_a
+    P Paint                                                      文本:是  p2/u1_10     gold:eq
+    P PowerPoint                                                 文本:是  p1/u0_6      gold:eq
+    P Word                                                       文本:是  p1/u0_6      gold:eq
+    P カシミール 3D                                                   文本:是  p3/u2_13     gold:eq
+    P ホームページ・ビルダー                                                文本:是  p1/u0_6      gold:eq
+    P 住所 2 KML for Excel                                         文本:是  p3/u2_3      gold:a_in_b,eq
+    P 地図を描く!                                                     文本:是  p1/u0_4      gold:eq
+[11] 00528_ssi_4_1_4_1                              软件   A  G5/P3 命中eq=3 文本无=1 有未抽=1 多出=0
+    G z-Tree                                                     文本:是  p6/u5_14     pred:无
+    G R                                                          文本:否               pred:a_in_b
+    G lme4                                                       文本:是  p8/u7_6      pred:eq
+    G lmerTest                                                   文本:是  p8/u7_6      pred:eq
+    G ggplot2                                                    文本:是  p8/u7_6      pred:eq
+    P ggplot2                                                    文本:是  p8/u7_6      gold:eq
+    P lme4                                                       文本:是  p8/u7_6      gold:eq
+    P lmerTest                                                   文本:是  p8/u7_6      gold:a_in_b,eq
+[12] 00536_let_57_0_57_1                            数据集  A  G5/P6 命中eq=1 文本无=0 有未抽=1 多出=2
+    G proto-ANEW-JLE                                             文本:是  p1/u0_5      pred:b_in_a
+    G ANEW database                                              文本:是  p1/u0_5      pred:a_in_b
+    G MRC Psycholinguistic Database                              文本:是  p7/u6_3      pred:eq
+    G ARC Nonword Database                                       文本:是  p7/u6_4      pred:a_in_b
+    G The English Lexicon Project                                文本:是  p24/u23_1    pred:无
+    P ANEW database (Bradley & Lang， 1999; for L1)               文本:是  p1/u0_5      gold:a_in_b
+    P ARC Nonword Database (Rastle et al.， 2002)                 文本:是  p7/u6_4      gold:a_in_b
+    P BNC                                                        文本:是  p7/u6_4      gold:无
+    P MRC Psycholinguistic Database                              文本:是  p7/u6_3      gold:eq
+    P New Academic Word List (Browne， Culligan， & Phillips， 2013 文本:是  p22/u21_1    gold:无
+    P proto-AN                                                   文本:是  p1/u0_5      gold:b_in_a
+[13] 00536_let_57_0_57_1                            软件   A  G2/P2 命中eq=1 文本无=0 有未抽=1 多出=1
+    G SPSS Version 23                                            文本:是  p13/u12_2    pred:eq
+    G SuperLab 5.0                                               文本:是  p7/u6_4      pred:无
+    P DAVID                                                      文本:是  p10/u9_3     gold:无
+    P SPSS Version 23                                            文本:是  p13/u12_2    gold:eq
+[14] 00568_taiikushi_30_0_30_1                      数据集  A  G2/P3 命中eq=0 文本无=0 有未抽=1 多出=2
+    G 文部省年報 各年度版                                                 文本:是  p3/u2_11     pred:无
+    G 埼玉県統計書 各年度版                                                文本:是  p3/u2_13     pred:b_in_a
+    P 『文部省年報』、『官報』、『教員免許台帳抄』                                     文本:是  p2/u1_4      gold:无
+    P 日本教師教育学会編 日本教師教育学会年報                                       文本:是  p14/u13_11   gold:无
+    P 『埼玉県統計書』                                                   文本:是  p3/u2_5      gold:b_in_a
+[15] 00569_pjsai_JSAI03_0_JSAI03_0_115              基金   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 通信・放送機構の行う通信・放送研究成果展開事業に基づく委託研究                            文本:是  p2/u1_17     pred:无
+[16] 00574_jjpm_51_10_51_KJ00007475749              软件   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G STAT FLEX VER 5.0                                          文本:是  p2/u1_3      pred:无
+[17] 00805_jecho_5_4_5_4_93                         软件   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Origin 6.0j                                                文本:是  p2/u1_5      pred:无
+[18] 00826_jsaeronbun_45_6_45_20144785              软件   A  G3/P1 命中eq=1 文本无=0 有未抽=2 多出=0
+    G KIVA                                                       文本:是  p1/u0_8      pred:eq
+    G SENKIN                                                     文本:是  p2/u1_6      pred:无
+    G CHEMKIN2                                                   文本:是  p2/u1_6      pred:无
+    P KIVA                                                       文本:是  p1/u0_8      gold:eq
+[19] 00852_bpb_34_1_34_1_135                        软件   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Xcalibur (version 2.0.7 SP1)                               文本:是  p2/u1_12     pred:无
+[20] 00856_jscejhe_71_4_71_164                      软件   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G MIKE by DHI ver.2014 MIKE11                                文本:是  p5/u4_8      pred:无
+[21] 01201_sabo_76_4_76_3                           数据集  A  G3/P9 命中eq=0 文本无=1 有未抽=2 多出=7
+    G 20万分の1日本シームレス地質図                                           文本:是  p8/u7_8      pred:无
+    G 阿蘇火山地質図                                                    文本:是  p3/u2_8      pred:无
+    G K-NET・KiK-net 強震観測データ                                      文本:否               pred:b_in_a,b_in_a
+    P 気象庁                                                        文本:是  p3/u2_6      gold:无
+    P 10 mDEM                                                    文本:是  p3/u2_4      gold:无
+    P 1／25，000地形図の等高線データ                                         文本:是  p9/u8_12     gold:无
+    P K-NET                                                      文本:是  p3/u2_6      gold:b_in_a
+    P KiK-net                                                    文本:是  p3/u2_6      gold:b_in_a
+    P 崩壊ポリゴン                                                     文本:是  p3/u2_2      gold:无
+    P 最大加速度データ                                                   文本:是  p3/u2_5      gold:无
+    P 空中写真（オルソ画像）                                                文本:是  p3/u2_10     gold:无
+    P 航空レーザ測量結果（1 m メッシュ標高データ）                                   文本:是  p3/u2_4      gold:无
+[22] 01209_jjrt_74_10_74_2018_JSRT_74.10.1138       软件   A  G5/P4 命中eq=1 文本无=0 有未抽=4 多出=3
+    G DIGITS 4.0                                                 文本:是  p2/u1_3      pred:无
+    G CUDA 8.0                                                   文本:是  p2/u1_3      pred:无
+    G CuDNN                                                      文本:是  p2/u1_3      pred:无
+    G Caffe                                                      文本:是  p2/u1_3      pred:无
+    G Python                                                     文本:是  p2/u1_3      pred:eq
+    P Python                                                     文本:是  p2/u1_3      gold:eq
+    P AlexNet                                                    文本:是  p1/u0_14     gold:无
+    P GoogLeNet                                                  文本:是  p1/u0_14     gold:无
+    P LeNet                                                      文本:是  p1/u0_14     gold:无
+[23] 01212_ieejsmas_137_4_137_101                   软件   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G IntelliSuite                                               文本:是  p3/u2_5      pred:无
+[24] 01220_pscjspe_2022S_0_2022S_276                基金   A  G2/P1 命中eq=0 文本无=0 有未抽=0 多出=0
+    G JSPS 科研費 JP19H02154                                        文本:是  p2/u1_11     pred:a_in_b
+    G JP20H05886                                                 文本:是  p2/u1_11     pred:a_in_b
+    P JSPS 科研費 JP19H02154， JP20H05886                            文本:是  p2/u1_11     gold:a_in_b,a_in_b
+[25] 01233_worksrev_4_3_4_1                         数据集  A  G4/P3 命中eq=3 文本无=1 有未抽=0 多出=0
+    G 内閣府「外国人労働者の受け入れに関する世論調査」                                   文本:否               pred:无
+    G 外国人雇用に関する特別調査                                              文本:是  p2/u1_14     pred:eq
+    G ワーキングパーソン調査2008                                            文本:是  p2/u1_4      pred:eq
+    G 在日外国人の就業意識に関する調査                                           文本:是  p2/u1_5      pred:eq
+    P ワーキングパーソン調査2008                                            文本:是  p2/u1_4      gold:eq
+    P 在日外国人の就業意識に関する調査                                           文本:是  p2/u1_5      gold:eq
+    P 外国人雇用に関する特別調査                                              文本:是  p2/u1_14     gold:eq
+[26] 01245_ieejpes_132_2_132_2_163                  软件   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 潮流計算プログラム L 法                                              文本:是  p5/u4_6      pred:无
+[27] 01273_geosoc_115_8_115_8_423                   数据集  A  G1/P0 命中eq=0 文本无=1 有未抽=0 多出=0
+    G 国土地理院 1:25，000 地形図「Kotaki」「Echigohiraiwa」                  文本:否               pred:无
+[28] 01281_fms_56_1_56_1_1                          基金   A  G1/P1 命中eq=0 文本无=0 有未抽=1 多出=1
+    G This study was supported in part by a Grant-in-Aid for You 文本:是  p12/u11_8    pred:无
+    P Grant-in-Aid for Young Scientists B (No. 16790424) from th 文本:是  p14/u13_10   gold:无
+[29] 01291_swsj_63_1_63_1_29                        数据集  A  G1/P1 命中eq=0 文本无=0 有未抽=1 多出=1
+    G Digital data from the Japan Coast Guard（海上保安庁水路部提供の海底地形デジタ 文本:是  p2/u1_3      pred:无
+    P 海底地形図                                                      文本:是  p8/u7_5      gold:无
+[30] 01510_jaibs_14_2_14_1                          数据集  A  G2/P3 命中eq=1 文本无=0 有未抽=1 多出=2
+    G Eora と UNCTAD の付加価値貿易のデータ                                  文本:是  p14/u13_3    pred:无
+    G 我が国企業の海外事業活動基本調査                                           文本:是  p13/u12_9    pred:eq
+    P Eora（オーストラリア）                                              文本:是  p5/u4_1      gold:无
+    P UNCTAD（国連貿易開発会議）が作成した付加価値貿易のデータ（www.worldmrio.com）         文本:是  p5/u4_1      gold:无
+    P 我が国企業の海外事業活動基本調査                                           文本:是  p13/u12_9    gold:eq
+[31] 01532_jin_125_0_125_KJ00007563162              数据集  A  G2/P1 命中eq=0 文本无=1 有未抽=1 多出=1
+    G Nakayoshi と Kuchibue データベース                                文本:是  p6/u5_15     pred:无
+    G 朝日新聞 1993 年版・日本経済新聞 2002 年版（tri-gram 表作成用）                 文本:否               pred:无
+    P 「認識用船名データベース」                                              文本:是  p1/u0_12     gold:无
+[32] 01584_jmsj_88_5_88_5_799                       数据集  A  G4/P4 命中eq=2 文本无=0 有未抽=1 多出=1
+    G JRA-25/JCDAS                                               文本:是  p2/u1_9      pred:eq
+    G Besttrack data（Regional Specialized Meteorological Center， 文本:是  p1/u0_7      pred:b_in_a
+    G Sea Surface Temperature (SST) analyses（Ishii et al. 2005）  文本:是  p2/u1_9      pred:eq
+    G MOVE/MRI.COM                                               文本:是  p2/u1_6      pred:无
+    P Besttrack data                                             文本:是  p1/u0_7      gold:b_in_a
+    P JRA-25/JCDAS                                               文本:是  p2/u1_9      gold:eq
+    P Japan Climate Data Assimilation System (JCDAS)             文本:是  p2/u1_6      gold:无
+    P Sea Surface Temperature (SST) analyses (Ishii et al. 2005) 文本:是  p2/u1_9      gold:eq
+[33] 01597_koron_64_7_64_7_471                      基金   A  G2/P2 命中eq=0 文本无=0 有未抽=1 多出=1
+    G 文部科学省知的クラスター創成事業「北九州ヒューマンテクノクラスター」                         文本:是  p3/u2_2      pred:无
+    G 平成18年度科学研究費補助金(若手研究(B)，課題番号18750194)                       文本:是  p3/u2_2      pred:b_in_a
+    P 2006B1024                                                  文本:是  p3/u2_2      gold:无
+    P 18750194                                                   文本:是  p3/u2_2      gold:b_in_a
+[34] 01716_sanyor_21_0_21_KJ00009782639             软件   A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G SPSS 16.0 for Windows                                      文本:是  p5/u4_7      pred:无
+[35] 01827_jschn_33_0_33_33_106                     基金   A  G1/P2 命中eq=0 文本无=0 有未抽=1 多出=2
+    G 北海道医療大学看護福祉学部学会の研究助成                                       文本:是  p7/u6_5      pred:无
+    P ⑥子育て支援事業である（厚生労働省，2017）                                    文本:是  p1/u0_10     gold:无
+    P 利用者支援事業実施要綱（内閣府，2022）                                      文本:是  p2/u1_8      gold:无
+[36] 01859_jrps_4_1_4_57                            数据集  A  G2/P2 命中eq=1 文本无=1 有未抽=0 多出=1
+    G 多面的機能支払交付金 実施状況報告（令和元年度）                                   文本:是  p1/u0_2      pred:eq
+    G 各都道府県作成の多面的機能支払交付金報告書 2019年データ（約2万活動組織）                    文本:否               pred:无
+    P 多面的機能支払交付金 実施状況報告（令和元年度）                                   文本:是  p1/u0_2      gold:eq
+    P 多面的機能支払交付金報告書の 2019 年のデータ                                  文本:是  p1/u0_2      gold:无
+[37] 02115_jieenermix_100_1_100_62                  数据集  A  G2/P0 命中eq=0 文本无=0 有未抽=2 多出=0
+    G E-Stat 木材統計調査 木材需給報告書（農林水産省）                               文本:是  p5/u4_8      pred:无
+    G 資源エネルギー庁 B表 市町村別認定・導入量                                     文本:是  p5/u4_5      pred:无
+[38] 02145_amjsphcs_19_0_19_316_2                   软件   A  G1/P2 命中eq=0 文本无=0 有未抽=1 多出=2
+    G 病床予約システム（レジメン登録機能・集計／検索機能を組み込んだ院内構築システム）                   文本:是  p1/u0_4      pred:无
+    P SPSS                                                       文本:是  p1/u0_3      gold:无
+    P ファイルメーカー                                                   文本:是  p1/u0_7      gold:无
+[39] 02163_jsmemag_105_1005_105_KJ00001449328       数据集  A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 日本産業機械工業会の統計                                               文本:是  p1/u0_20     pred:无
+[40] 02180_johokanri_45_11_45_11_798                数据集  A  G3/P2 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 香港センサス統計局                                                  文本:是  p2/u1_14     pred:b_in_a
+    G 総務省「平成14年度情報通信白書」                                          文本:是  p2/u1_12     pred:b_in_a
+    G 香港電訊管理局                                                    文本:是  p1/u0_10     pred:无
+    P 「平成14年度情報通信白書」                                             文本:是  p2/u1_12     gold:b_in_a
+    P 香港センサス                                                     文本:是  p2/u1_14     gold:b_in_a
+[41] 02191_jcersjsuppl_112_0_112_0_S477             数据集  A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G JCPDS 26-1479 (1995)                                       文本:是  p4/u3_7      pred:无
+[42] 02192_jamt_73_3_73_23-108                      数据集  A  G5/P2 命中eq=1 文本无=0 有未抽=4 多出=1
+    G Human T-lymphotropic virus 1， complete genome (accession N 文本:是  p3/u2_12     pred:eq
+    G NP_955618                                                  文本:是  p6/u5_6      pred:无
+    G NP_955617                                                  文本:是  p6/u5_6      pred:无
+    G NP_057865                                                  文本:是  p6/u5_6      pred:无
+    G NP_955621                                                  文本:是  p6/u5_6      pred:无
+    P NCBI                                                       文本:是  p3/u2_12     gold:无
+    P Human T-lymphotropic virus 1， complete genome (accession N 文本:是  p3/u2_12     gold:eq
+[43] 02193_jibs2001_70_2_70_2_105                   数据集  A  G7/P1 命中eq=0 文本无=0 有未抽=7 多出=1
+    G AB050439                                                   文本:是  p2/u1_17     pred:无
+    G L41641                                                     文本:是  p3/u2_13     pred:无
+    G X76568                                                     文本:是  p5/u4_7      pred:无
+    G X00129                                                     文本:是  p5/u4_7      pred:无
+    G U15656                                                     文本:是  p5/u4_7      pred:无
+    G X64714                                                     文本:是  p5/u4_8      pred:无
+    G J02611                                                     文本:是  p5/u4_8      pred:无
+    P DDBJ/GenBank/EMBL sequence data banks                      文本:是  p2/u1_17     gold:无
+[44] 02193_jibs2001_70_2_70_2_105                   基金   A  G2/P1 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Ministry of Education， Science， Sports and Culture of Japa 文本:是  p6/u5_20     pred:无
+    G Research for the Future Program of the Japan Society for t 文本:是  p2/u1_7      pred:b_in_a
+    P 99L01203                                                   文本:是  p6/u5_20     gold:b_in_a
+[45] 02236_dmj_44_5_44_2025-028                     基金   A  G2/P1 命中eq=0 文本无=0 有未抽=1 多出=0
+    G JSPS KAKENHI (ID No. 23K09266 and Kao Crescent award to E. 文本:是  p7/u6_12     pred:b_in_a
+    G JSPS Cooperative Research Program of “NJRC Mater. & Dev.”  文本:是  p7/u6_12     pred:无
+    P 23K09266                                                   文本:是  p7/u6_12     gold:b_in_a
+[46] 02242_jbr_28_1_28_29                           软件   A  G2/P1 命中eq=0 文本无=0 有未抽=1 多出=0
+    G MATLAB® 7.0                                                文本:是  p6/u5_7      pred:b_in_a
+    G LabView™                                                   文本:是  p6/u5_11     pred:无
+    P MATLAB                                                     文本:是  p6/u5_7      gold:b_in_a
+[47] 02329_analsci_30_2_30_257                      基金   A  G3/P1 命中eq=0 文本无=0 有未抽=3 多出=1
+    G National Natural Science Foundation of China (No. 21276217 文本:是  p6/u5_5      pred:无
+    G Hunan Provincial Natural Science Foundation of China (13JJ 文本:是  p6/u5_5      pred:无
+    G Scientific and Technological Plan Project of Hunan Provinc 文本:是  p6/u5_5      pred:无
+    P 12C0393                                                    文本:是  p6/u5_5      gold:无
+[48] 02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02      数据集  A  G2/P1 命中eq=1 文本无=0 有未抽=1 多出=0
+    G COCO データセット                                                文本:是  p3/u2_13     pred:eq
+    G 唐津魚市場で撮影した魚画像データ（1308 枚，5 種）                               文本:是  p3/u2_5      pred:无
+    P COCO データセット                                                文本:是  p3/u2_13     gold:eq
+[49] 10                                             数据集  A  G3/P1 命中eq=0 文本无=0 有未抽=3 多出=1
+    G 農林業センサス                                                    文本:是  p9/u8_0      pred:无
+    G 農業構造動態調査報告書                                                文本:是  p9/u8_0      pred:无
+    G 就業構造基本調査                                                   文本:是  p9/u8_0      pred:无
+    P 総務省統計局 2004a， 2004b                                        文本:是  p8/u7_5      gold:无
+[50] 2025_1                                         数据集  A  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 国土地理院基盤地図情報数値標高モデル（10 mメッシュ・5 mメッシュ）                       文本:是  p2/u1_3      pred:无
+[51] 2025_1                                         软件   A  G2/P1 命中eq=1 文本无=0 有未抽=1 多出=0
+    G QGIS                                                       文本:是  p2/u1_3      pred:无
+    G SPW Ver. 2                                                 文本:是  p4/u3_11     pred:eq
+    P SPW Ver. 2                                                 文本:是  p4/u3_11     gold:eq
+[52] 29_0_29_91                                     数据集  A  G3/P2 命中eq=2 文本无=0 有未抽=1 多出=0
+    G 水文水質データベース                                                 文本:是  p1/u0_5      pred:eq
+    G ダム諸量データベース                                                 文本:是  p1/u0_5      pred:eq
+    G 国土交通省が開示した堆砂データ                                            文本:是  p1/u0_5      pred:无
+    P 水文水質データベース                                                 文本:是  p1/u0_5      gold:eq
+    P ダム諸量データベース                                                 文本:是  p1/u0_5      gold:eq
+[53] 29_0_29_91                                     基金   A  G2/P2 命中eq=0 文本无=0 有未抽=0 多出=1
+    G 河川環境財団研究助成                                                 文本:是  p1/u0_5      pred:a_in_b
+    G 文部科学省気候変動適応技術社会実装プログラム(SI-CAT)                             文本:是  p1/u0_5      pred:a_in_b
+    P Cfa                                                        文本:是  p1/u0_5      gold:无
+    P 河川環境財団研究助成と文部科学省気候変動適応技術社会実装プログラム(SI-CAT)                  文本:是  p1/u0_5      gold:a_in_b,a_in_b
+[54] 59_3-4_59_79                                   数据集  A  G3/P5 命中eq=1 文本无=0 有未抽=1 多出=3
+    G 国土数値情報（流域メッシュデータ・河川データ）                                    文本:是  p22/u21_2    pred:b_in_a
+    G 大阪湾一斉調査データ                                                 文本:是  p4/u3_6      pred:eq
+    G 公共用水域水質測定結果                                                文本:是  p22/u21_2    pred:无
+    P 国土数値情報（国土交通省，2009）                                         文本:是  p3/u2_7      gold:无
+    P 大阪湾一斉調査データ                                                 文本:是  p4/u3_6      gold:eq
+    P 大阪湾再生水質一斉調査                                                文本:是  p2/u1_3      gold:无
+    P 河川ラインデータ                                                   文本:是  p3/u2_7      gold:无
+    P 流域メッシュデータ                                                  文本:是  p3/u2_7      gold:b_in_a
+[55] 59_3-4_59_79                                   软件   A  G1/P0 命中eq=0 文本无=1 有未抽=0 多出=0
+    G R                                                          文本:否               pred:无
+[56] 00256_taesj_7_4_7_J07.054                      数据集  B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 熱力学データベース MALT for Windows                                 文本:是  p8/u7_13     pred:无
+[57] 00256_taesj_7_4_7_J07.054                      基金   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 電源開発促進対策特別会計法に基づく文部科学省からの委託事業「超臨界CO₂ガスタービン発電高速炉の技術開発」（東京工業 文本:是  p10/u9_9     pred:无
+[58] 00310_jsaisigtwo_2021_FIN-027_2021_87          软件   B  G5/P4 命中eq=5 文本无=0 有未抽=0 多出=0
+    G Python                                                     文本:是  p4/u3_1      pred:eq
+    G Scikit-learn                                               文本:是  p4/u3_1      pred:eq
+    G xgboost                                                    文本:是  p1/u0_6      pred:eq
+    G XGBoost                                                    文本:是  p1/u0_6      pred:eq
+    G Optuna                                                     文本:是  p4/u3_1      pred:eq
+    P Python                                                     文本:是  p4/u3_1      gold:eq
+    P Scikit-learn                                               文本:是  p4/u3_1      gold:eq
+    P Optuna                                                     文本:是  p4/u3_1      gold:eq
+    P XGBoost                                                    文本:是  p1/u0_6      gold:eq,eq
+[59] 00328_aija_66_540_66_KJ00004226029             数据集  B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 標準気象データ（東京）                                                文本:是  p4/u3_13     pred:无
+[60] 00334_jelectroph_51_3-4_51_3-4_21              基金   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Long-Term Research Project in TMIG                         文本:是  p5/u4_11     pred:无
+[61] 00345_sangyoeisei_55_1_55_B12009               数据集  B  G2/P0 命中eq=0 文本无=1 有未抽=1 多出=0
+    G 公益財団法人東京都予防医学協会 定期健康診断データベース                               文本:是  p1/u0_5      pred:无
+    G 厚生労働省 定期健康診断結果報告                                           文本:否               pred:无
+[62] 00383_jjws_90_6_90_415                         基金   B  G2/P1 命中eq=0 文本无=0 有未抽=2 多出=1
+    G SIP（戦略的イノベーション創造プログラム）「溶接部性能保証のためのシミュレーション技術の開発」           文本:是  p4/u3_5      pred:无
+    G ImPACT（革新的研究開発推進プログラム）「ユビキタス・パワーレーザーによる安全・安心・長寿社会の実現」      文本:是  p4/u3_5      pred:无
+    P 発電技術検査協会がとりまとめる国プロ「全自動溶接システム信頼性実証試験(FAW)」                  文本:是  p2/u1_3      gold:无
+[63] 00419_jshwr_17_0_17_0_42                       数据集  B  G1/P1 命中eq=0 文本无=0 有未抽=1 多出=1
+    G NTTレゾナント社のgooリサーチ                                          文本:是  p1/u0_8      pred:无
+    P 気象庁                                                        文本:是  p1/u0_5      gold:无
+[64] 00419_jshwr_17_0_17_0_42                       基金   B  G3/P2 命中eq=1 文本无=0 有未抽=0 多出=0
+    G 平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代 文本:是  p2/u1_8      pred:eq
+    G 平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司)    文本:是  p2/u1_8      pred:a_in_b
+    G 平成15年度科学研究費補助金「災害情報による認知・学習機能と避難行動に関する基礎研究」(研究代表者・今村文彦)    文本:是  p2/u1_8      pred:a_in_b
+    P 平成14年度京都大学防災研究所特定共同研究「都市域における氾濫災害危険度評価法の研究開発」(代表者 高山知司)， 平 文本:是  p2/u1_8      gold:a_in_b,a_in_b
+    P 平成15年度科学研究費補助金「インターネット時代の豪雨防災情報・防災教育による効果の定量的評価に関する研究」(研究代 文本:是  p2/u1_8      gold:eq
+[65] 00629_ajps_9_4_9_317                           数据集  B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 社会医療診療行為別調査                                                文本:是  p9/u8_3      pred:无
+[66] 00660_asafas_20_2_20_195                       数据集  B  G3/P7 命中eq=0 文本无=0 有未抽=1 多出=5
+    G 1983 年センサス                                                 文本:是  p2/u1_4      pred:a_in_b
+    G 2014年センサス                                                  文本:是  p8/u7_4      pred:无
+    G 英領期の人口センサス                                                 文本:是  p9/u8_6      pred:b_in_a
+    P 1983 年センサスの調査結果                                            文本:是  p2/u1_4      gold:a_in_b
+    P 人口センサス                                                     文本:是  p9/u8_6      gold:b_in_a
+    P 英領期センサス1901                                                文本:是  p12/u11_1    gold:无
+    P 1904年12州センサス                                               文本:是  p19/u18_2    gold:无
+    P タイ国センサス                                                    文本:是  p19/u18_2    gold:无
+    P 国勢調査                                                       文本:是  p24/u23_3    gold:无
+    P Open Myanmar Initiative 作成の候補者データ                          文本:是  p28/u27_3    gold:无
+[67] 00697_biophysico_16_0_16_68                    数据集  B  G6/P3 命中eq=3 文本无=0 有未抽=2 多出=0
+    G ENSEMBL                                                    文本:是  p2/u1_3      pred:无
+    G UniProt                                                    文本:是  p2/u1_13     pred:eq
+    G gnomAD                                                     文本:是  p2/u1_3      pred:无
+    G ClinVar                                                    文本:是  p2/u1_3      pred:eq
+    G PDB                                                        文本:是  p2/u1_3      pred:eq
+    G PDBj                                                       文本:是  p2/u1_3      pred:b_in_a
+    P PDB                                                        文本:是  p2/u1_3      gold:eq,b_in_a
+    P ClinVar                                                    文本:是  p2/u1_3      gold:eq
+    P UniProt                                                    文本:是  p2/u1_13     gold:eq
+[68] 00697_biophysico_16_0_16_68                    基金   B  G2/P1 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Basis for Supporting Innovative Drug Discovery and Life Sc 文本:是  p11/u10_6    pred:b_in_a
+    G Tokyo Interdisciplinary Life Science Co                    文本:是  p11/u10_6    pred:无
+    P JP18am0101065                                              文本:是  p11/u10_6    gold:b_in_a
+[69] 00734_jsmefed_2015_0_2015__GS15-1_             软件   B  G2/P1 命中eq=0 文本无=0 有未抽=1 多出=0
+    G ANSYS Fluent 13.0                                          文本:是  p1/u0_4      pred:b_in_a
+    G ICEM 13.0                                                  文本:是  p1/u0_9      pred:无
+    P ANSYS                                                      文本:是  p1/u0_4      gold:b_in_a
+[70] 00777_reccej_62_2_62_19                        数据集  B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 東京都福祉サービス第三者評価における利用者調査結果（とうきょう福祉ナビゲーション）                  文本:是  p3/u2_6      pred:无
+[71] 00903_jspfsm_66_5_66_386                       软件   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G SPSS21.0                                                   文本:是  p2/u1_9      pred:无
+[72] 00930_ijoms_19_2_19_71                         数据集  B  G3/P0 命中eq=0 文本无=0 有未抽=3 多出=0
+    G Statistical Data on Nursing Service in Japan 2018          文本:是  p1/u0_4      pred:无
+    G Statistical Data on Oral Health in Japan 2018              文本:是  p1/u0_4      pred:无
+    G Report on Public Health Administration and Services of Min 文本:是  p10/u9_2     pred:无
+[73] 00958_aquaticanimals_2024_0_2024_AA2024-35     基金   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 大阪医科薬科大学医学研究支援センター共同研究プロジェクト研究費                            文本:是  p1/u0_5      pred:无
+[74] 00998_livestocktechnology_2021_794-Jul._2021_2 数据集  B  G2/P3 命中eq=0 文本无=2 有未抽=0 多出=1
+    G 家畜改良事業団 牛群検定記録（2013年～2015年）                                文本:否               pred:无
+    G 農林水産省 農業経営統計調査 畜産物生産費統計（2013年～2015年）                       文本:否               pred:b_in_a,b_in_a
+    P 農業経営統計調査                                                   文本:是  p1/u0_8      gold:b_in_a
+    P 牛群検定日乳量記録(12，760，786件)                                     文本:是  p1/u0_8      gold:无
+    P 畜産物生産費統計                                                   文本:是  p1/u0_8      gold:b_in_a
+[75] 00998_livestocktechnology_2021_794-Jul._2021_2 基金   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 農林水産省委託プロジェクト研究「家畜の生涯生産性向上のための育種手法の開発」                     文本:是  p6/u5_2      pred:无
+[76] 01045_cookeryscience_43_2_43_57                基金   B  G1/P1 命中eq=0 文本无=1 有未抽=0 多出=1
+    G みりん製造企業・化工でんぷん製造企業からの受託研究費                                 文本:否               pred:无
+    P 1882                                                       文本:是  p7/u6_2      gold:无
+[77] 01049_ckg_19_1_19_169                          数据集  B  G3/P2 命中eq=1 文本无=0 有未抽=1 多出=0
+    G 平成28年版小田原市統計要覧                                             文本:是  p3/u2_2      pred:eq
+    G 近代的果樹園経営の指標(2016)                                          文本:是  p4/u3_14     pred:a_in_b
+    G 広島県果樹農業振興計画                                                文本:是  p5/u4_3      pred:无
+    P 平成28年版小田原市統計要覧                                             文本:是  p3/u2_2      gold:eq
+    P 神奈川県の近代的果樹園経営の指標(2016)                                     文本:是  p4/u3_14     gold:a_in_b
+[78] 01061_johokanri_55_10_55_705                   数据集  B  G3/P0 命中eq=0 文本无=2 有未抽=1 多出=0
+    G Webページアーカイブ（1999年以降、200億ページ以上）                             文本:否               pred:无
+    G Twitter・ブログのクロールデータ                                        文本:否               pred:无
+    G 地球環境に関するデータベース（約10ペタバイト）                                   文本:是  p5/u4_7      pred:无
+[79] 01076_cigjsrt_30_2_30_KJ00004784337            数据集  B  G2/P1 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 標準ディジタル画像データベース（胸部腫瘤陰影像および非腫瘤陰影像）                          文本:是  p1/u0_1      pred:b_in_a
+    G マンモグラフィ典型症例画像データベース                                        文本:是  p1/u0_8      pred:无
+    P 標準ディジタル画像データベース                                            文本:是  p1/u0_1      gold:b_in_a
+[80] 01096_johokanri_45_9_45_9_613                  数据集  B  G2/P2 命中eq=0 文本无=1 有未抽=1 多出=2
+    G S·F·X KnowledgeBase                                        文本:否               pred:无
+    G CrossRef MDDB                                              文本:是  p1/u0_3      pred:无
+    P NCBI                                                       文本:是  p3/u2_16     gold:无
+    P 利用統計データ                                                    文本:是  p7/u6_7      gold:无
+[81] 01096_johokanri_45_9_45_9_613                  软件   B  G3/P0 命中eq=0 文本无=0 有未抽=3 多出=0
+    G S・F・X                                                      文本:是  p1/u0_1      pred:无
+    G OpenURL Generator                                          文本:是  p3/u2_12     pred:无
+    G LinkFinderPlus                                             文本:是  p7/u6_8      pred:无
+[82] 01110_apg_69_2_69_201722                       基金   B  G2/P1 命中eq=0 文本无=0 有未抽=0 多出=0
+    G the Asahi Glass Foundation (to HT)                         文本:是  p2/u1_6      pred:a_in_b
+    G JSPS KAKENHI (grant no. 17H05016 to KS)                    文本:是  p2/u1_6      pred:a_in_b
+    P the Asahi Glass Foundation (to HT) and by the JSPS KAKENHI 文本:是  p2/u1_6      gold:a_in_b,a_in_b
+[83] 01113_jnms_80_1_80_25                          软件   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G SPSS Version 14.0                                          文本:是  p4/u3_5      pred:无
+[84] 01150_stijournal_20_1_20_65                    数据集  B  G2/P0 命中eq=0 文本无=1 有未抽=1 多出=0
+    G Instagram投稿写真データ（清水寺・伊勢神宮・御殿場アウトレット・日光東照宮の4スポット）           文本:是  p1/u0_1      pred:无
+    G 4観光スポットの公式サイト掲載写真・説明文                                      文本:否               pred:无
+[85] 01150_stijournal_20_1_20_65                    软件   B  G4/P4 命中eq=3 文本无=0 有未抽=0 多出=1
+    G AugNet                                                     文本:是  p4/u3_6      pred:eq
+    G MeCab                                                      文本:是  p6/u5_5      pred:a_in_b
+    G mecab-ipadic-NEologd                                       文本:是  p6/u5_5      pred:eq
+    G Word2Vec                                                   文本:是  p4/u3_8      pred:eq
+    P AugNet                                                     文本:是  p4/u3_6      gold:eq
+    P NaiveBayes                                                 文本:是  p4/u3_13     gold:无
+    P Word2Vec                                                   文本:是  p4/u3_8      gold:eq
+    P mecab-ipadic-NEologd                                       文本:是  p6/u5_5      gold:a_in_b,eq
+[86] 01162_ikakikaigaku_75_10_75_KJ00003953671      软件   B  G2/P1 命中eq=1 文本无=0 有未抽=1 多出=0
+    G Oracle9i                                                   文本:是  p1/u0_7      pred:eq
+    G ASP.net                                                    文本:是  p1/u0_7      pred:无
+    P Oracle9i                                                   文本:是  p1/u0_7      gold:eq
+[87] 01345_jjasnaoe_12_0_12_0_43                    基金   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 本研究は2009年に国土交通省から「船舶からのCO2削減技術開発支援事業」の補助対象事業として選定を受け，日本財団の 文本:是  p8/u7_12     pred:无
+[88] 01384_shasetaikai_2017.2_0_2017.2_197          数据集  B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G KGデータベース                                                   文本:是  p1/u0_9      pred:无
+[89] 01433_jsdt_55_10_55_581                        数据集  B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 日本透析医学会の統計調査                                               文本:是  p2/u1_3      pred:无
+[90] 01433_jsdt_55_10_55_581                        基金   B  G1/P1 命中eq=0 文本无=0 有未抽=1 多出=1
+    G 本調査は，アッヴィ合同会社の研究助成金提供により実施した．                              文本:是  p6/u5_11     pred:无
+    P 科学研究費補助金 肝炎等克服政策研究事業「肝炎ウイルス感染状況と感染後の長期経過に関する研究」総括研究報告書     文本:是  p7/u6_3      gold:无
+[91] 01979_tak_46_4_46_KJ00005709359                数据集  B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G IKONOS パンシャープン画像                                           文本:是  p5/u4_3      pred:无
+[92] 01979_tak_46_4_46_KJ00005709359                软件   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G Definiens（旧称 eCognition）                                   文本:是  p1/u0_6      pred:无
+[93] 02046_jans_40_0_40_40529                       基金   B  G1/P3 命中eq=0 文本无=0 有未抽=1 多出=3
+    G 公益社団法人JR西日本あんしん社会財団の平成 年度研究助成                              文本:是  p8/u7_3      pred:无
+    P 厚生労働省                                                      文本:是  p2/u1_3      gold:无
+    P 総務省（2018）                                                  文本:是  p7/u6_2      gold:无
+    P 科学研究費補助金（厚生労働科学特別研究事業）                                     文本:是  p8/u7_10     gold:无
+[94] 02064_jjspm_65_10_65_629                       基金   B  G3/P1 命中eq=0 文本无=0 有未抽=1 多出=0
+    G 産総研コンソーシアム共同研究「ナノクリスタルセラミックス」                              文本:是  p5/u4_7      pred:无
+    G JST先端的低炭素化技術開発事業（ALCA）                                     文本:是  p5/u4_7      pred:a_in_b
+    G 研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機能化と製造プロセス革新」              文本:是  p5/u4_7      pred:a_in_b
+    P JST先端的低炭素化技術開発事業（ALCA）および研究成果最適展開支援プログラム（A-STEP）「セラミックスの高機 文本:是  p5/u4_7      gold:a_in_b,a_in_b
+[95] 02561_bbb_70_7_70_50562                        基金   B  G1/P0 命中eq=0 文本无=0 有未抽=1 多出=0
+    G research project for utilizing advanced technologies in ag 文本:是  p1/u0_3      pred:无
