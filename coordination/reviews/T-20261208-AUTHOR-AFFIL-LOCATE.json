@@ -1,0 +1,22 @@
+{
+ "checks": {
+  "block_uid_filled": "51/51",
+  "cause_column": true,
+  "per_doc_evidence": "review.txt 逐篇附原文块（gold/pred/miss/extra + 块文本）",
+  "rows": 51,
+  "scope_match": true
+ },
+ "date": "2026-12-08",
+ "evidence": "author_affil_rule_targets.csv 51 行全部填 block_uid/page/offending/note/cause；review.txt 71KB 逐篇给原文块。抽查 00006/00010 的定位与原文一致：00006 是「羽田野 健，菊池 拓男Takeshi…」以全角逗号连接两人；00010 是 OCR 把姓名逐字用空格拆开「藤 田 哲 也 (法 政 大 学）」。",
+ "follow_up": [
+  "作者：全角逗号/顿号连接的 CJK 姓名要切（00006 型，16 篇漏切里主要形态）",
+  "作者：逐字空格的 CJK 姓名要先合并再判（00010 型）",
+  "机构：职称/学位/邮编后缀切除与多机构按上标拆分（WB 已给 offending 片段）",
+  "front 阶段单独重跑无法复现存量的作者值（存量含官方回填），改动只能在整链或后处理验证"
+ ],
+ "must_fix": [],
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "task": "T-20261208-AUTHOR-AFFIL-LOCATE",
+ "verdict": "approve"
+}

@@ -33,7 +33,7 @@
  "notes": "输入 coordination/eval/tasks_inputs/author_affil_rule_targets.csv（已从 WB 自己的 40+40 分类里筛出 fix=规则 的行）。Integrator 据此改 metapy/front.py；WB 不改代码。规则: 只推 agent/workbuddy/<task> 分支, 禁止直推 main; 交付带 review json。",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "claimed",
+ "status": "done",
  "title": "作者/机构「可规则修」子集逐篇定位单",
- "updated_at": "2026-12-08T08:52:33+08:00"
+ "updated_at": "2026-12-08T08:58:29+08:00"
 }
