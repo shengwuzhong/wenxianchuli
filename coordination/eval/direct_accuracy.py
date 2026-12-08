@@ -219,6 +219,10 @@ def main():
                 st["present"] += 1
                 gvals = d.get(gfield)
                 pvals = val(m, pfield) if m else None
+                # 2026-12-08: 摘要有语种双字段(abstract / abstract_en)，gold 只记「该文档有没有摘要」。
+                # abstract 空时回退 abstract_en：英文摘要的文档不再被判成缺摘要（WB ABS 归因口径）。
+                if cls == "摘要" and m and not els(pvals):
+                    pvals = val(m, "abstract_en")
                 if cls == "引文句":
                     gn, gy = cite_marks(gvals)
                     pn, py = cite_marks(pvals)
