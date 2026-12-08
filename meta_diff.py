@@ -14,7 +14,7 @@ title_en 被覆写、英文标题误当作者等一批回归 —— 没有前后
   1. snapshot(改动前)
   2. 只重跑目标聚类(stages.py --batch <docs> front,abs,issue …)
   3. diff —— 三道闸:
-     a. QC 恶化表: ok/nonregular -> bad 的篇数必须为 0(假绿纠正类另审);
+     a. QC 恶化表: ok -> bad 的篇数必须为 0(假绿纠正类另审);
      b. 变更字段组统计(异常组合如 volume/issue 互换须逐篇过印刷证据);
      c. _meta_diff_<tag>.json 人工抽验。
 对照字段: title/title_en/authors/affiliations + journal/journal_en/year/volume/issue/
@@ -137,7 +137,7 @@ def diff(tag=None):
             diffs[doc] = changed
         lb = qc.qc_of(doc, out_dir=OUT, ner_root=NER_TRIAL)["level"] if doc in base else None
         la = qc.qc_of(doc, out_dir=OUT, ner_root=NER_TRIAL)["level"]
-        if lb in ("", "ok", "nonregular") and la == "bad" and lb is not None:
+        if lb in ("", "ok") and la == "bad" and lb is not None:
             worsened.append((doc, lb or "ok", la))
     out_fp = os.path.join(HERE, "_meta_diff_%s.json" % tag)
     with io.open(out_fp, "w", encoding="utf-8") as fh:

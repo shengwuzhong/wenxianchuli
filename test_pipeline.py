@@ -3279,6 +3279,24 @@ class NonRegularArticleATest(unittest.TestCase):
                                     {"ok": True})
             self.assertIn(u"类型", note)
 
+    def test_integrity_flags_missing_channel(self):
+        """A2c: 已有渠道目录但缺一路(如 paddle) → 缺渠道, 进 warn。"""
+        import qc
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = pathlib.Path(tmp, "paper")
+            (dd / "raw" / "mineru").mkdir(parents=True)
+            (dd / "unified").mkdir()
+            (dd / "unified" / "page_0.json").write_text("{}", encoding="utf-8")
+            (dd / "unified" / "_unified_summary.json").write_text(
+                json.dumps({"pages": 1}), encoding="utf-8")
+            (dd / "metadata.json").write_text(json.dumps({"document_type": "article"}),
+                                              encoding="utf-8")
+            with mock.patch("pipeline.channel_status", return_value={"missing": ["paddle"]}):
+                integ = qc.integrity_of("paper", str(dd), {})
+            self.assertFalse(integ["ok"])
+            self.assertTrue(any(u"缺渠道" in x for x in integ["reasons"]))
+
     def test_doc_class_from_document_type(self):
         """A2: 类型优先取 metadata.document_type; article 才做書評/巻頭言兜底。"""
         import qc

@@ -665,6 +665,16 @@ def integrity_of(doc, dd, meta=None, run_state=None):
         reasons.append(u"summary 页数不一致(%d/%d)" % (pc["summary"], pc["unified"]))
     if not channels and not pc["unified"]:
         reasons.append(u"无 OCR 渠道产物")
+    elif channels:
+        # 2026-12-08 A2c: 部分渠道缺失(启用但没拿到) → 缺渠道。只对「已有渠道目录」的
+        # 文档判断, 避免 raw/ 被清理的老产物被误报。
+        try:
+            import pipeline
+            _miss = (pipeline.channel_status(dd) or {}).get("missing") or []
+            if _miss:
+                reasons.append(u"缺渠道:%s" % "/".join(_miss))
+        except Exception:
+            pass
     stages = {}
     entity_ok = None
     if isinstance(run_state, dict):
