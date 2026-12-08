@@ -1,0 +1,41 @@
+{
+ "acceptance": [
+  "对 entity_rule_targets.csv 每行填 block_uid/page/offending（原文里的实际表述）/expect_fix",
+  "按错因分类：值截断 / 多值粘连 / 命中错误行 / 语种混用 / 应判无(源缺失) / 其它",
+  "给出结论：每类应改 metapy/entity.py 的哪一段",
+  "标注哪些是「gold 本身有问题」（查无实据）"
+ ],
+ "allow_frozen": [],
+ "allowed_files": [
+  "coordination/eval/tasks_inputs/entity_rule_targets.csv",
+  "coordination/tasks/T-20261208-ENTITY-LOCATE/",
+  "coordination/reviews/T-20261208-ENTITY-LOCATE.json"
+ ],
+ "base_commit": "280b918",
+ "branch": "agent/workbuddy/T-20261208-ENTITY-LOCATE",
+ "created_at": "2026-12-08T09:49:13+08:00",
+ "depends_on": [],
+ "forbidden": [
+  "metapy/m3.py",
+  "unify.py",
+  "channels.local.json",
+  "out/",
+  "uploads/",
+  "inbox/",
+  "metapy/front.py",
+  "metapy/issue.py",
+  "metapy/common.py",
+  "metapy/refs.py",
+  "metapy/cspan.py",
+  "metapy/abs.py",
+  "metapy/entity.py"
+ ],
+ "handoff_to": "deepseek",
+ "id": "T-20261208-ENTITY-LOCATE",
+ "notes": "输入 coordination/eval/tasks_inputs/entity_rule_targets.csv（数据集/基金/软件 三类值错，来自 gold 实测）。Integrator 据此改 metapy/entity.py；WB 不改代码。规则: 只推 agent/workbuddy/<task>, 禁止直推 main; 交付带 review json。",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "claimed",
+ "title": "数据集/基金/软件 值错逐篇定位单",
+ "updated_at": "2026-12-08T09:49:13+08:00"
+}
