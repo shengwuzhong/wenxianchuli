@@ -3215,6 +3215,70 @@ class NonRegularArticleATest(unittest.TestCase):
                     "abstract": qc.PRESENT, "keywords": qc.PRESENT}
             self.assertTrue(qc._non_regular_article(str(dd), meta, pres))
 
+    def test_integrity_flags_page_mismatch(self):
+        """A2b: unified 2 页 / 渲染 1 页 → 完整性闸门给出页数不一致。"""
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = pathlib.Path(tmp, "paper")
+            (dd / "unified").mkdir(parents=True)
+            (dd / "pages").mkdir()
+            for p in range(2):
+                (dd / "unified" / ("page_%d.json" % p)).write_text("{}", encoding="utf-8")
+            (dd / "unified" / "_unified_summary.json").write_text(
+                json.dumps({"pages": 2}), encoding="utf-8")
+            (dd / "pages" / "page_0.jpg").write_bytes(b"x")
+            integ = qc.integrity_of("paper", str(dd), {})
+            self.assertFalse(integ["ok"])
+            self.assertTrue(any(u"页数不一致" in x for x in integ["reasons"]))
+
+    def test_integrity_single_page_ok(self):
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = pathlib.Path(tmp, "paper")
+            (dd / "unified").mkdir(parents=True)
+            (dd / "unified" / "page_0.json").write_text("{}", encoding="utf-8")
+            (dd / "unified" / "_unified_summary.json").write_text(
+                json.dumps({"pages": 1}), encoding="utf-8")
+            (dd / "metadata.json").write_text(json.dumps({"document_type": "article"}),
+                                              encoding="utf-8")
+            integ = qc.integrity_of("paper", str(dd), {})
+            self.assertTrue(integ["single_page"])
+            self.assertTrue(integ["ok"])
+
+    def test_qc_of_warns_on_incomplete(self):
+        """A2b: 完整性不达标 → level=warn（不硬判 bad）。"""
+        import qc
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = pathlib.Path(tmp, "paper")
+            (dd / "unified").mkdir(parents=True)
+            (dd / "pages").mkdir()
+            for p in range(2):
+                (dd / "unified" / ("page_%d.json" % p)).write_text("{}", encoding="utf-8")
+            (dd / "unified" / "_unified_summary.json").write_text(
+                json.dumps({"pages": 2}), encoding="utf-8")
+            (dd / "pages" / "page_0.jpg").write_bytes(b"x")
+            (dd / "metadata.json").write_text(json.dumps({"document_type": "article"}),
+                                              encoding="utf-8")
+            pres = {k: qc.PRESENT for k, _zh in qc.QC_REQUIRED}
+            with mock.patch.object(qc, "presence_of", return_value=pres):
+                r = qc._qc_of("paper", tmp, ner_root=tmp)
+            self.assertEqual(r["level"], "warn")
+            self.assertIn(u"未完成", r["label"])
+
+    def test_auto_note_mentions_doc_class(self):
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = pathlib.Path(tmp, "paper")
+            dd.mkdir()
+            (dd / "metadata.json").write_text(json.dumps(
+                {"document_type": "multi_abstract", "authors": [{"name": "x"}]}),
+                encoding="utf-8")
+            pres = {k: qc.ABSENT for k, _zh in qc.QC_REQUIRED}
+            note = qc._auto_note_of({"document_type": "multi_abstract"}, pres, "multi_abstract",
+                                    {"ok": True})
+            self.assertIn(u"类型", note)
+
     def test_doc_class_from_document_type(self):
         """A2: 类型优先取 metadata.document_type; article 才做書評/巻頭言兜底。"""
         import qc
@@ -3229,6 +3293,10 @@ class NonRegularArticleATest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             dd = pathlib.Path(tmp, "paper")
             dd.mkdir()
+            (dd / "unified").mkdir()
+            (dd / "unified" / "page_0.json").write_text("{}", encoding="utf-8")
+            (dd / "unified" / "_unified_summary.json").write_text(
+                json.dumps({"pages": 1}), encoding="utf-8")
             (dd / "metadata.json").write_text(json.dumps(
                 {"document_type": "toc", "authors": [{"name": "x"}]}), encoding="utf-8")
             pres = {k: qc.PRESENT for k, _zh in qc.QC_REQUIRED}
@@ -3247,6 +3315,10 @@ class NonRegularArticleATest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             dd = pathlib.Path(tmp, "paper")
             dd.mkdir()
+            (dd / "unified").mkdir()
+            (dd / "unified" / "page_0.json").write_text("{}", encoding="utf-8")
+            (dd / "unified" / "_unified_summary.json").write_text(
+                json.dumps({"pages": 1}), encoding="utf-8")
             (dd / "metadata.json").write_text(json.dumps(
                 {"document_type": "article", "authors": [{"name": "x"}]}), encoding="utf-8")
             pres = {k: qc.PRESENT for k, _zh in qc.QC_REQUIRED}

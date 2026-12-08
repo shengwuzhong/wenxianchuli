@@ -1146,7 +1146,9 @@ class App(tk.Tk):
                 self._qc_queue.put((generation, None, None))
                 return
             state = (self.docs.get(doc) or {}).get("state")
-            qr = qc_of(doc, out_dir=self.workspace.out, ner_root=self.workspace.ner_root) \
+            _last_run = (self.hist.get(doc) or [None])[-1]
+            qr = qc_of(doc, out_dir=self.workspace.out, ner_root=self.workspace.ner_root,
+                       run_state=_last_run) \
                 if state != "未跑" else {"label": "-", "level": "", "issues": []}
             self._qc_queue.put((generation, doc, qr))
         self._qc_queue.put((generation, None, None))

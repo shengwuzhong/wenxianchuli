@@ -579,13 +579,15 @@ def presence_of(doc, dd, meta=None, ner_root=None, lang=None):
     return st
 
 
-def qc_of(doc, out_dir=None, ner_root=None):
+def qc_of(doc, out_dir=None, ner_root=None, run_state=None):
     """质检: 必抽项是否齐全。返回 issues/level/label，并附仅用于展示的 language。
 
     外挂一层: 卷/期若判成 ABSENT/UNKNOWN, 把**结构反证**一起带出来(volissue_evidence),
     否则「原文献无」只是程序自己的断言, 没法复核。
+
+    run_state: gui_runs.jsonl 的最后一条记录(可选), 用于完整性闸门判阶段失败。
     """
-    res = _qc_of(doc, out_dir, ner_root)
+    res = _qc_of(doc, out_dir, ner_root, run_state)
     try:
         pres = (res or {}).get("presence") or {}
         if pres.get("volume") in (ABSENT, UNKNOWN) or pres.get("issue") in (ABSENT, UNKNOWN):
@@ -613,6 +615,128 @@ def _field_value(x):
     return x.get("value") if isinstance(x, dict) else x
 
 
+# ---- 完整性闸门 + 自动说明(2026-12-08 A2b, 移植自 c8fb875:240-278/470-544) ----
+_PROC_NAME = re.compile(
+    u"予稿集|要旨集|概要集|抄録集|講演集|講演論文集|学術大会|大会誌|年会|討論会|"
+    u"シンポジウム|Proceedings of|Meeting Abstracts", re.I)
+_MAIN_ENTITY = (("affiliations", u"机构"), ("funding", u"基金"),
+                ("software", u"软件"), ("datasets", u"数据集"))
+
+
+def _is_proc_name(v):
+    return bool(str(v or "").strip() and _PROC_NAME.search(str(v)))
+
+
+def _page_counts(dd):
+    """unified/渲染/summary 三路页数。缺 pages 目录不算错。"""
+    udir = os.path.join(dd, "unified")
+    unified = summary = 0
+    if os.path.isdir(udir):
+        unified = len([f for f in os.listdir(udir) if re.match(r"page_\d+\.json$", f)])
+        try:
+            with io.open(os.path.join(udir, "_unified_summary.json"), encoding="utf-8") as fh:
+                summary = int(json.load(fh).get("pages") or 0)
+        except Exception:
+            summary = 0
+    pdir = os.path.join(dd, "pages")
+    rendered = 0
+    if os.path.isdir(pdir):
+        rendered = len([f for f in os.listdir(pdir)
+                        if re.match(r"page_\d+\.(?:jpg|jpeg|png)$", f, re.I)])
+    return {"unified": unified, "rendered": rendered, "summary": summary}
+
+
+def _channels_present(dd):
+    raw = os.path.join(dd, "raw")
+    return [ch for ch in ("mineru", "dots", "paddle")
+            if os.path.isdir(os.path.join(raw, ch)) or os.path.isdir(os.path.join(raw, ch + "_api"))]
+
+
+def integrity_of(doc, dd, meta=None, run_state=None):
+    """完整性闸门: 页数/渠道/阶段。只拦「明显没处理完」, 不因单页或单渠道误伤。"""
+    pc = _page_counts(dd)
+    channels = _channels_present(dd)
+    reasons = []
+    if not os.path.isfile(os.path.join(dd, "metadata.json")):
+        reasons.append(u"无 metadata.json")
+    if pc["unified"] and pc["rendered"] and pc["unified"] != pc["rendered"]:
+        reasons.append(u"页数不一致(%d/%d)" % (pc["unified"], pc["rendered"]))
+    if pc["unified"] and pc["summary"] and pc["summary"] != pc["unified"]:
+        reasons.append(u"summary 页数不一致(%d/%d)" % (pc["summary"], pc["unified"]))
+    if not channels and not pc["unified"]:
+        reasons.append(u"无 OCR 渠道产物")
+    stages = {}
+    entity_ok = None
+    if isinstance(run_state, dict):
+        stages = run_state.get("stages") or {}
+        for k in ("refs", "frefs", "cspan", "front", "abs", "issue"):
+            if stages.get(k) == "fail":
+                reasons.append(u"阶段失败:%s" % k)
+        if run_state.get("missing_channels") and not channels:
+            reasons.append(u"缺渠道")
+        if "entity" in stages:
+            entity_ok = (stages.get("entity") == "ok")
+    return {"ok": not reasons, "reasons": reasons, "pages": pc, "channels": channels,
+            "stages": stages,
+            "single_page": pc["unified"] == 1 and pc["rendered"] in (0, 1),
+            "entity_ok": entity_ok}
+
+
+def main_entity_present(pres):
+    return any((pres or {}).get(k) == PRESENT for k, _zh in _MAIN_ENTITY)
+
+
+def _auto_note_of(meta, pres, doc_class, integrity):
+    """自动说明: 只描述 类型/absent/unknown/未完成, 不写 metadata.json。"""
+    m = meta or {}
+    pres = pres or {}
+    integ = integrity or {}
+    bits = []
+    if doc_class and doc_class != "article":
+        bits.append(u"◇ 类型：%s（非期刊论文）" % _DOC_CLASS_ZH.get(doc_class, doc_class))
+    if integ and not integ.get("ok"):
+        why = "、".join(integ.get("reasons") or []) or u"处理未完成"
+        bits.append(u"⚠ 未完成：%s" % why)
+    absent = [zh for k, zh in _MAIN_ENTITY if pres.get(k) == ABSENT]
+    if absent:
+        bits.append(u"○ 原文未见：%s" % "、".join(absent))
+    if doc_class and doc_class != "article":
+        if pres.get("references") == ABSENT:
+            bits.append(u"○ 原文未见：参考文献")
+        if pres.get("volume") == ABSENT and pres.get("issue") == ABSENT:
+            bits.append(u"○ 原文未见：卷/期")
+    _flags = set(m.get("quality_flags") or [])
+    proc = ("journal_proceedings" in _flags) or _is_proc_name(_journal_value(m))
+    if proc:
+        if pres.get("journal") == ABSENT:
+            bits.append(u"○ 原文未见：期刊（講演概要集）")
+        if pres.get("volume") == ABSENT and pres.get("issue") == ABSENT \
+                and u"○ 原文未见：卷/期" not in bits:
+            bits.append(u"○ 原文未见：卷/期（講演概要集）")
+    if pres.get("abstract") == ABSENT and str(_field_value(m.get("abstract_en")) or "").strip():
+        bits.append(u"○ 原文仅英文摘要")
+    if pres.get("keywords") == ABSENT and (m.get("keywords_en") or []):
+        bits.append(u"○ 原文仅英文关键词")
+    if integ.get("single_page"):
+        present = [zh for k, zh in _MAIN_ENTITY if pres.get(k) == PRESENT]
+        if present:
+            bits.append(u"○ 单页文献；主要实体：%s" % "、".join(present))
+            if (pres.get("journal") == ABSENT
+                    or (pres.get("volume") == ABSENT and pres.get("issue") == ABSENT)
+                    or pres.get("year") == UNKNOWN or pres.get("pages") == UNKNOWN):
+                bits.append(u"○ 单页文献；书目信息原文未见/未检测")
+        elif integ.get("entity_ok") is False:
+            bits.append(u"? 单页未见主要实体")
+        elif integ.get("entity_ok") is None:
+            bits.append(u"? 单页实体未检测")
+    out, seen = [], set()
+    for b in bits:
+        if b not in seen:
+            seen.add(b)
+            out.append(b)
+    return u"；".join(out)
+
+
 def doc_class_of(doc, dd, meta, scan=None):
     """文献类型: 优先 metadata.document_type(抽取层已判), 再补書評/巻頭言两类版面。"""
     dt = str((meta or {}).get("document_type") or "article")
@@ -627,14 +751,15 @@ def doc_class_of(doc, dd, meta, scan=None):
     return "article"
 
 
-def _qc_of(doc, out_dir=None, ner_root=None):
-    """质检: 必抽项是否齐全。返回 issues/level/label + doc_class/type_special。
+def _qc_of(doc, out_dir=None, ner_root=None, run_state=None):
+    """质检: 必抽项是否齐全。返回 issues/level/label + doc_class/type_special/auto_note。
 
     out_dir / ner_root 可覆盖(归档预览时传 archive/<doc>/out 之类);
     缺省走工作区, 与 GUI 表格里那一列同一份实现。
 
     2026-12-08 A2: 类型与级别分离 —— level ∈ {"", warn, bad, novol};
     类型见 doc_class/type_special, 不再有 nonregular 级别。
+    A2b: 增加完整性闸门(integrity_of)与自动说明(auto_note)。
     """
     out_dir = out_dir or OUT
     ner_root = ner_root or NER_ROOT
@@ -657,6 +782,9 @@ def _qc_of(doc, out_dir=None, ner_root=None):
 
     scan = _doc_scan(doc, dd)
     doc_class = doc_class_of(doc, dd, m, scan)
+    integrity = integrity_of(doc, dd, m, run_state)
+    if integrity.get("entity_ok") is None and ner_lite_file(doc, ner_root):
+        integrity["entity_ok"] = True
 
     # 2026-11-26: 判定改由 presence 三态驱动 —— ABSENT(原文无)不再算缺项,
     # MISSING(未抽到)才是缺项。旧口径的"非空即过"与若干逐项豁免都收进 presence_of。
@@ -668,7 +796,14 @@ def _qc_of(doc, out_dir=None, ner_root=None):
             label = u"%s · %s" % (label, _DOC_CLASS_ZH.get(doc_class, doc_class))
         return {"issues": list(issues or []), "level": level, "presence": pres,
                 "label": label, "language": lang,
-                "doc_class": doc_class, "type_special": doc_class != "article"}
+                "doc_class": doc_class, "type_special": doc_class != "article",
+                "integrity": integrity,
+                "auto_note": _auto_note_of(m, pres, doc_class, integrity)}
+
+    # 完整性闸门: 页数/渠道/阶段明显没处理完 → 待定, 不硬判 bad(A2b)
+    if not integrity.get("ok"):
+        return pack("warn", u"? 未完成（%s）" % (
+            "、".join(integrity.get("reasons") or [u"处理未完成"])))
     # 书评没有论文摘要/关键词: 只在首页明确印出书籍四要素时结构性豁免。
     if _book_review(dd):
         for zh in ("关键词", "摘要"):
@@ -685,6 +820,10 @@ def _qc_of(doc, out_dir=None, ner_root=None):
         unk = [k for k in ("funding", "software", "datasets") if pres.get(k) == UNKNOWN]
         if unk:
             return pack("warn", u"? 待定 %d 类实体未检测" % len(unk))
+        # A2b 单页闸门: 实体阶段确认跑过且四类全无 → 待定, 不直接判通过
+        if integrity.get("single_page") and not main_entity_present(pres) \
+                and integrity.get("entity_ok") is True:
+            return pack("warn", u"? 单页未见主要实体")
         return pack("", u"\u2714")
     # A2: 类型不参与级别。非论文版面(講演概要/目次/書評/巻頭言…)的 doc_class/type_special
     # 已随返回值给出; 缺项该 bad 就 bad, 不再用 nonregular 洗白。
