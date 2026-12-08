@@ -1,95 +1,181 @@
 {
- "base": 3677,
- "corpus_total": 3846,
+ "base": 3309,
+ "corpus_total": 4209,
+ "english": {
+  "docs": 706,
+  "fields": {
+   "abstract": {
+    "backfill_excluded": 0,
+    "nonempty": 673,
+    "traceable": 673
+   },
+   "affiliations": {
+    "backfill_excluded": 0,
+    "nonempty": 638,
+    "traceable": 634
+   },
+   "authors": {
+    "backfill_excluded": 0,
+    "nonempty": 666,
+    "traceable": 665
+   },
+   "body": {
+    "backfill_excluded": 0,
+    "nonempty": 705,
+    "traceable": 705
+   },
+   "citation_spans": {
+    "backfill_excluded": 0,
+    "nonempty": 580,
+    "traceable": 579
+   },
+   "datasets": {
+    "backfill_excluded": 0,
+    "nonempty": 57,
+    "traceable": 57
+   },
+   "funding": {
+    "backfill_excluded": 0,
+    "nonempty": 209,
+    "traceable": 209
+   },
+   "issue": {
+    "backfill_excluded": 0,
+    "nonempty": 525,
+    "traceable": 515
+   },
+   "journal": {
+    "backfill_excluded": 89,
+    "nonempty": 541,
+    "traceable": 541
+   },
+   "keywords": {
+    "backfill_excluded": 0,
+    "nonempty": 508,
+    "traceable": 508
+   },
+   "pages": {
+    "backfill_excluded": 0,
+    "nonempty": 654,
+    "traceable": 467
+   },
+   "references": {
+    "backfill_excluded": 0,
+    "nonempty": 566,
+    "traceable": 566
+   },
+   "software": {
+    "backfill_excluded": 0,
+    "nonempty": 153,
+    "traceable": 153
+   },
+   "title": {
+    "backfill_excluded": 0,
+    "nonempty": 702,
+    "traceable": 692
+   },
+   "volume": {
+    "backfill_excluded": 0,
+    "nonempty": 595,
+    "traceable": 571
+   },
+   "year": {
+    "backfill_excluded": 0,
+    "nonempty": 644,
+    "traceable": 644
+   }
+  }
+ },
  "excluded": {
-  "announcement": 2,
-  "cover": 6,
-  "magazine": 5,
-  "multi_abstract": 126,
+  "announcement": 3,
+  "cover": 10,
+  "english": 706,
+  "magazine": 4,
+  "multi_abstract": 143,
   "program": 11,
-  "toc": 19
+  "toc": 23
  },
  "fields": {
   "abstract": {
    "backfill_excluded": 0,
-   "nonempty": 1779,
-   "traceable": 1779
+   "nonempty": 1386,
+   "traceable": 1386
   },
   "affiliations": {
    "backfill_excluded": 0,
-   "nonempty": 2878,
-   "traceable": 2862
+   "nonempty": 2942,
+   "traceable": 2868
   },
   "authors": {
    "backfill_excluded": 0,
-   "nonempty": 2975,
-   "traceable": 2969
+   "nonempty": 2979,
+   "traceable": 2971
   },
   "body": {
    "backfill_excluded": 0,
-   "nonempty": 3642,
-   "traceable": 3638
+   "nonempty": 3268,
+   "traceable": 3263
   },
   "citation_spans": {
    "backfill_excluded": 0,
-   "nonempty": 2140,
-   "traceable": 2138
+   "nonempty": 1966,
+   "traceable": 1965
   },
   "datasets": {
    "backfill_excluded": 0,
-   "nonempty": 317,
-   "traceable": 317
+   "nonempty": 305,
+   "traceable": 305
   },
   "funding": {
    "backfill_excluded": 0,
-   "nonempty": 644,
-   "traceable": 644
+   "nonempty": 497,
+   "traceable": 497
   },
   "issue": {
    "backfill_excluded": 0,
-   "nonempty": 1824,
-   "traceable": 1824
+   "nonempty": 2108,
+   "traceable": 2078
   },
   "journal": {
-   "backfill_excluded": 381,
-   "nonempty": 2353,
-   "traceable": 2353
+   "backfill_excluded": 332,
+   "nonempty": 2121,
+   "traceable": 2121
   },
   "keywords": {
    "backfill_excluded": 0,
-   "nonempty": 1904,
-   "traceable": 1904
+   "nonempty": 1550,
+   "traceable": 1550
   },
   "pages": {
    "backfill_excluded": 0,
-   "nonempty": 3341,
-   "traceable": 1753
+   "nonempty": 2997,
+   "traceable": 1432
   },
   "references": {
    "backfill_excluded": 0,
-   "nonempty": 2159,
-   "traceable": 2159
+   "nonempty": 2024,
+   "traceable": 2024
   },
   "software": {
    "backfill_excluded": 0,
-   "nonempty": 434,
-   "traceable": 434
+   "nonempty": 338,
+   "traceable": 338
   },
   "title": {
    "backfill_excluded": 0,
-   "nonempty": 3642,
-   "traceable": 3517
+   "nonempty": 3276,
+   "traceable": 3143
   },
   "volume": {
    "backfill_excluded": 0,
-   "nonempty": 1908,
-   "traceable": 1908
+   "nonempty": 2323,
+   "traceable": 2093
   },
   "year": {
    "backfill_excluded": 0,
-   "nonempty": 2703,
-   "traceable": 2637
+   "nonempty": 2743,
+   "traceable": 2670
   }
  },
- "note": "分母=base（16 类共用）；准确率需原文事实标注，全库仅 295 篇有标注，故本表给直取抽到率与可回溯率"
+ "note": "分母=base(日文等非英文 article)；英文文献单列在 english.fields，不进日文分母。准确率需原文事实标注，全库仅 295 篇有标注，故本表给直取抽到率与可回溯率"
 }

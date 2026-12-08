@@ -28,6 +28,8 @@ import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, ROOT)
+import qc  # noqa: E402  (语种档: 英文文献单列, 不进日文分母)
 
 # 类：中文名 → (gold 字段, pred 字段, 是否列表, 是否正文)
 CLASSES = [
@@ -212,6 +214,7 @@ def main():
             for k, *_ in CLASSES}
     used = 0
     missing_pred = []
+    english_excluded = []
     cache = {}
 
     for d in docs:
@@ -223,6 +226,13 @@ def main():
         if m is None:
             missing_pred.append(doc)
             continue
+        # 2026-12-08 A3: 纯英文文献单列, 不进日文准确率分母
+        try:
+            if qc.language_of(doc, dd) == u"英文":
+                english_excluded.append(doc)
+                continue
+        except Exception:
+            pass
         used += 1
         cache[(zone, doc)] = dd
 
@@ -382,6 +392,7 @@ def main():
         "gold": os.path.basename(a.gold),
         "annotated_docs": len(docs),
         "docs_used": used,
+        "english_excluded": english_excluded,
         "excluded_missing_metadata": _excluded,
         "docs_without_pred": missing_pred[:20],
         "classes": rows,
@@ -402,7 +413,8 @@ def main():
         return "-" if x is None else "%.1f%%" % (100.0 * x)
 
     lines = [u"# 16 类实体评估报告（日文语料）", u"",
-             u"- gold: `%s`（标注 %d 篇，参与评估 **%d** 篇）" % (report["gold"], len(docs), used),
+             u"- gold: `%s`（标注 %d 篇，参与评估 **%d** 篇；英文单列 %d 篇未计入）" % (
+                 report["gold"], len(docs), used, len(english_excluded)),
              u"- 口径：存在性（文档级）+ 值级（折叠后比较）；absent_in_source/unknown 不入召回分母",
              u"", u"## 逐类结果", u"",
              u"| 类别 | gold正例 | pred正例 | TP | FP | FN | Precision | Recall | F1 | 值级严格 | 值级宽松F1 | 归因(规则/OCR/部分) |",

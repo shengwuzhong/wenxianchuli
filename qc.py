@@ -687,11 +687,13 @@ def _qc_of(doc, out_dir=None, ner_root=None, run_state=None):
         except Exception:
             return {"issues": ["metadata.json 解析失败"], "level": "bad",
                     "label": "\u2718 产物损坏", "language": lang,
-                    "doc_class": "unknown", "type_special": False}
+                    "doc_class": "unknown", "type_special": False,
+                    "lang_class": lang, "is_english": lang == u"英文"}
     else:
         return {"issues": ["无 metadata.json"], "level": "bad",
                 "label": "\u2718 无元数据", "language": lang,
-                "doc_class": "unknown", "type_special": False}
+                "doc_class": "unknown", "type_special": False,
+                "lang_class": lang, "is_english": lang == u"英文"}
 
     scan = _doc_scan(doc, dd)
     doc_class = doc_class_of(doc, dd, m, scan)
@@ -710,6 +712,9 @@ def _qc_of(doc, out_dir=None, ner_root=None, run_state=None):
         return {"issues": list(issues or []), "level": level, "presence": pres,
                 "label": label, "language": lang,
                 "doc_class": doc_class, "type_special": doc_class != "article",
+                # 2026-12-08 A3: 语种单独一档(不并入 doc_class)。英文文献在统计上单列,
+                # 不进日文准确率分母。
+                "lang_class": lang, "is_english": lang == u"英文",
                 "integrity": integrity,
                 "auto_note": _auto_note_of(m, pres, doc_class, integrity)}
 

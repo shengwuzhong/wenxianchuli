@@ -11,10 +11,13 @@
 import io
 import json
 import os
-import unicodedata
 import re
+import sys
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, ROOT)
+import qc  # noqa: E402  (语种档: 英文文献单列, 不进日文分母)
 ROOTS = {"A": os.path.join(ROOT, "out"), "B": os.path.join(ROOT, "zones", "zone_b", "out")}
 FIELDS = ["title", "authors", "affiliations", "journal", "year", "volume", "issue",
           "pages", "keywords", "abstract", "body", "citation_spans", "references",
@@ -77,6 +80,7 @@ def main():
     total = 0
     excluded = {}
     base_docs = []
+    english_docs = []
     for zone, r in ROOTS.items():
         if not os.path.isdir(r):
             continue
@@ -93,27 +97,44 @@ def main():
             if dt != "article":
                 excluded[dt] = excluded.get(dt, 0) + 1
                 continue
+            try:
+                lang = qc.language_of(d, os.path.dirname(fp))
+            except Exception:
+                lang = u"未知"
+            if lang == u"英文":
+                # 2026-12-08 A3: 纯英文文献单列, 不进日文准确率分母
+                excluded["english"] = excluded.get("english", 0) + 1
+                english_docs.append((zone, d, os.path.dirname(fp), m))
+                continue
             base_docs.append((zone, d, os.path.dirname(fp), m))
 
+    def scan(docs):
+        st = {f: {"nonempty": 0, "traceable": 0, "backfill_excluded": 0} for f in FIELDS}
+        for zone, d, dd, m in docs:
+            ft = fold(doc_text(dd))
+            for f in FIELDS:
+                pv = val(m, f)
+                if not els(pv):
+                    continue
+                tr = any(hit(ft, x) >= 0.6 for x in els(pv)[:3])
+                if f == "journal" and not tr:
+                    st[f]["backfill_excluded"] += 1
+                    continue
+                st[f]["nonempty"] += 1
+                if tr:
+                    st[f]["traceable"] += 1
+        return st
+
     base = len(base_docs)
-    stat = {f: {"nonempty": 0, "traceable": 0, "backfill_excluded": 0} for f in FIELDS}
-    for zone, d, dd, m in base_docs:
-        ft = fold(doc_text(dd))
-        for f in FIELDS:
-            pv = val(m, f)
-            if not els(pv):
-                continue
-            tr = any(hit(ft, x) >= 0.6 for x in els(pv)[:3])
-            if f == "journal" and not tr:
-                stat[f]["backfill_excluded"] += 1
-                continue
-            stat[f]["nonempty"] += 1
-            if tr:
-                stat[f]["traceable"] += 1
+    stat = scan(base_docs)
+    en_stat = scan(english_docs)
 
     out = {"corpus_total": total, "excluded": excluded, "base": base,
            "fields": stat,
-           "note": "分母=base（16 类共用）；准确率需原文事实标注，全库仅 295 篇有标注，故本表给直取抽到率与可回溯率"}
+           "english": {"docs": len(english_docs), "fields": en_stat},
+           "note": "分母=base(日文等非英文 article)；英文文献单列在 english.fields，"
+                   "不进日文分母。准确率需原文事实标注，全库仅 295 篇有标注，"
+                   "故本表给直取抽到率与可回溯率"}
     p = os.path.join(ROOT, "coordination", "eval", "corpus_direct_coverage.json")
     with io.open(p, "w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=True)
@@ -125,6 +146,14 @@ def main():
         s = stat[f]
         print("%-16s %6d %6d %7.1f%% %7.1f%%" % (
             f, s["nonempty"], base, 100.0 * s["nonempty"] / base, 100.0 * s["traceable"] / base))
+    if english_docs:
+        print("\n[英文文献单列] docs=%d（不进上面分母）" % len(english_docs))
+        n = len(english_docs)
+        print("%-16s %6s %6s %8s %8s" % ("字段", "直取非空", "分母", "抽到率", "可回溯率"))
+        for f in FIELDS:
+            s = en_stat[f]
+            print("%-16s %6d %6d %7.1f%% %7.1f%%" % (
+                f, s["nonempty"], n, 100.0 * s["nonempty"] / n, 100.0 * s["traceable"] / n))
     print("written:", p)
 
 

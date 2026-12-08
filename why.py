@@ -134,6 +134,8 @@ def show_doc(doc, root, ws_name):
         print("   文献类型: %s（类型独立于红绿, 2026-12-08 A2）" % r.get("doc_class"))
     if r.get("auto_note"):
         print("   自动说明: %s" % r.get("auto_note"))
+    if r.get("is_english"):
+        print("   语种档: 英文文献（统计上单列, 不进日文分母）")
     print("   语言=%s  (红绿只认这一处, 下面任何说法都不覆盖它)" % r.get("language", "?"))
 
     # 权威 2: 字段来源
