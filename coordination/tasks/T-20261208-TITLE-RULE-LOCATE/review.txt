@@ -1,0 +1,765 @@
+========================================================================================================
+[01] 00046_nisshoshi_105_4_105_4_494 A | class=栏目标题或会议企划行 sim=0.533
+  G: 自己免疫性膵炎の免疫異常
+  P: 今月のテーマ●自己免疫性膵炎の新展開
+  pages=8
+  >> GOLD 命中: p1/u0_2/Section-header ; p7/u6_4/Text
+  >> PRED 命中: p1/u0_1/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     日消誌 2008: 105: 494-501
+    u0_1    Section-header  今月のテーマ●自己免疫性膵炎の新展開
+    u0_2    Section-header  自己免疫性膵炎の免疫異常
+    u0_3    Text            川 茂 幸 $ ^{1} $
+    u0_4    Text            要旨：自己免疫性膵炎は高齢者・男性に好発し膵癌，胆道癌との鑑別が臨床的に重要である．血清 IgG4 上昇と多彩な膵外病変の合併が特徴的で，発症に免疫異常が想定される．IgG4 は診断ならびに活動性の指標として有用であるが，病因的意義は不明である．本疾患発症には複数の遺伝要因が関与すると考えられるが，
+    u0_5    Section-header  はじめに
+    u0_6    Text            常が共通して存在する均一な疾患であることが示された．2002年，同じく Hamano ら6)により病変局所に IgG4 陽性形質細胞の著明な浸潤を認めることが報告され，病理診断の有用な指標として認識されるようになった．以後も，本疾患に関するレビューや報告が本邦を中心に発表されてきた7)~13)．20
+    u0_7    Text            自己免疫性肺炎の主要な研究報告は本邦から世界に発信されてきた。1978年，Nakanoら $ ^{1} $により，本疾患ステロイド治療例が「シューグレン症候群にともなう腹部腫瘤例」として世界で初めて報告された。1991年，Kawaguchi $ ^{2} $により腫臓に著明なリンパ球形質細胞浸濕，線
+    u0_8    Footnote        1) 信州大学健康安全センター Immunological aspects of autoimmune pancreatitis Shigeyuki KAWA $ ^{1)} $
+    u0_9    Footnote        1) Center for Health, Safety and Environmental Management, Shinshu University
+    u0_10   Page-number     （16）
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     平成20年 4 月
+    u1_1    Page-number     495
+    u1_2    Table           <table><thead><tr><th></th><th>Cut-off<br>mg/dl</th><th>感度</th><th>中央値<br>(範囲)</th><th>n</th><th>特異度<br>(v.s. 薫癌)</th><th>n</th></tr></thead><tbody><t
+    u1_3    Table           <table><thead><tr><th></th><th>感度<br>sensitivity<br>(自己免疫性膵炎 100 例)</th><th>特異度<br>specificity<br>(v.s. 薫癌 80 例)</th><th>正診率<br>accuracy<br>(v.s. 薫癌)<
+========================================================================================================
+[02] 00057_jjca1963_43_2_43_2_AP3 A | class=占位或非题名行（机构/单位/作者/元数据/乱码） sim=0.208
+  G: 新潟県中越地震災害状況図（10月28日）
+  P: 国土地理院（東京） V0.2 2004.10.24 編成
+  pages=1
+  >> GOLD 命中: p1/u0_10/Section-header
+  >> PRED 命中: p1/u0_1/Page-footer
+  --- page 1 (in_ref=False) ---
+    u0_1    Page-footer     国土地理院（東京） V0.2 2004.10.24 編成
+    u0_0    Picture         
+    u0_2    Text            平成14年（2004年）新潟県中越地震二件発生地域を発生域に含めた発生地域の使用、利活化等を含む二件の調査を進めるに至るもので、また一 piece 地域については、国地震回答（平成16年10月24日-26日）の結果と similarly している。なお、天台の発生域は、10月28日新潟県中越地震に含
+    u0_3    Text            ■ 天文台の測定 data ×
+    u0_4    Text            ■ 件数・水域 ■ 件数・主要地域
+    u0_5    Text            ○ 使用した発生地（国土地理院調査の1/10,000発生地（2004.10.24 編成））
+    u0_6    Text            兩八の橋部の1/12,500発生地（2004.10.24 編成）
+    u0_7    Text            国土地理院調査の1/10,000発生地（2004.10.24 編成）
+    u0_8    Text            ※ 11月1日に合併した発生地については、旧合併地名で表記している。
+    u0_9    Section-header  凡例
+    u0_10   Section-header  新潟県中越地震災害状況図(10月28日)
+    u0_11   Text            ■ 道路・主要地域 ！！
+========================================================================================================
+[03] 00063_jsapmeeting_2015.2_0_2015.2_2972 A | class=英文题名替代日文题名 sim=0.118
+  G: バイレイヤー法による CZTSe 太陽電池
+  P: C u 2 Z n S n S e 4 thin-film solar cells fabricated using Cu2SnSe3/ZnSe bilayers
+  pages=1
+  >> GOLD 命中: p1/u0_2/Section-header
+  >> PRED 未在文本层命中
+  --- page 1 (in_ref=True) ---
+    u0_0    Page-header     15a-2M-9
+    u0_1    Page-header     第76回応用物理学会秋季学術講演会 講演予稿集 (2015 名古屋国際会議場)
+    u0_2    Section-header  バイレイヤー法による CZTSe 太陽電池
+    u0_3    Text            \mathbf { C u } _ { 2 } \mathbf { Z n S n S e } _ { 4 }thin-film solar cells fabricated using Cu2SnSe3/ZnSe bilayers <sup>○</sup>金 江玟、反保 衆志、柴田 肇、松原 浩司
+    u0_4    Picture         Figure 1. J-V characteristics of CZTSe solar cell.
+    u0_5    Section-header  References
+    u0_6    Text            [1] F. Hergert and R. Hock, Thin Solid Films 515, 5953 (2007). [2] R. A. Wibowo, W. H. Jung, M. H. Al-Faruqi, I. Amal, and K. H. Kim, Mater. Chem. Phy
+    u0_7    Page-footer     © 2015年 応用物理学会
+    u0_8    Page-footer     12-204
+========================================================================================================
+[04] 00165_jjsre_32_5_32_KJ00006628872 A | class=正文首段/摘要/残行误取 sim=0.0
+  G: 外国文献紹介
+  P: Cooper JD， Trulock EP， Triantafillou AN， et al. Bilateral pneumectomy (volume reduction) for chronic obstructi
+  pages=2
+  >> GOLD 命中: p1/u0_2/Section-header ; p2/u1_1/Page-header
+  >> PRED 命中: p1/u0_5/Text
+  --- page 1 (in_ref=True) ---
+    u0_0    Page-header     Japan Society for Bronchology
+    u0_1    Page-header     外国文献
+    u0_2    Section-header  外国文献紹介
+    u0_3    Text            森田純二¹ 今回紹介する文献を見た人の中には、なんで今さら LVRS (lung volume reduction surgery) と思った人も多いと思われる。私はこの文献を見つけた時は何を目的に書いているのかに興味を覚えたが、それ以上にこの共著者の1人が Joel D. Cooper であること
+    u0_4    Text            とにより NETT と和解してさらに LVRS が heterogeneous upper lobe dominant emphysema には有効であることを多くの人に再確認せしめる機会を狙ったものと思っている。
+    u0_5    Text            Cooper JD, Trulock EP, Triantafillou AN, et al. Bilateral pneumectomy (volume reduction) for chronic obstructive pulmonary disease. J Thorac Cardiovas
+    u0_6    Text            Cooper の鬼才ぶりはだれもが認めるところで本論文を提出する 10 年以上前の 1983 年に彼が Toronto の Pearson のもとで仕事をしていた時に世界初の肺移植を成功させそれを 1986 年に N Engl J Med に発表して一躍時の人となった。その頃多くの日本の呼吸器外科医
+    u0_7    Text            Sanchez PG, Kucharczuk JC, Su S, et al. National Emphysema Treatment Trial redux: accentuating the positive. J Thorac Cardiovasc Surg. 2010;140:564-57
+    u0_8    Text            この論文の要旨は3番目と4番目に紹介しているThe National Emphysema Treatment Trial (NETT) の data を再分析して手術群と内科的治療群に大別し, さらに手術群では上葉優位型の肺気腫と, それ以外, すなわち homogenous や heterogen
+    u0_9    Text            Rationale and design of The National Emphysema Treatment Trial: a prospective randomized trial of lung volume reduction surgery. The National Emphysem
+    u0_10   Footnote        1木村内科·呼吸器科医院. 著者連絡先：森田純二，木村内科・呼吸器科医院，〒761-0104 香川県高松市高松町2310-2(e-mail: wjmorita@hotmail.com). © 2010 The Japan Society for Respiratory Endoscopy とにより 
+    u0_11   Page-footer     The Journal of the Japan Society for Respiratory Endoscopy—Vol 32, No 5, Sep 2010—www.jsre.org
+  --- page 2 (in_ref=True) ---
+    u1_0    Page-header     Japan Society for Bronchology
+    u1_1    Page-header     外国文献紹介―森田
+    u1_2    Text            NII-Electronic Library Service National Emphysema Treatment Trial Research Group. Patients at high risk of death after lung-volume-reduction surgery. 
+    u1_3    Text            NII-Electronic Library Service ているもののきわめて簡素に書かれており、当時は LVRS に対する negative data として紹介されたものである。
+========================================================================================================
+[05] 00228_sanjigen_12_0_12_181 A | class=占位或非题名行（机构/单位/作者/元数据/乱码） sim=0.0
+  G: 歯科矯正における横顔輪郭線と三次元顔データの連動
+  P: *Suzuki Dental Clinic
+  pages=4
+  >> GOLD 命中: p1/u0_1/Section-header ; p1/u0_6/Text ; p1/u0_11/Footnote ; p4/u3_1/Text
+  >> PRED 命中: p1/u0_3/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     3次元画像コンファレンス2004
+    u0_1    Section-header  歯科矯正における横顔輪郭線と三次元顔データの連動 Linkage of Profile Outline and 3-dimensional Face Data
+    u0_2    Text            for Orthodontic Care 高橋龍太郎 $ ^{1} $，藤村誠 $ ^{1} $，黒田英夫 $ ^{1} $，鈴木弘之 $ ^{*} $，今村弘樹 $ ^{1} $ Ryutaro Takahashi $ ^{\dagger} $, Makoto Fujimura $ ^{1} $ 
+    u0_3    Text            *Suzuki Dental Clinic abstract In case of orthodontic care, it is required that a face of result of treatment is predicted. And it's prediction result
+    u0_4    Text            Keywords: 三次元 CG, 矯正歯科, インタ-フェ-ス
+    u0_5    Section-header  # 1 はじめに
+    u0_6    Text            しかし、統計的な推定であるため、特殊な症例や、患者本人の特徴的部位に対する推定は困難である。このような場合、顔貌推定において歯科医師の経験、知識の反映が必要である為、歯科医師によって直接的な三次元での治療予測が有効となる。 そこで本研究では、歯科医師の知識・経験に基づいた治療予測結果を三次元 CG 
+    u0_7    Text            顎矯正や歯列矯正などの治療では顔貌の変化が重要であり，治療開始前に治療後の顔貌を予測することが，歯科医師，患者にとって必要である。一般に歯科医師による予測は横顔のレントゲン写真などを基に，治療後の患者の顔貌を予測する。しかし，実際の治療結果は三次元的な顔貌変化であり，横顔などの二次元による表現方法で
+    u0_8    Section-header  2 横顔輪郭線と三次元顔データの連動
+    u0_9    Section-header  2.1 三次元顔データ
+    u0_10   Text            今回検討で使用した三次元顔データは， [3] のフリーの顔座標データであり，頂点数5585個，三角ポリゴン数 21724 個で構成される．図 1 に表示した様子を示す 三次元表示する顔貌の変形は三次元顔データの各頂点に対し，それぞれの変位量を加算することで行う．ここで，変位量とは，治療による変形など
+    u0_11   Footnote        1藤村誠makoto@cis.nagasaki-u.ac.jp長崎大学工学部情報システム工学科〒 852-8521 長崎市文教町 1-14 しかし、統計的な推定であるため、特殊な症例や、患者本人の特徴的部位に対する推定は困難である。このような場合、顔貌推定において歯科医師の経験、知識の反映が必要であ
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     3次元画像コンファレンス2004
+    u1_1    Text            しかし特徴点数が多数であると歯科医師が手動で直接三次元顔データを操作するのは容易ではないそこで手動で操作する特徴点として三次元顔データ中の座標を選択するのではなく，図2に示すように，三次元顔データを被うように設定した特徴点メッシュを配置することとした．このことより，手動での三次元顔データの操作が容易
+    u1_2    Picture         (a) Front (b) Side 図 1: The face of a 3-dimensional CG
+    u1_3    Text            て，三次元顔データ上の，i 番目の頂点が，治療前後でどの向きに，どれだけ動いたかを表す量であり，ベクトル量で表現される．下式のように i 番目の頂点の変位量を列ベクトル \boldsymbol { h } _ { i }で，その x, y, z 座標成分を \Delta x _ { i } , \D
+========================================================================================================
+[06] 00481_jpsgaiyo_63.2.4_0_63.2.4_604_4 A | class=占位或非题名行（机构/单位/作者/元数据/乱码） sim=0.066
+  G: 高濃度にドナーとアクセプター不純物を注入したGaAs膜における電子間相互作用
+  P: 1 早大理工， 2 九州シンクロトロン光研究セ
+  pages=1
+  >> GOLD 命中: p1/u0_11/Section-header
+  >> PRED 命中: p1/u0_4/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     The Physical Society of Japan (JPS)
+    u0_1    Text            21aYK-7
+    u0_3    Text            
+    u0_4    Text            ^{1} 早大理工， ^{2} 九州シンクロトロン光研究セ ^{1} 日下部泰之， ^{1} 川島由匡， ^{2} 岡島敏浩， ^{1} 山本知之 Local environment analysis of Mn and Fe ions in In_{2}O_{3}^{1} Faculty of S
+    u0_2    Text            21aYK-8 第一原理計算による anti-bixbyite 構造をベース にした強磁性物質の理論設計 阪大ナノ機構 下司雅章 Theoretical design of ferromagnetic materials based on an anti-bixbyite structure by 
+    u0_5    Text            大気中で、1423Kにて12時間保持することによって、 In_{1.88}Mn_{0.06}Fe_{0.06}O_{3} を作製した。粉末X線回折により結晶構造解析を行うとともに、SQUIDを用いて磁化測定を行った。さらに、MnとFeの局所環境を解明するために、九州シンクロトロン光研究センターBL1
+    u0_7    Text            図に $\text{In}_{1.88}\text{Mn}_{0.06}\text{Fe}_{0.06}\text{O}_3$ と標準試料 MnO、$\text{Mn}_3\text{O}_4$ における Mn の K 端 NEXAFSスペクトルを示す。それぞれのスペクトル形状が違うことから、$\t
+    u0_6    Picture         おける Mn の K 端 NEXAFS スペクトル
+    u0_8    Text            [1] G. Peleckis, et al., Appl. Phys. Lett. 88, 132507 (2006). [2] http://www.wien2k.at
+    u0_10   Text            21aYK-10
+    u0_9    Text            21aYK-9 窒化物半導体における陽イオン空孔による磁性 東大工 CREST Magnetism due to cation vacancies in nitride semiconductors CREST, U. Tokyo Y. Gohda and A. Oshiyama
+    u0_11   Section-header  高濃度にドナーとアクセプター不純物を注入したGaAs膜における電子間相互作用
+========================================================================================================
+[07] 00530_jtsjs_133_0_133_43 A | class=副题/小节标题误取 sim=0.238
+  G: 「納得」を軸に考えの拡充を図る指導の検討
+  P: 1.1 「深い学び」と自分の考えの形成・深化
+  pages=4
+  >> GOLD 命中: p1/u0_1/Section-header
+  >> PRED 命中: p1/u0_5/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     第1日 第2会場 - ③
+    u0_1    Section-header  「納得」を軸に考えの拡充を図る指導の検討
+    u0_2    Text            京都教育大学附属桃山中学校 松本圭祐 キィワード：「納得」の概念 「納得の属性」 自分の考えの形成・拡充・深化
+    u0_4    Table           <table><tr><td>面からどのように捉えたのか問い合わせ直して、理解し直したり表現し直したりしながら思いや考えを深めることが重要であり、特に、思考を深めたり活性化させたりしていくための語彙を豊かにすることなどが重要である。</td></tr></table>
+    u0_3    Section-header  ## 1.はじめに
+    u0_5    Section-header  1.1「深い学び」と自分の考えの形成・深化
+    u0_6    Text            本発表は、形成した自分の考えの拡充を図る指導を「納得」の概念を軸に考察および実践し、自分の考えを形成・拡充・深化する国語科授業のあり方を検討することを目的とする。
+    u0_7    Text            「資質・能力」の育成を実現するために、「主体的・対話的で深い学び」が求められる。その中で、河野(2017)は「深い学び」とは「習得した知識を相互に関連づけてその理解を深めたり、獲得した情報を検討し、効果的に活用して自分の考えを形成したり課題の解決策を考えたり、あるいは新たな考えや価値の創造に探究的に
+    u0_8    Text            このように、「深い学び」の中には自分の考えを形成し、その考えを広げ、深めることが位置づけられている。
+    u0_9    Section-header  1.2 考えの形成・深化の過程における拡充
+    u0_10   Text            国語科において、考えを深めることを「深化」という語で表現されることが多い。この考えの「深化」は「深い考え」と言い換えることができる。その反対に位置する語は「浅い考え」である。しかし、この「深い」と「浅い」の二つの観点では、学習者が考えを形成し、深化していく過程を十分に示しきれていない。学習者の考えの
+    u0_11   Text            冨山(2017)は平成 28 年 12 月の中央審議会答申の「深い学び」の基本的な考え方と国語科における授業改善の具体化の例を以下のように整理・記述している。
+  --- page 2 (in_ref=False) ---
+    u1_0    Text            の「拡充」を図る実践の成果を報告する。
+    u1_1    Text            示している。このカテゴリーは[自分なりの理]、[有意性]、[価値]の下位カテゴリーから抽出されている。
+    u1_2    Section-header  2「納得」の構造
+    u1_3    Section-header  ### 2.1 「納得の属性」
+========================================================================================================
+[08] 00600_cha1953_2004_97_2004_97_1 A | class=英文题名替代日文题名 sim=0.0
+  G: 窒素施肥量および蒸熱条件の異なる蒸製玉緑茶の浸出液成分の解析
+  P: Analytical Study on the Components in Steamed Tamaryokucha Infusion with Different Amount of Nitrogenous Ferti
+  pages=8
+  >> GOLD 命中: p1/u0_2/Section-header ; p2/u1_0/Page-header ; p4/u3_0/Page-header ; p6/u5_0/Page-header
+  >> PRED 命中: p1/u0_4/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     (茶研報97：1～8，2004)
+    u0_1    Page-header     報文
+    u0_2    Section-header  窒素施肥量および蒸熱条件の異なる 蒸製玉緑茶の浸出液成分の解析
+    u0_3    Text            長崎県総合農林試験場東彼杵茶業支場* 宮田 裕次・寺井 清宗 (平成15年12月3日受理)
+    u0_4    Section-header  Analytical Study on the Components in Steamed Tamaryokucha Infusion with Different Amount of Nitrogenous Fertilizer Depending on the Steaming Method a
+    u0_5    Text            Yuuzi Miyata and Kiyonori Terai Nagasaki pref Agricultural and Forestry Experiment Station Higashisonogi Tea Branch
+    u0_6    Section-header  Summary
+    u0_7    Text            Crude tea was produced from tea leaves grown with different amount of given nitrogenous fertilizer and processed under different steaming conditions. 
+    u0_8    Text            Regardless of the amount of applied nitrogenous fertilizer, extraction temperature, degree of steaming, the extraction rate of free amino acids was hi
+    u0_9    Text            The total extraction rate of free amino acids and tannin at 90°C were larger than those at 60°C. When the plucked new shoots grown with a poor supply 
+    u0_10   Footnote        * 〒859-3801 長崎県東彼杵郡東彼杵町中尾郷1414
+    u0_11   Page-number     .1
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     窒素施肥量および蒸熱条件の異なる蒸製玉緑茶の浸出液成分の解析
+    u1_1    Text            toward easy extraction with decreasing amounts of applied nitrogenous fertilizer was observed.
+    u1_2    Text            Key words: steamed tamaryokucha, nitrogen fertilization amounts, steam levels, temperature of infusion, free amino acid and tannin 10 a 当たりの年間窒素施肥量を化成
+    u1_3    Section-header  1 緒言
+========================================================================================================
+[09] 00793_nihonbungaku_59_12_59_KJ00010169252 A | class=栏目标题或会议企划行 sim=0.034
+  G: 12·1月部会案内
+  P: （テーマ）佐多稲子「レストラン洛陽」（テキスト『佐多稲子全集』 第1巻 講談社）（報告者）伊原美好
+  pages=1
+  >> GOLD 命中: p1/u0_13/Text
+  >> PRED 命中: p1/u0_7/Text
+  --- page 1 (in_ref=False) ---
+    u0_13   Text            12·1月部会案内
+    u0_12   Text            国語教育部会 12月5日（日）3時より
+    u0_20   Text            （テーマ）冬合宿事前討議
+    u0_23   Text            12月26日（土）・27日（日）両日12時より
+    u0_24   Text            冬合宿（詳細は下記相沢毅彦まで）
+    u0_19   Text            （会場）山梨大学
+    u0_11   Text            近代部会 1月16日（日）3時より
+    u0_10   Text            （テーマ）前田愛「幕末・維新期の文学」を読
+    u0_15   Text            (報告者) 高口智史
+    u0_9    Text            近世部会 12月19日（日）3時30分より（テーマ）鬼卵『浪華侠夫伝』巻五～六枕草子の会 1月23日（日）2時より (報告者) 糸川武志
+    u0_8    Text            （テーマ）「新編枕草子」（おうふう）96段「五月の御精進のほど」 六 （報告者）津島知明
+    u0_17   Text            新・フェミニズム批評の会 12月11日（土）2時より
+========================================================================================================
+[10] 00837_jjsps_45_3_45_KJ00005746292 A | class=正文首段/摘要/残行误取 sim=0.146
+  G: 長期在宅中心静脈栄養施行中の腸管機能不全患児における消化管出血
+  P: 【はじめに】ヒルシュスプルング病（H 病）類縁疾患症例に対し，当院では乳幼児期に間欠的中心静脈栄養（TPN）を導入し，経口摂取・synbiotics 療法を開始し，可能な限りの在宅中心静脈栄養管理（HPN）を目標として治
+  pages=1
+  >> GOLD 命中: p1/u0_4/Text
+  >> PRED 命中: p1/u0_5/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     The Japanese Society of Pediatric Surgeons (JSPS)
+    u0_1    Page-number     594
+    u0_2    Page-header     日小外会誌 第45巻3号 2009年5月
+    u0_14   Text            
+    u0_3    Text            P-143 ヒルシュスプルング病類縁疾患における重症合併症の検討―長期中心静脈栄養の限界と小腸移植の適応条件― 聖マリアンナ医科大学小児外科 浜野志穂, 北川博昭, 脇坂宗親, 島 秀樹, 古田繁行, 長江秀樹, 新開統子, 草刈百合子
+    u0_4    Text            P-142 長期在宅中心静脈栄養施行中の腸管機能不全患児における消化管出血 兵庫県立こども病院外科 荒井洋志, 田浦康明, 岡本光正, 岡本竜弥, 尾藤祐子, 中尾 真, 横井暁子, 西島栄治 【背景と目的】長期在宅中心静脈栄養管理を要する腸管機能不全患児の治療においてしばしば遭遇する消化管出血に関
+    u0_5    Text            【はじめに】ヒルシュスプルング病（H 病）類縁疾患症例に対し，当院では乳幼児期に間欠的中心静脈栄養（TPN）を導入し，経口摂取・synbiotics 療法を開始し，可能な限りの在宅中心静脈栄養管理（HPN）を目標として治療を進めている．最終目標は TPN からの完全離脱であるが，離脱困難例は様々な重
+    u0_6    Text            【対象と方法】当科通院中の在宅中心静脈栄養を施行している腸管機能不全患児は9例．年齢は4歳8ヶ月から24歳4ヶ月（平均15歳0ヶ月）．在宅中心静脈栄養管理期間は，1年6ヶ月から22年0ヶ月（平均12年1ヶ月）．男児4例，女児5例．基礎疾患は，広範囲無神経節症3例，ヒルシュスプルング病類縁疾患（Oli
+    u0_7    Text            【症例 1】25 歳男（残存腸管；空腸 18 cm 右半結腸一部 S 状結腸，回盲弁なし）幼児期までの多段階手術により短腸となった。反復性カテーテル感染による静脈血栓でアクセスルートを失いかけたが，2 歳時に左上腕動脈-尺骨静脈内シャントを作成し，血流を増加させ，現在も左内頸静脈，左鎖骨下静脈の 2
+    u0_8    Text            【症例 2】19 歳男児．CIIPS で，3 歳児より在宅中心静脈栄養管理となっている．18 歳時より 3 回，吐血，黒色便を認め入院治療を要している．上部下部内視鏡検査の結果，拡張した十二指腸の下降脚に潰瘍を認めた．プロトンポンプ阻害剤で現在治療中である． 【症例 3】12 歳 6 ヶ月女児．Ol
+    u0_9    Text            【症例 2】10 歳女（残存腸管；空腸 70 cm 結腸 20 cm，回盲弁なし）乳児期に回腸・盲腸・右半結腸切除し，現在も小腸瘻が存在する。腸炎・脱水症，多剤耐性菌カテーテル感染を反復し，入退院を繰り返している。現在，カテーテル関連静脈血栓症による多発肺梗塞を併発し，抗血栓療法を開始した。
+    u0_10   Text            【考察とまとめ】小腸移植の適応と考えられた第1の条件は，血管アクセス部位の喪失である。カテーテル感染は静脈血栓症の好発年齢に一致して頻発し，アクセス部位を失う原因となった。第2は管理困難な重症感染である。カテーテル敗血症，臓器障害（肺梗塞，脾膿瘍）は，本症における致命的合併症であり，小腸移植も視野に
+========================================================================================================
+[11] 00844_grass_48_2_48_KJ00001917649 A | class=栏目标题或会议企划行 sim=0.091
+  G: 学会記事
+  P: 8) 50周年記念事業企画推進委員会
+  pages=9
+  >> GOLD 未在文本层命中
+  >> PRED 命中: p9/u8_4/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     Japanese Society of Grassland Science
+    u0_1    Page-number     189
+    u0_32   Section-header  学 会 记 事
+    u0_2    Section-header  学会記事
+    u0_4    Text            薬)，内藤（繁殖），芋生（農機），相良（施設），塩沢（農土）
+    u0_5    Text            学会からの加盟申請について審議し，次回評議員会に提案することとなった。
+    u0_3    Section-header  2001 年度幹事会報告
+    u0_6    Text            開催日：2002年3月15日 場所：畜産草地研究所（那須）
+    u0_7    Text            事務局：今野，小野間（日本学会事務センター）
+    u0_8    Text            5. 日本農学賞の英語表記について審議した。「Prize of Association of Japanese Agricultural Scientific Societies」,「Japanese Agricultural Science Prize」などが候補として提案された。これらを含めて，
+    u0_9    Text            出席者：塩見正衛会長，菅原和夫副会長，清水矩宏副会長，加納春平編集委員長，中村徹，平野繁，三田村強，井村毅，小林真，黒川俊二，大同久明，須永義人，高溝正 2001 年度会務報告及び 2002 年度事業計画案，2001 年度決算，2002 年度予算案，2002-03 年度学会賞選考委員の選出，2002
+    u0_10   Text            議長：熊澤会長 議事：
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     Japanese Society of Grassland Science
+    u1_1    Page-number     190
+    u1_2    Section-header  1. 2001 年度会務報告
+    u1_3    Section-header  (1) 庶務報告
+========================================================================================================
+[12] 00864_jjapbot_88_2_88_88_2_10429 A | class=正文首段/摘要/残行误取 sim=0.0
+  G: 新刊 Book reviews
+  P: の見込みがついたことを記して締めくくられている．うらやましいと思ったのは，観察したもろもろの現象を材料に，著者の思考がいつも研究の目的に収斂することである．私が同じ対象を観察したら，目入ったものや現象を整理できず，あちこ
+  pages=4
+  >> GOLD 命中: p1/u0_3/Section-header
+  >> PRED 命中: p1/u0_4/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     April 2013
+    u0_1    Page-header     Journal of Japanese Botany Vol. 88 No.2
+    u0_2    Page-number     129
+    u0_3    Section-header  新刊 Book reviews
+    u0_4    Text            の見込みがついたことを記して締めくくられている．うらやましいと思ったのは，観察したもろもろの現象を材料に，著者の思考がいつも研究の目的に収斂することである．私が同じ対象を観察したら，目入ったものや現象を整理できず，あちこちに興味が拡散して，いつまでも中途半端な認識に止まったままになるだろう．自己鍛練
+    u0_5    Text            □ N. ハーバード：塚谷裕一・南澤直子（訳）植物を考える. B5. 395 pp. 2012. ¥2,800+税. 八坂書房. ISBN 978-4-89694-926-1 C0045. 「ハーバード教授とシロイヌナズナの365日」という副題がついている．シロイヌナズナを材料として，植物形態形成の
+    u0_6    Text            □ 増井金典：日本語源広辞典増補版. A5. 1163+34 pp. 2012. ¥7,500+税. ミネルヴァ書房. ISBN 678-4-623-0632-6 C0581. 四万語あまりの単語について，その語源の解説に特化した辞典である．片仮名表示の外国語も含まれる．ナポリはギリシャ語の「新しい
+  --- page 2 (in_ref=False) ---
+    u1_1    Page-header     植物研究雑誌 第88巻 第2号
+    u1_0    Page-number     130
+    u1_2    Page-header     2013 年 4 月
+    u1_3    Text            さい」は田舎者が使う語尾「～ださ」に由来する軽蔑表現だが，最新の解釈として「ダさいたま」も載せてある。植物名は465件ある。イグサはユヒグサ（結ヒ草）に由来し，それがキダサ（旧かなづかい）→イグサ（現代かなづかい）になったという。コマツナギは「駒繋ぎ」で，馬が好んで食う草，とあるが，私の認識とはちょ
+========================================================================================================
+[13] 00889_thpt_22_0_22_0_28 A | class=副题/小节标题误取 sim=0.286
+  G: 心臓血管外科術後における人工呼吸器離脱時の呼吸筋力 ～rapid turnover protein・IL6 との関連性～
+  P: 4) 呼吸筋力と BMI との関連
+  pages=1
+  >> GOLD 命中: p1/u0_0/Section-header
+  >> PRED 命中: p1/u0_12/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Section-header  心臓血管外科術後における人工呼吸器離脱時の呼吸筋力 ～rapid turnover protein・IL6 との関連性～
+    u0_1    Text            キーワード：呼吸筋力 IL-6 Rapid Turnover Protein 呼吸筋力は一回換気量をはじめとする換気パラメーターに影響を与え、人工呼吸器離脱に大きく影響を及ぼしている。また侵襲の大きい手術の後、呼吸筋力が低下する症例は臨床ではよく経験する。手術侵襲から起きる呼吸筋力低下は生体反応とし
+    u0_2    Section-header  【はじめに】
+    u0_3    Text            重症期の蛋白栄養状態を鋭敏に反映する Rapid Turnover Protein (以下 RTP) は、蛋白異化亢進を反映し術後に低下するが、これは侵襲下では蛋白の需要が大きいことを示している。心臓血管外科術後の呼吸筋力低下はよく報告されているが、手術侵襲による蛋白異化との関係について詳細に検討さ
+    u0_4    Section-header  【対象】
+    u0_5    Text            対象は、平成17年11月～平成18年7月までに当院にて待機的に心臓血管外科術が施行された患者11例である（男性9例、女性2例、年齢 67±11 歳、身長 160.8±6.8cm、体重 58.1±6.8kg、BMI22.4±2.3）。全症例、術前より呼吸訓練が施行でき、また ADL はすべて自立してい
+    u0_6    Section-header  【方法】
+    u0_7    Text            人工呼吸器離脱時の呼吸筋力は、最大呼気位からの最大吸気努力によって生じる最大吸気圧 (Maximum Inspiratory Pressure ; 以下 MIP) を計測した。MIP は離脱抜管直前に直接挿管チューブに呼吸筋力計を接続して測定を実施した。呼吸筋力計は Chest 社製バイタロパワーK
+    u0_8    Section-header  【結果】
+    u0_9    Text            1) 呼吸筋力と IL-6 との関連 人工呼吸器離脱時の MIP、%MIP と手術直後の IL-6 との間に負の相関を認めた (r = -0.65、r = -0.66 p<0.05)。
+    u0_10   Text            2) 呼吸筋力と RTP との関連 人工呼吸器離脱時の呼吸筋力と抜管時、および手術直後の RTP に相関を認められなかった。
+    u0_11   Text            3) 呼吸筋力と TP、Alb との関連 人工呼吸器離脱時の呼吸筋力と TP、Alb には有意な相関は認められなかった。
+========================================================================================================
+[14] 01177_jacd_45_1_45_24 A | class=英文题名替代日文题名 sim=0.122
+  G: 顎関節内障と ICP-RCP ディスクレパンシーの関連性
+  P: Impact of temporomandibular joint internal derangement on the intercuspal to retrusive contact position (ICP-R
+  pages=5
+  >> GOLD 命中: p1/u0_2/Section-header ; p1/u0_6/Text ; p4/u3_5/Section-header
+  >> PRED 命中: p1/u0_3/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     ORIGINAL ARTICLE
+    u0_1    Page-header     原著
+    u0_2    Section-header  顎関節内障と ICP-RCP ディスクレパンシーの関連性
+    u0_3    Section-header  Impact of temporomandibular joint internal derangement on the intercuspal to retrusive contact position (ICP-RCP) discrepancy 矢野 圭介
+    u0_4    Text            矢野 圭介 YANO Keisuke Keyword : Temporomandibular joint internal derangement, TMJ osteoarthritis, TMJ disk displacement, Mandibular position. CO-CR discr
+    u0_5    Text            キーワード: 顎関節内障, 変形性顎関節症, 顎関節円板転位, 下顎位, CO-CR ディスクレパンシー This study evaluated the correlation between temporomandibular joint (TMJ) internal derangement a
+    u0_6    Text            顎関節内障と ICP-RCP ディスクレパンシーの関連性を解明することを目的に研究を行った。MRI を撮影した 71 名（男性 13 名：女性 58 名）を対象に顎関節の正常群と顎関節円板転位群および下顎頭骨変化群の 3 群に分類し，それぞれ咬頭嵌合位（ICP）から後方限界位（RCP）までの滑走量（
+    u0_7    Section-header  緒言
+    u0_9    Text            顎関節円板の転位は健常者の30%に存在し ^{1\sim3} ，下顎頭の退行性病変である変形性顎関節症においてはほぼ全ての顎関節に認められる ^{4)} ．さらに変形性顎関節症は顎変形症の原因になるだけでなく ^{4)} ，下顎位の滑走(ICP-RCPディスクレパンシー）をもたらすことも報告されてい
+    u0_10   Footnote        医療法人社団 風と緑 ヴェルデ矯正歯科 〒145-0071 東京都大田区田園調布 2-62-5 東急スクエアガーデンサイト南館 3 階 受付日:2023年4月4日 受理:2025年4月25日全ての顎関節に認められる4)。さらに変形性顎関節症は顎変形症の原因になるだけでなく4)、下顎位の滑走（ICP-
+    u0_11   Page-number     24
+    u0_8    Text            全ての顎関節に認められる4)。さらに変形性顎関節症は顎変形症の原因になるだけでなく4)、下顎位の滑走（ICP-RCP ディスクレパンシー）をもたらすことも報告されている5~7)。これら顎関節内障は顎関節内部に限局した関節円板の位置異常並びに形態異常に継発する関節構成体の機能的ないし器質的障害であり、
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     ORIGINAL ARTICLE
+    u1_1    Text            位の滑走（ICP-RCP ディスクレパンシー）も看過できない症状であり，自然経過を待って改善するものではない。特にICP-RCP ディスクレパンシーと顎関節内障の関連性については未だ研究が少なく，それらに対する歯科医の認識も高いとは言えない。そこで今回は過去の報告には無い円板転位のみでの検証も加えて
+    u1_2    Section-header  方法
+    u1_3    Section-header  1. ICP と RCP のディスクレパンシー量の計測
+========================================================================================================
+[15] 01207_jact_7_3_7_3_327 A | class=占位或非题名行（机构/单位/作者/元数据/乱码） sim=0.35
+  G: Post-Earthquake Damage Evaluation of Reinforced Concrete Buildings
+  P: M. Maeda and D. E. Kang / Journal of Advanced Concrete Technology Vol. 7， No. 3， 327-335， 2009
+  pages=9
+  >> GOLD 命中: p1/u0_3/Section-header
+  >> PRED 命中: p2/u1_1/Page-header ; p3/u2_0/Page-header ; p4/u3_1/Page-header ; p5/u4_0/Page-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     Journal of Advanced Concrete Technology Vol. 7, No. 3, 327-335, October 2009 / Copyright © 2009 Japan Concrete Institute
+    u0_1    Page-number     327
+    u0_2    Text            Scientific paper
+    u0_3    Section-header  Post-Earthquake Damage Evaluation of Reinforced Concrete Buildings
+    u0_4    Text            Masaki Maeda $ ^{1} $ and Dae Eon Kang $ ^{2} $ Received 3 June 2009, accepted 29 September 2009
+    u0_5    Section-header  Abstract
+    u0_6    Text            The authors have developed a method to evaluate the residual seismic capacity of reinforced concrete structures damaged by earthquakes, which is emplo
+    u0_7    Section-header  1. Introduction
+    u0_8    Text            gle-degree-of-freedom (SDF) systems were carried out to investigate the accuracy of the residual seismic capacity index $R$.
+    u0_9    Text            To restore an earthquake damaged community as quickly as possible, a well-prepared reconstruction plan is essential. When an earthquake strikes a comm
+    u0_10   Section-header  2. Post-earthquake damage evaluation
+    u0_11   Section-header  (1) Residual seismic capacity ratio, R index
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-number     328
+    u1_1    Page-header     M. Maeda and D. E. Kang / Journal of Advanced Concrete Technology Vol. 7, No. 3, 327-335, 2009
+    u1_2    Text            the state of damage of each structural member is first classified into one of the five classes listed in Table 1. The relationship between each damage
+    u1_3    Picture         (a) Ductile member Fig. 1 Approximated lateral force-displacement relationships and damage classes (JBDPA 2001a).
+========================================================================================================
+[16] 01258_kakyoshi_49_11_49_KJ00003522947 A | class=字符级差异（非值错） sim=0.923
+  G: 分子動力学法—動く分子模型
+  P: 分子動力学法—動＜分子模型
+  pages=4
+  >> GOLD 未在文本层命中
+  >> PRED 命中: p1/u0_4/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     The Chemical Society of Japan
+    u0_1    Picture         
+    u0_2    Page-header     [NO TEXT]
+    u0_3    Text            分子模型 3
+    u0_4    Section-header  分子動力学法—動＜分子模型
+    u0_5    Text            OKAZAKI Susumu 岡崎 進 岡崎国立共同研究機構 計算科学研究センター 教授
+    u0_6    Section-header  C
+    u0_7    Text            気体や液体などの分子集団系における分子ひとつひとつの運動をコンピュータを用いて再現し，物質の性質をミクロな立場から探っていく方法に分子動力学シミュレーションがある。分子動力学法によると，計算結果としての分子の集まりの自然な動きをアニメーション化して直接目で見ることができる。つまり，バーチャルリアリテ
+    u0_8    Text            動方程式であると理解していただきたい。分子の回転については、その時のトルクに基づいたオイラーの方程式を考えればよい。
+    u0_9    Section-header  1 はじめに
+    u0_10   Text            物質は孤立した1分子だけで成り立っているわけではなく，一般的には 10^{23} 個にも及ぶ非常に多数の分子が集まってできているものである。このことは，固体や液体，そして気体を思い浮かべていただければ即座に理解できる。さらに，これら分子は決して静止しているわけではなく，特に液体や気体においては熱運動
+    u0_11   Text            ここで，分子にかかる力を十分な精度で見積もることができ，さらには物質を構成している個々の分子すべてにわたる連立の運動方程式を解くことができるとすれば，物質中の全分子に対して自然な軌跡を得ることができるはずである。そうすると，分子の集まりに対するこのような取り扱いは，単に直観的な模型を作ろうとするだけ
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     The Chemical Society of Japan
+    u1_1    Page-header     講座
+    u1_2    Picture         图1 周期境界条件。
+    u1_3    Picture         図2 水の SPC/E モデル。
+========================================================================================================
+[17] 01281_fms_56_1_56_1_1 A | class=占位或非题名行（机构/单位/作者/元数据/乱码） sim=0.088
+  G: ATTENUATION OF ISCHEMIC MYOCARDIAL INJURY AND DYSFUNCTION BY CARDIAC FIBROBLAST-DERIVED FACTOR(S)
+  P: K. NAKAZATO et al
+  pages=16
+  >> GOLD 命中: p1/u0_1/Section-header
+  >> PRED 命中: p2/u1_1/Page-header ; p4/u3_0/Page-header ; p6/u5_1/Page-header ; p8/u7_1/Page-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     Fukushima J. Med. Sci., Vol. 56, No. 1, 2010 [Original Article]
+    u0_1    Section-header  ATTENUATION OF ISCHEMIC MYOCARDIAL INJURY AND DYSFUNCTION BY CARDIAC FIBROBLAST-DERIVED FACTOR(S)
+    u0_2    Text            KAZUHIKO NAKAZATO<sup>1),*</sup>, WAKAKO NAGANUMA<sup>1),*</sup>, KAZUEI OGAWA<sup>1)</sup>, HIROYUKI YAOITA<sup>1)</sup>, SHINYA MIZUNO<sup>2)</sup>,
+    u0_3    Text            (Received March 26, 2009, accepted November 9, 2009)
+    u0_4    Text            Abstract : Fibroblasts, the majority of non-cardiomyocytes in the heart, are known to release several kinds of substances such as cytokines and hormon
+    u0_5    Text            Key words : Cardiomyocytes, Fibroblast, Ischemia, Hypoxia, Rat In the present study, we hypothesized that certain factors derived from non-cardiomyocy
+    u0_6    Footnote        中里和彦，永沼和香子，小川一英，矢尾板裕幸，水野信哉，中村敏一，丸山幸夫 *Both authors contributed equally to this work. Corresponding author : Kazuhiko Nakazato E-mail address : nakazat
+    u0_7    Page-number     1
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-number     2
+    u1_1    Page-header     K. NAKAZATO et al.
+    u1_2    Section-header  INTRODUCTION
+    u1_3    Text            In myocardial tissue, the muscle cells (cardiomyocytes) occupy more than 90% of the tissue mass. It has been reported that non-cardiomyocytes account 
+========================================================================================================
+[18] 01564_jsapmeeting_2015.1_0_2015.1_2121 A | class=字符级差异（非值错） sim=0.735
+  G: 溝によって分離されたゲート電極をもつ YBa2Cu3O7-δチャネル素子において観測された電界効果
+  P: 溝によって分離されたゲート電極をもつ Y B a 2 C u 3 O 7 - + ，チャネル素子に
+  pages=1
+  >> GOLD 命中: p1/u0_2/Section-header
+  >> PRED 命中: p1/u0_2/Section-header
+  --- page 1 (in_ref=True) ---
+    u0_0    Page-header     12a-P9-28
+    u0_1    Page-header     第62回応用物理学会春季学術講演会 講演予稿集 (2015 東海大学 湘南キャンパス)
+    u0_2    Section-header  溝によって分離されたゲート電極をもつ \mathbf { Y B a } _ { 2 } \mathbf { C u } _ { 3 } \mathbf { O } _ { 7 - \delta } + \mathbf { \delta } ,チャネル素子に おいて観測された電界効果
+    u0_3    Text            Field effect observed on YBa_{2}Cu_{3}O_{7-\delta} nano-channel device whose gate electrode separated by a trench 守屋雅隆 $ ^{1} $、新夕智啓 $ ^{1} $、河原木槙二 $ 
+    u0_4    Text            きが負で、$I_c$、$I_{@17.2\text{mV}}$ ともに負の $V_G$ 印加での増加、正の $V_G$ 印加での減少を示している。$I_c$ の変化は 10% 以内で小さいが、$V_G$ に対する変化の傾向はこれまで報告されている YBCO を用いた電界効果素子の特徴と一致している。
+    u0_5    Picture         
+    u0_6    Text            【実験方法】スパッタリングにより \mathrm { S r T i O } _ { 3 }(STO) 基板上に厚さ 3 7 { \mathrm { ~ n m } } \mathcal { O } \mathrm { ~ Y } \mathrm { B a _ { 2 } C u _ { 3 } 
+    u0_7    Picture         Fig.1 Schematic drawing of the device. (a) Top view. (b), (c) Cross-sectional view along dashed line in (a). W _ { C } , L _ { C } and W _ { t } were 
+    u0_8    Text            【実験結果】電子顕微鏡(SEM)での測長で W _ { C }は 200 nm, L _ { C }は 1600 nm, W _ { t }は160nmであった。測定は 4.2K でソースを接地 { \mathsf { L } } _ { } ^ { } \subset 2端子法によy \uparr
+    u0_9    Table           <table><tr><td>$ V_G $ (V)</td><td>$ K $ (V/ $ \mathring{A}^{{2}} $)</td><td>$ I_C $ ( \mu A)</td><td>$ \Delta I_C $ (%)</td><td>$ I_{@17.2mV} $ ( \mu
+    u0_10   Picture         Fig.3 (a) \Delta I c - V _ { G } and (b) \Delta I @ 1 7 . 2 \mathrm { m V } - V _ { G } characteristics.
+    u0_11   Text            $$ V = K(I^2 - I_c^2) \cdots (1) $$ V _ { G } = 0 \mathrm { ~ V ~ } \operatorname { \mathbb { C } } \mathcal { O }電流-電圧特性をFig.2 に示す。各 V _ { G }において、10
+========================================================================================================
+[19] 01568_jcns_25_5_25_402 A | class=英文题名替代日文题名 sim=0.0
+  G: 磁気共鳴拡散画像の進歩
+  P: Progress in Magnetic Resonance Diffusion Image
+  pages=9
+  >> GOLD 命中: p1/u0_1/Section-header ; p9/u8_1/Section-header
+  >> PRED 命中: p1/u0_3/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     特集 脳機能解剖の多次元解析
+    u0_1    Section-header  磁気共鳴拡散画像の進歩
+    u0_2    Text            田岡 俊昭 名古屋大学附属病院放射線科
+    u0_3    Section-header  Progress in Magnetic Resonance Diffusion Image
+    u0_4    Text            Toshiaki Taoka, M.D., Ph.D.
+    u0_5    Text            Department of Radiology, Nagoya University Hospital Diffusion of water is based on the principle that water molecules show random motion. In diffusion
+    u0_6    Text            Key words: diffusion weighted images, diffusion tensor images, non-Gaussian diffusion images, motion proving gradient, intra-voxel incoherent motion J
+    u0_7    Footnote        連絡先: 田岡俊昭, 〒466-8550 名古屋市昭和区鶴舞町65 名古屋大学附属病院放射線科 Address reprint requests to: Toshiaki Taoka, M.D., Ph.D., Department of Radiology, Nagoya University H
+    u0_8    Page-number     402
+    u0_9    Page-footer     脳外誌 25巻5号 2016年5月
+  --- page 2 (in_ref=False) ---
+    u1_0    Picture         Fig. 1 Motion proving gradient Water molecules experience “tagging” in their phase of spin by motion proving gradient (MPG), followed by inversion by 
+    u1_8    Text            Water molecules experience “tagging” in their phase of spin by motion proving gradient (MPG), followed by inversion by 180 degree pulse and “untagging
+    u1_1    Text            差の二乗平均は統計での分散に相当し、拡散によってある分子がある位置に存在する確率は正規分布に従う、すなわち、分子の拡散はランダムであり、確率論として扱うことになる。なお、拡散係数の単位は$\text{mm}^2/\text{s}$であるが、拡散が分子の移動距離の二乗から決定されることがこのことからも
+    u1_2    Section-header  生体内の拡散現象の画像化
+========================================================================================================
+[20] 01675_cjpt_2001.28.2_0_2001.28.2_135_2 A | class=占位或非题名行（机构/单位/作者/元数据/乱码） sim=0.106
+  G: 介護老人保健施設における易転落者のスクリーニング基準値について
+  P: 5) 東京大学大学院身体教育学講座 【はじめに】転落・転倒事故による骨折等の障害は、高齢者の活動を低下させる大きな要因となるため、事故の実態・要因を把握し、事故減少に努めていくことは、日常生活動作（以下ADL）能力を維持
+  pages=1
+  >> GOLD 命中: p1/u0_6/Text
+  >> PRED 未在文本层命中
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     Japanese Physical Therapy Association
+    u0_1    Section-header  調查・統計
+    u0_2    Page-header     調查·統計
+    u0_3    Page-number     135
+    u0_4    Section-header  269
+    u0_5    Section-header  270
+    u0_6    Text            介護老人保健施設における易転落者のスクリーニング基準値について 上内哲男 $ ^{1)} $·富樫早美 $ ^{2)} $·小松泰喜 $ ^{1)} $·田中尚喜 $ ^{1)} $ 木村貞治 $ ^{3)} $·上岡洋晴 $ ^{4)} $
+    u0_7    Text            介護老人保健施設における転落・転倒事故の要因について 富樫早美 ^{1)} · 小松泰喜 ^{2)} · 上内哲男 ^{2)} · 田中尚喜 ^{2)} 井上佐和子 ^{3)} ・田村邦彦 ^{3)} ・木村貞治 ^{4)} ・武藤芳照(MD) ^{5)} 1) 介護老人保健施設シオン 2) 東京厚
+    u0_8    Text            1) 東京厚生年金病院リハビリテーション室 3）信州大学医療技術短期大学部理学療法学科 2) 介護老人保健施設シオン key words 4) 身体教育医学研究所 転落 · Barthel Index · HDS-R
+    u0_10   Text            【はじめに】転倒による骨折は高齢者にとって活動を低下させる大きな要因であるため、転倒を予防することは活動性や日常生活動作（以下、ADL）能力を維持させていくための第一歩となる。同様にベッド、椅子などからの転落による骨折も特に痴呆傾向のある高齢者に多く、活動性、ADL能力低下の大きな要因となっている。
+    u0_9    Text            【はじめに】転落・転倒事故による骨折等の障害は、高齢者の活動を低下させる大きな要因となるため、事故の実態・要因を把握し、事故減少に努めていくことは、日常生活動作(以下ADL)能力を維持していくうえで極めて重要である。今回我々は、転落・転倒事故を経験した施設入所者の特徴についての調査を行い、事故防止に
+    u0_11   Text            【対象】H11年7月からH12年6月までの1年間に、当施設に入所中の90名（男性25名、女性65名、平均年齢83.6±6.8歳）を対象とした。
+========================================================================================================
+[21] 02163_jsmemag_105_1005_105_KJ00001449328 A | class=正文首段/摘要/残行误取 sim=0.016
+  G: 産業機械
+  P: 2001年1月エネルギー庁に「ガス市場整備基本問題研究会」が設置され，ガス市場基盤構築のためガス小売業と安定供給，ガスターミナル事業，パイプライン事業に対する基本設計案が提示，検討されている。また，同6月には原子力安全・
+  pages=1
+  >> GOLD 未在文本层命中
+  >> PRED 命中: p1/u0_5/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     The Japan Society of Mechanical Engineers
+    u0_1    Page-number     567
+    u0_2    Text            重要となる。またこの分野は、国際競争のはげしい中、スピードが必要とされるが、産業界は、b-Japan計画を提言している。
+    u0_3    Text            比100.6%の3兆5772億円を見込んでいる。一方外需は、不透明な部分はあるもののアメリカ経済に底入れ感があり、また、中国の景気拡大、アジア、中東向け大型プロジェクトの具体化など明るい材料も見受けられ、対前年度比123.0%の1兆4296億円と見通している。しかしながら、民需部門の設備投資増加が2
+    u0_4    Text            〔喜古 典雄 上海侍好味之素食品（方）〕 f. 都市ガスプラント エネルギー事業者の相互参入が進む中，2001年度都市ガス販売量は前年度比1.6%増であった。家庭用は平均気温高の影響で1.4%減，商工業用は新規需要開拓により5.6%増となった。
+    u0_5    Text            2001年1月エネルギー庁に「ガス市場整備基本問題研究会」が設置され，ガス市場基盤構築のためガス小売業と安定供給，ガスターミナル事業，パイプライン事業に対する基本設計案が提示，検討されている。また，同6月には原子力安全・保安院に「ガス体エネルギー産業に係る保安規制に関する検討会」が設置され，ガス事業
+    u0_6    Text            〔下川 泰輔 石川島播磨重工業 (株)〕 a. 食品機械 近年、食品の安全性への関心が急速に高まっているが、食品製造業者は常に安全な製品を消費者に提供することは当然である。日本ではHACCPに代表されるような食品製造過程の総合的な管理手法が取り入れられているが、食品製造機器類や製造設備そのものの設計
+    u0_7    Text            〔河野 駿平 （株） 石井鐵工所〕
+    u0_8    Picture         
+    u0_9    Section-header  化学プラントの安全対策
+    u0_10   Text            地球環境などによる「環境・安全・健康」に関する問題意識の広がりに対して，規制だけで化学物質の環境・安全・健康を確保していくことは難しくなっており，化学製品を扱う事業者が責任ある自主的な行動をとることが今まで以上に求められる時代となった。
+    u0_11   Text            〔豊田 活 明治乳業 (株)〕 b. 建設機械 2001年1~12月の総出荷額は1兆2008億円(前年比10.2%減)となった。うち国内は7711億円(前年比13.8%減)で、公共工事、住宅投資等の減少が続き、5年連続の減少となった。2002年には、2003年から始まる排ガス2次基準値適合機への買替
+========================================================================================================
+[22] 02235_jjsnr_33_2_33_20100114010 A | class=英文题名替代日文题名 sim=0.0
+  G: 家族介護における褥瘡予防行動と介護負担感・肯定感との関連
+  P: Connection Between Perceived Care Burden and Sense of Affirmation in
+  pages=12
+  >> GOLD 命中: p1/u0_0/Page-header ; p2/u1_0/Page-header ; p3/u2_0/Page-header ; p4/u3_0/Page-header
+  >> PRED 命中: p1/u0_1/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     一研究報告一 家族介護における褥瘡予防行動と介護負担感・肯定感との関連
+    u0_1    Text            Connection Between Perceived Care Burden and Sense of Affirmation in Pressure Ulcer Prevention Behavior in Family Care Situations 藤田尚子 ^{1)} 安田智美 ^{2)
+    u0_2    Section-header  はじめに
+    u0_3    Text            わが国において，急速な高齢化が深刻な問題となっている。さらに近年，国民医療費の急騰等から平均在院日数の短縮化が奨められ，病院ケアから在宅ケアへの早期転換が図られており，在宅において褥瘡ハイリスク群となる要介護度の高い高齢者が増加することが予測される。しかし，在宅では施設に比べて褥瘡発生の危険性が高い
+    u0_4    Text            これらのことから，在宅介護を担う介護者が抱く負担感・肯定感が介護行動に大きく影響することが考えられる。よって，在宅介護においての褥瘡予防行動にも介護者が抱く負担感・肯定感が影響していると推測される（図1）。しかし，在宅における褥瘡予防行動と介護負担感・肯定感との関連についての研究は見当たらない。海外
+    u0_5    Picture         図1 本研究の概念図
+    u0_6    Footnote        1) 富山県立中央病院 Toyama Prefectural Central Hospital 2) 富山大学大学院医学薬学研究部 Department of nursing, University of Toyama
+    u0_7    Page-footer     日本看護研究学会雑誌 Vol. 33 No. 2 2010
+    u0_8    Page-number     113
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     家族介護における褥瘡予防行動と介護負担感・肯定感との関連
+    u1_1    Section-header  用語の定義
+    u1_2    Text            「1. 余裕がない」「2. あまり余裕がない」「3. 少し余裕がある」「4. 余裕がある」の4段階で評価を求めた。
+    u1_3    Section-header  ### 1. 褥瘡予防行動
+========================================================================================================
+[23] 02311_jpsgaiyo_65.1.3_0_65.1.3_608_1 A | class=正文首段/摘要/残行误取 sim=0.142
+  G: スクッテルダイト化合物 RRu4X12 (R=La， Ce; X=P， As， Sb)の体積弾性率
+  P: PrRu4P12のMI転移は，Prスクッテルダイトの結晶場の特徴である準4重項基底状態に加え，強いp-f混成による伝導電子との相互作用に起因していると考えられている．理論的に，2つの副格子化(非等価なPrサイト)，電荷秩
+  pages=1
+  >> GOLD 命中: p1/u0_1/Text ; p1/u0_5/Text
+  >> PRED 命中: p1/u0_6/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     The Physical Society of Japan (JPS)
+    u0_1    Text            21aPS-29 スクッテルダイト化合物 $RRu_4X_{12}$ ($R=\text{La, Ce; } X=\text{P, As, Sb}$)の体積弾性率
+    u0_2    Section-header  21aPS-30
+    u0_3    Text            Pr スクッテルダイト化合物のラマン散乱 II 広大院総合科，徳島大総合科 ^{A} ，首都大院理 ^{B} 荻田典男，長谷川巧，菅原仁 ^{A} ，菊池大輔 ^{B} ，佐藤英行 ^{B} ，宇田川眞行 Raman scattering of Pr-skutterudite compounds I
+    u0_4    Text            室蘭工大工, 物構研$^A$ 林純一, 松井一樹, 福士雄介, 三塚修平, 武田圭生, 関根ちひろ, 亀卦川卓美$^A$ Bulk moduli of skutterudite compounds for $RRu_4X_{12}$ ($R=\text{La and Ce; } X=\text{P,
+    u0_5    Text            Muroran Inst. of Tech., KEK·IMSS ^{A} Junichi Hayashi Kazuki Matsui, Yusuke Fukushi, Syuhei Mitsuka, Keiki Takeda, Chihiro Sekine, Takumi Kikegawa ^{A
+    u0_6    Text            $PrRu_4P_{12}$ のMI転移は、Prスクッテルダイトの結晶場の特徴である準4重項基底状態に加え、強い$p-f$混成による伝導電子との相互作用に起因していると考えられている。理論的に、2つの副格子化(非等価なPrサイト), 電荷秩序等が示され、$T_{M-I} \sim$ 約30K間に見ら
+    u0_7    Picture         図1: ラマン散乱スペクトルの温度依存性. ▲は結晶場励起, △はPrイオン振動の2次ラマン散乱ピーク, 400cm-1近傍のピークはP原子の振動(1次ラマン散乱).
+    u0_8    Picture         
+    u0_9    Picture         図 1 LaRu _{4} X _{12} (X= P, As, Sb) の体積弾性率と格子定数の関係 図 2 LaRu _{4} X _{12} (X= P, As, Sb)の体積弾性率とデバイ温度[1]の関係 [1] K. Matsuhira et al., J. Phys. Soc. Jpn.
+    u0_10   Text            学会では、これらの結果の詳細を示し、転移点近傍におけるラマン散乱スペクトルの振る舞いを、電荷秩序、結晶場準位のp-f混成効果の観点から議論する予定である。
+    u0_23   Text            [1] K. Matsuhira et al., J. Phys. Soc. Jpn., 78 (2009) 124601.
+========================================================================================================
+[24] 126_3_126_3_345 A | class=英文题名替代日文题名 sim=0.0
+  G: 軌道回路を用いたスペクトラム拡散通信式多情報伝送システムの開発
+  P: A Development of the High-capacity Data Transmission System on Track Circuit Using Spread Spectrum Communicati
+  pages=8
+  >> GOLD 命中: p2/u1_1/Section-header
+  >> PRED 命中: p1/u0_2/Section-header ; p2/u1_3/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     Extended Summary
+    u0_1    Page-header     本文は pp.345–351
+    u0_2    Section-header  A Development of the High-capacity Data Transmission System on Track Circuit Using Spread Spectrum Communication
+    u0_3    Text            Hiroshi Mochizuki Student Member (Nihon University, mochi@bit.ecs.cst.nihon-u.ac.jp) Akira Asano Non-member (Kyosan Electric Mfg Co,Ltd.) Minoru Sano 
+    u0_4    Text            Keywords: spread spectrum, track circuit, rail noise, orthogonal code, synchronous acquisition This paper describes the high-capacity data transmissio
+    u0_5    Picture         Fig. 1. Block diagram of SS rail transmission system
+    u0_6    Text            Figure 1 shows SS rail transmission system. According to this figure, in transmitter, the transmission data of the serial is converted into parallel d
+    u0_7    Picture         Fig. 2. BER characteristic of SS rail transmission system
+    u0_8    Text            Basing on above, we carried out computer simulations changed the transmission speed about this system. Figure 2 shows BER characteristic as the result
+    u0_9    Text            In addition, we studied about the method of a synchronous acquisition. And we established a good method by giving the same data for a synchronous acqu
+    u0_10   Page-number     18 –
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     論 文
+    u1_1    Section-header  軌道回路を用いたスペクトラム拡散通信式多情報伝送システムの開発
+    u1_2    Text            学生員 望月 寬 $ ^{*} $ 非会員 浅野 晃 $ ^{**} $ 正 員 佐野 実 $ ^{**} $ 正 員 高橋 聖 $ ^{*} $ 正 員 中村 英夫 $ ^{*} $
+    u1_3    Section-header  A Development of the High-capacity Data Transmission System on Track Circuit Using Spread Spectrum Communication
+========================================================================================================
+[25] 00419_jshwr_17_0_17_0_42 B | class=正文首段/摘要/残行误取 sim=0.084
+  G: リアルタイム豪雨防災情報webの質的評価の試み
+  P: 本研究では， 防災関連ホームページの収録情報や使いやすさに関するチェックシートを作成し， これに基づいて防災関連ページを調べ， 今後の防災ページ改良のために， 収録されている情報の傾向や， 課題に関しての整理を行った. 
+  pages=2
+  >> GOLD 命中: p1/u0_2/Section-header
+  >> PRED 命中: p1/u0_6/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     水文・水資源学会2004年研究発表会要旨集
+    u0_1    Text            (21)
+    u0_2    Section-header  リアルタイム豪雨防災情報webの質的評価の試み
+    u0_3    Text            ○牛山素行(東北大学災害制御研究センター)
+    u0_4    Section-header  1. はじめに
+    u0_5    Text            近年, 豪雨災害の分野では, 雨量・水位などのリアルタイム観測情報の提供を核とした防災情報ページの整備が進んでいる. 全国規模では, 2001年6月の国土交通省河川局所管雨量・水位観測所のほぼすべての公開, 2003年6月の国土交通省河川局・道路局・気象庁のデータ一元化公開(防災情報提供センター)な
+    u0_6    Text            本研究では、防災関連ホームページの収録情報や使いやすさに関するチェックシートを作成し、これに基づいて防災関連ページを調べ、今後の防災ページ改良のために、収録されている情報の傾向や、課題に関しての整理を行った。また、ここで用いた評価項目について、ユーザはどのように評価しているかについても合わせて調査し
+    u0_7    Section-header  2. 調査手法
+    u0_8    Text            チェックシートは, (1)豪雨防災情報の充実度, (2)防災ホームページおよび公的機関のホームページとしてのユーザビリティ・アクセサビリティの観点から作成した. (1)に関しては, 特にリアルタイム情報を中心に豪雨防災情報として提供可能と思われる情報を列挙し, (2)に関しては「自治体サイト・ユーザ
+    u0_9    Section-header  3. 調査結果
+    u0_11   Text            47都道府県(以下では単に県という)のホームページを参照したところ, 46県でなんらかの防災関係ページが開設されていた. このうち, その県の所管する観測所のリアルタイム雨量・水位等のデータが公開されていたのは36県であった(図1). 多くの県では, 水位に関しては警戒水位など, 災害の発生の目安と
+    u0_10   Picture         図 1 リアルタイム情報関係の集計結果
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     口頭発表
+    u1_1    Text            のアクセスがあっても参照しやすい軽量な構造であることも重要である。ユーザビリティ関連の評価項目のうち，HTML言語の記述内容など，ホームページ構造に関しては，特に必要以上に画像・ロゴなどを用いている県が目立った(8割)。画像を用いる場合，ALT属性を付加して，画像が表示されなくても何の画像が表示され
+    u1_2    Picture         図2 双方向性・信頼性関係の集計結果
+    u1_3    Text            情報に対する信頼性・双方向性などに関係する項目の集計結果が図2である。防災情報ページが県庁のトップページからリンクされているのは8割に上っているが，前述のように消防防災系とリアルタイムデータページが相互リンクされていない県が少なくないので，県庁トップページから防災ページに直接リンクがあってもリアルタ
+========================================================================================================
+[26] 00458_jfeskouen_138_0_138_103 B | class=正文首段/摘要/残行误取 sim=0.166
+  G: Al 基合金の鋳造組織予測のための核生成頻度の評価
+  P: 鋳造材の組織予測が可能になれば、目的とする組織を得るための鋳造方案を事前の計算機シミュレーションにより作成することが出来、鋳造工程全体の時間と費用が大きく削減される。しかし、凝固組織予測においては、結晶核を任意の場所に生
+  pages=1
+  >> GOLD 命中: p1/u0_1/Page-header
+  >> PRED 命中: p1/u0_4/Text
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     (103)
+    u0_1    Page-header     Al 基合金の鋳造組織予測のための核生成頻度の評価
+    u0_2    Text            北海道大学（院） ○城澤広幸 北海道大学工学研究科 大笹憲一、成田敏夫 増加とともに減少した。図1にシミュレーションにより求めた Al-Si 二元合金の一方向凝固組織を示す。下部から柱状晶が発達し，上部で等軸晶領域へと遷移しているが，Si 組成の増加とともに等軸晶領域が幾分拡大している。この組織は，
+    u0_3    Section-header  1. 緒言
+    u0_4    Text            鋳造材の組織予測が可能になれば、目的とする組織を得るための鋳造方案を事前の計算機シミュレーションにより作成することが出来、鋳造工程全体の時間と費用が大きく削減される。しかし、凝固組織予測においては、結晶核を任意の場所に生成させる必要があり、過冷度に対応した異質核生成頻度の評価が重要になる。
+    u0_5    Text            本研究では、AI 基合金を試料として一方向凝固実験を行い、そのマクロ結晶粒組織をシミュレーションにおいて再現することにより、AI 基合金の核生成頻度を過冷度の関数として評価した。
+    u0_6    Picture         1%Si 3%Si 図1 シミュレーションによる Al-Si 二元合金の 一方向凝固試料のマクロ結晶粒組織
+    u0_7    Section-header  2. 方法
+    u0_8    Text            試料として鋳造用 Al 合金の基本成分である Al-Si 二元合金および実用 Al 基多成分系合金を対象とした。二元合金では Si 組成を 1%～9%まで変化させて実験を行った。内径 32mm，高さ 230mm の予熱したイソライト鋳型を水冷チル板上に設置し，試料溶湯を鋳込んで一方向凝固実験を行い，
+    u0_9    Text            シミュレーションはモンテカルロ法に伝熱解析と拡散解析を組み合わせた手法を用いて行った。異質核生成の確率は、過冷度ΔTのべき乗に比例するとした確率関数を用いて取り扱った。実験で得られたマクロ組織の柱状晶一等軸晶遷移位置が再現できるように確率関数のべき指数を核生成パラメータとして決定した。
+    u0_10   Text            5%Si
+    u0_14   Section-header  3. 结果
+========================================================================================================
+[27] 00629_ajps_9_4_9_317 B | class=栏目标题或会议企划行 sim=0.06
+  G: 磁性アタッチメントの臨床とその展望
+  P: ◆企画：第2 回補綴歯科臨床研鑽会プロソ ’16 ／シンポジウム2「オーバーデンチャーによる機能回復
+  pages=9
+  >> GOLD 命中: p1/u0_3/Section-header ; p3/u2_0/Page-header ; p5/u4_0/Page-header ; p7/u6_0/Page-header
+  >> PRED 命中: p1/u0_1/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     日補綴会誌 Ann Jpn Prosthodont Soc 9: 317-325, 2017
+    u0_1    Section-header  ◆企画：第2 回補綴歯科臨床研鑽会プロソ ’16 ／シンポジウム2「オーバーデンチャーによる機能回復
+    u0_16   Section-header  依賴論文
+    u0_2    Page-header     依 頼 論 文
+    u0_3    Section-header  磁性アタッチメントの臨床とその展望
+    u0_4    Text            中村好徳 $ ^{a} $，田中孝 $ ^{b} $，神原亮 $ ^{c} $，熊野弘一 $ ^{c} $，増田達彦 $ ^{c} $，田中貴信 $ ^{c} $ The Status Quo and the Outlook in the near Future for Magnetic Attac
+    u0_15   Text            中村好徳<sup>a</sup>, 田中 孝<sup>b</sup>, 神原 亮<sup>c</sup>, 熊野弘一<sup>c</sup>, 増田達彦<sup>c</sup>, 田中貴信<sup>c</sup>
+    u0_5    Text            Yoshinori Nakamura, DDS, PhD $ ^{a} $, Takashi Tanaka $ ^{b} $, Ryo Kanbara, DDS, PhD $ ^{c} $, Hirokazu Kumano, DDS, PhD $ ^{c} $, Tatsuhiko Masuda, 
+    u0_17   Section-header  抄錄
+    u0_6    Section-header  抄 録
+    u0_7    Text            1992 年にわが国で初めての実用的な磁性アタッチメントが開発されて以来，既に四半世紀が経過したことになるが，この臨床システムも，既にありふれた日常的な術式となっている． 磁性アタッチメントは，日本磁気歯科学会の主要メンバーが中心となり開発，改良を行い，2012 年には，わが国から提案された磁性アタ
+    u0_8    Section-header  I. はじめに
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-number     318
+    u1_1    Page-header     日補綴会誌 9 巻 4 号（2017）
+    u1_2    Picture         図1 磁性アタッチメント義歯の基本構造
+    u1_3    Picture         図 2 Magnotelescopic Crown（MT 冠）模式図
+========================================================================================================
+[28] 00734_jsmefed_2015_0_2015__GS15-1_ B | class=英文题名替代日文题名 sim=0.0
+  G: 超音速混合に対するキャビティ自励振動促進の効果
+  P: Enhancement of Cavity-induced Pressure Oscillation for Supersonic Mixing
+  pages=4
+  >> GOLD 命中: p1/u0_3/Section-header
+  >> PRED 命中: p1/u0_3/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     The Japan Society of Mechanical Engineers
+    u0_1    Page-header     GS15
+    u0_2    Page-header     日本機械学会流体工学部門講演会講演論文集 (2015.11.7-8, 東京) Copyright ©2015 一般社団法人 日本機械学会
+    u0_3    Section-header  超音速混合に対するキャビティ自励振動促進の効果 Enhancement of Cavity-induced Pressure Oscillation for Supersonic Mixing 正 アラム・アシュラフル (松江高専) ○学 佐藤 秀樹 (松江高専) 正 高尾 学 (松江高専) 正 瀬
+    u0_15   Text            
+    u0_4    Text            Ashraful ALAM, National Institute of Technology, Matsue College, 14-4 Nishiikuma, Matsue, Shimane 690-8518 ○ Hideki SATO, Advanced Engineering Faculty
+    u0_5    Text            Key Words: Compressible flow, Mixing, Numerical Simulation, Oscillation governing equations. A fully implicit method was implemented on the present sp
+    u0_6    Section-header  1. Introduction
+    u0_7    Text            Over last few decades, many researches have been conducted to investigate the external (1~4) and internal (5~7) flows over cavity. The high-speed driv
+    u0_8    Text            1-3 Computational conditions A cavity was placed in the bottom wall of a supersonic channel to model the supersonic flows over cavity. The leading edg
+    u0_9    Text            The computational area was meshed with structural mesh elements using ICEM 13.0. The grids were densely clustered near the boundary or in the shear la
+    u0_10   Text            The supersonic incoming flow having free stream Mach number of $ M=1.73 $ was driven over the cavity. The inlet total pressure and temperature were $ 
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     The Japan Society of Mechanical Engineers
+    u1_2    Picture         (a) pressure at point d (b) pressure at point f1
+    u1_1    Picture         (a) Computational domain (b) Circular-contoured leading edge (CLE-R12~24) (c) Slanted leading edge (SLE0~30) (d)Circular contour to 30º slant leading 
+    u1_3    Picture         Fig. 2 Time histories of pressure for the cavity with circular-contoured leading edge (CLE-R12~24) (a) pressure at point d (b) pressure at point f1 Fi
+========================================================================================================
+[29] 00903_jspfsm_66_5_66_386 B | class=正文首段/摘要/残行误取 sim=0.0
+  G: 第26回日本体力医学会東北地方会
+  P: 較すると，平均寿命から健康寿命の差が男性では0.5歳，女性では0.3歳延伸している．つまり平均寿命の延びに，健康寿命が追いついていない．健康寿命の延伸のためには，予防介入が必須である．特に，健康増進や，特異的予防で疾病の
+  pages=5
+  >> GOLD 命中: p1/u0_2/Section-header
+  >> PRED 命中: p1/u0_3/Text ; p1/u0_17/Text
+  --- page 1 (in_ref=False) ---
+    u0_1    Page-header     日本体力医学会地方会抄録
+    u0_0    Page-number     386
+    u0_2    Section-header  第26回日本体力医学会東北地方会
+    u0_3    Text            較すると，平均寿命から健康寿命の差が男性では0.5歳，女性では0.3歳延伸している．つまり平均寿命の延びに，健康寿命が追いついていない．健康寿命の延伸のためには，予防介入が必須である．特に，健康増進や，特異的予防で疾病の発生を未然に防ぐ一次予防が重要で，生活習慣の改善，生活環境改善，運動，身体活動量
+    u0_4    Text            開 催 日：平成29年4 月1日（土）
+    u0_5    Text            会 場：秋田県総合保健センター（2F 大会議室）
+    u0_6    Text            当番幹事：吉崎克明（秋田リハビリテーション学院）
+    u0_7    Section-header  【基調講演】
+    u0_8    Section-header  中高年の体力と運動
+    u0_9    Text            松永俊樹（秋田大学医学部附属病院リハビリテーション科）平成27年のわが国の平均寿命は，厚生労働省の発表によると男性が80.79歳，女性が87.05歳で，ともに過去最高を更新した．一方で，日常生活に制限のない期間（健康寿命）は，内閣府公表の平成28年度版高齢社会白書によると，平成25年時点で男性が71
+    u0_10   Section-header  2. 健康長寿の阻害因子，その大きさと対策
+    u0_11   Section-header  鈴木一夫（本荘第一病院保健センター）
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     日本体力医学会地方会抄録
+    u1_1    Page-number     387
+    u1_3    Text            的に歩くべ通信による健康情報を配信するとともに，平均歩数の上位チームには表彰を実施した．記録の提出や健康情報の配信等はチームリーダーとメールで行った．一同に集まる集合型の講座とは違い，気軽に自分のペースで参加できることから，参加者が増え，歩数の増加もみられるなど，一定の成果が出ているところである． 
+    u1_2    Text            たがん死亡危険因子の解析（祖父江. 医学界新聞 2017; 3205:7）を用いて，短命をもたらす危険因子（長寿阻害因子）を確定して，その影響を死亡数などの数値として定量的にまとめていく. 結果 1）から，死亡数が 1位から7位までの危険因子によって41.7万人の日本人が早期死亡していて，これは日本
+========================================================================================================
+[30] 00930_ijoms_19_2_19_71 B | class=占位或非题名行（机构/单位/作者/元数据/乱码） sim=0.217
+  G: Transition and Distribution of Dental Hygienists and Nurses in Japan
+  P: Article History
+  pages=10
+  >> GOLD 命中: p1/u0_3/Section-header
+  >> PRED 命中: p1/u0_5/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     Int J Oral-Med Sci 19（2）:71–80, 2020
+    u0_1    Page-number     71
+    u0_2    Text            Original Article
+    u0_3    Section-header  Transition and Distribution of Dental Hygienists and Nurses in Japan
+    u0_4    Text            Hiroya Gotouda,<sup>1</sup> Yasuhiro Okamoto,<sup>2</sup> Akina Okamoto,<sup>3</sup> Akemi Kadowaki,<sup>3</sup> Hiromi Nakazawa,<sup>3</sup> Mika Tak
+    u0_5    Section-header  Article History
+    u0_6    Section-header  Abstract
+    u0_7    Text            Received 30 March 2020 Accepted 22 April 2020 We observed different trends of change in the number of workers by occupation over the last 20 years (19
+    u0_8    Text            There has been an increasing shortage of dental hygienists in local medical institu tions in the recent years. Several studies have investigated the r
+    u0_9    Text            We observed different trends of change in the number of workers by occupation over the last 20 years (1998-2018). The number of dental hygienists and 
+    u0_10   Text            Keywords： social dentistry, transition and distribution, dental hygienists, nurses, dental technicians There has been an increasing shortage of dental
+    u0_11   Section-header  Introduction
+  --- page 2 (in_ref=False) ---
+    u1_1    Page-header     Int J Oral-Med Sci 19（2）:71–80, 2020
+    u1_0    Page-number     72
+    u1_2    Text            and public health nurses is especially important (3–7).
+    u1_3    Text            and statistical analyses were performed using the IBM SPSS statistical software v26.0 (IBM, Armonk, NY, USA).
+========================================================================================================
+[31] 00938_amjsp_2011s_0_2011s_0_128 B | class=正文首段/摘要/残行误取 sim=0.142
+  G: 歯科衛生短大学生の喫煙に関する意識変化に関する調査
+  P: 【対象および方法】対象：日本歯科大学新潟短期大学平成 22 年度第3学年（1年次57名，3年次58名），臨床実習6ヵ月経過調査時期：1年次5月に実施した喫煙の為害性に関する講義の前後および3年次4月オリエンテーション時（
+  pages=1
+  >> GOLD 命中: p1/u0_0/Text
+  >> PRED 命中: p1/u0_2/Text
+  --- page 1 (in_ref=False) ---
+    u0_5    Picture         
+    u0_0    Text            歯科衛生短大学生の喫煙に関する意識変化に関する調査 大森みさき
+    u0_1    Text            キーワード：歯科衛生士，喫煙，質問票調査 【目的】日本歯科大学新潟キャンパスは平成19年4月より敷地内を全面禁煙とし，毎年新入生を対象として喫煙の為害性に関する講演会を行っている。教育の短期的および長期的効果と今後の教育内容を検討するため、第3学年を対象に1年次に実施した講義前後および3年次（講義2
+    u0_2    Text            【対象および方法】対象：日本歯科大学新潟短期大学平成 22 年度第3学年（1年次57名，3年次58名），臨床実習6ヵ月経過調査時期：1年次5月に実施した喫煙の為害性に関する講義の前後および3年次4月オリエンテーション時（講義2年後）。 質問紙：WHO国際結核胸部疾患予防連合の「喫煙と健康」委員会の質
+    u0_3    Text            【結果】学生全員から回答を得た。（1年次57名，3年次58名女性のみ）内訳は喫煙者3名，前喫煙者2名, 非喫煙者52名であった。自分の禁煙の動機，または喫煙しない理由として重視する項目は患者に対して，または医療従事者としてよい手本になると回答した者が1年次より3年次で増加した。一方で講義直後より3年
+    u0_4    Text            【結論】学生が病院実習中に禁煙支援に関わる機会がないため，喫煙に関わる医学的知識および患者の禁煙支援に携わる意識の低下がみられた。病院スタッフの禁煙支援に携わる意識改革および学生の実習体制を整えることが必要と考えられた。
+========================================================================================================
+[32] 01061_johokanri_55_10_55_705 B | class=英文题名替代日文题名 sim=0.0
+  G: ビッグデータの潮流とデータエコシステム
+  P: Big data and data eco-system
+  pages=7
+  >> GOLD 命中: p1/u0_0/Page-header ; p1/u0_1/Section-header ; p3/u2_0/Page-header ; p5/u4_0/Page-header
+  >> PRED 命中: p1/u0_2/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     ビッグデータの潮流とデータエコシステム
+    u0_1    Section-header  ビッグデータの潮流とデータエコシステム
+    u0_2    Section-header  ## Big data and data eco-system
+    u0_15   Text            喜連川 優¹ KITSUREGAWA Masaru¹
+    u0_3    Text            喜連川 優<sup>1</sup>
+    u0_4    Text            1 東京大学生産技術研究所 (〒153-8505 東京都目黒区駒場4-6-1) 1 Institute of Industrial Science, The University of Tokyo (4-6-1 Komaba Meguro-Ku, Tokyo 153-8505)
+    u0_5    Text            原稿受理 （2012-10-16）情報管理 55(10), 705-711, doi: 10.1241/johokanri.55.705 (http://dx.doi.org/10.1241/johokanri.55.705)
+    u0_16   Section-header  ## 著者抄録
+    u0_6    Text            米国が2億ドルの研究開発投資をするとの発表以来，「ビッグデータ」なるITキーワードが急に取り上げられるようになった。本稿では，ビッグデータの背景について述べると同時に，情報爆発，情報大航海プロジェクトを振り返りながら，その本質について考察する。加えて，ITメディアを取り上げ，動画を用いつつ，ビッグデ
+    u0_7    Text            ## キーワード 情報爆発, ビッグデータ, Twitter, 第4の科学, e-science
+    u0_8    Section-header  1. ビッグデータと情報爆発
+    u0_9    Text            しれない。学会でも数多くのセッションやパネルがビッグデータを取り上げているのが実情である。
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     情報管理 JOHO KANRI2013vol.55 no.10J o u r n a l o f I n f o r m a t i o n P r o c e s s i n g a n d M a n a g e m e n t
+    u1_1    Page-header     1
+    u1_2    Page-header     http://johokanri.jp/
+    u1_3    Page-header     January
+========================================================================================================
+[33] 01096_johokanri_45_9_45_9_613 B | class=英文题名替代日文题名 sim=0.33
+  G: 学術リンキング —S・F・XとOpenURL—
+  P: Linking in the scholarly information environment —S・F・X and OpenURL—
+  pages=8
+  >> GOLD 未在文本层命中
+  >> PRED 命中: p1/u0_5/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     解説
+    u0_1    Section-header  # 学術ランキング —S・F・XとOpenURL—
+    u0_2    Section-header  増田 豊¹
+    u0_3    Text            著者抄録：Webベースの学術出版チャネルが拡大する中で，利用者を最適な情報資源へ誘導することは電子図書館に求められる機能になりつつある。本稿では，柔軟で発展性のある方法で状況に応じたリンキングを実現するS·F·Xにフォーカスを当て，誕生の背景，従来のリンキングとの違い，システム構成と今後の学術リンキ
+    u0_4    Text            キーワード： S·F·X，OpenURL，状況判断型リンク，OpenURL Resolver，NISO，Committee AX，Appropriate Copy，CrossRef，電子図書館
+    u0_5    Section-header  Linking in the scholarly information environment
+    u0_6    Text            —S.F.X and OpenURL— MASUDA Yutaka $ ^{1} $
+    u0_7    Text            MASUDA Yutaka¹ Author Abstract: This article highlights S・F・X and OpenURL standard. S・F・X is the one of the most advanced linking solution for the Web
+    u0_8    Text            Key words: S·F·X, OpenURL, Context-Sensitive Link, OpenURL Resolver, NISO, Committee AX, Appropriate Copy, CrossRef, digital library 原稿受理（2002-10-25）
+    u0_9    Text            （情報管理 45 (9): 613-620）
+    u0_10   Section-header  ## 1. はじめに
+    u0_11   Text            名詞となっているS・F・Xとその基盤をなすOpenURLについて概説する。
+  --- page 2 (in_ref=False) ---
+    u1_0    Page-header     614 情報
+    u1_1    Page-header     管理 Vol. 45 No. 9 December 2002
+    u1_2    Text            元の文献の主題や性格に依存するほか，利用機関や所属部署，さらには個々の利用者ごとに異なる可能性がある。また，同じ利用者に対しても利用時間などにより変わるケースも考えられる。Appropriate Copyの所在もさまざまであり，インターネットやイントラネット，無料・有料のサービス，電子ジャーナルやサ
+    u1_3    Text            能である「OPACリンク」だろう。これら2種類のリンクとResolverを設置した場合の比較を図1にチャート化した。
+========================================================================================================
+[34] 02046_jans_40_0_40_40529 B | class=英文题名替代日文题名 sim=0.0
+  G: 病院看護部の災害への備え意識の基礎的研究
+  P: Fundamental Study of Preparedness Consciousness to Disaster of Japanese Hospital Nursing Department
+  pages=8
+  >> GOLD 命中: p1/u0_2/Section-header ; p3/u2_0/Page-header ; p5/u4_0/Page-header ; p7/u6_0/Page-header
+  >> PRED 命中: p1/u0_3/Section-header
+  --- page 1 (in_ref=False) ---
+    u0_0    Page-header     日本看護科学会誌 J. Jpn. Acad. Nurs. Sci., Vol. 40, pp. 529–536, 2020 DOI: 10.5630/jans.40.529
+    u0_1    Page-header     原 著
+    u0_2    Section-header  病院看護部の災害への備え意識の基礎的研究
+    u0_3    Section-header  Fundamental Study of Preparedness Consciousness to Disaster of Japanese Hospital Nursing Department 西上あゆみ 1),*, 山崎達枝 2), 久保田聰美 3)
+    u0_4    Text            西上あゆみ $ ^{1)} $,*,山崎達枝 $ ^{2)} $，久保田聰美 $ ^{3)} $ Ayumi Nishigami, Tatsue Yamazaki, Satomi Kubota キーワード：病院看護部，災害，備え，災害拠点病院
+    u0_5    Text            キーワード：病院看護部，災害，備え，災害拠点病院 Key words：Nursing departments of hospitals, Disaster, Preparedness, Disaster base hospitals
+    u0_6    Section-header  Abstract
+    u0_7    Text            Aim: The present study, involving the nursing departments of Japanese hospitals, aimed to examine the status of their preparedness for and awareness o
+    u0_8    Text            Methods: The subjects were people who represent nursing departments of hospitals in Japan. They were asked to respond, on a webpage or by mail, to a q
+    u0_9    Text            Ethical considerations: An anonymous survey was conducted with the approval of the research ethics committee of the institute of the principal investi
+    u0_10   Text            Results: Analysis of 1,986 responses was conducted. The number of disaster base hospitals was 414 (20.8%). Regarding the status of preparedness for di
+    u0_11   Text            Conclusion: Although people in the nursing departments of Japanese hospitals had stocks of supplies and manuals to respond to emergency situations, th
+  --- page 2 (in_ref=False) ---
+    u1_0    Text            倫理的配慮：調査は無記名で行い，研究代表者の所属する研究倫理委員会の承認を得て実施した 結果：1,986 件で分析を行い，災害拠点病院は 414 施設（20.8%）であった．災害に関する備えの現状では，設備準備は備蓄（91.0%），対策組織（77.4%）があり，災害拠点病院の指定の有無で結果は異なっ
+    u1_1    Section-header  Ⅰ．は じ め に
+    u1_2    Text            し，災害時のかなめともいえる災害拠点病院自体も，指定を受けていない病院（以下，非災害拠点病院）の手本となる役割もありながらどのように備えられているか，どの程度優れているかに関する調査も見られないため，これについても明確にしておく必要がある。 どのような病院においても看護部は，24時間365日看護師を
+    u1_3    Text            昨今の頻発する災害への対策は，病院看護部管理者にとって喫緊の課題である．国立保健医療科学院生活環境研究部における「病院における災害対策の実施状況に関する研究」（小林，2012）においても「災害発生時に医療提供機能を維持するためには，建物の構造的耐震性の確保とともに，運営面での災害対策についても，より
