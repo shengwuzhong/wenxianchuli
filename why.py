@@ -123,12 +123,15 @@ def show_doc(doc, root, ws_name):
 
     # 权威 1: 运行时 QC
     r = qc.qc_of(doc, out_dir, ner_root)
-    verdict = {"": "通过", "nonregular": "非正规论文(非缺陷档)",
+    verdict = {"": "通过",
                "novol": "免卷档(仅韩文白名单命中, 本库日文语料通常不出现)",
+               "warn": "待定(实体未检测)",
                "bad": "异常"}.get(r["level"], r["level"])
     print("\n[1 权威·红绿] qc.qc_of → %s" % verdict)
-    if r["issues"]:
+    if r.get("issues"):
         print("   缺项: %s" % ", ".join(r["issues"]))
+    if r.get("type_special"):
+        print("   文献类型: %s（类型独立于红绿, 2026-12-08 A2）" % r.get("doc_class"))
     print("   语言=%s  (红绿只认这一处, 下面任何说法都不覆盖它)" % r.get("language", "?"))
 
     # 权威 2: 字段来源

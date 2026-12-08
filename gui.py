@@ -686,7 +686,7 @@ class App(tk.Tk):
         ttk.Label(viewbar, text="状态").pack(side="left")
         self.filter_var = tk.StringVar(value="全部")
         filter_box = ttk.Combobox(viewbar, textvariable=self.filter_var, width=8, state="readonly",
-                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "待定", "非正规", "特殊", "未跑", "未跑NER", "完成"))
+                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "待定", "特殊类型", "特殊", "未跑", "未跑NER", "完成"))
         filter_box.pack(side="left", padx=4)
         filter_box.bind("<<ComboboxSelected>>", lambda _ev: self._apply_view())
         ttk.Label(viewbar, text="语言").pack(side="left", padx=(8, 0))
@@ -727,7 +727,7 @@ class App(tk.Tk):
         self._ent_colspec = tuple((k, w, zh, "w") for k, zh, w in entview.COLUMNS)
         self._set_columns(self._doc_colspec)
         self.tree.tag_configure("qc_bad", foreground="#b03030")
-        self.tree.tag_configure("qc_nonregular", foreground="#2563eb")
+        self.tree.tag_configure("qc_nonregular", foreground="#2563eb")  # 特殊类型(書評/予稿集/目次…): 蓝
         self.tree.tag_configure("qc_novol", foreground="#7c3aed")   # 免卷期刊: 紫
         self.tree.tag_configure("qc_warn", foreground="#b45309")    # 待定: 必有项齐但三类实体未检测
         self.tree.tag_configure("state_complete", foreground="#000000")
@@ -976,7 +976,7 @@ class App(tk.Tk):
             return "qc_bad"
         if qr and qr.get("level") == "novol":
             return "qc_novol"
-        if qr and qr.get("level") == "nonregular":
+        if qr and qr.get("type_special"):
             return "qc_nonregular"
         if qr and qr.get("level") == "warn":
             return "qc_warn"
@@ -1096,7 +1096,7 @@ class App(tk.Tk):
                 continue
             if mode == "待定" and not (qr and qr.get("level") == "warn"):
                 continue
-            if mode == "非正规" and not (qr and qr.get("level") == "nonregular"):
+            if mode == "特殊类型" and not (qr and qr.get("type_special")):
                 continue
             if mode == "特殊" and not (qr and qr.get("level") == "novol"):
                 continue

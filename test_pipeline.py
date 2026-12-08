@@ -600,9 +600,10 @@ class StageRunTest(unittest.TestCase):
             app.filter_var.set("未通过")
             app._apply_view()
             self.assertEqual(app.tree.get_children(), ("doc4",))
-            app._qc_results["doc1"] = {"language": "韩文", "label": "◇ 非正规论文",
-                                        "level": "nonregular", "issues": ["摘要"]}
-            app.filter_var.set("非正规")
+            app._qc_results["doc1"] = {"language": "韩文", "label": "✔ · 多篇要旨集",
+                                        "level": "", "type_special": True,
+                                        "doc_class": "multi_abstract", "issues": []}
+            app.filter_var.set("特殊类型")
             app._apply_view()
             self.assertEqual(app.tree.get_children(), ("doc1",))
             self.assertEqual(str(app.tree.tag_configure("qc_nonregular", "foreground")), "#2563eb")
@@ -3214,20 +3215,45 @@ class NonRegularArticleATest(unittest.TestCase):
                     "abstract": qc.PRESENT, "keywords": qc.PRESENT}
             self.assertTrue(qc._non_regular_article(str(dd), meta, pres))
 
-    def test_qc_of_passes_presence_to_non_regular(self):
-        """防回归: _qc_of 必须把 pres 传给非正规判定。"""
+    def test_doc_class_from_document_type(self):
+        """A2: 类型优先取 metadata.document_type; article 才做書評/巻頭言兜底。"""
+        import qc
+        self.assertEqual(qc.doc_class_of("d", "/nonexistent", {"document_type": "multi_abstract"}),
+                         "multi_abstract")
+        self.assertEqual(qc.doc_class_of("d", "/nonexistent", {}), "article")
+
+    def test_qc_of_returns_type_special_without_affecting_level(self):
+        """A2: 类型独立于级别 —— 目次且字段齐全 → level 通过 + type_special=True。"""
         import qc
         from unittest import mock
         with tempfile.TemporaryDirectory() as tmp:
             dd = pathlib.Path(tmp, "paper")
             dd.mkdir()
             (dd / "metadata.json").write_text(json.dumps(
-                {"authors": [{"name": "x"}], "title": {"value": "T"}}), encoding="utf-8")
+                {"document_type": "toc", "authors": [{"name": "x"}]}), encoding="utf-8")
             pres = {k: qc.PRESENT for k, _zh in qc.QC_REQUIRED}
             pres["body"] = qc.PRESENT
             pres["citation_spans"] = qc.PRESENT
-            pres["pages"] = qc.MISSING
-            with mock.patch.object(qc, "presence_of", return_value=pres), \
-                    mock.patch.object(qc, "_non_regular_article", return_value=False) as m:
-                qc._qc_of("paper", tmp, ner_root=tmp)
-            self.assertEqual(len(m.call_args[0]), 3)
+            with mock.patch.object(qc, "presence_of", return_value=pres):
+                r = qc._qc_of("paper", tmp, ner_root=tmp)
+            self.assertEqual(r["level"], "")
+            self.assertTrue(r["type_special"])
+            self.assertIn(u"目次", r["label"])
+
+    def test_article_with_missing_field_is_bad_not_special(self):
+        """A2: 论文缺项 → bad; 类型仍是 article(不再有 nonregular 洗白)。"""
+        import qc
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = pathlib.Path(tmp, "paper")
+            dd.mkdir()
+            (dd / "metadata.json").write_text(json.dumps(
+                {"document_type": "article", "authors": [{"name": "x"}]}), encoding="utf-8")
+            pres = {k: qc.PRESENT for k, _zh in qc.QC_REQUIRED}
+            pres["body"] = qc.PRESENT
+            pres["citation_spans"] = qc.PRESENT
+            pres["abstract"] = qc.MISSING
+            with mock.patch.object(qc, "presence_of", return_value=pres):
+                r = qc._qc_of("paper", tmp, ner_root=tmp)
+            self.assertEqual(r["level"], "bad")
+            self.assertFalse(r["type_special"])
