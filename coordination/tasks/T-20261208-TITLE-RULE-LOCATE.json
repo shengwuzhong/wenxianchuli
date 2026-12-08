@@ -34,7 +34,7 @@
  "notes": "输入 coordination/eval/tasks_inputs/title_rule_targets.csv（从 WB 自己的 title_wrong_59 分类里筛 fixability=规则）。Integrator 据此改 issue.py；WB 不改代码。规则: 只推 agent/workbuddy/<task>, 禁止直推 main; 交付带 review json。",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "claimed",
+ "status": "review",
  "title": "标题「可规则修」子集逐篇定位单",
- "updated_at": "2026-12-08T09:01:07+08:00"
+ "updated_at": "2026-12-08T01:15:49+00:00"
 }
