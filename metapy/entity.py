@@ -1558,7 +1558,15 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
         return None
     with io.open(meta_fp, encoding="utf-8") as fh:
         meta = json.load(fh)
-    blocks = load_body_blocks(doc, out_root, types=CONTENT_TYPES | {"Caption"})
+    # 2026-12-08[T-20261208-ENT-BLOCKS] WB ENTITY-LOCATE 实证: 数据集/软件的 gold 有 28 行落在
+    # in_ref 页、11 行落在 Picture/Section-header 块，旧块集合必然读不到。两条都可单独开关。
+    _ent_ref = os.environ.get("KCI_ENT_REF") == "1"
+    _ent_types = os.environ.get("KCI_ENT_TYPES") != "0"
+    _ds_extra = {"Caption"} | ({"Picture", "Section-header"} if _ent_types else set())
+    # 软件仍用旧块集合（Caption 不加 Picture/Section-header）：2025_1 实证 Picture 图注里的
+    # QGIS 会顶替正文的 SPW Ver. 2，属替换型回归；datasets 才放宽。
+    blocks = load_body_blocks(doc, out_root, include_ref=_ent_ref,
+                              types=CONTENT_TYPES | {"Caption"})
     fblocks = load_body_blocks(doc, out_root, include_ref=True)
     body, body_has_mark = _build_body_detail(blocks, None, doc, out_root)
     funding = _dedup(_extract_funding(fblocks))
@@ -1566,7 +1574,8 @@ def entity_doc(doc, out_root, ner_root=None, llm_product=None, llm_audit=None):
     # 2026-12-02[T-20261202-JP-DATASET-RECALL-2] 数据集要读表格块：数据库名/accession
     # 常只出现在表头（00334 的「Swiss-Prot Protein ID」表），正文块里没有。
     # 只给 datasets 用带 Table 的块，避免 Table 噪声渗进 funding/software。
-    ds_blocks = load_body_blocks(doc, out_root, types=CONTENT_TYPES | {"Caption", "Table"})
+    ds_blocks = load_body_blocks(doc, out_root, include_ref=_ent_ref,
+                                 types=CONTENT_TYPES | _ds_extra | {"Table"})
     datasets = _dedup(_extract_datasets(ds_blocks))
 
     # 2026-12-01: 规则抽不到资助时, 单篇开 include_ref 跑一次 LLM 兜底。
