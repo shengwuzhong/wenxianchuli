@@ -9,7 +9,7 @@ import copy
 import io
 import json
 import os
-import re
+import os, re
 
 from .front_vertical import extract_page
 from .ja_names import enrich_author
@@ -35,7 +35,7 @@ def _bad_title(t):
     t = str(t or "").strip()
     if not t:
         return True
-    if len(t) > 60:
+    if len(t) > int(os.environ.get("KCI_BAD_TITLE_MAX", "120")):
         return True
     if re.search(r"[。！？!?]\s*$", t):
         return True

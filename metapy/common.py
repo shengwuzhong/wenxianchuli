@@ -338,7 +338,8 @@ def _col_of_b(u, boundary, W):
         return 0
     return 0 if (u["box"][0] + u["box"][2]) / 2.0 < boundary else 1
 
-TITLE_ZONE = (0.06, 0.52)      # 标题区(页高比例, 打分因子非硬切——running头/专题可能更大)
+_tz = os.environ.get("KCI_TITLE_ZONE", "0.03,0.58").split(",")
+TITLE_ZONE = (float(_tz[0]), float(_tz[1]))   # 可通过 KCI_TITLE_ZONE="0.03,0.58" 调整      # 标题区(页高比例, 打分因子非硬切——running头/专题可能更大)
 
 TITLE_EN_ZONE = (0.06, 0.62)
 

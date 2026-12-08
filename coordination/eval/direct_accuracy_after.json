@@ -11,27 +11,27 @@
  "rows": [
   {
    "absent": 7,
-   "accuracy": 0.7814,
+   "accuracy": 0.7993,
    "backfill": 0,
    "backfill_rate": 0.0,
-   "ceiling": 0.9391,
+   "ceiling": 0.9427,
    "cls": "标题",
-   "correct": 218,
+   "correct": 223,
    "denom": 279,
    "extra_noise": 0,
-   "fixable": 55,
+   "fixable": 50,
    "miss": 2,
    "neg_ok": 4,
    "noise_denom": 7,
    "noise_rate": 0.4286,
    "present": 279,
    "root_absent": 4,
-   "root_full": 55,
+   "root_full": 50,
    "root_partial": 2,
    "tp_noise": 3,
    "undetected": 9,
    "unverifiable": 0,
-   "wrong": 59
+   "wrong": 54
   },
   {
    "absent": 16,
