@@ -66,6 +66,21 @@ def _split_entries_block(t, style):
     t = (t or "").strip()
     if not t:
         return []
+    # 2026-12-08[T-20261208-REF-INLINE-NUM] 条目**内联**在同一块里，用 `26）`/`26)` 分隔
+    # （00046 实证：`Science 317 ; 1554―1557 : 2007 / 26）Cohen PL, …`，整块只出 0 条）。
+    # 命中 >=3 个内联编号时按编号切，直接返回条目。
+    if os.environ.get("KCI_REF_INLINE_SPLIT") != "0":
+        _marks = list(re.finditer(u"(?:^|(?<=[\\s/／]))(\\d{1,3})\\s*[）)]", t))
+        if len(_marks) >= 3:
+            _out = []
+            for _i, _mm in enumerate(_marks):
+                _s = _mm.end()
+                _e = _marks[_i + 1].start() if _i + 1 < len(_marks) else len(t)
+                _body = t[_s:_e].strip(u" /／,，")
+                if _body:
+                    _out.append((int(_mm.group(1)), _body))
+            if _out:
+                return _out
     # (2026-11-12 T-20261112-WB-REFS-JA) 多行按行切: 日文文献块常见'一行一条'('著者(年): 題名.
     # 誌名, 巻, 頁' 每行独立), 但 AY_HEAD 只认英文/韩文头(不含日文汉字/仮名), 日文条目被并入前一条
     # (52_230725 u6_6 7 行只出 3 条实证)。原判据 all(_ja_line_selfcontained) 是 all-or-nothing:

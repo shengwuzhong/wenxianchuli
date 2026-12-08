@@ -32,6 +32,9 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# 2026-12-08: 流水线里多处用 set 决定顺序, 不同 PYTHONHASHSEED 会产生不同 metadata,
+# 导致 golden 同一代码两次重跑结果不同(set 迭代序)。测试统一固定 seed, 子进程继承。
+os.environ.setdefault("PYTHONHASHSEED", "0")
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 

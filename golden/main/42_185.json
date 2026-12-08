@@ -1,12 +1,12 @@
 {
  "doc": "42_185",
  "ws": "main",
- "frozen_at": "2026-12-02 14:16",
+ "frozen_at": "2026-12-08 14:39",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: cspan 上标形态放宽(HTML sup/串联多引)+普通式补片假名/混用括号, span 增量; 00170 去掉 0/1 号作者上标",
+ "note": "2026-12-08 hashseed=0 统一重冻",
  "metadata": {
   "doc": "42_185",
-  "generated": "2026-12-02T06:16:19.306685+00:00",
+  "generated": "2026-12-08 14:22",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -30,22 +30,7 @@
    "confidence": {
     "level": "high",
     "source": "regex"
-   },
-   "normalized": "唾液腺細胞の可塑性解析 ーマウスモデルを用いた実験的考察ー",
-   "normalized_map": [
-    {
-     "raw_span": [
-      0,
-      29
-     ],
-     "norm_span": [
-      0,
-      29
-     ],
-     "protected": false,
-     "kind": "text"
-    }
-   ]
+   }
   },
   "title_en": {
    "value": "Analysis of cellular plasticity in salivary glands using mouse models",
@@ -60,22 +45,7 @@
    "confidence": {
     "level": "high",
     "source": "regex"
-   },
-   "normalized": "Analysis of cellular plasticity in salivary glands using mouse models",
-   "normalized_map": [
-    {
-     "raw_span": [
-      0,
-      69
-     ],
-     "norm_span": [
-      0,
-      69
-     ],
-     "protected": false,
-     "kind": "text"
-    }
-   ]
+   }
   },
   "authors": [
    {
@@ -91,17 +61,12 @@
      765.2,
      896.6,
      822.1
-    ],
-    "normalized": "美島 健二",
-    "name_key": "美島健二",
-    "roman_normalized": "Kenji Mishima",
-    "roman_key": "kenjimishima",
-    "affiliation_normalized": "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
-    "affiliation_key": "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門"
+    ]
    }
   ],
   "affiliations": [
-   "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門"
+   "昭和医科大学歯学部口腔病態診断科学講座口腔病理学部門",
+   "Division of Pathology, Department of Oral Diagnostic Sciences, Showa Medical University School of Dentistry"
   ],
   "abstract": {
    "value": "細胞の可塑性とは，最終分化した細胞が他の分化した細胞や分化に逆行して，幹細胞などのより未分化な細胞に変化することである。唾液腺細胞における可塑性に関する解析は，マウスの顎下腺を用いた実験的解析がなされており，放射線照射や導管結紮後の再生過程において唾液腺細胞が可塑性を示すことが報告されている。また，我々は，マウス顎下腺より唾液腺筋上皮細胞の単離に成功し，in vitro における3次元的細胞培養系を用いて，その可塑性について検証したので本稿において概説したい。",
@@ -298,7 +263,7 @@
    {
     "num": 3,
     "style": "numbered",
-    "raw": "3) Huyghe A, Trajkova A, Lavial F. Cellular plasticity in reprogramming, rejuvenation and tumorigenesis: a pioneer TF perspective. Trends Cell Biol. 2024; 34: 255-267.",
+    "raw": "Huyghe A, Trajkova A, Lavial F. Cellular plasticity in reprogramming, rejuvenation and tumorigenesis: a pioneer TF perspective. Trends Cell Biol. 2024; 34: 255-267.\n",
     "page": 6,
     "box": [
      656.1,
@@ -308,15 +273,13 @@
     ],
     "uid": "u5_5",
     "authors": [
-     "Huyghe A",
-     "Trajkova A",
-     "Lavial F"
+     "Huyghe A"
     ],
-    "authors_raw": "Huyghe A, Trajkova A, Lavial F",
+    "authors_raw": "Huyghe A",
     "et_al": false,
     "year": "2024",
-    "title": "Cellular plasticity in reprogramming, rejuvenation and tumorigenesis: a pioneer TF perspective",
-    "source": "Trends Cell Biol",
+    "title": "Trajkova A",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "255-267",
@@ -324,25 +287,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Cellular plasticity in reprogramming, rejuvenation and tumorigenesis: a pioneer TF perspective",
-     "authors_raw": "Huyghe A, Trajkova A, Lavial F",
-     "year": "2024",
-     "source": "Trends Cell Biol"
     }
    },
    {
     "num": 4,
     "style": "numbered",
-    "raw": "4) Slack JM. Metaplasia and transdifferentiation: from pure biology to the clinic. Nat Rev Mol Cell Biol. 2007; 8: 369-378.",
+    "raw": "Slack JM. Metaplasia and transdifferentiation: from pure biology to the clinic. Nat Rev Mol Cell Biol. 2007; 8: 369-378.\n",
     "page": 6,
     "box": [
      656.1,
@@ -352,13 +309,26 @@
     ],
     "uid": "u5_5",
     "authors": [
-     "Slack JM"
+     "Slack JM",
+     "Metaplasia",
+     "transdifferentiation:",
+     "from",
+     "pure",
+     "biology",
+     "to",
+     "the",
+     "clinic",
+     "Nat",
+     "Rev",
+     "Mol",
+     "Cell",
+     "Biol"
     ],
-    "authors_raw": "Slack JM",
+    "authors_raw": "Slack JM. Metaplasia and transdifferentiation: from pure biology to the clinic. Nat Rev Mol Cell Biol",
     "et_al": false,
     "year": "2007",
-    "title": "Metaplasia and transdifferentiation: from pure biology to the clinic",
-    "source": "Nat Rev Mol Cell Biol",
+    "title": null,
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "369-378",
@@ -366,25 +336,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": null,
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
-     "level": "mid",
+     "level": "low",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Metaplasia and transdifferentiation: from pure biology to the clinic",
-     "authors_raw": "Slack JM",
-     "year": "2007",
-     "source": "Nat Rev Mol Cell Biol"
     }
    },
    {
     "num": 5,
     "style": "numbered",
-    "raw": "5) Giroux V, Rustgi AK. Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence. Nat Rev Cancer. 2017; 17: 594-604.",
+    "raw": "Giroux V, Rustgi AK. Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence. Nat Rev Cancer. 2017; 17: 594-604.\n",
     "page": 6,
     "box": [
      656.1,
@@ -394,14 +358,13 @@
     ],
     "uid": "u5_5",
     "authors": [
-     "Giroux V",
-     "Rustgi AK"
+     "Giroux V"
     ],
-    "authors_raw": "Giroux V, Rustgi AK",
+    "authors_raw": "Giroux V",
     "et_al": false,
     "year": "2017",
-    "title": "Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence",
-    "source": "Nat Rev Cancer",
+    "title": "Rustgi AK. Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence. Nat Rev Cancer",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "594-604",
@@ -409,19 +372,13 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Metaplasia: tissue injury adaptation and a precursor to the dysplasia-cancer sequence",
-     "authors_raw": "Giroux V, Rustgi AK",
-     "year": "2017",
-     "source": "Nat Rev Cancer"
     }
    },
    {
@@ -460,12 +417,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Preexisting pancreatic acinar cells contribute to acinar cell, but not islet beta cell, regeneration",
-     "authors_raw": "Desai BM, Oliver-Krasinski J, De Leon DD, et al",
-     "year": "2007",
-     "source": "J Clin Invest"
     }
    },
    {
@@ -504,18 +455,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Adult hepatocytes are generated by self-duplication rather than stem cell differentiation",
-     "authors_raw": "Yanger K, Knigin D, Zong Y, et al",
-     "year": "2014",
-     "source": "Cell Stem Cell"
     }
    },
    {
     "num": 7,
     "style": "numbered",
-    "raw": "7) Ohuchi H, Hori Y, Yamasaki M, et al. FGF10 acts as a major ligand for FGF receptor 2 IIIb in mouse multi-organ development. Biochem Biophys Res Commun. 2000; 277: 643-649.",
+    "raw": "Ohuchi H, Hori Y, Yamasaki M, et al. FGF10 acts as a major ligand for FGF receptor 2 IIIb in mouse multi-organ development. Biochem Biophys Res Commun. 2000; 277: 643-649.\n",
     "page": 7,
     "box": [
      125.3,
@@ -525,15 +470,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Ohuchi H",
-     "Hori Y",
-     "Yamasaki M"
+     "Ohuchi H"
     ],
-    "authors_raw": "Ohuchi H, Hori Y, Yamasaki M, et al",
-    "et_al": true,
+    "authors_raw": "Ohuchi H",
+    "et_al": false,
     "year": "2000",
-    "title": "FGF10 acts as a major ligand for FGF receptor 2 IIIb in mouse multi-organ development",
-    "source": "Biochem Biophys Res Commun",
+    "title": "Hori Y",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "643-649",
@@ -541,25 +484,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "FGF10 acts as a major ligand for FGF receptor 2 IIIb in mouse multi-organ development",
-     "authors_raw": "Ohuchi H, Hori Y, Yamasaki M, et al",
-     "year": "2000",
-     "source": "Biochem Biophys Res Commun"
     }
    },
    {
     "num": 8,
     "style": "numbered",
-    "raw": "8) Shams I, Rohmann E, Eswarakumar VP, et al. Lacrimo-auriculo-dento-digital syndrome is caused by reduced activity of the fibroblast growth factor 10 (FGF10)-FGF receptor 2 signaling pathway. Mol Cell Biol. 2007; 27: 6903-6912.",
+    "raw": "Shams I, Rohmann E, Eswarakumar VP, et al. Lacrimo-auriculo-dento-digital syndrome is caused by reduced activity of the fibroblast growth factor 10 (FGF10)-FGF receptor 2 signaling pathway. Mol Cell Biol. 2007; 27: 6903-6912.\n",
     "page": 7,
     "box": [
      125.3,
@@ -569,15 +506,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Shams I",
-     "Rohmann E",
-     "Eswarakumar VP"
+     "Shams I"
     ],
-    "authors_raw": "Shams I, Rohmann E, Eswarakumar VP, et al",
-    "et_al": true,
+    "authors_raw": "Shams I",
+    "et_al": false,
     "year": "2007",
-    "title": "Lacrimo-auriculo-dento-digital syndrome is caused by reduced activity of the fibroblast growth factor 10 (FGF10)-FGF receptor 2 signaling pathway",
-    "source": "Mol Cell Biol",
+    "title": "Rohmann E",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "6903-6912",
@@ -585,25 +520,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Lacrimo-auriculo-dento-digital syndrome is caused by reduced activity of the fibroblast growth factor 10 (FGF10)-FGF receptor 2 signaling pathway",
-     "authors_raw": "Shams I, Rohmann E, Eswarakumar VP, et al",
-     "year": "2007",
-     "source": "Mol Cell Biol"
     }
    },
    {
     "num": 9,
     "style": "numbered",
-    "raw": "9) Milunsky JM, Zhao G, Maher TA, Colby R, Everman DB. LADD syndrome is caused by FGF10 mutations. Clin Genet. 2006; 69: 349-354.",
+    "raw": "Milunsky JM, Zhao G, Maher TA, Colby R, Everman DB. LADD syndrome is caused by FGF10 mutations. Clin Genet. 2006; 69: 349-354.\n",
     "page": 7,
     "box": [
      125.3,
@@ -613,17 +542,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Milunsky JM",
-     "Zhao G",
-     "Maher TA",
-     "Colby R",
-     "Everman DB"
+     "Milunsky JM"
     ],
-    "authors_raw": "Milunsky JM, Zhao G, Maher TA, Colby R, Everman DB",
+    "authors_raw": "Milunsky JM",
     "et_al": false,
     "year": "2006",
-    "title": "LADD syndrome is caused by FGF10 mutations",
-    "source": "Clin Genet",
+    "title": "Zhao G",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "349-354",
@@ -631,25 +556,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "LADD syndrome is caused by FGF10 mutations",
-     "authors_raw": "Milunsky JM, Zhao G, Maher TA, Colby R, Everman DB",
-     "year": "2006",
-     "source": "Clin Genet"
     }
    },
    {
     "num": 10,
     "style": "numbered",
-    "raw": "10) Man YG, Ball WD, Marchetti L, Hand AR. Contributions of intercalated duct cells to the normal parenchyma of submandibular glands of adult rats. The Anatomical Record: An Official Publication of the American Association of Anatomists. 2001; 263: 202-214.",
+    "raw": "Man YG, Ball WD, Marchetti L, Hand AR. Contributions of intercalated duct cells to the normal parenchyma of submandibular glands of adult rats. The Anatomical Record: An Official Publication of the American Association of Anatomists. 2001; 263: 202-214.\n",
     "page": 7,
     "box": [
      125.3,
@@ -659,16 +578,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Man YG",
-     "Ball WD",
-     "Marchetti L",
-     "Hand AR"
+     "Man YG"
     ],
-    "authors_raw": "Man YG, Ball WD, Marchetti L, Hand AR",
+    "authors_raw": "Man YG",
     "et_al": false,
     "year": "2001",
-    "title": "Contributions of intercalated duct cells to the normal parenchyma of submandibular glands of adult rats",
-    "source": "The Anatomical Record: An Official Publication of the American Association of Anatomists",
+    "title": "Ball WD",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "202-214",
@@ -676,25 +592,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Contributions of intercalated duct cells to the normal parenchyma of submandibular glands of adult rats",
-     "authors_raw": "Man YG, Ball WD, Marchetti L, Hand AR",
-     "year": "2001",
-     "source": "The Anatomical Record: An Official Publication of the American Association of Anatomists"
     }
    },
    {
     "num": 11,
     "style": "numbered",
-    "raw": "11) Hauser BR, Aure MH, Kelly MC, et al. Generation of a Single-Cell RNAseq Atlas of Murine Salivary Gland Development. iScience. 2020; 23: 101838.",
+    "raw": "Hauser BR, Aure MH, Kelly MC, et al. Generation of a Single-Cell RNAseq Atlas of Murine Salivary Gland Development. iScience. 2020; 23: 101838.\n",
     "page": 7,
     "box": [
      125.3,
@@ -704,15 +614,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Hauser BR",
-     "Aure MH",
-     "Kelly MC"
+     "Hauser BR"
     ],
-    "authors_raw": "Hauser BR, Aure MH, Kelly MC, et al",
-    "et_al": true,
+    "authors_raw": "Hauser BR",
+    "et_al": false,
     "year": "2020",
-    "title": "Generation of a Single-Cell RNAseq Atlas of Murine Salivary Gland Development",
-    "source": "iScience",
+    "title": "Aure MH",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": null,
@@ -720,25 +628,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Generation of a Single-Cell RNAseq Atlas of Murine Salivary Gland Development",
-     "authors_raw": "Hauser BR, Aure MH, Kelly MC, et al",
-     "year": "2020",
-     "source": "iScience"
     }
    },
    {
     "num": 12,
     "style": "numbered",
-    "raw": "12) Aure MH, Konieczny SF, Ovitt CE. Salivary gland homeostasis is maintained through acinar cell self-duplication. Developmental cell. 2015; 33: 231-237.",
+    "raw": "Aure MH, Konieczny SF, Ovitt CE. Salivary gland homeostasis is maintained through acinar cell self-duplication. Developmental cell. 2015; 33: 231-237.\n",
     "page": 7,
     "box": [
      125.3,
@@ -748,15 +650,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Aure MH",
-     "Konieczny SF",
-     "Ovitt CE"
+     "Aure MH"
     ],
-    "authors_raw": "Aure MH, Konieczny SF, Ovitt CE",
+    "authors_raw": "Aure MH",
     "et_al": false,
     "year": "2015",
-    "title": "Salivary gland homeostasis is maintained through acinar cell self-duplication",
-    "source": "Developmental cell",
+    "title": "Konieczny SF",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "231-237",
@@ -764,25 +664,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Salivary gland homeostasis is maintained through acinar cell self-duplication",
-     "authors_raw": "Aure MH, Konieczny SF, Ovitt CE",
-     "year": "2015",
-     "source": "Developmental cell"
     }
    },
    {
     "num": 13,
     "style": "numbered",
-    "raw": "13) Weng P-L, Aure MH, Maruyama T, Ovitt CE. Limited regeneration of adult salivary glands after severe injury involves cellular plasticity. Cell reports. 2018; 24: 1464-1470. e3.",
+    "raw": "Weng P-L, Aure MH, Maruyama T, Ovitt CE. Limited regeneration of adult salivary glands after severe injury involves cellular plasticity. Cell reports. 2018; 24: 1464-1470. e3.\n",
     "page": 7,
     "box": [
      125.3,
@@ -795,13 +689,13 @@
      "Weng P-L",
      "Aure MH",
      "Maruyama T",
-     "Ovitt CE"
+     "Ovitt CE. Limited regeneration of adult salivary glands after severe injury involves cellular plasticity. Cell reports"
     ],
-    "authors_raw": "Weng P-L, Aure MH, Maruyama T, Ovitt CE",
+    "authors_raw": "Weng P-L, Aure MH, Maruyama T, Ovitt CE. Limited regeneration of adult salivary glands after severe injury involves cellular plasticity. Cell reports",
     "et_al": false,
     "year": "2018",
-    "title": "Limited regeneration of adult salivary glands after severe injury involves cellular plasticity",
-    "source": "Cell reports",
+    "title": "; 24: 1464-1470. e3",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "1464-1470",
@@ -809,25 +703,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": null,
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Limited regeneration of adult salivary glands after severe injury involves cellular plasticity",
-     "authors_raw": "Weng P-L, Aure MH, Maruyama T, Ovitt CE",
-     "year": "2018",
-     "source": "Cell reports"
     }
    },
    {
     "num": 14,
     "style": "numbered",
-    "raw": "14) Yasuhara R, Kang S, Irie T, et al. Role of Snai2 and Notch signaling in salivary gland myoepithelial cell fate. Lab Invest. 2022; 102: 1245-1256.",
+    "raw": "Yasuhara R, Kang S, Irie T, et al. Role of Snai2 and Notch signaling in salivary gland myoepithelial cell fate. Lab Invest. 2022; 102: 1245-1256.\n",
     "page": 7,
     "box": [
      125.3,
@@ -837,15 +725,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Yasuhara R",
-     "Kang S",
-     "Irie T"
+     "Yasuhara R"
     ],
-    "authors_raw": "Yasuhara R, Kang S, Irie T, et al",
-    "et_al": true,
+    "authors_raw": "Yasuhara R",
+    "et_al": false,
     "year": "2022",
-    "title": "Role of Snai2 and Notch signaling in salivary gland myoepithelial cell fate",
-    "source": "Lab Invest",
+    "title": "Kang S",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "1245-1256",
@@ -853,25 +739,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Role of Snai2 and Notch signaling in salivary gland myoepithelial cell fate",
-     "authors_raw": "Yasuhara R, Kang S, Irie T, et al",
-     "year": "2022",
-     "source": "Lab Invest"
     }
    },
    {
     "num": 15,
     "style": "numbered",
-    "raw": "15) Ninche N, Kwak M, Ghazizadeh S. Diverse epithelial cell populations contribute to the regeneration of secretory units in injured salivary glands. Development. 2020; 147.",
+    "raw": "Ninche N, Kwak M, Ghazizadeh S. Diverse epithelial cell populations contribute to the regeneration of secretory units in injured salivary glands. Development. 2020; 147.\n",
     "page": 7,
     "box": [
      125.3,
@@ -881,15 +761,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Ninche N",
-     "Kwak M",
-     "Ghazizadeh S"
+     "Ninche N"
     ],
-    "authors_raw": "Ninche N, Kwak M, Ghazizadeh S",
+    "authors_raw": "Ninche N",
     "et_al": false,
     "year": "2020",
-    "title": "Diverse epithelial cell populations contribute to the regeneration of secretory units in injured salivary glands",
-    "source": "Development",
+    "title": "Kwak M",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": null,
@@ -897,25 +775,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Diverse epithelial cell populations contribute to the regeneration of secretory units in injured salivary glands",
-     "authors_raw": "Ninche N, Kwak M, Ghazizadeh S",
-     "year": "2020",
-     "source": "Development"
     }
    },
    {
     "num": 16,
     "style": "numbered",
-    "raw": "16) Rocchi C, Barazzuol L, Coppes RP. The evolving definition of salivary gland stem cells. NPJ Regen Med. 2021; 6: 4.",
+    "raw": "Rocchi C, Barazzuol L, Coppes RP. The evolving definition of salivary gland stem cells. NPJ Regen Med. 2021; 6: 4.\n",
     "page": 7,
     "box": [
      125.3,
@@ -925,15 +797,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Rocchi C",
-     "Barazzuol L",
-     "Coppes RP"
+     "Rocchi C"
     ],
-    "authors_raw": "Rocchi C, Barazzuol L, Coppes RP",
+    "authors_raw": "Rocchi C",
     "et_al": false,
     "year": "2021",
-    "title": "The evolving definition of salivary gland stem cells",
-    "source": "NPJ Regen Med",
+    "title": "Barazzuol L",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": null,
@@ -941,25 +811,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "The evolving definition of salivary gland stem cells",
-     "authors_raw": "Rocchi C, Barazzuol L, Coppes RP",
-     "year": "2021",
-     "source": "NPJ Regen Med"
     }
    },
    {
     "num": 17,
     "style": "numbered",
-    "raw": "17) Kim H, Lee SB, Myung JK, et al. SLUG is a key regulator of epithelial-mesenchymal transition in pleomorphic adenoma. Lab Invest. 2022; 102: 631-640.",
+    "raw": "Kim H, Lee SB, Myung JK, et al. SLUG is a key regulator of epithelial-mesenchymal transition in pleomorphic adenoma. Lab Invest. 2022; 102: 631-640.\n",
     "page": 7,
     "box": [
      125.3,
@@ -969,15 +833,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Kim H",
-     "Lee SB",
-     "Myung JK"
+     "Kim H"
     ],
-    "authors_raw": "Kim H, Lee SB, Myung JK, et al",
-    "et_al": true,
+    "authors_raw": "Kim H",
+    "et_al": false,
     "year": "2022",
-    "title": "SLUG is a key regulator of epithelial-mesenchymal transition in pleomorphic adenoma",
-    "source": "Lab Invest",
+    "title": "Lee SB",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "631-640",
@@ -985,25 +847,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "SLUG is a key regulator of epithelial-mesenchymal transition in pleomorphic adenoma",
-     "authors_raw": "Kim H, Lee SB, Myung JK, et al",
-     "year": "2022",
-     "source": "Lab Invest"
     }
    },
    {
     "num": 18,
     "style": "numbered",
-    "raw": "18) Tanaka J, Ogawa M, Hojo H, et al. Generation of orthotopically functional salivary gland from embryonic stem cells. Nat Commun. 2018; 9: 4216.",
+    "raw": "Tanaka J, Ogawa M, Hojo H, et al. Generation of orthotopically functional salivary gland from embryonic stem cells. Nat Commun. 2018; 9: 4216.\n",
     "page": 7,
     "box": [
      125.3,
@@ -1013,15 +869,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Tanaka J",
-     "Ogawa M",
-     "Hojo H"
+     "Tanaka J"
     ],
-    "authors_raw": "Tanaka J, Ogawa M, Hojo H, et al",
-    "et_al": true,
+    "authors_raw": "Tanaka J",
+    "et_al": false,
     "year": "2018",
-    "title": "Generation of orthotopically functional salivary gland from embryonic stem cells",
-    "source": "Nat Commun",
+    "title": "Ogawa M",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": null,
@@ -1029,25 +883,19 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Generation of orthotopically functional salivary gland from embryonic stem cells",
-     "authors_raw": "Tanaka J, Ogawa M, Hojo H, et al",
-     "year": "2018",
-     "source": "Nat Commun"
     }
    },
    {
     "num": 19,
     "style": "numbered",
-    "raw": "19) Tanaka J, Senpuku H, Ogawa M, et al. Human induced pluripotent stem cell-derived salivary gland organoids model SARS-CoV-2 infection and replication. Nat Cell Biol. 2022; 24: 1595-1605.",
+    "raw": "Tanaka J, Senpuku H, Ogawa M, et al. Human induced pluripotent stem cell-derived salivary gland organoids model SARS-CoV-2 infection and replication. Nat Cell Biol. 2022; 24: 1595-1605.",
     "page": 7,
     "box": [
      125.3,
@@ -1057,15 +905,13 @@
     ],
     "uid": "u6_0",
     "authors": [
-     "Tanaka J",
-     "Senpuku H",
-     "Ogawa M"
+     "Tanaka J"
     ],
-    "authors_raw": "Tanaka J, Senpuku H, Ogawa M, et al",
-    "et_al": true,
+    "authors_raw": "Tanaka J",
+    "et_al": false,
     "year": "2022",
-    "title": "Human induced pluripotent stem cell-derived salivary gland organoids model SARS-CoV-2 infection and replication",
-    "source": "Nat Cell Biol",
+    "title": "Senpuku H",
+    "source": null,
     "volume": null,
     "issue": null,
     "pages": "1595-1605",
@@ -1073,19 +919,13 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Human induced pluripotent stem cell-derived salivary gland organoids model SARS-CoV-2 infection and replication",
-     "authors_raw": "Tanaka J, Senpuku H, Ogawa M, et al",
-     "year": "2022",
-     "source": "Nat Cell Biol"
     }
    }
   ],
@@ -1743,6 +1583,15 @@
    "plasticity",
    "myoepithelial cells",
    "salivary gland tumor"
+  ],
+  "citation_markers_unlinked": [
+   {
+    "page": 3,
+    "uid": "u2_2",
+    "raw": "^{11}",
+    "kind": "superscript",
+    "linked": false
+   }
   ]
  }
 }

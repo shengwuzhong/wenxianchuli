@@ -1,12 +1,12 @@
 {
  "doc": "2025_1",
  "ws": "main",
- "frozen_at": "2026-12-08 13:33",
+ "frozen_at": "2026-12-08 14:39",
  "frozen_by": "golden add",
- "note": "2026-12-08 以重跑输出冻结(临时对齐)",
+ "note": "2026-12-08 hashseed=0 统一重冻",
  "metadata": {
   "doc": "2025_1",
-  "generated": "2026-12-08T05:32:41.471022+00:00",
+  "generated": "2026-12-08 14:37",
   "title": {
    "value": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
    "page": 1,
@@ -20,22 +20,7 @@
    "confidence": {
     "level": "high",
     "source": "regex"
-   },
-   "normalized": "超多重スタック地中レーダ探査と 群列ボーリングコア解析に基づく奈良盆地 東縁断層帯・帯解断層の極浅部変形構造",
-   "normalized_map": [
-    {
-     "raw_span": [
-      0,
-      54
-     ],
-     "norm_span": [
-      0,
-      54
-     ],
-     "protected": false,
-     "kind": "text"
-    }
-   ]
+   }
   },
   "title_en": {
    "value": "Shallow subsurface structure of the Obitoke fault in the eastern marginal faults of the Nara basin based on ultra-rapid stacking ground penetrating radar survey and arrayed boring analysis",
@@ -50,22 +35,7 @@
    "confidence": {
     "level": "low",
     "source": "regex"
-   },
-   "normalized": "Shallow subsurface structure of the Obitoke fault in the eastern marginal faults of the Nara basin based on ultra-rapid stacking ground penetrating radar survey and arrayed boring analysis",
-   "normalized_map": [
-    {
-     "raw_span": [
-      0,
-      188
-     ],
-     "norm_span": [
-      0,
-      188
-     ],
-     "protected": false,
-     "kind": "text"
-    }
-   ]
+   }
   },
   "authors": [
    {
@@ -83,13 +53,7 @@
      399.5,
      976.3,
      470.9
-    ],
-    "normalized": "川嶋涉造",
-    "name_key": "川嶋涉造",
-    "roman_normalized": "Shozo Kawashima",
-    "roman_key": "shozokawashima",
-    "affiliation_normalized": "Graduate School of Science and Engineering, Doshisha University",
-    "affiliation_key": "graduateschoolofscienceandengineeringdoshishauniversity"
+    ]
    },
    {
     "name": "木村治夫",
@@ -106,13 +70,7 @@
      399.5,
      976.3,
      470.9
-    ],
-    "normalized": "木村治夫",
-    "name_key": "木村治夫",
-    "roman_normalized": "Haruo Kimura",
-    "roman_key": "haruokimura",
-    "affiliation_normalized": "Central Research Institute of Electric Power Industry",
-    "affiliation_key": "centralresearchinstituteofelectricpowerindustry"
+    ]
    },
    {
     "name": "谷口 薫",
@@ -129,13 +87,7 @@
      399.5,
      976.3,
      470.9
-    ],
-    "normalized": "谷口 薫",
-    "name_key": "谷口薫",
-    "roman_normalized": "Kaoru Taniguchi",
-    "roman_key": "kaorutaniguchi",
-    "affiliation_normalized": "株式会社パスコ",
-    "affiliation_key": "株式会社パスコ"
+    ]
    },
    {
     "name": "中西利典",
@@ -152,13 +104,7 @@
      399.5,
      976.3,
      470.9
-    ],
-    "normalized": "中西利典",
-    "name_key": "中西利典",
-    "roman_normalized": "Toshimichi Nakanishi",
-    "roman_key": "toshimichinakanishi",
-    "affiliation_normalized": "ふじのくに地球環境史ミュージアム",
-    "affiliation_key": "ふじのくに地球環境史ミュージアム"
+    ]
    },
    {
     "name": "堤 浩之",
@@ -175,18 +121,15 @@
      399.5,
      976.3,
      470.9
-    ],
-    "normalized": "堤 浩之",
-    "name_key": "堤浩之",
-    "roman_normalized": "Hiroyuki Tsutsumi",
-    "roman_key": "hiroyukitsutsumi",
-    "affiliation_normalized": "Faculty of Science and Engineering, Doshisha University",
-    "affiliation_key": "facultyofscienceandengineeringdoshishauniversity"
+    ]
    }
   ],
   "affiliations": [
+   "Graduate School of Science and Engineering, Doshisha University",
+   "Central Research Institute of Electric Power Industry",
    "株式会社パスコ",
    "ふじのくに地球環境史ミュージアム",
+   "Faculty of Science and Engineering, Doshisha University",
    "同志社大学大学院理工学研究科",
    "一般財団法人電力中央研究所",
    "同志社大学理工学部"
@@ -226,13 +169,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "物理探査ハンドブック 増補改訂版",
-     "authors_raw": "物理探査学会編",
-     "year": "2016",
-     "source": "物理探査学会, 1045p",
-     "publisher": "物理探査学会, 1045p."
     }
    },
    {
@@ -269,12 +205,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan",
-     "authors_raw": "Furutani, M",
-     "year": "1989",
-     "source": "Stratigraphical subdivision and pollen zonation of the Middle and Upper Pleistocene in the Coastal Area of Osaka Bay, Japan. Journal of Geosciences Osaka City University, *32*, 91-121"
     }
    },
    {
@@ -311,12 +241,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan",
-     "authors_raw": "Hongo, M",
-     "year": "2007",
-     "source": "Stratigraphic distribution of Hemiptelea (Ulmaceae) pollen from Pleistocene sediments in the Osaka sedimentary basin, southwest Japan, Review. Palaeobotany and Palynology, *144*, 287-299"
     }
    },
    {
@@ -353,12 +277,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "大阪堆積盆地における中部更新統の花粉生層序と古環境変遷",
-     "authors_raw": "本郷美佐緒",
-     "year": "2009",
-     "source": "地質学雑誌"
     }
    },
    {
@@ -403,12 +321,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "大阪平野の3次元地盤構造モデルの作成",
-     "authors_raw": "堀川晴央, 水野清秀, 佐竹健治, 関口春子, 加瀬祐子, 杉山雄一, 横田 裕, 末広匡基, Arben Pitarka",
-     "year": "2002",
-     "source": "活断層・古地震研究報告"
     }
    },
    {
@@ -445,12 +357,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area",
-     "authors_raw": "Huzita, K",
-     "year": "1962",
-     "source": "Tectonic development of the Median Zone (Setouti) of southwest Japan, since the Miocene: with special reference to the characteristic structure of central Kinki area, Journal of Geosciences Osaka City University, *6*, 103-144"
     }
    },
    {
@@ -487,12 +393,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "大阪層群―淡水・内海成互層の下部洪積統―",
-     "authors_raw": "石田志朗",
-     "year": "1970",
-     "source": "第四紀研究"
     }
    },
    {
@@ -529,12 +429,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "京都盆地―奈良盆地断層帯南部(奈良盆地東縁断層帯)の評価",
-     "authors_raw": "地震調査研究推進本部地震調査委員会",
-     "year": "2001",
-     "source": "17p. https://www.jishin.go.jp/main/chousa/01jul_keina/index.htm"
     }
    },
    {
@@ -571,12 +465,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "花粉分析よりみた奈良盆地の各遺跡における古環境の復元と栽殖について",
-     "authors_raw": "金原正明",
-     "year": "1984",
-     "source": "天理大学学報"
     }
    },
    {
@@ -616,12 +504,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc",
-     "authors_raw": "Kimura, H., Nakanishi, T., Hosoya, T., Hong, W",
-     "year": "2023",
-     "source": "Holocene right-lateral slip-rate revealed by sediment core analyses and ground penetrating radar profiling, the Sagiriko fault, Izu Peninsula, Japan, at the northern tip of the Izu-Bonin-Mariana arc, Nuclear Instruments and Methods in Physics Research Section B, *538*, 115-122"
     }
    },
    {
@@ -663,12 +545,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan",
-     "authors_raw": "Kimura, H., Nakanishi, T., Katsuki, K., Hong, W., Matsuyama, H., Takemura, K",
-     "year": "2019",
-     "source": "Holocene activity of the Asamigawa fault detected from sediment cores and a ground penetrating radar cross-section in Beppu area, southwestern Japan, Quaternary International, *503*, 87-96"
     }
    },
    {
@@ -706,12 +582,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "糸魚川―静岡構造線活断層系神城断層における地中レーダー探査",
-     "authors_raw": "木村治夫・中西利典・丸山 正・安藤亮輔・堀川晴央",
-     "year": "2013",
-     "source": "活断層研究"
     }
    },
    {
@@ -749,12 +619,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan",
-     "authors_raw": "Kimura, H. and Tsutsumi, H",
-     "year": "2023",
-     "source": "Geologic and Geophysical Evidence of Repeated Normal Faulting on the Itozawa Fault, the Source of the $M_w$ 6.6 Iwaki Earthquake Triggered by the $M_w$ 9.0 Tohoku-oki Megathrust Earthquake, Northeast Japan, Bulletin of the Seismological Society of America, *113*, 2492-2504"
     }
    },
    {
@@ -796,12 +660,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China)",
-     "authors_raw": "Lei, X., Ren, J., Xu, X., Qian, R., Zhang J. and Song, B",
-     "year": "2022",
-     "source": "Application of high-power ground-penetrating radar antennas with different frequencies to quickly locate the upper breakpoint of active buried faults in an urban area in the Datong basin (northern China), Journal of Applied Geophysics, *196*, 104515"
     }
    },
    {
@@ -840,12 +698,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "自然堤防帯における氾濫原洪水堆積物の示相堆積構造",
-     "authors_raw": "増田富士雄・伊勢屋ふじこ, 1985, “逆グレーディング構造”",
-     "year": "1985",
-     "source": "堆積学研究会報, **22/23**, 108-116"
     }
    },
    {
@@ -882,13 +734,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "ダイナミック地層学",
-     "authors_raw": "増田富士雄",
-     "year": "2019",
-     "source": "近未来社, 219p",
-     "publisher": "近未来社, 219p."
     }
    },
    {
@@ -926,12 +771,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "堆積速度の差異からみた大阪堆積盆地における後期更新世の基盤ブロックの運動",
-     "authors_raw": "三田村宗樹, 吉川周作",
-     "year": "1997",
-     "source": "地球科学"
     }
    },
    {
@@ -968,13 +807,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "奈良盆地東縁断層帯における重点的な調査観測 令和元年度成果報告書",
-     "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
-     "year": "2020",
-     "source": "文部科学省・京都大学防災研究所, 198p",
-     "publisher": "文部科学省・京都大学防災研究所, 198p."
     }
    },
    {
@@ -1011,13 +843,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "奈良盆地東縁断層帯における重点的な調査観測 令和2年度成果報告書",
-     "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
-     "year": "2021",
-     "source": "文部科学省・京都大学防災研究所, 234p",
-     "publisher": "文部科学省・京都大学防災研究所, 234p."
     }
    },
    {
@@ -1054,13 +879,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "奈良盆地東縁断層帯における重点的な調査観測 令和元~3年度成果報告書",
-     "authors_raw": "文部科学省研究開発局・国立大学法人京都大学防災研究所",
-     "year": "2022",
-     "source": "文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p",
-     "publisher": "文部科学省・京都大学防災研究所, 564p, 付図12枚, 添付写真集15p."
     }
    },
    {
@@ -1097,13 +915,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "活断層詳細デジタルマップ",
-     "authors_raw": "中田 高・今泉俊文編",
-     "year": "2002",
-     "source": "東京大学出版会, DVD2枚+付図+解説書68p",
-     "publisher": "東京大学出版会, DVD2枚+付図+解説書68p."
     }
    },
    {
@@ -1140,12 +951,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Ground-penetrating radar and its use in sedimentology: principles, problems and progress",
-     "authors_raw": "Neal, A",
-     "year": "2004",
-     "source": "Ground-penetrating radar and its use in sedimentology: principles, problems and progress, Earth-Science Reviews, *66*, 261-330"
     }
    },
    {
@@ -1182,12 +987,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "活断層詳細デジタルマップ",
-     "authors_raw": "中田 高・今泉俊文編",
-     "year": "2002",
-     "source": ",東京大学出版会,DVD2枚+付図+解説書68p"
     }
    },
    {
@@ -1228,11 +1027,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "桜井地域の地質",
-     "authors_raw": "西岡芳晴,尾崎正紀,寒川旭,山元孝広,宮地良典",
-     "year": "2001"
     }
    },
    {
@@ -1269,12 +1063,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "大阪市におけるボーリング(OD-1)コアの花粉分析(その1)—近畿地方の新期新生代層の研究V—",
-     "authors_raw": "田井昭子,",
-     "year": "1966",
-     "source": "地球科学"
     }
    },
    {
@@ -1317,11 +1105,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "奈良地域の地質",
-     "authors_raw": "尾崎正紀,寒川旭,宮崎一博,西岡芳晴,宮地良典,竹内圭史,田口雄作",
-     "year": "2000"
     }
    },
    {
@@ -1358,12 +1141,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "大阪市におけるボーリング(OD-1)コアの花粉分析(その2)—近畿地方の新期新生代層の研究V—",
-     "authors_raw": "田井昭子,",
-     "year": "1966",
-     "source": "地球科学"
     }
    },
    {
@@ -1403,13 +1180,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Right-lateral offset associated with the most recent earthquake on the Ikeda fault of the Median Tectonic Line",
-     "authors_raw": "Patria, A., Kimura, H., Kitade, Y., Tsutsumi, H",
-     "year": "2022",
-     "source": "southwest Japan",
-     "doi": "10.1186/s40645-022-00466-7"
     }
    },
    {
@@ -1448,12 +1218,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "地下30 mまで探査可能な地中レーダ探査機器の導入と活断層調査への適用",
-     "authors_raw": "谷口 薫・石井一徳・木村治夫・川嶋渉造・堤 浩之,",
-     "year": "2021",
-     "source": "日本活断層学会2021年度秋季学術大会"
     }
    },
    {
@@ -1491,12 +1255,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "The IntCal20 Northern Hemisphere radiocarbon calibration curve (0–55 kcal BP)",
-     "authors_raw": "Reimer, P. J., and 41 others",
-     "year": "2020",
-     "source": "Radiocarbon"
     }
    },
    {
@@ -1535,12 +1293,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "奈良盆地東縁断層帯の帯解断層と天理撓曲の活動履歴と変位速度",
-     "authors_raw": "堤 浩之・杉戸信彦・木村治夫・川嶋渉造・中西利典・郡谷順英・谷口 薫・小俣雅志,",
-     "year": "2023",
-     "source": "活断層研究"
     }
    },
    {
@@ -1578,12 +1330,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "奈良盆地東縁の活断層",
-     "authors_raw": "寒川 旭・衣笠善博・奥村晃史・八木浩司,",
-     "year": "1985",
-     "source": "第四紀研究"
     }
    },
    {
@@ -1620,12 +1366,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "地中レーダ探査データを用いた茨城県波崎海岸の砂浜空間堆積過程の解析",
-     "authors_raw": "有働恵子,",
-     "year": "2010",
-     "source": "海洋開発論文集"
     }
    },
    {
@@ -1663,12 +1403,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "奈良盆地弥生式遺跡における花粉分析学的考察",
-     "authors_raw": "千田 稔,",
-     "year": "1971",
-     "source": "地理学評論"
     }
    },
    {
@@ -1709,12 +1443,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "Identify depth of peat using Ultra GPR in Siak Regency",
-     "authors_raw": "Sumirah, Sumargana, L., Nugroho, D., Dinanta, G. P. and Anantasena, Y",
-     "year": "2018",
-     "source": "Riau Province"
     }
    }
   ],
@@ -3472,11 +3200,8 @@
    "ambiguous": 0
   },
   "affiliations_normalized": [
-   "Graduate School of Science and Engineering, Doshisha University",
-   "Central Research Institute of Electric Power Industry",
    "株式会社パスコ",
    "ふじのくに地球環境史ミュージアム",
-   "Faculty of Science and Engineering, Doshisha University",
    "同志社大学大学院理工学研究科",
    "一般財団法人電力中央研究所",
    "同志社大学理工学部"

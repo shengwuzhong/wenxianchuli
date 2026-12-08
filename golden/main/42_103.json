@@ -1,12 +1,12 @@
 {
  "doc": "42_103",
  "ws": "main",
- "frozen_at": "2026-12-07 17:11",
+ "frozen_at": "2026-12-08 14:39",
  "frozen_by": "golden add",
- "note": "2026-12-07 裸编号上限放宽后新增 ^{4)}/<sup>7)</sup> 等真实引文标记",
+ "note": "2026-12-08 hashseed=0 统一重冻",
  "metadata": {
   "doc": "42_103",
-  "generated": "2026-12-07T09:11:12.762912+00:00",
+  "generated": "2026-12-08T06:19:33.164468+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -391,7 +391,7 @@
    {
     "num": 3,
     "style": "numbered",
-    "raw": "3) 日本病理学会, 日本デジタルパソコンロジー研究会, デジタルパソコンロジー技術基準研究会. 病理診断のためのデジタルパソコンロジーシステム技術基準第4版. 2024 https://www.pathology.or.jp/kijun_v4.pdf",
+    "raw": "日本病理学会, 日本デジタルパソコンロジー研究会, デジタルパソコンロジー技術基準研究会. 病理診断のためのデジタルパソコンロジーシステム技術基準第4版. 2024 https://www.pathology.or.jp/kijun_v4.pdf",
     "page": 12,
     "box": [
      119.2,
@@ -426,7 +426,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "3) 日本病理学会, 日本デジタルパソコンロジー研究会, デジタルパソコンロジー技術基準研究会. 病理診断のためのデジタルパソコンロジーシステム技術基準第4版. 2024 https://www.pathology.or.jp/kijun_v4.pdf",
+    "ref_split_raw": "日本病理学会, 日本デジタルパソコンロジー研究会, デジタルパソコンロジー技術基準研究会. 病理診断のためのデジタルパソコンロジーシステム技術基準第4版. 2024 https://www.pathology.or.jp/kijun_v4.pdf\n",
     "normalized": {
      "title": "病理診断のためのデジタルパソコンロジーシステム技術基準第4版",
      "authors_raw": "日本病理学会, 日本デジタルパソコンロジー研究会, デジタルパソコンロジー技術基準研究会",
@@ -436,7 +436,7 @@
    {
     "num": 4,
     "style": "numbered",
-    "raw": "4) 石川俊平. 次世代の病理AI. 病理と臨床2024; 42: 713-716.",
+    "raw": "石川俊平. 次世代の病理AI. 病理と臨床2024; 42: 713-716.",
     "page": 12,
     "box": [
      119.2,
@@ -469,7 +469,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "4) 石川俊平. 次世代の病理AI. 病理と臨床2024; 42: 713-716.",
+    "ref_split_raw": "石川俊平. 次世代の病理AI. 病理と臨床2024; 42: 713-716.\n",
     "normalized": {
      "title": "次世代の病理AI",
      "authors_raw": "石川俊平",
@@ -479,7 +479,7 @@
    {
     "num": 5,
     "style": "numbered",
-    "raw": "5) 池村雅子, 高沢 豊, 柴原順二, 牛久哲男, 佐々木毅, 深山正久. 医学教育のためのCPC e-Learningの試み. 病理と臨床2015; 33: 661-667.",
+    "raw": "池村雅子, 高沢 豊, 柴原順二, 牛久哲男, 佐々木毅, 深山正久. 医学教育のためのCPC e-Learningの試み. 病理と臨床2015; 33: 661-667.",
     "page": 12,
     "box": [
      119.2,
@@ -489,7 +489,7 @@
     ],
     "uid": "u11_1",
     "authors": [
-     "5) 池村雅子"
+     "池村雅子"
     ],
     "authors_raw": "池村雅子, 高沢 豊, 柴原順二, 牛久哲男, 佐々木毅, 深山正久",
     "et_al": false,
@@ -512,7 +512,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "5) 池村雅子, 高沢 豊, 柴原順二, 牛久哲男, 佐々木毅, 深山正久. 医学教育のためのCPC e-Learningの試み. 病理と臨床2015; 33: 661-667.",
+    "ref_split_raw": "池村雅子, 高沢 豊, 柴原順二, 牛久哲男, 佐々木毅, 深山正久. 医学教育のためのCPC e-Learningの試み. 病理と臨床2015; 33: 661-667.\n",
     "normalized": {
      "title": "医学教育のためのCPC e-Learningの試み",
      "authors_raw": "池村雅子, 高沢 豊, 柴原順二, 牛久哲男, 佐々木毅, 深山正久",
@@ -522,7 +522,7 @@
    {
     "num": 6,
     "style": "numbered",
-    "raw": "6) 柴原純二, 深山正久. 病理業務のワークフローと精度管理. 病理と臨床2011; 29: 328-333.",
+    "raw": "柴原純二, 深山正久. 病理業務のワークフローと精度管理. 病理と臨床2011; 29: 328-333.",
     "page": 12,
     "box": [
      119.2,
@@ -556,7 +556,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "6) 柴原純二, 深山正久. 病理業務のワークフローと精度管理. 病理と臨床2011; 29: 328-333.",
+    "ref_split_raw": "柴原純二, 深山正久. 病理業務のワークフローと精度管理. 病理と臨床2011; 29: 328-333.\n",
     "normalized": {
      "title": "病理業務のワークフローと精度管理",
      "authors_raw": "柴原純二, 深山正久",
@@ -566,7 +566,7 @@
    {
     "num": 7,
     "style": "numbered",
-    "raw": "7) 佐々木毅, 深山正久. 遠隔病理診断・地域連携推進室の取り組み. 日本病理学会会誌2014; 103: 253.",
+    "raw": "佐々木毅, 深山正久. 遠隔病理診断・地域連携推進室の取り組み. 日本病理学会会誌2014; 103: 253.",
     "page": 12,
     "box": [
      119.2,
@@ -601,7 +601,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "7) 佐々木毅, 深山正久. 遠隔病理診断・地域連携推進室の取り組み. 日本病理学会会誌2014; 103: 253.",
+    "ref_split_raw": "佐々木毅, 深山正久. 遠隔病理診断・地域連携推進室の取り組み. 日本病理学会会誌2014; 103: 253.\n",
     "normalized": {
      "title": "遠隔病理診断・地域連携推進室の取り組み",
      "authors_raw": "佐々木毅, 深山正久",
@@ -611,7 +611,7 @@
    {
     "num": 8,
     "style": "numbered",
-    "raw": "8) 深山正久. 病理医の眼を助ける人工知能-病理学会主導プロジェクト JP-AIDの紹介. BioClinica 2019; 34: 251-255.",
+    "raw": "深山正久. 病理医の眼を助ける人工知能-病理学会主導プロジェクト JP-AIDの紹介. BioClinica 2019; 34: 251-255.",
     "page": 12,
     "box": [
      119.2,
@@ -647,7 +647,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "8) 深山正久. 病理医の眼を助ける人工知能-病理学会主導プロジェクト JP-AIDの紹介. BioClinica 2019; 34: 251-255.",
+    "ref_split_raw": "深山正久. 病理医の眼を助ける人工知能-病理学会主導プロジェクト JP-AIDの紹介. BioClinica 2019; 34: 251-255.\n",
     "normalized": {
      "authors_raw": "深山正久. 病理医の眼を助ける人工知能-病理学会主導プロジェクト JP-AIDの紹介",
      "year": "2019",
@@ -657,7 +657,7 @@
    {
     "num": 9,
     "style": "numbered",
-    "raw": "9) Abe H, Kurose Y, Takahama S, Kume A, Nishida S, Fukasawa M, et al. Development and multi-institutional validation of an artificial intelligence-based diagnostic system for gastric biopsy. Cancer Sci 2022; 113: 3608-3617.",
+    "raw": "Abe H, Kurose Y, Takahama S, Kume A, Nishida S, Fukasawa M, et al. Development and multi-institutional validation of an artificial intelligence-based diagnostic system for gastric biopsy. Cancer Sci 2022; 113: 3608-3617.",
     "page": 12,
     "box": [
      119.2,
@@ -667,26 +667,21 @@
     ],
     "uid": "u11_1",
     "authors": [
-     "Abe H",
-     "Kurose Y",
-     "Takahama S",
-     "Kume A",
-     "Nishida S",
-     "Fukasawa M"
+     "Abe H"
     ],
-    "authors_raw": "Abe H, Kurose Y, Takahama S, Kume A, Nishida S, Fukasawa M, et al",
-    "et_al": true,
+    "authors_raw": "Abe H, Kurose Y, Takahama S, Kume A, Nishida S, Fukasawa M, et al. Development and multi-institutional validation of an artificial intelligence-based diagnostic system for gastric biopsy",
+    "et_al": false,
     "year": "2022",
-    "title": "Development and multi-institutional validation of an artificial intelligence-based diagnostic system for gastric biopsy",
+    "title": null,
     "source": "Cancer Sci",
-    "volume": null,
+    "volume": "113",
     "issue": null,
     "pages": "3608-3617",
     "doi": null,
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -694,9 +689,10 @@
      "level": "mid",
      "source": "regex"
     },
+    "ref_split": true,
+    "ref_split_raw": "Abe H, Kurose Y, Takahama S, Kume A, Nishida S, Fukasawa M, et al. Development and multi-institutional validation of an artificial intelligence-based diagnostic system for gastric biopsy. Cancer Sci 2022; 113: 3608-3617.\n",
     "normalized": {
-     "title": "Development and multi-institutional validation of an artificial intelligence-based diagnostic system for gastric biopsy",
-     "authors_raw": "Abe H, Kurose Y, Takahama S, Kume A, Nishida S, Fukasawa M, et al",
+     "authors_raw": "Abe H, Kurose Y, Takahama S, Kume A, Nishida S, Fukasawa M, et al. Development and multi-institutional validation of an artificial intelligence-based diagnostic system for gastric biopsy",
      "year": "2022",
      "source": "Cancer Sci"
     }
@@ -704,7 +700,7 @@
    {
     "num": 10,
     "style": "numbered",
-    "raw": "10) 深山正久. 目指せ，病理医！ 病理と臨床2018; 36: 591-596.",
+    "raw": "深山正久. 目指せ，病理医！ 病理と臨床2018; 36: 591-596.",
     "page": 12,
     "box": [
      119.2,
@@ -746,7 +742,7 @@
    {
     "num": 11,
     "style": "numbered",
-    "raw": "11) 大城真理子, 埴岡健一. NDB-SCRを用いた病理診断管理加算，病理専門医数とがん対策医療についての検討. 日本病理学会会誌2024; 103: 140.",
+    "raw": "大城真理子, 埴岡健一. NDB-SCRを用いた病理診断管理加算，病理専門医数とがん対策医療についての検討. 日本病理学会会誌2024; 103: 140.",
     "page": 12,
     "box": [
      119.2,
@@ -756,7 +752,7 @@
     ],
     "uid": "u11_1",
     "authors": [
-     "11) 大城真理子"
+     "大城真理子"
     ],
     "authors_raw": "大城真理子, 埴岡健一",
     "et_al": false,
@@ -779,7 +775,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "11) 大城真理子, 埴岡健一. NDB-SCRを用いた病理診断管理加算，病理専門医数とがん対策医療についての検討. 日本病理学会会誌2024; 103: 140.",
+    "ref_split_raw": "大城真理子, 埴岡健一. NDB-SCRを用いた病理診断管理加算，病理専門医数とがん対策医療についての検討. 日本病理学会会誌2024; 103: 140.\n",
     "normalized": {
      "title": "NDB-SCRを用いた病理診断管理加算,病理専門医数とがん対策医療についての検討",
      "authors_raw": "大城真理子, 埴岡健一",
@@ -789,7 +785,7 @@
    {
     "num": 12,
     "style": "numbered",
-    "raw": "12) 佐々木毅. 病理診断診療報酬の変遷と平成30年病理診断診療報酬改定詳説. 病理と臨床2019; 37: 10-16.",
+    "raw": "佐々木毅. 病理診断診療報酬の変遷と平成30年病理診断診療報酬改定詳説. 病理と臨床2019; 37: 10-16.",
     "page": 12,
     "box": [
      119.2,
@@ -822,7 +818,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "12) 佐々木毅. 病理診断診療報酬の変遷と平成30年病理診断診療報酬改定詳説. 病理と臨床2019; 37: 10-16.",
+    "ref_split_raw": "佐々木毅. 病理診断診療報酬の変遷と平成30年病理診断診療報酬改定詳説. 病理と臨床2019; 37: 10-16.\n",
     "normalized": {
      "title": "病理診断診療報酬の変遷と平成30年病理診断診療報酬改定詳説",
      "authors_raw": "佐々木毅",
@@ -832,7 +828,7 @@
    {
     "num": 13,
     "style": "numbered",
-    "raw": "13) 厚生労働省. 医療情報システムの安全管理に関するガイドライン第6.0版 2023 概説編 (Overview). https://www.mhlw.go.jp/content/10808000/001102570.pdf",
+    "raw": "厚生労働省. 医療情報システムの安全管理に関するガイドライン第6.0版 2023 概説編 (Overview). https://www.mhlw.go.jp/content/10808000/001102570.pdf",
     "page": 12,
     "box": [
      119.2,
@@ -866,7 +862,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "13) 厚生労働省. 医療情報システムの安全管理に関するガイドライン第6.0版 2023 概説編 (Overview). https://www.mhlw.go.jp/content/10808000/001102570.pdf",
+    "ref_split_raw": "厚生労働省. 医療情報システムの安全管理に関するガイドライン第6.0版 2023 概説編 (Overview). https://www.mhlw.go.jp/content/10808000/001102570.pdf\n",
     "normalized": {
      "title": "医療情報システムの安全管理に関するガイドライン第6.0版 2023 概説編 (Overview)",
      "authors_raw": "厚生労働省",
@@ -876,7 +872,7 @@
    {
     "num": 14,
     "style": "numbered",
-    "raw": "14) 東学, 古屋周一郎, 石田克成, 山下和也, 浅野敦, 滝野 寿. 病理検査におけるタスクシフト・シェアに関する意識調査-日臨技精度管理調査アンケートによる報告-. 医学検査2022; 71: 510-522.",
+    "raw": "東学, 古屋周一郎, 石田克成, 山下和也, 浅野敦, 滝野 寿. 病理検査におけるタスクシフト・シェアに関する意識調査-日臨技精度管理調査アンケートによる報告-. 医学検査2022; 71: 510-522.",
     "page": 12,
     "box": [
      119.2,
@@ -886,7 +882,7 @@
     ],
     "uid": "u11_1",
     "authors": [
-     "14) 東学"
+     "東学"
     ],
     "authors_raw": "東学, 古屋周一郎, 石田克成, 山下和也, 浅野敦, 滝野 寿",
     "et_al": false,
@@ -909,7 +905,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "14) 東学, 古屋周一郎, 石田克成, 山下和也, 浅野敦, 滝野 寿. 病理検査におけるタスクシフト・シェアに関する意識調査-日臨技精度管理調査アンケートによる報告-. 医学検査2022; 71: 510-522.",
+    "ref_split_raw": "東学, 古屋周一郎, 石田克成, 山下和也, 浅野敦, 滝野 寿. 病理検査におけるタスクシフト・シェアに関する意識調査-日臨技精度管理調査アンケートによる報告-. 医学検査2022; 71: 510-522.\n",
     "normalized": {
      "title": "病理検査におけるタスクシフト・シェアに関する意識調査-日臨技精度管理調査アンケートによる報告-",
      "authors_raw": "東学, 古屋周一郎, 石田克成, 山下和也, 浅野敦, 滝野 寿",
@@ -919,7 +915,7 @@
    {
     "num": 15,
     "style": "numbered",
-    "raw": "15) 佐々木毅, 吉澤明彦, 森永健一郎, 小倉 隆, 真鍋俊明. デジタル病理画像による遠隔病理診断-診断の精度向上と迅速化，病理医不足を補うために. Vita 2024; 41: 1-28.",
+    "raw": "佐々木毅, 吉澤明彦, 森永健一郎, 小倉 隆, 真鍋俊明. デジタル病理画像による遠隔病理診断-診断の精度向上と迅速化，病理医不足を補うために. Vita 2024; 41: 1-28.",
     "page": 12,
     "box": [
      119.2,
@@ -929,7 +925,7 @@
     ],
     "uid": "u11_1",
     "authors": [
-     "15) 佐々木毅"
+     "佐々木毅"
     ],
     "authors_raw": "佐々木毅, 吉澤明彦, 森永健一郎, 小倉 隆, 真鍋俊明. デジタル病理画像による遠隔病理診断-診断の精度向上と迅速化,病理医不足を補うために",
     "et_al": false,
@@ -952,7 +948,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "15) 佐々木毅, 吉澤明彦, 森永健一郎, 小倉 隆, 真鍋俊明. デジタル病理画像による遠隔病理診断-診断の精度向上と迅速化，病理医不足を補うために. Vita 2024; 41: 1-28.",
+    "ref_split_raw": "佐々木毅, 吉澤明彦, 森永健一郎, 小倉 隆, 真鍋俊明. デジタル病理画像による遠隔病理診断-診断の精度向上と迅速化，病理医不足を補うために. Vita 2024; 41: 1-28.\n",
     "normalized": {
      "authors_raw": "佐々木毅, 吉澤明彦, 森永健一郎, 小倉 隆, 真鍋俊明. デジタル病理画像による遠隔病理診断-診断の精度向上と迅速化,病理医不足を補うために",
      "year": "2024",
@@ -962,7 +958,7 @@
    {
     "num": 16,
     "style": "numbered",
-    "raw": "16) 上原久典, 佐竹宣法. 徳島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 783-788.",
+    "raw": "上原久典, 佐竹宣法. 徳島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 783-788.",
     "page": 12,
     "box": [
      119.2,
@@ -996,7 +992,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "16) 上原久典, 佐竹宣法. 徳島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 783-788.",
+    "ref_split_raw": "上原久典, 佐竹宣法. 徳島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 783-788.\n",
     "normalized": {
      "title": "徳島県での病理診断ネットワーク体制",
      "authors_raw": "上原久典, 佐竹宣法",
@@ -1006,7 +1002,7 @@
    {
     "num": 17,
     "style": "numbered",
-    "raw": "17) 橋本優子. 福島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 775-782.",
+    "raw": "橋本優子. 福島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 775-782.",
     "page": 12,
     "box": [
      119.2,
@@ -1039,7 +1035,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "17) 橋本優子. 福島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 775-782.",
+    "ref_split_raw": "橋本優子. 福島県での病理診断ネットワーク体制. 病理と臨床2021; 39: 775-782.\n",
     "normalized": {
      "title": "福島県での病理診断ネットワーク体制",
      "authors_raw": "橋本優子",
@@ -1049,7 +1045,7 @@
    {
     "num": 18,
     "style": "numbered",
-    "raw": "18) 佐々木毅. 令和2年度第13部病理診断診療報酬改定詳說. Histo-Logic Japan 2020; 48: 1-13.",
+    "raw": "佐々木毅. 令和2年度第13部病理診断診療報酬改定詳說. Histo-Logic Japan 2020; 48: 1-13.",
     "page": 12,
     "box": [
      119.2,
@@ -1085,7 +1081,7 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "18) 佐々木毅. 令和2年度第13部病理診断診療報酬改定詳說. Histo-Logic Japan 2020; 48: 1-13.",
+    "ref_split_raw": "佐々木毅. 令和2年度第13部病理診断診療報酬改定詳說. Histo-Logic Japan 2020; 48: 1-13.\n",
     "normalized": {
      "authors_raw": "佐々木毅. 令和2年度第13部病理診断診療報酬改定詳説",
      "year": "2020",
@@ -1095,7 +1091,7 @@
    {
     "num": 19,
     "style": "numbered",
-    "raw": "19) 佐々木毅. 2022 年度第 13 部病理診断診療報酬改定詳説. Histo-Logic Japan 2022; 50: 1-10.\n20）佐々木毅．令和6（2024）年度第診療報酬改定詳説．13部病理診断をしゅとして－日本病理学会・日本臨床細胞学会からの改定要望とその結果－．Histo-Logic Japan 2024；52：1-10.",
+    "raw": "佐々木毅. 2022 年度第 13 部病理診断診療報酬改定詳説. Histo-Logic Japan 2022; 50: 1-10.",
     "page": 13,
     "box": [
      119.2,
@@ -1116,7 +1112,7 @@
     "issue": null,
     "pages": "1-10",
     "doi": null,
-    "lang": "ja",
+    "lang": "ko",
     "notice_no": null,
     "grammar": "noquote",
     "layout": null,
@@ -1128,11 +1124,51 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "19) 佐々木毅. 2022 年度第 13 部病理診断診療報酬改定詳説. Histo-Logic Japan 2022; 50: 1-10.\n20）佐々木毅．令和6（2024）年度第診療報酬改定詳説．13部病理診断をしゅとして－日本病理学会・日本臨床細胞学会からの改定要望とその結果－．Histo-Logic Japan 2024；52：1-10.",
+    "ref_split_raw": "佐々木毅. 2022 年度第 13 部病理診断診療報酬改定詳説. Histo-Logic Japan 2022; 50: 1-10.\n",
     "normalized": {
      "authors_raw": "佐々木毅. 2022 年度第 13 部病理診断診療報酬改定詳説",
      "year": "2022",
      "source": "Histo-Logic Japan"
+    }
+   },
+   {
+    "num": 20,
+    "style": "numbered",
+    "raw": "佐々木毅．令和6（2024）年度第診療報酬改定詳説．13部病理診断をしゅとして－日本病理学会・日本臨床細胞学会からの改定要望とその結果－．Histo-Logic Japan 2024；52：1-10.",
+    "page": 13,
+    "box": [
+     119.2,
+     177.3,
+     607.5,
+     327.1
+    ],
+    "uid": "u12_0",
+    "authors": [
+     "佐々木毅．令和6（"
+    ],
+    "authors_raw": "佐々木毅．令和6（",
+    "et_al": false,
+    "year": "2024",
+    "title": null,
+    "source": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "lang": "ja",
+    "notice_no": null,
+    "grammar": "noquote",
+    "layout": null,
+    "container_title": null,
+    "publisher": null,
+    "editor": null,
+    "confidence": {
+     "level": "low",
+     "source": "regex"
+    },
+    "normalized": {
+     "authors_raw": "佐々木毅.令和6(",
+     "year": "2024"
     }
    },
    {
@@ -1261,7 +1297,7 @@
     "year": null,
     "linked_refs": [
      {
-      "index": 17,
+      "index": 18,
       "num": 1,
       "uid": "u11_7"
      }
@@ -1468,7 +1504,7 @@
     "year": null,
     "linked_refs": [
      {
-      "index": 17,
+      "index": 18,
       "num": 1,
       "uid": "u11_7"
      }
@@ -1491,7 +1527,7 @@
     "year": null,
     "linked_refs": [
      {
-      "index": 18,
+      "index": 19,
       "num": 2,
       "uid": "u11_7"
      }
@@ -1719,9 +1755,15 @@
     ],
     "authors": null,
     "year": null,
-    "linked_refs": [],
-    "n_candidates": 0,
-    "confidence": "unlinked"
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 20,
+      "uid": "u12_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
    },
    {
     "page": 11,
@@ -1768,11 +1810,57 @@
     ],
     "n_candidates": 1,
     "confidence": "exact"
+   },
+   {
+    "page": 11,
+    "uid": "u10_2",
+    "kind": "superscript",
+    "sentence": "保険診療，規制の問題点：これまで指摘してきた診療報酬上のルールについては，医科医療報酬点数表第二章「特掲診療科」第13部「病理診断」の通則7，通知6-9，さらに施設基準の中の「特掲診療科」における施設基準第十四の二「病理診断」の一から四に記載されている。それぞれ対応し補完している構造が理解しにくく，筆者にとっては診療報酬表の迷路の中を彷徨っているように思われる。そこで，佐々木毅病理学会社会保険委員長の一連の解説  ^{12,18-20} を基にデジタル病理に関して，筆者の理解するところを図5にまとめた。連携病理診断の届け出については送り手，受け手双方の施設から申請する必要がある。（なお，地方厚生労働局に提出する様式79-2，80，80-3の概要について，参考資料として末尾に表示した）",
+    "raw": "保険診療，規制の問題点：これまで指摘してきた診療報酬上のルールについては，医科医療報酬点数表第二章「特掲診療科」第13部「病理診断」の通則7，通知6-9，さらに施設基準の中の「特掲診療科」における施設基準第十四の二「病理診断」の一から四に記載されている。それぞれ対応し補完している構造が理解しにくく，筆者にとっては診療報酬表の迷路の中を彷徨っているように思われる。そこで，佐々木毅病理学会社会保険委員長の一連の解説  ^{12,18-20} を基にデジタル病理に関して，筆者の理解するところを図5にまとめた。連携病理診断の届け出については送り手，受け手双方の施設から申請する必要がある。（なお，地方厚生労働局に提出する様式79-2，80，80-3の概要について，参考資料として末尾に表示した）",
+    "citation_text": "20",
+    "offset": [
+     217,
+     219
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 20,
+      "uid": "u12_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
+   },
+   {
+    "page": 11,
+    "uid": "u10_6",
+    "kind": "superscript",
+    "sentence": "ここで重要な基準，ルールについてまとめておこう（表6）。①連携病理ルール，②診断補助装置ルール，③連携迅速診断ルール，④病理診療所ルール，⑤検査所80%ルールと略称した。⑥として遠隔常勤ルールを挙げたが，情報通信の技術革新によってより柔軟な働き方を導入できるよう「常勤」の定義を改める必要があるだろう。以上について，改善策についても例示したが，これまで病理学会社会保険委員会，日本病理学会の努力により実現できた項目もあり，敬意を表したい。しかし今後，診療報酬を通した改善が厳しくなっていくことが予想される  ^{20)} 。",
+    "raw": "ここで重要な基準，ルールについてまとめておこう（表6）。①連携病理ルール，②診断補助装置ルール，③連携迅速診断ルール，④病理診療所ルール，⑤検査所80%ルールと略称した。⑥として遠隔常勤ルールを挙げたが，情報通信の技術革新によってより柔軟な働き方を導入できるよう「常勤」の定義を改める必要があるだろう。以上について，改善策についても例示したが，これまで病理学会社会保険委員会，日本病理学会の努力により実現できた項目もあり，敬意を表したい。しかし今後，診療報酬を通した改善が厳しくなっていくことが予想される  ^{20)} 。",
+    "citation_text": "^{20)}",
+    "offset": [
+     252,
+     261
+    ],
+    "authors": null,
+    "year": null,
+    "linked_refs": [
+     {
+      "index": 17,
+      "num": 20,
+      "uid": "u12_0"
+     }
+    ],
+    "n_candidates": 1,
+    "confidence": "exact"
    }
   ],
   "citation_resolve": {
-   "total": 24,
-   "unresolved": 1,
+   "total": 26,
+   "unresolved": 0,
    "ambiguous": 0
   },
   "affiliations_normalized": [
@@ -1790,7 +1878,6 @@
   "document_type": "article",
   "is_single_article": true,
   "quality_flags": [
-   "citations_unresolved",
    "references_incomplete"
   ],
   "quality": {
@@ -1798,7 +1885,6 @@
    "document_type": "article",
    "is_single_article": true,
    "flags": [
-    "citations_unresolved",
     "references_incomplete"
    ],
    "checked": true

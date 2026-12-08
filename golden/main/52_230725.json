@@ -1,12 +1,12 @@
 {
  "doc": "52_230725",
  "ws": "main",
- "frozen_at": "2026-12-02 10:52",
+ "frozen_at": "2026-12-08 14:39",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-VALUE-NORM: 机构去语言重复/去重后的形态",
+ "note": "2026-12-08 hashseed=0 统一重冻",
  "metadata": {
   "doc": "52_230725",
-  "generated": "2026-12-02T02:52:23.581843+00:00",
+  "generated": "2026-12-08T05:31:31.360700+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -813,6 +813,15 @@
    "Scattering volume",
    "Acceleration volt age",
    "Coating materials"
+  ],
+  "citation_markers_unlinked": [
+   {
+    "page": 2,
+    "uid": "u1_5",
+    "raw": "^{2}",
+    "kind": "superscript",
+    "linked": false
+   }
   ]
  }
 }

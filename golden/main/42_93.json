@@ -1,12 +1,12 @@
 {
  "doc": "42_93",
  "ws": "main",
- "frozen_at": "2026-12-02 14:20",
+ "frozen_at": "2026-12-08 14:39",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: cspan 最终形态(HTML sup/串联多引/片假名/混用括号/分号作者年份/上标不受编号上限)",
+ "note": "2026-12-08 hashseed=0 统一重冻",
  "metadata": {
   "doc": "42_93",
-  "generated": "2026-12-02T06:20:57.060173+00:00",
+  "generated": "2026-12-08T05:32:43.587834+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -4027,6 +4027,57 @@
    "LMD-LCMS/MS",
    "IgG subclass",
    "IgG4 related autoimmune disease <Abstract>"
+  ],
+  "citation_markers_unlinked": [
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "raw": "^{5)}",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "raw": "^{6)}",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 3,
+    "uid": "u2_3",
+    "raw": "^{7,8)}",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "raw": "$ ^{20} $",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 5,
+    "uid": "u4_6",
+    "raw": "$ ^{21} $",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "raw": "^{39)}",
+    "kind": "superscript",
+    "linked": false
+   },
+   {
+    "page": 6,
+    "uid": "u5_5",
+    "raw": "^{41)}",
+    "kind": "superscript",
+    "linked": false
+   }
   ]
  }
 }

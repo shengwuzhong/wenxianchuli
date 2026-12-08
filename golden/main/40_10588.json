@@ -1,17 +1,17 @@
 {
  "doc": "40_10588",
  "ws": "main",
- "frozen_at": "2026-12-02 14:20",
+ "frozen_at": "2026-12-08 14:39",
  "frozen_by": "golden add",
- "note": "T-20261202-JP-CITE-SPAN: cspan 最终形态(HTML sup/串联多引/片假名/混用括号/分号作者年份/上标不受编号上限)",
+ "note": "2026-12-08 hashseed=0 统一重冻",
  "metadata": {
   "doc": "40_10588",
-  "generated": "2026-12-02T06:20:55.379918+00:00",
+  "generated": "2026-12-08T06:19:32.086305+00:00",
   "references": [
    {
     "num": 1,
     "style": "numbered",
-    "raw": "1) 佐藤 光, 立石博信, 内田俊明: 多枝 spasm により特異な左心室造影像「ツボ型」を示した stunned myocardium. 児玉和久, 土師一夫, 堀 正二 編. 臨床からみた心筋細胞障害 虚血から心不全まで. 東京, 科学評論社, 1990, pp56-64",
+    "raw": "佐藤 光, 立石博信, 内田俊明: 多枝 spasm により特異な左心室造影像「ツボ型」を示した stunned myocardium. 児玉和久, 土師一夫, 堀 正二 編. 臨床からみた心筋細胞障害 虚血から心不全まで. 東京, 科学評論社, 1990, pp56-64",
     "page": 5,
     "box": [
      102.1,
@@ -55,7 +55,7 @@
    {
     "num": 2,
     "style": "numbered",
-    "raw": "2) Yoshimura S, Toyoda K, Ohara T, et al: Takotsubo cardiomyopathy in acute ischemic stroke. Ann Neurol 64: 547-554, 2008",
+    "raw": "Yoshimura S, Toyoda K, Ohara T, et al: Takotsubo cardiomyopathy in acute ischemic stroke. Ann Neurol 64: 547-554, 2008",
     "page": 5,
     "box": [
      102.1,
@@ -65,23 +65,21 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "Yoshimura S",
-     "Toyoda K",
-     "Ohara T"
+     "Yoshimura S"
     ],
     "authors_raw": "Yoshimura S, Toyoda K, Ohara T, et al",
-    "et_al": true,
+    "et_al": false,
     "year": "2008",
     "title": "Takotsubo cardiomyopathy in acute ischemic stroke",
-    "source": "Ann Neurol 64: 547-554",
-    "volume": null,
+    "source": "Ohara T",
+    "volume": "64",
     "issue": null,
     "pages": "547-554",
     "doi": null,
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -89,17 +87,19 @@
      "level": "mid",
      "source": "regex"
     },
+    "ref_split": true,
+    "ref_split_raw": "Yoshimura S, Toyoda K, Ohara T, et al: Takotsubo cardiomyopathy in acute ischemic stroke. Ann Neurol 64: 547-554, 2008\n",
     "normalized": {
      "title": "Takotsubo cardiomyopathy in acute ischemic stroke",
      "authors_raw": "Yoshimura S, Toyoda K, Ohara T, et al",
      "year": "2008",
-     "source": "Ann Neurol 64: 547-554"
+     "source": "Ohara T"
     }
    },
    {
     "num": 3,
     "style": "numbered",
-    "raw": "3) 上野祐司, 井上 剛, 芝崎謙作ら: 塞栓性脳底動脈閉塞によりたこつぼ型心筋症を呈した1例. 脳卒中 28: 297-300, 2006",
+    "raw": "上野祐司, 井上 剛, 芝崎謙作ら: 塞栓性脳底動脈閉塞によりたこつぼ型心筋症を呈した1例. 脳卒中 28: 297-300, 2006",
     "page": 5,
     "box": [
      102.1,
@@ -143,7 +143,7 @@
    {
     "num": 4,
     "style": "numbered",
-    "raw": "4) Konstantinos G, El-Battrawy I, Schramm K, et al: Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress. Front Psychol 8: 527, 2017.",
+    "raw": "Konstantinos G, El-Battrawy I, Schramm K, et al: Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress. Front Psychol 8: 527, 2017.",
     "page": 5,
     "box": [
      102.1,
@@ -153,23 +153,21 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "Konstantinos G",
-     "El-Battrawy I",
-     "Schramm K"
+     "Konstantinos G"
     ],
     "authors_raw": "Konstantinos G, El-Battrawy I, Schramm K, et al",
-    "et_al": true,
+    "et_al": false,
     "year": "2017",
     "title": "Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress",
-    "source": "Front Psychol 8: 527",
-    "volume": null,
+    "source": "Schramm K",
+    "volume": "8",
     "issue": null,
     "pages": null,
     "doi": null,
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -177,17 +175,19 @@
      "level": "mid",
      "source": "regex"
     },
+    "ref_split": true,
+    "ref_split_raw": "Konstantinos G, El-Battrawy I, Schramm K, et al: Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress. Front Psychol 8: 527, 2017.\n",
     "normalized": {
      "title": "Comparison and outcome analysis of patients with Takotsubo cardiomyopa- thy triggered by emotional stress or physical stress",
      "authors_raw": "Konstantinos G, El-Battrawy I, Schramm K, et al",
      "year": "2017",
-     "source": "Front Psychol 8: 527"
+     "source": "Schramm K"
     }
    },
    {
     "num": 5,
     "style": "numbered",
-    "raw": "5) Kothavale A, Banki NM, Kopelnik A, et al: Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage. Neurocrit Care 4: 199-205, 2006",
+    "raw": "Kothavale A, Banki NM, Kopelnik A, et al: Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage. Neurocrit Care 4: 199-205, 2006",
     "page": 5,
     "box": [
      102.1,
@@ -197,23 +197,21 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "Kothavale A",
-     "Banki NM",
-     "Kopelnik A"
+     "Kothavale A"
     ],
     "authors_raw": "Kothavale A, Banki NM, Kopelnik A, et al",
-    "et_al": true,
+    "et_al": false,
     "year": "2006",
     "title": "Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage",
-    "source": "Neurocrit Care 4: 199-205",
-    "volume": null,
+    "source": "Kopelnik A",
+    "volume": "4",
     "issue": null,
     "pages": "199-205",
     "doi": null,
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -221,17 +219,19 @@
      "level": "mid",
      "source": "regex"
     },
+    "ref_split": true,
+    "ref_split_raw": "Kothavale A, Banki NM, Kopelnik A, et al: Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage. Neurocrit Care 4: 199-205, 2006\n",
     "normalized": {
      "title": "Predictors of left ventricular regional wall motion abnormalities after subarachnoid hemorrhage",
      "authors_raw": "Kothavale A, Banki NM, Kopelnik A, et al",
      "year": "2006",
-     "source": "Neurocrit Care 4: 199-205"
+     "source": "Kopelnik A"
     }
    },
    {
     "num": 6,
     "style": "numbered",
-    "raw": "6) Jain R, Deveikis J, Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129, 2004",
+    "raw": "Jain R, Deveikis J, Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129, 2004",
     "page": 5,
     "box": [
      102.1,
@@ -241,15 +241,13 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "Jain R",
-     "Deveikis J",
-     "Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage"
+     "Jain R"
     ],
     "authors_raw": "Jain R, Deveikis J, Thompson BG",
     "et_al": false,
     "year": "2004",
     "title": "Management of patients with stunned myocardium associated with subarachnoid hemorrhage",
-    "source": null,
+    "source": "Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129",
     "volume": "25",
     "issue": null,
     "pages": "126-129",
@@ -257,7 +255,7 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -266,17 +264,18 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "6) Jain R, Deveikis J, Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129, 2004",
+    "ref_split_raw": "Jain R, Deveikis J, Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129, 2004\n",
     "normalized": {
      "title": "Management of patients with stunned myocardium associated with subarachnoid hemorrhage",
      "authors_raw": "Jain R, Deveikis J, Thompson BG",
-     "year": "2004"
+     "year": "2004",
+     "source": "Thompson BG: Management of patients with stunned myocardium associated with subarachnoid hemorrhage. AJNR Am J Neuroradiol 25: 126-129"
     }
    },
    {
     "num": 7,
     "style": "numbered",
-    "raw": "7) de Gregorio C, Cento D, Di Bella G, et al: Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus. Int J Cardiol 130: e78-80, 2008",
+    "raw": "de Gregorio C, Cento D, Di Bella G, et al: Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus. Int J Cardiol 130: e78-80, 2008",
     "page": 5,
     "box": [
      102.1,
@@ -286,15 +285,14 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "de Gregorio C",
-     "Cento D",
-     "Di Bella G"
+     "de",
+     "Gregorio C"
     ],
     "authors_raw": "de Gregorio C, Cento D, Di Bella G, et al",
-    "et_al": true,
+    "et_al": false,
     "year": "2008",
     "title": "Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus",
-    "source": "Int J Cardiol 130: e78-80",
+    "source": "Di Bella G",
     "volume": "130",
     "issue": null,
     "pages": "e78-80",
@@ -302,7 +300,7 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -311,18 +309,18 @@
      "source": "regex"
     },
     "ref_split": true,
-    "ref_split_raw": "7) de Gregorio C, Cento D, Di Bella G, et al: Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus. Int J Cardiol 130: e78-80, 2008",
+    "ref_split_raw": "de Gregorio C, Cento D, Di Bella G, et al: Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus. Int J Cardiol 130: e78-80, 2008\n",
     "normalized": {
      "title": "Minor stroke in a Takotsubo-like syndrome: a rare clinical presentation due to transient left ventricular thrombus",
      "authors_raw": "de Gregorio C, Cento D, Di Bella G, et al",
      "year": "2008",
-     "source": "Int J Cardiol 130: e78-80"
+     "source": "Di Bella G"
     }
    },
    {
     "num": 8,
     "style": "numbered",
-    "raw": "8) Mitsuma W, Kodama M, Ito M, et al: Thromboembolism in Takotsubo cardiomyopathy. Int J Cardiol 139: 98-100, 2010",
+    "raw": "Mitsuma W, Kodama M, Ito M, et al: Thromboembolism in Takotsubo cardiomyopathy. Int J Cardiol 139: 98-100, 2010",
     "page": 5,
     "box": [
      102.1,
@@ -332,23 +330,21 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "Mitsuma W",
-     "Kodama M",
-     "Ito M"
+     "Mitsuma W"
     ],
     "authors_raw": "Mitsuma W, Kodama M, Ito M, et al",
-    "et_al": true,
+    "et_al": false,
     "year": "2010",
     "title": "Thromboembolism in Takotsubo cardiomyopathy",
-    "source": "Int J Cardiol 139: 98-100",
-    "volume": null,
+    "source": "Ito M",
+    "volume": "139",
     "issue": null,
     "pages": "98-100",
     "doi": null,
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -356,17 +352,19 @@
      "level": "mid",
      "source": "regex"
     },
+    "ref_split": true,
+    "ref_split_raw": "Mitsuma W, Kodama M, Ito M, et al: Thromboembolism in Takotsubo cardiomyopathy. Int J Cardiol 139: 98-100, 2010\n",
     "normalized": {
      "title": "Thromboembolism in Takotsubo cardiomyopathy",
      "authors_raw": "Mitsuma W, Kodama M, Ito M, et al",
      "year": "2010",
-     "source": "Int J Cardiol 139: 98-100"
+     "source": "Ito M"
     }
    },
    {
     "num": 9,
     "style": "numbered",
-    "raw": "9) 加藤裕司: たこつぼ心筋症と脳梗塞. 循環器内科 69: 491-496, 2011",
+    "raw": "加藤裕司: たこつぼ心筋症と脳梗塞. 循環器内科 69: 491-496, 2011",
     "page": 5,
     "box": [
      102.1,
@@ -408,7 +406,7 @@
    {
     "num": 10,
     "style": "numbered",
-    "raw": "10) 加藤裕司, 武田英孝, 古谷大典ら: たこつぼ心筋症と脳梗塞. 臨神経 49: 158-166, 2009",
+    "raw": "加藤裕司, 武田英孝, 古谷大典ら: たこつぼ心筋症と脳梗塞. 臨神経 49: 158-166, 2009",
     "page": 5,
     "box": [
      102.1,
@@ -452,7 +450,7 @@
    {
     "num": 11,
     "style": "numbered",
-    "raw": "11) Cresti A, García-Fernández MA, De Sensi F, et al: Prevalence of auricular thrombosis before atrial flutter cardioversion: a 17-year transoesophageal echocardiographic study. Europace 18: 450-456, 2016",
+    "raw": "Cresti A, García-Fernández MA, De Sensi F, et al: Prevalence of auricular thrombosis before atrial flutter cardioversion: a 17-year transoesophageal echocardiographic study. Europace 18: 450-456, 2016",
     "page": 5,
     "box": [
      102.1,
@@ -462,15 +460,13 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "Cresti A",
-     "García-Fernández MA",
-     "De Sensi F"
+     "Cresti A"
     ],
-    "authors_raw": "Cresti A, García-Fernández MA, De Sensi F, et al",
-    "et_al": true,
+    "authors_raw": "Cresti A",
+    "et_al": false,
     "year": "2016",
-    "title": "Prevalence of auricular thrombosis before atrial flutter cardioversion: a 17-year transoesophageal echocardiographic study",
-    "source": "Europace 18: 450-456",
+    "title": "García-Fernández MA",
+    "source": "De Sensi F",
     "volume": null,
     "issue": null,
     "pages": "450-456",
@@ -478,7 +474,7 @@
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -487,16 +483,16 @@
      "source": "regex"
     },
     "normalized": {
-     "title": "Prevalence of auricular thrombosis before atrial flutter cardioversion: a 17-year transoesophageal echocardiographic study",
-     "authors_raw": "Cresti A, García-Fernández MA, De Sensi F, et al",
+     "title": "García-Fernández MA",
+     "authors_raw": "Cresti A",
      "year": "2016",
-     "source": "Europace 18: 450-456"
+     "source": "De Sensi F"
     }
    },
    {
     "num": 12,
     "style": "numbered",
-    "raw": "12) 岩木一貴, 伊藤 巧, 北岡治子ら: Churg-Strauss 症候群に合併した多発性脳梗塞の1例. 臨神経 53: 559-562, 2013",
+    "raw": "岩木一貴, 伊藤 巧, 北岡治子ら: Churg-Strauss 症候群に合併した多発性脳梗塞の1例. 臨神経 53: 559-562, 2013",
     "page": 5,
     "box": [
      102.1,
@@ -540,7 +536,7 @@
    {
     "num": 13,
     "style": "numbered",
-    "raw": "13) 脇坂佳世, 萩原のり子, 金澤有華ら: くりかえす脳梗塞が診断の契機となった中枢神経限局型 ANCA 関連血管炎の1例. 臨神経 54: 429-433, 2014",
+    "raw": "脇坂佳世, 萩原のり子, 金澤有華ら: くりかえす脳梗塞が診断の契機となった中枢神経限局型 ANCA 関連血管炎の1例. 臨神経 54: 429-433, 2014",
     "page": 5,
     "box": [
      102.1,
@@ -584,7 +580,7 @@
    {
     "num": 14,
     "style": "numbered",
-    "raw": "14) Ghaeni L, Siebert E, Ostendorf F, et al: Multiple cerebral infarctions in a patient with Churg-Strauss syndrome. J Neurol 257: 678-680, 2010",
+    "raw": "Ghaeni L, Siebert E, Ostendorf F, et al: Multiple cerebral infarctions in a patient with Churg-Strauss syndrome. J Neurol 257: 678-680, 2010",
     "page": 5,
     "box": [
      102.1,
@@ -594,23 +590,21 @@
     ],
     "uid": "u4_6",
     "authors": [
-     "Ghaeni L",
-     "Siebert E",
-     "Ostendorf F"
+     "Ghaeni L"
     ],
     "authors_raw": "Ghaeni L, Siebert E, Ostendorf F, et al",
-    "et_al": true,
+    "et_al": false,
     "year": "2010",
     "title": "Multiple cerebral infarctions in a patient with Churg-Strauss syndrome",
-    "source": "J Neurol 257: 678-680",
-    "volume": null,
+    "source": "Ostendorf F",
+    "volume": "257",
     "issue": null,
     "pages": "678-680",
     "doi": null,
     "lang": "en",
     "notice_no": null,
     "grammar": "noquote",
-    "layout": "en_journal",
+    "layout": "en_manual",
     "container_title": null,
     "publisher": null,
     "editor": null,
@@ -618,17 +612,19 @@
      "level": "mid",
      "source": "regex"
     },
+    "ref_split": true,
+    "ref_split_raw": "Ghaeni L, Siebert E, Ostendorf F, et al: Multiple cerebral infarctions in a patient with Churg-Strauss syndrome. J Neurol 257: 678-680, 2010\n",
     "normalized": {
      "title": "Multiple cerebral infarctions in a patient with Churg-Strauss syndrome",
      "authors_raw": "Ghaeni L, Siebert E, Ostendorf F, et al",
      "year": "2010",
-     "source": "J Neurol 257: 678-680"
+     "source": "Ostendorf F"
     }
    },
    {
     "num": 15,
     "style": "numbered",
-    "raw": "15) 栗栖 智: たこつぼ心筋症の病態と治療; 臨床医の立場から. 心臓 42: 451-457, 2010",
+    "raw": "栗栖 智: たこつぼ心筋症の病態と治療; 臨床医の立場から. 心臓 42: 451-457, 2010",
     "page": 5,
     "box": [
      102.1,
@@ -670,7 +666,7 @@
    {
     "num": 16,
     "style": "numbered",
-    "raw": "16) 藤井裕樹, 久保智司, 佐藤恒太ら: たこつぼ型心筋症を合併した脳梗塞3症例―心電図所見の意義について. 神経治療 30: 441-447, 2013",
+    "raw": "藤井裕樹, 久保智司, 佐藤恒太ら: たこつぼ型心筋症を合併した脳梗塞3症例―心電図所見の意義について. 神経治療 30: 441-447, 2013",
     "page": 5,
     "box": [
      102.1,
@@ -714,7 +710,7 @@
    {
     "num": 17,
     "style": "numbered",
-    "raw": "17) 村岡 成, 鎬木 誠, 田中菜穂子ら: たこつぼ型心筋症を合併した限局皮膚硬化型強皮症の一例. 関東リウマチ 44: 158-166, 2011",
+    "raw": "村岡 成, 鎬木 誠, 田中菜穂子ら: たこつぼ型心筋症を合併した限局皮膚硬化型強皮症の一例. 関東リウマチ 44: 158-166, 2011",
     "page": 5,
     "box": [
      102.1,
@@ -758,7 +754,7 @@
    {
     "num": 18,
     "style": "numbered",
-    "raw": "18) 吉川 勉: たこつぼ症候群. 心臓 48: 1120-1126, 2016",
+    "raw": "吉川 勉: たこつぼ症候群. 心臓 48: 1120-1126, 2016",
     "page": 5,
     "box": [
      102.1,
@@ -800,7 +796,7 @@
    {
     "num": 19,
     "style": "numbered",
-    "raw": "19) 小寺厚志, 山口 将, 陶山一彦: 脳梗塞の急性期にたこつぼ型心筋症による心不全を合併した1症例. ICUとCCU 40: 299-303, 2016",
+    "raw": "小寺厚志, 山口 将, 陶山一彦: 脳梗塞の急性期にたこつぼ型心筋症による心不全を合併した1症例. ICUとCCU 40: 299-303, 2016",
     "page": 5,
     "box": [
      102.1,
@@ -844,7 +840,7 @@
    {
     "num": 20,
     "style": "numbered",
-    "raw": "20) 杉村勇輔, 関根真悠, 山田 哲ら: 急性期脳梗塞を来し、心室内血栓から脳塞栓症を再発した、たこつぼ型心筋症疑いの1例. 脳卒中 37: 155-160, 2015",
+    "raw": "杉村勇輔, 関根真悠, 山田 哲ら: 急性期脳梗塞を来し、心室内血栓から脳塞栓症を再発した、たこつぼ型心筋症疑いの1例. 脳卒中 37: 155-160, 2015",
     "page": 5,
     "box": [
      102.1,
