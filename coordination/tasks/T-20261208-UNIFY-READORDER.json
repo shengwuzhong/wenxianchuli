@@ -1,0 +1,27 @@
+{
+ "acceptance": [
+  "KCI_UNIFY_COLS=1 开启栏序; 默认关闭",
+  "gold 抽样: 参考文献/正文 不降",
+  "日文抽检 52_230725/40_10569 无回归",
+  "通过 merge_check.py"
+ ],
+ "allow_frozen": [
+  "unify.py"
+ ],
+ "allowed_files": [
+  "unify.py",
+  "coordination/eval/readorder_eval.py",
+  "coordination/tasks/T-20261208-UNIFY-READORDER/"
+ ],
+ "base_commit": "fa645fe",
+ "branch": "main",
+ "created_at": "2026-12-08T14:07:41+08:00",
+ "depends_on": [],
+ "id": "T-20261208-UNIFY-READORDER",
+ "notes": "人类 2026-12-08 批准 A 方案: 改 unify 阅读序, 需 allow_frozen unify.py。 | 实测: 错篇 14 篇上 存量对0/重跑对0, 栏序与旧排序完全一致 -> 无增益, 补丁已回退, unify.py 保持冻结原状。",
+ "owner": "deepseek",
+ "priority": "P0",
+ "status": "done",
+ "title": "阅读序: 页内栏序排序(冻结例外 unify.py)",
+ "updated_at": "2026-12-08T14:08:17+08:00"
+}
