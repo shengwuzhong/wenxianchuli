@@ -63,3 +63,13 @@ with_auto_note: 2186
 
 - `integrity_of` 的 `missing_channels` 只在 `run_state` 里判断；`pipeline.channel_status` 的缺渠道信息未接入（可作为下一步）。
 - `meta_diff.py:140` 的 `nonregular` 兼容分支可清理（已无生产者）。
+
+## 六、A2c 补充（2026-12-08 15:10，提交 `2fc074b`）
+
+1. **缺渠道接入闸门**：`integrity_of` 对「已有渠道目录」的文档调用 `pipeline.channel_status(dd)`，
+   `missing` 非空 → reasons 加 `缺渠道:x`。只对 `_channels_present(dd)` 非空的文档判断，
+   避免 `raw/` 被清理的老产物误报。
+2. **实测**：全库 `channel_status` 的 `missing` 目前**为空**（`dots` 在配置里是 disabled），
+   所以没有文档新增 warn——闸门为预防性。此前一次抽样见到 `09068` 缺 paddle，是配置变更前的状态。
+3. **meta_diff 清理**：`QC 恶化表`判据由 `("", "ok", "nonregular")` 改为 `("", "ok")`，文档串同步。
+4. **测试**：新增「缺渠道」用例（mock `pipeline.channel_status`），全量 **218 例 OK**。
