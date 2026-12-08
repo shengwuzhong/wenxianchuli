@@ -29,6 +29,8 @@ _JP_ROLE_SPLIT_RE = re.compile(
     u"(?<=[)）])\\s+(?=(?:○\\s*)?(?:%s)\\s+[一-鿿々〆ぁ-ヶ])" % _JP_ROLE_WORDS)
 
 
+_KANA_CHARS = re.compile(u"[ぁ-ゖァ-ヶー]")
+
 def _marker_key(mk):
     """上标标记 → 归一编号键: '*1' / '1)' / '1' 都归成 '1'; 裸 '*' 归成 ''。
     (2026-11-13) 日文作者上标用 '*1', 机构脚注写 '1) 同志社…', 两套编号同一体系(2025_1 实证)。"""
@@ -576,7 +578,13 @@ def front_doc(doc, out_root):
         return None
     j0 = json.load(io.open(os.path.join(udir, "page_0.json"), encoding="utf-8"))
     # 标题(2026-11-11 扩展日文: 先按脚本判定首页主导脚本, 日文题归 title 字段)
-    jp_lead = _japanese_ratio(_fold("".join((u["main_text"] or "") for u in j0["unified"]))) >= 0.05
+    _jp_txt = _fold("".join((u["main_text"] or "") for u in j0["unified"]))
+    # 2026-12-08[T-20261208-TITLE-JPLEAD] 拉丁较多的日文论文: 仮名占比会被拉低到 0.05 以下,
+    # 于是按韩文题分支处理(要求谚文≥0.3) -> 日文题名全拒 -> title 空。
+    # 补一条: 仮名字符数 >= KCI_JP_KANA_MIN(默认 8) 也算日文稿。
+    _kana_min = int(os.environ.get("KCI_JP_KANA_MIN", "8"))
+    jp_lead = (_japanese_ratio(_jp_txt) >= 0.05
+               or len(_KANA_CHARS.findall(_jp_txt)) >= _kana_min)
     t_ko = _pick_title(j0, True, want_japanese=jp_lead)
     t_en = _pick_title(j0, False)
     H = float(j0["h"])
