@@ -30,6 +30,7 @@ _JP_ROLE_SPLIT_RE = re.compile(
 
 
 _KANA_CHARS = re.compile(u"[ぁ-ゖァ-ヶー]")
+_TITLE_LOOSE = os.environ.get("KCI_TITLE_LOOSE") != "0"
 
 def _marker_key(mk):
     """上标标记 → 归一编号键: '*1' / '1)' / '1' 都归成 '1'; 裸 '*' 归成 ''。
@@ -341,6 +342,17 @@ def _pick_title(j, want_hangul, want_japanese=False):
         _lines = [x.strip() for x in t.split("\n") if x.strip()]
         t = t.split("\n")[0].strip()   # 多行块取首行(英题名+韩作者行同块的 1892171 形态)
         f = _fold(t)
+        # 2026-12-08[T-20261208-TITLE-LEN] M3a/M3b: 长度闸原按「块内首行」判，导致
+        # ①跨行题名首行只有 6-8 字被整块丢 ②题名与講演番号/作者同块(fold>220)被丢。
+        if _TITLE_LOOSE:
+            if len(f) < 10 and len(_lines) >= 2:
+                _t2 = _lines[0] + " " + _lines[1]
+                if 10 <= len(_fold(_t2)) <= 220:
+                    t, f = _t2, _fold(_t2)
+            if len(f) > 220:
+                _cut = re.split(u"[○◯＊*]|\\s{2,}|(?:University|College|Institute)", t)[0].strip()
+                if 10 <= len(_fold(_cut)) <= 220:
+                    t, f = _cut, _fold(_cut)
         if not (10 <= len(f) <= 220):
             continue
         y1 = u["box"][1] / H
