@@ -598,11 +598,43 @@ def qc_of(doc, out_dir=None, ner_root=None):
     return res
 
 
+# ==================== 文献类型(2026-12-08 A2, 与 QC 级别分离) ====================
+# B-1 口径: level 只表达通过/待定/缺项; 类型由 doc_class/type_special 单独描述。
+# 论文缺项该 bad 就 bad, 不再用 nonregular 洗白。
+_EDITORIAL = re.compile(u"巻頭言|卷頭言|巻頭のことば|挨拶|編集後記|年頭所感|序文")
+_DOC_CLASS_ZH = {
+    "article": u"论文", "book_review": u"书评", "editorial": u"巻頭言/編集後記",
+    "multi_abstract": u"多篇要旨集", "toc": u"目次", "cover": u"封面",
+    "announcement": u"会告/案内", "magazine": u"杂志型刊物", "program": u"程序册",
+}
+
+
+def _field_value(x):
+    return x.get("value") if isinstance(x, dict) else x
+
+
+def doc_class_of(doc, dd, meta, scan=None):
+    """文献类型: 优先 metadata.document_type(抽取层已判), 再补書評/巻頭言两类版面。"""
+    dt = str((meta or {}).get("document_type") or "article")
+    if dt != "article":
+        return dt
+    if _book_review(dd):
+        return "book_review"
+    title = str(_field_value((meta or {}).get("title")) or "")
+    first = (scan or {}).get("text") or ""
+    if _EDITORIAL.search(title + "\n" + first[:800]):
+        return "editorial"
+    return "article"
+
+
 def _qc_of(doc, out_dir=None, ner_root=None):
-    """质检: 必抽项是否齐全。返回 issues/level/label，并附仅用于展示的 language。
+    """质检: 必抽项是否齐全。返回 issues/level/label + doc_class/type_special。
 
     out_dir / ner_root 可覆盖(归档预览时传 archive/<doc>/out 之类);
     缺省走工作区, 与 GUI 表格里那一列同一份实现。
+
+    2026-12-08 A2: 类型与级别分离 —— level ∈ {"", warn, bad, novol};
+    类型见 doc_class/type_special, 不再有 nonregular 级别。
     """
     out_dir = out_dir or OUT
     ner_root = ner_root or NER_ROOT
@@ -616,15 +648,27 @@ def _qc_of(doc, out_dir=None, ner_root=None):
             m = json.load(io.open(mfp, encoding="utf-8")) or {}
         except Exception:
             return {"issues": ["metadata.json 解析失败"], "level": "bad",
-                    "label": "\u2718 产物损坏", "language": lang}
+                    "label": "\u2718 产物损坏", "language": lang,
+                    "doc_class": "unknown", "type_special": False}
     else:
         return {"issues": ["无 metadata.json"], "level": "bad",
-                "label": "\u2718 无元数据", "language": lang}
+                "label": "\u2718 无元数据", "language": lang,
+                "doc_class": "unknown", "type_special": False}
+
+    scan = _doc_scan(doc, dd)
+    doc_class = doc_class_of(doc, dd, m, scan)
 
     # 2026-11-26: 判定改由 presence 三态驱动 —— ABSENT(原文无)不再算缺项,
     # MISSING(未抽到)才是缺项。旧口径的"非空即过"与若干逐项豁免都收进 presence_of。
     pres = presence_of(doc, dd, m, ner_root, lang)
     miss = [zh for key, zh in QC_REQUIRED if pres.get(key) == MISSING]
+
+    def pack(level, label, issues=None):
+        if doc_class != "article":
+            label = u"%s · %s" % (label, _DOC_CLASS_ZH.get(doc_class, doc_class))
+        return {"issues": list(issues or []), "level": level, "presence": pres,
+                "label": label, "language": lang,
+                "doc_class": doc_class, "type_special": doc_class != "article"}
     # 书评没有论文摘要/关键词: 只在首页明确印出书籍四要素时结构性豁免。
     if _book_review(dd):
         for zh in ("关键词", "摘要"):
@@ -640,20 +684,16 @@ def _qc_of(doc, out_dir=None, ner_root=None):
         # 三类实体"Ner 从未跑过"不算缺项、也不算通过: 单列 warn(待定), 不进准确率分母
         unk = [k for k in ("funding", "software", "datasets") if pres.get(k) == UNKNOWN]
         if unk:
-            return {"issues": [], "level": "warn", "presence": pres,
-                    "label": u"? 待定 %d 类实体未检测" % len(unk), "language": lang}
-        return {"issues": [], "level": "", "presence": pres, "label": "\u2714", "language": lang}
-    if _non_regular_article(dd, m, pres):
-        return {"issues": miss, "level": "nonregular", "presence": pres,
-                "label": "◇ 非正规论文", "language": lang}
+            return pack("warn", u"? 待定 %d 类实体未检测" % len(unk))
+        return pack("", u"\u2714")
+    # A2: 类型不参与级别。非论文版面(講演概要/目次/書評/巻頭言…)的 doc_class/type_special
+    # 已随返回值给出; 缺项该 bad 就 bad, 不再用 nonregular 洗白。
     # 免卷期刊第三档(2026-11-17 用户拍板): 「국방과 보안」为国防部杂志型刊物, 按通卷
     # 编号, 原文整批不印卷期(2023-2025 连续区间 ~70 篇 + 页图目检实证, 同族 PDR/세종대
     # 系连投稿历程行也缺)。强结构证据 = 刊名匹配 + 出版年已由投稿历程脚注填出——
     # 证明确系该刊体例而非抽取失败。缺项仅限卷/期时不记 bad, 标 "novol"(GUI 紫标)。
     if set(miss) <= set((u"卷", u"期")) and _journal_value(m) in _NO_VOL_JOURNALS \
             and (m.get("year") or {}).get("value"):
-        return {"issues": miss, "level": "novol", "presence": pres,
-                "label": u"◆ 免卷期刊(原文不印卷期)", "language": lang}
+        return pack("novol", u"◆ 免卷期刊(原文不印卷期)", miss)
     head = "/".join(miss[:4]) + ("…" if len(miss) > 4 else "")
-    return {"issues": miss, "level": "bad", "presence": pres,
-            "label": "\u2718 %d 项 %s" % (len(miss), head), "language": lang}
+    return pack("bad", "\u2718 %d 项 %s" % (len(miss), head), miss)
