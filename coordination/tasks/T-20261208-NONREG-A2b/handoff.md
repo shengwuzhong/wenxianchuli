@@ -73,3 +73,14 @@ with_auto_note: 2186
    所以没有文档新增 warn——闸门为预防性。此前一次抽样见到 `09068` 缺 paddle，是配置变更前的状态。
 3. **meta_diff 清理**：`QC 恶化表`判据由 `("", "ok", "nonregular")` 改为 `("", "ok")`，文档串同步。
 4. **测试**：新增「缺渠道」用例（mock `pipeline.channel_status`），全量 **218 例 OK**。
+
+## 七、A2d 清理（2026-12-08 15:20，提交 `2aebc02`）
+
+1. **删除 nonregular 死代码**：`qc.py` 移除 `_non_regular_article` / `_non_regular_article_impl` /
+   `_NONREG_CACHE` / `_NONREG_REF|KW|ABS|SECTION`（约 80 行）。A2 后已无生产者与消费者。
+2. **迁移脚本自洽**：`coordination/eval/nonregular_migration.py` 改为本地实现历史规则
+   （`legacy_nonregular`），仍可复现「旧规则 vs A1」的迁移矩阵；smoke 20 篇通过。
+3. **GUI 筛选改名**：`特殊`（novol 免卷期刊）→ **`免卷`**，与 `特殊类型`（doc_class）区分；
+   节流条件里的旧 `非正规` 一并修正。
+4. **测试**：删除 6 个针对已删函数的用例（A1 的 pres 用例 5 个 + skipped 类里旧 nonregular 用例），
+   全量 **212 例 OK（30 skip）**。
