@@ -1,16 +1,20 @@
 {
- "id": "T-20261130-JP-JSTAGE-CHK",
- "title": "JSTAGE-FILL 正确率抽检(非空率 62.3%->93.3% 未验真), 错值回退",
- "priority": "P0",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [],
+ "acceptance": [
+  "抽 60 篇正确率 >=90%",
+  "不达标项回退并把失败模式写进 handoff",
+  "固定随机种子写入 handoff 以便复现"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/doc_quality.py",
   "tools/jstage_backfill.py",
   "test_jstage_fallback.py",
   "coordination/tasks/T-20261130-JP-JSTAGE-CHK/"
  ],
+ "base_commit": "9344df9",
+ "branch": "",
+ "created_at": "2026-11-30T08:34:34+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -22,16 +26,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "",
- "base_commit": "9344df9",
- "acceptance": [
-  "抽 60 篇正确率 >=90%",
-  "不达标项回退并把失败模式写进 handoff",
-  "固定随机种子写入 handoff 以便复现"
- ],
  "handoff_to": "deepseek",
- "notes": "只验正确率, 不看非空率; 分母 1990 篇(2026-11-30 16:32)",
- "created_at": "2026-11-30T08:34:34+00:00",
- "updated_at": "2026-12-01T00:49:17+00:00"
+ "id": "T-20261130-JP-JSTAGE-CHK",
+ "notes": "只验正确率, 不看非空率; 分母 1990 篇(2026-11-30 16:32) | 治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "done",
+ "title": "JSTAGE-FILL 正确率抽检(非空率 62.3%->93.3% 未验真), 错值回退",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

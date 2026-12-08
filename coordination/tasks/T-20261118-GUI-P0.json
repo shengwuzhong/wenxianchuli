@@ -1,10 +1,11 @@
 {
- "id": "T-20261118-GUI-P0",
- "title": "GUI 工作台 P0：双区/持久队列/页配额/启动闸门",
- "priority": "P1",
- "owner": "deepseek",
- "status": "review",
- "depends_on": [],
+ "acceptance": [
+  "state tests 9/9",
+  "pipeline 36/36",
+  "GUI smoke",
+  "rollback doc"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "gui.py",
   "workbench_state.py",
@@ -14,6 +15,10 @@
   ".gitignore",
   "docs/GUI_WORKBENCH_P0.md"
  ],
+ "base_commit": "main",
+ "branch": "agent/deepseek/T-20261118-GUI-P0",
+ "created_at": "2026-11-18T06:46:29+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -25,16 +30,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/deepseek/T-20261118-GUI-P0",
- "base_commit": "main",
- "acceptance": [
-  "state tests 9/9",
-  "pipeline 36/36",
-  "GUI smoke",
-  "rollback doc"
- ],
  "handoff_to": "deepseek",
- "created_at": "2026-11-18T06:46:29+00:00",
- "updated_at": "2026-11-18T06:46:38+00:00"
+ "id": "T-20261118-GUI-P0",
+ "notes": "治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "deepseek",
+ "priority": "P1",
+ "status": "done",
+ "title": "GUI 工作台 P0：双区/持久队列/页配额/启动闸门",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

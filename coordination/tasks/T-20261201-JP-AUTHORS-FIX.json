@@ -29,10 +29,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261201-JP-AUTHORS-FIX",
- "notes": "实测宽口径残留 67 篇 -> 6 篇(它自述 39->0 为窄口径); 6 篇根因已逐篇列出",
+ "notes": "实测宽口径残留 67 篇 -> 6 篇(它自述 39->0 为窄口径); 6 篇根因已逐篇列出 | 治理归档(2026-12-08)：review=approve，交付已在 main；未经人类逐项复核即归档，详见 coordination/STATUS-20261208.md",
  "owner": "workbuddy",
  "priority": "P1",
- "status": "review",
+ "status": "done",
  "title": "AUTHORS 整改: 机构残留 6 篇收口(简体会员/学位括号) + 口径写明",
- "updated_at": "2026-12-01T02:13:07+00:00"
+ "updated_at": "2026-12-08T12:18:08+08:00"
 }

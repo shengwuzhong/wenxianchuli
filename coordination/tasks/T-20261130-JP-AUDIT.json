@@ -1,16 +1,19 @@
 {
- "id": "T-20261130-JP-AUDIT",
- "title": "为卷号错值补可追溯性(audit 增 volume_source/volume_conflict)",
- "priority": "P0",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [
-  "T-20261130-JP-VOL"
+ "acceptance": [
+  "132 篇目标 100% 有 volume_source",
+  "issue_fallback 归类数为 0(不再用期号顶替)"
  ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/issue.py",
   "metapy/common.py",
   "test_pipeline.py"
+ ],
+ "base_commit": "9344df9",
+ "branch": "",
+ "created_at": "2026-11-30T08:34:34+00:00",
+ "depends_on": [
+  "T-20261130-JP-VOL"
  ],
  "forbidden": [
   "metapy/m3.py",
@@ -23,15 +26,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "",
- "base_commit": "9344df9",
- "acceptance": [
-  "132 篇目标 100% 有 volume_source",
-  "issue_fallback 归类数为 0(不再用期号顶替)"
- ],
  "handoff_to": "deepseek",
- "notes": "专治'journal 已清洗但值仍错'的 74 篇静默错值; 与 T-JP-VOL 同一分支串行提交",
- "created_at": "2026-11-30T08:34:34+00:00",
- "updated_at": "2026-12-01T00:49:17+00:00"
+ "id": "T-20261130-JP-AUDIT",
+ "notes": "专治'journal 已清洗但值仍错'的 74 篇静默错值; 与 T-JP-VOL 同一分支串行提交 | 治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "done",
+ "title": "为卷号错值补可追溯性(audit 增 volume_source/volume_conflict)",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

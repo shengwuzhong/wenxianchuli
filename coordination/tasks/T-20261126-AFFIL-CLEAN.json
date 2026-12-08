@@ -1,16 +1,20 @@
 {
- "id": "T-20261126-AFFIL-CLEAN",
- "title": "机构串清洗(LaTeX上标/投稿历程/假机构)",
- "priority": "P0",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [],
+ "acceptance": [
+  "334 篇脏机构清洗",
+  "假机构剔除",
+  "golden 15/15"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/common.py",
   "metapy/front.py",
   "metapy/doc_quality.py",
   "viewer.py"
  ],
+ "base_commit": "74d4431",
+ "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+ "created_at": "2026-11-26T07:17:50+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -22,15 +26,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
- "base_commit": "74d4431",
- "acceptance": [
-  "334 篇脏机构清洗",
-  "假机构剔除",
-  "golden 15/15"
- ],
  "handoff_to": "deepseek",
- "created_at": "2026-11-26T07:17:50+00:00",
- "updated_at": "2026-11-26T07:17:50+00:00"
+ "id": "T-20261126-AFFIL-CLEAN",
+ "notes": "治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "done",
+ "title": "机构串清洗(LaTeX上标/投稿历程/假机构)",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

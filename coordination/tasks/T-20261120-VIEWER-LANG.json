@@ -1,14 +1,18 @@
 {
- "id": "T-20261120-VIEWER-LANG",
- "title": "按正文而非作者机构判定语言",
- "priority": "P1",
- "owner": "deepseek",
- "status": "review",
- "depends_on": [],
+ "acceptance": [
+  "viewer language uses content fields",
+  "tests 156 pass",
+  "9 affected pages rebuilt"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "viewer.py",
   "test_pipeline.py"
  ],
+ "base_commit": "main",
+ "branch": "agent/deepseek/T-20261120-VIEWER-LANG",
+ "created_at": "2026-11-20T03:10:55+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -20,15 +24,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/deepseek/T-20261120-VIEWER-LANG",
- "base_commit": "main",
- "acceptance": [
-  "viewer language uses content fields",
-  "tests 156 pass",
-  "9 affected pages rebuilt"
- ],
  "handoff_to": "",
- "created_at": "2026-11-20T03:10:55+00:00",
- "updated_at": "2026-11-20T03:11:55+00:00"
+ "id": "T-20261120-VIEWER-LANG",
+ "notes": "治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "deepseek",
+ "priority": "P1",
+ "status": "done",
+ "title": "按正文而非作者机构判定语言",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

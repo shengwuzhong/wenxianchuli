@@ -1,16 +1,21 @@
 {
- "id": "T-20261126-BODY-GOLDEN",
- "title": "正文不丢 tail 缝合块 + golden 闸门 rebase 至全绿",
- "priority": "P0",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [],
+ "acceptance": [
+  "golden 15/15 通过",
+  "body 无重复无刊头",
+  "英文文献保留英文主项",
+  "discover 212 OK"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/entity.py",
   "metapy/doc_quality.py",
   "test_meta_language.py",
   "golden/main/"
  ],
+ "base_commit": "4ff01d1",
+ "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+ "created_at": "2026-11-26T06:25:54+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -22,16 +27,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
- "base_commit": "4ff01d1",
- "acceptance": [
-  "golden 15/15 通过",
-  "body 无重复无刊头",
-  "英文文献保留英文主项",
-  "discover 212 OK"
- ],
  "handoff_to": "deepseek",
- "created_at": "2026-11-26T06:25:54+00:00",
- "updated_at": "2026-11-26T07:17:50+00:00"
+ "id": "T-20261126-BODY-GOLDEN",
+ "notes": "治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "done",
+ "title": "正文不丢 tail 缝合块 + golden 闸门 rebase 至全绿",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

@@ -1,15 +1,20 @@
 {
- "id": "T-20261126-ISSUE-VOLUME",
- "title": "卷/期缺口评估: doc id 直补 + 同刊页码区间卷期账本",
- "priority": "P3",
- "owner": "workbuddy",
- "status": "claimed",
- "depends_on": [],
+ "acceptance": [
+  "量化: 仅缺卷/期 62 篇(16 篇 doc id 直带卷+期)",
+  "方案A(doc id 直补)先落地并通过 golden 11 篇零差异",
+  "方案B(同刊页码区间账本)只在有 GT 的刊上启用",
+  "不得放宽 qc 免卷白名单"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/issue.py",
   "qc.py",
   "metapy/journals.py"
  ],
+ "base_commit": "main",
+ "branch": "agent/workbuddy/T-20261126-ISSUE-VOLUME",
+ "created_at": "2026-11-26T01:53:53+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -21,16 +26,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/workbuddy/T-20261126-ISSUE-VOLUME",
- "base_commit": "main",
- "acceptance": [
-  "量化: 仅缺卷/期 62 篇(16 篇 doc id 直带卷+期)",
-  "方案A(doc id 直补)先落地并通过 golden 11 篇零差异",
-  "方案B(同刊页码区间账本)只在有 GT 的刊上启用",
-  "不得放宽 qc 免卷白名单"
- ],
  "handoff_to": "",
- "created_at": "2026-11-26T01:53:53+00:00",
- "updated_at": "2026-11-26T01:53:53+00:00"
+ "id": "T-20261126-ISSUE-VOLUME",
+ "notes": "治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P3",
+ "status": "done",
+ "title": "卷/期缺口评估: doc id 直补 + 同刊页码区间卷期账本",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

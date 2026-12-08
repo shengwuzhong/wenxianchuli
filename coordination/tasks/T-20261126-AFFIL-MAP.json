@@ -1,16 +1,22 @@
 {
- "id": "T-20261126-AFFIL-MAP",
- "title": "作者-机构映射诊断: 上标未归一/脚注行未识别/英文机构未入区, 全库错配量化",
- "priority": "P1",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [],
+ "acceptance": [
+  "挂错机构(E 类) 31 篇/92 人 -> 6 篇/10 人",
+  "有编号却留空(F 类) 48 篇/142 人 -> 19 篇/44 人",
+  "歧义留空并写 front_notes.affil_ambiguous, 不再用 affils_zone[0] 兜底",
+  "单测 222 OK / 30 skipped(新增 test_affil_map.py 10 例)",
+  "审查结论见 coordination/reviews/T-20261126-AFFIL-MAP.md"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/front.py",
   "metapy/common.py",
   "test_affil_map.py",
   "coordination/eval/"
  ],
+ "base_commit": "0aadf0f",
+ "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
+ "created_at": "2026-11-26T07:31:42+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -22,17 +28,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/workbuddy/T-20261126-BODY-GOLDEN",
- "base_commit": "0aadf0f",
- "acceptance": [
-  "挂错机构(E 类) 31 篇/92 人 -> 6 篇/10 人",
-  "有编号却留空(F 类) 48 篇/142 人 -> 19 篇/44 人",
-  "歧义留空并写 front_notes.affil_ambiguous, 不再用 affils_zone[0] 兜底",
-  "单测 222 OK / 30 skipped(新增 test_affil_map.py 10 例)",
-  "审查结论见 coordination/reviews/T-20261126-AFFIL-MAP.md"
- ],
  "handoff_to": "deepseek",
- "created_at": "2026-11-26T07:31:42+00:00",
- "updated_at": "2026-11-30T01:44:07+00:00"
+ "id": "T-20261126-AFFIL-MAP",
+ "notes": "治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "done",
+ "title": "作者-机构映射诊断: 上标未归一/脚注行未识别/英文机构未入区, 全库错配量化",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

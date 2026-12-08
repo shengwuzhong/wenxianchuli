@@ -1,14 +1,18 @@
 {
- "id": "T-20261126-TITLE-CONTACT",
- "title": "修复 title_en 被 E-mail 行占据(连带 abstract_en 起点与 keywords_lines 丢失)",
- "priority": "P0",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [],
+ "acceptance": [
+  "E-mail 行不进 title_en",
+  "9_1/5_55 golden 差异回到只剩 keywords 口径与 main 既有漂移",
+  "test_meta_language 13 OK"
+ ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/front.py",
   "test_meta_language.py"
  ],
+ "base_commit": "29ad9de",
+ "branch": "agent/workbuddy/T-20261126-TITLE-CONTACT",
+ "created_at": "2026-11-26T06:13:55+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -20,15 +24,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/workbuddy/T-20261126-TITLE-CONTACT",
- "base_commit": "29ad9de",
- "acceptance": [
-  "E-mail 行不进 title_en",
-  "9_1/5_55 golden 差异回到只剩 keywords 口径与 main 既有漂移",
-  "test_meta_language 13 OK"
- ],
  "handoff_to": "deepseek",
- "created_at": "2026-11-26T06:13:55+00:00",
- "updated_at": "2026-11-26T07:17:51+00:00"
+ "id": "T-20261126-TITLE-CONTACT",
+ "notes": "治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P0",
+ "status": "done",
+ "title": "修复 title_en 被 E-mail 行占据(连带 abstract_en 起点与 keywords_lines 丢失)",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

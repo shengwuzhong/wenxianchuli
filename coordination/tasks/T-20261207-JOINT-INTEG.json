@@ -32,10 +32,10 @@
  ],
  "handoff_to": "",
  "id": "T-20261207-JOINT-INTEG",
- "notes": "人工裁决 B(通巻号=期, 卷空); 已 apply 966 篇兜底 + 清空 35 篇假卷; 全量 594+ 例 OK(34 skip)",
+ "notes": "人工裁决 B(通巻号=期, 卷空); 已 apply 966 篇兜底 + 清空 35 篇假卷; 全量 594+ 例 OK(34 skip) | 治理归档(2026-12-08)：review=approve，交付已在 main；未经人类逐项复核即归档，详见 coordination/STATUS-20261208.md",
  "owner": "deepseek",
  "priority": "P0",
- "status": "review",
+ "status": "done",
  "title": "集成: 卷/期兜底(页眉裸数字+文件名) + 通巻号裁决B + 测试闸门修复",
- "updated_at": "2026-12-07T10:36:07+08:00"
+ "updated_at": "2026-12-08T12:18:08+08:00"
 }

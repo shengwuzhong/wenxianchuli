@@ -1,13 +1,13 @@
 {
- "id": "T-20261204-JP-OFFICIAL-FILL",
- "title": "官方回填 P1/P3: 作者/机构填空 + 页码修正",
- "priority": "P1",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [],
+ "acceptance": [],
+ "allow_frozen": [],
  "allowed_files": [
   "coordination/tasks/T-20261204-JP-OFFICIAL-FILL/"
  ],
+ "base_commit": "main",
+ "branch": "agent/workbuddy/T-20261204-JP-OFFICIAL-FILL",
+ "created_at": "2026-12-04T08:28:58+00:00",
+ "depends_on": [],
  "forbidden": [
   "metapy/m3.py",
   "out/",
@@ -19,11 +19,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "agent/workbuddy/T-20261204-JP-OFFICIAL-FILL",
- "base_commit": "main",
- "acceptance": [],
  "handoff_to": "",
- "created_at": "2026-12-04T08:28:58+00:00",
- "updated_at": "2026-12-04T09:28:32+00:00"
+ "id": "T-20261204-JP-OFFICIAL-FILL",
+ "notes": "治理归档(2026-12-08)：review=无正式 review，交付已在 main；未经人类逐项复核即归档，详见 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P1",
+ "status": "done",
+ "title": "官方回填 P1/P3: 作者/机构填空 + 页码修正",
+ "updated_at": "2026-12-08T12:18:08+08:00"
 }

@@ -1,16 +1,19 @@
 {
- "id": "T-20261130-JP-KW",
- "title": "原文关键词行未抽出(keywords 仅 13.7%), 与 keywords_auto 严格区分",
- "priority": "P2",
- "owner": "workbuddy",
- "status": "review",
- "depends_on": [
-  "T-20261130-JP-METRICS"
+ "acceptance": [
+  "先交 60 篇定性表(原文有且已抽/有但未抽/无/歧义)",
+  "若改规则: keywords 非空率上升, 且复跑 30 篇端到端样本声明 keywords_auto 差异"
  ],
+ "allow_frozen": [],
  "allowed_files": [
   "metapy/issue.py",
   "docs/features.md",
   "test_meta_language.py"
+ ],
+ "base_commit": "9344df9",
+ "branch": "",
+ "created_at": "2026-11-30T08:34:34+00:00",
+ "depends_on": [
+  "T-20261130-JP-METRICS"
  ],
  "forbidden": [
   "metapy/m3.py",
@@ -23,15 +26,12 @@
   ".workbuddy/",
   "__pycache__/"
  ],
- "allow_frozen": [],
- "branch": "",
- "base_commit": "9344df9",
- "acceptance": [
-  "先交 60 篇定性表(原文有且已抽/有但未抽/无/歧义)",
-  "若改规则: keywords 非空率上升, 且复跑 30 篇端到端样本声明 keywords_auto 差异"
- ],
  "handoff_to": "deepseek",
- "notes": "JATOKENIZE 三任务已合并且只影响 keywords_auto(92.8% 一致, 收益在边缘情形); 不得当作本任务成绩",
- "created_at": "2026-11-30T08:34:34+00:00",
- "updated_at": "2026-12-01T00:49:17+00:00"
+ "id": "T-20261130-JP-KW",
+ "notes": "JATOKENIZE 三任务已合并且只影响 keywords_auto(92.8% 一致, 收益在边缘情形); 不得当作本任务成绩 | 治理归档(2026-12-08)：交付/结论已在 main 或已被后续工作取代，未经人类逐项 review 即归档；如需复核请看 coordination/STATUS-20261208.md",
+ "owner": "workbuddy",
+ "priority": "P2",
+ "status": "done",
+ "title": "原文关键词行未抽出(keywords 仅 13.7%), 与 keywords_auto 严格区分",
+ "updated_at": "2026-12-08T12:17:58+08:00"
 }

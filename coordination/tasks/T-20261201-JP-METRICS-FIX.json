@@ -27,10 +27,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261201-JP-METRICS-FIX",
- "notes": "当前 pages 指标把 4 篇真实页码计入; journal_residue 只在 132 篇块内统计易被误读为 0; 现有断言阈值(<=0.15)比修复前基线 9.48% 还宽, 起不到防退化作用",
+ "notes": "当前 pages 指标把 4 篇真实页码计入; journal_residue 只在 132 篇块内统计易被误读为 0; 现有断言阈值(<=0.15)比修复前基线 9.48% 还宽, 起不到防退化作用 | 治理归档(2026-12-08)：review=approve，交付已在 main；未经人类逐项复核即归档，详见 coordination/STATUS-20261208.md",
  "owner": "workbuddy",
  "priority": "P2",
- "status": "review",
+ "status": "done",
  "title": "METRICS 口径整改: pages 指标排除真页码 + journal_residue 改名 + 断言改双判",
- "updated_at": "2026-12-01T02:13:08+00:00"
+ "updated_at": "2026-12-08T12:18:08+08:00"
 }

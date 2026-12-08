@@ -26,10 +26,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261207-CITE-EXTRA-REVIEW",
- "notes": "输入: coordination/eval/tasks_inputs/cite_extra_targets.csv（107 篇池，按 extra_n 降序）。输出 CSV 列: doc,page,marker,kind,context,category,evidence。这是 Integrator 下一步写过滤规则的唯一依据，分类要可复核。 规则: 只在自己的分支 agent/workbuddy/<task> 上工作, 禁止直推 main; 交付时写 coordination/reviews/<task>.json(verdict=approve/request_changes); 不改 metapy/refs.py 与 metapy/cspan.py(Integrator 正在改)。",
+ "notes": "输入: coordination/eval/tasks_inputs/cite_extra_targets.csv（107 篇池，按 extra_n 降序）。输出 CSV 列: doc,page,marker,kind,context,category,evidence。这是 Integrator 下一步写过滤规则的唯一依据，分类要可复核。 规则: 只在自己的分支 agent/workbuddy/<task> 上工作, 禁止直推 main; 交付时写 coordination/reviews/<task>.json(verdict=approve/request_changes); 不改 metapy/refs.py 与 metapy/cspan.py(Integrator 正在改)。 | 治理归档(2026-12-08)：review=approve，交付已在 main；未经人类逐项复核即归档，详见 coordination/STATUS-20261208.md",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "review",
+ "status": "done",
  "title": "引文「多余」标记归因采样（40 篇）",
- "updated_at": "2026-12-07T06:42:23+00:00"
+ "updated_at": "2026-12-08T12:18:08+08:00"
 }

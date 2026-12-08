@@ -31,10 +31,10 @@
  ],
  "handoff_to": "deepseek",
  "id": "T-20261201-JP-KW-FIX",
- "notes": "第一轮 review 为 changes_requested: 删 kw_loc.uid 未同步 viewer(非首页关键词失去锚点); acc=='' 时无条件吞下一行会整句入库; 且未回刷导致 keywords 零变化",
+ "notes": "第一轮 review 为 changes_requested: 删 kw_loc.uid 未同步 viewer(非首页关键词失去锚点); acc=='' 时无条件吞下一行会整句入库; 且未回刷导致 keywords 零变化 | 治理归档(2026-12-08)：review=approve，交付已在 main；未经人类逐项复核即归档，详见 coordination/STATUS-20261208.md",
  "owner": "workbuddy",
  "priority": "P0",
- "status": "review",
+ "status": "done",
  "title": "KW 整改: 恢复 kw_loc.uid(或同步 viewer) + 独占行吞正文守卫 + 假阳性抽检",
- "updated_at": "2026-12-01T02:13:07+00:00"
+ "updated_at": "2026-12-08T12:18:08+08:00"
 }
