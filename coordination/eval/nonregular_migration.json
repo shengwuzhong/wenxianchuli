@@ -1,0 +1,941 @@
+{
+ "generated": "2026-12-08T14:30:08",
+ "summary": {
+  "scanned": 2181,
+  "transitions": {
+   "bad -> bad": 1293,
+   "ok -> ok": 594,
+   "nonregular -> bad": 184,
+   "nonregular -> nonregular": 109,
+   "bad -> nonregular": 1
+  },
+  "changed": 185
+ },
+ "details": [
+  {
+   "doc": "00061_jsr1950_52_4_52_4_573",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "00095_scej_2007f_0_2007f_0_873",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "00166_jtsjs_130_0_130_247",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "00191_jasj_57_7_57_KJ00001457723",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "00196_jtwmu_87_1-2_87_45",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "00619_jjsidre_87_12_87_1103",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01206_jjabcs_18_3_18_3_238",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01235_arerugi_58_8-9_58_KJ00006529919",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01492_naika1913_92_9_92_9_1757",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01507_jpssuppl_WCP2018_0_WCP2018_OS-4",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01540_shasetaikai_2018.10_0_2018.10_125",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01609_manms_13_2_13_71",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01646_jjsnr_31_3_31_20080721095",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01686_hokkaidoshakai_33_0_33_85",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01694_jpsgaiyo_57.1.3_0_57.1.3_554_2",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01702_jceeek_2014_0_2014_36",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01745_geosocabst_2011_0_2011_0_144",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01755_arerugi_53_2-3_53_KJ00002640675",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "01850_pacjpa_84_0_84_SS-004",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02077_butsuri_68_4_68_KJ00008636348",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02082_jsmeiip_2008_0_2008_277",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02091_jsmeibaraki_2009_0_2009_117",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02101_pbsj_46_0_46_188",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02103_religionandsociety_25_0_25_246",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02109_kanrin_23_0_23_KJ00005421673",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02110_cjpt_2009_0_2009_0_E1Sh2007",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02122_swsj_66_3_66_168",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02141_toxpt_52.1_0_52.1_S18-4",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02148_jjsre_23_1_23_KJ00002991057",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02164_photogrst_82_4_82_285",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02198_sangakukanjournal_1_11_1_28",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02203_arerugi_60_3-4_60_KJ00007145020",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02245_kakyoshi_57_1_57_KJ00007515338",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02250_rinrin_71_2_71_ii_1",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02258_jje_52_Supplement_52_S192",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02259_materia_63_4_63_269",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02267_johokanri_60_11_60_844",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02273_jjspm_61_7_61_Pref7_1",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02283_rsjars_87_Suppl_87_KJ00009362928",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02291_jsmeja_30_2_30_KJ00010049557",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02326_generalist_35_3_35_234",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02347_jtappij_61_8_61_8_966",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02356_jschn_20_3_20_KJ00007694675",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02358_sicejl_61_12_61_906",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02391_amjsphcs_17_0_17_175_2",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02396_dohikouen_55_0_55_88_2",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02398_jsapmeeting_2018.1_0_2018.1_447",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02404_jjrmc_59_8_59_59.762",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02412_jie_87_8_87_KJ00005003878",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02437_cjpt_2008_0_2008_0_C3P1354",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02442_kantoh1988_2005_18_2005_18_53",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02449_jjsidre1965_75_3_75_3_249",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02450_biophys_41_supplement_41_KJ00001535653",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02833_consumercoopstudies_467_0_467_49",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02834_jalha_61_0_61_151",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02835_jsmermd_2003_0_2003_67_6",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02836_jshwr_30_0_30_66",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02849_aijt_11_21_11_KJ00004656504",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02860_nnigss_53_0_53_0_364",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02866_jjsk_49_0_49_KJ00004574570",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02873_cjpt_2010_0_2010_0_GdPF1058",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02874_sicejl_55_10_55_902",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02886_jsmemag_109_1053_109_KJ00004365580",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02903_pjsai_JSAI2012_0_JSAI2012_3L1R127",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02907_shinzo1969_39_Supplement4_39_30",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02908_jkg_55_6_55_KJ00003356546",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02919_kikaic_77_775_77_775_569",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02922_cjpt_2010_0_2010_0_EcOF2097",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02935_jjsa_80_1_80_186",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02938_jpnjurol_98_2_98_KJ00004613179",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02980_jsapmeeting_2013.1_0_2013.1_2203",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "02_文藝言語研究_2011_清登典子",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03005_jiban_JGS39_0_JGS39_0_2195",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03024_jjsre_36_3_36_KJ00009379448",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03027_shiho1949_2003_65_2003_65_232",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03074_sangakukanjournal_2_11_2_2",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03076_jjsps_46_6_46_KJ00006661878",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03081_rmsj_76_0_76_90",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03090_pscjspe_2004S_0_2004S_0_102",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03094_kakyoshi_58_3_58_KJ00007515788",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03115_jjsnr_27_3_27_20040629308",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03131_jjscrim_40_0_40_KJ00010156435",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03135_pscjspe_2009A_0_2009A_0_791",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03138_kds_57_1.2_57_KJ00002642706",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03148_let_47_0_47_KJ00007022299",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03157_audiology_56_5_56_315",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03160_jsmekyushu_2002.55_0_2002.55_263",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03168_nbs_3_0_3_KJ00009272501",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03169_jcns_12_6_12_KJ00003227509",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03218_oyama_34_0_34_177",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03220_tvrsj_16_4_16_KJ00007904595",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03236_jpnjurol_102_2_102_KJ00007187006",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03259_cjpt_2009_0_2009_0_H4P2370",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03265_pjmj_51_3_51_392",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03272_scej_2005_0_2005_0_797",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03274_jfeskouen_141_0_141_85",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03279_jjpm_43_5_43_KJ00000835121",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03283_dojo_81_5_81_KJ00006913562",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03287_jpsgaiyo_68.1.4_0_68.1.4_1007_4",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03291_pscjspe_2006S_0_2006S_0_795",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03292_ikakikaigaku_75_11_75_KJ00003953781",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03295_scej_2008_0_2008_0_733",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03301_nokei_86_2_86_152",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03303_bag_11_3_11_Tco-11-3_1",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03315_ffij_220_4_220_contents",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03320_jsmemdt_2016.16_0_2016.16_C5-5",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03325_yadoriga_2014_241_2014_KJ00009410496",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03328_jpssuppl_95_0_95_3-JAL",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03333_jsser_30_2_30_No_2_150217",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03335_butsuri_79_5_79_260",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03356_jpssuppl_94_0_94_1-P1-14",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03366_booklet_2_0_2_45",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03383_cjpt_2011_0_2011_Gb0792",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03387_jsmemm_2007_0_2007_387",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03391_jfsc_117_0_117_0_352",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03413_faruawpsj_47_3_47_KJ00009649245",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03461_jpsgaiyo_57.2.2_0_57.2.2_98_1",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03465_jsapmeeting_2013.2_0_2013.2_2678",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03481_jipe_48_0_48_9",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03504_ptkanbloc_35_0_35_44",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03511_jsapmeeting_2016.2_0_2016.2_2549",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03517_technom_861_0_861_KJ00002098213",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03518_jsmekansai_2020.95_0_2020.95_06_611",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03520_proee2003_27_0_27_0_52",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "03535_jkds_kds67_0_kds67_25_2",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "04874_tjcs_52_0_52_KJ00006063804",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "04879_jjsnr_35_3_35_20120607360",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "04894_jakoka_2007_0_2007_0_200",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "04899_jsmemnm_2015.7_0_2015.7__30pm1-A-6",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "04928_jsmekanto_2016.22_0_2016.22__GS0403-1_",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "04988_rinrin_56_10_56_KJ00008660326",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05003_jsmcwm_34_0_34_63",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05011_mcwmr_35_6_35_418",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05015_jjsps_47_3_47_KJ00007296372",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05021_kagahan_4_0_4_21",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05024_jspeconf_53_0_53_566",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05058_amjsphcs_19_0_19_182",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05066_biophys_42_supplement2_42_KJ00005416173",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05068_itetaikai_02ann_0_02ann_0_196",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05153_chiikiigaku_37_9_37_13",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05156_cigjsrt_28_1_28_KJ00003250535",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05161_shasetaikai_2009.2_0_2009.2_895",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05165_jpsgaiyo_58.1.2_0_58.1.2_228_4",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05197_jsam1937_64_Supplement_64_Supplement_5",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05200_jjsai_17_6_17_b009",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05201_jsapmeeting_2022.1_0_2022.1_2262",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05212_jssr_19_2_19_106",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05216_jsmemp_2015.23_0_2015.23__121-1_",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05219_tcg_17_0_17_105",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05271_jssep_26_0_26_83",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05284_jaeg_55_2_55_KJ00006476323",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05340_jjsnr_31_3_31_20080721157",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05344_ojjscn_57_5_57_382",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05359_jsmemag_112_1089_112_KJ00005652585",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05361_ibr_2010_0_2010_0_5",
+   "cur": "bad",
+   "new": "nonregular"
+  },
+  {
+   "doc": "05364_cjpt_2007_0_2007_0_A0883",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05367_jsdtpr_6_0_6_25",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05368_well_17_0_17_63",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05376_jceeek_2008_0_2008_0_584",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05410_jjsps_61_4_61_762",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "05_漢文學會々報_1935_小澤文四郎",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "06_漢文學會々報_1935_小澤文四郎",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09070_pjsai_JSAI08_0_JSAI08_0_214",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09092_jspehss_56_0_56_356_1",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09111_yokomitsuriichi_2012_10_2012_7",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09118_jwea_38_4_38_488",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09125_jfe_53_3_53_KJ00004807291",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09133_scej_2007_0_2007_0_710",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09152_jsmemp_2013.21_0_2013.21__628-1_",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09168_jjsps_46_6_46_KJ00006661901",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09179_engankaiyo_49_1_49_2",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09188_cjpt_2007_0_2007_0_A1078",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09192_tjcs_50_0_50_KJ00004844943",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09200_jpsgaiyo_56.1.3_0_56.1.3_435_2",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09205_jpsgaiyo_60.1.4_0_60.1.4_658_1",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09208_psaj_27_0_27_27004",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09209_coj_50_3_50_297",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09210_jjcsc_13_1_13_KJ00003371369",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "09_平家部会論集_1992_千草聡",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "12_漢文學會々報_1934_市川本太郎",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "18_平家部会論集_1992_千草聡",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "20_日本語と日本文学_2010_隋源遠",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "52_4_52_4_573",
+   "cur": "nonregular",
+   "new": "bad"
+  },
+  {
+   "doc": "87_1-2_87_45",
+   "cur": "nonregular",
+   "new": "bad"
+  }
+ ]
+}

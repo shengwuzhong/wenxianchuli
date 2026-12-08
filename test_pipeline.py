@@ -3130,3 +3130,104 @@ class ChildEntryResultTest(unittest.TestCase):
         self.assertIn("done", [m[0] for m in msgs], "清锁被拒时结果仍必须送出去")
         payload = [m[2] for m in msgs if m[0] == "done"][0]
         self.assertTrue(payload.get("ok"))
+
+
+class NonRegularArticleATest(unittest.TestCase):
+    """2026-12-08 A1: 非正规判定改用 pres 四态 + 日文分段词表。
+
+    背景: 旧判定的分段正则只认韩文+英文, 日文「要旨/概要/抄録/キーワード/参考文献」
+    不命中, 全库 293 篇 nonregular 里 184 篇实际是正规论文(迁移矩阵实测)。
+    """
+
+    def _fixture(self, tmp, text):
+        dd = pathlib.Path(tmp, "paper")
+        (dd / "unified").mkdir(parents=True)
+        (dd / "unified" / "page_0.json").write_text(json.dumps(
+            {"unified": [{"type": "Text", "main_text": text}]}), encoding="utf-8")
+        (dd / "unified" / "_unified_summary.json").write_text("{}", encoding="utf-8")
+        (dd / "merged.json").write_text(json.dumps({"page_data": [{
+            "page": 1, "channels": {"mineru": [{"text": text}]}}]}), encoding="utf-8")
+        meta = {"authors": [{"name": "홍길동"}], "references": [],
+                "footnote_refs": [], "citation_spans": []}
+        return dd, meta
+
+    def test_pres_missing_references_is_not_nonregular(self):
+        """有参考文献标记却没抽到(MISSING)是真缺陷, 交给 bad。"""
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd, meta = self._fixture(tmp, "한국어 본문입니다. " * 100)
+            pres = {"references": qc.MISSING, "citation_spans": qc.PRESENT,
+                    "abstract": qc.PRESENT, "keywords": qc.PRESENT}
+            self.assertFalse(qc._non_regular_article(str(dd), meta, pres))
+
+    def test_pres_missing_abstract_or_keywords(self):
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd, meta = self._fixture(tmp, "한국어 본문입니다. " * 100)
+            for key in ("abstract", "keywords"):
+                pres = {"references": qc.PRESENT, "citation_spans": qc.PRESENT,
+                        "abstract": qc.PRESENT, "keywords": qc.PRESENT}
+                pres[key] = qc.MISSING
+                self.assertFalse(qc._non_regular_article(str(dd), meta, pres), key)
+
+    def test_japanese_section_label_blocks(self):
+        """日文「要 旨 / キーワード」必须被识别。
+
+        注意: 这是 **两参兜底路径**(旧单测/诊断)的判据; 生产路径传 pres, 由四态决定,
+        不读分段词表 —— 两参调用保留日文词表, 避免诊断脚本与生产结论再次分叉。
+        """
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd, meta = self._fixture(tmp, "한국어 본문입니다. " * 100)
+            self.assertTrue(qc._non_regular_article(str(dd), meta))
+            (dd / "merged.json").write_text(json.dumps({"page_data": [{
+                "page": 1, "channels": {"mineru": [{"text": "要 旨"}]}}]}), encoding="utf-8")
+            self.assertFalse(qc._non_regular_article(str(dd), meta))
+            (dd / "merged.json").write_text(json.dumps({"page_data": [{
+                "page": 1, "channels": {"mineru": [{"text": "キーワード：光触媒"}]}}]}),
+                encoding="utf-8")
+            self.assertFalse(qc._non_regular_article(str(dd), meta))
+
+    def test_pres_path_respects_section_labels(self):
+        """pres 路径也要看分段标签: 有日文「要旨」就是论文版面, 不判非正规。"""
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd, meta = self._fixture(tmp, "한국어 본문입니다. " * 100)
+            pres = {"references": qc.ABSENT, "citation_spans": qc.ABSENT,
+                    "abstract": qc.PRESENT, "keywords": qc.PRESENT}
+            self.assertTrue(qc._non_regular_article(str(dd), meta, pres))
+            (dd / "merged.json").write_text(json.dumps({"page_data": [{
+                "page": 1, "channels": {"mineru": [{"text": "要 旨"}]}}]}), encoding="utf-8")
+            (dd / "unified" / "page_0.json").write_text(json.dumps({"unified": [
+                {"type": "Text", "main_text": "要 旨  本研究では…"}]}), encoding="utf-8")
+            # _doc_scan 的缓存键是 _unified_summary.json 的 mtime: 重写页后要一并刷新
+            (dd / "unified" / "_unified_summary.json").write_text("{}", encoding="utf-8")
+            self.assertFalse(qc._non_regular_article(str(dd), meta, pres))
+
+    def test_present_no_longer_vetoes_nonregular(self):
+        """講演概要/書評可能有摘要/关键词/文献 —— PRESENT 不再否决。"""
+        import qc
+        with tempfile.TemporaryDirectory() as tmp:
+            dd, meta = self._fixture(tmp, "한국어 본문입니다. " * 100)
+            meta["references"] = [{"title": "x"}]
+            pres = {"references": qc.PRESENT, "citation_spans": qc.PRESENT,
+                    "abstract": qc.PRESENT, "keywords": qc.PRESENT}
+            self.assertTrue(qc._non_regular_article(str(dd), meta, pres))
+
+    def test_qc_of_passes_presence_to_non_regular(self):
+        """防回归: _qc_of 必须把 pres 传给非正规判定。"""
+        import qc
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            dd = pathlib.Path(tmp, "paper")
+            dd.mkdir()
+            (dd / "metadata.json").write_text(json.dumps(
+                {"authors": [{"name": "x"}], "title": {"value": "T"}}), encoding="utf-8")
+            pres = {k: qc.PRESENT for k, _zh in qc.QC_REQUIRED}
+            pres["body"] = qc.PRESENT
+            pres["citation_spans"] = qc.PRESENT
+            pres["pages"] = qc.MISSING
+            with mock.patch.object(qc, "presence_of", return_value=pres), \
+                    mock.patch.object(qc, "_non_regular_article", return_value=False) as m:
+                qc._qc_of("paper", tmp, ner_root=tmp)
+            self.assertEqual(len(m.call_args[0]), 3)
