@@ -107,6 +107,14 @@ coordination/tasks/T-20261201-JP-EVAL-GOLD/blind/
 # 2026-12-07 生成物入库边界：派生大表/补丁快照/字节码不入库
 *.pyc
 coordination/eval/*.csv
+# 2026-12-08: 交付型 CSV（review/target/定位单）必须入库，别让上面的通配吞掉。
+# 新增交付表时在此加白名单，或直接用 tools 下的命名前缀 _deliv_。
+!coordination/eval/*_review.csv
+!coordination/eval/*_targets.csv
+!coordination/eval/*_blind20.csv
+!coordination/eval/*missing_vs_gold.csv
+!coordination/eval/*queue*.csv
+!coordination/eval/qc_*.csv
 coordination/patches/*.patch
 coordination/tasks/*/p1_plan.json
 coordination/tasks/*/p1_dryrun.json
