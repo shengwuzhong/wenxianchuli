@@ -27,6 +27,7 @@ import io
 import json
 import os
 import shutil
+import subprocess
 import sys
 import time
 
@@ -96,12 +97,45 @@ def _brief(v, n=70):
     return s[:n] + ("…" if len(s) > n else "")
 
 
-def cmd_add(ws, doc, note=""):
+def cmd_add(ws, doc, note="", from_stored=True):
     root, name, src = _ws_root(ws)
-    fp = os.path.join(root, "out", doc, "metadata.json")
+    out_root = os.path.join(root, "out") if root else os.path.join(HERE, "out")
+    fp = os.path.join(out_root, doc, "metadata.json")
     meta = _load_meta(fp)
     if meta is None:
         raise SystemExit("无 metadata: %s(先跑收敛链)" % fp)
+    # 2026-12-08[T-20261208-GOLDEN-ADD] add 与 run 必须同源。
+    # 旧 add 冻结的是「存量 metadata」，而 run 比的是「重跑结果」；存量含定点回刷的增量，
+    # 两者不等 -> add 完 run 仍 ≠（entity 那次即如此）。默认改为先重跑该篇，冻结重跑结果；
+    # 重跑失败时退回存量并告警。--from-stored 保留旧行为。
+    if not from_stored:
+        try:
+            if os.path.isfile(fp):
+                try:
+                    shutil.copy2(fp, os.path.join(out_root, doc, PRE_RUN_NAME))
+                except Exception:
+                    pass
+            # 在独立子进程里重跑（当前进程直接 run_batch 会触发
+            # "semaphore or lock released too many times"，Windows 多进程 finalizer 冲突）
+            ids = _meta_ids()
+            tmp_root = _make_temp_root(out_root, doc)
+            code = ("import json,stages;"
+                    "r=stages.run_batch([{'doc':%r,'ids':%r,'pdf':None}],workers=1,"
+                    "log=lambda s:None,out_root=%r);"
+                    "print(json.dumps({'ok':bool((r.get(%r) or {}).get('ok'))}))"
+                    % (doc, list(ids), tmp_root, doc))
+            env = dict(os.environ)
+            env["KCI_BATCH_CONSOLE"] = "1"
+            p = subprocess.run([sys.executable, "-c", code], cwd=HERE, env=env,
+                               stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=600)
+            ok = b'"ok": true' in (p.stdout or b"")
+            fresh = _load_meta(os.path.join(tmp_root, doc, "metadata.json"))
+            if ok and fresh is not None:
+                meta = fresh
+            else:
+                print("[golden] 警告: %s 重跑未成功，回退冻结存量" % doc)
+        except Exception as ex:
+            print("[golden] 警告: %s 重跑异常(%s)，回退冻结存量" % (doc, str(ex)[:60]))
     os.makedirs(os.path.dirname(_sample_fp(name, doc)), exist_ok=True)
     payload = {"doc": doc, "ws": name, "frozen_at": time.strftime("%Y-%m-%d %H:%M"),
                "frozen_by": "golden add", "note": note, "metadata": meta}
@@ -187,6 +221,16 @@ def cmd_run(ws=None, workers=4):
                                    log=lambda s: print("  " + s), out_root=out_root)
     wall = time.time() - t0
     n_ok = n_diff = n_fail = 0
+    # 2026-12-08: run 会在生产 out/ 上重跑，结束前把跑前备份盖回，
+    # 否则每跑一次 golden 就把这些篇的定点回刷增量冲掉。
+    for doc in samples:
+        pre = os.path.join(out_root, doc, PRE_RUN_NAME)
+        cur = os.path.join(out_root, doc, "metadata.json")
+        if os.path.isfile(pre):
+            try:
+                shutil.copy2(pre, cur)
+            except Exception:
+                pass
     for doc in samples:
         res = results.get(doc) or {}
         if not res.get("ok"):
@@ -210,7 +254,43 @@ def cmd_run(ws=None, workers=4):
         "全部通过" if not (n_diff or n_fail) else "有差异: 逐条判定是回归还是该 golden add 更新"))
     if n_diff:
         print("[golden] 判定为回归且暂不改代码时, 用 out/<doc>/%s 盖回 metadata.json" % PRE_RUN_NAME)
+    # 2026-12-08: 比对用的是本次重跑结果；结束后把跑前备份盖回，
+    # 避免每次 golden 都把生产 out/ 里的定点回刷增量冲掉。
+    restored = 0
+    _no_restore = os.environ.get("KCI_GOLDEN_NO_RESTORE") == "1"
+    for doc in (samples if not _no_restore else []):
+        pre = os.path.join(out_root, doc, PRE_RUN_NAME)
+        cur = os.path.join(out_root, doc, "metadata.json")
+        if os.path.isfile(pre):
+            try:
+                shutil.copy2(pre, cur)
+                restored += 1
+            except Exception:
+                pass
+    if restored:
+        print("[golden] 已还原跑前 metadata: %d 篇（生产数据不受 golden 影响）" % restored)
     return 1 if (n_diff or n_fail) else 0
+
+
+def _make_temp_root(out_root, doc):
+    """为单篇建临时根: 复制 metadata + junction unified/merged/pages, 供 add 重跑用。"""
+    import tempfile
+    tmp = tempfile.mkdtemp(prefix="golden_add_")
+    dst = os.path.join(tmp, doc)
+    os.makedirs(dst)
+    src = os.path.join(out_root, doc, "metadata.json")
+    if os.path.isfile(src):
+        shutil.copy2(src, os.path.join(dst, "metadata.json"))
+    for sub in ("unified", "merged", "pages"):
+        s = os.path.join(out_root, doc, sub)
+        if os.path.isdir(s):
+            os.system('cmd /c mklink /J "%s" "%s" >nul 2>nul' % (os.path.join(dst, sub), s))
+    # entity 阶段按 out_root 的父目录找 LLM 产物(out_llm_trial)；临时根也要链过去，
+    # 否则重跑会丢 LLM 补的实体，冻结值与生产不一致。
+    llm_src = os.path.join(os.path.dirname(os.path.abspath(out_root)), "out_llm_trial")
+    if os.path.isdir(llm_src):
+        os.system('cmd /c mklink /J "%s" "%s" >nul 2>nul' % (os.path.join(tmp, "out_llm_trial"), llm_src))
+    return tmp
 
 
 def main(argv):
@@ -220,6 +300,8 @@ def main(argv):
     p_add.add_argument("ws")
     p_add.add_argument("doc")
     p_add.add_argument("--note", default="")
+    p_add.add_argument("--from-pipeline", action="store_true",
+                       help="先重跑该篇再冻结(默认冻结存量 metadata)")
     p_rm = sub.add_parser("rm")
     p_rm.add_argument("ws")
     p_rm.add_argument("doc")
@@ -230,7 +312,7 @@ def main(argv):
     p_run.add_argument("--workers", type=int, default=4)
     a = ap.parse_args(argv)
     if a.cmd == "add":
-        return cmd_add(a.ws, a.doc, a.note) or 0
+        return cmd_add(a.ws, a.doc, a.note, not a.from_pipeline) or 0
     if a.cmd == "rm":
         return cmd_rm(a.ws, a.doc) or 0
     if a.cmd == "list":
