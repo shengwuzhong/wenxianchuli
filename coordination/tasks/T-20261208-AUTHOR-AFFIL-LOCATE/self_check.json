@@ -1,0 +1,47 @@
+{
+ "task": "T-20261208-AUTHOR-AFFIL-LOCATE",
+ "owner": "workbuddy",
+ "role": "self_check（我的自检记录；正式 review 见 coordination/reviews/T-20261208-AUTHOR-AFFIL-LOCATE.json，reviewer=deepseek，verdict=approve）",
+ "date": "2026-12-08",
+ "coverage": {"rows": 51, "located": 51, "unlocated": 0, "no_product": 0},
+ "distribution": {
+  "漏切": {"total": 23, "作者": 16, "机构": 7},
+  "粘连截断": {"total": 10, "机构": 10},
+  "机构串含职称": {"total": 6, "机构": 6},
+  "英文名顺序": {"total": 6, "作者": 3, "机构": 3},
+  "其它": {"total": 5, "作者": 5},
+  "上标残留": {"total": 1, "机构": 1}
+ },
+ "assertions": {
+  "block_uid_exists": "51/51 —— block_uid 均能在该篇 unified/page_*.json 找到",
+  "page_matches_uid": "51/51 —— 填的 page 与块实际所在页一致",
+  "offending_is_substring": "51/51 —— offending fold 后是该块 main_text 的子串",
+  "fail_policy": "任一断言不过则 SystemExit(1)，不写盘"
+ },
+ "fix_map": {
+  "漏切": "front.py::_parse_author_line(403) 日文分支 re.split 缺空格分支；_push_affil_line(819)/_affil_nomarker(677) 只取首条、「同」不展开；front_doc(569) 作者块合并",
+  "粘连截断": "_clean_affil_text(764) 未剥 'The authors are with '/'Member: '/'a. '/'*1 '/'Member,' 英文对照；_strip_trailing_author(931)",
+  "机构串含职称": "_clean_affil_text(764) 缺职称/学位词表（主任研究員/助教授/准教授/教頭/AUA Secretary/修士/博士）",
+  "英文名顺序": "front_doc(569) front-matter 取值段（约 L1051-L1132）未固定日文优先",
+  "上标残留": "_clean_affil_text(764)/_clean_marker(114) 未剥机构行尾 1) 2)",
+  "其它": "_clean_author_name(121) 异体字归一（槇/槙、栄/荣）+ front_doc L1051-L1082 去重丢名"
+ },
+ "measured": [
+  "_parse_author_line('吉田 敦 福安 直樹 門田 暁人') -> 1 名",
+  "_parse_author_line('佐藤 俊樹 間宮 暖子 小池 英樹 福地 健太郎') -> 1 名",
+  "_parse_author_line('油井 健史 大嶋健三郎 洲崎 春海') -> 1 名",
+  "_parse_author_line('羽田野 健，菊池 拓男Takeshi Hadano and Takuo Kikuchi') -> ['羽田野 健', '菊池 拓男Takeshi Hadano and Takuo Kikuchi']",
+  "_parse_author_line 岩井 一男…(00133) -> 6 名；filter_author_entries 仍 6 名"
+ ],
+ "corrections": [
+  {
+   "row": 8,
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "first": "上标残留（当作 $ ^{1} $ 夹在两名之间丢了切分点）",
+   "final": "其它（下游去重/罗马字对齐丢名）",
+   "why": "实测解析与过滤都能产出 6 名，产物 authors 只有 5 名且 三島 章 markers=['2']，丢失在 front_doc L1051-L1082"
+  }
+ ],
+ "note_on_review_timing": "DeepSeek 的 review 提交 2d8e6ee 已把本目录脚本、CSV、review.txt 一起并入 main；本文件只补自检记录与 00133 的改判说明，未改动其 review 文件。",
+ "untouched": ["metapy/front.py", "out/", "coordination/reviews/T-20261208-AUTHOR-AFFIL-LOCATE.json"]
+}
