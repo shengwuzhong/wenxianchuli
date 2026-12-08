@@ -686,7 +686,7 @@ class App(tk.Tk):
         ttk.Label(viewbar, text="状态").pack(side="left")
         self.filter_var = tk.StringVar(value="全部")
         filter_box = ttk.Combobox(viewbar, textvariable=self.filter_var, width=8, state="readonly",
-                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "待定", "特殊类型", "特殊", "未跑", "未跑NER", "完成"))
+                                  values=("全部", "运行中", "缺渠道", "异常", "未通过", "待定", "特殊类型", "免卷", "未跑", "未跑NER", "完成"))
         filter_box.pack(side="left", padx=4)
         filter_box.bind("<<ComboboxSelected>>", lambda _ev: self._apply_view())
         ttk.Label(viewbar, text="语言").pack(side="left", padx=(8, 0))
@@ -1098,7 +1098,7 @@ class App(tk.Tk):
                 continue
             if mode == "特殊类型" and not (qr and qr.get("type_special")):
                 continue
-            if mode == "特殊" and not (qr and qr.get("level") == "novol"):
+            if mode == "免卷" and not (qr and qr.get("level") == "novol"):
                 continue
             if mode == "未跑" and state != "未跑":
                 continue
@@ -1180,7 +1180,7 @@ class App(tk.Tk):
                     self.tree.item(doc, values=values, tags=(self._row_tag(doc, qr),))
         except queue.Empty:
             pass
-        if got and (self.filter_var.get() in ("异常", "未通过", "非正规", "特殊")
+        if got and (self.filter_var.get() in ("异常", "未通过", "特殊类型", "免卷")
                     or self.lang_filter_var.get() != "全部"):
             self._apply_view()
         if restart:

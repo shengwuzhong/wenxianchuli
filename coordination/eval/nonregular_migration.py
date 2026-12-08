@@ -58,6 +58,47 @@ def miss_of(dd, pres):
     return miss
 
 
+def legacy_nonregular(dd, m):
+    """旧规则（2026-12-08 前，已从 qc.py 移除）：有作者、无引证结构、无韩/英分段标签。
+
+    A2 之后 qc.py 不再有 nonregular 级别，这里保留历史规则的本地实现以复现迁移矩阵。
+    """
+    if not m.get("authors") or m.get("references") or m.get("footnote_refs") \
+            or m.get("citation_spans") or not qc.body_ok(os.path.basename(dd), dd):
+        return False
+    texts = []
+    udir = os.path.join(dd, "unified")
+    for name in ("page_0.json", "merged.json"):
+        fp = os.path.join(dd, name) if name == "merged.json" else os.path.join(udir, name)
+        if not os.path.isfile(fp):
+            return False
+    for name in os.listdir(udir):
+        if not re.match(r"page_\d+\.json$", name):
+            continue
+        try:
+            with io.open(os.path.join(udir, name), encoding="utf-8") as fh:
+                j = json.load(fh)
+        except Exception:
+            return False
+        for u in j.get("unified") or []:
+            t = u.get("main_text") or ""
+            texts.append(t)
+            if u.get("type") == "Footnote" and re.match(r"^\s*\d{1,3}\s*[.)]", t):
+                return False
+    fp = os.path.join(dd, "merged.json")
+    try:
+        with io.open(fp, encoding="utf-8") as fh:
+            mj = json.load(fh)
+        for pg in mj.get("page_data") or []:
+            for blocks in (pg.get("channels") or {}).values():
+                texts.extend(b.get("text") or "" for b in blocks)
+    except Exception:
+        return False
+    cur_re = re.compile(r"요\s*약|초\s*록|Abstract|Keywords?|주제\s*어|핵심\s*어|"
+                        r"참고\s*문헌|References|Bibliography", re.I)
+    return not any(cur_re.search(t) for t in texts)
+
+
 def a1_fallback(dd, m):
     """A1 的 fallback 分支：旧「无引证结构」判据 + 日文分段词表。"""
     if not m.get("authors") or m.get("references") or m.get("footnote_refs") \
@@ -108,7 +149,7 @@ def cur_level(dd, m, pres):
     miss = miss_of(dd, pres)
     if not miss:
         return ""
-    return "nonregular" if qc._non_regular_article(dd, m) else "bad"
+    return "nonregular" if legacy_nonregular(dd, m) else "bad"
 
 
 def main():

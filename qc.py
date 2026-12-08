@@ -231,85 +231,6 @@ def vol_issue_evidence(doc, dd, m=None, scan=None):
     return ABSENT, u"type=%s; 全文无卷/期形态; text=%d字" % (dt, len(text))
 
 
-_NONREG_CACHE = {}   # doc -> (key, result); key = summary/merged 的 max mtime(2026-11-18 补缓存)
-
-
-def _non_regular_article(dd, m, pres=None):
-    """带缓存入口: 正文判据有 mtime 缓存, 此函数此前漏网——全库质检扫描时每个红篇
-    重读全部 page_*.json + merged.json。失效键取 metadata.json / _unified_summary.json /
-    merged.json 的 mtime 较大者。
-
-    2026-12-08 A1: 把 metadata.json 也纳入失效键——判定现在依赖 pres(由 metadata 决定),
-    只看 unified/merged 会在 metadata 回刷后沿用旧结论。
-    """
-    doc = os.path.basename(dd)
-    key = 0.0
-    for _f in ("metadata.json", "unified", "merged.json"):
-        _p = os.path.join(dd, _f)
-        _p = os.path.join(_p, "_unified_summary.json") if _f == "unified" else _p
-        if os.path.isfile(_p):
-            key = max(key, os.path.getmtime(_p))
-    hit = _NONREG_CACHE.get(doc)
-    if hit and hit[0] == key:
-        return hit[1]
-    result = _non_regular_article_impl(dd, m, pres)
-    if len(_NONREG_CACHE) > 512:
-        _NONREG_CACHE.clear()
-    _NONREG_CACHE[doc] = (key, result)
-    return result
-
-
-def _non_regular_article_impl(dd, m, pres=None):
-    # 2026-12-08 A1: 字段层四态优先。有标签/标记却没抽到(references/citation_spans/
-    # abstract/keywords 为 MISSING)是真缺陷, 交给 bad; PRESENT 不再否决 —— 講演概要/
-    # 書評/巻頭言 本来就可能有摘要、关键词甚至参考文献(见未合并分支 c8fb875 的注记)。
-    if pres is not None:
-        for _k in ("references", "citation_spans", "abstract", "keywords"):
-            if pres.get(_k) == MISSING:
-                return False
-        if not (m.get("authors") and body_ok(os.path.basename(dd), dd)):
-            return False
-        # A1: 版面里出现任何分段标签(日/韩/英: 要旨・抄録・キーワード・参考文献・
-        # Abstract・참고문헌…) → 是论文版面, 不能判「非正规」。缺项交给 bad。
-        scan = _doc_scan(os.path.basename(dd), dd)
-        return not _NONREG_SECTION.search(scan.get("text") or "")
-    # 两参调用(旧单测/诊断)保留「无引证结构」判据, 但分段词表换成含日文的 _NONREG_SECTION
-    if not m.get("authors") or m.get("references") or m.get("footnote_refs") \
-            or m.get("citation_spans") or not body_ok(os.path.basename(dd), dd):
-        return False
-    texts = []
-    udir = os.path.join(dd, "unified")
-    for name in ("page_0.json", "merged.json"):
-        fp = os.path.join(dd, name) if name == "merged.json" else os.path.join(udir, name)
-        if not os.path.isfile(fp):
-            return False
-    for name in os.listdir(udir):
-        if not re.match(r"page_\d+\.json$", name):
-            continue
-        try:
-            with io.open(os.path.join(udir, name), encoding="utf-8") as fh:
-                j = json.load(fh)
-        except Exception:
-            return False
-        for u in j.get("unified") or []:
-            t = u.get("main_text") or ""
-            texts.append(t)
-            if u.get("type") == "Footnote" and re.match(r"^\s*\d{1,3}\s*[.)]", t):
-                return False
-    fp = os.path.join(dd, "merged.json")
-    try:
-        with io.open(fp, encoding="utf-8") as fh:
-            mj = json.load(fh)
-        for pg in mj.get("page_data") or []:
-            for blocks in (pg.get("channels") or {}).values():
-                texts.extend(b.get("text") or "" for b in blocks)
-    except Exception:
-        return False
-    # 旧版 section 只认韩文+英文, 日文「要旨/概要/抄録/キーワード/参考文献」不命中,
-    # 正规论文被判「非论文版面」; 这里用含日文的 _NONREG_SECTION(2026-12-08 A1)。
-    return not any(_NONREG_SECTION.search(t) for t in texts)
-
-
 # ==================== 存在性三态(2026-11-26, 用户拍板) ====================
 # 只判"有没有"的旧口径把「抽失败」和「原文本来就没有」混成一类(audit_accuracy 的
 # empty(未抽/原文无) 一格), 两头都失真: 抽失败被"原文无"掩护, 原文无又被算成失败。
@@ -329,24 +250,6 @@ _REF_LABEL = re.compile(u"参\\s*考\\s*文\\s*献|^\\s*references?\\s*$|\\bbibl
 _REF_MARK = re.compile(r"\[\s*\d{1,3}\s*\]|［\s*\d{1,3}\s*］|\\\^\{?\\s*\d{1,3}\\s*\}?")
 _SEC_START = re.compile(u"^(?:[IVXLCⅠ-Ⅻ]+\\.|\\d{1,2}\\.\\d{0,2}|は\\s*じ\\s*め\\s*に|"
                         u"序|緒\\s*言|背\\s*景|目\\s*的|結\\s*論|ま\\s*と\\s*め)")
-
-# 2026-12-08 A1: 非正规判定的分段词表（含日文）。旧正则只认韩文+英文, 日文论文的
-# 「要旨/概要/抄録/キーワード/参考文献」不命中, 会被误判成「非论文版面」。
-# 只用于「非论文版面」判定, 不改 presence 的四态口径（统一词表属 A2 范围）。
-_NONREG_REF = (u"参\\s*考\\s*文\\s*献|引\\s*用\\s*文\\s*献|^\\s*文\\s*献\\s*$|"
-               u"^\\s*文\\s*献\\s*[:：]|^\\s*references?\\s*$|\\bbibliography\\b|"
-               u"參考文獻|참고\\s*문헌")
-_NONREG_KW = (u"^[\\s　]*(?:【|\\[)?\\s*(?:key\\s*[・\\-]?\\s*words?"
-              u"|キー\\s*[・\\-]?\\s*ワード|キーワード|著者キーワード|"
-              u"关键词|關鍵詞|주제어|핵심어)"
-              u"\\s*(?:】|\\])?\\s*[:：]?")
-_NONREG_ABS = (u"^[\\s　]*(?:【|\\[)?\\s*(?:要\\s*旨|概\\s*要|抄\\s*録|梗\\s*概)"
-               u"\\s*(?:】|\\])?\\s*[:：]?|"
-               u"^\\s*abstract\\s*[:：]?\\s*$|^\\s*summary\\s*[:：]?\\s*$|"
-               u"^\\s*摘要\\s*[:：]?|^\\s*초록\\s*[:：]?|^\\s*요약\\s*[:：]?")
-_NONREG_SECTION = re.compile(u"(?:%s)|(?:%s)|(?:%s)"
-                             % (_NONREG_REF, _NONREG_KW, _NONREG_ABS), re.I | re.M)
-
 
 def _doc_scan(doc, dd):
     """一次扫描: 全篇文本 + 首页块序列 + 有无方括号引用标记。按 summary mtime 缓存。"""
