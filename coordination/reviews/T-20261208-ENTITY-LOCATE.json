@@ -1,0 +1,92 @@
+{
+ "task": "T-20261208-ENTITY-LOCATE",
+ "owner": "workbuddy",
+ "reviewer": "deepseek",
+ "verdict": "ready_for_review",
+ "date": "2026-12-08",
+ "base_commit": "280b918",
+ "branch": "agent/workbuddy/T-20261208-ENTITY-LOCATE",
+ "scope": "数据集 42 / 基金 27 / 软件 26 共 95 行值错逐篇定位；未改任何抽取代码",
+ "headline": "pred 取的是 raw（证据串）不是 name_model：85/95 逐字相等。所以大半「值错」是取值字段问题；规则侧另有三类结构性阻塞（in_ref 页 / 块类型 / 假合并）",
+ "checks": {
+  "rows": 95,
+  "columns": 13,
+  "block_uid_filled": "90/95（另 5 行是 gold 文本层无，offending 留空并在 note 说明）",
+  "offending_is_block_slice": "90/90（按 fold 定位后从块原文切片，非转写）",
+  "cls_doc_gold_unchanged": "95/95 与 git 原版零差异",
+  "no_code_touched": true,
+  "input_defect_fixed": "1 条记录 pred 内含裸换行被劈成两行（5+6 字段），已 repair.py 拼回并加标准转义"
+ },
+ "counts_by_cause": {
+  "其它": 61,
+  "命中错误行": 11,
+  "值截断": 11,
+  "多值粘连": 8,
+  "应判无(源缺失)": 4,
+  "语种混用": 0
+ },
+ "counts_by_blocker": {
+  "词典·软件": 17,
+  "后缀": 16,
+  "LLM": 12,
+  "gold": 10,
+  "raw字段": 7,
+  "基金触发": 7,
+  "in_ref页": 5,
+  "基金词典": 5,
+  "编号": 5,
+  "词典·数据集": 3,
+  "accession": 2,
+  "块类型": 2,
+  "合并": 1,
+  "机关": 1,
+  "词边界": 1,
+  "head块": 1
+ },
+ "rule_ceiling": {
+  "rule_all_hit": 5,
+  "rule_partial": 21,
+  "rule_all_miss": 69,
+  "rule_miss_but_llm_filled": 16,
+  "rule_and_llm_both_miss": 53,
+  "method": "rulecheck.py 复刻 entity_doc 的三套块集合与 _extract_funding/_extract_software/_extract_datasets（只读）"
+ },
+ "top_findings": [
+  "pred == join(raw) 85/95（另 10 行只差全角逗号/换行归一），pred == join(name_model) 0/95。00206 的 name_model 正好等于 gold 却被记成错，是最干净的样本。",
+  "数据集/软件用 load_body_blocks(include_ref=False)：5 行数据集的 gold 直接写在参考文献页；全批 28 行的 gold 锚点在 in_ref 页。",
+  "块类型：gold 落在 Picture（图注写数据来源）5 行、Section-header（正文挂在小节头下）6 行，均不在 CONTENT_TYPES|Caption 内。",
+  "01716 的 u4_7（664 字正文，末尾 SPSS 16.0）被标 cross_page.role=head，from 指向只有 30 字的 NII 水印块 → 整段从 body 消失；本批 95 篇里 90 个 head 块正文长于 from 目标 2 倍以上。",
+  "_alias_rx 的 (?![A-Za-z0-9]) 挡掉 SPSS21.0 / SPSS16.0 这类紧贴版本号的日文常见写法（00903 实证）。",
+  "_is_funding_sent 过松：01827 / 02046 把正文里的政策名与省厅名收成基金（机构名 + 支援/研究費 即成立）。",
+  "命中编号时 name 只留编号（18750194 / 23K09266 / JP18am0101065 / 99L01203），项目全串丢失 5 行。"
+ ],
+ "gold_suspect": [
+  "00102 数据集：gold 括号内观测要素全文不存在",
+  "01233 数据集：内閣府「外国人労働者…世論調査」文本层无",
+  "01273 数据集：国土地理院 1:25,000 地形図「Kotaki」文本层无",
+  "01859 数据集：第 2 条是合成描述",
+  "02145 软件：自建院内系统是否算 software 需定口径",
+  "59_3-4 软件：gold 单字母 R，全文无",
+  "00310 软件：xgboost 与 XGBoost 重复",
+  "01045 基金：受託研究費 文本层无",
+  "01061 数据集：前 2 条文本层无",
+  "01096 数据集：S·F·X KnowledgeBase / CrossRef MDDB 文本层无"
+ ],
+ "must_fix": [],
+ "follow_up": [
+  "先定 raw 口径：raw 只存被收下的片段，或评测改读 name_model（影响 7 行直接、15 行间接）",
+  "数据集/软件是否读 in_ref 页需定口径：读了会同时引入「参考文献条目当数据来源」的假阳性（00124 的 gold 本身就是参考文献）",
+  "块集合加 Picture / Section-header 前，先量 FP（Caption 已开，再加两类会有图注噪声）",
+  "假合并（head 块 from 指向水印块）建议单开一张卡，改 merge_out，回刷 entity 解决不了",
+  "词表按 §4 清单补；补完必须全库重跑看 FP",
+  "gold 10 条建议回改评测集，否则这三类实体的准确率不可比"
+ ],
+ "deliverables": [
+  "coordination/eval/tasks_inputs/entity_rule_targets.csv（95 行 × 13 列，新增 block_uid/page/offending/expect_fix/note/cause/blocker/mech）",
+  "coordination/tasks/T-20261208-ENTITY-LOCATE/handoff.md",
+  "coordination/tasks/T-20261208-ENTITY-LOCATE/repair.py + annotate.py（写盘 + 硬断言）",
+  "coordination/tasks/T-20261208-ENTITY-LOCATE/probe.py + review.txt（993 行命中上下文）",
+  "coordination/tasks/T-20261208-ENTITY-LOCATE/classify.py + facts.csv / facts.txt（逐条在不在文本层）",
+  "coordination/tasks/T-20261208-ENTITY-LOCATE/rulecheck.py + rulecheck.csv（规则能否抽到 gold + 值来自 rule/llm）"
+ ]
+}
