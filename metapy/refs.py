@@ -1823,7 +1823,10 @@ def refs_doc(doc, out_root):
                 continue
             if u.get("cross_page", {}).get("role") == "head":
                 continue
-            if u["type"] not in CONTENT_TYPES:
+            # 2026-12-08[T-20261208-REF-TABLE] 文献区允许 Table 块：00593 的两条文献在
+            # <table> 里（WB REF-ZERO-19 R5 实证）。KCI_REF_TABLE=0 可关。
+            _ct = CONTENT_TYPES | ({"Table"} if os.environ.get("KCI_REF_TABLE") != "0" else set())
+            if u["type"] not in _ct:
                 continue
             t = (u["main_text"] or "").strip()
             if not t:
