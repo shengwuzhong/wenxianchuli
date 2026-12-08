@@ -23,6 +23,11 @@ _PAIR = re.compile(u"%s(?:\\s*%s\\s*%s)+" % (_NAME, _SEP, _NAME))
 _LATIN_TAIL = re.compile(u"[A-Za-z][A-Za-z .,'\\-]{3,}$")
 
 
+_ORG_TAIL_NAME = re.compile(
+    u"^(?:.*?(?:大学|大学院|研究科|学科|学部|研究所|研究センター|会社|株式会社|病院|センター))"
+    u"[ 　　]*([%s]{1,6}(?:[ 　][%s]{1,6})?)\\s*$" % (_CJK, _CJK))
+
+
 def author_candidates(text):
     """从一行文本里提候选姓名序列（按分隔符切开，去掉拉丁尾与括号机构）。"""
     t = str(text or "").strip()
@@ -41,6 +46,11 @@ def author_candidates(text):
         if not re.match(u"^%s$" % _NAME, s):
             continue
         out.append(s)
+    if not out:
+        # 2026-12-08: 机构在前、姓名在行尾（`筑波大学大学院 …研究科 柳原 宏和`，00132 实证）
+        m = _ORG_TAIL_NAME.match(t)
+        if m:
+            out.append(m.group(1).strip())
     return out
 
 
@@ -59,6 +69,7 @@ def best_candidate(dd):
         page_h = float(j.get("h") or 1.0)
     except Exception:
         pass
+    collected = []
     for b in (j.get("unified") or []):
         t = (b.get("main_text") or "").strip()
         if not t:
@@ -72,13 +83,27 @@ def best_candidate(dd):
             continue
         for ln in t.split("\n"):
             ln = ln.strip()
-            if len(ln) > 300 or not _PAIR.search(ln):
+            if len(ln) > 300:
                 continue
             if re.search(u"（\\s*(?:19|20)\\d{2}\\s*[）)]|et al\\.|\\bpp?\\.", ln):
                 continue
             cand = author_candidates(ln)
-            if 2 <= len(cand) <= 12 and len(cand) > len(best):
-                best = cand
+            if not cand:
+                continue
+            if _PAIR.search(ln) and 2 <= len(cand) <= 12:
+                best = cand          # 有明确分隔符的一行优先
+            elif _ORG_TAIL_NAME.match(ln):
+                collected.extend(cand)   # 「机构 + 姓名」逐行形态
+    # 合并逐行收集（去重），全部名字都要看起来像人名
+    if collected:
+        seen, merged = set(), []
+        for c in collected:
+            k = c.replace(" ", "").replace("　", "")
+            if k and k not in seen:
+                seen.add(k)
+                merged.append(c)
+        if 2 <= len(merged) <= 12 and len(merged) > len(best):
+            best = merged
     return best
 
 
