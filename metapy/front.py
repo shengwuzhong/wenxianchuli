@@ -1190,8 +1190,8 @@ def front_doc(doc, out_root):
     def _best_text(u):
         """题名取值: 主读法之外, 若各渠道 dice 与主读法≥0.8, 取断行/空格最多者(dots 断行='\n' 版
         本即带空格的正确形态); 多行块按主读法首行的折叠长度截前缀(英题名+韩作者行同块形态)。"""
-        mt = u["main_text"] or ""
-        cands = [r["text"] for r in u["readings"]
+        mt = u.get("main_text") or ""
+        cands = [r["text"] for r in (u.get("readings") or [])
                  if (r.get("text") or "").strip() and _gdice(r["text"], mt) >= TITLE_READING_DICE] or [mt]
         best = max(cands, key=lambda t: t.count(" ") + t.count("\n") * 2)
         val = re.sub(r"\s*\n\s*", " ", best).strip()
@@ -1215,18 +1215,21 @@ def front_doc(doc, out_root):
             return {"level": "low", "basis": "未定位" + extra, "source": "regex"}
         lvl = "high"
         basis = []
-        if u["review"]:
-            lvl = "mid" if u["confidence"]["level"] != "low" else "low"
-            basis.append("块级%s" % u["confidence"]["level"])
-        rs = [r for r in u["readings"] if (r.get("text") or "").strip()]
+        # 2026-12-08: 容错 —— 合成块/测试夹具可能没有 review/confidence 键
+        # （12-08 标题区改版后 _conf 被用于夹具块，旧代码 u["review"] 直接 KeyError，
+        #  test_front_roles 3 例红）。缺失时按未复检处理，不影响真实 unified 块。
+        if u.get("review"):
+            lvl = "mid" if (u.get("confidence") or {}).get("level") != "low" else "low"
+            basis.append("块级%s" % ((u.get("confidence") or {}).get("level") or "?"))
+        rs = [r for r in (u.get("readings") or []) if (r.get("text") or "").strip()]
         if rs:
-            mt = u["main_text"] or ""
+            mt = u.get("main_text") or ""
             ag = sum(1 for r in rs if _gdice(r["text"], mt) >= TITLE_READING_DICE) / float(len(rs))
             if ag < 0.67:
                 lvl = "low"
             basis.append("渠道一致%.0f%%" % (ag * 100))
         return {"level": lvl, "basis": "; ".join(basis) or "三家一致", "source": "regex",
-                "page": 1, "box": u["box"], "uid": u["uid"]}
+                "page": 1, "box": u.get("box"), "uid": u.get("uid")}
 
     def _clean_title(t):
         t = SUP_LATEX.sub("", t or "").strip()
