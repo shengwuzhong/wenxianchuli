@@ -1,0 +1,335 @@
+{
+ "topn": 40,
+ "docs_read": 40,
+ "entries": 786,
+ "by_category": {
+  "4b_真引文作者年": 524,
+  "4a_真引文数字型": 208,
+  "5_参考文献区条目": 25,
+  "3_页位年份_非引文": 7,
+  "6_其它": 15,
+  "2_作者机构上标": 7
+ },
+ "per_doc": [
+  {
+   "doc": "01770_jhbl_98_0_98_1",
+   "zone": "A",
+   "extra_n_csv": 43,
+   "pred_unique": 49,
+   "gold_n": 4,
+   "extra_extracted": 46
+  },
+  {
+   "doc": "01291_swsj_63_1_63_1_29",
+   "zone": "A",
+   "extra_n_csv": 34,
+   "pred_unique": 31,
+   "gold_n": 6,
+   "extra_extracted": 27
+  },
+  {
+   "doc": "00568_taiikushi_30_0_30_1",
+   "zone": "A",
+   "extra_n_csv": 33,
+   "pred_unique": 48,
+   "gold_n": 13,
+   "extra_extracted": 37
+  },
+  {
+   "doc": "10",
+   "zone": "A",
+   "extra_n_csv": 32,
+   "pred_unique": 44,
+   "gold_n": 11,
+   "extra_extracted": 41
+  },
+  {
+   "doc": "01907_jsr_74_3_74_469",
+   "zone": "B",
+   "extra_n_csv": 30,
+   "pred_unique": 36,
+   "gold_n": 6,
+   "extra_extracted": 31
+  },
+  {
+   "doc": "00536_let_57_0_57_1",
+   "zone": "A",
+   "extra_n_csv": 29,
+   "pred_unique": 64,
+   "gold_n": 10,
+   "extra_extracted": 57
+  },
+  {
+   "doc": "00084_jsis_2010_611_2010_611_157",
+   "zone": "A",
+   "extra_n_csv": 20,
+   "pred_unique": 17,
+   "gold_n": 8,
+   "extra_extracted": 16
+  },
+  {
+   "doc": "00473_transcom_E105.B_12_E105.B_2021EBP3193",
+   "zone": "A",
+   "extra_n_csv": 18,
+   "pred_unique": 31,
+   "gold_n": 7,
+   "extra_extracted": 27
+  },
+  {
+   "doc": "2025_1",
+   "zone": "A",
+   "extra_n_csv": 18,
+   "pred_unique": 31,
+   "gold_n": 3,
+   "extra_extracted": 29
+  },
+  {
+   "doc": "00218_jjgs_54_5_54_2020.0020",
+   "zone": "A",
+   "extra_n_csv": 17,
+   "pred_unique": 22,
+   "gold_n": 10,
+   "extra_extracted": 17
+  },
+  {
+   "doc": "00563_ibk_66_3_66_1115",
+   "zone": "A",
+   "extra_n_csv": 17,
+   "pred_unique": 8,
+   "gold_n": 13,
+   "extra_extracted": 8
+  },
+  {
+   "doc": "01447_photogrst_74_6_74_290",
+   "zone": "B",
+   "extra_n_csv": 17,
+   "pred_unique": 44,
+   "gold_n": 25,
+   "extra_extracted": 33
+  },
+  {
+   "doc": "00211_jstroke_44_5_44_10993",
+   "zone": "A",
+   "extra_n_csv": 16,
+   "pred_unique": 13,
+   "gold_n": 3,
+   "extra_extracted": 12
+  },
+  {
+   "doc": "01584_jmsj_88_5_88_5_799",
+   "zone": "A",
+   "extra_n_csv": 16,
+   "pred_unique": 48,
+   "gold_n": 8,
+   "extra_extracted": 42
+  },
+  {
+   "doc": "00697_biophysico_16_0_16_68",
+   "zone": "B",
+   "extra_n_csv": 14,
+   "pred_unique": 24,
+   "gold_n": 11,
+   "extra_extracted": 14
+  },
+  {
+   "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+   "zone": "A",
+   "extra_n_csv": 14,
+   "pred_unique": 14,
+   "gold_n": 18,
+   "extra_extracted": 3
+  },
+  {
+   "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+   "zone": "A",
+   "extra_n_csv": 12,
+   "pred_unique": 6,
+   "gold_n": 3,
+   "extra_extracted": 6
+  },
+  {
+   "doc": "01201_sabo_76_4_76_3",
+   "zone": "A",
+   "extra_n_csv": 12,
+   "pred_unique": 33,
+   "gold_n": 9,
+   "extra_extracted": 25
+  },
+  {
+   "doc": "01273_geosoc_115_8_115_8_423",
+   "zone": "A",
+   "extra_n_csv": 12,
+   "pred_unique": 25,
+   "gold_n": 8,
+   "extra_extracted": 18
+  },
+  {
+   "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+   "zone": "B",
+   "extra_n_csv": 11,
+   "pred_unique": 33,
+   "gold_n": 5,
+   "extra_extracted": 32
+  },
+  {
+   "doc": "38_0_38_78",
+   "zone": "A",
+   "extra_n_csv": 11,
+   "pred_unique": 17,
+   "gold_n": 8,
+   "extra_extracted": 11
+  },
+  {
+   "doc": "00133_dentalradiology_48_4_48_4_61",
+   "zone": "A",
+   "extra_n_csv": 10,
+   "pred_unique": 23,
+   "gold_n": 13,
+   "extra_extracted": 12
+  },
+  {
+   "doc": "01978_jsppe_39_1_39_39-1-03",
+   "zone": "B",
+   "extra_n_csv": 10,
+   "pred_unique": 39,
+   "gold_n": 13,
+   "extra_extracted": 32
+  },
+  {
+   "doc": "00345_sangyoeisei_55_1_55_B12009",
+   "zone": "B",
+   "extra_n_csv": 9,
+   "pred_unique": 16,
+   "gold_n": 9,
+   "extra_extracted": 11
+  },
+  {
+   "doc": "01550_jjapbot_88_1_88_88_1_10410",
+   "zone": "A",
+   "extra_n_csv": 9,
+   "pred_unique": 20,
+   "gold_n": 10,
+   "extra_extracted": 16
+  },
+  {
+   "doc": "02193_jibs2001_70_2_70_2_105",
+   "zone": "A",
+   "extra_n_csv": 9,
+   "pred_unique": 26,
+   "gold_n": 14,
+   "extra_extracted": 13
+  },
+  {
+   "doc": "00256_taesj_7_4_7_J07.054",
+   "zone": "B",
+   "extra_n_csv": 8,
+   "pred_unique": 7,
+   "gold_n": 4,
+   "extra_extracted": 6
+  },
+  {
+   "doc": "01568_jcns_25_5_25_402",
+   "zone": "A",
+   "extra_n_csv": 8,
+   "pred_unique": 10,
+   "gold_n": 6,
+   "extra_extracted": 8
+  },
+  {
+   "doc": "01805_phlebol_31_1_31_19-28",
+   "zone": "A",
+   "extra_n_csv": 8,
+   "pred_unique": 11,
+   "gold_n": 6,
+   "extra_extracted": 10
+  },
+  {
+   "doc": "02084_kaiganrin_22_1_22_1",
+   "zone": "A",
+   "extra_n_csv": 8,
+   "pred_unique": 27,
+   "gold_n": 13,
+   "extra_extracted": 15
+  },
+  {
+   "doc": "208_3_208_3_261",
+   "zone": "A",
+   "extra_n_csv": 8,
+   "pred_unique": 25,
+   "gold_n": 5,
+   "extra_extracted": 21
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "zone": "A",
+   "extra_n_csv": 7,
+   "pred_unique": 27,
+   "gold_n": 15,
+   "extra_extracted": 19
+  },
+  {
+   "doc": "00539_cookeryscience1995_38_3_38_221",
+   "zone": "A",
+   "extra_n_csv": 7,
+   "pred_unique": 26,
+   "gold_n": 19,
+   "extra_extracted": 15
+  },
+  {
+   "doc": "01281_fms_56_1_56_1_1",
+   "zone": "A",
+   "extra_n_csv": 7,
+   "pred_unique": 9,
+   "gold_n": 15,
+   "extra_extracted": 6
+  },
+  {
+   "doc": "02284_eaef_9_3_9_201",
+   "zone": "A",
+   "extra_n_csv": 7,
+   "pred_unique": 29,
+   "gold_n": 7,
+   "extra_extracted": 26
+  },
+  {
+   "doc": "59_3-4_59_79",
+   "zone": "A",
+   "extra_n_csv": 7,
+   "pred_unique": 20,
+   "gold_n": 5,
+   "extra_extracted": 17
+  },
+  {
+   "doc": "01304_ijerd_3_1_3_1",
+   "zone": "A",
+   "extra_n_csv": 6,
+   "pred_unique": 15,
+   "gold_n": 5,
+   "extra_extracted": 11
+  },
+  {
+   "doc": "01433_jsdt_55_10_55_581",
+   "zone": "B",
+   "extra_n_csv": 6,
+   "pred_unique": 13,
+   "gold_n": 8,
+   "extra_extracted": 6
+  },
+  {
+   "doc": "01536_ihj_62_5_62_21-054",
+   "zone": "A",
+   "extra_n_csv": 6,
+   "pred_unique": 8,
+   "gold_n": 21,
+   "extra_extracted": 6
+  },
+  {
+   "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+   "zone": "A",
+   "extra_n_csv": 6,
+   "pred_unique": 4,
+   "gold_n": 1,
+   "extra_extracted": 4
+  }
+ ]
+}
