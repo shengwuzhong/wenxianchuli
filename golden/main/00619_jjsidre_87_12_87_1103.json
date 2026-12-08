@@ -1,12 +1,12 @@
 {
  "doc": "00619_jjsidre_87_12_87_1103",
  "ws": "main",
- "frozen_at": "2026-12-08 14:39",
+ "frozen_at": "2026-12-08 15:32",
  "frozen_by": "golden add",
- "note": "2026-12-08 hashseed=0 统一重冻",
+ "note": "2026-12-08 干净环境统一重冻",
  "metadata": {
   "doc": "00619_jjsidre_87_12_87_1103",
-  "generated": "2026-12-08 14:37",
+  "generated": "2026-12-08T07:29:48.361024+00:00",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -30,7 +30,22 @@
    "confidence": {
     "level": "high",
     "source": "regex"
-   }
+   },
+   "normalized": "(独)水資源機構の最近 20 年間の事業展開と今後の方向",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      28
+     ],
+     "norm_span": [
+      0,
+      28
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
   },
   "title_en": {
    "value": "Japan Water Agency<sup>ʼ</sup>s Last 20-year Business Development and Future Direction",
@@ -45,26 +60,41 @@
    "confidence": {
     "level": "mid",
     "source": "regex"
-   }
+   },
+   "normalized": "Japan Water Agency<sup>ʼ</sup>s Last 20-year Business Development and Future Direction",
+   "normalized_map": [
+    {
+     "raw_span": [
+      0,
+      86
+     ],
+     "norm_span": [
+      0,
+      86
+     ],
+     "protected": false,
+     "kind": "text"
+    }
+   ]
   },
   "authors": [
    {
-    "name": "三 木 秀 一 栗 田 徹",
-    "markers": [
-     "＊",
-     "＊＊"
-    ],
+    "name": "三木秀一",
+    "markers": [],
     "affiliation": null,
     "role": null,
     "roman": null,
-    "uid": "u0_5",
-    "page": 1,
-    "box": [
-     399.8,
-     323.1,
-     836.6,
-     378.4
-    ]
+    "normalized": "三木秀一",
+    "name_key": "三木秀一"
+   },
+   {
+    "name": "栗田徹",
+    "markers": [],
+    "affiliation": null,
+    "role": null,
+    "roman": null,
+    "normalized": "栗田徹",
+    "name_key": "栗田徹"
    }
   ],
   "affiliations": [

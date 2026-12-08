@@ -1,12 +1,12 @@
 {
  "doc": "00074_jslis_71_1_71_18",
  "ws": "main",
- "frozen_at": "2026-12-08 14:39",
+ "frozen_at": "2026-12-08 15:32",
  "frozen_by": "golden add",
- "note": "2026-12-08 hashseed=0 统一重冻",
+ "note": "2026-12-08 干净环境统一重冻",
  "metadata": {
   "doc": "00074_jslis_71_1_71_18",
-  "generated": "2026-12-08T06:37:04.621463+00:00",
+  "generated": "2026-12-08T07:18:45.121502+00:00",
   "references": [
    {
     "num": 7,
@@ -1465,16 +1465,16 @@
     "level": "high",
     "source": "mineru_h1"
    },
-   "normalized": "図書館が媒介しようとしている本と書店が媒介しうる本の重複と乖離:数量に着目して<sup>*</sup>",
+   "normalized": "図書館が媒介しようとしている本と",
    "normalized_map": [
     {
      "raw_span": [
       0,
-      51
+      16
      ],
      "norm_span": [
       0,
-      51
+      16
      ],
      "protected": false,
      "kind": "text"
@@ -2671,7 +2671,8 @@
   "quality_flags": [
    "authors_from_raw",
    "citations_unresolved",
-   "references_incomplete"
+   "references_incomplete",
+   "title_repaired"
   ],
   "quality": {
    "version": 1,
@@ -2680,7 +2681,8 @@
    "flags": [
     "authors_from_raw",
     "citations_unresolved",
-    "references_incomplete"
+    "references_incomplete",
+    "title_repaired"
    ],
    "checked": true
   },

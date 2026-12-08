@@ -1,12 +1,12 @@
 {
  "doc": "40_10569",
  "ws": "main",
- "frozen_at": "2026-12-08 14:39",
+ "frozen_at": "2026-12-08 15:32",
  "frozen_by": "golden add",
- "note": "2026-12-08 hashseed=0 统一重冻",
+ "note": "2026-12-08 干净环境统一重冻",
  "metadata": {
   "doc": "40_10569",
-  "generated": "2026-12-08T06:19:31.157032+00:00",
+  "generated": "2026-12-08 15:31",
   "footnote_refs": [],
   "footnote_ref_validation": {
    "entry_count": 0,
@@ -613,7 +613,7 @@
    {
     "num": 1,
     "style": "numbered",
-    "raw": "小林祥泰監修: 脳卒中データバンク 2009. 東京, 中山書店. 2009, pp1-205",
+    "raw": "小林祥泰監修: 脳卒中データバンク 2009. 東京, 中山書店. 2009, pp1-205\n",
     "page": 7,
     "box": [
      127.1,
@@ -644,18 +644,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "脳卒中データバンク 2009. 東京, 中山書店",
-     "authors_raw": "小林祥泰監修",
-     "year": "2009",
-     "source": "2009"
     }
    },
    {
     "num": 2,
     "style": "numbered",
-    "raw": "回復期リハビリテーション病棟協会: 回復期リハビリテーション病棟の現状と課題に関する調査報告書, pp1-170, 2017. http://plus1co.net/d_data/27zitai_book.pdf",
+    "raw": "回復期リハビリテーション病棟協会: 回復期リハビリテーション病棟の現状と課題に関する調査報告書, pp1-170, 2017. http://plus1co.net/d_data/27zitai_book.pdf\n",
     "page": 7,
     "box": [
      127.1,
@@ -686,18 +680,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "回復期リハビリテーション病棟の現状と課題に関する調査報告書",
-     "authors_raw": "回復期リハビリテーション病棟協会",
-     "year": "2017",
-     "source": "pp1-170, 2017. http://plus1co.net/d_data/27zitai_book.pdf"
     }
    },
    {
     "num": 3,
     "style": "numbered",
-    "raw": "近藤克則: リハビリテーション患者データベースの二次分析―プロセス, 可能性と限界―. Jpn J Rehabil Med 49: 142-148, 2012",
+    "raw": "近藤克則: リハビリテーション患者データベースの二次分析―プロセス, 可能性と限界―. Jpn J Rehabil Med 49: 142-148, 2012\n",
     "page": 7,
     "box": [
      127.1,
@@ -728,18 +716,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "リハビリテーション患者データベースの二次分析―プロセス, 可能性と限界―",
-     "authors_raw": "近藤克則",
-     "year": "2012",
-     "source": "Jpn J Rehabil Med 49: 142-148"
     }
    },
    {
     "num": 4,
     "style": "numbered",
-    "raw": "木村和美, 数井誠司, 山口武典: 脳梗塞急性期医療の全国実態調査. 臨床医 29: 19-22, 2003",
+    "raw": "木村和美, 数井誠司, 山口武典: 脳梗塞急性期医療の全国実態調査. 臨床医 29: 19-22, 2003\n",
     "page": 7,
     "box": [
      127.1,
@@ -772,18 +754,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "脳梗塞急性期医療の全国実態調査",
-     "authors_raw": "木村和美, 数井誠司, 山口武典",
-     "year": "2003",
-     "source": "臨床医 29: 19-22"
     }
    },
    {
     "num": 5,
     "style": "numbered",
-    "raw": "白井和歌子, 徳光直樹, 和田 始ら: 北海道北部における脳卒中の実態調査―道北脳卒中共同研究9年間のデータより―. 脳卒中 36: 23-28, 2014",
+    "raw": "白井和歌子, 徳光直樹, 和田 始ら: 北海道北部における脳卒中の実態調査―道北脳卒中共同研究9年間のデータより―. 脳卒中 36: 23-28, 2014\n",
     "page": 7,
     "box": [
      127.1,
@@ -816,18 +792,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "北海道北部における脳卒中の実態調査―道北脳卒中共同研究9年間のデータより―",
-     "authors_raw": "白井和歌子, 徳光直樹, 和田 始ら",
-     "year": "2014",
-     "source": "脳卒中 36: 23-28"
     }
    },
    {
     "num": 6,
     "style": "numbered",
-    "raw": "平野照之, 橋本洋一郎, 米原敏郎ら: 地域完結型脳卒中診療態勢―熊本市神経内科関連3施設の虚血性脳血管障害診療状況―. 脳卒中 24: 201-207, 2002",
+    "raw": "平野照之, 橋本洋一郎, 米原敏郎ら: 地域完結型脳卒中診療態勢―熊本市神経内科関連3施設の虚血性脳血管障害診療状況―. 脳卒中 24: 201-207, 2002\n",
     "page": 7,
     "box": [
      127.1,
@@ -860,18 +830,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "地域完結型脳卒中診療態勢―熊本市神経内科関連3施設の虚血性脳血管障害診療状況―",
-     "authors_raw": "平野照之, 橋本洋一郎, 米原敏郎ら",
-     "year": "2002",
-     "source": "脳卒中 24: 201-207"
     }
    },
    {
     "num": 7,
     "style": "numbered",
-    "raw": "前島伸一郎, 大沢愛子, 棚橋紀夫: 地域連携クリニカルパス, 埼玉西部地域の現状と特徴. Jpn J Rehabil Med 50: 441-447, 2013",
+    "raw": "前島伸一郎, 大沢愛子, 棚橋紀夫: 地域連携クリニカルパス, 埼玉西部地域の現状と特徴. Jpn J Rehabil Med 50: 441-447, 2013\n",
     "page": 7,
     "box": [
      127.1,
@@ -904,18 +868,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "地域連携クリニカルパス, 埼玉西部地域の現状と特徴",
-     "authors_raw": "前島伸一郎, 大沢愛子, 棚橋紀夫",
-     "year": "2013",
-     "source": "Jpn J Rehabil Med 50: 441-447"
     }
    },
    {
     "num": 8,
     "style": "numbered",
-    "raw": "徳永 誠, 渡邊 進, 三宮克彦ら: 熊本脳卒中地域連携パス運用3年間における臨床指標の変化. J Clin Rehabil 22: 935-941, 2013",
+    "raw": "徳永 誠, 渡邊 進, 三宮克彦ら: 熊本脳卒中地域連携パス運用3年間における臨床指標の変化. J Clin Rehabil 22: 935-941, 2013\n",
     "page": 7,
     "box": [
      127.1,
@@ -948,12 +906,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "熊本脳卒中地域連携パス運用3年間における臨床指標の変化",
-     "authors_raw": "徳永 誠, 渡辺 進, 三宮克彦ら",
-     "year": "2013",
-     "source": "J Clin Rehabil 22: 935-941"
     }
    },
    {
@@ -992,18 +944,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "実績指数の導入前後におけるFIM利得と在院日数の変化―熊本脳卒中地域連携パスにおける重症度・病院ごとの調査―",
-     "authors_raw": "中西俊人, 徳永 誠, 渡辺 進ら",
-     "year": "2017",
-     "source": "J Clin Rehabil 26: 925-929"
     }
    },
    {
     "num": 10,
     "style": "numbered",
-    "raw": "川野眞一, 児島勇樹, 黒土達也ら: 熊本脳卒中地域連携パス電子版を用いた回復期リハビリテーション病院からの転帰分析. J Clin Rehabil 22: 1242-1246, 2013",
+    "raw": "川野眞一, 児島勇樹, 黒土達也ら: 熊本脳卒中地域連携パス電子版を用いた回復期リハビリテーション病院からの転帰分析. J Clin Rehabil 22: 1242-1246, 2013\n",
     "page": 7,
     "box": [
      662.2,
@@ -1036,18 +982,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "熊本脳卒中地域連携パス電子版を用いた回復期リハビリテーション病院からの転帰分析",
-     "authors_raw": "川野真一, 児島勇樹, 黒土達也ら",
-     "year": "2013",
-     "source": "J Clin Rehabil 22: 1242-1246"
     }
    },
    {
     "num": 11,
     "style": "numbered",
-    "raw": "寺崎修司, 平田好文, 橋本洋一郎ら: 脳卒中地域連携パス電子版の開発. 脳卒中 32: 654-659, 2010",
+    "raw": "寺崎修司, 平田好文, 橋本洋一郎ら: 脳卒中地域連携パス電子版の開発. 脳卒中 32: 654-659, 2010\n",
     "page": 7,
     "box": [
      662.2,
@@ -1080,18 +1020,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "脳卒中地域連携パス電子版の開発",
-     "authors_raw": "寺崎修司, 平田好文, 橋本洋一郎ら",
-     "year": "2010",
-     "source": "脳卒中 32: 654-659"
     }
    },
    {
     "num": 12,
     "style": "numbered",
-    "raw": "柳井久江: 4 steps エクセル統計, 第4版. 埼玉, オーエムエス出版. 2016, pp1-310",
+    "raw": "柳井久江: 4 steps エクセル統計, 第4版. 埼玉, オーエムエス出版. 2016, pp1-310\n",
     "page": 7,
     "box": [
      662.2,
@@ -1122,18 +1056,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "4 steps エクセル統計, 第4版. 埼玉, オーエムエス出版",
-     "authors_raw": "柳井久江",
-     "year": "2016",
-     "source": "2016"
     }
    },
    {
     "num": 13,
     "style": "numbered",
-    "raw": "橋本洋一郎, 平野照之, 米原敏郎ら: 脳卒中の診療態勢―地域完結型―. 脳卒中 23: 364-369, 2001",
+    "raw": "橋本洋一郎, 平野照之, 米原敏郎ら: 脳卒中の診療態勢―地域完結型―. 脳卒中 23: 364-369, 2001\n",
     "page": 7,
     "box": [
      662.2,
@@ -1166,18 +1094,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "脳卒中の診療態勢―地域完結型―",
-     "authors_raw": "橋本洋一郎, 平野照之, 米原敏郎ら",
-     "year": "2001",
-     "source": "脳卒中 23: 364-369"
     }
    },
    {
     "num": 14,
     "style": "numbered",
-    "raw": "園田 茂, 永井将太, 才藤栄一: 回復期リハビリテーション病棟の着目点と課題. Jpn J Rehabil Med 42: 614-617, 2005",
+    "raw": "園田 茂, 永井将太, 才藤栄一: 回復期リハビリテーション病棟の着目点と課題. Jpn J Rehabil Med 42: 614-617, 2005\n",
     "page": 7,
     "box": [
      662.2,
@@ -1210,18 +1132,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "回復期リハビリテーション病棟の着目点と課題",
-     "authors_raw": "園田 茂, 永井将太, 才藤栄一",
-     "year": "2005",
-     "source": "Jpn J Rehabil Med 42: 614-617"
     }
    },
    {
     "num": 15,
     "style": "numbered",
-    "raw": "徳永 誠, 中西亮二, 渡邊 進ら: 患者層の違いを考慮したADLデータ処理. Jpn J Rehabil Med 52: 404-407, 2015",
+    "raw": "徳永 誠, 中西亮二, 渡邊 進ら: 患者層の違いを考慮したADLデータ処理. Jpn J Rehabil Med 52: 404-407, 2015\n",
     "page": 7,
     "box": [
      662.2,
@@ -1254,18 +1170,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "患者層の違いを考慮したADLデータ処理",
-     "authors_raw": "徳永 誠, 中西亮二, 渡辺 進ら",
-     "year": "2015",
-     "source": "Jpn J Rehabil Med 52: 404-407"
     }
    },
    {
     "num": 16,
     "style": "numbered",
-    "raw": "Tokunaga M, Watanabe S, Nakanishi R, et al: The influence of stroke type, gender, and age on FIM improvement. Jpn J Compr Rehabil Sci 5: 136-140, 2014",
+    "raw": "Tokunaga M, Watanabe S, Nakanishi R, et al: The influence of stroke type, gender, and age on FIM improvement. Jpn J Compr Rehabil Sci 5: 136-140, 2014\n",
     "page": 7,
     "box": [
      662.2,
@@ -1277,12 +1187,12 @@
     "authors": [
      "Tokunaga M"
     ],
-    "authors_raw": "Tokunaga M, Watanabe S, Nakanishi R, et al",
+    "authors_raw": "Tokunaga M",
     "et_al": false,
     "year": "2014",
-    "title": "The influence of stroke type, gender, and age on FIM improvement",
+    "title": "Watanabe S",
     "source": "Nakanishi R",
-    "volume": "5",
+    "volume": null,
     "issue": null,
     "pages": "136-140",
     "doi": null,
@@ -1296,20 +1206,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "ref_split": true,
-    "ref_split_raw": "Tokunaga M, Watanabe S, Nakanishi R, et al: The influence of stroke type, gender, and age on FIM improvement. Jpn J Compr Rehabil Sci 5: 136-140, 2014\n",
-    "normalized": {
-     "title": "The influence of stroke type, gender, and age on FIM improvement",
-     "authors_raw": "Tokunaga M, Watanabe S, Nakanishi R, et al",
-     "year": "2014",
-     "source": "Nakanishi R"
     }
    },
    {
     "num": 17,
     "style": "numbered",
-    "raw": "時里 香, 徳永 誠, 奥村幸祐ら: 合併症のため回復期リハビリテーション病棟から急性期病院へ転院あるいは死亡退院した脳卒中患者の原因に関する調査. J Clin Rehabil 24: 734-739, 2015",
+    "raw": "時里 香, 徳永 誠, 奥村幸祐ら: 合併症のため回復期リハビリテーション病棟から急性期病院へ転院あるいは死亡退院した脳卒中患者の原因に関する調査. J Clin Rehabil 24: 734-739, 2015\n",
     "page": 7,
     "box": [
      662.2,
@@ -1342,18 +1244,12 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "合併症のため回復期リハビリテーション病棟から急性期病院へ転院あるいは死亡退院した脳卒中患者の原因に関する調査",
-     "authors_raw": "時里 香, 徳永 誠, 奥村幸祐ら",
-     "year": "2015",
-     "source": "J Clin Rehabil 24: 734-739"
     }
    },
    {
     "num": 18,
     "style": "numbered",
-    "raw": "徳永 誠, 久保皇之, 鉄田直大ら: 日本リハビリテーション・データベースへのデータ入力率と病院の脳卒中患者アウトカムとの関連―回復期リハ9病院における調査―. J Clin Rehabil 25: 311-316, 2016",
+    "raw": "徳永 誠, 久保皇之, 鉄田直大ら: 日本リハビリテーション・データベースへのデータ入力率と病院の脳卒中患者アウトカムとの関連―回復期リハ9病院における調査―. J Clin Rehabil 25: 311-316, 2016\n",
     "page": 7,
     "box": [
      662.2,
@@ -1386,12 +1282,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "日本リハビリテーション・データベースへのデータ入力率と病院の脳卒中患者アウトカムとの関連―回復期リハ9病院における調査―",
-     "authors_raw": "徳永 誠, 久保皇之, 鉄田直大ら",
-     "year": "2016",
-     "source": "J Clin Rehabil 25: 311-316"
     }
    },
    {
@@ -1430,12 +1320,6 @@
     "confidence": {
      "level": "mid",
      "source": "regex"
-    },
-    "normalized": {
-     "title": "日本外傷データバンクにおけるデータ欠損の特徴",
-     "authors_raw": "東平日出夫, 松岡哲也, 渡部広明ら",
-     "year": "2011",
-     "source": "日救急医会誌 22: 147-155"
     }
    }
   ],
