@@ -1,0 +1,1018 @@
+{
+ "agg": {
+  "abstract_en|gold_p0": 16,
+  "abstract_en|gold_tail": 6,
+  "abstract|gold_notfound": 3,
+  "abstract|gold_p0": 17
+ },
+ "counts": {
+  "B 多尾": 1,
+  "E 完全不符": 41
+ },
+ "rows": [
+  {
+   "cls": "B 多尾",
+   "cp": 136,
+   "cs": 91,
+   "doc": "00789_jscejoe_68_2_68_I_1291",
+   "gfull": false,
+   "ghead": "我が国における海域施設の設計・施工に関する技術は，被災によってもたらされた数多くの経験をもとに発展を遂げてきた．しかしながら，近年でも波浪に",
+   "glen": 226,
+   "gpages": [
+    0
+   ],
+   "gtail": "事例に関するレビューを行うとともに，海域施設の設計・施工技術の新たな展開の方向性について検討を行った",
+   "mid_gold": "",
+   "mid_pred": "またその一方で波浪等の外力の巨大化あるいは施設の老朽化が要因と思われる新たな被災事例も発生してい",
+   "phead": "我が国における海域施設の設計・施工に関する技術は，被災によってもたらされた数多くの経験をもとに発展を遂げてきた．しかしながら，近年でも波浪に",
+   "plen": 275,
+   "ppages": [
+    0
+   ],
+   "ptail": "事例に関するレビューを行うとともに，海域施設の設計・施工技術の新たな展開の方向性について検討を行った",
+   "ratio": 1.22,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "00005_jjsrt_46_4_46_400",
+   "gfull": true,
+   "ghead": "ノシバは，被食耐性が強く，種子は，シカに採食された後，糞として排出された後も発芽能力がある。この特徴をいかし，アメリカ産，中国産，日本産の3",
+   "glen": 293,
+   "gpages": [
+    0
+   ],
+   "gtail": "とで，種子を採食したニホンジカの移動と排糞により緑化地周辺へも種子が拡散し緑地を増やす可能性がある。",
+   "mid_gold": "ノシバは被食耐性が強く種子はシカに採食された後糞として排出された後も発芽能力があるこの特徴をいかしアメリカ産中国産日本産",
+   "mid_pred": "本報告はノシバの種子をシカに採食させ糞に含まれる排出された種子を効果的に使ったシカによる種子散布緑化の可能性について報告",
+   "phead": "本報告は，ノシバの種子をシカに採食させ，糞に含まれる排出された種子を効果的に使ったシカによる種子散布緑化の可能性について報告する。",
+   "plen": 62,
+   "ppages": [
+    0
+   ],
+   "ptail": "採食させ，糞に含まれる排出された種子を効果的に使ったシカによる種子散布緑化の可能性について報告する。",
+   "ratio": 0.21,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00028_itetr_35.10_0_35.10_43",
+   "gfull": true,
+   "ghead": "NHK 放送技術研究所では，スーパーハイビジョンなどの大容量コンテンツの地上放送実現を目指し，次世代地上放送に向けた大容量伝送方式の研究を進",
+   "glen": 209,
+   "gpages": [
+    0
+   ],
+   "gtail": "た．これらの装置を用いて室内や野外での伝送実験を行い，その伝送特性について検証を行ったので報告する．",
+   "mid_gold": "nhk放送技術研究所ではスーパーハイビジョンなどの大容量コンテンツの地上放送実現を目指し次世代地上放送に向けた大容量伝送",
+   "mid_pred": "abstractnhkisconductingresearchonthenextgenerationofdigitalt",
+   "phead": "Abstract NHK is conducting research on the next generation of digital ",
+   "plen": 433,
+   "ppages": [
+    0
+   ],
+   "ptail": " the verification of transmission characteristics.",
+   "ratio": 2.07,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00043_geosocabst_2005_0_2005_222_2",
+   "gfull": true,
+   "ghead": "丹後半島北部には、古第三紀の宮津花崗岩を基盤として新第三紀中新世の北但層群が分布し、間人から網野の海岸地帯には1500万年前頃に堆積した網野",
+   "glen": 107,
+   "gpages": [
+    0
+   ],
+   "gtail": "網野層が分布する。網野層は下位より砂方部層、野尻部層、平部層に区分される(山元・星住, 1988)。",
+   "mid_gold": "丹後半島北部には古第三紀の宮津花崗岩を基盤として新第三紀中新世の北但層群が分布し間人から網野の海岸地帯には1500万年前",
+   "mid_pred": "後期白亜紀火山岩類は独自の堆積盆を埋めて分布しそれぞれ地質構造が異なっていることが多い削剥により不明瞭になっているものの",
+   "phead": "後期白亜紀火山岩類は独自の堆積盆を埋めて分布し，それぞれ地質構造が異なっていることが多い。削剥により不明瞭になっているものの，これらの地層の",
+   "plen": 207,
+   "ppages": [
+    0
+   ],
+   "ptail": "して調和的に累重しており，ひとつの大きな堆積盆を埋める形態をなしている。その大局的な層序は，下位より",
+   "ratio": 1.93,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 13,
+   "cs": 1,
+   "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+   "gfull": false,
+   "ghead": "CeRu2Si2は近藤温度 1 K ~ 20 K、電子比熱係数 ～350 mJ/mol K の異型的な重い電子系化合物として知られている。こ",
+   "glen": 199,
+   "gpages": [],
+   "gtail": "i2の電子構造は Ce 4f 電子を遍歴電子として取り扱った LDA 計算[3]で大枠は再現される。",
+   "mid_gold": "1k~20k電子比熱係数~350mjmolkの異型的な重い電子系化合物として知られているこれまで我々は軟x線角度分解光電",
+   "mid_pred": "$1mathrm~k$~20k電子比熱係数$ysim350mathrm~mjmolk$の異型的な重い電子系化合物として知",
+   "phead": "CeRu_{2}Si_{2}は近藤温度 $1\\mathrm{~K}$ ~ 20 K、電子比熱係数 $y \\sim 350\\mathrm{~m",
+   "plen": 1034,
+   "ppages": [
+    0
+   ],
+   "ptail": "較することでCeRu_{2}Si_{2}の4f電子がどのようにバンド形成に寄与しているかを議論する。",
+   "ratio": 5.2,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00049_jsoft_28_6_28_952",
+   "gfull": true,
+   "ghead": "遠隔地を なぐ l i は近年急速に普及して るが 従来 対面型 授業形態と異なり 講師が受講者の状態を把握するのが容易ではない．受講者が講",
+   "glen": 339,
+   "gpages": [
+    0
+   ],
+   "gtail": "量で分類器を学習させ，異なるタスクの間の判別精度を評価した結果，高い推定精度が得られることが示された",
+   "mid_gold": "遠隔地をなぐliは近年急速に普及してるが従来対面型授業形態と異なり講師が受講者の状態を把握するのが容易ではない受講者が講",
+   "mid_pred": "tarotezukayukiseinoryoheifurutaniandtetsujisatohinonlineeduc",
+   "phead": "Taro TEZUKA, Yuki SEINO, Ryohei FURUTANI and Tetsuji SATOH In online e",
+   "plen": 635,
+   "ppages": [
+    0,
+    10
+   ],
+   "ptail": "cation of tasks that the subjects are involved in.",
+   "ratio": 1.87,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+   "gfull": true,
+   "ghead": "【要旨】原発性進行性失語症（以下、PPA=Primary Progressive Aphasia）の簡易評価検査である Mini Lingu",
+   "glen": 173,
+   "gpages": [
+    0
+   ],
+   "gtail": "的にイタリア語版を参照した。作成手続きは、尺度翻訳に関する基本指針（稲田、2015）を参考に進めた。",
+   "mid_gold": "要旨原発性進行性失語症以下ppa=primaryprogressiveaphasiaの簡易評価検査であるminiling",
+   "mid_pred": "原発性進行性失語症以下ppa=primaryprogressiveaphasiaの簡易評価検査であるminilingui",
+   "phead": "原発性進行性失語症（以下、PPA=Primary Progressive Aphasia）の簡易評価検査である Mini Linguisti",
+   "plen": 591,
+   "ppages": [
+    0
+   ],
+   "ptail": "ている。作成の過程においては、11 の下位項目中、9 つの項目で日本語の言語特異的な修正が行われた。",
+   "ratio": 3.42,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00182_vconf_2022_0_2022_108",
+   "gfull": true,
+   "ghead": "ジュニアドクター育成塾の一環で、中学1年生とともに研究として、伝統的工芸品のメタバース開発を行なった。中学生は保護者協力の元、福井県の伝統的",
+   "glen": 279,
+   "gpages": [
+    0
+   ],
+   "gtail": "だったと評価する。最後に中学生にとって開発中でつまずきやすい点はどういったことかについて考察をする。",
+   "mid_gold": "ジュニアドクター育成塾の一環で中学1年生とともに研究として伝統的工芸品のメタバース開発を行なった中学生は保護者協力の元福",
+   "mid_pred": "本研究ではどういった流れで中学生と研究をしていったのかスケジュールについてtable1に示す",
+   "phead": "本研究ではどういった流れで中学生と研究をしていったのかスケジュールについて Table 1 に示す。",
+   "plen": 46,
+   "ppages": [
+    0
+   ],
+   "ptail": "本研究ではどういった流れで中学生と研究をしていったのかスケジュールについて Table 1 に示す。",
+   "ratio": 0.16,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00198_jhej_70_2_70_68",
+   "gfull": true,
+   "ghead": "我々は黒米及び黒米加工品の3種のラジカル捕捉活性（DPPH〈2,2-diphenyl-1-picrylhydrazyl〉）ラジカル捕捉活性，",
+   "glen": 392,
+   "gpages": [
+    9
+   ],
+   "gtail": "捕捉活性についてはDPPHラジカル捕捉活性とスーパーオキシドラジカル捕捉活性間にのみ相関が見られた。",
+   "mid_gold": "我々は黒米及び黒米加工品の3種のラジカル捕捉活性dpph22diphenyl1picrylhydrazylラジカル捕捉活",
+   "mid_pred": "weanalyzedthefollowingthreekindsofradicalscavengingactivitie",
+   "phead": "We analyzed the following three kinds of radical scavenging activities",
+   "plen": 1058,
+   "ppages": [
+    0
+   ],
+   "ptail": "tivity and superoxide radical scavenging activity.",
+   "ratio": 2.7,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00218_jjgs_54_5_54_2020.0020",
+   "gfull": true,
+   "ghead": "目的：当院の鼠径ヘルニア術後患者を調査し，鼠径ヘルニア術後慢性疼痛（chronic postoperative inguinalpain；以",
+   "glen": 543,
+   "gpages": [
+    0
+   ],
+   "gtail": "された．積極的な治療介入によりCPIPの改善が見込めるため，術後3か月間のフォローアップが必要である",
+   "mid_gold": "目的当院の鼠径ヘルニア術後患者を調査し鼠径ヘルニア術後慢性疼痛chronicpostoperativeinguinalp",
+   "mid_pred": "keisukeokurasup1supmasatonaritasup1supkentarogotosup1supharu",
+   "phead": "Keisuke Okura<sup>1)</sup>, Masato Narita<sup>1)</sup>, Kentaro Goto<s",
+   "plen": 190,
+   "ppages": [
+    9
+   ],
+   "ptail": "ushi Otani<sup>1)</sup> and Iwao Ikai<sup>1)</sup>",
+   "ratio": 0.35,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "00345_sangyoeisei_55_1_55_B12009",
+   "gfull": false,
+   "ghead": "目的：東京都内の健診機関のデータベースを用いて，心血管危険因子の有所見率の10年間の推移を検討した．方法：公益財団法人東京都予防医学協会が管",
+   "glen": 407,
+   "gpages": [
+    0
+   ],
+   "gtail": "総じて横ばいで推移しており，粗率・年齢調整率とも上昇したのは男性の高コレステロール血症のみであった．",
+   "mid_gold": "目的東京都内の健診機関のデータベースを用いて心血管危険因子の有所見率の10年間の推移を検討した方法公益財団法人東京都予防",
+   "mid_pred": "定期健康診断における心血管危険因子の有所見率の10年間の推移須賀万智ほか東京慈恵会医科大学環境保健医学講座一目的東京都内",
+   "phead": "定期健康診断における心血管危険因子の有所見率の10年間の推移：須賀万智ほか．東京慈恵会医科大学環境保健医学講座一目的：東京都内の健診機関のデ",
+   "plen": 786,
+   "ppages": [
+    0
+   ],
+   "ptail": "50歳以上の高年齢層は心血管危険因子の有所見率が上昇しており，問題あるサブグループとして認められた。",
+   "ratio": 1.93,
+   "src": "abstract",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+   "gfull": true,
+   "ghead": "ダイアモンド格子とは、4つの磁性イオンがダイアモンド（菱）型に配置し、それらがダイアモンドの対角線上にある2つの頂点をそれぞれ両隣と共有して",
+   "glen": 215,
+   "gpages": [
+    0
+   ],
+   "gtail": "量的に議論するには不純物の極力少ない純良な試料が必要であるが、単相試料の作成条件の厳しい物質が多い。",
+   "mid_gold": "ダイアモンド格子とは4つの磁性イオンがダイアモンド菱型に配置しそれらがダイアモンドの対角線上にある2つの頂点をそれぞれ両",
+   "mid_pred": "cuampybr$2$はcu$^2+$s=12イオン間に鎖内次近接相互作用が存在する一次元ハイゼンベルグ反強磁性体s=1",
+   "phead": "Cu(ampy)Br$_2$ は、Cu$^{2+}$(S=1/2)イオン間に鎖内次近接相互作用が存在する一次元ハイゼンベルグ反強磁性体 (S",
+   "plen": 344,
+   "ppages": [
+    0
+   ],
+   "ptail": "体状態であることが推測され、又帯磁率測定からは 10K 付近にピークを持つことが知られている[2]。",
+   "ratio": 1.6,
+   "src": "abstract",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1",
+   "gfull": true,
+   "ghead": "溶液 NMR で 7 量子ビットの量子計算機が実現されているが、専門家の間では溶液 NMR では 10 量子ビット程度が限界であろうと推測さ",
+   "glen": 257,
+   "gpages": [
+    0
+   ],
+   "gtail": "れている。本講演では固体 NMR 量子計算機を開発するために行われている基盤的研究の現状を報告する。",
+   "mid_gold": "溶液nmrで7量子ビットの量子計算機が実現されているが専門家の間では溶液nmrでは10量子ビット程度が限界であろうと推測",
+   "mid_pred": "ここで述べたように高圧下sinmr中により中性子散乱で観測されるuru2si2の微弱反強磁性の本質がこれまで信じられてき",
+   "phead": "ここで述べたように、高圧下 Si NMR 中により、中性子散乱で観測される   URu_{2}Si_{2}  の微弱反強磁性の本質がこれまで",
+   "plen": 159,
+   "ppages": [
+    0
+   ],
+   "ptail": "領域で発生する相転移の秩序変数を決定し、この秩序と反強磁性秩序との相関関係を明らかにする必要がある。",
+   "ratio": 0.62,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00501_jpsgaiyo_68.2.3_0_68.2.3_395_1",
+   "gfull": true,
+   "ghead": "大電力マイクロ波により非平衡状態に励起されたマグノン系は、様々な興味有る性質を示す。近年，強磁性体イットリウム・鉄・ガーネットのマグノン系に",
+   "glen": 216,
+   "gpages": [
+    0
+   ],
+   "gtail": "波数とその2倍の周波数を持つマイクロ波放射の時間変化について、試料の形状依存性なども含めて報告する。",
+   "mid_gold": "大電力マイクロ波により非平衡状態に励起されたマグノン系は様々な興味有る性質を示す近年強磁性体イットリウム鉄ガーネットのマ",
+   "mid_pred": "1stakeyamaandekojimajphysdapplphys4442500320112dnakamuraetal",
+   "phead": "[1] S. Takeyama, and E. Kojima, J. Phys. D: Appl. Phys. 44, 425003 (20",
+   "plen": 113,
+   "ppages": [
+    0
+   ],
+   "ptail": "and K. Nakao, Jpn. J. Appl. Phys. 29, 1580 (1990).",
+   "ratio": 0.52,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+   "gfull": true,
+   "ghead": "そもそも「科学コミュニケーション」とは、いったいなんのことでしょう？ 国の次期科学技術基本計画に関心のある方は、「科学・技術コミュニケーショ",
+   "glen": 423,
+   "gpages": [
+    0
+   ],
+   "gtail": "ヒントを明らかにしていきませんか。実は日ごろの研究生活の意外なところとつながる...かもしれません。",
+   "mid_gold": "そもそも科学コミュニケーションとはいったいなんのことでしょう国の次期科学技術基本計画に関心のある方は科学技術コミュニケー",
+   "mid_pred": "grantselectionandevaluationpolicyingrantsinaidprograms1150~1",
+   "phead": "Grant Selection and Evaluation Policy in Grants-in-Aid Programs 11:50 ",
+   "plen": 100,
+   "ppages": [
+    1
+   ],
+   "ptail": " 会場:B104(K会場) 代表：石渡 信一(早稲田大学)，片岡 幹雄(奈良先端科学技術大学院大学)",
+   "ratio": 0.24,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00600_cha1953_2004_97_2004_97_1",
+   "gfull": false,
+   "ghead": "窒素施肥量と茶葉の蒸熱条件を変えて製造した荒茶を60℃，90℃蒸留水で1煎目，2煎目，3煎目と浸出させ，その浸出率を解析し，窒素施肥量や蒸熱",
+   "glen": 331,
+   "gpages": [
+    6
+   ],
+   "gtail": "液温度や蒸熱条件が強く影響しているが窒素施肥量の多少の影響は、遊離アミノ酸に比べ少ないと結論される。",
+   "mid_gold": "窒素施肥量と茶葉の蒸熱条件を変えて製造した荒茶を60°c90°c蒸留水で1煎目2煎目3煎目と浸出させその浸出率を解析し窒",
+   "mid_pred": "nagasakiprefagriculturalandforestryexperimentstationhigashis",
+   "phead": "Nagasaki pref Agricultural and Forestry Experiment Station Higashisono",
+   "plen": 1508,
+   "ppages": [
+    0
+   ],
+   "ptail": "inary steamed preparations were tested. A tendency",
+   "ratio": 4.56,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00612_aijjse_68B_0_68B_207",
+   "gfull": true,
+   "ghead": "鉄筋コンクリートシェルは、 鉄筋とコンクリートから構成されている複合材料としての複雑さを考慮すると、 実験および数値解析に基づく耐力評価に対",
+   "glen": 88,
+   "gpages": [
+    0
+   ],
+   "gtail": "を考慮すると、 実験および数値解析に基づく耐力評価に対する精度を高めることは重要であると考えられる。",
+   "mid_gold": "鉄筋コンクリートシェルは鉄筋とコンクリートから構成されている複合材料としての複雑さを考慮すると実験および数値解析に基づく",
+   "mid_pred": "themainpurposeofthispaperistoevaluateultimatestrengthofaconc",
+   "phead": "The main purpose of this paper is to evaluate ultimate strength of a c",
+   "plen": 936,
+   "ppages": [
+    0
+   ],
+   "ptail": "ere discussed based on the failure numerical ones.",
+   "ratio": 10.64,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00658_haigan_47_4_47_4_327",
+   "gfull": true,
+   "ghead": "目的. 非小細胞肺癌患者は術後補助化学療法が有効であると示されつつある. IB期患者で再発に影響を与える因子を解析し、どのような患者について",
+   "glen": 464,
+   "gpages": [
+    0
+   ],
+   "gtail": "た. この患者群に対しては化学療法を省ける可能性がある. (肺癌. 2007;47:327-332)",
+   "mid_gold": "目的非小細胞肺癌患者は術後補助化学療法が有効であると示されつつあるib期患者で再発に影響を与える因子を解析しどのような患",
+   "mid_pred": "shunzohatooka1shouichimori1takayukifukui1masayukishinoda1nor",
+   "phead": "Shunzo Hatooka¹; Shouichi Mori¹; Takayuki Fukui¹; Masayuki Shinoda¹; N",
+   "plen": 1181,
+   "ppages": [
+    0
+   ],
+   "ptail": "ients with large cell and squamous cell histologic",
+   "ratio": 2.55,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00777_reccej_62_2_62_19",
+   "gfull": true,
+   "ghead": "本研究では、認可保育所における保護者満足度に影響する要因について、福祉サービス第三者評価における利用者調査結果を用いて検討した。因子分析の結",
+   "glen": 274,
+   "gpages": [
+    0
+   ],
+   "gtail": "ービス第三者評価における利用者調査結果は、保護者満足度を検討する上で活用可能であることが示唆された。",
+   "mid_gold": "本研究では認可保育所における保護者満足度に影響する要因について福祉サービス第三者評価における利用者調査結果を用いて検討し",
+   "mid_pred": "thisstudyaimedtoexplorefactorsthatinfluencethesatisfactionle",
+   "phead": "This study aimed to explore factors that influence the satisfaction le",
+   "plen": 784,
+   "ppages": [
+    0
+   ],
+   "ptail": " to evaluate parental/guardian satisfaction. （189）",
+   "ratio": 2.86,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00837_jjsps_45_3_45_KJ00005746292",
+   "gfull": false,
+   "ghead": "【背景と目的】長期在宅中心静脈栄養管理を要する腸管機能不全患児の治療においてしばしば遭遇する消化管出血に関して検討し報告する。【対象と方法】",
+   "glen": 239,
+   "gpages": [
+    0
+   ],
+   "gtail": "goganglionosis）2例，ヒルシュスプルング病類縁疾患（CIIPS）1例，短腸症候群3例．",
+   "mid_gold": "背景と目的長期在宅中心静脈栄養管理を要する腸管機能不全患児の治療においてしばしば遭遇する消化管出血に関して検討し報告する",
+   "mid_pred": "p143ヒルシュスプルング病類縁疾患における重症合併症の検討長期中心静脈栄養の限界と小腸移植の適応条件聖マリアンナ医科大",
+   "phead": "P-143 ヒルシュスプルング病類縁疾患における重症合併症の検討―長期中心静脈栄養の限界と小腸移植の適応条件― 聖マリアンナ医科大学小児外科",
+   "plen": 97,
+   "ppages": [
+    0
+   ],
+   "ptail": "外科 浜野志穂, 北川博昭, 脇坂宗親, 島 秀樹, 古田繁行, 長江秀樹, 新開統子, 草刈百合子",
+   "ratio": 0.41,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "00857_jpsgaiyo_61.2.2_0_61.2.2_139_2",
+   "gfull": true,
+   "ghead": "流体およびプラズマの運動に対応する Lagrangian を見出そうという試みは，すでに数多くなされているが，それらの「相互の関係」は十分に",
+   "glen": 185,
+   "gpages": [
+    0
+   ],
+   "gtail": "プロセスには深遠な数学的構造が潜んでいる可能性があり，これを解明しようという動機は十分に意味がある。",
+   "mid_gold": "流体およびプラズマの運動に対応するlagrangianを見出そうという試みはすでに数多くなされているがそれらの相互の関係",
+   "mid_pred": "ここで比較研究するのはいわゆるlagrange型とeuler型の定式化である質点の力学から出発して集団運動を自然に理解す",
+   "phead": "ここで比較研究するのは、いわゆるLagrange型とEuler型の定式化である。「質点」の力学から出発して、集団運動を自然に理解するには、ま",
+   "plen": 129,
+   "ppages": [
+    0
+   ],
+   "ptail": "よい。質点の運動と電磁場の結合を表現するLagrangianは（簡単のために非相対論の場合を考える）",
+   "ratio": 0.7,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00891_johokanri_54_12_54_12_788",
+   "gfull": true,
+   "ghead": "東日本大震災以降に体験したさまざまな復旧・復興活動を回顧するとともに，その活動を 4 つに類型化する。この類型化によりそれらの活動は，対内的",
+   "glen": 285,
+   "gpages": [
+    0
+   ],
+   "gtail": "の新たな図書館連携活動は，この大震災からの復旧・復興に際して，これからも大いに必要とされるであろう。",
+   "mid_gold": "東日本大震災以降に体験したさまざまな復旧復興活動を回顧するとともにその活動を4つに類型化するこの類型化によりそれらの活動",
+   "mid_pred": "情報管理5412788796doi101241johokanri54788httpdxdoiorg101241johok",
+   "phead": "情報管理 54(12), 788-796, doi: 10.1241/johokanri.54.788 (http://dx.doi.org",
+   "plen": 73,
+   "ppages": [
+    0
+   ],
+   "ptail": " (http://dx.doi.org/10.1241/johokanri.54.788) 著者抄録",
+   "ratio": 0.26,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+   "gfull": true,
+   "ghead": "期間1日当たりの経済価値を算出する方法を開発した研究について紹介する。",
+   "glen": 34,
+   "gpages": [
+    0
+   ],
+   "gtail": "期間1日当たりの経済価値を算出する方法を開発した研究について紹介する。",
+   "mid_gold": "期間1日当たりの経済価値を算出する方法を開発した研究について紹介する",
+   "mid_pred": "国立研究開発法人農業食品産業技術総合研究機構畜産研究部門乳牛精密管理研究領域領域長",
+   "phead": "国立研究開発法人 農業・食品産業技術総合研究機構 畜産研究部門 乳牛精密管理研究領域 領域長",
+   "plen": 41,
+   "ppages": [
+    0
+   ],
+   "ptail": "国立研究開発法人 農業・食品産業技術総合研究機構 畜産研究部門 乳牛精密管理研究領域 領域長",
+   "ratio": 1.21,
+   "src": "abstract",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01096_johokanri_45_9_45_9_613",
+   "gfull": true,
+   "ghead": "Webベースの学術出版チャネルが拡大する中で，利用者を最適な情報資源へ誘導することは電子図書館に求められる機能になりつつある。本稿では，柔軟",
+   "glen": 272,
+   "gpages": [
+    0
+   ],
+   "gtail": "nURLについても仕様とNISO Committee AXにおける標準化の現状などを含めて紹介する。",
+   "mid_gold": "webベースの学術出版チャネルが拡大する中で利用者を最適な情報資源へ誘導することは電子図書館に求められる機能になりつつあ",
+   "mid_pred": "authorabstractthisarticlehighlightssfxandopenurlstandardsfxi",
+   "phead": "Author Abstract: This article highlights S・F・X and OpenURL standard. S",
+   "plen": 575,
+   "ppages": [
+    0
+   ],
+   "ptail": "at US National Information Standards Organization.",
+   "ratio": 2.11,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01150_stijournal_20_1_20_65",
+   "gfull": true,
+   "ghead": "観光計画を立案する際には, 観光スポットの公式サイトやSNSの写真からイメージをふくらませることが多い. 本研究では, 即時性と多様性の点で",
+   "glen": 374,
+   "gpages": [
+    0
+   ],
+   "gtail": "真を抽出できることを示す. また, 観光地間の類似度を計算可能な特徴ベクトルを構築できることを示す.",
+   "mid_gold": "観光計画を立案する際には観光スポットの公式サイトやsnsの写真からイメージをふくらませることが多い本研究では即時性と多様",
+   "mid_pred": "abstractwhenplanninganitineraryyouoftengetanideafromtheoffic",
+   "phead": "【Abstract】When planning an itinerary, you often get an idea from the o",
+   "plen": 950,
+   "ppages": [
+    0
+   ],
+   "ptail": "s】SNS, feature vector, noise, representative photo",
+   "ratio": 2.54,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "01235_arerugi_58_8-9_58_KJ00006529919",
+   "gfull": true,
+   "ghead": "パッチテスト（PT）はアレルギー性接触皮膚炎，薬剤アレルギーなどの遅延型アレルギーの原因を検査するin vivoの方法である。一方，卵白，牛",
+   "glen": 218,
+   "gpages": [
+    0
+   ],
+   "gtail": "RG）の推奨する方法に演者の経験を加え具体的な症例を呈示しながら，PTの適応と実際について解説する。",
+   "mid_gold": "パッチテストptはアレルギー性接触皮膚炎薬剤アレルギーなどの遅延型アレルギーの原因を検査するinvivoの方法である一方",
+   "mid_pred": "医療機関におけるアレルギー科の標榜が可能になり内科小児科皮膚科呼吸器科耳鼻科などそれぞれの専門分野に従事する医師が様々な",
+   "phead": "医療機関におけるアレルギー科の標榜が可能になり，内科，小児科，皮膚科，呼吸器科，耳鼻科など，それぞれの専門分野に従事する医師が様々なアレルギ",
+   "plen": 614,
+   "ppages": [
+    0
+   ],
+   "ptail": "であるとともに，より疾患への理解が深められ，より良い医師—患者間の信頼関係にもつながると考えられる。",
+   "ratio": 2.82,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+   "gfull": true,
+   "ghead": "我々はこれまでハイパーホスピタルと称するコンピュータネットワークを利用した介護支援システムの開発を行ってきた。ハイパーホスピタルではネットワ",
+   "glen": 262,
+   "gpages": [
+    0
+   ],
+   "gtail": "明らかになった。そこで本研究では、ハンズフリー入力機能を有するウェアラブルコンピュータの開発を行う。",
+   "mid_gold": "我々はこれまでハイパーホスピタルと称するコンピュータネットワークを利用した介護支援システムの開発を行ってきたハイパーホス",
+   "mid_pred": "wehavebeendevelopinganetworkbasedcaresupportingsystemcalledt",
+   "phead": "We have been developing a network-based care supporting system called ",
+   "plen": 661,
+   "ppages": [
+    0
+   ],
+   "ptail": " experiments to assure a usability of this method.",
+   "ratio": 2.52,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 5,
+   "cs": 0,
+   "doc": "01290_jssst_27_1_27_1_1_37",
+   "gfull": true,
+   "ghead": "本論文では，弾性体で作られた透明なタンジプルオブジェクトに対する，「押す，摘む，引っ張る，揉む」といった接触を伴うインタラクションを実現可能",
+   "glen": 220,
+   "gpages": [
+    0
+   ],
+   "gtail": "きる。本システムで用いる光弾性を用いた弾性体の認識は，視覚的に邪魔になるマーカ等を一切必要としない。",
+   "mid_gold": "弾性体で作られた透明なタンジプルオブジェクトに対する押す摘む引っ張る揉むといった接触を伴うインタラクションを実現可能なテ",
+   "mid_pred": "本システムの偏光と光弾性を用いた弾性体の認識技術について述べまたプロトタイプシステムの実装について述べるさらにアプリケー",
+   "phead": "本論文では，本システムの偏光と光弾性を用いた弾性体の認識技術について述べ，またプロトタイプシステムの実装について述べる．さらに，アプリケーシ",
+   "plen": 873,
+   "ppages": [
+    0
+   ],
+   "ptail": "orce-sensitive touchpanel and a paint application.",
+   "ratio": 3.97,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01291_swsj_63_1_63_1_29",
+   "gfull": true,
+   "ghead": "熱水の移動・循環の指標であるマンガンと鉄の挙動を明らかにするため、明神海丘カルデラの東部 (H3) と西部 (H2)、伊豆小笠原海溝の H1",
+   "glen": 204,
+   "gpages": [
+    9
+   ],
+   "gtail": "100 nmol L⁻¹ および 2.6 〜 8.0 nmol L⁻¹ と非常に高いことがわかった。",
+   "mid_gold": "熱水の移動循環の指標であるマンガンと鉄の挙動を明らかにするため明神海丘カルデラの東部h3と西部h2伊豆小笠原海溝のh1お",
+   "mid_pred": "inordertoinvestigatethebehaviorofmanganeseandironwhichmaybea",
+   "phead": "In order to investigate the behavior of manganese and iron, which may ",
+   "plen": 931,
+   "ppages": [
+    0
+   ],
+   "ptail": " was changed from hydroxide to oxide, and removed.",
+   "ratio": 4.56,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01372_jscejsp_71_1_71_32",
+   "gfull": true,
+   "ghead": "近年，自然災害における被害は甚大であり，災害医療におけるDMAT (Disaster Medical Assistance Team)の役割",
+   "glen": 192,
+   "gpages": [
+    0
+   ],
+   "gtail": "害の経過時間に伴う累積報告死者数から導いた被災者推定式を用いて，死者数を最小にする最適化問題を考える",
+   "mid_gold": "近年自然災害における被害は甚大であり災害医療におけるdmatdisastermedicalassistanceteamの",
+   "mid_pred": "consequentlyitwasfoundthatearlydispatchofdmatwouldbeeffectiv",
+   "phead": "Consequently, it was found that early dispatch of DMAT would be effect",
+   "plen": 411,
+   "ppages": [
+    13
+   ],
+   "ptail": "resources efficiently, and to help make decisions.",
+   "ratio": 2.14,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01433_jsdt_55_10_55_581",
+   "gfull": false,
+   "ghead": "千葉県透析研究会では2020年に千葉県内の血液透析患者のHCVの保有，検査，治療などの現状に関するアンケートを行い，HCV 感染治療の現状と",
+   "glen": 450,
+   "gpages": [
+    0,
+    1
+   ],
+   "gtail": "われているがまだ改善の余地があると考えられ，より一層の疾患啓蒙，治療，検査の周知が必要と考えられた。",
+   "mid_gold": "千葉県透析研究会では2020年に千葉県内の血液透析患者のhcvの保有検査治療などの現状に関するアンケートを行いhcv感染",
+   "mid_pred": "dialysispatientsthathavebeeninfectedwiththehepatitiscvirushc",
+   "phead": "Dialysis patients that have been infected with the hepatitis C virus (",
+   "plen": 943,
+   "ppages": [
+    0
+   ],
+   "ptail": "eness and more treatment and testing are required.",
+   "ratio": 2.1,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01568_jcns_25_5_25_402",
+   "gfull": true,
+   "ghead": "生体内の水分子の自己拡散を画像化する拡散画像には，早期梗塞の検出などに有用な拡散強調像のみではなく，拡散検出磁場のかけ方により，さまざまな情",
+   "glen": 251,
+   "gpages": [
+    8
+   ],
+   "gtail": "能となってきている。また，逆に弱い拡散検出磁場をかけて組織灌流を揺出する手法も最近実用化されている。",
+   "mid_gold": "生体内の水分子の自己拡散を画像化する拡散画像には早期梗塞の検出などに有用な拡散強調像のみではなく拡散検出磁場のかけ方によ",
+   "mid_pred": "diffusionofwaterisbasedontheprinciplethatwatermoleculesshowr",
+   "phead": "Diffusion of water is based on the principle that water molecules show",
+   "plen": 2393,
+   "ppages": [
+    0
+   ],
+   "ptail": "ived November 30, 2015; accepted January 25, 2016)",
+   "ratio": 9.53,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01927_jasmin_2015s_0_2015s_25",
+   "gfull": true,
+   "ghead": "島根県では、ソフト系 IT 産業の振興を重点施策の一つに掲げている。近年、情報関連産業においても、不確実性がさらに高まる（＝顧客ニーズを的確",
+   "glen": 275,
+   "gpages": [
+    0
+   ],
+   "gtail": "。本発表では、これまでの取り組みとともに、この事業を活用して新事業開発を行った企業の事例を紹介する。",
+   "mid_gold": "島根県ではソフト系it産業の振興を重点施策の一つに掲げている近年情報関連産業においても不確実性がさらに高まる=顧客ニーズ",
+   "mid_pred": "shimaneprefecturehasbeenpromotingsoftwarebaseditindustryason",
+   "phead": "Shimane Prefecture has been promoting Software-based IT industry as on",
+   "plen": 1138,
+   "ppages": [
+    0
+   ],
+   "ptail": "WgYg]b'k \\ W'h Yg] Vg[X]Ufnidfc[fLa 'k Ugi H']nYX\"",
+   "ratio": 4.14,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "01978_jsppe_39_1_39_39-1-03",
+   "gfull": true,
+   "ghead": "本研究の目的は，中学年のゴール型ゲーム（侵入型）における学習可能な技能の指導内容を検討することであった。特に，通過率及び出現率の分析を通して",
+   "glen": 100,
+   "gpages": [
+    16
+   ],
+   "gtail": "率及び出現率の分析を通して行った。3年生及び4年生の4クラスを対象にゲーム中の児童の動きを分析した。",
+   "mid_gold": "本研究の目的は中学年のゴール型ゲーム侵入型における学習可能な技能の指導内容を検討することであった特に通過率及び出現率の分",
+   "mid_pred": "thepurposeofthisstudywastoexaminetheteachingcontentoflearnab",
+   "phead": "The purpose of this study was to examine the teaching content of learn",
+   "plen": 293,
+   "ppages": [
+    0
+   ],
+   "ptail": "nd fourth grade. The results showed the following:",
+   "ratio": 2.93,
+   "src": "abstract_en",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "02115_jieenermix_100_1_100_62",
+   "gfull": true,
+   "ghead": "再生可能エネルギーの固定価格買取制度(FIT) が始まって8年が経過した。地域産材を活用する小中規模の木質バイオマス発電所では地域資源循環の",
+   "glen": 157,
+   "gpages": [
+    0
+   ],
+   "gtail": "部において2015年に運転開始した宿毛バイオマス発電所における燃焼灰の有効活用状況について紹介する。",
+   "mid_gold": "再生可能エネルギーの固定価格買取制度fitが始まって8年が経過した地域産材を活用する小中規模の木質バイオマス発電所では地",
+   "mid_pred": "のリサイクル施設におけるキャパンティが逼迫してくると燃焼灰の処理コストが更に高騰することも考えられる一方で有害物質などが",
+   "phead": "のリサイクル施設におけるキャパンティが逼迫してくると、燃焼灰の処理コストが更に高騰することも考えられる。一方で有害物質などが含まれていないこ",
+   "plen": 139,
+   "ppages": [
+    0
+   ],
+   "ptail": "、路盤材などとして有効活用することで、循環型社会形成の実現や地域産業の発展に資することが可能である。",
+   "ratio": 0.89,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 2,
+   "cs": 0,
+   "doc": "02145_amjsphcs_19_0_19_316_2",
+   "gfull": true,
+   "ghead": "【目的】当院では、がん患者に安全化学療法を提供することを目的とし2007年7月に化学療法室を開設し、病床の完全予約制、レジメンの承認登録制の",
+   "glen": 684,
+   "gpages": [
+    0
+   ],
+   "gtail": "の提供が可能となった。今後はさらにデータを集計し化学療法室の規模拡大に向けた改善に生かしていきたい。",
+   "mid_gold": "当院ではがん患者に安全化学療法を提供することを目的とし2007年7月に化学療法室を開設し病床の完全予約制レジメンの承認登",
+   "mid_pred": "mfolfox6療法は進行再発大腸癌の標準治療として広く普及している佐賀大学医学部附属病院以下当院においては大腸癌患者に",
+   "phead": "【目的】mFOLFOX6療法は、進行再発大腸癌の標準治療として広く普及している。佐賀大学医学部附属病院(以下、当院)においては、大腸癌患者に",
+   "plen": 804,
+   "ppages": [
+    0
+   ],
+   "ptail": "考えられる。今後さらに症例数を増やし、治療継続性に影響する因子を模索して、詳細な検討結果を報告する。",
+   "ratio": 1.18,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 12,
+   "cs": 0,
+   "doc": "02156_jjsre_23_3_23_KJ00001999161",
+   "gfull": false,
+   "ghead": "【目的】肺部の大きな腫瘍が非担癌葉に浸潤し肺門部への気管支と脈管の確保が困難になると、一般的には肺摘除が選択される。しかし我々は、このような",
+   "glen": 515,
+   "gpages": [],
+   "gtail": "績の向上に貢献した。非担癌葉に浸潤する肺門部N1,0肺癌には非担癌肺の一部を温存する術式が成立する。",
+   "mid_gold": "担癌葉に浸潤し肺門部への気管支と脈管の確保が困難になると一般的には肺摘除が選択されるしかし我々はこのような例に対しても複",
+   "mid_pred": "ப痞葉に浸潤し部への気管支と脈管の確保が困難になると一般的には肺摘除が選択されるしかし我々はこのような例に対しても複雑な",
+   "phead": "【目的】肺部の大きな腫瘍が非ப痞葉に浸潤し部への気管支と脈管の確保が困難になると、一般的には肺摘除が選択される。しかし我々は、このような例に",
+   "plen": 532,
+   "ppages": [
+    0
+   ],
+   "ptail": "1,0肺癌には非担癌肺の一部を温存する術式が成立する。中山光男，崎元雄彦，細村幹夫，山畑健，菊池功次",
+   "ratio": 1.03,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "02235_jjsnr_33_2_33_20100114010",
+   "gfull": true,
+   "ghead": "本研究は，在宅介護において主介護者の行う褥瘡予防行動と介護負担感・肯定感との関連を明らかにすることを目的とし，アンケート調査を行った。その結",
+   "glen": 282,
+   "gpages": [
+    10
+   ],
+   "gtail": "ービスの活用など，家族介護において褥瘡予防推進のための看護活動をより具体的に考慮していく必要がある。",
+   "mid_gold": "本研究は在宅介護において主介護者の行う褥瘡予防行動と介護負担感肯定感との関連を明らかにすることを目的としアンケート調査を",
+   "mid_pred": "theaimofthisstudyistoclarifytheconnectionbetweentheperceived",
+   "phead": "The aim of this study is to clarify the connection between the perceiv",
+   "plen": 795,
+   "ppages": [
+    10
+   ],
+   "ptail": " prevention of pressure ulcers in family care. 文 献",
+   "ratio": 2.82,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "02303_jjcvs_37_2_37_2_112",
+   "gfull": true,
+   "ghead": "症例は 74 歳，男性．以前より遠位弓部大動脈瘤を指摘されていたが，拡大傾向を認めたため手術目的に紹介入院となった．画像上遠位弓部大動脈に頭",
+   "glen": 436,
+   "gpages": [
+    0
+   ],
+   "gtail": "に対して，RTX と NPPV を併用した補助呼吸療法は有効であり，周術期管理に役立つと考えられた．",
+   "mid_gold": "症例は74歳男性以前より遠位弓部大動脈瘤を指摘されていたが拡大傾向を認めたため手術目的に紹介入院となった画像上遠位弓部大",
+   "mid_pred": "a74yearoldmanwithveryseverechronicobstructivepulmonarydiseas",
+   "phead": "A 74-year-old man with very severe chronic obstructive pulmonary disea",
+   "plen": 971,
+   "ppages": [
+    0
+   ],
+   "ptail": "ent. Jpn. J. Cardiovasc. Surg. 37 : 112-115 (2008)",
+   "ratio": 2.23,
+   "src": "abstract_en",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+   "gfull": false,
+   "ghead": "充填スクッテルダイト化合物 R Ru4X12(R=La, Ce; X=P, As, Sb) はプニクトゲン元素のかごの中心に希土類イオンのサ",
+   "glen": 347,
+   "gpages": [],
+   "gtail": "(X=P, As, Sb) の体積弾性率も同様な傾向を示すことが観測されている。詳細は当日報告する。",
+   "mid_gold": "充填スクッテルダイト化合物rru4x12r=lacex=passbはプニクトゲン元素のかごの中心に希土類イオンのサイトが",
+   "mid_pred": "室蘭工大工物構研$^a$林純一松井一樹福士雄介三塚修平武田圭生関根ちひろ亀卦川卓美$^a$bulkmoduliofsku",
+   "phead": "室蘭工大工, 物構研$^A$ 林純一, 松井一樹, 福士雄介, 三塚修平, 武田圭生, 関根ちひろ, 亀卦川卓美$^A$ Bulk modu",
+   "plen": 147,
+   "ppages": [
+    0
+   ],
+   "ptail": " As and Sb}$) Muroran Inst. of Tech., KEK-IMSS$^A$",
+   "ratio": 0.42,
+   "src": "abstract",
+   "zone": "A"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 0,
+   "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+   "gfull": true,
+   "ghead": "我々は、原子系の応答を同じ原子系に繰り返し入力することにより、スペクトル幅が狭くなる再帰励起分光法の研究を行っている。これは、多段階に接続さ",
+   "glen": 135,
+   "gpages": [
+    0
+   ],
+   "gtail": "答が最大となる周波数を中心として、自然幅に制限されることなく狭くなっていくことを利用したものである。",
+   "mid_gold": "我々は原子系の応答を同じ原子系に繰り返し入力することによりスペクトル幅が狭くなる再帰励起分光法の研究を行っているこれは多",
+   "mid_pred": "ところがある工夫をすることによりincomparableである状態間でも変換可能になる場合のあることがjonathanと",
+   "phead": "ところが、ある工夫をすることにより、incomparable である状態間でも変換可能になる場合のあることが、Jonathan と Plen",
+   "plen": 187,
+   "ppages": [
+    0
+   ],
+   "ptail": "け加えた状態をまったく変化させずにそのまま残すことができる。この性質を catalysis と呼ぶ。",
+   "ratio": 1.39,
+   "src": "abstract",
+   "zone": "B"
+  },
+  {
+   "cls": "E 完全不符",
+   "cp": 0,
+   "cs": 1,
+   "doc": "10",
+   "gfull": true,
+   "ghead": "本論は現代民俗学の課題と方法を検討するにあたり、これまでの生業研究を整理し、新たな視点と方法を提示するものである。ここで示す新たな視点とは個",
+   "glen": 207,
+   "gpages": [
+    0
+   ],
+   "gtail": "の先行研究の成果を示し、そこから現代の民俗学の課題である、現代の人々の生き方を論じる方法を検討する。",
+   "mid_gold": "本論は現代民俗学の課題と方法を検討するにあたりこれまでの生業研究を整理し新たな視点と方法を提示するものであるここで示す新",
+   "mid_pred": "歴史をさかのぼれば農業パートと同様に農繁期にだけ雇われて農作業をする早乙女や茶摘みのような季節労務が存在してきた農業の場",
+   "phead": "歴史をさかのぼれば、農業パートと同様に、農繁期にだけ雇われて農作業をする早乙女や茶摘みのような季節労務が存在してきた。農業の場合には早くから",
+   "plen": 238,
+   "ppages": [
+    0
+   ],
+   "ptail": "農作業の賃金労働化や外部委託が進んだことによって、農家だけが農業の担い手ではなくなっているのである。",
+   "ratio": 1.15,
+   "src": "abstract",
+   "zone": "A"
+  }
+ ]
+}
