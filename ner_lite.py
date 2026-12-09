@@ -32,7 +32,10 @@ from metapy.common import _foldv                        # 折叠口径与管线�
 from metapy.llmrep import _json_objs
 
 OUT = os.path.join(HERE, "out")
-DST = os.path.join(os.path.dirname(HERE), "out_llm_trial", "fds_extract", "ner_lite")
+DST = os.environ.get("KCI_NER_DST") or os.path.join(HERE, "out_llm_trial",
+                                        "fds_extract", "ner_lite")
+# 2026-12-09: 旧值 dirname(HERE) 是 ner_lite.py 还在 pipeline/ 子目录时的写法；
+# 文件搬到仓库根后 dirname 变成仓库的上一层 → 产物落到库外，entity 阶段永远读不到。
 # 无 unified 层的散装文档: paddle 原始 JSON(相对 pipeline/)
 PADDLE_ONLY_DOCS = {"13564165": os.path.join(HERE, "..", "OCR", "13564165",
                                              "13564165.pdf_by_PaddleOCR-VL-1.5.json")}
@@ -127,6 +130,12 @@ def load_blocks(doc, out_root=None, include_ref=False):
                 for b in raw if b["type"] in ("text", "footnote", "paragraph_title")]
     blocks = []
     root = out_root or OUT
+    # 2026-12-09: zone_b 的文档不在 out/ 下，按 unified 是否存在自动切根，
+    # 否则 CLI 对 zone_b 篇一律 blocks=0（实测 24 篇里 14 篇是这种情况）。
+    if not os.path.isdir(os.path.join(root, doc, "unified")):
+        zb = os.path.join(HERE, "zones", "zone_b", "out")
+        if os.path.isdir(os.path.join(zb, doc, "unified")):
+            root = zb
     for p in sorted(glob.glob(os.path.join(root, doc, "unified", "page_*.json"))):
         j = json.load(io.open(p, encoding="utf-8"))
         in_ref = bool(j.get("in_ref"))

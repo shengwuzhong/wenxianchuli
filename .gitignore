@@ -119,3 +119,7 @@ coordination/patches/*.patch
 coordination/tasks/*/p1_plan.json
 coordination/tasks/*/p1_dryrun.json
 coordination/tasks/*/api_result.jsonl
+
+# LLM 通道密钥（仅本地，不落库）
+.zjlab.key
+.llm.key
