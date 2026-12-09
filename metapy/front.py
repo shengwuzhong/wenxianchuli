@@ -227,6 +227,25 @@ _AUTHOR_SKIP_LINE = re.compile(
     u"Summary|緒\\s*言|はじめに|まえがき|目\\s*的|方\\s*法|結\\s*果|考\\s*察|結\\s*論|参考文献)", re.I)
 
 
+_STAR_MARK = re.compile(u"[★☆○◎◯●＊*]\\s*")
+_STAR_PAIR = re.compile(u"([^\\s（(]+(?:\\s+[^\\s（(]+)?)\\s*[（(]([^）)]{2,60})[）)]")
+
+
+def parse_star_affil_line(s):
+    """『★ 井村 祥子 (首都大学東京大学院) 飯野 要一 (東京大学大学院)』式作者行。
+
+    学会抄録集（体育学会/物理学会/薬学会…）把作者与所属写成『★/○ + 姓名 + (所属)』的重复串，
+    既无 ・ 分隔也无上标 marker，旧作者行判据整行跳过 → authors=[]（00560 实证）。
+    返回 [(name, affiliation)]。"""
+    t = _STAR_MARK.sub("", (s or "").strip())
+    out = []
+    for m in _STAR_PAIR.finditer(t):
+        nm, af = m.group(1).strip(), m.group(2).strip()
+        if nm and af and len(nm) <= 24:
+            out.append((nm, af))
+    return out
+
+
 def filter_author_entries(authors, kw=None):
     """作者列表的最终闸门(条目形态 + 关键词上下文)。
 
@@ -869,6 +888,18 @@ def front_doc(doc, out_root):
             _ap = _affil_pieces(s)
             _sup_affil = bool(_ap) and bool(_ap[0][0]) and bool(
                 re.match(u"^(?:正会員|学生会員|学生員|非会員|会員|名誉会員|特別会員|工博|工修|博（|修（)", _ap[0][1]))
+        # (2026-12-09 T-20261209-FRONT-STAR) 学会抄録集『★ 姓名 (所属) 姓名 (所属)』行:
+        # 必须先于机构行分支处理——整行含「大学」，旧逻辑会把它当机构行 push 进 affil 区并 continue，
+        # 作者全丢（00560/00124/00099 实证）。
+        _star_pairs = parse_star_affil_line(s) if _STAR_MARK.match(s) else []
+        if _star_pairs:
+            for _nm, _af in _star_pairs:
+                authors.append({"name": _nm, "affiliation": _af, "markers": [],
+                                "roman": None, "roman_source": False, "role": None,
+                                "uid": u["uid"], "page": 1, "box": u["box"]})
+                if _af not in affil_paren:
+                    affil_paren.append(_af)
+            continue
         if (re.fullmatch(u"[\\(（].+[\\)）]", s) and (AFFIL_HEAD.search(s) or JP_AFFIL_HEAD.search(s))) or \
            _jp_affil or \
            _en_affil_strong or \
@@ -890,7 +921,7 @@ def front_doc(doc, out_root):
             # 长行无作者分隔符 → 更像正文/摘要, 仅取首段尝试。
             # (2026-11-12 修复日文) 日文作者行常以「空格 + 上标 marker」分隔多位作者(40_10569 实证:
             # '本田 省二 $ ^{1)} $ 徳永 誠 …' 13 位作者 >80 折叠字符, 无 '·'), 含上标 marker 即作者行, 放行。
-            _has_sup = bool(re.search(u"\\^\\{?[\\*\\d]", s))
+            _has_sup = bool(re.search(u"\\^\\{?[\\*\\d]", s)) or bool(_STAR_MARK.match(s))
             if not _has_sup and not re.match(u"^[가-힣]{2,4}[一-鿿々〆ぁ-ゖァ-ヶ]{2,8}?[\\(（ ]", s):
                 continue
         # (2026-11-11 扩展日文) 排除投稿/接收日期行(如 '(受付 2020 年 9 月 30 日…受理…)'),
@@ -899,6 +930,10 @@ def front_doc(doc, out_root):
             continue
         _pa = _paren_affils(s)
         parsed = _parse_author_line(s, u, affil_notes)
+        if not parsed:
+            # 学会抄録集『★ 姓名 (所属) 姓名 (所属)』式作者行兜底（00560 实证）
+            for _nm, _af in parse_star_affil_line(s):
+                parsed.append({"name": _nm, "affiliation": _af, "markers": []})
         if _pa:
             for _t in _pa:
                 if _t not in affil_paren:
