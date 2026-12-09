@@ -1,0 +1,1815 @@
+{
+ "作者": {
+  "agg": {
+   "变形(缺+多)": 39,
+   "少项": 11,
+   "空": 16
+  },
+  "rows": [
+   {
+    "doc": "00010_arepj_53_0_53_199",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "藤田哲也",
+     "市川伸一"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00043_geosocabst_2005_0_2005_222_2",
+    "extra": [
+     "吉川敏之",
+     "栗本史雄"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "紺谷吉弘",
+     "小滝篤夫",
+     "戸倉則正",
+     "西村昌能"
+    ],
+    "n_gold": 16,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+    "extra": [
+     "難波優輔",
+     "岡田耕三"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "矢野正雄",
+     "関山明",
+     "藤原秀紀",
+     "今田真"
+    ],
+    "n_gold": 7,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+    "extra": [
+     "kangminkim",
+     "hitoshitampo",
+     "hajimeshibata",
+     "kojimatsubara"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "金江玟",
+     "反保衆志",
+     "柴田肇",
+     "松原浩司"
+    ],
+    "n_gold": 5,
+    "n_pred": 5,
+    "zone": "A"
+   },
+   {
+    "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "富永真",
+     "鳥取高明"
+    ],
+    "n_gold": 4,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00133_dentalradiology_48_4_48_4_61",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "西澤かな枝"
+    ],
+    "n_gold": 6,
+    "n_pred": 5,
+    "zone": "A"
+   },
+   {
+    "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "杉本光浩",
+     "福泉靖史",
+     "島内智毅"
+    ],
+    "n_gold": 3,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00191_jasj_57_7_57_KJ00001457723",
+    "extra": [
+     "夏"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "栗栖清浩",
+     "時田保夫"
+    ],
+    "n_gold": 3,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00218_jjgs_54_5_54_2020.0020",
+    "extra": [
+     "外科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "大倉啓輔",
+     "成田匡大",
+     "後藤健太郎",
+     "岡田はるか"
+    ],
+    "n_gold": 10,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00228_sanjigen_12_0_12_181",
+    "extra": [
+     "makotofujimura"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "高橋龍太郎",
+     "藤村誠",
+     "黒田英夫",
+     "鈴木弘之"
+    ],
+    "n_gold": 5,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+    "extra": [
+     "神戸大自然",
+     "高野翔",
+     "吉田誠",
+     "大久保晋"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "植松大輔",
+     "佐藤正俊"
+    ],
+    "n_gold": 2,
+    "n_pred": 9,
+    "zone": "B"
+   },
+   {
+    "doc": "00461_jssst_35_4_35_44",
+    "extra": [
+     "ショートペーパー",
+     "並列査読"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "吉田敦",
+     "福安直樹"
+    ],
+    "n_gold": 3,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+    "extra": [
+     "合田義弘",
+     "押山淳"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "dwjung",
+     "jpnoh",
+     "azmtouhidulislam",
+     "大塚信雄"
+    ],
+    "n_gold": 4,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1",
+    "extra": [
+     "松田和之",
+     "小堀洋",
+     "小原孝夫",
+     "網塚浩"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "清水禎",
+     "後藤敦",
+     "端健二郎"
+    ],
+    "n_gold": 3,
+    "n_pred": 6,
+    "zone": "A"
+   },
+   {
+    "doc": "00501_jpsgaiyo_68.2.3_0_68.2.3_395_1",
+    "extra": [
+     "大橋奨平",
+     "木田孝則",
+     "谷口一也",
+     "金道浩一"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "味野道信",
+     "村上宏輔"
+    ],
+    "n_gold": 2,
+    "n_pred": 9,
+    "zone": "A"
+   },
+   {
+    "doc": "00516_jjsei_17_1_17_KJ00002152691",
+    "extra": [
+     "年間"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "塚本榮一",
+     "赤堀侃司"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00530_jtsjs_133_0_133_43",
+    "extra": [
+     "概念",
+     "属性"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "松本圭祐"
+    ],
+    "n_gold": 1,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00560_jspehss_70_0_70_178_2",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "山田浩貴",
+     "進矢正宏"
+    ],
+    "n_gold": 2,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00574_jjpm_51_10_51_KJ00007475749",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "服部朝美",
+     "吉原由美子",
+     "根本友紀",
+     "佐藤友則"
+    ],
+    "n_gold": 7,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00578_biophys_50_supplement2_50_KJ00006866711",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "梅原千慶"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00600_cha1953_2004_97_2004_97_1",
+    "extra": [
+     "yuuzimiyata",
+     "kiyonoriterai"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "宮田裕次",
+     "寺井清宗"
+    ],
+    "n_gold": 2,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+    "extra": [
+     "原一之",
+     "片平健太郎"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "中西大野義典",
+     "永田賢二",
+     "庄野逸",
+     "岡田真人"
+    ],
+    "n_gold": 4,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00658_haigan_47_4_47_4_327",
+    "extra": [
+     "手術",
+     "予後",
+     "補助化学療法"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "波戸岡俊三",
+     "森正一",
+     "福井高幸",
+     "篠田雅幸"
+    ],
+    "n_gold": 9,
+    "n_pred": 3,
+    "zone": "B"
+   },
+   {
+    "doc": "00796_jjrs_10_3_10_10030229",
+    "extra": [
+     "槙早苗"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "槇早苗"
+    ],
+    "n_gold": 10,
+    "n_pred": 10,
+    "zone": "A"
+   },
+   {
+    "doc": "00811_pacjpa_73_0_73_WS092",
+    "extra": [
+     "小塩真司"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "有光興記",
+     "大西将史",
+     "本田周二",
+     "井上美沙"
+    ],
+    "n_gold": 4,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "国吉実",
+     "村上次雄",
+     "溝田忠人"
+    ],
+    "n_gold": 3,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00837_jjsps_45_3_45_KJ00005746292",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "荒井洋志",
+     "田浦康明",
+     "岡本光正",
+     "岡本竜弥"
+    ],
+    "n_gold": 8,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00849_jsma_69_2_69_2_166",
+    "extra": [
+     "院耳鼻咽喉科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "油井健史",
+     "大嶋健三郎"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "00850_tits_26_1_26_1_3",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "窪川かおる"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00864_jjapbot_88_2_88_88_2_10429",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "金井弘夫"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00938_amjsp_2011s_0_2011s_0_128",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "大森みさき"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "B"
+   },
+   {
+    "doc": "01162_ikakikaigaku_75_10_75_KJ00003953671",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "森信洋",
+     "近藤敏哉",
+     "赤穂靖貴",
+     "高倉照彦"
+    ],
+    "n_gold": 4,
+    "n_pred": 0,
+    "zone": "B"
+   },
+   {
+    "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+    "extra": [
+     "齊川航一"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "福田勝己",
+     "小林光男",
+     "堤博貴",
+     "神津友貴"
+    ],
+    "n_gold": 5,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01220_pscjspe_2022S_0_2022S_276",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "片岡将磨"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "01235_arerugi_58_8-9_58_KJ00006529919",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "千葉貴人",
+     "古江増隆"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01274_jsaeronbun_56_5_56_20254606",
+    "extra": [
+     "横山荣"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "横山栄"
+    ],
+    "n_gold": 8,
+    "n_pred": 8,
+    "zone": "A"
+   },
+   {
+    "doc": "01279_kansei_12_2_12_344",
+    "extra": [
+     "商品企画課"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "妹尾正巳",
+     "湯地知子",
+     "西紗恵子",
+     "杉木直人"
+    ],
+    "n_gold": 4,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01290_jssst_27_1_27_1_1_37",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "佐藤俊樹",
+     "間宮暖子",
+     "小池英樹"
+    ],
+    "n_gold": 4,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01345_jjasnaoe_12_0_12_0_43",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "川北千春",
+     "小段洋一郎",
+     "溝上宗二"
+    ],
+    "n_gold": 4,
+    "n_pred": 1,
+    "zone": "B"
+   },
+   {
+    "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+    "extra": [
+     "康壽関西電力"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "中曾康壽",
+     "中尾正喜",
+     "西岡真稔",
+     "上田憲治"
+    ],
+    "n_gold": 7,
+    "n_pred": 1,
+    "zone": "B"
+   },
+   {
+    "doc": "01447_photogrst_74_6_74_290",
+    "extra": [
+     "谷忠昭",
+     "生成",
+     "増感太陽電池",
+     "薄膜太陽電池"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "tadaakitani"
+    ],
+    "n_gold": 1,
+    "n_pred": 4,
+    "zone": "B"
+   },
+   {
+    "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "守屋雅隆",
+     "新夕智啓",
+     "河原木槙二",
+     "水柿義直"
+    ],
+    "n_gold": 4,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "01568_jcns_25_5_25_402",
+    "extra": [
+     "toshiakitaoka",
+     "md",
+     "phd"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "田岡俊昭"
+    ],
+    "n_gold": 1,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "01597_koron_64_7_64_7_471",
+    "extra": [
+     "以前"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "増永啓康"
+    ],
+    "n_gold": 2,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "上内哲男",
+     "富樫早美",
+     "小松泰喜",
+     "田中尚喜"
+    ],
+    "n_gold": 6,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "01895_jachn_13_2_13_KJ00009468263",
+    "extra": [
+     "杀井和佳"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "糸井和佳"
+    ],
+    "n_gold": 6,
+    "n_pred": 6,
+    "zone": "B"
+   },
+   {
+    "doc": "01927_jasmin_2015s_0_2015s_25",
+    "extra": [
+     "由文"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "堤孝志",
+     "渡部明"
+    ],
+    "n_gold": 5,
+    "n_pred": 4,
+    "zone": "B"
+   },
+   {
+    "doc": "02025_jsmezairiki_2004_0_2004_221",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "高橋智",
+     "吉葉正行"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "B"
+   },
+   {
+    "doc": "02084_kaiganrin_22_1_22_1",
+    "extra": [
+     "関波汐凪"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "関波汐風"
+    ],
+    "n_gold": 4,
+    "n_pred": 4,
+    "zone": "A"
+   },
+   {
+    "doc": "02138_faruawpsj_57_8_57_777",
+    "extra": [
+     "著者らは",
+     "安全性",
+     "処方",
+     "成分として"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "寺田浩人"
+    ],
+    "n_gold": 1,
+    "n_pred": 4,
+    "zone": "A"
+   },
+   {
+    "doc": "02145_amjsphcs_19_0_19_316_2",
+    "extra": [
+     "上淵未来",
+     "筧賢治",
+     "濱田政司",
+     "藤井裕史"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "久田勢津子",
+     "大窪伸子",
+     "高畑英信",
+     "川原惠子"
+    ],
+    "n_gold": 9,
+    "n_pred": 18,
+    "zone": "A"
+   },
+   {
+    "doc": "02156_jjsre_23_3_23_KJ00001999161",
+    "extra": [
+     "中山光男",
+     "崎元雄彦",
+     "細村幹夫",
+     "山畑健"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "西尾渉",
+     "松岡英仁",
+     "阪本俊彦",
+     "原田洋明"
+    ],
+    "n_gold": 5,
+    "n_pred": 5,
+    "zone": "A"
+   },
+   {
+    "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "喜古典雄",
+     "下川泰輔",
+     "河野駿平",
+     "豊田活"
+    ],
+    "n_gold": 7,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "02184_ieiej_25_11_25_866",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "林英人"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "02192_jamt_73_3_73_23-108",
+    "extra": [
+     "植関連検査室",
+     "学移植管理科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "岩上恵梨",
+     "細羽恵美子",
+     "笹野まゆ",
+     "小林悠梨"
+    ],
+    "n_gold": 8,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "02209_jjsa_69_12_69_12_3028",
+    "extra": [
+     "内分泌外科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "住吉一浩",
+     "野原丈裕",
+     "岩本充彦",
+     "木村光誠"
+    ],
+    "n_gold": 8,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "02217_agcjchikyukagaku_73_1_73_15",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "福島第一原発地質地下水問題団体研究グループ"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "02235_jjsnr_33_2_33_20100114010",
+    "extra": [
+     "connection",
+     "between",
+     "perceived",
+     "care"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "藤田尚子",
+     "安田智美",
+     "吉井忍",
+     "道券夕紀子"
+    ],
+    "n_gold": 4,
+    "n_pred": 13,
+    "zone": "A"
+   },
+   {
+    "doc": "02303_jjcvs_37_2_37_2_112",
+    "extra": [
+     "icu",
+     "滞在日数",
+     "回われわれは"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "寺田仁",
+     "山下克司",
+     "鷲山直己",
+     "大倉一宏"
+    ],
+    "n_gold": 5,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+    "extra": [
+     "iltsrpoland",
+     "ucsandiego",
+     "柳澤達也",
+     "日高宏之"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "林純一",
+     "松井一樹",
+     "福士雄介",
+     "三塚修平"
+    ],
+    "n_gold": 7,
+    "n_pred": 14,
+    "zone": "A"
+   },
+   {
+    "doc": "02345_jcss_8_4_8_4_467",
+    "extra": [
+     "apex"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "白水始",
+     "小笠原秀美"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "10",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "渡部鮎美"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "126_3_126_3_345",
+    "extra": [
+     "hiroshimochizuki",
+     "akiraasano",
+     "minorusano",
+     "seitakahashi"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "望月寛",
+     "浅野晃",
+     "佐野実",
+     "高橋聖"
+    ],
+    "n_gold": 5,
+    "n_pred": 4,
+    "zone": "A"
+   },
+   {
+    "doc": "29_0_29_91",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "新垣和",
+     "鈴木健",
+     "川越清樹"
+    ],
+    "n_gold": 3,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "31_1_31_KJ00009201115",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "宮本京子",
+     "吉本圭一"
+    ],
+    "n_gold": 2,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "40_Supplement1_40_Supplement1_103",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "村松俊夫"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   }
+  ]
+ },
+ "机构": {
+  "agg": {
+   "变形(缺+多)": 35,
+   "少项": 14,
+   "空": 12
+  },
+  "rows": [
+   {
+    "doc": "00026_ieejpes_132_4_132_4_309",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "福井大学大学院工学研究科電気電子工学専攻〒9108507福井市文京391"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00032_kakyoshi_49_10_49_KJ00003522507",
+    "extra": [
+     "大阪府教育センター科学教育部主任研究員工学修士"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "大阪府教育センター科学教育部5580011大阪市住吉区苅田41323"
+    ],
+    "n_gold": 2,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+    "extra": [
+     "okayamauniversityyūsukenanbakozookada",
+     "gradschofengsciosakaunivspring8",
+     "spring8",
+     "riken"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "阪大基礎工",
+     "阪大理"
+    ],
+    "n_gold": 3,
+    "n_pred": 7,
+    "zone": "A"
+   },
+   {
+    "doc": "00049_jsoft_28_6_28_952",
+    "extra": [
+     "筑波大学図書館情報系"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "筑波大学図書館情報学系"
+    ],
+    "n_gold": 2,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00057_jjca1963_43_2_43_2_AP3",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "国土地理院"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00092_jsmemecjo_2007.4_0_2007.4_223",
+    "extra": [
+     "kansaiuniversity",
+     "takaakitottoriandtsuneoyasudanihonrefliteindustrycoltd",
+     "〔no071〕日本機械学会2007年度年次大会講演論文集4〔200799~12吹田市〕electroabrasivepolishingbyutilizingconductivelappingtape"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "関西大学大学院",
+     "関西大学",
+     "レフライト"
+    ],
+    "n_gold": 3,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "00099_japannctam_66_0_66_157",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "九州大院工学府",
+     "九州大工学研究院"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "無所属個人事業主",
+     "無所属"
+    ],
+    "n_gold": 4,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00124_jsmermd_2016_0_2016_2A2-03a5",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "滋賀県立大"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "00160_jsmemag_105_1005_105_KJ00001449263",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "スズキ株",
+     "三菱重工業株",
+     "株ipa"
+    ],
+    "n_gold": 3,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00173_jjscc_58_2_58_87",
+    "extra": [
+     "departmentofclinicallaboratorydepartmentofpathologydiagnosisamagasakichuohospital",
+     "departmentofclinicallaboratory",
+     "departmentofpathologydiagnosisamagasakichuohospital"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "同病理診断科"
+    ],
+    "n_gold": 2,
+    "n_pred": 4,
+    "zone": "A"
+   },
+   {
+    "doc": "00191_jasj_57_7_57_KJ00001457723",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "埼玉大"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00228_sanjigen_12_0_12_181",
+    "extra": [
+     "nagasakiuniversityfacultyofengineering‡nagasakiuniversitygraduateschool"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "長崎大学工学部",
+     "長崎大学大学院",
+     "すずき矯正歯科"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00277_cjpt_48S1_0_48S1_E-68_2",
+    "extra": [
+     "埼玉医科大学保健医療学部理学療法学科",
+     "埼玉医科大学総合医療センターリハビリテーション部"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "湘南医療大学保健医療学部リハビリテーション学科",
+     "聖マリアンナ医科大学病院東横病院リハビリテーション室",
+     "株式会社ワンライフ"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "B"
+   },
+   {
+    "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+    "extra": [
+     "kobeuniv",
+     "univoftokyo",
+     "fukuiuniv",
+     "departmentofappliedphysicsuniversityoftokyo"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "名大理"
+    ],
+    "n_gold": 1,
+    "n_pred": 6,
+    "zone": "B"
+   },
+   {
+    "doc": "00481_jpsgaiyo_63.2.4_0_63.2.4_604_4",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "北陸先端大",
+     "jaist"
+    ],
+    "n_gold": 2,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00488_jpsgaiyo_57.1.4_0_57.1.4_790_1",
+    "extra": [
+     "hubeiorderparameterinmathrmcku2mathrmsi2andspnmrunderpressurehimejiinstituteoftechnologyhokkaidouniversitytokyometropolitanuniversitynimsckmatsudaykohoritkoharahamitsukakkuwaharaandtmatsumoto"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "物質材料研究機構ナノマテリアル研究所",
+     "nationalinstituteformaterialssciencenims"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00501_jpsgaiyo_68.2.3_0_68.2.3_395_1",
+    "extra": [
+     "軸回転機構を用いたパルス強磁場中物性測定装置の開発ii",
+     "kyokugenosakaunivissptheunivoftokyo",
+     "univoftokyo",
+     "isspunivoftokyo"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "岡山大院自然",
+     "okayamauniversity"
+    ],
+    "n_gold": 2,
+    "n_pred": 4,
+    "zone": "A"
+   },
+   {
+    "doc": "00506_jssep_31_0_31_183",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "namikihighschoolibaraki"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00600_cha1953_2004_97_2004_97_1",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "長崎県総合農林試験場東彼杵茶業支場"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00606_jsmeted_2005_0_2005_53",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "産業技術総合研究所産総研"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00608_jpsgaiyo_69.1.2_0_69.1.2_336_2",
+    "extra": [
+     "nihonunivnagoyauniv",
+     "univoftokyo^ajsps^buec^criken^d"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "東大院新領域",
+     "学振",
+     "電通大情報理工",
+     "理研bsid"
+    ],
+    "n_gold": 4,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00612_aijjse_68B_0_68B_207",
+    "extra": [
+     "武葳野大学大学院工学研究科准教授",
+     "musashinouniversitydreng",
+     "岐阜工業高等專門学校建築学科教授",
+     "gifunationalcollegeoftechnologydreng"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "武蔵野大学大学院工学研究科",
+     "岐阜工業高等専門学校建築学科",
+     "徳山工業高等専門学校"
+    ],
+    "n_gold": 3,
+    "n_pred": 6,
+    "zone": "A"
+   },
+   {
+    "doc": "00629_ajps_9_4_9_317",
+    "extra": [
+     "爱知学院大学菌学部附属病院菌科技工部",
+     "爱知学院大学菌学部有床義菌学講座"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "愛知学院大学歯学部附属病院歯科技工部",
+     "愛知学院大学歯学部有床義歯学講座"
+    ],
+    "n_gold": 3,
+    "n_pred": 3,
+    "zone": "B"
+   },
+   {
+    "doc": "00796_jjrs_10_3_10_10030229",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "国立病院機構大牟田病院検査科"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "00809_materia1994_41_10_41_10_668",
+    "extra": [
+     "京都大学助教授大学院工学研究科機械工学専攻"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "京都大学大学院工学研究科機械工学専攻"
+    ],
+    "n_gold": 1,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00826_jsaeronbun_45_6_45_20144785",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "三菱自動車工業株",
+     "福井大学"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "00837_jjsps_45_3_45_KJ00005746292",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "兵庫県立こども病院外科"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00850_tits_26_1_26_1_3",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "帝京大学sirc"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "00856_jscejhe_71_4_71_164",
+    "extra": [
+     "東京理科大学助教理工学部土木工学科",
+     "東京理科大学准教授理工学部土木工学科同上",
+     "東京理科大學大学院理工学研究科土木工学専攻",
+     "福岡大学助教工学部社会デザイン工学科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "東京理科大学理工学部土木工学科",
+     "東京理科大学大学院理工学研究科土木工学専攻",
+     "福岡大学工学部社会デザイン工学科",
+     "九州大学大学院農学研究院付属水産研究所"
+    ],
+    "n_gold": 6,
+    "n_pred": 7,
+    "zone": "A"
+   },
+   {
+    "doc": "00857_jpsgaiyo_61.2.2_0_61.2.2_139_2",
+    "extra": [
+     "tokyounivshuheinumazawazenshoyoshidamasarufurukawa",
+     "graduateschoolofenergyscience"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "graduateschooloffrontiersciencesuniversityoftokyo"
+    ],
+    "n_gold": 1,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "00891_johokanri_54_12_54_12_788",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "generalaffairsdivisiontohokuuniversitylibrary"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01167_timestudies_7_0_7_21",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "立命館大学産業社会学部"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "01178_jcul_78_0_78_1231",
+    "extra": [
+     "以下国際図書館協力委員会",
+     "以下uiuc図書館"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "関西学院大学図書館利用サービス課",
+     "関西学院大学非常勤講師",
+     "国際大学松下図書情報センター"
+    ],
+    "n_gold": 3,
+    "n_pred": 2,
+    "zone": "A"
+   },
+   {
+    "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+    "extra": [
+     "東京高専専攻科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "工学院大"
+    ],
+    "n_gold": 3,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "01201_sabo_76_4_76_3",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "国土交通省国土技術政策総合研究所現国土交通省阿蘇砂防事務所",
+     "国土交通省国土技術政策総合研究所"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01258_kakyoshi_49_11_49_KJ00003522947",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "岡崎国立共同研究機構計算科学研究センター"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+    "extra": [
+     "日本機械学会〔no0328〕第3回福祉工学シンポジウム講演論文集03118~9東京"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "東北大院",
+     "理研",
+     "東北大"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01290_jssst_27_1_27_1_1_37",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "電気通信大学大学院情報システム学研究科"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01372_jscejsp_71_1_71_32",
+    "extra": [
+     "神戸大学教授都市安全研究センター"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "神戸大学大学院工学研究科博士課程後期課程",
+     "神戸大学都市安全研究センター"
+    ],
+    "n_gold": 3,
+    "n_pred": 2,
+    "zone": "B"
+   },
+   {
+    "doc": "01384_shasetaikai_2017.2_0_2017.2_197",
+    "extra": [
+     "空気調和衛生工学会大会学術講演論文集2017913~15高知"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "三菱重工サーマルシステムズ",
+     "ニュージェック",
+     "森川鑿泉工業所",
+     "大阪市"
+    ],
+    "n_gold": 6,
+    "n_pred": 3,
+    "zone": "B"
+   },
+   {
+    "doc": "01433_jsdt_55_10_55_581",
+    "extra": [
+     "masashiaizawa",
+     "chiweilee",
+     "hanaewakabayashi",
+     "masayoshiishii"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "千葉大学医学部附属病院人工腎臓部",
+     "千葉大学大学院医学研究院消化器内科学",
+     "三橋病院"
+    ],
+    "n_gold": 4,
+    "n_pred": 14,
+    "zone": "B"
+   },
+   {
+    "doc": "01510_jaibs_14_2_14_1",
+    "extra": [
+     "前国際機関日本アセアンセンター事務総長"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "専修大学"
+    ],
+    "n_gold": 1,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+    "extra": [
+     "守屋雅隆",
+     "新夕智啓",
+     "河原木槙二",
+     "水柿義直"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "crestjst"
+    ],
+    "n_gold": 2,
+    "n_pred": 5,
+    "zone": "A"
+   },
+   {
+    "doc": "01568_jcns_25_5_25_402",
+    "extra": [
+     "田岡俊昭"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "名古屋大学附属病院放射線科"
+    ],
+    "n_gold": 1,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "01675_cjpt_2001.28.2_0_2001.28.2_135_2",
+    "extra": [
+     "信州医療技術短期大学部理学療法学科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "介護老人保健施設シオン",
+     "信州大学医療技術短期大学部理学療法学科"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "01723_jsmezairiki_2001_0_2001_575",
+    "extra": [
+     "〔no0116〕日本機械学会材料力学部門講演会講演論文集〔200181~3北見〕"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "北見工業大学",
+     "北見工業大学大学院",
+     "株日東バイオン",
+     "株熱源設備"
+    ],
+    "n_gold": 4,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "02025_jsmezairiki_2004_0_2004_221",
+    "extra": [
+     "tokyometropolitanuniversityminamiosawa11hachiojitokyomasayukiyoshibatokyometropolitanuniversity",
+     "tsorkecoltd",
+     "tocalocoltd",
+     "日本機械学会〔no046〕m&m2004材料力学カンファレンス講演論文集04721~23秋田市"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "都立大",
+     "トーカロ"
+    ],
+    "n_gold": 2,
+    "n_pred": 4,
+    "zone": "B"
+   },
+   {
+    "doc": "02046_jans_40_0_40_40529",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "長岡崇徳大学看護学部看護学科",
+     "高知県立大学看護学部"
+    ],
+    "n_gold": 3,
+    "n_pred": 1,
+    "zone": "B"
+   },
+   {
+    "doc": "02145_amjsphcs_19_0_19_316_2",
+    "extra": [
+     "健康保険八代総合病院薬剤部",
+     "ネットワーク管理室",
+     "独国立病院機構大阪医療センター外来化学療法室",
+     "独国立病院機構大阪医療センター外科"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "同薬剤科",
+     "同看護部",
+     "同血液内科",
+     "同外科"
+    ],
+    "n_gold": 5,
+    "n_pred": 10,
+    "zone": "A"
+   },
+   {
+    "doc": "02163_jsmemag_105_1005_105_KJ00001449328",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "上海侍好味之素食品方",
+     "石川島播磨重工業株",
+     "株石井鐵工所",
+     "東燃化学株"
+    ],
+    "n_gold": 7,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "02209_jjsa_69_12_69_12_3028",
+    "extra": [],
+    "kind": "少项",
+    "miss": [
+     "大阪医科大学病理学教室"
+    ],
+    "n_gold": 2,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "02217_agcjchikyukagaku_73_1_73_15",
+    "extra": [
+     "一部は地学団体研究会第71回総会旭川で報告"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "東京支部",
+     "埼玉支部"
+    ],
+    "n_gold": 4,
+    "n_pred": 3,
+    "zone": "A"
+   },
+   {
+    "doc": "02225_jasmin_2010s_0_2010s_0_3",
+    "extra": [
+     "pmiプロジェクトマネジメント協会日本支部"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "pmi日本支部"
+    ],
+    "n_gold": 1,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "02293_jse_43_3_43_201",
+    "extra": [
+     "第56回理論心電図研究会"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "札幌医科大学医学部細胞生理学講座"
+    ],
+    "n_gold": 1,
+    "n_pred": 1,
+    "zone": "A"
+   },
+   {
+    "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+    "extra": [
+     "tyanagisawahhidaka",
+     "zhenkie",
+     "crisand",
+     "hamitsuka"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "室蘭工大工",
+     "物構研"
+    ],
+    "n_gold": 2,
+    "n_pred": 11,
+    "zone": "A"
+   },
+   {
+    "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+    "extra": [
+     "ウェールズ大学情報根本香絵",
+     "ヒューレットパッカード研究所ムンロウィリアム",
+     "schoolofinformaticsuniversityofwaleskaenemoto",
+     "kobeunivkeiouniv"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "神戸大自然科学",
+     "神戸大理",
+     "慶応大医"
+    ],
+    "n_gold": 3,
+    "n_pred": 6,
+    "zone": "B"
+   },
+   {
+    "doc": "126_3_126_3_345",
+    "extra": [
+     "hiroshimochizukistudentmembernihonuniversity",
+     "akiraasanononmemberkyosanelectricmfgcoltd",
+     "minorusanomemberkyosanelectricmfgcoltd",
+     "seitakahashimembernihonuniversity"
+    ],
+    "kind": "变形(缺+多)",
+    "miss": [
+     "日本大学大学院理工学研究科",
+     "京三製作所"
+    ],
+    "n_gold": 2,
+    "n_pred": 6,
+    "zone": "A"
+   },
+   {
+    "doc": "2025S_0_2025S_15",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "地独東京都立産業技術研究センター"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "38_0_38_78",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "京都大学",
+     "滋賀県立大学"
+    ],
+    "n_gold": 2,
+    "n_pred": 0,
+    "zone": "A"
+   },
+   {
+    "doc": "40_Supplement1_40_Supplement1_103",
+    "extra": [],
+    "kind": "空",
+    "miss": [
+     "山梨大学教育人間科学部生涯学習講座"
+    ],
+    "n_gold": 1,
+    "n_pred": 0,
+    "zone": "A"
+   }
+  ]
+ }
+}
