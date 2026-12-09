@@ -1,0 +1,23 @@
+{
+ "acceptance": [
+  "已处理英文按 qc.language_of 判定并归档",
+  "未处理 PDF 用文本流嗅探判定英文",
+  "备注统一（纯英文文献）",
+  "记录候选/结果/索引快照"
+ ],
+ "allowed_files": [
+  "archive/",
+  "coordination/tasks/T-20261209-ARCHIVE-EN/"
+ ],
+ "base_commit": "3026b4c",
+ "branch": "main",
+ "created_at": "2026-12-09T12:15:22+08:00",
+ "depends_on": [],
+ "id": "T-20261209-ARCHIVE-EN",
+ "notes": "人类 2026-12-09 指示: 全库纯英文文献归档, 备注（纯英文文献）。已处理 453 篇 + 未处理 11 篇; 27 篇 PDF 文本流不可解, 保留待人工/OCR 判定。",
+ "owner": "deepseek",
+ "priority": "P0",
+ "status": "done",
+ "title": "纯英文文献归档(已处理+未处理)",
+ "updated_at": "2026-12-09T12:15:22+08:00"
+}
