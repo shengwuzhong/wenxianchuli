@@ -186,12 +186,19 @@ def cmd_run(ws=None, workers=4):
     if not samples:
         raise SystemExit("无样本")
     ids = _meta_ids()
+    # 2026-12-09: 英文文献归档后, golden 样本可能只存在于 archive/(00170_arfe 实证)。
+    # 这类样本改用临时根跑(复制 metadata + junction unified/merged/pages), 不往生产 out/ 重建目录。
+    archive_root = os.path.join(HERE, "archive")
+    live = [d for d in samples if os.path.isfile(os.path.join(out_root, d, "metadata.json"))]
+    moved = [d for d in samples if d not in live]
+    if moved:
+        print("[golden] %d 篇不在 out/, 改用 archive/ 临时根: %s" % (len(moved), ", ".join(moved)))
     print("[golden] %s · %d 篇 × %d 段 · 工作区 %s (%s)" % (name, len(samples), len(ids),
                                                             name, src))
     print("[golden] 阶段链: %s" % ",".join(ids))
     # 跑前备份: 回归可逆(样本只说明"原来是什么", 不提供文件级还原)
     backed = 0
-    for doc in samples:
+    for doc in live:
         mp = os.path.join(out_root, doc, "metadata.json")
         if os.path.isfile(mp):
             try:
@@ -201,10 +208,18 @@ def cmd_run(ws=None, workers=4):
                 print("  ! 备份失败 %s: %s" % (doc, ex))
     if backed:
         print("[golden] 已备份跑前 metadata: %d 篇 -> out/<doc>/%s" % (backed, PRE_RUN_NAME))
-    jobs = [{"doc": doc, "ids": list(ids), "pdf": None} for doc in samples]
+    jobs = [{"doc": doc, "ids": list(ids), "pdf": None} for doc in live]
     t0 = time.time()
     results = stages.run_batch(jobs, workers=workers,
-                               log=lambda s: print("  " + s), out_root=out_root)
+                               log=lambda s: print("  " + s), out_root=out_root) if jobs else {}
+    tmp_roots = {}
+    for doc in moved:
+        troot = _make_temp_root(archive_root, doc,
+                                os.path.join(archive_root, doc, "out"))
+        tmp_roots[doc] = troot
+        results.update(stages.run_batch([{"doc": doc, "ids": list(ids), "pdf": None}],
+                                        workers=1,
+                                        log=lambda s: print("  " + s), out_root=troot))
     # 2026-12-07: 无桌面/受限环境里 pythonw 子进程会立刻退出(exitcode=1),
     # 表现为「全部 ✗ 阶段失败」而不是真的回归。此时用 KCI_BATCH_CONSOLE=1
     # 强制回到 python.exe 再跑一次（stages.batch_child_python 的官方 opt-out）。
@@ -235,12 +250,13 @@ def cmd_run(ws=None, workers=4):
             except Exception:
                 pass
     for doc in samples:
+        base = out_root if doc in live else tmp_roots.get(doc)
         res = results.get(doc) or {}
         if not res.get("ok"):
             n_fail += 1
             print("✗ %-40s 阶段失败: %s" % (doc, str(res.get("error"))[:80]))
             continue
-        actual = _load_meta(os.path.join(out_root, doc, "metadata.json")) or {}
+        actual = _load_meta(os.path.join(base, doc, "metadata.json")) or {}
         expected = json.load(io.open(os.path.join(d, doc + ".json"), encoding="utf-8"))["metadata"]
         diffs = diff_meta(expected, actual)
         if diffs:
@@ -261,7 +277,7 @@ def cmd_run(ws=None, workers=4):
     # 避免每次 golden 都把生产 out/ 里的定点回刷增量冲掉。
     restored = 0
     _no_restore = os.environ.get("KCI_GOLDEN_NO_RESTORE") == "1"
-    for doc in (samples if not _no_restore else []):
+    for doc in (live if not _no_restore else []):
         pre = os.path.join(out_root, doc, PRE_RUN_NAME)
         cur = os.path.join(out_root, doc, "metadata.json")
         if os.path.isfile(pre):
@@ -275,17 +291,29 @@ def cmd_run(ws=None, workers=4):
     return 1 if (n_diff or n_fail) else 0
 
 
-def _make_temp_root(out_root, doc):
-    """为单篇建临时根: 复制 metadata + junction unified/merged/pages, 供 add 重跑用。"""
+def _make_temp_root(out_root, doc, doc_dir=None):
+    """为单篇建临时根: 复制 metadata + junction unified/merged/pages, 供 add 重跑用。
+    doc_dir: 显式指定产物目录(归档样本在 archive/<doc>/out, 不是 <root>/<doc>)。"""
     import tempfile
     tmp = tempfile.mkdtemp(prefix="golden_add_")
     dst = os.path.join(tmp, doc)
     os.makedirs(dst)
-    src = os.path.join(out_root, doc, "metadata.json")
+    doc_dir = doc_dir or os.path.join(out_root, doc)
+    src = os.path.join(doc_dir, "metadata.json")
     if os.path.isfile(src):
         shutil.copy2(src, os.path.join(dst, "metadata.json"))
-    for sub in ("unified", "merged", "pages"):
-        s = os.path.join(out_root, doc, sub)
+    # 归档样本(<doc>/out 布局)里除 metadata.json 外的顶层文件也复制过来: 审计/查看器这类
+    # 产物会被后续阶段读回(confidence 来源), 少了它们重跑结果与生产不一致。
+    if doc_dir != os.path.join(out_root, doc):
+        for fn in os.listdir(doc_dir):
+            s0 = os.path.join(doc_dir, fn)
+            if os.path.isfile(s0) and fn != "metadata.json":
+                try:
+                    shutil.copy2(s0, os.path.join(dst, fn))
+                except OSError:
+                    pass
+    for sub in ("unified", "merged", "pages", "raw"):
+        s = os.path.join(doc_dir, sub)
         if os.path.isdir(s):
             os.system('cmd /c mklink /J "%s" "%s" >nul 2>nul' % (os.path.join(dst, sub), s))
     # entity 阶段按 out_root 的父目录找 LLM 产物(out_llm_trial)；临时根也要链过去，

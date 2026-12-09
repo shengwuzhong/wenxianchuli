@@ -244,6 +244,10 @@ _ABS_REF_LIKE = re.compile(
     u"^(?:[A-Z][A-Za-z\\-']+,\\s*[A-Z]\\.|\\[\\d+\\]|\\d+\\.\\s*[A-Z][a-z]+,\\s*[A-Z]|"
     u"[A-Z][a-z]+\\s+et\\s+al\\.)|et\\s+al\\.,\\s*(?:19|20)\\d\\d")
 _ABS_PARTICLE = re.compile(u"^[をにがはでとへものやば]")
+# 目次行(「……著者…… 123」型) 与 公告/规程页(応募規程・執筆要領・入会案内) —— 都不是摘要
+_ABS_TOC_FORM = re.compile(u"[…‥]{2,}|^「[^」]{4,}」|[\\.\u3002]\\s*\\d{1,4}\\s*[-–]\\s*\\d{1,4}\\s*$")
+_ABS_FORM_NOTICE = re.compile(u"応募規程|執筆要領|投稿規程|投稿規定|入会|年会費|賛助会員|編集後記|"
+                              u"事務局|お知らせ|ご案内|募集要項")
 _ABS_TALK_NO = re.compile(u"^\\d{1,2}[a-zA-Z]{1,3}\\d?\\s*[-–—]\\s*\\d|^[A-Z]\\d{1,2}[-–]")
 _ABS_SOCIETY = re.compile(u"学会$|協会$|The .*Society|Japan Society")
 _ABS_DOC_TAG = re.compile(u"^(?:論\\s*文|報\\s*文|研\\s*究|記\\s*事|総\\s*説|展\\s*望|資\\s*料|抄\\s*録|"
@@ -280,6 +284,14 @@ def abstract_gate(j0, y, value, title_text=None, label=False, title_en_text=None
     head = v[:60]
     if _ABS_BOILER.match(head) or _ABS_NOTE_FORM.search(head) or _ABS_REF_LIKE.match(v.lstrip()[:60]):
         return False, "记事/文献表形态"
+    # (2026-12-09 T-20261209-ABS-VALUE) 无标签回填的质量闸: 目次行/文献条目/公告规程/LaTeX 碎片
+    # 都会被「块内首个日文长行」误当摘要(03283 目次、03285 文献、03238 応募規程、01702 公式实证)。
+    if _ABS_TOC_FORM.search(head) or _ABS_FORM_NOTICE.search(head):
+        return False, "目次/公告形态"
+    if v.count("$") >= 4 and len(re.findall(r"\\\\[a-zA-Z]+", v)) >= 3:
+        return False, "公式碎片"
+    if not label and len(v) < 60 and not re.search(u"[。．.!?]", v):
+        return False, "无句末(不足一句)"
     # (2026-12-02) 「以助词起句」这条已撤: 日文平假名词首与助词不可机械区分
     # ("がんは特有の代謝…" 被当成 "が" 起句, 9_1 真摘要被误清), 只保留下面更强的证据。
     if not label and _ABS_SECTION_TAG.match(v) and not _ABS_STRUCT_TAG.match(v):
@@ -299,6 +311,28 @@ def abstract_gate(j0, y, value, title_text=None, label=False, title_en_text=None
                 return True, "摘要标签(上方)"
     tfold = re.sub(u"[\\s\u3000]", "", str(title_text or "")).lower()
     tefold = re.sub(u"[\\s\u3000]", "", str(title_en_text or "")).lower()
+    # (2026-12-09 T-20261209-ABS-VALUE) 距离外的正文节头也算证据: 双栏/跨页合并后, 摘要候选可能
+    # 落在「はじめに」下方很远的地方(09084 'っているが、縦のストライプ…'、04889 '向が順次…' 实证)。
+    # 上方(任意距离)已有正文节头、且下方没有第二处正文节头 → 属正文, 不是摘要。
+    for b in blocks:
+        if b["box"][1] >= y - 2 or b.get("type") != "Section-header":
+            continue
+        ot = (b.get("main_text") or "").split("\n")[0].strip()
+        if not ot or len(ot) >= 40 or not _ABS_BODY_HEAD.match(ot) \
+                or _ABS_DOC_TAG.match(ot) or _ABS_TALK_NO.match(ot) or _ABS_SOCIETY.search(ot):
+            continue
+        f = re.sub(u"[\\s\u3000]", "", ot).lower()
+        if tfold and len(tfold) >= 6 and (f[:10] in tfold or tfold[:10] in f):
+            continue
+        if tefold and len(tefold) >= 6 and (f[:10] in tefold or tefold[:10] in f):
+            continue
+        below_body = any(o["box"][1] > y + 2 and o.get("type") == "Section-header"
+                         and _ABS_BODY_HEAD.match((o.get("main_text") or "").strip())
+                         and len((o.get("main_text") or "").strip()) < 40
+                         and not _ABS_DOC_TAG.match((o.get("main_text") or "").strip())
+                         for o in blocks)
+        if not below_body:
+            return False, "段中(上方有正文节头「%s」)" % ot[:16]
     for b in blocks:
         if b["box"][1] >= y - 2:
             continue
@@ -353,19 +387,21 @@ def _collect_jp_headingless(pdata, pages, title_block, rejects=None, doc_dir=Non
     # 若首页已有英文摘要头(ABS_HEAD_EN)或 Keywords, 则该文为英文摘要文献, 无头日文摘要
     # 候选块必须位于 keywords_y 上方(52_230725 实证: 英文摘要+Keywords 之后才是日文正文, 不应误判)。
     kw_y = None
-    en_abs_present = False
+    en_abs_y = None
     for u in sorted(j0["unified"], key=lambda x: x["box"][1]):
         t = (u["main_text"] or "").strip()
         if u["type"] == "Section-header" and ABS_HEAD_EN.match(t):
-            en_abs_present = True
+            if en_abs_y is None:
+                en_abs_y = u["box"][1]
         for ln in (u["main_text"] or "").split("\n"):
             if KW_LINE.match(ln.strip()):
                 if kw_y is None or u["box"][1] < kw_y:
                     kw_y = u["box"][1]
-    # 首页已有英文摘要头 → 该文以英文摘要为主, 不强行造日文无头摘要
-    if en_abs_present:
-        return None, [], None
-    # 首页正文流块候选(按 y 升序): Text 型, 位于标题区下方、Keywords 行上方
+    # (2026-12-09 T-20261209-ABS-VALUE) 旧逻辑「首页有英文 Abstract 头即放弃日文无头摘要」把双语文献
+    # 的 abstract 直接留空 —— 42 篇摘要值错里 16 篇属于此类。日文期刊的和文要旨恒在英文 Abstract
+    # **之上**(00028/00109/01096 实证)，故改为几何上界: 候选块顶边必须高于英文摘要头/Keywords 行。
+    lim_y = en_abs_y if en_abs_y is not None else kw_y
+    # 首页正文流块候选(按 y 升序): Text 型, 位于标题区下方、上界(英文摘要头/Keywords)上方
     cands = []
     for u in sorted(j0["unified"], key=lambda x: x["box"][1]):
         if u.get("cross_page", {}).get("role"):
@@ -374,33 +410,60 @@ def _collect_jp_headingless(pdata, pages, title_block, rejects=None, doc_dir=Non
             continue
         if u["box"][1] < title_bottom - 4:
             continue
-        if kw_y is not None and u["box"][1] >= kw_y:
+        if lim_y is not None and u["box"][1] >= lim_y:
             continue
         cands.append(u)
-    # 逐块找首个「日文长段」: 跳过作者行(含上标 marker)、机构行、关键词行
+    # 逐块找首个「日文长段」: 块首常是作者行/机构行/邮箱行(与摘要同块, 00028/01433 实证),
+    # 旧逻辑见块首是作者行就整块跳过 → 摘要漏收。改为**逐行**跳到首个日文正文长行。
+    #
+    # (2026-12-09 T-20261209-ABS-VALUE) 但「块内某行是日文长行」不等于摘要: 没有标签时, 双栏
+    # 合并后的块常以正文半句开头(00166 'が行われた。その結果…'、00790 'い電子制御系…'、
+    # 00821 '以降12月にかけて…' 实证)。故要求**结构起点**: 该行是块首, 或其上方各行全是
+    # 署名/机构/邮箱/上标 marker 这类 front-matter 行; 且该行不以助词/活用尾起句。
+    def _front_line(s, first=False):
+        if not s:
+            return False
+        if _AUTHOR_ROW.search(s) or SUP_LATEX.search(s) or re.match(r"^\$\s*\^", s) \
+                or MARKER_LINE.match(s):
+            return True
+        if is_address_line(s) or is_contact_line(s):
+            return True
+        if looks_like_author_line(s):
+            return True
+        if KW_LINE.match(s) or JP_KW_HEAD.match(s) or JP_ABS_INLINE.match(s):
+            return True
+        if re.match(u"^[\\*＊†‡§¶\\d,，\\s\\^\\{\\}]+$", s):
+            return True
+        # 块首行常是题名(含英题, 00857 实证): 无句末标点且不太长即视为题名/栏目行
+        if first and len(s) < 150 and not re.search(u"[。．]\\s*$", s):
+            return True
+        return False
+
     for u in cands:
-        t = (u["main_text"] or "").strip()
-        if not t:
+        rows = [ln.strip() for ln in (u["main_text"] or "").split("\n") if ln.strip()]
+        if not rows:
             continue
-        first = t.split("\n")[0].strip()
-        # 跳过关键词/节头/文献区头
-        if KW_LINE.match(first) or JP_ABS_INLINE.match(first) or JP_KW_HEAD.match(first):
+        start = None
+        for i, s in enumerate(rows):
+            if KW_LINE.match(s) or JP_ABS_INLINE.match(s) or JP_KW_HEAD.match(s):
+                break
+            if regress.REF_HEAD.search(s):
+                break
+            if _front_line(s, i == 0):
+                continue          # 题名/署名/机构/邮箱/上标行不是摘要正文
+            if _japanese_ratio(s) > 0.25 and len(_fold(s)) >= 40 \
+               and not _ABS_PARTICLE.match(s):
+                start = i
+                break
+        if start is None:
             continue
-        if regress.REF_HEAD.search(first):
+        # 结构起点闸: 块首, 或上方全是题名/署名/机构行
+        if start > 0 and not all(_front_line(s, i == 0) for i, s in enumerate(rows[:start])):
             continue
-        # 跳过作者行(罗马锚/上标 marker/纯人名)与机构行
-        if _AUTHOR_ROW.search(first):
-            continue
-        if re.match(r"^\$\s*\^", first) or MARKER_LINE.match(first):
-            continue
-        # 日文比例高且长度达标 → 判为摘要首段
-        if _japanese_ratio(first) > 0.15 and len(_fold(first)) >= 40:
+        if _japanese_ratio(rows[start]) > 0.15 and len(_fold(rows[start])) >= 40:
             # 从该行起收集, 至该块末尾(同块后续行), 停于 Keywords
             lines = []
-            for ln in t.split("\n"):
-                s = ln.strip()
-                if not s:
-                    continue
+            for s in rows[start:]:
                 if KW_LINE.match(s) or JP_ABS_INLINE.match(s):
                     break
                 lines.append(s)

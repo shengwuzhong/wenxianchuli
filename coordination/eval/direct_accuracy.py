@@ -140,6 +140,9 @@ def same(cls, gold, pred):
                     out.add((ys[0] if ys else "", "", ""))
             return out
         gk, pk = keys(gold), list(keys(pred))
+        # 2026-12-09: 键集来自 set, 迭代序随 PYTHONHASHSEED 变 → 贪心匹配结果会 ±1 抖动。
+        # 排序固定后同一份数据重复评测结果一致(实测 101↔100)。
+        pk.sort()
         if not gk:
             return False
         used = set()
