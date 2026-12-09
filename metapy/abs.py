@@ -58,7 +58,8 @@ def _en_language_guard(txt):
     return "\n".join(keep).strip()
 
 
-def _collect_abstract(pdata, pages, head_u, max_pages=3, skip_fold=None, stop_on_ja=False):
+def _collect_abstract(pdata, pages, head_u, max_pages=3, skip_fold=None, stop_on_ja=False,
+                      skip_head_n=0):
     """从头块之下收集摘要正文(跨页续接, 遇 Keywords 行/新节头/文献区 即止)。
     跨栏块按行取: 若块首在头上方, 只取 ABSTRACT_START 之后的行(13625974 作者行同块形态)。
     skip_fold: 折叠全等的节头视为英文题名的尾页复写(1892171/1632041 形态), 跳过不停。
@@ -78,6 +79,11 @@ def _collect_abstract(pdata, pages, head_u, max_pages=3, skip_fold=None, stop_on
             if u["type"] == "Section-header" and u["uid"] != head_u["uid"] \
                     and u["box"][1] >= head_u["box"][3] - 2 \
                     and not (skip_fold and _fold((u["main_text"] or "").split("\n")[0]) == skip_fold):
+                # 尾页和文要旨的头下面常复写一次题名(日文题名或英文题名, 01568 实证):
+                # 还没收到任何正文行时, 允许跳过有限个节头(视为题名复写), 不当作终止界。
+                if skip_head_n > 0 and not out_lines:
+                    skip_head_n -= 1
+                    continue
                 return "\n".join(out_lines).strip(), uids   # 区内新节头=界(先判停, 其行不入摘要)
             # (2026-11-12 T-20261112-WB-EN-ABS) 文献区头终止须限定在摘要头下方: 尾页「参考文献」
             # 常位于 Abstract 头之上(40_10569 u6_3 在 u6_5 Abstract 上方), 旧判断无位置条件,
@@ -494,6 +500,31 @@ def _collect_jp_headingless(pdata, pages, title_block, rejects=None, doc_dir=Non
     return None, [], None
 
 
+_ABS_TAIL_MAX = 1200
+
+
+def _looks_like_abstract_text(s, max_len=_ABS_TAIL_MAX):
+    """尾页候选的「像摘要」闸: 句数、起句形态、非公告/目次/挨拶/署名行。
+    2026-12-09 实证的一批误收: 本文整段(01_文藝言語研究)、挨拶(05142)、公募要領(07714)、
+    表の脚注(03365)、署名行(12_1_)、指導案(07253)。"""
+    t = (s or "").strip()
+    if not (80 <= len(_fold(t)) <= max_len):
+        return False
+    if re.match(u"^[・･*＊○◯\\-–—\\d]", t):
+        return False
+    lines = [x.strip() for x in t.split("\n") if x.strip()]
+    first = lines[0] if lines else ""
+    # 首行是署名(如「田园 俊昭」)时看第二行, 别把有署名的真摘要挡掉(01568 实证)
+    if len(lines) > 1 and len(first) < 40 and u"。" not in first and u"．" not in first:
+        first = lines[1]
+    if len(first) < 40 and u"。" not in first and u"．" not in first:
+        return False        # 首行太短且无句末 → 多半是署名行/标题/条目
+    head = t[:120]
+    if re.search(u"は\\s*じ\\s*め\\s*に|目\\s*次|ご\\s*挨\\s*拶|募\\s*集|応\\s*募|執筆要領|投稿規程", head):
+        return False
+    return (t.count(u"。") + t.count(u"．")) >= 2
+
+
 def abstract_doc(doc, out_root):
     """单篇③: 韩英双摘要定位(首页优先, 英文摘要缺则检索尾页文献区后残余区域——regress
     ref_region 遇 Abstract 截断已证明此形态存在)。尾页英文 matter 顺带供给 title_en 兜底与
@@ -545,6 +576,8 @@ def abstract_doc(doc, out_root):
                 "source": "regex", "uid_head": u and u["uid"]}
 
     res = {}
+    # 题名块(尾页和文要旨/无头摘要共用; 无头路径里才会被赋值, 先给 None 防 UnboundLocal)
+    title_block = None
     # —— 摘要(2026-11-11 扩展日文; 2026-11-12 T-20261112-WB-ABS 补内联/无头): ——
     # 日文「要旨/概要/抄録/要約」与韩文 요약 同归 abstract 字段。三级查找:
     #   ① 独立头(要旨 独行) ② 内联头(要旨：…) ③ 无头首段(序言式摘要)。
@@ -672,6 +705,59 @@ def abstract_doc(doc, out_root):
                     }
             else:
                 res["abstract"] = {"value": None, "confidence": _conf(None, [])}
+    # —— 尾页/他页和文要旨(2026-12-09 T-20261209-ABS-TAIL) ——
+    # 日文期刊常把和文要旨放在正文之后: ①「要旨」独立块(01291 尾页 Section-header)、
+    # ②「要 旨」页眉(01568)、③「摘 要」节(00600)、④尾页重复日文题名 + 作者 + 要旨(00198)。
+    # 首页抽取为空时才倒序检索, 否则不动(首页摘要恒优先)。
+    if not ((res.get("abstract") or {}).get("value") or "").strip() and len(pages) > 1:
+        tfold_t = _fold((title_block or {}).get("main_text") or "") if title_block else ""
+        if not tfold_t:
+            # 首页没有英题/日文摘要头时 title_block 可能是 None: 用 metadata 里的题名做
+            # 「尾页复写题名」与「跳过复写题名」的锚(01568 实证)。
+            try:
+                _mt = json.load(io.open(os.path.join(doc_dir, "metadata.json"), encoding="utf-8"))
+                _tv = _mt.get("title")
+                tfold_t = _fold(_tv.get("value") if isinstance(_tv, dict) else _tv)
+            except (OSError, ValueError):
+                tfold_t = ""
+        h_tail = None
+        for p in list(reversed(pages[1:])):
+            for u in pdata[p]["unified"]:
+                t = (u.get("main_text") or "").strip()
+                if not t:
+                    continue
+                first = t.split("\n")[0].strip()
+                # 摘要标签行不跳过 cross_page 块: 尾页「要 旨」常被标成跨页页眉(01568 实证)
+                if JP_ABS_HEAD.match(first) \
+                        or JP_ABS_HEAD.match(re.sub(u"^\\d{1,2}[\\.．]?\\s+", "", first)):
+                    h_tail = u
+                    break
+                if u.get("cross_page", {}).get("role"):
+                    continue
+                # 尾页复写日文题名(= 和文要旨的标题行), 只认 Section-header
+                if tfold_t and len(tfold_t) >= 8 and u["type"] == "Section-header" \
+                        and _fold(first) == tfold_t:
+                    h_tail = u
+                    break
+            if h_tail is not None:
+                break
+        if h_tail is not None:
+            txt, uids = _collect_abstract(pdata, pages, h_tail, max_pages=2,
+                                          skip_fold=tfold_t or None, skip_head_n=1)
+            tv = (txt or "").strip()
+            # 位置闸: 和文要旨只在文末(最后 4 页)或「复写题名」形态; 否则页中某节叫「要旨」
+            # 也会被当摘要(01_文藝言語研究 实证: 抓到整段本文)。
+            _tailpos = h_tail["page"] - 1 >= max(0, len(pages) - 4)
+            _istitle = bool(tfold_t) and len(tfold_t) >= 8 and _fold(
+                (h_tail.get("main_text") or "").split("\n")[0]) == tfold_t
+            if 60 <= len(_fold(tv)) <= _ABS_TAIL_MAX \
+                    and _japanese_ratio(tv) > 0.25 and _ABS_FORM_NOTICE.search(tv[:60]) is None \
+                    and _looks_like_abstract_text(tv, _ABS_TAIL_MAX) \
+                    and (_tailpos or _istitle):
+                res["abstract"] = {"value": tv, "page": h_tail["page"], "box": h_tail["box"],
+                                   "confidence": {"level": "mid",
+                                                  "basis": "尾页和文要旨(正文之后/题名复写)",
+                                                  "source": "regex", "uid_head": h_tail["uid"]}}
     # —— 英摘要: 首页 → 全文档倒序检索(英文摘要可能位于文末参考文献区之后/之内——
     #    regress ref_region 遇 Abstract 截断已证明此形态; 1892171 '< ABSTRACT >' 在文献区尾) ——
     h_en = _find_head(ABS_HEAD_EN, [0])
