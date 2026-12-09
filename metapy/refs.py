@@ -1361,6 +1361,16 @@ def selftest():
     return n_ok == len(SELFTEST) + 9
 
 
+_ENTRY_NUM = re.compile(u"^\\s*(?:[\\[［(（]\\s*\\d{1,3}\\s*[\\]］)）]|\\d{1,3}\\s*[)）.．、])\\s*")
+
+
+def _strip_entry_num(s):
+    """剥条目编号前缀（'1) ' / '[2] ' / '3. '）。旧实现把编号留在首作者里：
+    '2) 日本分析化学会北海道支部編' → 首作者 key 变成 '2日本分析化学会北海道支'，
+    与 gold 的 '日本分析化学会北海道支部' 对不上（00032/00539 实证，全库 63 篇 301 条）。"""
+    return _ENTRY_NUM.sub("", (s or "")).strip()
+
+
 def _split_authors(auth, corp=False, latcorp=False):
     """L2 作者切分(韩语特性): ·/․ 与逗号分层, 空白只在无分隔符时用; 英文 首字母+姓 配对
     ("Y. Kwak" 不拆); and/& 连接拆分; 机构/出版社段不入作者(多段时, 人名锚 김철수(…) 除外);
@@ -1368,7 +1378,7 @@ def _split_authors(auth, corp=False, latcorp=False):
     括号内罗马拼音是作者名硬锚, 保留。"""
     if not auth:
         return []
-    a = _norm_ws(auth).strip().strip(",․·. ")
+    a = _strip_entry_num(_norm_ws(auth).strip().strip(",․·. "))
     a = re.sub(u"\\s+(편|편집)$", "", a).strip()   # A1: 编辑后缀 '편(编)' 非作者(춘천공립보통학교 편 实证)
     if not a:
         return []
@@ -1459,7 +1469,7 @@ def _split_authors(auth, corp=False, latcorp=False):
         if comma_mode and len(merged) > 1 and org.search(p) and not re.search(u"[가-힣]{2,4}\\(", p):
             continue   # 机构剔除只留英文逗号路径(出版社段); ·路径多机构清单不剔除(A2)
         out.append(p)
-    return out
+    return [_strip_entry_num(x) for x in out if _strip_entry_num(x)]
 
 def _head_tail(s, n=12):
     """片段截取: 首尾各 n 字, 中间省略(够对比即可)。"""
