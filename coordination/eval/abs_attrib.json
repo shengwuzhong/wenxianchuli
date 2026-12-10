@@ -1,15 +1,41 @@
 {
  "agg": {
-  "abstract_en|gold_p0": 16,
-  "abstract_en|gold_tail": 6,
+  "abstract_en|gold_p0": 12,
+  "abstract_en|gold_tail": 1,
   "abstract|gold_notfound": 3,
-  "abstract|gold_p0": 17
+  "abstract|gold_p0": 15,
+  "abstract|gold_tail": 1
  },
  "counts": {
+  "A 尾部截断": 1,
   "B 多尾": 1,
-  "E 完全不符": 41
+  "E 完全不符": 30
  },
  "rows": [
+  {
+   "cls": "A 尾部截断",
+   "cp": 86,
+   "cs": 0,
+   "doc": "00600_cha1953_2004_97_2004_97_1",
+   "gfull": false,
+   "ghead": "窒素施肥量と茶葉の蒸熱条件を変えて製造した荒茶を60℃，90℃蒸留水で1煎目，2煎目，3煎目と浸出させ，その浸出率を解析し，窒素施肥量や蒸熱",
+   "glen": 331,
+   "gpages": [
+    6
+   ],
+   "gtail": "液温度や蒸熱条件が強く影響しているが窒素施肥量の多少の影響は、遊離アミノ酸に比べ少ないと結論される。",
+   "mid_gold": "窒素施肥量浸出液温度蒸し度と関係なく荒茶中からの遊離アミノ酸の浸出率は1煎目がタンニンの浸出率は2煎目が最も高かった遊離",
+   "mid_pred": "以上のことから荒茶浸出液中の遊離アミノ酸浸出率は蒸熱条件や浸出液温度だけでなく窒素施肥量の多少も強く影響していると結論さ",
+   "phead": "窒素施肥量と茶葉の蒸熱条件を変えて製造した荒茶を60℃，90℃蒸留水で1煎目，2煎目，3煎目と浸出させ，その浸出率を解析し，窒素施肥量や蒸熱",
+   "plen": 1046,
+   "ppages": [
+    6
+   ],
+   "ptail": "少するに伴い高くなったものの，強蒸では全区とも窒素施肥量の多少や生葉形質に関係なく同じ割合であった。",
+   "ratio": 3.16,
+   "src": "abstract",
+   "zone": "A"
+  },
   {
    "cls": "B 多尾",
    "cp": 136,
@@ -108,49 +134,48 @@
   },
   {
    "cls": "E 完全不符",
-   "cp": 13,
-   "cs": 1,
+   "cp": 0,
+   "cs": 0,
    "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
    "gfull": false,
    "ghead": "CeRu2Si2は近藤温度 1 K ~ 20 K、電子比熱係数 ～350 mJ/mol K の異型的な重い電子系化合物として知られている。こ",
    "glen": 199,
    "gpages": [],
    "gtail": "i2の電子構造は Ce 4f 電子を遍歴電子として取り扱った LDA 計算[3]で大枠は再現される。",
-   "mid_gold": "1k~20k電子比熱係数~350mjmolkの異型的な重い電子系化合物として知られているこれまで我々は軟x線角度分解光電",
-   "mid_pred": "$1mathrm~k$~20k電子比熱係数$ysim350mathrm~mjmolk$の異型的な重い電子系化合物として知",
-   "phead": "CeRu_{2}Si_{2}は近藤温度 $1\\mathrm{~K}$ ~ 20 K、電子比熱係数 $y \\sim 350\\mathrm{~m",
-   "plen": 1034,
+   "mid_gold": "ceru2si2は近藤温度1k~20k電子比熱係数~350mjmolkの異型的な重い電子系化合物として知られているこれま",
+   "mid_pred": "mathrmcerhin5は常圧下ではmathrmtmathrmn=38mathrmkで反強磁性を示しmathsfpma",
+   "phead": "\\mathrm{CeRhIn}_{5} は常圧下では  \\mathrm{T}_{\\mathrm{N}} = 3.8\\mathrm{K} で反",
+   "plen": 493,
    "ppages": [
     0
    ],
-   "ptail": "較することでCeRu_{2}Si_{2}の4f電子がどのようにバンド形成に寄与しているかを議論する。",
-   "ratio": 5.2,
+   "ptail": "、  \\mathrm{CeRhIn}_{5} の4電子をより局在的に扱ったLSDA計算によるバンド分",
+   "ratio": 2.48,
    "src": "abstract",
    "zone": "A"
   },
   {
    "cls": "E 完全不符",
    "cp": 0,
-   "cs": 0,
-   "doc": "00049_jsoft_28_6_28_952",
+   "cs": 1,
+   "doc": "00084_jsis_2010_611_2010_611_157",
    "gfull": true,
-   "ghead": "遠隔地を なぐ l i は近年急速に普及して るが 従来 対面型 授業形態と異なり 講師が受講者の状態を把握するのが容易ではない．受講者が講",
-   "glen": 339,
+   "ghead": "自由化が保険研究に与えた影響について，保険関連の学会の動向を分析することによって考察する。保険研究を取り巻く大きな流れを経済学の動向として把",
+   "glen": 212,
    "gpages": [
     0
    ],
-   "gtail": "量で分類器を学習させ，異なるタスクの間の判別精度を評価した結果，高い推定精度が得られることが示された",
-   "mid_gold": "遠隔地をなぐliは近年急速に普及してるが従来対面型授業形態と異なり講師が受講者の状態を把握するのが容易ではない受講者が講",
-   "mid_pred": "tarotezukayukiseinoryoheifurutaniandtetsujisatohinonlineeduc",
-   "phead": "Taro TEZUKA, Yuki SEINO, Ryohei FURUTANI and Tetsuji SATOH In online e",
-   "plen": 635,
+   "gtail": "源的には，投機をどう捉えるかという今後の研究の方向性を問う問題を自由化が突き付けていると結論付ける。",
+   "mid_gold": "自由化が保険研究に与えた影響について保険関連の学会の動向を分析することによって考察する保険研究を取り巻く大きな流れを経済",
+   "mid_pred": "イナンス論とは異なる次元でのリスク重視ではあるが自然科学を駆使した分析をリスクの次元にするための計量化や分析を政策提言に",
+   "phead": "イナンス論とは異なる次元でのリスク重視ではあるが，自然科学を駆使した分析をリスクの次元にするための計量化や，分析を政策提言に結びつけるための",
+   "plen": 245,
    "ppages": [
-    0,
-    10
+    9
    ],
-   "ptail": "cation of tasks that the subjects are involved in.",
-   "ratio": 1.87,
-   "src": "abstract_en",
+   "ptail": "よるファイナンス論的アプローチによるものが多く，この点において先に見た日本金融学会の場合と類似する。",
+   "ratio": 1.16,
+   "src": "abstract",
    "zone": "A"
   },
   {
@@ -175,54 +200,6 @@
    "ptail": "ている。作成の過程においては、11 の下位項目中、9 つの項目で日本語の言語特異的な修正が行われた。",
    "ratio": 3.42,
    "src": "abstract",
-   "zone": "A"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
-   "doc": "00182_vconf_2022_0_2022_108",
-   "gfull": true,
-   "ghead": "ジュニアドクター育成塾の一環で、中学1年生とともに研究として、伝統的工芸品のメタバース開発を行なった。中学生は保護者協力の元、福井県の伝統的",
-   "glen": 279,
-   "gpages": [
-    0
-   ],
-   "gtail": "だったと評価する。最後に中学生にとって開発中でつまずきやすい点はどういったことかについて考察をする。",
-   "mid_gold": "ジュニアドクター育成塾の一環で中学1年生とともに研究として伝統的工芸品のメタバース開発を行なった中学生は保護者協力の元福",
-   "mid_pred": "本研究ではどういった流れで中学生と研究をしていったのかスケジュールについてtable1に示す",
-   "phead": "本研究ではどういった流れで中学生と研究をしていったのかスケジュールについて Table 1 に示す。",
-   "plen": 46,
-   "ppages": [
-    0
-   ],
-   "ptail": "本研究ではどういった流れで中学生と研究をしていったのかスケジュールについて Table 1 に示す。",
-   "ratio": 0.16,
-   "src": "abstract",
-   "zone": "A"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
-   "doc": "00198_jhej_70_2_70_68",
-   "gfull": true,
-   "ghead": "我々は黒米及び黒米加工品の3種のラジカル捕捉活性（DPPH〈2,2-diphenyl-1-picrylhydrazyl〉）ラジカル捕捉活性，",
-   "glen": 392,
-   "gpages": [
-    9
-   ],
-   "gtail": "捕捉活性についてはDPPHラジカル捕捉活性とスーパーオキシドラジカル捕捉活性間にのみ相関が見られた。",
-   "mid_gold": "我々は黒米及び黒米加工品の3種のラジカル捕捉活性dpph22diphenyl1picrylhydrazylラジカル捕捉活",
-   "mid_pred": "weanalyzedthefollowingthreekindsofradicalscavengingactivitie",
-   "phead": "We analyzed the following three kinds of radical scavenging activities",
-   "plen": 1058,
-   "ppages": [
-    0
-   ],
-   "ptail": "tivity and superoxide radical scavenging activity.",
-   "ratio": 2.7,
-   "src": "abstract_en",
    "zone": "A"
   },
   {
@@ -373,30 +350,6 @@
    "cls": "E 完全不符",
    "cp": 0,
    "cs": 0,
-   "doc": "00600_cha1953_2004_97_2004_97_1",
-   "gfull": false,
-   "ghead": "窒素施肥量と茶葉の蒸熱条件を変えて製造した荒茶を60℃，90℃蒸留水で1煎目，2煎目，3煎目と浸出させ，その浸出率を解析し，窒素施肥量や蒸熱",
-   "glen": 331,
-   "gpages": [
-    6
-   ],
-   "gtail": "液温度や蒸熱条件が強く影響しているが窒素施肥量の多少の影響は、遊離アミノ酸に比べ少ないと結論される。",
-   "mid_gold": "窒素施肥量と茶葉の蒸熱条件を変えて製造した荒茶を60°c90°c蒸留水で1煎目2煎目3煎目と浸出させその浸出率を解析し窒",
-   "mid_pred": "nagasakiprefagriculturalandforestryexperimentstationhigashis",
-   "phead": "Nagasaki pref Agricultural and Forestry Experiment Station Higashisono",
-   "plen": 1508,
-   "ppages": [
-    0
-   ],
-   "ptail": "inary steamed preparations were tested. A tendency",
-   "ratio": 4.56,
-   "src": "abstract_en",
-   "zone": "A"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
    "doc": "00612_aijjse_68B_0_68B_207",
    "gfull": true,
    "ghead": "鉄筋コンクリートシェルは、 鉄筋とコンクリートから構成されている複合材料としての複雑さを考慮すると、 実験および数値解析に基づく耐力評価に対",
@@ -517,30 +470,6 @@
    "cls": "E 完全不符",
    "cp": 0,
    "cs": 0,
-   "doc": "00891_johokanri_54_12_54_12_788",
-   "gfull": true,
-   "ghead": "東日本大震災以降に体験したさまざまな復旧・復興活動を回顧するとともに，その活動を 4 つに類型化する。この類型化によりそれらの活動は，対内的",
-   "glen": 285,
-   "gpages": [
-    0
-   ],
-   "gtail": "の新たな図書館連携活動は，この大震災からの復旧・復興に際して，これからも大いに必要とされるであろう。",
-   "mid_gold": "東日本大震災以降に体験したさまざまな復旧復興活動を回顧するとともにその活動を4つに類型化するこの類型化によりそれらの活動",
-   "mid_pred": "情報管理5412788796doi101241johokanri54788httpdxdoiorg101241johok",
-   "phead": "情報管理 54(12), 788-796, doi: 10.1241/johokanri.54.788 (http://dx.doi.org",
-   "plen": 73,
-   "ppages": [
-    0
-   ],
-   "ptail": " (http://dx.doi.org/10.1241/johokanri.54.788) 著者抄録",
-   "ratio": 0.26,
-   "src": "abstract_en",
-   "zone": "A"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
    "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
    "gfull": true,
    "ghead": "期間1日当たりの経済価値を算出する方法を開発した研究について紹介する。",
@@ -559,54 +488,6 @@
    "ptail": "国立研究開発法人 農業・食品産業技術総合研究機構 畜産研究部門 乳牛精密管理研究領域 領域長",
    "ratio": 1.21,
    "src": "abstract",
-   "zone": "B"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
-   "doc": "01096_johokanri_45_9_45_9_613",
-   "gfull": true,
-   "ghead": "Webベースの学術出版チャネルが拡大する中で，利用者を最適な情報資源へ誘導することは電子図書館に求められる機能になりつつある。本稿では，柔軟",
-   "glen": 272,
-   "gpages": [
-    0
-   ],
-   "gtail": "nURLについても仕様とNISO Committee AXにおける標準化の現状などを含めて紹介する。",
-   "mid_gold": "webベースの学術出版チャネルが拡大する中で利用者を最適な情報資源へ誘導することは電子図書館に求められる機能になりつつあ",
-   "mid_pred": "authorabstractthisarticlehighlightssfxandopenurlstandardsfxi",
-   "phead": "Author Abstract: This article highlights S・F・X and OpenURL standard. S",
-   "plen": 575,
-   "ppages": [
-    0
-   ],
-   "ptail": "at US National Information Standards Organization.",
-   "ratio": 2.11,
-   "src": "abstract_en",
-   "zone": "B"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
-   "doc": "01150_stijournal_20_1_20_65",
-   "gfull": true,
-   "ghead": "観光計画を立案する際には, 観光スポットの公式サイトやSNSの写真からイメージをふくらませることが多い. 本研究では, 即時性と多様性の点で",
-   "glen": 374,
-   "gpages": [
-    0
-   ],
-   "gtail": "真を抽出できることを示す. また, 観光地間の類似度を計算可能な特徴ベクトルを構築できることを示す.",
-   "mid_gold": "観光計画を立案する際には観光スポットの公式サイトやsnsの写真からイメージをふくらませることが多い本研究では即時性と多様",
-   "mid_pred": "abstractwhenplanninganitineraryyouoftengetanideafromtheoffic",
-   "phead": "【Abstract】When planning an itinerary, you often get an idea from the o",
-   "plen": 950,
-   "ppages": [
-    0
-   ],
-   "ptail": "s】SNS, feature vector, noise, representative photo",
-   "ratio": 2.54,
-   "src": "abstract_en",
    "zone": "B"
   },
   {
@@ -654,54 +535,6 @@
    ],
    "ptail": " experiments to assure a usability of this method.",
    "ratio": 2.52,
-   "src": "abstract_en",
-   "zone": "A"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 5,
-   "cs": 0,
-   "doc": "01290_jssst_27_1_27_1_1_37",
-   "gfull": true,
-   "ghead": "本論文では，弾性体で作られた透明なタンジプルオブジェクトに対する，「押す，摘む，引っ張る，揉む」といった接触を伴うインタラクションを実現可能",
-   "glen": 220,
-   "gpages": [
-    0
-   ],
-   "gtail": "きる。本システムで用いる光弾性を用いた弾性体の認識は，視覚的に邪魔になるマーカ等を一切必要としない。",
-   "mid_gold": "弾性体で作られた透明なタンジプルオブジェクトに対する押す摘む引っ張る揉むといった接触を伴うインタラクションを実現可能なテ",
-   "mid_pred": "本システムの偏光と光弾性を用いた弾性体の認識技術について述べまたプロトタイプシステムの実装について述べるさらにアプリケー",
-   "phead": "本論文では，本システムの偏光と光弾性を用いた弾性体の認識技術について述べ，またプロトタイプシステムの実装について述べる．さらに，アプリケーシ",
-   "plen": 873,
-   "ppages": [
-    0
-   ],
-   "ptail": "orce-sensitive touchpanel and a paint application.",
-   "ratio": 3.97,
-   "src": "abstract",
-   "zone": "A"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
-   "doc": "01291_swsj_63_1_63_1_29",
-   "gfull": true,
-   "ghead": "熱水の移動・循環の指標であるマンガンと鉄の挙動を明らかにするため、明神海丘カルデラの東部 (H3) と西部 (H2)、伊豆小笠原海溝の H1",
-   "glen": 204,
-   "gpages": [
-    9
-   ],
-   "gtail": "100 nmol L⁻¹ および 2.6 〜 8.0 nmol L⁻¹ と非常に高いことがわかった。",
-   "mid_gold": "熱水の移動循環の指標であるマンガンと鉄の挙動を明らかにするため明神海丘カルデラの東部h3と西部h2伊豆小笠原海溝のh1お",
-   "mid_pred": "inordertoinvestigatethebehaviorofmanganeseandironwhichmaybea",
-   "phead": "In order to investigate the behavior of manganese and iron, which may ",
-   "plen": 931,
-   "ppages": [
-    0
-   ],
-   "ptail": " was changed from hydroxide to oxide, and removed.",
-   "ratio": 4.56,
    "src": "abstract_en",
    "zone": "A"
   },
@@ -758,30 +591,6 @@
    "cls": "E 完全不符",
    "cp": 0,
    "cs": 0,
-   "doc": "01568_jcns_25_5_25_402",
-   "gfull": true,
-   "ghead": "生体内の水分子の自己拡散を画像化する拡散画像には，早期梗塞の検出などに有用な拡散強調像のみではなく，拡散検出磁場のかけ方により，さまざまな情",
-   "glen": 251,
-   "gpages": [
-    8
-   ],
-   "gtail": "能となってきている。また，逆に弱い拡散検出磁場をかけて組織灌流を揺出する手法も最近実用化されている。",
-   "mid_gold": "生体内の水分子の自己拡散を画像化する拡散画像には早期梗塞の検出などに有用な拡散強調像のみではなく拡散検出磁場のかけ方によ",
-   "mid_pred": "diffusionofwaterisbasedontheprinciplethatwatermoleculesshowr",
-   "phead": "Diffusion of water is based on the principle that water molecules show",
-   "plen": 2393,
-   "ppages": [
-    0
-   ],
-   "ptail": "ived November 30, 2015; accepted January 25, 2016)",
-   "ratio": 9.53,
-   "src": "abstract_en",
-   "zone": "A"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
    "doc": "01927_jasmin_2015s_0_2015s_25",
    "gfull": true,
    "ghead": "島根県では、ソフト系 IT 産業の振興を重点施策の一つに掲げている。近年、情報関連産業においても、不確実性がさらに高まる（＝顧客ニーズを的確",
@@ -801,54 +610,6 @@
    "ratio": 4.14,
    "src": "abstract_en",
    "zone": "B"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 0,
-   "doc": "01978_jsppe_39_1_39_39-1-03",
-   "gfull": true,
-   "ghead": "本研究の目的は，中学年のゴール型ゲーム（侵入型）における学習可能な技能の指導内容を検討することであった。特に，通過率及び出現率の分析を通して",
-   "glen": 100,
-   "gpages": [
-    16
-   ],
-   "gtail": "率及び出現率の分析を通して行った。3年生及び4年生の4クラスを対象にゲーム中の児童の動きを分析した。",
-   "mid_gold": "本研究の目的は中学年のゴール型ゲーム侵入型における学習可能な技能の指導内容を検討することであった特に通過率及び出現率の分",
-   "mid_pred": "thepurposeofthisstudywastoexaminetheteachingcontentoflearnab",
-   "phead": "The purpose of this study was to examine the teaching content of learn",
-   "plen": 293,
-   "ppages": [
-    0
-   ],
-   "ptail": "nd fourth grade. The results showed the following:",
-   "ratio": 2.93,
-   "src": "abstract_en",
-   "zone": "B"
-  },
-  {
-   "cls": "E 完全不符",
-   "cp": 0,
-   "cs": 1,
-   "doc": "02115_jieenermix_100_1_100_62",
-   "gfull": true,
-   "ghead": "再生可能エネルギーの固定価格買取制度(FIT) が始まって8年が経過した。地域産材を活用する小中規模の木質バイオマス発電所では地域資源循環の",
-   "glen": 157,
-   "gpages": [
-    0
-   ],
-   "gtail": "部において2015年に運転開始した宿毛バイオマス発電所における燃焼灰の有効活用状況について紹介する。",
-   "mid_gold": "再生可能エネルギーの固定価格買取制度fitが始まって8年が経過した地域産材を活用する小中規模の木質バイオマス発電所では地",
-   "mid_pred": "のリサイクル施設におけるキャパンティが逼迫してくると燃焼灰の処理コストが更に高騰することも考えられる一方で有害物質などが",
-   "phead": "のリサイクル施設におけるキャパンティが逼迫してくると、燃焼灰の処理コストが更に高騰することも考えられる。一方で有害物質などが含まれていないこ",
-   "plen": 139,
-   "ppages": [
-    0
-   ],
-   "ptail": "、路盤材などとして有効活用することで、循環型社会形成の実現や地域産業の発展に資することが可能である。",
-   "ratio": 0.89,
-   "src": "abstract",
-   "zone": "A"
   },
   {
    "cls": "E 完全不符",
@@ -969,7 +730,7 @@
   {
    "cls": "E 完全不符",
    "cp": 0,
-   "cs": 0,
+   "cs": 1,
    "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
    "gfull": true,
    "ghead": "我々は、原子系の応答を同じ原子系に繰り返し入力することにより、スペクトル幅が狭くなる再帰励起分光法の研究を行っている。これは、多段階に接続さ",
@@ -979,14 +740,14 @@
    ],
    "gtail": "答が最大となる周波数を中心として、自然幅に制限されることなく狭くなっていくことを利用したものである。",
    "mid_gold": "我々は原子系の応答を同じ原子系に繰り返し入力することによりスペクトル幅が狭くなる再帰励起分光法の研究を行っているこれは多",
-   "mid_pred": "ところがある工夫をすることによりincomparableである状態間でも変換可能になる場合のあることがjonathanと",
-   "phead": "ところが、ある工夫をすることにより、incomparable である状態間でも変換可能になる場合のあることが、Jonathan と Plen",
-   "plen": 187,
+   "mid_pred": "一方局所的操作と古典通信を用いたエンタングルド状態の変換において減少した分のエンタングルメントを部分的に回収できることが",
+   "phead": "一方、局所的操作と古典通信を用いたエンタングルド状態の変換において、減少した分のエンタングルメントを部分的に回収できることが[2]において示",
+   "plen": 135,
    "ppages": [
     0
    ],
-   "ptail": "け加えた状態をまったく変化させずにそのまま残すことができる。この性質を catalysis と呼ぶ。",
-   "ratio": 1.39,
+   "ptail": "、もう1組のエンタングルド状態を付け加えて変換することにより、エンタングルメントの回収が可能となる。",
+   "ratio": 1.0,
    "src": "abstract",
    "zone": "B"
   },
