@@ -3,7 +3,7 @@
  "ws": "main",
  "frozen_at": "2026-12-08 15:32",
  "frozen_by": "golden add",
- "note": "2026-12-08 干净环境统一重冻",
+ "note": "2026-12-10 LLM 提名补入 QGIS(与 gold 一致) 后同步样本 software",
  "metadata": {
   "doc": "2025_1",
   "generated": "2026-12-08T07:29:49.837086+00:00",
@@ -3422,6 +3422,15 @@
      "rule"
     ],
     "raw": "SPW Ver. 2"
+   },
+   {
+    "kind": "software",
+    "name_model": "QGIS",
+    "locations": [],
+    "annotations": [
+     "llm_verbatim"
+    ],
+    "source": "llm"
    }
   ],
   "datasets": [
