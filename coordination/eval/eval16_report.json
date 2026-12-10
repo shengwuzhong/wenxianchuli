@@ -513,37 +513,37 @@
   },
   {
    "cls": "数据集",
-   "f1": 0.8411214953271027,
-   "fn": 12,
+   "f1": 0.9122807017543859,
+   "fn": 5,
    "fp": 5,
    "fp_unverifiable": 0,
    "n_gold_pos": 57,
-   "n_pred_pos": 50,
-   "ocr_miss": 5,
+   "n_pred_pos": 57,
+   "ocr_miss": 2,
    "p_ci": [
-    0.7864,
-    0.9565
+    0.8106,
+    0.9619
    ],
-   "partial": 1,
-   "precision": 0.9,
+   "partial": 0,
+   "precision": 0.9122807017543859,
    "r_ci": [
-    0.6671,
-    0.8753
+    0.8106,
+    0.9619
    ],
    "r_fn": 46,
-   "r_fp": 65,
-   "r_tp": 33,
-   "recall": 0.7894736842105263,
+   "r_fp": 82,
+   "r_tp": 43,
+   "recall": 0.9122807017543859,
    "relaxed": {
-    "f1": 0.37288135593220334,
-    "precision": 0.336734693877551,
-    "recall": 0.4177215189873418
+    "f1": 0.4018691588785047,
+    "precision": 0.344,
+    "recall": 0.48314606741573035
    },
-   "rule_miss": 6,
-   "tp": 45,
-   "value_ok": 12,
-   "value_rate": 0.26666666666666666,
-   "value_tot": 45
+   "rule_miss": 3,
+   "tp": 52,
+   "value_ok": 14,
+   "value_rate": 0.2692307692307692,
+   "value_tot": 52
   }
  ],
  "docs_used": 206,
@@ -586,23 +586,23 @@
  "excluded_missing_metadata": 12,
  "gold": "eval16_gold.json",
  "macro": {
-  "f1": 0.9188346364544524,
-  "precision": 0.9175682947188414,
-  "recall": 0.9247702181138638,
-  "relaxed_f1": 0.7485366267332395,
-  "value_rate": 0.6793040839852643
+  "f1": 0.9232820868561575,
+  "precision": 0.9183358385784904,
+  "recall": 0.9324456567103551,
+  "relaxed_f1": 0.7504691469296596,
+  "value_rate": 0.6794643403955207
  },
  "micro": {
-  "f1": 0.936606189967983,
-  "fn": 143,
+  "f1": 0.9381926683716965,
+  "fn": 136,
   "fp": 154,
   "n_gold_pos": 2337,
-  "n_pred_pos": 2348,
-  "precision": 0.934412265758092,
-  "recall": 0.9388104407359863,
-  "tp": 2194,
-  "value_ok": 1592,
-  "value_tot": 2194
+  "n_pred_pos": 2355,
+  "precision": 0.9346072186836518,
+  "recall": 0.9418057338468121,
+  "tp": 2201,
+  "value_ok": 1594,
+  "value_tot": 2201
  },
  "note": "存在性: gold present 为分母; absent_in_source/unknown 不入召回分母; pred 正例=字段非空。值级: 折叠后比较, 列表按多重集全等, 正文比前 600 字。归因只对 'gold present 但 pred 漏' 的样本做 16 字滑窗存在度判定。",
  "unknown_lang_excluded": [

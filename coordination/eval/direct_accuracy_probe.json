@@ -371,27 +371,27 @@
   },
   {
    "absent": 159,
-   "accuracy": 0.4737,
+   "accuracy": 0.614,
    "backfill": 0,
    "backfill_rate": 0.0,
-   "ceiling": 0.7404,
+   "ceiling": 0.8105,
    "cls": "数据集",
-   "correct": 27,
+   "correct": 35,
    "denom": 57,
-   "extra_noise": 15,
-   "fixable": 19,
-   "miss": 12,
+   "extra_noise": 17,
+   "fixable": 14,
+   "miss": 5,
    "neg_ok": 154,
    "noise_denom": 159,
    "noise_rate": 0.0314,
    "present": 57,
-   "root_absent": 9,
-   "root_full": 19,
-   "root_partial": 2,
+   "root_absent": 7,
+   "root_full": 14,
+   "root_partial": 1,
    "tp_noise": 5,
    "undetected": 1,
    "unverifiable": 0,
-   "wrong": 18
+   "wrong": 17
   }
  ]
 }
