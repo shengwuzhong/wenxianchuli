@@ -190,7 +190,21 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "coordination", "eval", "direct_accuracy.json"))
     a = ap.parse_args()
     gold = json.load(io.open(a.gold, encoding="utf-8"))
-    docs = [d for d in (gold.get("docs") or []) if d.get("presence")]
+    # 2026-12-10: 已归档文献（archive/index.json）**不属于语料**，必须显式剔除。
+    # 之前靠「产物被移走」隐式剔除，云端批次一夜之间重新生成了 470 篇已归档英文文献的 out/，
+    # 分母整体 +11~13、undetected 同步下降，历史数字就不可比了。
+    _arch_fp = os.path.join(ROOT, "archive", "index.json")
+    archived = set()
+    try:
+        _idx = json.load(io.open(_arch_fp, encoding="utf-8"))
+        _items = _idx.get("items") if isinstance(_idx, dict) else _idx
+        if isinstance(_items, dict):
+            _items = list(_items.values())
+        archived = set(x["doc"] for x in (_items or []) if isinstance(x, dict) and x.get("doc"))
+    except Exception:
+        archived = set()
+    docs = [d for d in (gold.get("docs") or []) if d.get("presence")
+            and d.get("doc") not in archived]
     stat = {c: dict(present=0, absent=0, undetected=0, correct=0, wrong=0, miss=0,
                     backfill=0, tp_noise=0, neg_ok=0, extra_noise=0,
                     root_full=0, root_partial=0, root_absent=0, unverifiable=0) for c, *_ in CLASSES}
