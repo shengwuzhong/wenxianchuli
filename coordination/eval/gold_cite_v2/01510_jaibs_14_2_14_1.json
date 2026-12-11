@@ -1,0 +1,30 @@
+{
+ "doc": "01510_jaibs_14_2_14_1",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "(1)",
+  "(2)",
+  "(3)",
+  "(4)",
+  "(5)",
+  "(6)",
+  "(7)",
+  "（AJC 2019, p. 12）",
+  "（UNCTAD 2013, p. 150-152; AJC 2019, p. 26-27）",
+  "（ASEAN 2015, p. 11）",
+  "（UNCTAD 2022）",
+  "（U.S. Department of Justice and the Federal Trade Commission 2010）"
+ ],
+ "accepted": [
+  {
+   "mark": "2",
+   "quote": "世界 $ ^{(2)} $ および地域レベル"
+  },
+  {
+   "mark": "3",
+   "quote": "地域レベル $ ^{(3)} $ で上がっている"
+  }
+ ],
+ "rejected": []
+}

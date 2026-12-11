@@ -1,0 +1,50 @@
+{
+ "doc": "02153_sci_SCI25_0_SCI25_800",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]",
+  "[3]",
+  "[4]",
+  "[5]",
+  "[6]",
+  "[7]",
+  "[8]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "を利用する方法が提案されている[1]。"
+  },
+  {
+   "mark": "2",
+   "quote": "エコドライブを支援する取り組みが提案されている[2]。"
+  },
+  {
+   "mark": "3",
+   "quote": "発電機として利用することができる構造を有している[3]"
+  },
+  {
+   "mark": "4",
+   "quote": "停止から5sかけて20 km/h程度加速する動作である[4]。"
+  },
+  {
+   "mark": "5",
+   "quote": "HEV Input Power-Split Reference Application[5]であり"
+  },
+  {
+   "mark": "6",
+   "quote": "映像出力にはUnreal Engin 4を利用した[6]。"
+  },
+  {
+   "mark": "7",
+   "quote": "人間の反応時間を参考に $\\tau=0.4$ s を基準として設定した[7]."
+  },
+  {
+   "mark": "8",
+   "quote": "MATLAB/Simulinkから提供されているLongitudinal Driver[8]ブロックを使用した．"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,85 @@
+{
+ "doc": "02240_jstroke_41_2_41_10626",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "1)",
+  "2)",
+  "3)",
+  "4)",
+  "^{5)}",
+  "^{6)}",
+  "^{7)}",
+  "^{8)}",
+  "^{9)}",
+  "^{10)}",
+  "^{11)}",
+  "12)",
+  "^{13)}",
+  "^{14)}",
+  "15)"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "導入については十分な用意が必要とされている1)。"
+  },
+  {
+   "mark": "2",
+   "quote": "東京消防庁救急活動基準(以下、東消基準)2)に従っている。"
+  },
+  {
+   "mark": "3",
+   "quote": "Cincinnati Prehospital Stroke Scale: CPSS3) 陽性例"
+  },
+  {
+   "mark": "4",
+   "quote": "Prehospital Stroke Life Support (PSLS)4) プロトコール"
+  },
+  {
+   "mark": "5",
+   "quote": "Maria Prehospital Stroke Scale (MPSS)  ^{5)}"
+  },
+  {
+   "mark": "6",
+   "quote": "Shonan Prehospital Stroke Scale (SPSS)  ^{6)}"
+  },
+  {
+   "mark": "7",
+   "quote": "Kurashiki Prehospital Stroke Scale (KPSS)  ^{7)}"
+  },
+  {
+   "mark": "8",
+   "quote": "Intravenous Therapy (TOPSPIN)  ^{8)}"
+  },
+  {
+   "mark": "9",
+   "quote": "The Los Angeles Motor Scale (LAMS)  ^{9)}"
+  },
+  {
+   "mark": "10",
+   "quote": "Occlusion Evaluation Scale (RACE)  ^{10)}"
+  },
+  {
+   "mark": "11",
+   "quote": "FACE to Acute Delivery (FACE2-AD)  ^{11)}"
+  },
+  {
+   "mark": "12",
+   "quote": "東京消防庁疾病観察カード\n文献 12 より引用"
+  },
+  {
+   "mark": "13",
+   "quote": "691,423名の救急搬送を行った  ^{13)}"
+  },
+  {
+   "mark": "14",
+   "quote": "全国平均の2.5倍にあたる  ^{14)}"
+  },
+  {
+   "mark": "15",
+   "quote": "脳卒中疑い患者の占める割合が3～4％と少ない  ^{15)}"
+  }
+ ],
+ "rejected": []
+}

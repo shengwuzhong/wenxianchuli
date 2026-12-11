@@ -1,0 +1,20 @@
+{
+ "doc": "00340_ieejeiss_123_3_123_3_623",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "with bootstrap circuits [1] and Hara et al proposed"
+  },
+  {
+   "mark": "2",
+   "quote": "proposed by Hara et al.[2]. By controlling"
+  }
+ ],
+ "rejected": []
+}

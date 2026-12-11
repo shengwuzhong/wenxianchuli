@@ -1,0 +1,45 @@
+{
+ "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[Ghiasi 20]",
+  "[He 17]",
+  "[He 15]",
+  "[Lin 16]",
+  "[Lin 14]",
+  "[Facebook AI 21]",
+  "[blender.org 21]"
+ ],
+ "accepted": [
+  {
+   "mark": "Ghiasi 20",
+   "quote": "Copy-Pasete Augmentation [Ghiasi 20]"
+  },
+  {
+   "mark": "blender.org 21",
+   "quote": "3D-CG ソフトウェアである Blender[blender.org 21] を用いて"
+  },
+  {
+   "mark": "Lin 14",
+   "quote": "COCO 形式 [Lin 14] と呼ばれる"
+  },
+  {
+   "mark": "He 17",
+   "quote": "Mask R-CNN[He 17]の学習を行う"
+  },
+  {
+   "mark": "He 15",
+   "quote": "Resnet50 FPN[He 15][Lin 16]"
+  },
+  {
+   "mark": "Lin 16",
+   "quote": "Resnet50 FPN[He 15][Lin 16]"
+  },
+  {
+   "mark": "Facebook AI 21",
+   "quote": "Detectron2[Facebook AI 21] と呼ばれる"
+  }
+ ],
+ "rejected": []
+}

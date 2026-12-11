@@ -1,10 +1,10 @@
 {
  "docs": 238,
- "docs_with_v2": 135,
- "marks_added": 427,
+ "docs_with_v2": 168,
+ "marks_added": 452,
  "mean_extra_new": 0.1592,
  "mean_extra_old": 0.2794,
- "mean_recall_new": 0.4386,
+ "mean_recall_new": 0.4302,
  "mean_recall_old": 0.4825,
  "rows": [
   {
@@ -1328,14 +1328,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 9,
    "doc": "01259_todaibusseironshu_8_0_8_2",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 3,
+   "gold_new_n": 12,
    "gold_old_n": 3,
    "pred_n": 2,
-   "recall_new": 0.667,
+   "recall_new": 0.167,
    "recall_old": 0.667,
    "zone": "A"
   },
@@ -1484,14 +1484,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 9,
    "doc": "01511_jscfw_14_0_14_35",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 9,
+   "gold_new_n": 18,
    "gold_old_n": 9,
    "pred_n": 9,
-   "recall_new": 1.0,
+   "recall_new": 0.5,
    "recall_old": 1.0,
    "zone": "A"
   },
@@ -1676,14 +1676,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 4,
    "doc": "01801_jjlawpsychology_19_1_19_67",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 4,
+   "gold_new_n": 8,
    "gold_old_n": 4,
    "pred_n": 2,
-   "recall_new": 0.5,
+   "recall_new": 0.25,
    "recall_old": 0.5,
    "zone": "A"
   },
@@ -1808,14 +1808,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 1,
    "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 11,
+   "gold_new_n": 12,
    "gold_old_n": 11,
    "pred_n": 10,
-   "recall_new": 0.909,
+   "recall_new": 0.833,
    "recall_old": 0.909,
    "zone": "A"
   },
@@ -2132,14 +2132,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 2,
    "doc": "31_1_31_KJ00009201115",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 1,
+   "gold_new_n": 3,
    "gold_old_n": 1,
    "pred_n": 1,
-   "recall_new": 1.0,
+   "recall_new": 0.333,
    "recall_old": 1.0,
    "zone": "A"
   },

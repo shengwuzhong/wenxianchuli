@@ -1,0 +1,30 @@
+{
+ "doc": "00720_rigaku_40_2_40_KJ00008636894",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "1)",
+  "2)",
+  "3)",
+  "4)"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "Pincivero ら1)の報告を踏まえると"
+  },
+  {
+   "mark": "2",
+   "quote": "Varju ら2)の報告と比較しても"
+  },
+  {
+   "mark": "3",
+   "quote": "最大筋力の 12% 程度とされており  ^{3)} ，骨格筋"
+  },
+  {
+   "mark": "4",
+   "quote": "Dastmalchi ら  ^{4)} は，筋炎患者の持久力の低下は"
+  }
+ ],
+ "rejected": []
+}
