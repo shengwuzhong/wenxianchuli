@@ -1,0 +1,32 @@
+{
+ "doc": "00930_ijoms_19_2_19_71",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "（1,2）",
+  "（3–7）",
+  "（4,8）",
+  "（1,9,10）",
+  "（11）",
+  "（12,13）",
+  "（16）",
+  "（15）",
+  "（4,14）",
+  "（1,4,14）"
+ ],
+ "accepted": [
+  {
+   "mark": "1,2",
+   "quote": "health guidance （1,2）. In addition"
+  },
+  {
+   "mark": "3–7",
+   "quote": "especially important（3– 7）."
+  },
+  {
+   "mark": "4,8",
+   "quote": "regional distribution (4,8), but none"
+  }
+ ],
+ "rejected": []
+}

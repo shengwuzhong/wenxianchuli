@@ -1,0 +1,39 @@
+{
+ "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{1,2)}",
+  "^{3)}",
+  "^{4,5)}",
+  "^{6)}",
+  "^{7)}"
+ ],
+ "accepted": [
+  {
+   "mark": "1,2",
+   "quote": "cytoplasm $ ^{1,2} $."
+  },
+  {
+   "mark": "3",
+   "quote": "dopamine metabolism $ ^{3} $."
+  },
+  {
+   "mark": "4,5",
+   "quote": "6-OHDA $ ^{4,5} $."
+  },
+  {
+   "mark": "6",
+   "quote": "stress-responsive phosphoproteins<sup>6)</sup>."
+  },
+  {
+   "mark": "7",
+   "quote": "standard method $ ^{7} $,"
+  },
+  {
+   "mark": "Nakamura et al. BBA, 1763(9), 977–989, 2006",
+   "quote": "(Nakamura et al. BBA, 1763(9), 977–989, 2006)"
+  }
+ ],
+ "rejected": []
+}

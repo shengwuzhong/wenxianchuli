@@ -1,0 +1,20 @@
+{
+ "doc": "02138_faruawpsj_57_8_57_777",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{1)}",
+  "^{2)}"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "ICH-E11ガイドライン  ^{1)} では"
+  },
+  {
+   "mark": "2",
+   "quote": "研究報告  ^{2)} を紹介する"
+  }
+ ],
+ "rejected": []
+}

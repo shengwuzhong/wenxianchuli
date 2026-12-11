@@ -1,0 +1,90 @@
+{
+ "doc": "00132_jappstat1971_33_1_33_1_51",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "(Imoto (2001))",
+  "(井元，小西 (1999a, 1999b), Imoto (2001))",
+  "(Satoh, Yanagihara and Ohtaki (2003))",
+  "(Yanagihara and Ohtaki (2003))",
+  "(de Boor and Rice (1968))",
+  "(吉本，市田，清野 (1977))",
+  "(Friedman (1991))",
+  "(Breiman and Friedman(1985))",
+  "(Friedman and Tukey(1974))",
+  "(大瀧他(2000))",
+  "(市田、吉本 (1979, p 18-26))",
+  "Gasser，Sroka and Jennen-Steinmetz（1986）"
+ ],
+ "accepted": [
+  {
+   "mark": "Imoto (2001)",
+   "quote": "B-スプラインノンパラメトリック回帰モデル (Imoto (2001)) を用いた手法"
+  },
+  {
+   "mark": "井元，小西 (1999a, 1999b)",
+   "quote": "情報量規準を用いた手法 (井元，小西 (1999a, 1999b), Imoto (2001))"
+  },
+  {
+   "mark": "Satoh, Yanagihara and Ohtaki (2003)",
+   "quote": "自動最適化アルゴリズム (Satoh, Yanagihara and Ohtaki (2003))"
+  },
+  {
+   "mark": "Yanagihara and Ohtaki (2003)",
+   "quote": "Yanagihara and Ohtaki (2003) で簡単に求めることができる節点の配置"
+  },
+  {
+   "mark": "de Boor and Rice (1968)",
+   "quote": "最適な接点の配置を決める方法 (de Boor and Rice (1968))"
+  },
+  {
+   "mark": "吉本，市田，清野 (1977)",
+   "quote": "逐次分割法 (吉本，市田，清野 (1977))"
+  },
+  {
+   "mark": "Friedman (1991)",
+   "quote": "節点の配置も規準量で決める方法 (Friedman (1991))"
+  },
+  {
+   "mark": "Breiman and Friedman(1985)",
+   "quote": "ACEアルゴリズム(Breiman and Friedman(1985))"
+  },
+  {
+   "mark": "Friedman and Tukey(1974)",
+   "quote": "射影追跡法(Friedman and Tukey(1974))"
+  },
+  {
+   "mark": "大瀧他(2000)",
+   "quote": "実データ解析に用いる方法への応用(大瀧他(2000))"
+  },
+  {
+   "mark": "市田、吉本 (1979)",
+   "quote": "市田、吉本 (1979, p 18-26) 等を参照"
+  },
+  {
+   "mark": "Ohtaki and Izumi (1999)",
+   "quote": "スパイダーアルゴリズム (Ohtaki and Izumi (1999))"
+  },
+  {
+   "mark": "Hastie and Tibshirani (1990)",
+   "quote": "Hastie and Tibshirani (1990, p 48) では"
+  },
+  {
+   "mark": "Green and Silverman (1994)",
+   "quote": "Green and Silverman (1994) より"
+  },
+  {
+   "mark": "Craven and Wahba (1979)",
+   "quote": "Craven and Wahba (1979) では"
+  },
+  {
+   "mark": "Gasser, Sroka and Jennen-Steinmetz (1986)",
+   "quote": "Gasser, Sroka and Jennen-Steinmetz (1986)"
+  },
+  {
+   "mark": "Ohtaki (1990)",
+   "quote": "Ohtaki (1990) 等参照"
+  }
+ ],
+ "rejected": []
+}

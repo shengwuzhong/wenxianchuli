@@ -1,0 +1,78 @@
+{
+ "doc": "01113_jnms_80_1_80_25",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{1}",
+  "^{2,3}",
+  "^{4}",
+  "^{5,6}",
+  "^{7,8}",
+  "^{9}",
+  "^{10}",
+  "^{11}",
+  "^{12}",
+  "^{13}",
+  "^{14}",
+  "^{15}",
+  "^{16}",
+  "^{17,18}",
+  "^{18,19}",
+  "^{20,21}",
+  "^{22―25}",
+  "^{26,27}"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "brachial blood pressure<sup>1</sup>. Therefore"
+  },
+  {
+   "mark": "2,3",
+   "quote": "peripheral vessels<sup>2,3</sup>. The AI"
+  },
+  {
+   "mark": "4",
+   "quote": "target organ damage<sup>4</sup>. The radial AI"
+  },
+  {
+   "mark": "5,6",
+   "quote": "hypertrophy (LVH)<sup>5,6</sup>. The Sokolow"
+  },
+  {
+   "mark": "7,8",
+   "quote": "reducing the central arterial blood pressure $ ^{78} $"
+  },
+  {
+   "mark": "9",
+   "quote": "more than a single agent can $ ^{9} $."
+  },
+  {
+   "mark": "10",
+   "quote": "especially diuretics $ ^{10} $."
+  },
+  {
+   "mark": "9,11",
+   "quote": "SBP2 of the radial pulse waveform $ ^{9,11} $."
+  },
+  {
+   "mark": "12",
+   "quote": "closely correlate with invasive measurements $ ^{12} $."
+  },
+  {
+   "mark": "13",
+   "quote": "easy to use for assessing LVH $ ^{13} $."
+  },
+  {
+   "mark": "14",
+   "quote": "together with the Cornell index $ ^{14} $."
+  }
+ ],
+ "rejected": [
+  {
+   "mark": "11",
+   "quote": "the aortic \\mathrm { A I ^ { 1 1 } } .In this study",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}
