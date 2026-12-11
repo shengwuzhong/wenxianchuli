@@ -16,6 +16,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -75,6 +76,42 @@ def rerun(dd, doc):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+
+
+def _author_keys(refs):
+    out = set()
+    for e in refs or []:
+        if not isinstance(e, dict):
+            continue
+        au = R._strip_entry_num((da.els(e.get("authors")) or [""])[0])
+        k = da.fold(au)[:10]
+        if k:
+            out.add(k)
+    return out
+
+
+def _visible_marks(dd):
+    """原文里可见的参考文献编号上限（`N)` / `[N]`），用于判断是否漏抽。"""
+    ud = os.path.join(dd, "unified")
+    hi = 0
+    if not os.path.isdir(ud):
+        return 0
+    for n in sorted(os.listdir(ud)):
+        if not re.match(r"page_\d+\.json$", n):
+            continue
+        try:
+            j = json.load(io.open(os.path.join(ud, n), encoding="utf-8"))
+        except Exception:
+            continue
+        for u in j.get("unified") or []:
+            t = u.get("main_text") or ""
+            for m in re.finditer(r"(?m)(?:^|[\s　\[(（])(\d{1,3})\s*[)\].、）]", t):
+                v = int(m.group(1))
+                if 1 <= v <= 300:
+                    hi = max(hi, v)
+    return hi
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
@@ -94,12 +131,18 @@ def main():
                 skipped["重跑失败"] = skipped.get("重跑失败", 0) + 1
                 continue
             o_refs, n_refs = val(o_meta, "references") or [], val(n_meta, "references") or []
-            # 只在「明显被截断」时增长：条目数至少翻倍（00211: 5->14 属此类）。
-            # 盲增长会破坏 same() 的 0.8–1.2 条数比容差（实测 18 篇 +119 条后
-            # 参考文献 62.8% -> 62.2%，已整体回退）。
-            if not o_refs or len(n_refs) < 2 * len(o_refs):
+            # 只在「原文里明明有更多条目」时增长：
+            # 原文最大编号 >= 1.6 * 现有条数，且新条数 >= 0.8 * 原文最大编号。
+            # （盲增长会破坏 same() 的 0.8–1.2 条数比容差：18 篇 +119 条使指标 62.8->62.2，已回退。）
+            vis = _visible_marks(dd)
+            if len(n_refs) <= len(o_refs):
                 continue
-            if not keys(o_refs).issubset(keys(n_refs)):
+            if not o_refs:
+                if vis < 12 or len(n_refs) < 0.5 * vis:
+                    continue
+            elif vis < 1.6 * len(o_refs) or len(n_refs) < 0.8 * vis:
+                continue
+            if not _author_keys(o_refs).issubset(_author_keys(n_refs)):
                 skipped["旧条目丢失"] = skipped.get("旧条目丢失", 0) + 1
                 continue
             diff = set(k for k in set(o_meta) | set(n_meta)
