@@ -1,0 +1,3486 @@
+{
+ "by_form": {
+  "ayear": 4,
+  "bracket": 44,
+  "html_sup": 42,
+  "latex_sup": 243,
+  "paren": 393,
+  "unknown": 299
+ },
+ "docs": 156,
+ "rows": [
+  {
+   "doc": "00010_arepj_53_0_53_199",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1,
+    "unknown": 2
+   },
+   "gold_n": 5,
+   "miss_n": 3,
+   "pred_n": 6,
+   "samples": {
+    "paren": [
+     8,
+     "高め合う，という具体的な行為を実践できる（Figure 7-8）。 Figure 10 論理的な話し方 ②教師には，学習集団"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00011_jacc_51_0_51_0_133",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 2,
+    "latex_sup": 1,
+    "paren": 1
+   },
+   "gold_n": 10,
+   "miss_n": 4,
+   "pred_n": 6,
+   "samples": {
+    "html_sup": [
+     6,
+     "の一方，脳波を生成するモデルとして状態空間モデルを用いる研究<sup>6,</sup> <sup>7)</sup> がなされている．"
+    ],
+    "latex_sup": [
+     4,
+     "値は，脳波パワースペクトルに対するファジィ推論を用いる方法 $ ^{4} $ や脳波パワースペクトルに対するニューラルネットワークを用い"
+    ],
+    "paren": [
+     10,
+     "で公開されている生体信号データベース PhysioBank 10) から得た, 4 人の被験者における各々24時間ぶんの脳波$"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00026_ieejpes_132_4_132_4_309",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 13,
+   "miss_n": 2,
+   "pred_n": 11,
+   "samples": {
+    "html_sup": [
+     6,
+     "p>や，SVRとSVCの協調制御に関する研究がなされているが<sup>(6)～(8)</sup>，機器の導入コストや設置箇所における問"
+    ],
+    "paren": [
+     8,
+     "VRとSVCの協調制御に関する研究がなされているが(6)~(8)，機器の導入コストや設置箇所における問題がある。また，LRT"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00034_pscjspe_2007S_0_2007S_0_187",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 1
+   },
+   "gold_n": 3,
+   "miss_n": 2,
+   "pred_n": 1,
+   "samples": {
+    "latex_sup": [
+     3,
+     "差による幾何学的な誤差が存在する。この幾何誤差を形状創成理論$^{3)}$やロボットの特性方程式の考え方を用いてモデル化する。具体的に"
+    ],
+    "paren": [
+     1,
+     "された \\mathrm { N A S 9 7 9 ^ { 1 ) } } \\mathcal { O }みである．この規格は主"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00043_geosocabst_2005_0_2005_222_2",
+   "forms": {
+    "ayear": 1,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 6
+   },
+   "gold_n": 7,
+   "miss_n": 7,
+   "pred_n": 0,
+   "samples": {
+    "ayear": [
+     1988,
+     "する。網野層は下位より砂方部層、野尻部層、平部層に区分される(山元・星住, 1988)。砂方部層は礫岩や内湾に堆積した泥岩からなり、貝化石や多くの"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00046_nisshoshi_105_4_105_4_494",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 13,
+    "paren": 18
+   },
+   "gold_n": 35,
+   "miss_n": 31,
+   "pred_n": 4,
+   "samples": {
+    "latex_sup": [
+     1,
+     "己免疫性膵炎の新展開 自己免疫性膵炎の免疫異常 川 茂 幸 $ ^{1} $ 要旨：自己免疫性膵炎は高齢者・男性に好発し膵癌，胆道癌との"
+    ],
+    "paren": [
+     13,
+     "疾患に関するレビューや報告が本邦を中心に発表されてきた7)~13)．2002年14)，2006年15)16)には本邦より診断基"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00048_jpsgaiyo_62.2.4_0_62.2.4_743_2",
+   "forms": {
+    "ayear": 0,
+    "bracket": 3,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 12,
+   "samples": {
+    "bracket": [
+     1,
+     " = 2.1\\mathrm{K}) を示すことが知られている[1]。一方、  \\mathrm{CeIrIn}_{5} は常圧で"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00049_jsoft_28_6_28_952",
+   "forms": {
+    "ayear": 0,
+    "bracket": 8,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1,
+    "unknown": 2
+   },
+   "gold_n": 18,
+   "miss_n": 11,
+   "pred_n": 7,
+   "samples": {
+    "bracket": [
+     6,
+     "gton: ACM, 2014, pp. 571-582. [6] R. Johnson, N. Bianchi-Bertho"
+    ],
+    "paren": [
+     4,
+     "を計測するため，パランスボード（Nintendo Wii-U4）を利用する（図2）。ボードの4隅にはは压力センサーが埋め込ま"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+   "forms": {
+    "ayear": 0,
+    "bracket": 3,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 0,
+   "samples": {
+    "bracket": [
+     1,
+     "cursor materials. Theoretical [1] and experimental [2] studies "
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00064_chiikiigaku_31_6_31_27",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 4,
+   "miss_n": 1,
+   "pred_n": 3,
+   "samples": {
+    "latex_sup": [
+     4,
+     "・胃瘻であり，慢性病態における生命(生活)維持装置である  ^{4} ．そしてこれを維持するために，気道の加湿と気道分泌物吸引が"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00067_shogakushodoshi_2024_34_2024_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 14,
+    "unknown": 1
+   },
+   "gold_n": 15,
+   "miss_n": 15,
+   "pred_n": 1,
+   "samples": {
+    "paren": [
+     1,
+     "up>ある。南朝宋・王愔「</sup>文<sub>字志目」（1）や梁・</sub><sup>張彦遠『法書</sup>要<su"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00084_jsis_2010_611_2010_611_157",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 1,
+    "unknown": 3
+   },
+   "gold_n": 12,
+   "miss_n": 7,
+   "pred_n": 24,
+   "samples": {
+    "latex_sup": [
+     2,
+     "の関係をみてみよう。ここでは，ノーベル経済学賞を取り上げる $ ^{2} $。 1) 数字は『日本経済新聞』朝刊，2010年7月21日，"
+    ],
+    "paren": [
+     6,
+     "く，保険のみならず学際的な展開があまり見られない。 ## (6) 日本金融・証券計量・工学学会 (The Japanese "
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00087_jjske_15_4_15_TJSKE-D-16-00015",
+   "forms": {
+    "ayear": 0,
+    "bracket": 2,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 3
+   },
+   "gold_n": 9,
+   "miss_n": 5,
+   "pred_n": 4,
+   "samples": {
+    "bracket": [
+     6,
+     "本感性工学会論文誌，9(1)，pp.61-67，2009. [6] Sasaki, Y., Inoue, K., Kashim"
+    ],
+    "paren": [
+     2,
+     "くあてはまらない）とした。 4. 结果 ## 4. 結果 (2) メンタルモデル構築度の個人差 ユーザ特性を問うために, 土"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00094_shogakushodoshi_2010_20_2010_20_81",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1,
+    "unknown": 2
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 1,
+   "samples": {
+    "paren": [
+     4,
+     "が、書作への着想にも相互の影響があったといえるであろう。 (4) 漢語大詞典6巻一五一三項|民間の文学様式から生まれ、文人の"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00106_ajhs_6_0_6_59",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 1,
+    "unknown": 2
+   },
+   "gold_n": 9,
+   "miss_n": 5,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     1,
+     "としての健康関連 QOL の活用可能性について 小原 愛子 $ ^{1)} $ 權 偕珍 $ ^{2)} $ 韓 昌完 $ ^{3)} $"
+    ],
+    "paren": [
+     9,
+     ") のどの領域にも該当しない指導内容が 8 件であった（図 9）。ただし、「環境の把握」に加え、「心理的な安定」や「身体の動"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 2
+   },
+   "gold_n": 3,
+   "miss_n": 2,
+   "pred_n": 1,
+   "samples": {},
+   "zone": "A"
+  },
+  {
+   "doc": "00129_jshuppan_52_0_52_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 1
+   },
+   "gold_n": 59,
+   "miss_n": 2,
+   "pred_n": 61,
+   "samples": {
+    "latex_sup": [
+     1,
+     "代後半にはソノシートの余勢を駆りながら出版事業にも進出し  ^{1)} ，サンコミックス（1966年発刊）や『マンガ少年』（197"
+    ],
+    "paren": [
+     59,
+     "と捉えた雑誌の違い isn't  isn't でしょうか？ 59) すでに見たようにソノラマ文庫は「サンヤングシリーズ」に続く"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00132_jappstat1971_33_1_33_1_51",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 6,
+    "unknown": 5
+   },
+   "gold_n": 26,
+   "miss_n": 13,
+   "pred_n": 16,
+   "samples": {
+    "latex_sup": [
+     1,
+     "(5) $LN(0, 1/4) (\\kappa_3 = (e^{1/4} + 2)(e^{1/4} - 1)^{1/2} \\appr"
+    ],
+    "paren": [
+     4,
+     " = (b - a)/(m - 3)  (  m \\geq 4 ),   a = \\min_{i=1,\\ldots,n} \\{"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00138_jjsai_23_3_23_404",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2,
+    "unknown": 7
+   },
+   "gold_n": 9,
+   "miss_n": 9,
+   "pred_n": 0,
+   "samples": {
+    "paren": [
+     7,
+     "8] 國吉康夫：知的行動の発生原理，本レクチャーシリーズ (7)，人工知能学会誌，Vol. 23, No.2, pp. 28"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00144_jjrt_73_5_73_2017_JSRT_73.5.411",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 3,
+    "paren": 2
+   },
+   "gold_n": 34,
+   "miss_n": 6,
+   "pred_n": 30,
+   "samples": {
+    "html_sup": [
+     25,
+     "るという明確な治療意義があるため，放射線治療の治療適応となる<sup>25～27)</sup>．門脈腫瘍栓は放射線治療の独壇場ともいえ"
+    ],
+    "latex_sup": [
+     27,
+     "d>16.5</td></tr><tr><td>Huang $ ^{27} $\\n2009</td><td>326</td><td>3D-"
+    ],
+    "paren": [
+     58,
+     "cer 2016; 122(13): 2041-2049. 58) Kawashima M, Furuse J, Nishio"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00179_fpj_130_5_130_5_362",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 29
+   },
+   "gold_n": 34,
+   "miss_n": 29,
+   "pred_n": 5,
+   "samples": {
+    "paren": [
+     3,
+     "胞骨格は，アクチン細胞骨格系であることが明らかにされている（3）．葉状仮足は，成長円錐が接着した基質上に薄く伸展した構造で，"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00182_vconf_2022_0_2022_108",
+   "forms": {
+    "ayear": 0,
+    "bracket": 1,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 3,
+   "miss_n": 1,
+   "pred_n": 2,
+   "samples": {
+    "bracket": [
+     3,
+     "><tr><td>{</td><td>Unityの学習(書籍[3]の第1章)。</td></tr><tr><td>7月20日<"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00198_jhej_70_2_70_68",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 5
+   },
+   "gold_n": 20,
+   "miss_n": 8,
+   "pred_n": 12,
+   "samples": {
+    "latex_sup": [
+     10,
+     "ethyl-1-pyroline-N-oxide) は既報 $ ^{10} $に準じ著者が合成したものを用いた. Trolox (6-hy"
+    ],
+    "paren": [
+     5,
+     "株式会社製) を用いた。測定は全て室温 (25℃) ## (5) 乾固重量測定 抽出物や液体試料中に含まれる成分濃度が不明の"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00211_jstroke_44_5_44_10993",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 13,
+   "miss_n": 1,
+   "pred_n": 16,
+   "samples": {
+    "paren": [
+     13,
+     "<td>Manabe, et al (2000) $ ^{{13)}} $</td><td>52/male</td><td>R"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00213_jscstaikai_28_0_28_23",
+   "forms": {
+    "ayear": 0,
+    "bracket": 2,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1,
+    "unknown": 4
+   },
+   "gold_n": 11,
+   "miss_n": 7,
+   "pred_n": 4,
+   "samples": {
+    "bracket": [
+     5,
+     "Computation, 34: pp. 113-120. [5] Laslett, G. M., (1982) The Su"
+    ],
+    "paren": [
+     2,
+     "w_{i})\\right\\}^{1-e_{i}}, $$ (2) である。 -23- NII-Electronic Libr"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00214_jjrt_66_11_66_11_1485",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 4,
+    "paren": 1
+   },
+   "gold_n": 18,
+   "miss_n": 5,
+   "pred_n": 14,
+   "samples": {
+    "latex_sup": [
+     13,
+     "{+}(1-\\pi_{+}) $$ と近似的に算出される  ^{13)} ．式(7)の分子・分母ともに，2項分布の分散を利用している"
+    ],
+    "paren": [
+     3,
+     "検討する過程が診断の妥当性評価の根幹を成す  ^{1\\sim3)} 。一方，検査の信頼性とは，検査が同条件の下で常に同じ判定"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00461_jssst_35_4_35_44",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 1,
+   "miss_n": 1,
+   "pred_n": 0,
+   "samples": {
+    "paren": [
+     1,
+     "ついて，実際の実験データを用いながらお話しいただいた (図 1)後半には，現在取り組まれている自動車の自動運転の実証実験もご"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00516_jjsei_17_1_17_KJ00002152691",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 5,
+    "unknown": 6
+   },
+   "gold_n": 13,
+   "miss_n": 11,
+   "pred_n": 3,
+   "samples": {
+    "paren": [
+     1,
+     "工学研究科（〒152-8552 東京都目黒区大岡山2-12-1） 25 NII-Electronic Library Ser"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00528_ssi_4_1_4_1",
+   "forms": {
+    "ayear": 1,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 3,
+    "unknown": 5
+   },
+   "gold_n": 21,
+   "miss_n": 9,
+   "pred_n": 21,
+   "samples": {
+    "ayear": [
+     1978,
+     "きい事象に対してカタストロフリスクとして言及されることが多い(e.g. Lichtenstein et al., 1978)。しかしながら、カタストロフの持つもう一つの重要な側面は「予"
+    ],
+    "paren": [
+     2,
+     "astrophe. On the other hand, (2) we found all victims’ coopera"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00530_jtsjs_133_0_133_43",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 10
+   },
+   "gold_n": 14,
+   "miss_n": 10,
+   "pred_n": 4,
+   "samples": {},
+   "zone": "A"
+  },
+  {
+   "doc": "00539_cookeryscience1995_38_3_38_221",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 5,
+    "paren": 2
+   },
+   "gold_n": 33,
+   "miss_n": 7,
+   "pred_n": 26,
+   "samples": {
+    "latex_sup": [
+     3,
+     "ることからも支持される。 2. 大豆タンパク質のゲル化現象 $ ^{3} $ 食品の調理や加工に際して多くの場合に加熱操作が含まれ、それ"
+    ],
+    "paren": [
+     12,
+     "似・相違点が明らかになってきているので$^{10)\\sim 12)}$、その要点を以下に述べる。そら豆レグミンはタンパク質濃度"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00548_jjloa2008_2008_19_2008_19_28",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0
+   },
+   "gold_n": 2,
+   "miss_n": 2,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "るいは装置自体も少なからず進歩してきている。フジタメソッド $ ^{1)} $ のブラケットから始まり、Kurz $ ^{2)} $ ブラ"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00568_taiikushi_30_0_30_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 13,
+   "miss_n": 1,
+   "pred_n": 45,
+   "samples": {
+    "latex_sup": [
+     6,
+     "るように、まだまだ未解明な部分が多い。 掛水（1984）  ^{6)} は明治期の師範学校、中学校、高等女学校（以下、「高女」と略"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00569_pjsai_JSAI03_0_JSAI03_0_115",
+   "forms": {
+    "ayear": 0,
+    "bracket": 1,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 7,
+   "miss_n": 1,
+   "pred_n": 6,
+   "samples": {
+    "bracket": [
+     7,
+     "BML の記述方式を変更することはせず，ECMAScript[7]を利用した。さらに，BML と VoiceXML の連携を実"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00572_jkg_53_5_53_KJ00000980098",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 5,
+    "paren": 0
+   },
+   "gold_n": 5,
+   "miss_n": 5,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "は，様々な手法が開発されている。例えば，ISO10006  ^{1)} ，PMBOK  ^{2)} といった国際規格があるし，考え"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00574_jjpm_51_10_51_KJ00007475749",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 11,
+    "paren": 0
+   },
+   "gold_n": 26,
+   "miss_n": 11,
+   "pred_n": 18,
+   "samples": {
+    "latex_sup": [
+     11,
+     "を評価した。用いた質問紙はそれぞれ，前田式A型傾向判別表  ^{11)} ， 対象と方法安とみることができる。心理行動特性レベルとb"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00582_ieiej_43_8_43_503",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 1
+   },
+   "gold_n": 9,
+   "miss_n": 4,
+   "pred_n": 5,
+   "samples": {
+    "latex_sup": [
+     6,
+     "onitoring System），更には定期検査結果等  ^{6)} を総合的に分析し，風車の健全性判定及び運転再開の指令を自動"
+    ],
+    "paren": [
+     12,
+     "べく,多くの知見が蓄積され,実用に供されている  ^{8)~12)} 。しかしながら,今なお,風車の耐雷に関して未解明な部分が"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 2
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     " 多目的関数最適化による歯車諸元決定方法の研究* 梅田彰彦 $ ^{1} $，東崎康嘉 $ ^{1} $ Study on multi-"
+    ],
+    "paren": [
+     2,
+     "義する。 $$ Y = (X0 - X) / X0 $$ (2) シンプレックス法を適用する際に、各点について標準化目的関数"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00593_itewac_2011_0_2011_3_4",
+   "forms": {
+    "ayear": 0,
+    "bracket": 1,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 2,
+   "miss_n": 2,
+   "pred_n": 0,
+   "samples": {
+    "bracket": [
+     2,
+     "含まれており，BS デジタル放送の場合には350ms 程度 [2]を要する．このチューニング処理中に並行して CAS プログラ"
+    ],
+    "paren": [
+     1,
+     "おくことにより，CAS プログラム切替の高速化を試みた（図 1） 図1 本手法を適用した D-CAS 方式の機能概要 <ta"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00606_jsmeted_2005_0_2005_53",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 1,
+   "miss_n": 1,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "状を基本とする内部熱回収型触媒コンバータの提案がなされている$^{1)}$。本研究では、この構造をベースとして、PM酸化触媒やセラミッ"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00607_amjspp_20_0_20_132",
+   "forms": {
+    "ayear": 1,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 4
+   },
+   "gold_n": 5,
+   "miss_n": 5,
+   "pred_n": 0,
+   "samples": {
+    "ayear": [
+     2007,
+     "名 手続き SEIQOL-DW 日本語版マニュアル(暫定版)(大生・中島，2007)に準拠した方法を用いて QOL 調査を実施した。さらに調査時"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00612_aijjse_68B_0_68B_207",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 4,
+    "paren": 1
+   },
+   "gold_n": 17,
+   "miss_n": 5,
+   "pred_n": 12,
+   "samples": {
+    "latex_sup": [
+     15,
+     "、曲面を表現することが可能な構造形態である。F・キャンデラ $ ^{15} $は、HP シェルを組合せた作品を数多く実現し、それらの作品に"
+    ],
+    "paren": [
+     18,
+     "史，真下和彦：炭素繊維シートにより修復された炭素短繊維補強 18)Dulacska. E.:Expanation of the"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00796_jjrs_10_3_10_10030229",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0
+   },
+   "gold_n": 18,
+   "miss_n": 2,
+   "pred_n": 18,
+   "samples": {
+    "latex_sup": [
+     17,
+     "，鼻咽頭ぬぐい検体に比べて大きくなることが報告されている  ^{17} ．本研究の結果からも，唾液検体中のSARS-CoV-2 R"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00809_materia1994_41_10_41_10_668",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 10
+   },
+   "gold_n": 19,
+   "miss_n": 10,
+   "pred_n": 9,
+   "samples": {
+    "paren": [
+     1,
+     "べ、今後の研究・開発の方向性について述べる。 図1  ^{(1)} に示すように，マイクロマシンの波及領域，あるいはその開発"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1,
+    "unknown": 13
+   },
+   "gold_n": 17,
+   "miss_n": 14,
+   "pred_n": 3,
+   "samples": {
+    "paren": [
+     4,
+     "<td>東ソ－（株）</td></tr></table> (4)　水分気化式カールフィッシャ法 水分気化式カールフィッシャ法"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00831_jasmin_2011f_0_2011f_0_26",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 3
+   },
+   "gold_n": 4,
+   "miss_n": 3,
+   "pred_n": 1,
+   "samples": {},
+   "zone": "A"
+  },
+  {
+   "doc": "00891_johokanri_54_12_54_12_788",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 2,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 4,
+   "miss_n": 3,
+   "pred_n": 1,
+   "samples": {
+    "html_sup": [
+     2,
+     "るところには，たとえ厳しい状況であっても，希望はあるはずだ」<sup>2）</sup>。この言葉が発せられた時期と今とでは，私たちの"
+    ],
+    "paren": [
+     3,
+     "た図書・雑誌の修理製本などにかかる経費を積算し報告した。 (3) こどもとあゆむネットワーク そして，週末は被災地に行きつつ"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01167_timestudies_7_0_7_21",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0,
+    "unknown": 1
+   },
+   "gold_n": 17,
+   "miss_n": 2,
+   "pred_n": 16,
+   "samples": {
+    "latex_sup": [
+     11,
+     "潮が、戦後の長い期間、われわれの周囲には支配的であった。  ^{11} 暴力や「過去」を否定する戦後の「正しさ」が、「悪夢の中に落"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01169_jjspm1947_49_11_49_11_1042",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 5,
+    "paren": 1
+   },
+   "gold_n": 29,
+   "miss_n": 6,
+   "pred_n": 23,
+   "samples": {
+    "latex_sup": [
+     7,
+     "必要がある. このアルミニウムの窒化反応は熱力学的に可能  ^{7)} であるが, 安定な表面酸化膜が存在するため, 直接窒化する"
+    ],
+    "paren": [
+     32,
+     "in-situ 観察することにより評価する方法を検討してきた32). 用いられる材料の材質, 形状, 製造プロセスを含む, 使"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01173_jpte_4_2_4_2_18",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 23,
+   "miss_n": 1,
+   "pred_n": 22,
+   "samples": {
+    "latex_sup": [
+     23,
+     "性がある。具体的には，理学療法行為の範囲とその水準に則り  ^{23)} ，臨床実習教育者の直接監視下で装具の使用と使用方法の指導，"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01177_jacd_45_1_45_24",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 2
+   },
+   "gold_n": 10,
+   "miss_n": 4,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     1,
+     "025】 緒言 顎関節円板の転位は健常者の30%に存在し  ^{1\\sim3} ，下顎頭の退行性病変である変形性顎関節症においてはほぼ全て"
+    ],
+    "paren": [
+     3,
+     "ening）が認められたものとし，それらを骨変化群とした（図3）。これら正常群，円板転位群，骨変化群のICP-RCPディスク"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01178_jcul_78_0_78_1231",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 2
+   },
+   "gold_n": 22,
+   "miss_n": 4,
+   "pred_n": 19,
+   "samples": {
+    "latex_sup": [
+     4,
+     "ービスが図書館ウェブサイトLibrary Gateway  ^{4} を通して受けられる。 ・図書館サービス：サーキュレーション"
+    ],
+    "paren": [
+     3,
+     "」の二つの指標が用いられ、満足度については、LibQUAL+3) というAssociation of Research Li"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01197_kobunshi_73_4_73_141",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 5
+   },
+   "gold_n": 9,
+   "miss_n": 5,
+   "pred_n": 4,
+   "samples": {
+    "paren": [
+     5,
+     "利用できる。実際に微生物叢の糖鎖プロファイリングにも応用した5)。 を1細胞ごとに解析することが可能となった。そしてその後、"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01199_ringe1998_66_7_66_7_1517",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 5
+   },
+   "gold_n": 12,
+   "miss_n": 6,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     5,
+     "パ節転移陽性の5年生存例は6例であった(図14, 表4)  ^{5)~7} 。当科で行っているリンパ節転移陽性進行胆囊癌に対する膵頭合"
+    ],
+    "paren": [
+     4,
+     "て鏡視下手術を先駆的に行い好評を得ている  ^{2)} （図4）。 図1 当科における入院患者数と手術件数の推移 胆石の基礎"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01201_sabo_76_4_76_3",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 6,
+    "unknown": 5
+   },
+   "gold_n": 24,
+   "miss_n": 11,
+   "pred_n": 22,
+   "samples": {
+    "paren": [
+     4,
+     ">0.00057  $a$ -4.70</td><td>式(4)</td><td>崖錐式</td></tr><tr><td "
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 4,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 11,
+   "miss_n": 4,
+   "pred_n": 14,
+   "samples": {
+    "html_sup": [
+     7,
+     "陽性的中率の低さも指摘されている<sup>6,</sup> <sup>7)</sup>．ソフトプラークを示す Automated C"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01212_ieejsmas_137_4_137_101",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 0,
+    "paren": 3
+   },
+   "gold_n": 12,
+   "miss_n": 4,
+   "pred_n": 8,
+   "samples": {
+    "html_sup": [
+     5,
+     "3)</sup>，羽根車式<sup>(4)</sup>，熱式<sup>(5)～(7)</sup>などの方式あり，使用用途も燃焼制御，医"
+    ],
+    "paren": [
+     7,
+     "根車式<sup>(4)</sup>，熱式<sup>(5)～(7)</sup>などの方式あり，使用用途も燃焼制御，医療ガスの投"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01218_dncjournal_31_0_31_56",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 3
+   },
+   "gold_n": 7,
+   "miss_n": 3,
+   "pred_n": 8,
+   "samples": {},
+   "zone": "A"
+  },
+  {
+   "doc": "01233_worksrev_4_3_4_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 3,
+    "unknown": 3
+   },
+   "gold_n": 11,
+   "miss_n": 6,
+   "pred_n": 5,
+   "samples": {
+    "paren": [
+     1,
+     "全体で 40.7％の企業が雇用していることがわかった（図表 1）。 ■調査期間：2008 年 8 月 22 日～9 月 19"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01242_jssst_35_1_35_1_86",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 1,
+   "miss_n": 1,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "が変化していることが示唆されていた から発効する予定である $ ^{1} $. 招待講演はこのような背景を反映したものと言える. Cyn"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01245_ieejpes_132_2_132_2_163",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 2,
+    "latex_sup": 0,
+    "paren": 2
+   },
+   "gold_n": 13,
+   "miss_n": 4,
+   "pred_n": 9,
+   "samples": {
+    "html_sup": [
+     4,
+     " 夜間充電による過負荷を問題と捉え，その検討が始められている<sup>(4)～(6)</sup>。 ∗（財）電力中央研究所 電力技術研"
+    ],
+    "paren": [
+     6,
+     "を問題と捉え、その検討が始められている$^{(4)\\sim(6)}$。 1. はじめに 地球温暖化抑制のため二酸化炭素排出量"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01258_kakyoshi_49_11_49_KJ00003522947",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0
+   },
+   "gold_n": 2,
+   "miss_n": 2,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "\\times 10^{11} (\\text{kJ/mol})^{1/12} Å,  3.7122 \\times 10^5 (\\text"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01259_todaibusseironshu_8_0_8_2",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 5,
+    "paren": 0,
+    "unknown": 5
+   },
+   "gold_n": 12,
+   "miss_n": 10,
+   "pred_n": 2,
+   "samples": {
+    "latex_sup": [
+     2,
+     " 3-4) については対論者説との対応関係だけを指摘する. $ ^{2} $ Cf. PVA $ _{0} $ 84.12-15. $ "
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01273_geosoc_115_8_115_8_423",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2,
+    "unknown": 12
+   },
+   "gold_n": 23,
+   "miss_n": 14,
+   "pred_n": 21,
+   "samples": {
+    "paren": [
+     1,
+     " 月，筆者らの1 人保坂は瀬野田付近の小滝川川床（Fig. 1）において石灰岩転石に床板サンゴその他の化石が含まれているのを"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01274_jsaeronbun_56_5_56_20254606",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 1,
+    "paren": 3
+   },
+   "gold_n": 7,
+   "miss_n": 5,
+   "pred_n": 5,
+   "samples": {
+    "html_sup": [
+     9,
+     "受性の尺度として，質問票による騒音感受性評価指標WNS-6B<sup>(9)</sup>の評価得点を得た 被験者は，音響に関する特別な"
+    ],
+    "latex_sup": [
+     4,
+     "^{1)} $ 横島潤紀 $ ^{2)(3)} $ 森長誠 $ ^{4)} $ 牧野康一 $ ^{5)} $ 土肥 哲也 $ ^{5)} "
+    ],
+    "paren": [
+     6,
+     "より強い不快感や圧迫感・振動感を与える傾向を示した(4)-(6)。 近年，低周波音に係る苦情件数は増加傾向にある⁽¹⁾。低周"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01275_pacjpa_74_0_74_2PM141",
+   "forms": {
+    "ayear": 1,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 11
+   },
+   "gold_n": 12,
+   "miss_n": 12,
+   "pred_n": 0,
+   "samples": {
+    "ayear": [
+     2006,
+     "主観的に感じるか否かにより、粘り強く問題を解決しようとする力(石毛・無藤，2006)に代表されるレジリエンスの程度、認知的側面を重視する共感性の"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01276_jsmewes_2003.3_0_2003.3_185",
+   "forms": {
+    "ayear": 0,
+    "bracket": 1,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2
+   },
+   "gold_n": 6,
+   "miss_n": 3,
+   "pred_n": 3,
+   "samples": {
+    "bracket": [
+     7,
+     "号を入力信号として用いることが有効であると確認された  ^{[7]} 。 Ts: Threshold for Saccadic"
+    ],
+    "paren": [
+     1,
+     "ジニアリング講演会講演論文集 p173-174, 2002 1) 平成 11-13 年度「バーチャルリアリティを利用した高齢"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01291_swsj_63_1_63_1_29",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 2,
+    "latex_sup": 0,
+    "paren": 2
+   },
+   "gold_n": 19,
+   "miss_n": 4,
+   "pred_n": 42,
+   "samples": {
+    "html_sup": [
+     11,
+     "pH を調整後，Chelex-100 樹脂（pH, 5.7）<sup>11）</sup>あるいはイミノニ酢酸キレートディスク（pH, "
+    ],
+    "paren": [
+     13,
+     "ルデラ内の水深 1000 m 以深においても，PP（Fig.13）と FeP（Fig. 11）の間には，強い関連性が見出された"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01297_jsapmeeting_2013.2_0_2013.2_3982",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 2,
+    "latex_sup": 2,
+    "paren": 0
+   },
+   "gold_n": 4,
+   "miss_n": 4,
+   "pred_n": 0,
+   "samples": {
+    "html_sup": [
+     3,
+     "の基板 <sup>2)</sup>、窒化物半導体用の剥離層 <sup>3)</sup>など、電子デバイス用の材料としても着目されるよ"
+    ],
+    "latex_sup": [
+     1,
+     "¹，中西 洋一郎¹，原 和彦¹,² 静岡大学電子工学研究所 $ ^{1} $，創造科学技術大学院 $ ^{2} $， $ ^{0} $李"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01510_jaibs_14_2_14_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 6,
+    "unknown": 1
+   },
+   "gold_n": 18,
+   "miss_n": 8,
+   "pred_n": 10,
+   "samples": {
+    "latex_sup": [
+     2,
+     "の占有率を50%、30%、20%とした場合、HHIは  50^{2}+30^{2}+20^{2}=3,800 として計算される。"
+    ],
+    "paren": [
+     1,
+     "題があるので、読者にはそこの部分は考慮してみてもらいたい。(1) セクションⅣではASEANとパートナー国、特に日本は強靭な"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01511_jscfw_14_0_14_35",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 6,
+    "unknown": 3
+   },
+   "gold_n": 18,
+   "miss_n": 9,
+   "pred_n": 9,
+   "samples": {
+    "paren": [
+     1,
+     "る. 2. 調査期間：平成17年4～6月. 3. 調査内容：1）属性：子どもの出生順位，母親の職業，家族形態 2）サービスの"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01526_jar_24_3_24_3_201",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0,
+    "unknown": 1
+   },
+   "gold_n": 14,
+   "miss_n": 3,
+   "pred_n": 12,
+   "samples": {
+    "latex_sup": [
+     1,
+     "計と 多分散フライアッシュ粒子による特性評価 兼保 直樹  ^{1*} ·山形 定  ^{2} ·小林 拓  ^{3} Desig"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01532_jin_125_0_125_KJ00007563162",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 11
+   },
+   "gold_n": 12,
+   "miss_n": 12,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     2,
+     "{xy}=\\frac{\\exp\\left(-\\frac{(x^{2}+y^{2})}{2\\sigma^{2}}\\right)}{"
+    ],
+    "paren": [
+     1,
+     "舶の船名データベースもない。 小型船舶の船名読み取りには、(1)船のカラー画像から文字列の抽出⁽¹⁾(2)(3)(4)(5)"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01564_jsapmeeting_2015.1_0_2015.1_2121",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 1,
+    "paren": 1
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 0,
+   "samples": {
+    "html_sup": [
+     3,
+     "界電流(Ic)以上の電流Iと電圧Vの関係式は以下のようになる<sup>3）</sup>。 <table><tr><td>$ V_G "
+    ],
+    "latex_sup": [
+     1,
+     "de separated by a trench 守屋雅隆 $ ^{1} $、新夕智啓 $ ^{1} $、河原木槙二 $ ^{1} $、"
+    ],
+    "paren": [
+     2,
+     "teristics. $$ V = K(I^2 - I_c^2) \\cdots (1) $$ V _ { G } = 0 \\"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01568_jcns_25_5_25_402",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 4,
+    "paren": 1
+   },
+   "gold_n": 9,
+   "miss_n": 5,
+   "pred_n": 10,
+   "samples": {
+    "latex_sup": [
+     2,
+     "えるこの知見は1905年のアインシュタインの論文で記述された$^{2)}$。Fickの第1法則が、ある濃度勾配下での物質移動を伴う相互"
+    ],
+    "paren": [
+     9,
+     "ovasc Dis 24: e157-159, 2015. 9) Moseley ME, Kucharczyk J, Min"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01597_koron_64_7_64_7_471",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 2,
+    "paren": 1
+   },
+   "gold_n": 8,
+   "miss_n": 4,
+   "pred_n": 9,
+   "samples": {
+    "html_sup": [
+     3,
+     "おいてくし形高分子と同様の規則構造を形成することを見いだした<sup>3),4)</sup>，PVPh-NDOA 櫛形複合体は，分子"
+    ],
+    "latex_sup": [
+     1,
+     "体を得た．得られた複合体を 2 日間真空乾燥し，試料とした $ ^{1} $ 財団法人高輝度光科学研究センター/SPring-8（〓67"
+    ],
+    "paren": [
+     5,
+     "媒中では特徴的な会合挙動を示すことが予測でき<sup>1),5),6)</sup>，極めて興味深い．本研究では，PVPh-N"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01681_jsmemsd_2011_0_2011_35",
+   "forms": {
+    "ayear": 0,
+    "bracket": 2,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 4,
+   "miss_n": 2,
+   "pred_n": 2,
+   "samples": {
+    "bracket": [
+     1,
+     "作業を行う装置である産業用ロボットが様々な形で活用されている[1,2]. 内部プログラムで予想される現場の状況と, 実際の状況とで"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01723_jsmezairiki_2001_0_2001_575",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 3
+   },
+   "gold_n": 4,
+   "miss_n": 3,
+   "pred_n": 1,
+   "samples": {
+    "paren": [
+     3,
+     "=0.34$ の一定とする。弾性コンプライアンスには銅の値(3)を用いて解析を行った。 本研究ではこの様な弾性応力場の構造を"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01792_sfj_54_12_54_12_840",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 2
+   },
+   "gold_n": 9,
+   "miss_n": 3,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     9,
+     "の地球温暖化防止への貢献を定量化した結果を表 2 に示す  ^{9)} 。これらの試算結果は，将来の IT 技術の進化や社会への普"
+    ],
+    "paren": [
+     3,
+     "3. 2 省エネ製品の普及促進の効果（迅速循環） $ ^{(3),4)} $ 製品を長く使い，使い終わった製品の部品や材料を"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01801_jjlawpsychology_19_1_19_67",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1,
+    "unknown": 5
+   },
+   "gold_n": 8,
+   "miss_n": 6,
+   "pred_n": 2,
+   "samples": {
+    "paren": [
+     2,
+     "についても検討を行っている(この意味でグループダイナミクス(2)の観点からの研究といえよう)。さらに、裁判員制度を社会と制度"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01805_phlebol_31_1_31_19-28",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 2
+   },
+   "gold_n": 11,
+   "miss_n": 4,
+   "pred_n": 11,
+   "samples": {
+    "latex_sup": [
+     14,
+     "える。Cancer-VTEではないが診断時Dダイマー高値  ^{14)} や抗凝固療法終了後のDダイマー増悪  ^{15)} が再発"
+    ],
+    "paren": [
+     4,
+     "-51 一方でVTE予防ガイドラインが2004年に初めて策定4)され肺血栓塞栓予防管理料が保険診療として算定可能となって以降"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01819_hct_5_2_5_27",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 25,
+    "paren": 2,
+    "unknown": 1
+   },
+   "gold_n": 50,
+   "miss_n": 28,
+   "pred_n": 24,
+   "samples": {
+    "latex_sup": [
+     11,
+     " ^{6}個 / 患者体重 kg）を投与し著明な改善を得た ^{11}。その後彼女らは，8 例のステロイド抵抗性急性 GVHD（g"
+    ],
+    "paren": [
+     22,
+     "}} $</td><td>55</td><td>0-64 (22)</td><td>II: 5, III: 25, IV: 2"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01827_jschn_33_0_33_33_106",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 4,
+    "unknown": 3
+   },
+   "gold_n": 13,
+   "miss_n": 7,
+   "pred_n": 8,
+   "samples": {
+    "paren": [
+     2,
+     "母子保健経験）の有無、所属機関、所属診療科について尋ねた。 2）看護職がもつ子育て世代包括支援センターに関する知識 ①子育て"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "01859_jrps_4_1_4_57",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 10
+   },
+   "gold_n": 25,
+   "miss_n": 12,
+   "pred_n": 13,
+   "samples": {
+    "latex_sup": [
+     12,
+     "^{*}_{i}=&\\beta_{0}+\\sum_{j=1}^{12}\\left(\\beta_{j}*participation_"
+    ],
+    "paren": [
+     9,
+     "するには，専門家との連携が重要であると指摘されており8), 9), 10), 11), 12), 13)，本交付金においても"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02084_kaiganrin_22_1_22_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 3,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 2,
+    "unknown": 6
+   },
+   "gold_n": 24,
+   "miss_n": 12,
+   "pred_n": 19,
+   "samples": {
+    "bracket": [
+     7,
+     "限界, 地形, 第33巻第3号, pp. 259-280. [7] 井出久登(1963):造園樹木の耐潮性に関する研究, 造園"
+    ],
+    "latex_sup": [
+     2,
+     "屋 翼²・関 波汐風² 吉崎真司 $ ^{1} $・川端茜 $ ^{2} $・土屋翼 $ ^{2} $・関波汐凪 $ ^{2} $ Da"
+    ],
+    "paren": [
+     3,
+     "倍率 63 倍)である．目視では難しいが，拡大すると(写真 3)，規則正しく並んでいる気孔列の間に小さな線状の傷が確認できた"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02096_chikusan_82_2_82_2_147",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 2,
+    "unknown": 7
+   },
+   "gold_n": 20,
+   "miss_n": 10,
+   "pred_n": 14,
+   "samples": {
+    "latex_sup": [
+     1,
+     "文〉 豚脂肪中のスカトール含量と官能評価への影響 西岡輝美 $ ^{1} $・石塚 譲 $ ^{1} $・因野要一 $ ^{1} $・入"
+    ],
+    "paren": [
+     3,
+     "スカトール含量がわずかに高かったが，有意な差ではなかった（図3）。 = 0.981～0.992 (P = 0.000) で，"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02138_faruawpsj_57_8_57_777",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0
+   },
+   "gold_n": 2,
+   "miss_n": 2,
+   "pred_n": 2,
+   "samples": {
+    "latex_sup": [
+     1,
+     "された医薬品規制調和国際会議のICH-E11ガイドライン  ^{1)} では,「小児への使用が想定される医薬品については,小児集団"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02146_kikaib1979_75_759_75_KJ00005879303",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2
+   },
+   "gold_n": 12,
+   "miss_n": 2,
+   "pred_n": 10,
+   "samples": {
+    "paren": [
+     10,
+     "図4にそれぞれ実線と点線で示す.ここで,ヒト赤血球  ^{(10)} およびPBSの各定数は,  \\epsilon_{cp}="
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02153_sci_SCI25_0_SCI25_800",
+   "forms": {
+    "ayear": 0,
+    "bracket": 4,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 8,
+   "miss_n": 5,
+   "pred_n": 3,
+   "samples": {
+    "bracket": [
+     5,
+     "er-Split Reference Application[5]であり，映像出力にはUnreal Engin 4を利用した["
+    ],
+    "paren": [
+     4,
+     "Fig.5のブロック線図のように構築した．ドライバの操作は（4）式で与えられるPIコントローラでモデル化されているドライバモ"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02192_jamt_73_3_73_23-108",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 4,
+    "paren": 1
+   },
+   "gold_n": 22,
+   "miss_n": 5,
+   "pred_n": 17,
+   "samples": {
+    "latex_sup": [
+     6,
+     "ATL または HAM を発症した症例が複数報告されている $ ^{6)} $ $ ^{7)} $。 III 方 法 1. HTLV-1 "
+    ],
+    "paren": [
+     10,
+     "るようになり現在の診療アルゴリズムの流れが確立された9), 10)。 1）HTLV-1 DNA 抽出法 核 酸 抽 出 装 置"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02209_jjsa_69_12_69_12_3028",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 11
+   },
+   "gold_n": 20,
+   "miss_n": 12,
+   "pred_n": 8,
+   "samples": {
+    "latex_sup": [
+     7,
+     "温存療法が次第に普及するようになった $ ^{3)} $～ $ ^{7)} $。それに伴い，乳腺診断の発達も目覚ましく，微小な病变や鑑別困"
+    ],
+    "paren": [
+     5,
+     " と頻度が低かった。 次に、「鑑別困難」症例，全17例を（表5）に示す。 腫瘤径が小さいものが多かったが，腫瘤径が大きい扁平"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02217_agcjchikyukagaku_73_1_73_15",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 10
+   },
+   "gold_n": 18,
+   "miss_n": 10,
+   "pred_n": 11,
+   "samples": {},
+   "zone": "A"
+  },
+  {
+   "doc": "02225_jasmin_2010s_0_2010s_0_3",
+   "forms": {
+    "ayear": 0,
+    "bracket": 3,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 10
+   },
+   "gold_n": 14,
+   "miss_n": 13,
+   "pred_n": 1,
+   "samples": {
+    "bracket": [
+     1,
+     "実証の取り組みを始めている。理論研究との連携が期待される。 [1] 河合忠彦 (2004) 『ダイナミック戦略論－ポジショニン"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02235_jjsnr_33_2_33_20100114010",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 4,
+    "paren": 0
+   },
+   "gold_n": 17,
+   "miss_n": 4,
+   "pred_n": 14,
+   "samples": {
+    "latex_sup": [
+     12,
+     ")}^{5)} ~  ^{11)} 。また，Lowton  ^{12)} は介護がもたらす主観的満足感（satisfacition）"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02240_jstroke_41_2_41_10626",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 1
+   },
+   "gold_n": 15,
+   "miss_n": 2,
+   "pred_n": 13,
+   "samples": {
+    "latex_sup": [
+     3,
+     "d>項目</td><td>リスト</td><td>CPSS $ ^{3} $</td><td>MPSS $ ^{5} $</td><td"
+    ],
+    "paren": [
+     12,
+     "節第3の内容は救急隊が携行する疾病観察カード(Fig. 1)12)に要点がまとめられており、救急隊はカードに沿って必要な患者情"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02254_jls_44_2_44_2_90",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 3,
+    "unknown": 4
+   },
+   "gold_n": 16,
+   "miss_n": 8,
+   "pred_n": 10,
+   "samples": {
+    "latex_sup": [
+     6,
+     "td></tr><tr><td>土量( $\\times 10^{6} \\text{m}^{3}$ )</td><td>1.4</"
+    ],
+    "paren": [
+     2,
+     "は，広渡ダムから約1．3km上流にあり西向き斜面である（図－2）。 地すべりの規模は幅100m，斜面長さ700m，推定深さ2"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02286_jscswabun_31_1_31_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 4,
+    "unknown": 4
+   },
+   "gold_n": 17,
+   "miss_n": 9,
+   "pred_n": 9,
+   "samples": {
+    "latex_sup": [
+     1,
+     "eft\\{1-F_{0}(\\tau_{i})\\right\\}^{1-d_{i}}\\right]^{a_{i}}\\\\&\\times\\left"
+    ],
+    "paren": [
+     3,
+     "$\\rho$ の因子が邪魔になるためである. 以降, (2.3) 式を推定方程式として推定量を求める方法を, Rootzén"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02303_jjcvs_37_2_37_2_112",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 2
+   },
+   "gold_n": 8,
+   "miss_n": 5,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     10,
+     "れる COPD 患者の呼吸困難を減少させる可能性が期待でき $ ^{10} $，神経変性疾患⁹や救急医療 $ ^{11,12} $でも有効"
+    ],
+    "paren": [
+     12,
+     "理学療法の経験. 理学療法学 32: 339, 2005. 12) 岡本博之, 丹野克俊, 松尾邦功ほか：陽陰圧体外式人工呼吸"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02311_jpsgaiyo_65.1.3_0_65.1.3_608_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     1,
+     "09) 124601. 21aPS-31 北大創成，北大理 $ ^{1} $，ILTSR Poland $ ^{2} $，UC San "
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "02340_pjsai_JSAI2021_0_JSAI2021_3G4GS2i02",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 6
+   },
+   "gold_n": 6,
+   "miss_n": 6,
+   "pred_n": 0,
+   "samples": {},
+   "zone": "A"
+  },
+  {
+   "doc": "10",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 8,
+    "paren": 0,
+    "unknown": 6
+   },
+   "gold_n": 17,
+   "miss_n": 14,
+   "pred_n": 35,
+   "samples": {
+    "latex_sup": [
+     1,
+     "では日本の労働者の4割近くが2つ以上の仕事を兼業している  ^{1} 。また、歴史的な側面からみれば、兼業という働き方は出稼ぎな"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "126_3_126_3_345",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 4
+   },
+   "gold_n": 8,
+   "miss_n": 5,
+   "pred_n": 3,
+   "samples": {
+    "latex_sup": [
+     6,
+     "り発生するホイルアーキング雑音も電気車雑音として挙げられる $ ^{6} $。 IEEJ Trans. IA, Vol.126, No."
+    ],
+    "paren": [
+     1,
+     "Automatic Train Control） $ ^{(1)} $ のように，機能の高度化を図った保安装置の実用化が行わ"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "2025S_0_2025S_15",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 1,
+   "miss_n": 1,
+   "pred_n": 0,
+   "samples": {
+    "paren": [
+     1,
+     "るためには異なる材料どうしを何らかの方法で接合する必要がある1)。これらの接合方法には、大別すると比較的低荷重を支持するため"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "2025_1",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2,
+    "unknown": 4
+   },
+   "gold_n": 10,
+   "miss_n": 6,
+   "pred_n": 22,
+   "samples": {
+    "paren": [
+     1,
+     "95 田井昭子，1966a，大阪市におけるボーリング（OD-1）コアの花粉分析（その1）—近畿地方の新期新生代層の研究V—，"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "31_1_31_KJ00009201115",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1,
+    "unknown": 1
+   },
+   "gold_n": 3,
+   "miss_n": 2,
+   "pred_n": 1,
+   "samples": {
+    "paren": [
+     2,
+     "ム医療、教育システムとその問題点について考察することとした 2）臨床検査技師の法的知識の現状 調査結果をみると、前述の法律に"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "35_12_35_12_737",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 3
+   },
+   "gold_n": 9,
+   "miss_n": 4,
+   "pred_n": 5,
+   "samples": {
+    "latex_sup": [
+     4,
+     "一 $ ^{3} $ 田口泰三 $ ^{3} $ 長原孝英 $ ^{4} $ 黒川淳一  ^{*1} 松井 純  ^{*2} 馬場淑郎 "
+    ],
+    "paren": [
+     5,
+     "ューザおよび羽根付きディフューザでは旋回失速を抑制し(4)(5)、インデューサの吸込み性能を飛躍的に向上させ(6)、また多段"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "38_0_38_78",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 0,
+    "paren": 2
+   },
+   "gold_n": 18,
+   "miss_n": 3,
+   "pred_n": 17,
+   "samples": {
+    "html_sup": [
+     23,
+     "業体調査票で利用可能な調査項目として、人工林の齢級構成別面積<sup>23)</sup>を指摘することができる。このあたりについては、"
+    ],
+    "paren": [
+     16,
+     "会林野整備計画書より、生産森林組合が設立された昭和53年当時16)の森林現況を見ると、総面積は445haで、このうち人工林が1"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "40_Supplement1_40_Supplement1_103",
+   "forms": {
+    "ayear": 0,
+    "bracket": 1,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 7,
+   "miss_n": 1,
+   "pred_n": 6,
+   "samples": {
+    "bracket": [
+     7,
+     "「楕円」を用いたものもなめらかに回転することが報告されている[7]．また，O-①ならびに O-②においては，支点・接地線以外の"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "55_1_55_B12009",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0
+   },
+   "gold_n": 18,
+   "miss_n": 3,
+   "pred_n": 16,
+   "samples": {
+    "latex_sup": [
+     16,
+     "，LDL コレステロールの直接法の精度が問題視されており  ^{16} ，測定試薬間のバラつき  ^{17} や高トリグリセリド血"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "59_3-4_59_79",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 3,
+    "unknown": 5
+   },
+   "gold_n": 18,
+   "miss_n": 10,
+   "pred_n": 15,
+   "samples": {
+    "latex_sup": [
+     2,
+     "てて 坂田晴香 $ ^{1)(3)}^{*} $·中川耕三 $ ^{2)} $·北澤健二 $ ^{2)} $·山本 澪 $ ^{2)} $"
+    ],
+    "paren": [
+     5,
+     "（COD および TOC）に及ぼす影響。水環境学会誌，44（5），135-148.  星加章，谷本照己，三島康史（1998）"
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "5_55",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 10
+   },
+   "gold_n": 30,
+   "miss_n": 11,
+   "pred_n": 21,
+   "samples": {
+    "latex_sup": [
+     22,
+     "の程度に関する情報を提供できる「プロテオーム時計」を提案  ^{22)} し, これは健康な老化を促進するための戦略立案を提供できる"
+    ],
+    "paren": [
+     23,
+     ". Nat Med. 2019;25:1843–1850. 23) Walker ME, Song RJ, Xu X, et "
+    ]
+   },
+   "zone": "A"
+  },
+  {
+   "doc": "00310_jsaisigtwo_2021_FIN-027_2021_87",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 1
+   },
+   "gold_n": 7,
+   "miss_n": 2,
+   "pred_n": 5,
+   "samples": {
+    "latex_sup": [
+     4,
+     "土日のみを除いた暦日数を12ヶ月で割ると21.7日になる． ^{4}a > 0 においても式 (5)～式 (8) のように 1 "
+    ],
+    "paren": [
+     5,
+     ")}{n_{0}(t)},}\\end{array} $$ (5) (6) $$ F_0^*(t) = S(t) \\left["
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00319_jsaeronbun_46_4_46_20154489",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 8,
+   "miss_n": 1,
+   "pred_n": 7,
+   "samples": {
+    "paren": [
+     8,
+     "SI 分布の周期性は曲げ波長の半波長で繰り返される  ^{(8)} ことから，波長が短くなる高い周波数では狭いエリアへの流入"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00328_aija_66_540_66_KJ00004226029",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 3
+   },
+   "gold_n": 12,
+   "miss_n": 5,
+   "pred_n": 7,
+   "samples": {
+    "latex_sup": [
+     2,
+     "気温度変動（冷房ピークカット運転） 見かけの比熱のモデル  ^{2),3),13)} をいくつか提案・検討  ^{6)} した中で, 潜熱蓄熱ボ"
+    ],
+    "paren": [
+     13,
+     "ピークカット運転） 見かけの比熱のモデル  ^{2),3),13)} をいくつか提案・検討  ^{6)} した中で, 潜熱蓄熱"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00334_jelectroph_51_3-4_51_3-4_21",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 1,
+    "unknown": 2
+   },
+   "gold_n": 12,
+   "miss_n": 6,
+   "pred_n": 7,
+   "samples": {
+    "latex_sup": [
+     3,
+     "s part of dopamine metabolism $ ^{3} $. Oxidative stress may cause n"
+    ],
+    "paren": [
+     5,
+     "athrm { \\cdot O H D A ^ { 4 , 5 ) } }. Total proteins of SH-SY5"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00345_sangyoeisei_55_1_55_B12009",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0
+   },
+   "gold_n": 10,
+   "miss_n": 3,
+   "pred_n": 16,
+   "samples": {
+    "latex_sup": [
+     16,
+     "，LDL コレステロールの直接法の精度が問題視されており  ^{16} ，測定試薬間のバラつき  ^{17} や高トリグリセリド血"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00420_jpsgaiyo_61.2.3_0_61.2.3_349_4",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 2
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     2,
+     "iety of Japan (JPS) 23pXK-7 Cu$^{2+}$の diamond chain を持つ純良試料の作成と磁性 "
+    ],
+    "paren": [
+     1,
+     "る2つの頂点をそれぞれ両隣と共有して鎖を形成する系を指す（図1）。Takano らは、図1にされた交換相互作用   J_{1"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00629_ajps_9_4_9_317",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 3
+   },
+   "gold_n": 17,
+   "miss_n": 3,
+   "pred_n": 14,
+   "samples": {
+    "paren": [
+     2,
+     "用磁性アタッチメントの利用頻度も増加することが予想される。 2）磁石構造体のサイズを適正に選択することで，維持力のコントロー"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00658_haigan_47_4_47_4_327",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 3,
+    "unknown": 3
+   },
+   "gold_n": 12,
+   "miss_n": 7,
+   "pred_n": 5,
+   "samples": {
+    "latex_sup": [
+     13,
+     "扁平上皮癌は独立した予後不良因子であるとする報告もみられ， $ ^{13} $腺扁平上皮癌が予後不良とする本研究とも一致する。 今回の研究"
+    ],
+    "paren": [
+     2,
+     ". 骨13名（15%）の順にみられた（重複あり）（Table2）。 臨床病理学的因子のうち単变量解析では，腫瘍サイズが4 c"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00660_asafas_20_2_20_195",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0,
+    "unknown": 11
+   },
+   "gold_n": 15,
+   "miss_n": 14,
+   "pred_n": 5,
+   "samples": {
+    "latex_sup": [
+     1,
+     "1年1月7日受理 本稿の舞台であるミャンマー連邦（ビルマ） $ ^{1} $は，人口の約7割を占める多数派民族ビルマ（Burmese，B"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00697_biophysico_16_0_16_68",
+   "forms": {
+    "ayear": 0,
+    "bracket": 1,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 1
+   },
+   "gold_n": 22,
+   "miss_n": 2,
+   "pred_n": 26,
+   "samples": {
+    "bracket": [
+     16,
+     "ds Res. 46, D754–D761 (2018). [16] The UniProt Consortium. UniPr"
+    ],
+    "paren": [
+     15,
+     "ation coefficient was about 0.15) between the two. Another rese"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00720_rigaku_40_2_40_KJ00008636894",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 4,
+    "paren": 0
+   },
+   "gold_n": 4,
+   "miss_n": 4,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "の筋炎患者に対する運動療法効果と運動負荷量の検討 山内真哉 $ ^{1)} $，森下慎一郎 $ ^{1)} $，真渊敏 $ ^{1)} $"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00724_fstr_23_2_23_237",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 1,
+    "unknown": 5
+   },
+   "gold_n": 15,
+   "miss_n": 9,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     1,
+     "Digital Camera Takenobu OGAWA $ ^{1} $ and Shuji ADACHI $ ^{2*} $  $"
+    ],
+    "paren": [
+     4,
+     "ance (VAR) is defined by Eq. (4). Eq. 3 240 T. Ogawa & S. Adac"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 10
+   },
+   "gold_n": 11,
+   "miss_n": 10,
+   "pred_n": 1,
+   "samples": {
+    "paren": [
+     1,
+     "e configurations. References (1) Charwat, A.F. et al., An inve"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00777_reccej_62_2_62_19",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0
+   },
+   "gold_n": 12,
+   "miss_n": 2,
+   "pred_n": 15,
+   "samples": {
+    "latex_sup": [
+     7,
+     "る利用者満足度を扱った研究としては，大浦・中山（2020） $ ^{7} $による研究や神部ら（2011） $ ^{8} $による研究等"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00780_jsg_30_2_30_80",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 6,
+    "latex_sup": 0,
+    "paren": 8
+   },
+   "gold_n": 26,
+   "miss_n": 14,
+   "pred_n": 12,
+   "samples": {
+    "html_sup": [
+     5,
+     "そのなかでも学習記憶能力の低下を引き起こすとの報告はみられる<sup>5〜7)</sup>。また，当講座の加藤ら<sup>2)</s"
+    ],
+    "paren": [
+     7,
+     "習記憶能力の低下を引き起こすとの報告はみられる<sup>5〜7)</sup>。また，当講座の加藤ら<sup>2)</sup>"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00903_jspfsm_66_5_66_386",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 1,
+    "latex_sup": 1,
+    "paren": 1,
+    "unknown": 4
+   },
+   "gold_n": 9,
+   "miss_n": 7,
+   "pred_n": 2,
+   "samples": {
+    "html_sup": [
+     4,
+     " l o g _ { 1 0 } V _ { E } }とV<sup>4</sup> O<sub>2</sub>（mL/min）の回"
+    ],
+    "latex_sup": [
+     2,
+     " $ ^{1} $，森合真由美 $ ^{1} $，重川敬三 $ ^{2} $  $ ^{1} $秋田市保健所保健予防課， $ ^{2} "
+    ],
+    "paren": [
+     7,
+     "危険因子の解析（祖父江. 医学界新聞 2017;3205: 7）を用いて，短命をもたらす危険因子（長寿阻害因子）を確定して，"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00930_ijoms_19_2_19_71",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 9,
+    "unknown": 1
+   },
+   "gold_n": 14,
+   "miss_n": 10,
+   "pred_n": 6,
+   "samples": {
+    "paren": [
+     7,
+     "es is especially important（3– 7）. Correspondence to： Hiroya Go"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0,
+    "unknown": 11
+   },
+   "gold_n": 24,
+   "miss_n": 13,
+   "pred_n": 22,
+   "samples": {
+    "latex_sup": [
+     1,
+     "ako Tanaka², Kohei Watanabe²  $ ^{1} $福岡県保健環境研究所，福岡県太宰府市向佐野39 $ ^{2}"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "00998_livestocktechnology_2021_794-Jul._2021_22",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 6,
+   "miss_n": 1,
+   "pred_n": 6,
+   "samples": {
+    "latex_sup": [
+     3,
+     "668、都府県で1.03であった。松岡と寺脇(2002)  ^{3)} は、1998年の北海道における条件で、在群期間3年、平均乳"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01016_jsmeapbio_2007.3_0_2007.3_S116",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0
+   },
+   "gold_n": 3,
+   "miss_n": 3,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     " IN STROKE PATIENTS P.J. Tsai $ ^{1,2} $, J.S. Chern $ ^{2} $, H.S. Ch"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01045_cookeryscience_43_2_43_57",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 3
+   },
+   "gold_n": 17,
+   "miss_n": 4,
+   "pred_n": 13,
+   "samples": {
+    "latex_sup": [
+     4,
+     "ころが正直なところです。 3) ビールのヘッドに関する研究 $ ^{4} $ 本研究は，一人の学生がビールのおいしさについて研究をしたい"
+    ],
+    "paren": [
+     2,
+     "っていますが，貴重な情報がいっぱい残っており何か有効利用で 2) 色彩調和に関する研究 $ ^{1,3} $ ある時，醤油メ"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01048_uhs_2014_85_2014_15",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0,
+    "unknown": 9
+   },
+   "gold_n": 22,
+   "miss_n": 12,
+   "pred_n": 10,
+   "samples": {
+    "latex_sup": [
+     2,
+     "世帯貯蓄、配偶者の有無）をそれぞれ説明変数として採用した  ^{2} 。さらに、レモン仮説を検証する際に重要となる説明変数として"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01061_johokanri_55_10_55_705",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2
+   },
+   "gold_n": 6,
+   "miss_n": 2,
+   "pred_n": 4,
+   "samples": {
+    "paren": [
+     2,
+     "テムを作れるのではないかという考えからsocio-sense2）と名付けたシステムを2003年より開発してきた。動画1に震災"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01096_johokanri_45_9_45_9_613",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 4
+   },
+   "gold_n": 11,
+   "miss_n": 4,
+   "pred_n": 7,
+   "samples": {
+    "paren": [
+     6,
+     "ンクしないケースが発生する。この解決は次の手順で行われる(図6)。 まず，S·F·Xを導入した機関はCrossRefにそのI"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01110_apg_69_2_69_201722",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 4,
+    "paren": 0,
+    "unknown": 5
+   },
+   "gold_n": 18,
+   "miss_n": 9,
+   "pred_n": 10,
+   "samples": {
+    "latex_sup": [
+     1,
+     "ava, Indonesia KENJI SUETSUGU $ ^{1,*} $, ARIEF HIDAYAT $ ^{2} $ AND H"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01113_jnms_80_1_80_25",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 5,
+    "latex_sup": 10,
+    "paren": 2,
+    "unknown": 3
+   },
+   "gold_n": 25,
+   "miss_n": 20,
+   "pred_n": 8,
+   "samples": {
+    "html_sup": [
+     15,
+     "of Diet in Renal Disease study<sup>15</sup>. A total of 34 subjects"
+    ],
+    "latex_sup": [
+     2,
+     "r><tr><td>eGFR (mL/min/1.73 m $ ^{2} $)</td><td>70.6  $ \\pm $ 16.6</"
+    ],
+    "paren": [
+     3,
+     "n the combination group (Fig. 3). In addition, the Sokolow-Lyo"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01150_stijournal_20_1_20_65",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0,
+    "unknown": 7
+   },
+   "gold_n": 7,
+   "miss_n": 7,
+   "pred_n": 0,
+   "samples": {},
+   "zone": "B"
+  },
+  {
+   "doc": "01162_ikakikaigaku_75_10_75_KJ00003953671",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 1
+   },
+   "gold_n": 2,
+   "miss_n": 2,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "式化し達成度や進ちょく状況を評価する戦略的経営手法である  ^{1,2)} 。患者の安全性と病院の経済性を担う臨床工学部門の継続的な成"
+    ],
+    "paren": [
+     2,
+     "成度や進ちょく状況を評価する戦略的経営手法である  ^{1,2)} 。患者の安全性と病院の経済性を担う臨床工学部門の継続的な"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01372_jscejsp_71_1_71_32",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 16
+   },
+   "gold_n": 40,
+   "miss_n": 18,
+   "pred_n": 22,
+   "samples": {
+    "latex_sup": [
+     11,
+     "いる(図-1参照). 自然災害による「犠牲者ゼロ」の取組み $ ^{11} $において平成23年度までにDMATを1000チームまで増強す"
+    ],
+    "paren": [
+     13,
+     "比率が1になる時間(t=T)までの累積死亡者数を求めると式(13)のようになる  $$ \\sum_{t_{1}}^{T}D_{"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01404_pjab_86_8_86_8_769",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 13,
+   "miss_n": 1,
+   "pred_n": 14,
+   "samples": {
+    "latex_sup": [
+     11,
+     "he maps of gravity anomalies. $ ^{11} $ The Ocean Research Institute "
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01433_jsdt_55_10_55_581",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0
+   },
+   "gold_n": 8,
+   "miss_n": 1,
+   "pred_n": 13,
+   "samples": {
+    "latex_sup": [
+     5,
+     " 版)」からは透析患者における抗ウイルス治療が推進された  ^{5)} . しかし透析専門医における C 型肝炎治療ガイドラインの"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01447_photogrst_74_6_74_290",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 4,
+    "latex_sup": 3,
+    "paren": 1
+   },
+   "gold_n": 35,
+   "miss_n": 8,
+   "pred_n": 44,
+   "samples": {
+    "html_sup": [
+     20,
+     "-to-ligand chargetransfer）なので <sup>20）21）</sup>，電子遷移に伴い電子は空間的にも大きく移"
+    ],
+    "latex_sup": [
+     3,
+     "は Fig. 5 に示されるような比表面積が大きい薄板状粒子$^{3)4)}$ の表面にシアニン色素を敷き詰め, Fig. 6 に示される"
+    ],
+    "paren": [
+     4,
+     ". 5 に示されるような比表面積が大きい薄板状粒子$^{3)4)}$ の表面にシアニン色素を敷き詰め, Fig. 6 に示さ"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01895_jachn_13_2_13_KJ00009468263",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 1
+   },
+   "gold_n": 13,
+   "miss_n": 3,
+   "pred_n": 10,
+   "samples": {
+    "latex_sup": [
+     9,
+     "のわが国における退院計画の実践や研究からの知見においても  ^{9) \\sim 14)} ，認知症を有する人とその家族を対象とする退院計画では，入院"
+    ],
+    "paren": [
+     14,
+     "計画の実践や研究からの知見においても  ^{9) \\sim 14)} ，認知症を有する人とその家族を対象とする退院計画では，入"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01907_jsr_74_3_74_469",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0,
+    "unknown": 6
+   },
+   "gold_n": 20,
+   "miss_n": 9,
+   "pred_n": 39,
+   "samples": {
+    "latex_sup": [
+     4,
+     "条件をすべて満たし，メイクも完璧と高く評価されている。彼女 $ ^{4} $のパフォーマンスは，トークに含意された政治的メッセージと，見"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01927_jasmin_2015s_0_2015s_25",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 3
+   },
+   "gold_n": 6,
+   "miss_n": 3,
+   "pred_n": 7,
+   "samples": {
+    "paren": [
+     8,
+     "ーション ビジネスモデル設計書(訳:小山龍介)」、翔泳社。 8) 日経 BP 社 Web ページ 2012 年 7 月 2 "
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01978_jsppe_39_1_39_39-1-03",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 6,
+    "unknown": 3
+   },
+   "gold_n": 24,
+   "miss_n": 9,
+   "pred_n": 24,
+   "samples": {
+    "paren": [
+     3,
+     "ゴール型を対象とした研究（奥村ら，2020b）が見られる． 3) 北原ら（2003）及び岩田ら（2006）は，4年生を対象に"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "01979_tak_46_4_46_KJ00005709359",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2,
+    "unknown": 10
+   },
+   "gold_n": 12,
+   "miss_n": 12,
+   "pred_n": 0,
+   "samples": {
+    "paren": [
+     5,
+     "違い）を抽出したものや瓦屋根の家屋が抽出されたものが多い (5）SP<sub>＝</sub>50 にした場合に発生する小さな"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "02019_jbr_34_2_34_71",
+   "forms": {
+    "ayear": 0,
+    "bracket": 3,
+    "html_sup": 0,
+    "latex_sup": 1,
+    "paren": 0,
+    "unknown": 3
+   },
+   "gold_n": 18,
+   "miss_n": 7,
+   "pred_n": 11,
+   "samples": {
+    "bracket": [
+     7,
+     "tion of fibrin polymerization [7–10] and the change in the rheolog"
+    ],
+    "latex_sup": [
+     3,
+     "_{G^{\\prime}} $\\n( $ \\times 10^{3} $ s)</td><td>$ \\Delta G^{\\prime"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "02025_jsmezairiki_2004_0_2004_221",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 2,
+    "paren": 0
+   },
+   "gold_n": 2,
+   "miss_n": 2,
+   "pred_n": 0,
+   "samples": {
+    "latex_sup": [
+     1,
+     "を考慮した損傷メカニズムの解明もまた重要な検討課題である  ^{1)} . 本研究では, TBC のき裂生長やはく離に及ぼす力学的"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "02046_jans_40_0_40_40529",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 2,
+    "unknown": 2
+   },
+   "gold_n": 17,
+   "miss_n": 7,
+   "pred_n": 11,
+   "samples": {
+    "latex_sup": [
+     1,
+     "1),*, 山崎達枝 2), 久保田聰美 3) 西上あゆみ $ ^{1)} $,*,山崎達枝 $ ^{2)} $，久保田聰美 $ ^{3)"
+    ],
+    "paren": [
+     8,
+     "d>精神科病院</td><td>16</td><td>(0.8)</td><td>—</td><td>—</td><td>1"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "02064_jjspm_65_10_65_629",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 3,
+    "paren": 0
+   },
+   "gold_n": 13,
+   "miss_n": 3,
+   "pred_n": 11,
+   "samples": {
+    "latex_sup": [
+     11,
+     "かめられた。 3 BT NC 三次元集積膜の特異な誘電特性 $ ^{11,12,16,17} $ ディップコートにより得られた BT NC 三次元集積膜につ"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+   "forms": {
+    "ayear": 0,
+    "bracket": 5,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 0
+   },
+   "gold_n": 5,
+   "miss_n": 5,
+   "pred_n": 0,
+   "samples": {
+    "bracket": [
+     1,
+     " quantum circuit. Telecloning [1] and quantum information distr"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "02561_bbb_70_7_70_50562",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 5,
+    "latex_sup": 2,
+    "paren": 12
+   },
+   "gold_n": 24,
+   "miss_n": 19,
+   "pred_n": 5,
+   "samples": {
+    "html_sup": [
+     8,
+     " achieved. Our previous papers<sup>8,9)</sup> report that single-c"
+    ],
+    "latex_sup": [
+     24,
+     "ght also have been exhibited. $ ^{24,25} $ It has been reported that the"
+    ],
+    "paren": [
+     1,
+     "</td></tr></table> References 1) Horwath, C. C., Impact of nut"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "23_3_23_404",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 2,
+    "unknown": 7
+   },
+   "gold_n": 9,
+   "miss_n": 9,
+   "pred_n": 0,
+   "samples": {
+    "paren": [
+     7,
+     "8] 國吉康夫：知的行動の発生原理，本レクチャーシリーズ (7)，人工知能学会誌，Vol. 23, No.2, pp. 28"
+    ]
+   },
+   "zone": "B"
+  },
+  {
+   "doc": "54_2_54_JJID.2001.47",
+   "forms": {
+    "ayear": 0,
+    "bracket": 0,
+    "html_sup": 0,
+    "latex_sup": 0,
+    "paren": 30,
+    "unknown": 13
+   },
+   "gold_n": 43,
+   "miss_n": 43,
+   "pred_n": 0,
+   "samples": {
+    "paren": [
+     1,
+     "1iferative disorders in 1986 (1), and has been divided int two"
+    ]
+   },
+   "zone": "B"
+  }
+ ],
+ "total_missed": 1025
+}
