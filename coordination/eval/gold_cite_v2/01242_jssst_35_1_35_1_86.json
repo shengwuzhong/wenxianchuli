@@ -1,0 +1,42 @@
+{
+ "doc": "01242_jssst_35_1_35_1_86",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "$ ^{1} $",
+  "[Denis Baylor et al., TFX: A TensorFlow-Based Production-Scale Machine Learning Platform]",
+  "[Yanfang Ye et al., HinDroid: An Intelligent Android Malware Detection System Based on Structured Heterogeneous Information Network]",
+  "[Jacob Abernethy et al., A Data Science Approach to Understanding Residential Water Contamination in Flint]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "から発効する予定である $ ^{1} $. 招待講演はこのような背景"
+  },
+  {
+   "mark": "Yanfang Ye et al.",
+   "quote": "最優秀論文である [Yanfang Ye et al., HinDroid"
+  },
+  {
+   "mark": "Rebecca S. Portnoff et al.",
+   "quote": "印象深く感じられた。[Rebecca S. Portnoff et al., Backpage"
+  },
+  {
+   "mark": "Jacob Abernethy et al.",
+   "quote": "ものであった。[Jacob Abernethy et al., A Data Science"
+  },
+  {
+   "mark": "Jun Zhou et al.",
+   "quote": "事例紹介があった. [Jun Zhou et al., KunPeng: Parameter"
+  },
+  {
+   "mark": "Denis Baylor et al.",
+   "quote": "Google が発表した [Denis Baylor et al., TFX: A TensorFlow-Based"
+  },
+  {
+   "mark": "Daniel Hill et al.",
+   "quote": "最優秀作品[Daniel Hill et al., An Eficient Bandit Algorithmfor"
+  }
+ ],
+ "rejected": []
+}

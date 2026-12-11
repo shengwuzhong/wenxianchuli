@@ -1,0 +1,20 @@
+{
+ "doc": "00593_itewac_2011_0_2011_3_4",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "ダウンローダブル CAS（以下，D-CAS）の研究を進めている[1]．"
+  },
+  {
+   "mark": "2",
+   "quote": "BS デジタル放送の場合には350ms 程度 [2]を要する．"
+  }
+ ],
+ "rejected": []
+}

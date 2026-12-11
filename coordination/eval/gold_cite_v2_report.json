@@ -1,10 +1,10 @@
 {
  "docs": 238,
- "docs_with_v2": 107,
- "marks_added": 406,
+ "docs_with_v2": 135,
+ "marks_added": 427,
  "mean_extra_new": 0.1592,
  "mean_extra_old": 0.2794,
- "mean_recall_new": 0.4406,
+ "mean_recall_new": 0.4386,
  "mean_recall_old": 0.4825,
  "rows": [
   {
@@ -872,11 +872,11 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 3,
    "doc": "00607_amjspp_20_0_20_132",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 2,
+   "gold_new_n": 5,
    "gold_old_n": 2,
    "pred_n": 0,
    "recall_new": 0.0,
@@ -956,14 +956,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 1,
    "doc": "00809_materia1994_41_10_41_10_668",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 18,
+   "gold_new_n": 19,
    "gold_old_n": 18,
    "pred_n": 9,
-   "recall_new": 0.5,
+   "recall_new": 0.474,
    "recall_old": 0.5,
    "zone": "A"
   },
@@ -980,14 +980,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 8,
    "doc": "00817_shigentosozai_118_3-4_118_3-4_191",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 9,
+   "gold_new_n": 17,
    "gold_old_n": 9,
    "pred_n": 3,
-   "recall_new": 0.333,
+   "recall_new": 0.176,
    "recall_old": 0.333,
    "zone": "A"
   },
@@ -1004,14 +1004,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 2,
    "doc": "00831_jasmin_2011f_0_2011f_0_26",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 2,
+   "gold_new_n": 4,
    "gold_old_n": 2,
    "pred_n": 1,
-   "recall_new": 0.5,
+   "recall_new": 0.25,
    "recall_old": 0.5,
    "zone": "A"
   },
@@ -1196,14 +1196,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 1,
    "doc": "01199_ringe1998_66_7_66_7_1517",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 11,
+   "gold_new_n": 12,
    "gold_old_n": 11,
    "pred_n": 6,
-   "recall_new": 0.545,
+   "recall_new": 0.5,
    "recall_old": 0.545,
    "zone": "A"
   },
@@ -1364,11 +1364,11 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 6,
    "doc": "01275_pacjpa_74_0_74_2PM141",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 6,
+   "gold_new_n": 12,
    "gold_old_n": 6,
    "pred_n": 0,
    "recall_new": 0.0,

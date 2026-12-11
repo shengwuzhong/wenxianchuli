@@ -1,0 +1,23 @@
+{
+ "doc": "01192_jsmemecjo_2009.4_0_2009.4_147",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{1)}",
+  "^{2)}",
+  "③)"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "人工関節が注目されている．  ^{1)}"
+  }
+ ],
+ "rejected": [
+  {
+   "mark": "2,3",
+   "quote": "明らかにした。  ^{2)} ③) そこで",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}

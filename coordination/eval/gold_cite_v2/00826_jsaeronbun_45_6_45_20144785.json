@@ -1,0 +1,52 @@
+{
+ "doc": "00826_jsaeronbun_45_6_45_20144785",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{①}",
+  "^{②}",
+  "^{3)}",
+  "^{4)}",
+  "^{5)}",
+  "^{6)}",
+  "^{7)}"
+ ],
+ "accepted": [
+  {
+   "mark": "6",
+   "quote": "表1に示すR26～R29の4式⁽⁶⁾を加え"
+  }
+ ],
+ "rejected": [
+  {
+   "mark": "1",
+   "quote": "実用的な時間で計算できるソフトウェアを作成 $ ^{①} $し",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "2",
+   "quote": "着火遅れをLivengood-Wu積分法 $ ^{②} $によるモデル計算",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "3",
+   "quote": "幾つかの素反応モデル⁽³⁾⁽⁴⁾が公開されている",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "4",
+   "quote": "素反応モデル⁽³⁾⁽⁴⁾が公開されている",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "5",
+   "quote": "ヘブタン-イソオクタン混合燃料の素反応モデル⁽⁵⁾を選び",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "7",
+   "quote": "拡大Zeldovich機構の3式⁽⁷⁾をR30～R32に加えて",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}

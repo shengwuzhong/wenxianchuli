@@ -1,0 +1,20 @@
+{
+ "doc": "00831_jasmin_2011f_0_2011f_0_26",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "Beech（2000）",
+  "林（2002）"
+ ],
+ "accepted": [
+  {
+   "mark": "Beech 2000",
+   "quote": "Beech（2000）の 16項目を参考に"
+  },
+  {
+   "mark": "林 2002",
+   "quote": "林（2002）に倣い達成率を計上してみたが"
+  }
+ ],
+ "rejected": []
+}

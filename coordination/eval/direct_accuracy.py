@@ -23,7 +23,11 @@ import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ROOTS = {"A": os.path.join(ROOT, "out"), "B": os.path.join(ROOT, "zones", "zone_b", "out")}
-GOLD = os.path.join(ROOT, "coordination", "eval", "eval16_gold.json")
+_GOLD_V1 = os.path.join(ROOT, "coordination", "eval", "eval16_gold.json")
+_GOLD_V2 = os.path.join(ROOT, "coordination", "eval", "eval16_gold_cite_v2.json")
+# 2026-12-11[T-20261211-GOLD-CITE-V2] 引文句 gold 是抽样标注，已用 LLM 取证补全（抽样复核 28/30 正确）。
+# v2 只把 citation_spans 扩成并集，其余字段与 v1 完全相同；存在即默认使用，可用 --gold 显式覆盖。
+GOLD = _GOLD_V2 if os.path.isfile(_GOLD_V2) else _GOLD_V1
 
 CLASSES = [
     ("标题", "title", "title", False),
@@ -347,6 +351,7 @@ def main():
         print("%-8s %6d %6d %6d %6d %6d %6s %6s" % (
             r["cls"], r["denom"], r["correct"], r["wrong"], r["miss"], r["backfill"],
             pc(r["accuracy"]), pc(r["ceiling"])))
+    print("gold 文件: %s" % os.path.basename(a.gold))
     print("引文句另报: 平均召回 %s · 召回>=90%% 的篇 %s · 平均多余率 %s (分母 %d)"
           % (pc(cite_recall), pc(cite_cov90_rate), pc(cite_extra_rate), cite_cov_n))
     print("written:", p)

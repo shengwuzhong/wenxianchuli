@@ -1,0 +1,25 @@
+{
+ "doc": "00583_jsmemdt_2002.2_0_2002.2_237",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{[1]}",
+  "^{[2]}",
+  "^{[3]}"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "Savage $ ^{[1]} $</td><td>寿命"
+  },
+  {
+   "mark": "2",
+   "quote": "久保 $ ^{[2]} $</td><td>歯元応力，ヘルツ応力"
+  },
+  {
+   "mark": "3",
+   "quote": "Wang $ ^{[3]} $</td><td>サイズ，重量"
+  }
+ ],
+ "rejected": []
+}
