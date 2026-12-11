@@ -1,0 +1,61 @@
+{
+ "doc": "00528_ssi_4_1_4_1",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "(Gintis, 2009)",
+  "(Ledyard, 1995; Chaundhri, 2008)",
+  "(e.g. Fehr & Gächter, 2000)",
+  "(e.g. Fehr & Fischbacher, 2004)",
+  "(e.g. Sefton et al, 2007)",
+  "(Thom, 1975; Vladmir, 1992)",
+  "(e.g. Lichtenstein et al., 1978)",
+  "（例えば竹村（2009）など）",
+  "Fischbacher（2007）",
+  "（Neitzel, & Sääksvuori, 2013）",
+  "(Akaike, 1973)",
+  "（R Core Team, 2014）",
+  "（Bates et al, 2014）",
+  "（Kuznetsova et al, 2014）",
+  "（Wickham, 2014）"
+ ],
+ "accepted": [
+  {
+   "mark": "Gintis, 2009",
+   "quote": "指摘されており(Gintis, 2009), 重要な示唆"
+  },
+  {
+   "mark": "Ledyard, 1995",
+   "quote": "積み重ねられてきた(Ledyard, 1995; Chaundhri, 2008)。"
+  },
+  {
+   "mark": "Chaundhri, 2008",
+   "quote": "積み重ねられてきた(Ledyard, 1995; Chaundhri, 2008)。"
+  },
+  {
+   "mark": "Fehr & Gächter, 2000",
+   "quote": "第二者処罰(e.g. Fehr & Gächter, 2000), 第三者処罰"
+  },
+  {
+   "mark": "Fehr & Fischbacher, 2004",
+   "quote": "第三者処罰(e.g. Fehr & Fischbacher, 2004), 報酬"
+  },
+  {
+   "mark": "Sefton et al, 2007",
+   "quote": "報酬(e.g. Sefton et al, 2007)などの有用性"
+  },
+  {
+   "mark": "Thom, 1975",
+   "quote": "定義される(Thom, 1975; Vladmir, 1992)。換言すれば"
+  },
+  {
+   "mark": "Vladmir, 1992",
+   "quote": "定義される(Thom, 1975; Vladmir, 1992)。換言すれば"
+  },
+  {
+   "mark": "Lichtenstein et al., 1978",
+   "quote": "言及されることが多い(e.g. Lichtenstein et al., 1978)。しかしながら"
+  }
+ ],
+ "rejected": []
+}

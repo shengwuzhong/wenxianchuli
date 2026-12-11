@@ -1,0 +1,99 @@
+{
+ "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "¹",
+  "²",
+  "³",
+  "⁴",
+  "⁵,⁶⁾",
+  "³⁾",
+  "⁶,⁷)",
+  "⁸",
+  "⁹",
+  "¹⁰⁾",
+  "¹²",
+  "¹³)",
+  "¹⁴)",
+  "¹⁵)",
+  "¹⁶)",
+  "¹⁷)",
+  "¹⁸)",
+  "¹⁹)"
+ ],
+ "accepted": [
+  {
+   "mark": "6,7",
+   "quote": "陽性的中率の低さも指摘されている<sup>6,</sup> <sup>7)</sup>．"
+  },
+  {
+   "mark": "8",
+   "quote": "高度石灰化によるbloomingアーチファクト $ ^{8} $"
+  },
+  {
+   "mark": "12",
+   "quote": "CAD)システム $ ^{12} $の開発を目指している"
+  },
+  {
+   "mark": "13",
+   "quote": "DCNN)<sup>13)</sup> を用いて自動分類する"
+  },
+  {
+   "mark": "14",
+   "quote": "画像認識では DCNN がよく用いられている<sup>14)</sup>．"
+  },
+  {
+   "mark": "15",
+   "quote": "LeNet<sup>15)</sup>，AlexNet"
+  },
+  {
+   "mark": "16",
+   "quote": "AlexNet<sup>16)</sup>，GoogLeNet"
+  },
+  {
+   "mark": "17",
+   "quote": "GoogLeNet<sup>17)</sup> を用いた"
+  },
+  {
+   "mark": "18",
+   "quote": "SGD)<sup>18)</sup>，他は DIGITS"
+  },
+  {
+   "mark": "19",
+   "quote": "最低限求められる基準である 80％<sup>19)</sup> は満たした"
+  }
+ ],
+ "rejected": [
+  {
+   "mark": "1",
+   "quote": "臨床の現場で確立した検査方法となった¹。",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "2",
+   "quote": "近年は CTCA が第一選択になりつつある²。",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "3",
+   "quote": "血管壁のプラークの性状についても画像化が可能な点である³⁾。",
+   "why": "quote_not_found"
+  },
+  {
+   "mark": "4",
+   "quote": "狭窄の診断に有用であるとされる⁴⁾。",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "5,6",
+   "quote": "高い陰性的中率も多数報告されていることから⁵,⁶⁾",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "9,10",
+   "quote": "石灰化スコアを自動判定する研究や $ ^{9} $⁽¹⁰⁾は",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}

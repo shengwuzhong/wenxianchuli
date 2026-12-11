@@ -108,7 +108,7 @@ def main():
         if len(txt) < 400:
             continue
         raw = None
-        for _body in (txt, txt[:7000], txt[:4000]):
+        for _body in (txt, txt[:6000]):
             try:
                 raw = model(PROMPT_TPL.format(body=_body))
                 break

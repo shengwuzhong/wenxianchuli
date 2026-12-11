@@ -1,0 +1,105 @@
+{
+ "doc": "00697_biophysico_16_0_16_68",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]",
+  "[3]",
+  "[10]",
+  "[14]",
+  "[15,16]",
+  "[17]",
+  "[18]",
+  "[19]",
+  "[20]",
+  "[21]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "maintenance of the cell activity [1]."
+  },
+  {
+   "mark": "2",
+   "quote": "cassette (ABC) transporters [2]."
+  },
+  {
+   "mark": "3",
+   "quote": "water molecules by diffusion [3],"
+  },
+  {
+   "mark": "4",
+   "quote": "without ATP hydrolysis [4],"
+  },
+  {
+   "mark": "5",
+   "quote": "derived from ATP hydrolysis [5]."
+  },
+  {
+   "mark": "6",
+   "quote": "ATP molecule binds and is hydrolysed [6]."
+  },
+  {
+   "mark": "7",
+   "quote": "not involved in membrane transport [7]."
+  },
+  {
+   "mark": "8",
+   "quote": "in each sub-family is different [8]."
+  },
+  {
+   "mark": "9",
+   "quote": "one of the sub-families [9]."
+  },
+  {
+   "mark": "10",
+   "quote": "ClinVar database [10]."
+  },
+  {
+   "mark": "11",
+   "quote": "cancer chemotherapeutics [11]."
+  },
+  {
+   "mark": "12",
+   "quote": "causing diseases [12]."
+  },
+  {
+   "mark": "13",
+   "quote": "3D structures of ABC transporters [13]."
+  },
+  {
+   "mark": "14",
+   "quote": "Protein Data Bank (PDB) [14]"
+  },
+  {
+   "mark": "15,16",
+   "quote": "ENSEMBL and UniProt databases [15,16]."
+  },
+  {
+   "mark": "17",
+   "quote": "gnomAD database [17]."
+  },
+  {
+   "mark": "18",
+   "quote": "homology search by BLAST [18] locally."
+  },
+  {
+   "mark": "19",
+   "quote": "online homology search on PDBj [19],"
+  },
+  {
+   "mark": "20",
+   "quote": "method employed by Kobayashi et al. [20]."
+  },
+  {
+   "mark": "21",
+   "quote": "under the name of difference map [21]."
+  },
+  {
+   "mark": "22",
+   "quote": "inside the triangle [22]."
+  }
+ ],
+ "rejected": []
+}

@@ -1,10 +1,10 @@
 {
  "docs": 238,
- "docs_with_v2": 32,
- "marks_added": 87,
- "mean_extra_new": 0.2549,
+ "docs_with_v2": 45,
+ "marks_added": 196,
+ "mean_extra_new": 0.208,
  "mean_extra_old": 0.2794,
- "mean_recall_new": 0.475,
+ "mean_recall_new": 0.4658,
  "mean_recall_old": 0.4825,
  "rows": [
   {
@@ -248,14 +248,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 4,
    "doc": "00084_jsis_2010_611_2010_611_157",
-   "extra_new": 2.5,
+   "extra_new": 1.583,
    "extra_old": 2.5,
-   "gold_new_n": 8,
+   "gold_new_n": 12,
    "gold_old_n": 8,
    "pred_n": 24,
-   "recall_new": 0.5,
+   "recall_new": 0.417,
    "recall_old": 0.5,
    "zone": "A"
   },
@@ -380,11 +380,11 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 6,
    "doc": "00133_dentalradiology_48_4_48_4_61",
-   "extra_new": 0.714,
+   "extra_new": 0.2,
    "extra_old": 0.714,
-   "gold_new_n": 14,
+   "gold_new_n": 20,
    "gold_old_n": 14,
    "pred_n": 24,
    "recall_new": 1.0,
@@ -572,11 +572,11 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 1,
    "doc": "00218_jjgs_54_5_54_2020.0020",
-   "extra_new": 3.4,
+   "extra_new": 2.667,
    "extra_old": 3.4,
-   "gold_new_n": 5,
+   "gold_new_n": 6,
    "gold_old_n": 5,
    "pred_n": 22,
    "recall_new": 1.0,
@@ -680,14 +680,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 9,
    "doc": "00528_ssi_4_1_4_1",
-   "extra_new": 0.833,
+   "extra_new": 0.429,
    "extra_old": 0.833,
-   "gold_new_n": 12,
+   "gold_new_n": 21,
    "gold_old_n": 12,
    "pred_n": 21,
-   "recall_new": 0.917,
+   "recall_new": 0.571,
    "recall_old": 0.917,
    "zone": "A"
   },
@@ -1208,14 +1208,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 14,
    "doc": "01201_sabo_76_4_76_3",
-   "extra_new": 1.2,
+   "extra_new": 0.375,
    "extra_old": 1.2,
-   "gold_new_n": 10,
+   "gold_new_n": 24,
    "gold_old_n": 10,
    "pred_n": 22,
-   "recall_new": 1.0,
+   "recall_new": 0.542,
    "recall_old": 1.0,
    "zone": "A"
   },
@@ -1232,14 +1232,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 11,
    "doc": "01209_jjrt_74_10_74_2018_JSRT_74.10.1138",
-   "extra_new": 0.0,
+   "extra_new": 0.636,
    "extra_old": 0.0,
-   "gold_new_n": 0,
+   "gold_new_n": 11,
    "gold_old_n": 0,
    "pred_n": 14,
-   "recall_new": 0.0,
+   "recall_new": 0.636,
    "recall_old": 0.0,
    "zone": "A"
   },
@@ -1340,14 +1340,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 14,
    "doc": "01273_geosoc_115_8_115_8_423",
-   "extra_new": 1.333,
+   "extra_new": 0.522,
    "extra_old": 1.333,
-   "gold_new_n": 9,
+   "gold_new_n": 23,
    "gold_old_n": 9,
    "pred_n": 21,
-   "recall_new": 1.0,
+   "recall_new": 0.391,
    "recall_old": 1.0,
    "zone": "A"
   },
@@ -2108,14 +2108,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 6,
    "doc": "2025_1",
-   "extra_new": 4.5,
+   "extra_new": 1.8,
    "extra_old": 4.5,
-   "gold_new_n": 4,
+   "gold_new_n": 10,
    "gold_old_n": 4,
    "pred_n": 22,
-   "recall_new": 1.0,
+   "recall_new": 0.4,
    "recall_old": 1.0,
    "zone": "A"
   },
@@ -2156,14 +2156,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 10,
    "doc": "38_0_38_78",
-   "extra_new": 1.375,
+   "extra_new": 0.111,
    "extra_old": 1.375,
-   "gold_new_n": 8,
+   "gold_new_n": 18,
    "gold_old_n": 8,
    "pred_n": 17,
-   "recall_new": 0.75,
+   "recall_new": 0.833,
    "recall_old": 0.75,
    "zone": "A"
   },
@@ -2384,14 +2384,14 @@
    "zone": "B"
   },
   {
-   "added": 0,
+   "added": 10,
    "doc": "00697_biophysico_16_0_16_68",
-   "extra_new": 1.333,
+   "extra_new": 0.273,
    "extra_old": 1.333,
-   "gold_new_n": 12,
+   "gold_new_n": 22,
    "gold_old_n": 12,
    "pred_n": 26,
-   "recall_new": 0.833,
+   "recall_new": 0.909,
    "recall_old": 0.833,
    "zone": "B"
   },
@@ -2492,14 +2492,14 @@
    "zone": "B"
   },
   {
-   "added": 0,
+   "added": 13,
    "doc": "00958_aquaticanimals_2024_0_2024_AA2024-35",
-   "extra_new": 1.0,
+   "extra_new": 0.458,
    "extra_old": 1.0,
-   "gold_new_n": 11,
+   "gold_new_n": 24,
    "gold_old_n": 11,
    "pred_n": 22,
-   "recall_new": 1.0,
+   "recall_new": 0.458,
    "recall_old": 1.0,
    "zone": "B"
   },
@@ -2720,14 +2720,14 @@
    "zone": "B"
   },
   {
-   "added": 0,
+   "added": 11,
    "doc": "01907_jsr_74_3_74_469",
-   "extra_new": 3.444,
+   "extra_new": 1.4,
    "extra_old": 3.444,
-   "gold_new_n": 9,
+   "gold_new_n": 20,
    "gold_old_n": 9,
    "pred_n": 39,
-   "recall_new": 0.889,
+   "recall_new": 0.55,
    "recall_old": 0.889,
    "zone": "B"
   },
