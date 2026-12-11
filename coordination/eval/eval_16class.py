@@ -195,7 +195,10 @@ def presence_rate(gold_text, corpus, win=16):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gold", default=os.path.join(ROOT, "coordination", "eval", "eval16_gold.json"))
+    _v2 = os.path.join(ROOT, "coordination", "eval", "eval16_gold_cite_v2.json")
+    # 2026-12-11: 引文 gold 已用 LLM 取证补全(v2 只扩 citation_spans)，存在即默认使用，保持与 direct_accuracy 同口径
+    ap.add_argument("--gold", default=(_v2 if os.path.isfile(_v2)
+                                       else os.path.join(ROOT, "coordination", "eval", "eval16_gold.json")))
     ap.add_argument("--out", default=os.path.join(ROOT, "coordination", "eval", "eval16_report.json"))
     ap.add_argument("--md", default=os.path.join(ROOT, "coordination", "eval", "eval16_report.md"))
     a = ap.parse_args()

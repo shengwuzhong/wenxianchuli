@@ -1,0 +1,33 @@
+{
+ "doc": "02549_jpsgaiyo_56.1.2_0_56.1.2_91_4",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]",
+  "[4]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "Telecloning [1] and quantum information"
+  },
+  {
+   "mark": "2",
+   "quote": "distribution via entanglement [2] are examples"
+  },
+  {
+   "mark": "3",
+   "quote": "remote information concentration [3], which"
+  },
+  {
+   "mark": "4",
+   "quote": "unlockable bound entangled state [4]), can"
+  },
+  {
+   "mark": "5",
+   "quote": "conventional Bell inequality [5]. In this talk"
+  }
+ ],
+ "rejected": []
+}

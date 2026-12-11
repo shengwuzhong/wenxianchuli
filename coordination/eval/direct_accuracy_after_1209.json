@@ -2,10 +2,10 @@
  "assumption": "上限按规则问题 80% 可修复估算；OCR质量与文本缺失不计入可达上限",
  "citation_metrics": {
   "mean_extra_rate": 0.2106,
-  "mean_recall": 0.5464,
+  "mean_recall": 0.5413,
   "n": 176,
   "note": "gold 标注为抽样；严格全等会被'多抽的真引文'惩罚，故另报召回与多余两维",
-  "recall90_rate": 0.2102
+  "recall90_rate": 0.2045
  },
  "gold_docs": 217,
  "rows": [

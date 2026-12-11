@@ -1,0 +1,129 @@
+{
+ "doc": "54_2_54_JJID.2001.47",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "(1)",
+  "(2,3)",
+  "(4)",
+  "(5)",
+  "(6)",
+  "(7-10)",
+  "(11-13)",
+  "(14,15)",
+  "(16-18)",
+  "(19)",
+  "(20,21)",
+  "(23-26)",
+  "(27-30)",
+  "(31-35)",
+  "(36,37)",
+  "(38-40)",
+  "$ ^{(41)} $",
+  "(4, 22)",
+  "(42)",
+  "(43)",
+  "(44,45)",
+  "(46)",
+  "(47)",
+  "(22,48)",
+  "(6,49,50)",
+  "(51)",
+  "(52)",
+  "(53)",
+  "(54-56)"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "in 1986 (1), and has been divided int two variants"
+  },
+  {
+   "mark": "2,3",
+   "quote": "HHVl6A and HHV-6B (2,3). Yamanishi et al."
+  },
+  {
+   "mark": "4",
+   "quote": "Yamanishi et al.(4) clearly demonstrated an etiologlCal"
+  },
+  {
+   "mark": "5",
+   "quote": "periphera blood lymphocytes (5) and saliva ofhealthy adults"
+  },
+  {
+   "mark": "6",
+   "quote": "adults (6). HHV 6 and HHV-7 are predomipantly"
+  },
+  {
+   "mark": "7-10",
+   "quote": "(7-10), exhibit considerable genomlC Sequence"
+  },
+  {
+   "mark": "14,15",
+   "quote": "tegumen (14,15) (Fig. 1). Maturation of these viruses"
+  },
+  {
+   "mark": "16-18",
+   "quote": "includes approximately 100 genes (16- 18). The HHV"
+  },
+  {
+   "mark": "19",
+   "quote": "compact than the HHV-6 genome (19)･ About 40 g?nes"
+  },
+  {
+   "mark": "20,21",
+   "quote": "but is not present l HHV-7 (20,21). Clinically, genome"
+  },
+  {
+   "mark": "22",
+   "quote": "less apparent (4, 22). While diseases caused by primary"
+  },
+  {
+   "mark": "23-26",
+   "quote": "complications have been reported (23-26). HHV-6 and HHV-7"
+  },
+  {
+   "mark": "27-30",
+   "quote": "organ transplant and AIDS (27-30). A variety of diseases"
+  },
+  {
+   "mark": "31-35",
+   "quote": "associated with HHV-6 (31-35). No reliable link between"
+  },
+  {
+   "mark": "36,37",
+   "quote": "demonstrated thus far (36,37)."
+  },
+  {
+   "mark": "38-40",
+   "quote": "hematopoietic stem cell transplantation (38-40). CMV,"
+  },
+  {
+   "mark": "41",
+   "quote": "bone marrow transplantation (allo-BMT) (41). Ⅵral genomes"
+  },
+  {
+   "mark": "42",
+   "quote": "mononuclear cells as a source (42), we established"
+  },
+  {
+   "mark": "43",
+   "quote": "examined first (43). T-cell depleted cord blood"
+  },
+  {
+   "mark": "44,45",
+   "quote": "stimulation factor, TPO (44,45). We took advantage"
+  },
+  {
+   "mark": "46",
+   "quote": "colonies (46). Two types of TPO-induced colonies"
+  }
+ ],
+ "rejected": [
+  {
+   "mark": "11-13",
+   "quote": "Betaherpesvirinae sub family (1 1-1 3).",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}

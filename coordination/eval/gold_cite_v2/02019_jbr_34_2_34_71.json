@@ -1,0 +1,72 @@
+{
+ "doc": "02019_jbr_34_2_34_71",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2, 3]",
+  "[4]",
+  "[5]",
+  "[6]",
+  "[7–10]",
+  "[11]",
+  "[12]",
+  "[13–16]",
+  "[17]",
+  "[18, 19]",
+  "[8–11]",
+  "[20]",
+  "[21]"
+ ],
+ "accepted": [
+  {
+   "mark": "2, 3",
+   "quote": "respectively [2, 3]. Especially"
+  },
+  {
+   "mark": "4",
+   "quote": "protofibril formation [4] and afect"
+  },
+  {
+   "mark": "5",
+   "quote": "fibrin polymer network [5]. Thus"
+  },
+  {
+   "mark": "6",
+   "quote": "against thermal denaturation [6]"
+  },
+  {
+   "mark": "7–10",
+   "quote": "acceleration of fibrin polymerization [7–10]"
+  },
+  {
+   "mark": "11",
+   "quote": "rheological properties of fibrin gel [11]."
+  },
+  {
+   "mark": "12",
+   "quote": "tensile strength of a fibrin sealant [12]."
+  },
+  {
+   "mark": "1",
+   "quote": "blood coagulation and proceeds in a stepwise manner [1]."
+  },
+  {
+   "mark": "13–16",
+   "quote": "wavelength dependence of turbidity [13–16]."
+  },
+  {
+   "mark": "11, 12",
+   "quote": "respectively [11, 12]. Furthermore"
+  },
+  {
+   "mark": "17",
+   "quote": "as a suture substitute [17]."
+  },
+  {
+   "mark": "18, 19",
+   "quote": "initial values of fitting parameters [18, 19]."
+  }
+ ],
+ "rejected": []
+}
