@@ -1,0 +1,25 @@
+{
+ "doc": "00063_jsapmeeting_2015.2_0_2015.2_2972",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]",
+  "[3]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "Theoretical [1] and experimental [2] studies"
+  },
+  {
+   "mark": "2",
+   "quote": "Theoretical [1] and experimental [2] studies"
+  },
+  {
+   "mark": "3",
+   "quote": "compounds precursors, followed by annealing [3]."
+  }
+ ],
+ "rejected": []
+}

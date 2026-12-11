@@ -1,0 +1,20 @@
+{
+ "doc": "00099_japannctam_66_0_66_157",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "<sup>1)</sup>",
+  "<sup>2)</sup>"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "異常診断法が広く用いられている <sup>1)</sup>．また"
+  },
+  {
+   "mark": "2",
+   "quote": "波の特徴を評価している <sup>2)</sup>．提案手法では"
+  }
+ ],
+ "rejected": []
+}

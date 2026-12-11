@@ -1,0 +1,19 @@
+{
+ "doc": "00109_ninchishinkeikagaku_26_1_26_9",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "（稲田、2015）"
+ ],
+ "accepted": [
+  {
+   "mark": "稲田、2015",
+   "quote": "尺度翻訳に関する基本指針（稲田、2015）を参考に進めた。"
+  },
+  {
+   "mark": "Inada (2015)",
+   "quote": "measurements by Inada (2015)."
+  }
+ ],
+ "rejected": []
+}
