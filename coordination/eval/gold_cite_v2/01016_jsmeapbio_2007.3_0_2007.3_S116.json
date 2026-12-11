@@ -1,0 +1,30 @@
+{
+ "doc": "01016_jsmeapbio_2007.3_0_2007.3_S116",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]",
+  "[3]",
+  "[2,3]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "daily living $ ^{[1]} $. The competition"
+  },
+  {
+   "mark": "2",
+   "quote": "either task $ ^{[2]} $. After brain injury"
+  },
+  {
+   "mark": "3",
+   "quote": "healthy people $ ^{[3]} $. Understanding"
+  },
+  {
+   "mark": "2,3",
+   "quote": "single task conditions $ ^{[2,3]} $, especially"
+  }
+ ],
+ "rejected": []
+}

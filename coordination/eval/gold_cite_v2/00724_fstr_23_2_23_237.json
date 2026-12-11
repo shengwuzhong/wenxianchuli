@@ -1,0 +1,44 @@
+{
+ "doc": "00724_fstr_23_2_23_237",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "(Yoshino et al., 2013)",
+  "(Ogawa and Adachi, 2014)",
+  "(Wrigley et al., 2004; Feillet and Dexter, 1996)",
+  "(Donnelly, 1982; Dalbon et al., 1996; Dawa, 2001)",
+  "(ISO)",
+  "(JIS)"
+ ],
+ "accepted": [
+  {
+   "mark": "Wrigley et al., 2004",
+   "quote": "molding (Wrigley et al., 2004; Feillet"
+  },
+  {
+   "mark": "Feillet and Dexter, 1996",
+   "quote": "Wrigley et al., 2004; Feillet and Dexter, 1996)"
+  },
+  {
+   "mark": "Donnelly, 1982",
+   "quote": "reasons (Donnelly, 1982; Dalbon"
+  },
+  {
+   "mark": "Dalbon et al., 1996",
+   "quote": "Donnelly, 1982; Dalbon et al., 1996; Dawa"
+  },
+  {
+   "mark": "Dawa, 2001",
+   "quote": "Dalbon et al., 1996; Dawa, 2001):"
+  },
+  {
+   "mark": "Yoshino et al., 2013",
+   "quote": "In previous study (Yoshino et al., 2013), we examined"
+  },
+  {
+   "mark": "Ogawa and Adachi, 2014",
+   "quote": "sub-micrometers (Ogawa and Adachi, 2014)."
+  }
+ ],
+ "rejected": []
+}

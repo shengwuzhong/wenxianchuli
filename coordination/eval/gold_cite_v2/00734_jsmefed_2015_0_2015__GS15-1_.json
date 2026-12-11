@@ -1,0 +1,46 @@
+{
+ "doc": "00734_jsmefed_2015_0_2015__GS15-1_",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "(1~4)",
+  "(5~7)",
+  "(8)",
+  "(9)",
+  "(10~12)",
+  "(13)",
+  "(14)",
+  "(15)"
+ ],
+ "accepted": [
+  {
+   "mark": "8",
+   "quote": "as first described by Krishnamurty (8) and later"
+  },
+  {
+   "mark": "9",
+   "quote": "later on by Rossiter (9). The modification"
+  },
+  {
+   "mark": "13",
+   "quote": "Fluent 13.0  $ ^{(13)} $ was used"
+  }
+ ],
+ "rejected": [
+  {
+   "mark": "1,2,3,4",
+   "quote": "external (1–4) and internal",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "5,6,7",
+   "quote": "internal (5–7) flows over cavity.",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "10,11,12",
+   "quote": "SST model turbulence model (10~12) was employed",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}

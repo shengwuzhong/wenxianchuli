@@ -1,0 +1,28 @@
+{
+ "doc": "00903_jspfsm_66_5_66_386",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "（Ikeda N et al. PLoS Med 2012 ; 9 :e1001160）",
+  "（Turki 2014）"
+ ],
+ "accepted": [
+  {
+   "mark": "Turki 2014",
+   "quote": "報告されている（Turki 2014）。我々はDS"
+  },
+  {
+   "mark": "Ikeda N et al. PLoS Med 2012",
+   "quote": "解析（Ikeda N et al. PLoS Med 2012 ; 9 :e1001160）"
+  },
+  {
+   "mark": "祖父江. 医学界新聞 2017;3205: 7",
+   "quote": "解析（祖父江. 医学界新聞 2017;3205: 7）"
+  },
+  {
+   "mark": "2010",
+   "quote": "（2010年Eu-ropean Working Group on Sarcopenia"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,70 @@
+{
+ "doc": "01096_johokanri_45_9_45_9_613",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "1)",
+  "2)",
+  "3)",
+  "4)",
+  "5)",
+  "6)",
+  "7)",
+  "8)",
+  "9)",
+  "10)",
+  "11)"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "普及を促進するためインターネット上に公開した $ ^{1} $。"
+  },
+  {
+   "mark": "2",
+   "quote": "書式を自動生成するOpenURL Generatorと呼ばれるユーティリティーも提供されている $ ^{2} $。"
+  },
+  {
+   "mark": "3",
+   "quote": "インターネット上のサイトも確認されたい<sup>3)</sup>。"
+  },
+  {
+   "mark": "4",
+   "quote": "Ex Libris社がS·F·Xのターゲットとしているサービスはインターネット上でリストされている4)。"
+  },
+  {
+   "mark": "5",
+   "quote": "S·F·XサーバはAppropriate Copyを決定し，S·F·Xメニューを提示する<sup>5)</sup>。"
+  },
+  {
+   "mark": "7",
+   "quote": "Committee AX専用のWebサイト<sup>7)</sup>には審議の議事も掲載されており"
+  },
+  {
+   "mark": "11",
+   "quote": "Open Archives Initiative $ ^{11} $も彼が主謀者であり"
+  }
+ ],
+ "rejected": [
+  {
+   "mark": "6",
+   "quote": "Committee AX⁶)と呼ばれるプロジェクトチームがこの提案を審議しており",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "8",
+   "quote": "Endeavor Information Systems 社のLinkFinderPlus⁸)，Fretwell-Downing 社の",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "9",
+   "quote": "Fretwell-Downing 社のZPORAL open linking plug-in⁹)",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "10",
+   "quote": "Openly Informatics 社の1Cate¹⁰)などがすでに製品化されている。",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}

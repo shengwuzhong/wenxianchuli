@@ -66,6 +66,22 @@ def _split_entries_block(t, style):
     t = (t or "").strip()
     if not t:
         return []
+    # 2026-12-11[T-20261211-REF-AYBRACKET] 作者-年方括号式条目内联在同一块里：
+    # `[Murata 08] … (2008) / [Nitta 04] … (2004) / [parts] …`（00138 实证：35 条 gold 只出 3 条）。
+    # 只要块内出现 >=3 个「非纯数字」方括号头，就按方括号切条。
+    if style in ("authoryear", "bracketed"):
+        _ayb = [m for m in re.finditer(r"\[\s*([^\]\[]{2,40}?)\s*\]", t)
+                if not re.fullmatch(r"\d{1,3}(?:[,\-\s]\d{1,3})*", (m.group(1) or "").strip())]
+        if len(_ayb) >= 3:
+            _out = []
+            for _i, _mm in enumerate(_ayb):
+                _s = _mm.start()
+                _e = _ayb[_i + 1].start() if _i + 1 < len(_ayb) else len(t)
+                _body = t[_s:_e].strip(u" /／,，")
+                if len(_fold(_body)) >= 8:
+                    _out.append((None, _body))
+            if len(_out) >= 3:
+                return _out
     # 2026-12-08[T-20261208-REF-INLINE-NUM] 条目**内联**在同一块里，用 `26）`/`26)` 分隔
     # （00046 实证：`Science 317 ; 1554―1557 : 2007 / 26）Cohen PL, …`，整块只出 0 条）。
     # 命中 >=3 个内联编号时按编号切，直接返回条目。

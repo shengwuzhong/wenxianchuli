@@ -1,0 +1,15 @@
+{
+ "doc": "01162_ikakikaigaku_75_10_75_KJ00003953671",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{1,2)}"
+ ],
+ "accepted": [
+  {
+   "mark": "1,2",
+   "quote": "戦略的経営手法である  ^{1,2)} 。"
+  }
+ ],
+ "rejected": []
+}

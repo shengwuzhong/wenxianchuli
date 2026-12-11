@@ -1,0 +1,40 @@
+{
+ "doc": "01061_johokanri_55_10_55_705",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "1）",
+  "2）",
+  "3）",
+  "4）",
+  "5）",
+  "6）"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "研究開発投資を行うというメッセージ1）は"
+  },
+  {
+   "mark": "2",
+   "quote": "考えからsocio-sense2）と名付けた"
+  },
+  {
+   "mark": "3",
+   "quote": "LHC（Large Hadron Collider） $ ^{3} $など"
+  },
+  {
+   "mark": "4",
+   "quote": "を第4の科学と位置づけた4）。"
+  },
+  {
+   "mark": "5",
+   "quote": "（2011年8月19日閣議決定）5）においても"
+  },
+  {
+   "mark": "6",
+   "quote": "「知識インフラ」6）も同じ方向感"
+  }
+ ],
+ "rejected": []
+}

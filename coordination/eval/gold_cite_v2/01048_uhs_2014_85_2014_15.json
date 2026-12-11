@@ -1,0 +1,72 @@
+{
+ "doc": "01048_uhs_2014_85_2014_15",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "八田（1997）、山崎（1997）および中川（2007）",
+  "原野ほか（2012）",
+  "原野・瀬下（2014）",
+  "Akerlof（1970）",
+  "Bond (1982, 1984)",
+  "Sultan (2008)",
+  "Harano & Nakagawa (2013)",
+  "Harding et al. (2000)",
+  "Iwata & Yamaga. (2005)",
+  "Iwata & Yamaga (2007)"
+ ],
+ "accepted": [
+  {
+   "mark": "八田（1997）",
+   "quote": "八田（1997）、山崎（1997）および中川（2007）"
+  },
+  {
+   "mark": "山崎（1997）",
+   "quote": "八田（1997）、山崎（1997）および中川（2007）"
+  },
+  {
+   "mark": "中川（2007）",
+   "quote": "八田（1997）、山崎（1997）および中川（2007）"
+  },
+  {
+   "mark": "原野ほか（2012）",
+   "quote": "原野ほか（2012）や原野・瀬下（2014）では"
+  },
+  {
+   "mark": "原野・瀬下（2014）",
+   "quote": "原野ほか（2012）や原野・瀬下（2014）では"
+  },
+  {
+   "mark": "Bond (1982, 1984)",
+   "quote": "Bond (1982, 1984) はワンオーナーの自動車とマルチオーナーの自動車"
+  },
+  {
+   "mark": "Sultan (2008)",
+   "quote": "Sultan (2008) はこうした自動車のメンテナンス費用を比較して"
+  },
+  {
+   "mark": "Akerlof（1970）",
+   "quote": "Akerlof（1970）が提唱したレモン仮説である"
+  },
+  {
+   "mark": "Harano & Nakagawa (2013)",
+   "quote": "共同研究 (Harano & Nakagawa (2013)) の一部を紹介し"
+  },
+  {
+   "mark": "Bond(1982)",
+   "quote": "Bond(1982)やSultan(2008)が行った分析と同様の検証が可能になっている"
+  },
+  {
+   "mark": "Harding et al. (2000)",
+   "quote": "（Harding et al. (2000)、Iwata & Yamaga. (2005)）"
+  },
+  {
+   "mark": "Iwata & Yamaga. (2005)",
+   "quote": "（Harding et al. (2000)、Iwata & Yamaga. (2005)）"
+  },
+  {
+   "mark": "Iwata & Yamaga (2007)",
+   "quote": "これはIwata & Yamaga (2007) が指摘しているように"
+  }
+ ],
+ "rejected": []
+}
