@@ -1825,6 +1825,29 @@ def refs_doc(doc, out_root):
                        for u in pdata[p0]["unified"]):
         ref_pages = sorted(set(ref_pages) | set(range(p0, max(ref_pages) + 1)))
 
+    # (2026-12-11 T-20261211-REF-TAILPAGE) 文献区「续页」扩展：unify 的 in_ref 常漏标最后一页
+    # （00211 实证：p4 in_ref=True 而 p5 还有 13 条编号条目 in_ref=False → 14 条 gold 只抽到 5 条）。
+    # 从 max(ref_pages)+1 起连续吞并「像文献表」的页：>=3 行含年份且有著录线索，或 >=3 个 N) 编号。
+    _tailpat = re.compile(u"(?m)(?:^|[\\s　])(\\d{1,2})\\)")
+    _p_ext = max(ref_pages)
+    while (_p_ext + 1) in pdata:
+        _pn = _p_ext + 1
+        _n_hint = _n_num = 0
+        for _u in pdata[_pn]["unified"]:
+            if _u["type"] not in ("Text", "Footnote"):
+                continue
+            _t = _u["main_text"] or ""
+            _n_num += len(_tailpat.findall(_t))
+            for _ln in _t.split("\n"):
+                _ln = _ln.strip()
+                if len(_ln) >= 20 and YEAR_RE.search(_ln) and _REF_TAIL_HINT.search(_ln):
+                    _n_hint += 1
+        if _n_hint >= 3 or _n_num >= 3:
+            ref_pages = sorted(set(ref_pages) | {_pn})
+            _p_ext = _pn
+        else:
+            break
+
     def _in_ref_region(u, p):
         """块属于文献区: 页 in_ref, 或跨页块(tail)的页首段落在 in_ref 页(M3 拼条目前溢的文献块)。"""
         if p in ref_pages:
