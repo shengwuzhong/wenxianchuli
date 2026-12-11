@@ -1,0 +1,45 @@
+{
+ "doc": "00569_pjsai_JSAI03_0_JSAI03_0_115",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "[1]",
+  "[2]",
+  "[3]",
+  "[4]",
+  "[5]",
+  "[6]",
+  "[7]"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "BML(Broadcast Markup Language)[1]を用いて"
+  },
+  {
+   "mark": "2",
+   "quote": "VoiceXML Forum[2]がバージョン 1.0 を"
+  },
+  {
+   "mark": "3",
+   "quote": "W3C で進められている[3]。VoiceXML"
+  },
+  {
+   "mark": "4",
+   "quote": "SALT[4]や XHTML+Voice Profile[5]， XISL[6]など"
+  },
+  {
+   "mark": "5",
+   "quote": "XHTML+Voice Profile[5]， XISL[6]など"
+  },
+  {
+   "mark": "6",
+   "quote": "XISL[6]などがあるが， BML は"
+  },
+  {
+   "mark": "7",
+   "quote": "ECMAScript[7]を利用した。"
+  }
+ ],
+ "rejected": []
+}

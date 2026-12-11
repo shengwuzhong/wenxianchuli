@@ -1,0 +1,27 @@
+{
+ "doc": "01526_jar_24_3_24_3_201",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "(WMO/GAW, 2003)",
+  "(Ranz and Wong, 1952)",
+  "(Mukaida et al., 1988)",
+  "(Kobayashi et al., 2007)",
+  "(Kasahara, 2002)",
+  "(Hinds, 1999)",
+  "(Mori et al., 2003)",
+  "(Yoshikawa et al., 2008)",
+  "(Wedding, et al., 1982; 1985)",
+  "(Tolocka et al., 2001)",
+  "(JIS Z8851, 2008)",
+  "(CFR, 1997)",
+  "*注1"
+ ],
+ "accepted": [
+  {
+   "mark": "WMO/GAW, 2003",
+   "quote": "ガイドラインとして示している（WMO/GAW, 2003）。"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,44 @@
+{
+ "doc": "02286_jscswabun_31_1_31_1",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "Rootz´en & Zholud (2016)",
+  "阿部・鎌倉 (2016)",
+  "(Zhao & Nagaraja, 2011; Zhu et al., 2014; Rootzén & Zholud, 2016)",
+  "(Klein & Moeschberger, 2003)",
+  "(Ross, 1995; Cox& Isham, 1980 を参照)",
+  "Hamilton (1994, p.416)"
+ ],
+ "accepted": [
+  {
+   "mark": "Rootz´en & Zholud (2016)",
+   "quote": "Rootz´en & Zholud (2016) では交代再生過程"
+  },
+  {
+   "mark": "阿部・鎌倉 (2016)",
+   "quote": "阿部・鎌倉 (2016) でも同様に, 交代再生過程が限定された"
+  },
+  {
+   "mark": "Zhao & Nagaraja, 2011",
+   "quote": "データと呼ばれる (Zhao & Nagaraja, 2011; Zhu et al., 2014"
+  },
+  {
+   "mark": "Zhu et al., 2014",
+   "quote": "データと呼ばれる (Zhao & Nagaraja, 2011; Zhu et al., 2014"
+  },
+  {
+   "mark": "Klein & Moeschberger, 2003",
+   "quote": "左切断と呼ばれる観測とは異なる (Klein & Moeschberger, 2003)."
+  },
+  {
+   "mark": "Ross, 1995",
+   "quote": "を持つことが知られている (Ross, 1995; Cox& Isham, 1980 を参照)."
+  },
+  {
+   "mark": "Cox& Isham, 1980",
+   "quote": "を持つことが知られている (Ross, 1995; Cox& Isham, 1980 を参照)."
+  }
+ ],
+ "rejected": []
+}

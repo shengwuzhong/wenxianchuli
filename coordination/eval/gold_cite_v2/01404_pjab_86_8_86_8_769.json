@@ -1,0 +1,38 @@
+{
+ "doc": "01404_pjab_86_8_86_8_769",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{1}",
+  "^{2}",
+  "<sup>3)</sup>",
+  "<sup>4)</sup>",
+  "^{5}",
+  "^{6}",
+  "<sup>7)</sup>",
+  "<sup>8)</sup>",
+  "^{9,10}",
+  "^{11}",
+  "^{12}",
+  "^{12),13}"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "on board submarines $ ^{1} $, $ ^{2} $"
+  },
+  {
+   "mark": "2",
+   "quote": "on board submarines $ ^{1} $, $ ^{2} $"
+  },
+  {
+   "mark": "3",
+   "quote": "global-scale oceanic gravity measurements. $ ^{3} $"
+  },
+  {
+   "mark": "4",
+   "quote": "around the Japan Trench. $ ^{4} $"
+  }
+ ],
+ "rejected": []
+}

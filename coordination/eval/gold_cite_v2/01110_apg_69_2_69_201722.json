@@ -1,0 +1,71 @@
+{
+ "doc": "01110_apg_69_2_69_201722",
+ "zone": "B",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "Cribb et al. 2010, Govaerts et al. 2017",
+  "Ong & O'Byrne 2012, Ong 2015, Suetsugu 2013, 2014, 2016, 2017",
+  "Wood 2011",
+  "Carr 1935",
+  "Tsukaya & Hidayat 2016"
+ ],
+ "accepted": [
+  {
+   "mark": "Cribb et al. 2010",
+   "quote": "Africa (Cribb et al. 2010, Govaerts et al. 2017)."
+  },
+  {
+   "mark": "Govaerts et al. 2017",
+   "quote": "Cribb et al. 2010, Govaerts et al. 2017). Gastrodia"
+  },
+  {
+   "mark": "Ong & O'Byrne 2012",
+   "quote": "countries (Ong & O'Byrne 2012, Ong 2015, Suetsugu"
+  },
+  {
+   "mark": "Ong 2015",
+   "quote": "Ong & O'Byrne 2012, Ong 2015, Suetsugu 2013"
+  },
+  {
+   "mark": "Suetsugu 2013, 2014",
+   "quote": "Ong 2015, Suetsugu 2013, 2014, 2016, 2017, Hu et al."
+  },
+  {
+   "mark": "Suetsugu 2016, 2017",
+   "quote": "habit (Suetsugu 2016, 2017). Java, Indonesia"
+  },
+  {
+   "mark": "Hu et al. 2014",
+   "quote": "Suetsugu 2013, 2014, 2016, 2017, Hu et al. 2014, Huang"
+  },
+  {
+   "mark": "Huang et al. 2015",
+   "quote": "Hu et al. 2014, Huang et al. 2015, Hsu et al. 2016"
+  },
+  {
+   "mark": "Hsu et al. 2016",
+   "quote": "Huang et al. 2015, Hsu et al. 2016, Pelser et al. 2016"
+  },
+  {
+   "mark": "Pelser et al. 2016",
+   "quote": "Hsu et al. 2016, Pelser et al. 2016, Tsukaya & Hidayat"
+  },
+  {
+   "mark": "Tsukaya & Hidayat 2016",
+   "quote": "Pelser et al. 2016, Tsukaya & Hidayat 2016, Metusala"
+  },
+  {
+   "mark": "Metusala & Supriatna 2017",
+   "quote": "Tsukaya & Hidayat 2016, Metusala & Supriatna 2017)."
+  },
+  {
+   "mark": "Wood 2011",
+   "quote": "Borneo (Wood 2011). We report the new locality"
+  },
+  {
+   "mark": "Carr 1935",
+   "quote": "original description of G. spathulata (Carr 1935)."
+  }
+ ],
+ "rejected": []
+}
