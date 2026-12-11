@@ -73,7 +73,7 @@ def main():
     model = ner_lite.make_model(cfg)
     os.makedirs(OUTDIR, exist_ok=True)
     gold = json.load(io.open(GOLD, encoding="utf-8"))
-    docs = []
+    pri = []
     for d in gold.get("docs") or []:
         if (d.get("presence") or {}).get("引文句") != "present":
             continue
@@ -85,7 +85,17 @@ def main():
         fp = os.path.join(OUTDIR, d["doc"] + ".json")
         if os.path.isfile(fp):
             continue
-        docs.append(d)
+        gn, gy = da.cite_marks(da.els(d.get("citation_spans")))
+        g = gn | gy
+        try:
+            m = json.load(io.open(os.path.join(dd, "metadata.json"), encoding="utf-8"))
+        except Exception:
+            m = None
+        pn, py = da.cite_marks(da.val(m, "citation_spans") if m else None)
+        extra = len((pn | py) - g)
+        pri.append((extra, d))
+    pri.sort(key=lambda x: -x[0])
+    docs = [d for _e, d in pri]
     if a.docs:
         want = set(x.strip() for x in a.docs.split(","))
         docs = [d for d in docs if d["doc"] in want]
@@ -97,10 +107,15 @@ def main():
         txt = doc_text(dd)
         if len(txt) < 400:
             continue
-        try:
-            raw = model(PROMPT_TPL.format(body=txt))
-        except Exception as ex:
-            print("  LLM 失败 %s: %s" % (d["doc"], str(ex)[:50]))
+        raw = None
+        for _body in (txt, txt[:7000], txt[:4000]):
+            try:
+                raw = model(PROMPT_TPL.format(body=_body))
+                break
+            except Exception as ex:
+                err = str(ex)[:50]
+        if raw is None:
+            print("  LLM 失败 %s: %s" % (d["doc"], err))
             fail += 1
             continue
         m = re.search(r"\[.*\]", raw or "", re.S)

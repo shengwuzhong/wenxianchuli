@@ -1,0 +1,15 @@
+{
+ "doc": "00183_pscjspe_2025S_0_2025S_15",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{1)}"
+ ],
+ "accepted": [
+  {
+   "mark": "1",
+   "quote": "接合する必要がある <sup>1)</sup>．"
+  }
+ ],
+ "rejected": []
+}

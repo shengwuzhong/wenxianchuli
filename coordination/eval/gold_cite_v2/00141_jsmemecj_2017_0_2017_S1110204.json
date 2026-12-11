@@ -1,0 +1,30 @@
+{
+ "doc": "00141_jsmemecj_2017_0_2017_S1110204",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "^{①}",
+  "⁽²⁾",
+  "⁽³⁾",
+  "(2)",
+  "(3)"
+ ],
+ "accepted": [],
+ "rejected": [
+  {
+   "mark": "1",
+   "quote": "潤滑機能を失うという欠点がある $ ^{①} $。",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "2",
+   "quote": "ナノストライブ構造の摩擦特性について検討を行っている⁽²⁾。",
+   "why": "mark_not_in_quote"
+  },
+  {
+   "mark": "3",
+   "quote": "低摩擦が維持できると考えられる⁽³⁾。",
+   "why": "mark_not_in_quote"
+  }
+ ]
+}

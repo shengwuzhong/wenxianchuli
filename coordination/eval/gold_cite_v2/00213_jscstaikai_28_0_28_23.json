@@ -1,0 +1,30 @@
+{
+ "doc": "00213_jscstaikai_28_0_28_23",
+ "zone": "A",
+ "model": "DeepSeek-V4.1-Flash",
+ "gold": [
+  "Laslett (1982)",
+  "Anderson et al (1995)",
+  "デュレット (2005)",
+  "Turnbull (1976)"
+ ],
+ "accepted": [
+  {
+   "mark": "Laslett (1982)",
+   "quote": "先行研究 Laslett (1982) の手法を拡張する"
+  },
+  {
+   "mark": "Anderson et al (1995)",
+   "quote": "推定量と見ることができる（Anderson et al (1995)）"
+  },
+  {
+   "mark": "デュレット (2005)",
+   "quote": "である（デュレット (2005)）．"
+  },
+  {
+   "mark": "Turnbull (1976)",
+   "quote": "意味する（Turnbull (1976)）．しかし視野の左端点"
+  }
+ ],
+ "rejected": []
+}

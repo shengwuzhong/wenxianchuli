@@ -1,10 +1,10 @@
 {
  "docs": 238,
- "docs_with_v2": 15,
- "marks_added": 24,
- "mean_extra_new": 0.273,
+ "docs_with_v2": 32,
+ "marks_added": 87,
+ "mean_extra_new": 0.2549,
  "mean_extra_old": 0.2794,
- "mean_recall_new": 0.4803,
+ "mean_recall_new": 0.475,
  "mean_recall_old": 0.4825,
  "rows": [
   {
@@ -320,26 +320,26 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 5,
    "doc": "00106_ajhs_6_0_6_59",
-   "extra_new": 0.5,
+   "extra_new": 0.222,
    "extra_old": 0.5,
-   "gold_new_n": 4,
+   "gold_new_n": 9,
    "gold_old_n": 4,
    "pred_n": 6,
-   "recall_new": 1.0,
+   "recall_new": 0.444,
    "recall_old": 1.0,
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 2,
    "doc": "00109_ninchishinkeikagaku_26_1_26_9",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 1,
+   "gold_new_n": 3,
    "gold_old_n": 1,
    "pred_n": 1,
-   "recall_new": 1.0,
+   "recall_new": 0.333,
    "recall_old": 1.0,
    "zone": "A"
   },
@@ -356,14 +356,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 19,
    "doc": "00129_jshuppan_52_0_52_1",
-   "extra_new": 0.55,
+   "extra_new": 0.068,
    "extra_old": 0.55,
-   "gold_new_n": 40,
+   "gold_new_n": 59,
    "gold_old_n": 40,
    "pred_n": 61,
-   "recall_new": 0.975,
+   "recall_new": 0.966,
    "recall_old": 0.975,
    "zone": "A"
   },
@@ -536,26 +536,26 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 13,
    "doc": "00211_jstroke_44_5_44_10993",
-   "extra_new": 0.0,
+   "extra_new": 0.308,
    "extra_old": 0.0,
-   "gold_new_n": 0,
+   "gold_new_n": 13,
    "gold_old_n": 0,
    "pred_n": 16,
-   "recall_new": 0.0,
+   "recall_new": 0.923,
    "recall_old": 0.0,
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 7,
    "doc": "00213_jscstaikai_28_0_28_23",
    "extra_new": 0.0,
    "extra_old": 0.0,
-   "gold_new_n": 4,
+   "gold_new_n": 11,
    "gold_old_n": 4,
    "pred_n": 4,
-   "recall_new": 1.0,
+   "recall_new": 0.364,
    "recall_old": 1.0,
    "zone": "A"
   },
@@ -1424,14 +1424,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 11,
    "doc": "01291_swsj_63_1_63_1_29",
-   "extra_new": 4.25,
+   "extra_new": 1.421,
    "extra_old": 4.25,
-   "gold_new_n": 8,
+   "gold_new_n": 19,
    "gold_old_n": 8,
    "pred_n": 42,
-   "recall_new": 1.0,
+   "recall_new": 0.789,
    "recall_old": 1.0,
    "zone": "A"
   },
@@ -2072,14 +2072,14 @@
    "zone": "A"
   },
   {
-   "added": 0,
+   "added": 6,
    "doc": "10",
-   "extra_new": 2.909,
+   "extra_new": 1.882,
    "extra_old": 2.909,
-   "gold_new_n": 11,
+   "gold_new_n": 17,
    "gold_old_n": 11,
    "pred_n": 35,
-   "recall_new": 0.273,
+   "recall_new": 0.176,
    "recall_old": 0.273,
    "zone": "A"
   },
