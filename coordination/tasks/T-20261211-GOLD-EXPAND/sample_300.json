@@ -1,0 +1,18 @@
+{
+ "alloc_by_stratum": {
+  "article": 286,
+  "multi_abstract": 11,
+  "other": 3
+ },
+ "labelled_in_population": 215,
+ "n_requested": 300,
+ "n_taken": 300,
+ "note": "已标注篇不重复抽；article/multi_abstract/other 分层比例分配，每层至少 3 篇",
+ "population": 4553,
+ "population_by_stratum": {
+  "article": 4327,
+  "multi_abstract": 174,
+  "other": 52
+ },
+ "seed": 20261211
+}
